@@ -1,4 +1,10 @@
 ::: {dir="rtl"}
+<div align="center">
+
+![kaiserreich-farsi](thumbnail.png)
+
+</div>
+
 # 🇮🇷 فارسی‌ساز Kaiserreich
 
 فارسی‌ساز کامل ماد **Kaiserreich** برای بازی
