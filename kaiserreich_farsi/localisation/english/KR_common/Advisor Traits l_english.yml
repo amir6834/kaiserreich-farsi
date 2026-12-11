@@ -1,0 +1,893 @@
+﻿l_english:
+##################################
+### Generic Political Advisors ###
+##################################
+
+### Placeholder Generic Characters ###
+ KR_generic_parliament_sic: "ﺪﻨﻤﺗﺭﺪﻗ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﻪﺴﺠﻣ"
+ KR_generic_authoritarian_sic: "ﺪﻨﻤﺗﺭﺪﻗ ﻪﯾﺮﺠﻣ ﻩﻮﻗ"
+ KR_generic_socialist_sic: "ﺪﻨﻤﺗﺭﺪﻗ ﯼﺮﮔﺭﺎﮐ ﯼﺎﻫﻪﯾﺩﺎﺤﺗﺍ"
+
+### Placeholder Traits ###
+ KR_parliament_sic: "ﻪﻨﻨﻘﻣ ﻩﻮﻗ"
+ KR_authoritarian_sic: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﻪﺴﺠﻣ"
+ KR_socialist_sic: "ﺪﻨﻤﺗﺭﺪﻗ ﯼﺮﮔﺭﺎﮐ ﯼﺎﻫﻪﯾﺩﺎﺤﺗﺍ"
+ KR_colonial_government_sic: "ﯽﺗﺍﺮﻤﻌﺘﺴﻣ ﺖﻟﻭﺩ"
+ KR_colonial_government_paperless_sic: "$KR_colonial_government_sic$"
+
+### Political ###
+ KR_backroom_backstabber: "ﻩﺩﺮﭘﺖﺸﭘ ﻥﺯﺮﺠﻨﺧ"
+ KR_compassionate_gentleman: "ﺭﺎﮐﻮﮑﯿﻧ ﯼﺎﻗﺁ"
+ KR_flamboyant_brute: "ﺎﻤﻧﺩﻮﺧ ﻞﻫﺎﺟ"
+ KR_great_compromiser: "ﮒﺭﺰﺑ ﺭﺎﮐﺵﺯﺎﺳ"
+ KR_happy_amateur: "ﻦﯿﺑﺵﻮﺧ ﺭﻮﺗﺎﻣﺁ"
+ KR_iron_fisted_brute: "ﻦﯿﻨﻫﺁ ﻞﻫﺎﺟ"
+ KR_man_of_the_people: "ﯽﻣﺩﺮﻣ ﺩﺮﻣ"
+ KR_naive_optimist: "ﺡﻮﻟﻩﺩﺎﺳ ﻦﯿﺑﺵﻮﺧ"
+ KR_plodding_bureaucrat: "ﺭﺎﮐﺪﻨﮐ ﺭﻻﺎﺳﻥﺍﻮﯾﺩ"
+ KR_political_protege: "ﯽﺳﺎﯿﺳ ﻩﺩﺭﻭﺮﭘﺖﺳﺩ"
+ KR_political_specialist: "ﯽﺳﺎﯿﺳ ﺺﺼﺨﺘﻣ"
+ KR_popular_figurehead: "ﺏﻮﺒﺤﻣ ﺩﺎﻤﻧ"
+ KR_quartermaster_general: "ﻞﮐ ﺕﺎﮐﺭﺍﺪﺗ ﺲﯿﺋﺭ"
+ KR_ideological_crusader: "ﯽﺗﺪﯿﻘﻋ ﯽﺒﯿﻠﺻ"
+ KR_pragmatic_statesman: "ﺍﺮﮔﻞﻤﻋ ﺩﺮﻤﺘﻟﻭﺩ"
+ KR_prince_of_terror: "ﺖﺸﺣﻭ ﻩﺩﺍﺰﻫﺎﺷ"
+ KR_silent_workhorse: "ﺵﻮﻣﺎﺧ ﺶﮐﺭﺎﺑ ﺐﺳﺍ"
+ KR_ultranationalist_agitator: "ﺍﺮﮔﯽﻠﻣﯽﻃﺍﺮﻓﺍ ﺮﮕﺑﻮﺷﺁ"
+
+### Economic ###
+ KR_agricultural_economist: "ﯼﺯﺭﻭﺎﺸﮐ ﻥﺍﺩﺩﺎﺼﺘﻗﺍ"
+ KR_austere_finance_advocate: "ﯽﺿﺎﺒﻘﻧﺍ ﻪﯿﻟﺎﻣ ﺭﺍﺪﻓﺮﻃ"
+ KR_bank_president: "ﮏﻧﺎﺑ ﺲﯿﺋﺭ"
+ KR_collectivisation_specialist: "ﯼﺯﺎﺳﯽﮐﺍﺮﺘﺷﺍ ﺺﺼﺨﺘﻣ"
+ KR_council_communist: "ﯽﯾﺍﺭﻮﺷ ﺖﺴﯿﻧﻮﻤﮐ"
+ KR_economic_reformer: "ﯼﺩﺎﺼﺘﻗﺍ ﺐﻠﻃﺡﻼﺻﺍ"
+ KR_industrialiser: "ﺯﺎﺳﯽﺘﻌﻨﺻ"
+ KR_inflation_finance_advocate: "ﯽﻣﺭﻮﺗ ﺖﺳﺎﯿﺳ ﺭﺍﺪﻓﺮﻃ"
+ KR_interventionist_economist: "ﺮﮔﻪﻠﺧﺍﺪﻣ ﻥﺍﺩﺩﺎﺼﺘﻗﺍ"
+ KR_laissez_faire_capitalist: "ﺩﺍﺯﺁ ﺭﺍﺯﺎﺑ ﺭﺍﺩﻪﯾﺎﻣﺮﺳ"
+ KR_mixed_economy_proponent: "ﻂﻠﺘﺨﻣ ﺩﺎﺼﺘﻗﺍ ﺭﺍﺪﻓﺮﻃ"
+ KR_traditionalist_economist: "ﺍﺮﮔﯽﺘﻨﺳ ﻥﺍﺩﺩﺎﺼﺘﻗﺍ"
+
+### Military ###
+ KR_adventurous_daredevil: "ﺮﯾﺬﭘﺮﻄﺧ ﯼﻮﺟﺍﺮﺟﺎﻣ"
+ KR_air_superiority_proponent: "ﯽﯾﺍﻮﻫ ﯼﺮﺗﺮﺑ ﺭﺍﺪﻓﺮﻃ"
+ KR_armaments_organiser: "ﺕﺎﺤﯿﻠﺴﺗ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ"
+ KR_battlefield_support_proponent: "ﯽﻨﯿﻣﺯ ﺩﺮﺒﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺭﺍﺪﻓﺮﻃ"
+ KR_battlefleet_proponent: "ﯽﮕﻨﺟ ﻥﺎﮔﻭﺎﻧ ﺭﺍﺪﻓﺮﻃ"
+ KR_carrier_proponent: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﺭﺍﺪﻓﺮﻃ"
+ KR_general_staffer: "ﯽﮔﺭﺰﺑﺩﺎﺘﺳ"
+ KR_infantry_proponent: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺭﺍﺪﻓﺮﻃ"
+ KR_naval_aviation_proponent: "ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ ﺭﺍﺪﻓﺮﻃ"
+ KR_old_admiral: "ﺭﺎﮐﻪﻨﻬﮐ ﺭﻻﺎﺴﯾﺭﺩ"
+ KR_old_air_marshal: "ﺭﺎﮐﻪﻨﻬﮐ ﯽﯾﺍﻮﻫ ﺪﺒﺸﺗﺭﺍ"
+ KR_old_general: "ﺭﺎﮐﻪﻨﻬﮐ ﻝﺍﺮﻧﮊ"
+ KR_reformist_soldier: "ﺐﻠﻃﺡﻼﺻﺍ ﯽﻣﺎﻈﻧ"
+ KR_respected_war_hero: "ﻡﺮﺘﺤﻣ ﮓﻨﺟ ﻥﺎﻣﺮﻬﻗ"
+ KR_strategic_destruction_proponent: "ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﻡﺍﺪﻬﻧﺍ ﺭﺍﺪﻓﺮﻃ"
+ KR_submarine_proponent: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﺭﺍﺪﻓﺮﻃ"
+ KR_tank_proponent: "ﮏﻧﺎﺗ ﺭﺍﺪﻓﺮﻃ"
+ KR_war_propagandist: "ﮓﻨﺟ ﯽﭼﺕﺎﻐﯿﻠﺒﺗ"
+ KR_young_guard: "ﻥﺍﻮﺟ ﺩﺭﺎﮔ"
+ KR_militia_organiser: "ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ"
+
+### Research ###
+ KR_education_reformer: "ﯽﺷﺯﻮﻣﺁ ﺐﻠﻃﺡﻼﺻﺍ"
+ KR_electronics_expert: "ﮏﯿﻧﻭﺮﺘﮑﻟﺍ ﺺﺼﺨﺘﻣ"
+ KR_industrial_chemist: "ﯽﺘﻌﻨﺻ ﻥﺍﺩﯽﻤﯿﺷ"
+ KR_technocrat: "ﺕﺍﺮﮐﻮﻨﮑﺗ"
+ KR_theoretical_scientist: "ﯼﺮﻈﻧ ﺪﻨﻤﺸﻧﺍﺩ"
+
+### Construction ###
+ KR_captain_of_industry: "ﺖﻌﻨﺻ ﮒﺭﺰﺑ ﺭﺍﺩﻪﯾﺎﻣﺮﺳ"
+ KR_construction_magnate: "ﺯﺎﺳﻭﺖﺧﺎﺳ ﻝﻮﻏ"
+ KR_fortification_engineer: "ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﺱﺪﻨﻬﻣ"
+ KR_railway_magnate: "ﻦﻫﺁﻩﺍﺭ ﻝﻮﻏ"
+ KR_war_industrialist: "ﯽﮕﻨﺟ ﺮﮕﺘﻌﻨﺻ"
+
+### Other ###
+ KR_ambitious_union_boss: "ﻪﯾﺩﺎﺤﺗﺍ ﺐﻠﻃﻩﺎﺟ ﺲﯿﺋﺭ"
+ KR_administrative_genius: "ﯼﺭﺍﺩﺍ ﻪﻐﺑﺎﻧ"
+ KR_brilliant_lawyer: "ﻪﺘﺴﺟﺮﺑ ﻥﺍﺩﻕﻮﻘﺣ"
+ KR_corporate_suit: "ﯽﺘﮐﺮﺷ ﺮﯾﺪﻣ"
+ KR_crime_fighter: "ﺖﯾﺎﻨﺟ ﻭ ﻡﺮﺟ ﺯﺭﺎﺒﻣ"
+ KR_head_of_intelligence: "ﻥﺎﺳﻮﺳﺎﺟ ﺲﯿﺋﺭ"
+ KR_health_and_safety_adherent: "ﯽﻨﻤﯾﺍ ﻭ ﺖﺷﺍﺪﻬﺑ ﻪﺑ ﺪﻨﺒﯾﺎﭘ"
+ KR_media_magnate: "ﯼﺍﻪﻧﺎﺳﺭ ﻝﻮﻏ"
+ KR_resource_industrialist: "ﻊﺑﺎﻨﻣ ﺮﮕﺘﻌﻨﺻ"
+ KR_secret_police_chief: "ﯽﻔﺨﻣ ﺲﯿﻠﭘ ﺲﯿﺋﺭ"
+ KR_shipping_magnate: "ﯽﻧﺍﺮﯿﺘﺸﮐ ﻝﻮﻏ"
+ KR_smiling_oilman: "ﻥﺍﺪﻨﺧ ﯽﺘﻔﻧ ﺩﺮﻣ"
+ KR_socialist_novelist: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺲﯾﻮﻧﻥﺎﻣﺭ"
+ KR_social_revolutionary: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯽﺑﻼﻘﻧﺍ"
+ KR_spiritual_leader: "ﯼﻮﻨﻌﻣ ﺮﺒﻫﺭ"
+ KR_steel_magnate: "ﺩﻻﻮﻓ ﻝﻮﻏ"
+ KR_elder_aristocrat: "ﻝﺎﺴﻨﻬﮐ ﻩﺩﺍﺯﻑﺍﺮﺷﺍ"
+ KR_influential_intellectual: "ﺭﺍﺬﮔﺫﻮﻔﻧ ﺮﮑﻔﻨﺷﻭﺭ"
+ KR_chief_justice: "ﺕﺎﻀﻘﻟﺍﯽﺿﺎﻗ"
+ KR_liberal_philanthropist: "ﻝﺍﺮﺒﯿﻟ ﺭﺎﮐﻮﮑﯿﻧ"
+ KR_stylistic_architect: "ﮏﺒﺳ ﺭﺎﻤﻌﻣ"
+ KR_medical_expert: "ﯽﮑﺷﺰﭘ ﺺﺼﺨﺘﻣ"
+ KR_pious_intellectual: "ﻦﻣﺆﻣ ﺮﮑﻔﻨﺷﻭﺭ"
+ KR_heartless_lawyer: "ﻝﺪﮕﻨﺳ ﻥﺍﺪﻗﻮﻘﺣ"
+ KR_teleological_planner: "ﯽﺘﺧﺎﻨﺷﺖﯾﺎﻏ ﺡﺍﺮﻃ"
+ KR_womens_organiser: "ﻥﺎﻧﺯ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ"
+ KR_faithful_lieutenant: "ﺭﺍﺩﺎﻓﻭ ﻥﻭﺎﻌﻣ"
+
+##################################
+### Generic Seconds in Command ###
+##################################
+
+ KR_empty_sic: "ﯽﻟﺎﺧ ﯽﮔﮋﯾﻭ - ﺖﻗﻮﻣ"
+
+ KR_administrative_genius_sic: "$KR_administrative_genius$"
+ KR_agricultural_economist_sic: "$KR_agricultural_economist$"
+ KR_ambitious_union_boss_sic: "$KR_ambitious_union_boss$"
+ KR_backroom_backstabber_sic: "$KR_backroom_backstabber$"
+ KR_brilliant_lawyer_sic: "$KR_brilliant_lawyer$"
+ KR_compassionate_gentleman_sic: "$KR_compassionate_gentleman$"
+ KR_corporate_suit_sic: "$KR_corporate_suit$"
+ KR_economic_reformer_sic: "$KR_economic_reformer$"
+ KR_flamboyant_brute_sic: "$KR_flamboyant_brute$"
+ KR_great_compromiser_sic: "$KR_great_compromiser$"
+ KR_happy_amateur_sic: "$KR_happy_amateur$"
+ KR_iron_fisted_brute_sic: "$KR_iron_fisted_brute$"
+ KR_local_tyrant_sic: "ﯽﻠﺤﻣ ﺮﮕﻤﺘﺳ"
+ KR_man_of_the_people_sic: "$KR_man_of_the_people$"
+ KR_media_magnate_sic: "$KR_media_magnate$"
+ KR_naive_optimist_sic: "$KR_naive_optimist$"
+ KR_old_admiral_sic: "$KR_old_admiral$"
+ KR_old_air_marshal_sic: "$KR_old_air_marshal$"
+ KR_old_general_sic: "$KR_old_general$"
+ KR_political_protege_sic: "$KR_political_protege$"
+ KR_political_specialist_sic: "$KR_political_specialist$"
+ KR_pragmatic_statesman_sic: "$KR_pragmatic_statesman$"
+ KR_reformist_soldier_sic: "$KR_reformist_soldier$"
+ KR_silent_workhorse_sic: "$KR_silent_workhorse$"
+ KR_smiling_oilman_sic: "$KR_smiling_oilman$"
+ KR_spiritual_leader_sic: "$KR_spiritual_leader$"
+ KR_ultranationalist_agitator_sic: "$KR_ultranationalist_agitator$"
+ KR_respected_war_hero_sic: "$KR_respected_war_hero$"
+ KR_war_propagandist_sic: "$KR_war_propagandist$"
+ KR_young_guard_sic: "$KR_young_guard$"
+ KR_education_reformer_sic: "$KR_education_reformer$"
+
+######################################################
+### Unique Political Advisors & Seconds in Command ###
+######################################################
+
+### ARM ###
+ KR_emergency_government_sic: "ﯼﺭﺍﺮﻄﺿﺍ ﺖﻣﻮﮑﺣ"
+ KR_dashnak_pragmatist_sic: "ﻥﻮﯿﺴﮐﺎﻨﺷﺍﺩ ﯼﺍﺮﮔﻞﻤﻋ"
+ KR_nzhdehs_protege_sic: "ﻩﺩﮋﻧ ﻩﺩﺭﻭﺮﭘﺖﺳﺩ"
+ KR_patriotic_visionary_sic: "ﺖﺳﺮﭘﻦﻬﯿﻣ ﯼﺍﺮﮔﻥﺎﻣﺭﺁ"
+ KR_diligent_reformer_sic: "ﺎﺷﻮﮐ ﺐﻠﻃﺡﻼﺻﺍ"
+ KR_resolute_activist_sic: "ﻊﻃﺎﻗ ﻝﺎﻌﻓ"
+ KR_harbiye_officer_sic: "ﻪﯿﺑﺮﺣ ﺮﺴﻓﺍ"
+ KR_son_of_spartak_sic: "ﮎﺎﺗﺭﺎﭙﺳﺍ ﺪﻧﺯﺮﻓ"
+ KR_free_thinking_intellectual_sic: "ﺶﯾﺪﻧﺍﺩﺍﺯﺁ ﺮﮑﻔﻨﺷﻭﺭ"
+
+ ### ASY ###
+ KR_supportive_metropolitan: "ﯽﻣﺎﺣ ﻞﭘﻭﺮﺘﻣ"
+ KR_gray_eminence_sic: "ﻩﺩﺮﭘ ﺖﺸﭘ ﺵﻮﭘﯼﺮﺘﺴﮐﺎﺧ"
+
+### AUS ###
+ KR_paneuropean: "ﯽﯾﺎﭘﻭﺭﺎﻧﺎﭘ ﻪﺘﺴﺟﺮﺑ ﻩﺮﻬﭼ"
+ KR_genius_cryptologist: "ﻪﻐﺑﺎﻧ ﺭﺎﮕﻧﺰﻣﺭ"
+
+ ### AZR ###
+ KR_ottoman_attache: "ﯽﻧﺎﻤﺜﻋ ﯽﻣﺎﻈﻧ ﻪﺘﺴﺑﺍﻭ"
+
+### BAT ###
+ KR_defender_of_minorities: "ﺎﻫﺖﯿﻠﻗﺍ ﻊﻓﺍﺪﻣ"
+ KR_legalist: "ﺭﺍﺪﻣﺖﻌﯾﺮﺷ"
+ KR_landeswehr_interest_group: "ﺭﻭﻭﺪﻧﻻ ﻊﻔﻧﯼﺫ ﻩﻭﺮﮔ"
+ KR_reactionary_erudite: "ﻊﺠﺗﺮﻣ ﺪﻨﻤﺸﻧﺍﺩ"
+ KR_natural_philosopher: "ﺖﻌﯿﺒﻃ ﻑﻮﺴﻠﯿﻓ"
+ KR_white_knight_captain: "ﺪﯿﻔﺳ ﻪﯿﻟﺍﻮﺷ"
+ KR_man_of_the_heimat: "ﺕﺎﻤﯿﻫ ﺩﺮﻣ"
+ KR_secret_council: "ﯽﻔﺨﻣ ﯼﺍﺭﻮﺷ"
+ KR_leader_of_the_democratic_bloc: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﮎﻮﻠﺑ ﺮﺒﻫﺭ"
+ KR_the_fuhrenden_bruder_sic: "ﺍﻮﺸﯿﭘ ﺭﺩﺍﺮﺑ"
+
+### BUL ###
+ KR_sorelian_ideologue: "ﯽﻟﺭﻮﺳ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_etatist_ideologue: "ﺍﺮﮔﺖﻟﻭﺩ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_imro_veteran: "ﻭﺮﻤﯾﺍ ﺯﺎﺑﺮﺳﻪﻨﻬﮐ"
+ KR_zveno_mastermind: "ﻮﻧﻮﻧﺯ ﯽﻠﺻﺍ ﺡﺍﺮﻃ"
+ KR_democratic_reformer: "ﺕﺍﺮﮐﻮﻣﺩ ﺐﻠﻃﺡﻼﺻﺍ"
+ KR_connected_centrist_sic: "ﻞﺼﺘﻣ ﯼﻭﺭﻪﻧﺍﻮﯿﻣ"
+ KR_socialist_industrializer_sic: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺯﺎﺳﯽﺘﻌﻨﺻ"
+ KR_agrarian_activist_sic: "ﯽﯾﺎﺘﺳﻭﺭ ﻝﺎﻌﻓ"
+
+### BHU ###
+ KR_genius_gongzim_sic: "ﻪﻐﺑﺎﻧ ﻢﯾﺯﮓﻧﻮﮔ"
+ KR_head_of_the_guard_sic: "ﺩﺭﺎﮔ ﺲﯿﺋﺭ"
+ KR_fraternal_crony_sic: "ﺯﺎﺑﻖﯿﻓﺭ ﻖﯿﻓﺭ"
+ KR_chogyal_of_sikkim: "ﻢﯿﮑﯿﺳ ﻝﺎﯿﮔﻮﭼ"
+ KR_venerable_diplomat: "ﻡﺮﺘﺤﻣ ﺕﺎﻤﻠﭙﯾﺩ"
+ KR_master_quartermaster: "ﺪﺷﺭﺍ ﺭﺍﺩﻪﺘﺷﺭﺮﺳ"
+ KR_je_khenpo: "ﻢﻈﻋﺍ ﺕﻮﺑﺁ"
+ KR_nepalese_collaborator: "ﯽﻟﺎﭙﻧ ﺭﺎﮑﻤﻫ"
+ KR_queen_mother: "ﺭﺩﺎﻣ ﻪﮑﻠﻣ"
+ KR_speech_incarnation: "ﺭﺎﺘﻔﮔ ﻢﺴﺠﺗ"
+ KR_army_reform_council: "ﺕﺎﺣﻼﺻﺍ ﯼﺍﺭﻮﺷ"
+
+ ### BRA ###
+ BRA_royal_legitimist_sic: "ﺐﻠﻃﺖﻨﻄﻠﺳ ﻩﺍﻮﺧﻪﻃﻭﺮﺸﻣ"
+ KR_regional_traditionalist_leader: "ﯼﺍﻪﻘﻄﻨﻣ ﯽﺘﻨﺳ ﺮﺒﻫﺭ"
+
+### CAN ###
+ KR_premier_of_quebec: "ﮏﺒﮐ ﺮﯾﺯﻭﺖﺴﺨﻧ"
+ KR_minister_of_everything: "ﻩﺭﺎﮐﻪﻤﻫ ﺮﯾﺯﻭ"
+ KR_national_unity_proponent: "ﯽﻠﻣ ﺕﺪﺣﻭ ﺭﺍﺪﻓﺮﻃ"
+
+### CEY ###
+ KR_lion_of_boralugoda_sic: "ﺍﺩﻮﮔﻮﻟﺍﺭﻮﺑ ﺮﯿﺷ"
+ KR_parippu_mahathmaya_sic: "ﺎﯾﺎﻤﺗﺎﺣﺎﻣ ﻮﭙﯾﺭﺎﭘ"
+ CEY_genteel_historian: "ﻞﯿﺻﺍ ﻥﺍﺩﺦﯾﺭﺎﺗ"
+ CEY_charismatic_opportunist_trait: "ﺭﺪﺘﻘﻣ ﺐﻠﻃﺖﺻﺮﻓ"
+
+## CHI ###
+ KR_heir_to_the_revolution_sic: "ﻦﯿﭼ ﺏﻼﻘﻧﺍ ﺙﺭﺍﻭ"
+ KR_heir_to_the_revolution: "ﻦﯿﭼ ﺏﻼﻘﻧﺍ ﺙﺭﺍﻭ"
+
+ KR_mouthpiece_of_rca_sic: "ﯼﺍﯽﺳﺭﺁ ﯼﻮﮕﻨﺨﺳ"
+ KR_mouthpiece_of_rca_2_sic: "ﯼﺍﯽﺳﺭﺁ ﯼﻮﮕﻨﺨﺳ"
+ KR_mouthpiece_of_rca_3_sic: "ﯼﺍﯽﺳﺭﺁ ﯼﻮﮕﻨﺨﺳ"
+ KR_mouthpiece_of_rca_4_sic: "ﯼﺍﯽﺳﺭﺁ ﯼﻮﮕﻨﺨﺳ"
+
+ KR_hero_of_the_chinese_revolution_sic: "ﻦﯿﭼ ﺏﻼﻘﻧﺍ ﻥﺎﻣﺮﻬﻗ"
+ KR_hero_of_the_chinese_revolution_2_sic: "ﻦﯿﭼ ﺏﻼﻘﻧﺍ ﻥﺎﻣﺮﻬﻗ"
+ KR_hero_of_the_chinese_revolution_3_sic: "ﻦﯿﭼ ﺏﻼﻘﻧﺍ ﻥﺎﻣﺮﻬﻗ"
+ KR_hero_of_the_chinese_revolution_4_sic: "ﻦﯿﭼ ﺏﻼﻘﻧﺍ ﻥﺎﻣﺮﻬﻗ"
+
+ KR_the_pursuit_of_datong_sic: "ﮓﻧﻮﺗﺍﺩ ﯼﻮﺠﺘﺴﺟ"
+ KR_the_pursuit_of_datong_2_sic: "ﮓﻧﻮﺗﺍﺩ ﯼﻮﺠﺘﺴﺟ"
+ KR_the_pursuit_of_datong_3_sic: "ﮓﻧﻮﺗﺍﺩ ﯼﻮﺠﺘﺴﺟ"
+
+ KR_realising_datong_sic: "ﮓﻧﻮﺗﺍﺩ ﻖﻘﺤﺗ"
+ KR_realising_datong_sic_tt: ".ﺩﻮﺷﯽﻣ ﻩﺩﺍﺩ ﻥﺎﺸﻧ ﯽﻠﻣ ﻥﺎﮐﺭﺍ ﻪﮔﺮﺑ ﺭﺩ §Yﮓﻧﻮﺗﺍﺩ ﻖﻘﺤﺗ§! ﺮﮔﺡﻼﺻﺍ ﺎﺑ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﺕﺍﺮﯿﺛﺄﺗ"
+
+ KR_the_red_napoleon_sic: "ﺥﺮﺳ ﻥﻮﺌﻠﭘﺎﻧ"
+ KR_the_red_napoleon_sic_tt: ".ﺩﻮﺷﯽﻣ ﻩﺩﺍﺩ ﻥﺎﺸﻧ ﯽﻠﻣ ﻥﺎﮐﺭﺍ ﻪﮔﺮﺑ ﺭﺩ §Yﺥﺮﺳ ﻥﻮﺌﻠﭘﺎﻧ§! ﺮﮔﺡﻼﺻﺍ ﺎﺑ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﺕﺍﺮﯿﺛﺄﺗ"
+
+ KR_dynamic_materialist_sic: "ﺎﯾﻮﭘ ﯼﺍﺮﮔﻩﺩﺎﻣ"
+
+ KR_proponent_of_the_united_front_sic: "ﺪﺤﺘﻣ ﻪﻬﺒﺟ ﺭﺍﺪﻓﺮﻃ"
+ KR_proponent_of_the_united_front_2_sic: "ﺪﺤﺘﻣ ﻪﻬﺒﺟ ﺭﺍﺪﻓﺮﻃ"
+ KR_kuomintang_stalwart: "ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﺭﺍﺩﺎﻓﻭ ﻮﻀﻋ"
+
+ KR_state_capitalist: "ﯽﺘﻟﻭﺩ ﺭﺍﺩﻪﯾﺎﻣﺮﺳ"
+ KR_pen_of_the_chairman_sic: "ﺲﯿﺋﺭ ﻢﻠﻗ"
+ KR_pen_of_the_chairman_2_sic: "ﺲﯿﺋﺭ ﻢﻠﻗ"
+ KR_pen_of_the_chairman_3_sic: "ﺲﯿﺋﺭ ﻢﻠﻗ"
+ KR_eyes_and_ears_of_the_chairman_sic: "ﺲﯿﺋﺭ ﺵﻮﮔ ﻭ ﻢﺸﭼ"
+
+ KR_moderate_reorganisation_sic: "ﻪﻧﺍﻭﺭﻪﻧﺎﯿﻣ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ KR_moderate_reorganisation_2_sic: "ﻪﻧﺍﻭﺭﻪﻧﺎﯿﻣ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ KR_democracy_with_chinese_characterstics_sic: "ﯽﻨﯿﭼ ﯼﺎﻫﯽﮔﮋﯾﻭ ﺎﺑ ﯽﺳﺍﺮﮐﻮﻣﺩ"
+
+ KR_anti_imperialist_crusader: "ﻢﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﺪﺿ ﯽﺒﯿﻠﺻ"
+
+ KR_chinese_feminist: "ﯽﻨﯿﭼ ﺖﺴﯿﻨﯿﻤﻓ"
+
+ KR_iron_necked_liberal: "ﻦﯾﺩﻻﻮﭘ ﻝﺍﺮﺒﯿﻟ"
+ KR_iron_necked_liberal_tt: ".ﺩﻮﺷﯽﻣ ﻩﺩﺍﺩ ﻥﺎﺸﻧ ﯽﻠﻣ ﻪﯿﺣﻭﺭ ﻪﮔﺮﺑ ﺭﺩ §Y$CHI_iron_necked_liberal_effect$§! ﺮﮔﺡﻼﺻﺍ ﺎﺑ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﺕﺍﺮﯿﺛﺄﺗ"
+
+ KR_madame_wang: "ﮓﻧﺍﻭ ﻡﺍﺩﺎﻣ"
+
+ KR_kuomintang_crown_prince: "ﮓﻧﺎﺗﻦﯿﻣﻮﮐ ﺪﻬﻌﯿﻟﻭ"
+ KR_kuomintang_crown_prince_sic: "$KR_kuomintang_crown_prince$"
+
+ KR_blueshirt_harbinger_sic: "ﯽﺑﺍﻦﻫﺍﺮﯿﭘ ﻡﺎﮕﺸﯿﭘ"
+ KR_blueshirt_harbinger_sic_tt: ".ﺩﻮﺷﯽﻣ ﻩﺩﺍﺩ ﻥﺎﺸﻧ ﯽﻠﻣ ﻪﯿﺣﻭﺭ ﻪﮔﺮﺑ ﺭﺩ §Y$CHI_blueshirt_harbinger_modifier$§! ﺮﮔﺡﻼﺻﺍ ﺎﺑ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﺕﺍﺮﯿﺛﺄﺗ"
+
+ KR_shadowy_laoban_lar: "ﺭﺍﻭﻪﯾﺎﺳ ﻥﺎﺑﻮﺋﻻ"
+ KR_shadowy_laoban: "ﺭﺍﻭﻪﯾﺎﺳ ﻥﺎﺑﻮﺋﻻ"
+
+ KR_shadowy_junta: "ﺭﺍﻭﻪﯾﺎﺳ ﯼﺎﺘﻧﻮﺧ"
+ KR_shadowy_junta_lar: "ﺭﺍﻭﻪﯾﺎﺳ ﯼﺎﺘﻧﻮﺧ"
+
+### BLR ###
+ KR_genius_playwright: "ﻪﻐﺑﺎﻧ ﺲﯾﻮﻧﻪﻣﺎﻨﺸﯾﺎﻤﻧ"
+ KR_mtsg_chair: ".ﮒ.ﺱ.ﺕ.ﻡ ﺲﯿﺋﺭ"
+
+### ENG ###
+ KR_the_minister_sic: "ﺮﯾﺯﻭ"
+ KR_red_ellen_sic: "ﺥﺮﺳ ﻦﻟﺍ"
+
+### ETH ###
+ KR_tribal_headman: "ﻪﻠﯿﺒﻗ ﮒﺭﺰﺑ"
+
+### FRA ###
+ KR_modern_dombrowvski: "«ﻥﺭﺪﻣ ﻥﺍﺭﻭﺩ ﯽﮑﺴﻓﻭﺮﺒﻣﺍﺩ»"
+
+### GAL ###
+ KR_agrarian_conservative_sic: "ﯽﺿﺭﺍ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+
+### GEO ###
+ KR_prominent_feminist: "ﻪﺘﺴﺟﺮﺑ ﺖﺴﯿﻨﯿﻤﻓ"
+ KR_consolidated_power_sic: "ﺮﯾﺯﻭﺖﺴﺨﻧ ﻂﺳﻮﺗ ﺕﺭﺪﻗ ﺖﯿﺒﺜﺗ"
+
+### GER ###
+ KR_ephialtes_of_zentrum_sic: "ﻪﻧﺎﯿﻣ ﺲﺘﻟﺎﯿﻓﺍ"
+ KR_pragmatic_intriguer_sic: "ﺍﺮﮔﻞﻤﻋ ﺮﮔﻪﺌﻃﻮﺗ"
+ KR_lion_of_africa_sic: "ﺎﻘﯾﺮﻓﺁ ﺮﯿﺷ"
+ KR_financial_expert_sic: "ﯽﻟﺎﻣ ﺺﺼﺨﺘﻣ"
+
+ KR_nationalist_press_baron: "ﺍﺮﮔﯽﻠﻣ ﯽﺗﺎﻋﻮﺒﻄﻣ ﻝﻮﻏ"
+ KR_liberal_press_baron: "ﻝﺍﺮﺒﯿﻟ ﯽﺗﺎﻋﻮﺒﻄﻣ ﻝﻮﻏ"
+ KR_mitteleuropa_advocate: "ﺎﭘﻭﺭﻭﺍﻞﺘﯿﻣ ﻊﻓﺍﺪﻣ"
+ KR_heer_advocate: "ﯽﻨﯿﻣﺯ ﯼﻭﺮﯿﻧ ﻊﻓﺎﻨﻣ ﻊﻓﺍﺪﻣ"
+ KR_tank_advocate: "ﯽﻫﺭﺯ ﯼﻭﺮﯿﻧ ﻊﻓﺍﺪﻣ"
+ KR_propaganda_film_industry: "ﯽﺗﺎﻐﯿﻠﺒﺗ ﻢﻠﯿﻓ ﺖﻌﻨﺻ"
+ KR_head_of_kw_society: "ﻢﻠﻬﻠﯾﻭ ﺮﺼﯿﻗ ﻦﻤﺠﻧﺍ ﺲﯿﺋﺭ"
+ KR_leading_diplomat: "ﻪﺘﺴﺟﺮﺑ ﺕﺎﻤﻠﭙﯾﺩ"
+ KR_nuclear_council: "ﯼﺍﻪﺘﺴﻫ ﺕﺎﻘﯿﻘﺤﺗ ﯼﺍﺭﻮﺷ"
+ KR_air_chief_red_baron: "ﺥﺮﺳ ﻥﻭﺭﺎﺑ\n(ﻪﻐﺑﺎﻧ) "
+
+### GXC ###
+ KR_heavenly_king_of_the_south_sic: "ﺏﻮﻨﺟ ﯽﻧﺎﻤﺳﺁ ﻩﺎﺷﺩﺎﭘ"
+ KR_heavenly_king_of_the_south_1_sic: "ﺏﻮﻨﺟ ﯽﻧﺎﻤﺳﺁ ﻩﺎﺷﺩﺎﭘ"
+ KR_the_nations_principal_sic: "ﺖﻠﻣ ﯼﺍﻮﺸﯿﭘ"
+ KR_fearless_confucian_general: "ﯽﺳﻮﯿﺳﻮﻔﻨﮐ ﮎﺎﺑﯽﺑ ﻝﺍﺮﻧﮊ"
+ GXC_little_zhuge_liang: "ﮏﭼﻮﮐ ﮓﻧﺎﯿﻟ ﻪﮔﻭﮊ"
+ GXC_world_military_science: "ﯽﻧﺎﻬﺟ ﯽﻣﺎﻈﻧ ﻢﻠﻋ"
+ KR_man_of_steel_sic: "ﻦﯾﺩﻻﻮﭘ ﺩﺮﻣ"
+ KR_bridge_of_the_diarchy: "ﯼﺭﻻﺎﺳ ﻪﻧﺎﮔﻭﺩ ﻞﭘ"
+ KR_king_of_qiongya: "ﺎﯾﮓﻧﻮﯿﭼ ﻩﺎﺷﺩﺎﭘ"
+ KR_first_man_of_finance: "ﻪﯿﻟﺎﻣ ﻝﻭﺍ ﺩﺮﻣ"
+ KR_herald_of_the_third_force: "ﻡﻮﺳ ﯼﻭﺮﯿﻧ ﮓﻨﻫﺎﺸﯿﭘ"
+ KR_herald_of_the_third_force_sic: "$KR_herald_of_the_third_force$"
+ KR_the_triad_connection: "(ﺩﺎﯾﺍﺮﺗ) ﻪﻧﺎﮔﻪﺳ ﺎﺑ ﻁﺎﺒﺗﺭﺍ"
+ KR_fabian_dreamer: "ﯽﻧﺎﯿﺑﺎﻓ ﺯﺍﺩﺮﭘﺎﯾﺅﺭ"
+ KR_the_lonesome_warrior_advisor: "ﺎﻬﻨﺗ ﯼﻮﺠﮕﻨﺟ"
+ KR_right_hand_of_the_president: "ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﺖﺳﺍﺭ ﺖﺳﺩ"
+ KR_chinas_von_roon: "ﻦﯿﭼ ﻥﻭﺭ ﻥﻮﻓ"
+ KR_the_ma_of_the_south_2: "$KR_the_ma_of_the_south$"
+ KR_the_ma_of_the_south: "ﺏﻮﻨﺟ ﻩﺎﻣ"
+ KR_revolutionary_pedagogue: "ﯽﺑﻼﻘﻧﺍ ﺭﺎﮔﺯﻮﻣﺁ"
+ KR_MHC_Red_Manager: "ﺥﺮﺳ ﺮﯾﺪﻣ\n(ﻪﻐﺑﺎﻧ) "
+
+### HND ###
+ KR_integration_proponent: "ﯽﯾﺍﺮﮕﻤﻫ ﺭﺍﺪﻓﺮﻃ"
+ KR_integration_proponent_sic: "$KR_integration_proponent$"
+
+### HNN ###
+ KR_resented_attache: "ﺩﻮﻨﺸﺧﺎﻧ ﯽﻣﺎﻈﻧ ﻪﺘﺴﺑﺍﻭ"
+ KR_the_executioner: "ﺩﻼﺟ"
+ KR_king_of_xiangxi: "ﯽﺳﮓﻧﺎﯿﺷ ﻩﺎﺷﺩﺎﭘ"
+ KR_king_of_xiangxi_1: "$KR_king_of_xiangxi$"
+ KR_emperor_of_xiangxi: "ﯽﺳﮓﻧﺎﯿﺷ ﺭﻮﺗﺍﺮﭙﻣﺍ"
+ KR_emperor_of_xiangxi_1: "$KR_emperor_of_xiangxi$"
+ HNN_the_essentials_of_warfare: "ﯼﺭﺍﺰﻓﺍﮓﻨﺟ ﻝﻮﺻﺍ"
+
+### HUN ###
+ KR_morphine_manufacturer: "ﻦﯿﻓﺮﻣ ﻩﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ KR_human_rights_lawyer: "ﺮﺸﺑ ﻕﻮﻘﺣ ﻞﯿﮐﻭ"
+
+### INC ###
+ INC_rent_maintained_egalitarian: "ﺮﯿﮕﺑﺖﻧﺍﺭ ﺐﻠﻃﯼﺮﺑﺍﺮﺑ"
+
+### IRE ###
+ KR_big_fellow_3: "$IRE_big_fellow_1$"
+ KR_the_chief_4: "$IRE_the_chief_1$"
+ KR_agrarian_firebrand: "ﯽﺿﺭﺍ ﻦﯿﺸﺗﺁ ﻩﺮﻬﭼ"
+ KR_passionate_feminist: "ﺭﻮﺷﺮﭘ ﺖﺴﯿﻨﯿﻤﻓ"
+ KR_passionate_feminist_2: "$KR_passionate_feminist$"
+ KR_consummate_proceduralist: "ﺮﺤﺒﺘﻣ ﻥﺍﺩﺕﺎﻔﯾﺮﺸﺗ"
+ KR_loyal_lieutenant_sic: "ﺭﺍﺩﺎﻓﻭ ﻥﻭﺎﻌﻣ"
+
+### IRQ ###
+ KR_conniving_opportunist: "ﺭﺎﮑﻣ ﺐﻠﻃﺖﺻﺮﻓ"
+ KR_paramilitary_leader: "ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺮﺒﻫﺭ"
+ KR_MHC_navy_council: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﯽﻫﺪﻧﺎﻣﺮﻓ ﯼﺍﺭﻮﺷ"
+ KR_MHC_air_council: "ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﯽﻫﺪﻧﺎﻣﺮﻓ ﯼﺍﺭﻮﺷ"
+ KR_navy_chief_navy_council: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺕﺎﺣﻼﺻﺍ ﯼﺍﺭﻮﺷ"
+ KR_air_chief_air_council: "ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﺕﺎﺣﻼﺻﺍ ﯼﺍﺭﻮﺷ"
+
+### JAP ###
+ KR_imperial_prince_sic: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺩﺍﺰﻫﺎﺷ"
+ KR_reformist_socialist_sic: "ﺐﻠﻃﺡﻼﺻﺍ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ KR_man_with_thousand_friends_sic: "ﺖﺳﻭﺩ ﺭﺍﺰﻫ ﺎﺑ ﯼﺩﺮﻣ"
+ KR_man_with_thousand_friends2_sic: "ﺖﺳﻭﺩ ﺭﺍﺰﻫ ﺎﺑ ﯼﺩﺮﻣ"
+ KR_scion_of_fujiwara_sic: "ﺍﺭﺍﻮﯿﺟﻮﻓ ﻥﺍﺪﻧﺎﺧ ﯼﻩﺩﺍﺯ"
+ KR_long_war_advocate: "ﺍﺮﮔﺰﮐﺮﻤﺗ"
+ KR_short_war_advocate: "ﺐﻠﻃﻢﯿﻣﺮﺗ"
+ KR_lord_keeper_of_the_privy_seal: "ﯽﺘﻨﻄﻠﺳ ﺭﺍﺩﺮﻬﻣ"
+ KR_nationalist_ideologue: "ﺍﺮﮔﯽﻠﻣ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_governor_of_bank_of_japan: "ﻦﭘﺍﮊ ﮏﻧﺎﺑ ﻞﮐ ﺲﯿﺋﺭ"
+
+### KUM ###
+ KUM_royal_advisory_sic: "ﯽﺘﻨﻄﻠﺳ ﺕﺭﻮﺸﻣ"
+
+### LBA ###
+ KR_desert_cartographer: "ﺮﯾﻮﮐ ﻥﺍﺭﺍﺩﺮﺑﻪﺸﻘﻧ"
+ KR_desert_spy_ring: "ﯼﺮﯾﻮﮐ ﯽﺳﻮﺳﺎﺟ ﯼﺎﻫﻪﻘﻠﺣ"
+ KR_armed_caravans: "ﺢﻠﺴﻣ ﯼﺎﻫﻥﺍﻭﺭﺎﮐ"
+ KR_pliant_authorities: "ﺮﯾﺬﭘﻢﯿﻠﺴﺗ ﯼﺎﻫﻡﺎﻘﻣ"
+
+### LEP ###
+ KR_flour_king: "ﺩﺭﺁ ﻩﺎﺷﺩﺎﭘ"
+ KR_general_guillotine: "ﻦﯿﺗﻮﯿﮔ ﻝﺍﺮﻧﮊ"
+ KR_prince_of_zhejiang: "ﮓﻧﺎﯿﺟﮊ ﻩﺩﺍﺰﻫﺎﺷ"
+
+### LIT ###
+ KR_daimler_benz_engineer: "ﺰﻨﺑ-ﺮﻠﻤﯾﺍﺩ ﺱﺪﻨﻬﻣ"
+
+### NFA ###
+ KR_the_master: "ﺩﺎﺘﺳﺍ"
+ KR_pied_noir_hero: "ﺭﺍﻮﻧ ﺎﯿﭘ ﻥﺎﻣﺮﻬﻗ"
+ KR_the_pilot: "ﻥﺎﺒﻠﺧ"
+ KR_leading_bachaga: "ﺯﺎﺘﺸﯿﭘ ﯼﺎﻐﺷﺎﺑ"
+ KR_paternalistic_missionary: "ﺭﻮﺤﻣﺭﺪﭘ ﯽﺒﻫﺬﻣ ﻎﻠﺒﻣ"
+ KR_combative_press_magnate: "ﺕﺎﻋﻮﺒﻄﻣ ﯽﻟﺎﺠﻨﺟ ﺭﺍﺩﻪﯾﺎﻣﺮﺳ"
+ KR_staunch_corporatist: "ﺖﺨﺳﺮﺳ ﯼﺍﺮﮔﺖﮐﺮﺷ"
+ KR_dynamic_journalist: "ﺎﯾﻮﭘ ﺭﺎﮕﻧﻪﻣﺎﻧﺯﻭﺭ"
+ KR_centrist_educator: "ﻭﺭﻪﻧﺎﯿﻣ ﺭﺎﮔﺯﻮﻣﺁ"
+ KR_patriotic_socialist: "ﺖﺳﺮﭘﻦﻬﯿﻣ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ KR_citizen_soldier_proponent: "ﺯﺎﺑﺮﺳ-ﺪﻧﻭﺮﻬﺷ ﻡﺎﻈﻧ ﺭﺍﺪﻓﺮﻃ"
+ KR_tireless_recruiter: "ﺮﯾﺬﭘﺎﻧﯽﮕﺘﺴﺧ ﺮﯿﮔﻮﻀﻋ"
+
+### NIC ###
+ NIC_fervent_sandinista: "ﺭﻮﺷﺮﭘ ﺖﺴﯿﻨﯾﺪﻧﺎﺳ"
+
+### NEP ###
+ KR_committed_democrat_sic: "ﺪﻬﻌﺘﻣ ﺕﺍﺮﮐﻮﻣﺩ"
+
+### PAP ###
+ KR_affable_insider: "ﺩﺭﻮﺧﺮﺑﺵﻮﺧ ﯼﺩﻮﺧ"
+ KR_pious_entrepreneur: "ﻦﻣﺆﻣ ﻦﯾﺮﻓﺁﺭﺎﮐ"
+ KR_popular_nobleman: "ﺏﻮﺒﺤﻣ ﻩﺩﺍﺯﺐﯿﺠﻧ"
+ KR_conscientious_diplomat: "ﺱﺎﻨﺷﻪﻔﯿﻇﻭ ﺕﺎﻤﻠﭙﯾﺩ"
+ KR_master_diplomat: "ﻩﺮﯿﭼ ﺕﺎﻤﻠﭙﯾﺩ"
+ PAP_swiss_guard: "ﯽﺴﯿﺋﻮﺳ ﺩﺭﺎﮔ"
+ KR_conservative_prelate_sic: "ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯽﺒﻫﺬﻣ ﻪﯾﺎﭘﺪﻨﻠﺑ ﻡﺎﻘﻣ"
+ KR_firebrand_advocate_sic: "ﻦﯿﺸﺗﺁ ﻊﻓﺍﺪﻣ"
+
+### PER ###
+ KR_red_star: "ﺥﺮﺳ ﻩﺭﺎﺘﺳ"
+ KR_thundering_traditionalist: "ﻥﺍﺮﻏ ﯼﺍﺮﮔﯽﺘﻨﺳ"
+ KR_king_of_poets: "ﻥﺍﺮﻋﺎﺷ ﻩﺎﺷ"
+
+### POL ###
+ KR_grand_magnate: "ﮒﺭﺰﺑ ﺭﺍﺩﻪﯾﺎﻣﺮﺳ"
+ KR_folk_researcher: "ﻪﻣﺎﻋ ﮓﻨﻫﺮﻓ ﺮﮕﺸﻫﻭﮋﭘ"
+ KR_man_of_culture_and_science_sic: "ﻢﻠﻋ ﻭ ﮓﻨﻫﺮﻓ ﺩﺮﻣ"
+ KR_editor_in_chief_sic: "ﺮﯿﺑﺩﺮﺳ"
+ KR_anarchist_proponent_sic: "ﻢﺴﯿﺷﺭﺎﻧﺁ ﺭﺍﺪﻓﺮﻃ"
+ KR_anarchist_proponent: "$KR_anarchist_proponent_sic$"
+ KR_president_of_lewiatan: "ﻥﺎﺗﺎﯾﻮﻟ ﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ ﺲﯿﺋﺭ"
+ KR_the_commissionaire: "ﺮﻧﻮﯿﺴﯿﻤﮐ"
+ POL_polish_machiavelli_sic: "ﯽﻧﺎﺘﺴﻬﻟ ﯽﻟﻭﺎﯿﮐﺎﻣ"
+
+### POR ###
+ KR_organic_doctrinaire_sic: "ﮏﯿﻧﺎﮔﺭﺍ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_the_kings_lieutenant_sic: "ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ"
+ KR_militant_reactionary: "ﻮﺟﻩﺰﯿﺘﺳ ﺮﮔﺶﻨﮐﺍﻭ"
+ KR_veteran_democrat: "ﺭﺎﮐﻪﻨﻬﮐ ﺕﺍﺮﮐﻮﻣﺩ"
+ KR_the_paladin: "ﺭﻭﻻﺩ"
+ KR_charismatic_blueshirt: "ﺏﻮﺒﺤﻣ ﯽﺑﺁﻦﻫﺍﺮﯿﭘ"
+ KR_defender_of_monsanto: "ﻮﺘﻧﺎﺴﻧﻮﻣ ﻊﻓﺍﺪﻣ"
+
+### PRF ###
+ KR_gun_salute_legislature_sic: "ﯽﺗﺎﻔﯾﺮﺸﺗ ﻪﻨﻨﻘﻣ"
+ KR_dissolved_legislature_sic: "ﻩﺪﺷﻞﺤﻨﻣ ﻪﻨﻨﻘﻣ"
+
+### QIE ###
+ KR_army_chief_imperial_commissioner: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺮﻧﻮﯿﺴﯿﻤﮐ"
+ KR_idealistic_monarchist: "ﺍﺮﮔﻥﺎﻣﺭﺁ ﻩﺍﻮﺧﻩﺎﺷﺩﺎﭘ"
+ KR_the_fugitive_self: "ﯼﺭﺍﺮﻓ ﺩﻮﺧ"
+ KR_contentious_peacemaker: "ﺰﯿﮕﻧﺍﺮﺑﻝﺎﺠﻨﺟ ﺐﻠﻃﺢﻠﺻ"
+ KR_hero_of_chinese_liberalism: "ﯽﻨﯿﭼ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ ﻥﺎﻣﺮﻬﻗ"
+ KR_conductor_of_the_banking_clans: "ﯽﮑﻧﺎﺑ ﯼﺎﻫﻥﺍﺪﻧﺎﺧ ﺮﺒﻫﺭ"
+ KR_devout_constitutionalist: "ﻦﻣﺆﻣ ﻩﺍﻮﺧﻪﻃﻭﺮﺸﻣ"
+ KR_leftist_lawyer: "ﺍﺮﮔﭗﭼ ﻥﺍﺪﻗﻮﻘﺣ"
+ KR_speaker_of_the_assembly: "ﺲﻠﺠﻣ ﺲﯿﺋﺭ"
+ KR_detested_educator: "ﺭﻮﻔﻨﻣ ﺭﺎﮔﺯﻮﻣﺁ"
+ KR_director_general: "ﻞﮐﺮﯾﺪﻣ"
+ KR_hopeful_hamiltonian: "ﺭﺍﻭﺪﯿﻣﺍ ﯽﻧﻮﺘﻠﯿﻤﻫ"
+ KR_military_diplomat: "ﯽﻣﺎﻈﻧ ﺕﺎﻤﻠﭙﯾﺩ"
+
+### ROM ###
+ KR_the_capitanul_sic: "ﻝﻮﻧﺎﺘﯿﭘﺎﮐ"
+ KR_marshal_of_the_palace: "ﺥﺎﮐ ﺕﺎﻔﯾﺮﺸﺗ ﺲﯿﺋﺭ"
+
+### RUS ###
+ KR_social_reformer_sic: "ﯽﻋﺎﻤﺘﺟﺍ ﺐﻠﻃﺡﻼﺻﺍ"
+
+### SCO ###
+ KR_vanguardist_worker_sic: "ﺯﺎﺘﺸﯿﭘ ﺮﮔﺭﺎﮐ"
+ KR_modest_trade_unionist: "ﯽﻔﻨﺻ ﻪﯾﺩﺎﺤﺗﺍ ﻦﺗﻭﺮﻓ ﻮﻀﻋ"
+ KR_old_clydesider_sic: "ﺭﺎﮐﻪﻨﻬﮐ ﺭﺪﯾﺎﺳﺪﯾﻼﮐ"
+ KR_pacifist_patriot_sic: "ﺐﻠﻃﺢﻠﺻ ﺖﺳﺮﭘﻦﻬﯿﻣ"
+ KR_true_scotsman_sic: "ﻞﯿﺻﺍ ﯼﺪﻨﻠﺗﺎﮑﺳﺍ"
+ KR_the_king_sic: "ﻩﺎﺷﺩﺎﭘ"
+ KR_scottish_legalist_sic: "ﯼﺪﻨﻠﺗﺎﮑﺳﺍ ﻥﺍﺪﻗﻮﻘﺣ"
+ KR_ambitious_engineer: "ﺐﻠﻃﻩﺎﺟ ﺱﺪﻨﻬﻣ"
+ KR_cooperative_advocate: "ﻥﻭﺎﻌﺗ ﻊﻓﺍﺪﻣ"
+ KR_popular_cartoonist: "ﺏﻮﺒﺤﻣ ﺖﺴﯾﺭﻮﺗﺎﮑﯾﺭﺎﮐ"
+ KR_public_health_advocate: "ﯽﻣﻮﻤﻋ ﺖﺷﺍﺪﻬﺑ ﻊﻓﺍﺪﻣ"
+ KR_old_stonemason: "ﺮﯿﭘ ﺵﺍﺮﺗﮓﻨﺳ"
+ KR_cultural_organiser: "ﯽﮕﻨﻫﺮﻓ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ"
+
+### SER ####
+ KR_chetnik_veteran: "ﮏﯿﻨﺘﭼ ﺯﺎﺑﺮﺳﻪﻨﻬﮐ"
+ KR_republican_academic: "ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻦﯿﺴﯿﻣﺩﺎﮐﺁ"
+ KR_socialism_proponent: "ﺏﺮﺻ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ﺭﺍﺪﻓﺮﻃ"
+ KR_monarchist_loyalist: "ﺐﻠﻃﺖﻨﻄﻠﺳ ﺭﺍﺩﺎﻓﻭ"
+ KR_conspiracy_puppet: "ﺎﯿﺴﺗﺍﺮﯿﭙﺳﻥﻮﮐ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ KR_republican_firebrand: "ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺯﻭﺮﻓﺍﺶﺗﺁ"
+ KR_serbian_cultural_club: "ﻦﻤﺠﻧﺍ"
+ KR_political_survivor: "ﯽﺳﺎﯿﺳ ﻩﺪﻧﺎﻣﺯﺎﺑ"
+ KR_machiavellian_schemer_sic: "ﯽﺘﺴﯿﻟﻭﺎﯿﮐﺎﻣ ﺡﺍﺮﻃ"
+
+### SHX ###
+ KR_beijing_liason_sic: "ﻦﮑﭘ ﻂﺑﺍﺭ"
+
+### SRD ###
+ KR_iron_willed_invalid_sic: "ﻦﯾﺩﻻﻮﭘ ﻝﻮﻠﻌﻣ"
+ KR_sardist_firebrand_sic: "ﯽﺘﺴﯾﺩﺭﺎﺳ ﺯﻭﺮﻓﺍﺶﺗﺁ"
+
+### SRI ###
+ KR_catholic_syndicalist: "ﮏﯿﻟﻮﺗﺎﮐ ﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ"
+ KR_nuclear_research_group: "ﯼﺍﻪﺘﺴﻫ ﺶﻫﻭﮋﭘ ﻩﻭﺮﮔ"
+
+### SWE ###
+ KR_staunch_idealist: "ﺖﺨﺳﺮﺳ ﯼﺍﺮﮔﻥﺎﻣﺭﺁ"
+ KR_populist_reactionary: "ﺖﺴﯿﻟﻮﭘﻮﭘ ﯽﻋﺎﺠﺗﺭﺍ"
+
+### SWF ###
+ KR_la_pasionaria: "ﺎﯾﺭﺎﻧﻮﯿﺳﺎﭘ ﻻ"
+
+### SZC ###
+ KR_gentleman_polymath_sic: "ﻡﺮﺘﺤﻣ ﻥﺍﺩﺰﯿﭼﻪﻤﻫ ﺪﻨﻤﺸﻧﺍﺩ"
+ KR_establishment_navigator_sic: "ﺕﻼﯿﮑﺸﺗ ﺮﮕﺘﯾﺍﺪﻫ"
+ KR_marshal_of_tianjin: "ﻦﯿﺠﻧﺎﯿﺗ ﻝﺎﺷﺭﺎﻣ"
+ KR_saint_of_sichuan: "ﻥﺍﻮﭽﯿﺳ ﺲﯾﺪﻗ"
+
+### TIB ###
+ KR_foreign_buddhist: "ﯽﺟﺭﺎﺧ ﯽﯾﺍﺩﻮﺑ"
+
+### UKR ###
+ KR_socialist_moderate: "ﻭﺭﻪﻧﺎﯿﻣ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ KR_red_divine: "ﺥﺮﺳ ﺱﺪﻘﻣ"
+ KR_geopolitical_theorist: "ﮏﯿﺘﯿﻠﭘﻮﺋﮊ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_natiocrat: "ﺭﻻﺎﺳﺖﯿﻠﻣ"
+ KR_cooperatives_proponent: "ﺎﻫﯽﻧﻭﺎﻌﺗ ﺭﺍﺪﻓﺮﻃ"
+ KR_cooperatives_proponent_2: "$KR_cooperatives_proponent$"
+ KR_man_of_the_centre: "ﻭﺭﻪﻧﺎﯿﻣ ﺩﺮﻣ"
+ KR_voices_of_our_rebirth: "ﺎﻣ ﺲﻧﺎﺴﻧﺭ ﯼﺍﺪﺻ"
+ KR_council_of_jurors: "ﻥﺍﺭﻭﺍﺩ ﯼﺍﺭﻮﺷ ﺲﯿﺋﺭ"
+ KR_millii_fyrka_frontman: "ﺎﮐﺮﻓ ﯽﻠﯿﻣ ﺺﺧﺎﺷ ﻩﺮﻬﭼ"
+ KR_representatives_of_protofis_1: "ﺲﯿﻓﻮﺗﻭﺮﭘ ﻥﺎﮔﺪﻨﯾﺎﻤﻧ"
+ KR_representatives_of_protofis_2: "$KR_representatives_of_protofis_1$"
+ KR_evil_genius: "ﺭﻭﺮﺷ ﻪﻐﺑﺎﻧ"
+ KR_reformist_socialist_sic_2: "ﺐﻠﻃﺡﻼﺻﺍ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ KR_social_security_champion_2: "ﯽﻋﺎﻤﺘﺟﺍ ﻦﯿﻣﺎﺗ ﻥﺎﻣﺮﻬﻗ"
+ KR_radical_firebrand: "ﻝﺎﮑﯾﺩﺍﺭ ﺯﻭﺮﻓﺍﺶﺗﺁ"
+ KR_idealistic_communard: "ﺍﺮﮔﻥﺎﻣﺭﺁ ﺭﺎﻧﻮﻤﮐ"
+ KR_charming_romantic: "ﺏﺍﺬﺟ ﮏﯿﺗﻥﺎﻣﺭ"
+ KR_autarkist_revolutionary: "ﺎﻔﮐﺩﻮﺧ ﯽﺑﻼﻘﻧﺍ"
+ KR_cooperative_organiser: "ﯽﻧﻭﺎﻌﺗ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ"
+ KR_exceptional_academician: "ﯽﯾﺎﻨﺜﺘﺳﺍ ﻦﯿﺴﯿﻣﺩﺎﮐﺁ"
+ KR_fading_forebearer: "ﻝﻮﻓﺍ ﻪﺑ ﻭﺭ ﯼﻭﺮﺸﯿﭘ"
+ KR_establishment_navigator: "ﺕﻼﯿﮑﺸﺗ ﺮﮕﺘﯾﺍﺪﻫ"
+ KR_marxist_doctrinaire: "ﺖﺴﯿﺴﮐﺭﺎﻣ ﯼﺍﺮﮔﻦﯾﺮﺘﮐﺩ"
+ KR_cinema_genius: "ﺎﻤﻨﯿﺳ ﻪﻐﺑﺎﻧ"
+ UKR_metropolitan_of_kyiv_and_all_ukraine: "ﻦﯾﺍﺮﮐﻭﺍ ﻡﺎﻤﺗ ﻭ ﻒﯾﯽﮐ ﺖﯿﻟﻮﭘﻭﺮﺘﻣ"
+ KR_MHC_maknovite: "ﺖﺴﯾﻭﻮﻨﺧﺎﻣ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_propaganda: "ﺕﺎﻐﯿﻠﺒﺗ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_chief_otaman: "ﻥﺎﻣﺎﺗﺍ ﻩﺩﺮﮐﺮﺳ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_chief_otaman_2: "ﻥﺎﻣﺎﺗﺍ ﻩﺩﺮﮐﺮﺳ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_chief_otaman_3: "ﻥﺎﻣﺎﺗﺍ ﻩﺩﺮﮐﺮﺳ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_chief_otaman_4: "ﻥﺎﻣﺎﺗﺍ ﻩﺩﺮﮐﺮﺳ\n(ﺺﺼﺨﺘﻣ)"
+ KR_commissioner_of_poale_zion: "ﻥﻮﯿﺻ ﻪﻟﺎﻋﻮﭘ ﺮﺴﯿﻤﮐ"
+ KR_mathematical_pioneer: "ﺕﺎﯿﺿﺎﯾﺭ ﻡﺎﮕﺸﯿﭘ"
+ KR_incendiary_demagogue: "ﺯﻭﺮﻓﺍﺶﺗﺁ ﺭﻮﻨﺨﺳ"
+ KR_idealistic_communard1: "ﺍﺮﮔﻥﺎﻣﺭﺁ ﺭﺎﻧﻮﻤﮐ"
+ KR_idealistic_communard2: "$KR_idealistic_communard1$"
+ KR_idealistic_communard3: "$KR_idealistic_communard1$"
+ KR_idealistic_communard4: "$KR_idealistic_communard1$"
+ KR_idealistic_communard5: "$KR_idealistic_communard1$"
+ KR_hetman_in_all_but_name_sic: "ﻥﺍﻮﻨﻋ ﻥﻭﺪﺑ ﺎﻣﺍ ﻞﻤﻋ ﺭﺩ ﻥﺎﻤﺘﻫ"
+ KR_faithful_lieutenant_sic: "ﺭﺍﺩﺎﻓﻭ ﻥﻭﺎﻌﻣ"
+ KR_pedantic_polymath_sic: "ﻑﺎﮑﺷﻮﻣ ﻥﺍﺩﺰﯿﭼﻪﻤﻫ ﺪﻨﻤﺸﻧﺍﺩ"
+ KR_devoted_progressivist_sic: "ﺭﺎﮐﺍﺪﻓ ﻩﺍﻮﺧﯽﻗﺮﺗ"
+ KR_soldier_orator_sic: "ﺭﻮﻨﺨﺳ-ﺯﺎﺑﺮﺳ"
+ KR_mass_offensive_school: "ﻩﻮﺒﻧﺍ ﻢﺟﺎﻬﺗ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_mechanised_wave_school: "ﻩﺰﯿﻧﺎﮑﻣ ﺝﻮﻣ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+
+ KR_MHC_chief_otaman_name_tt: "(ﺺﺼﺨﺘﻣ) ﻥﺎﻣﺎﺗﺍ ﻩﺩﺮﮐﺮﺳ"
+
+### USA ###
+ KR_agrarian_expert: "ﯼﺯﺭﻭﺎﺸﮐ ﺺﺼﺨﺘﻣ"
+ KR_catholic_anarchist: "ﮏﯿﻟﻮﺗﺎﮐ ﺖﺴﯿﺷﺭﺎﻧﺁ"
+ KR_renaissance_man: "ﺲﻧﺎﺴﻧﺭ ﻥﺍﺭﻭﺩ ﺩﺮﻣ"
+ KR_racial_equalist: "ﯼﺩﺍﮋﻧ ﺐﻠﻃﯼﺮﺑﺍﺮﺑ"
+ KR_humanitarian: "ﺖﺳﻭﺩﻉﻮﻧ"
+ KR_civil_rights_advocate: "ﯽﻧﺪﻣ ﻕﻮﻘﺣ ﻊﻓﺍﺪﻣ"
+ KR_catholic_firebrand: "ﮏﯿﻟﻮﺗﺎﮐ ﺯﻭﺮﻓﺍﺶﺗﺁ"
+ KR_army_recruiter: "ﺶﺗﺭﺍ ﺮﯿﮔﻮﻀﻋ"
+ KR_famous_aviator: "ﺭﻮﻬﺸﻣ ﺩﺭﻮﻧﺍﻮﻫ"
+ KR_fbi_director: "ﯼﺁﯽﺑﻑﺍ ﺲﯿﺋﺭ"
+ KR_chairman_of_the_huac: "ﯽﯾﺎﮑﯾﺮﻣﺁﺪﺿ ﯼﺎﻫﺖﯿﻟﺎﻌﻓ ﻪﺘﯿﻤﮐ ﺲﯿﺋﺭ"
+ KR_progressive_judge: "ﻩﺍﻮﺧﯽﻗﺮﺗ ﯽﺿﺎﻗ"
+ KR_priest_of_the_republic: "ﯼﺭﻮﻬﻤﺟ ﺶﯿﺸﮐ"
+ KR_social_security_champion: "ﯽﻋﺎﻤﺘﺟﺍ ﻦﯿﻣﺎﺗ ﻥﺎﻣﺮﻬﻗ"
+ KR_compassionate_priest: "ﺯﻮﺴﻟﺩ ﺶﯿﺸﮐ"
+ KR_staunch_constitutionalist: "ﺖﺨﺳﺮﺳ ﻩﺍﻮﺧﯽﺳﺎﺳﺍﻥﻮﻧﺎﻗ"
+ KR_liberal_jurisprudence: "ﻝﺍﺮﺒﯿﻟ ﻥﺍﺩﻕﻮﻘﺣ"
+ KR_reformed_justice: "ﻩﺪﺷﺡﻼﺻﺍ ﺕﺎﻀﻗ"
+ KR_patriotic_director: "ﺖﺳﺮﭘﻦﻬﯿﻣ ﺮﯾﺪﻣ"
+ KR_master_engineer: "ﺪﺷﺭﺍ ﺱﺪﻨﻬﻣ"
+ KR_public_works_administrator: "ﯽﻧﺍﺮﻤﻋ ﯼﺎﻫﻩﮊﻭﺮﭘ ﺮﯾﺪﻣ"
+ KR_christian_nationalist: "ﯽﺤﯿﺴﻣ ﯼﺍﺮﮔﯽﻠﻣ"
+ KR_committed_internationalist: "ﺪﻬﻌﺘﻣ ﯼﺍﺮﮔﻞﻠﻤﻟﺍﻦﯿﺑ"
+ KR_father_of_the_assembly_line: "ﺪﯿﻟﻮﺗ ﻂﺧ ﺭﺪﭘ"
+ KR_leapfrog_advocate: "ﯽﺸﻬﺟ ﯼﻭﺮﺸﯿﭘ ﺭﺍﺪﻓﺮﻃ"
+ KR_rifleman_superiority: "ﻥﺍﺭﺍﺪﮕﻨﻔﺗ ﯼﺮﺗﺮﺑ"
+ KR_night_attack_theorist: "ﻪﻧﺎﺒﺷ ﻪﻠﻤﺣ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+
+### VEN ###
+ KR_malariologist: "ﯽﺳﺎﻨﺷﺎﯾﺭﻻﺎﻣ ﺺﺼﺨﺘﻣ"
+
+### BLR ###
+ KR_bundist: "ﺖﺴﯾﺪﻧﺎﺑ"
+
+### WLS ###
+ KR_socialist_economist_sic: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻥﺍﺩﺩﺎﺼﺘﻗﺍ"
+ KR_welsh_dragoness_sic: "ﺰﻟﻭ ﯼﺎﻫﺩﮊﺍ"
+ KR_the_penadur_sic: "ﺭﻭﺩﺎﻨﭘ"
+ KR_tireless_organiser: "ﺮﯾﺬﭘﺎﻧﯽﮕﺘﺴﺧ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ"
+ KR_gentleman_polymath: "ﻡﺮﺘﺤﻣ ﻥﺍﺩﺰﯿﭼﻪﻤﻫ ﺪﻨﻤﺸﻧﺍﺩ"
+ KR_peoples_economist: "ﯽﻣﺩﺮﻣ ﻥﺍﺩﺩﺎﺼﺘﻗﺍ"
+ KR_welsh_warrior: "ﯼﺰﻟﻭ ﯼﻮﺠﮕﻨﺟ"
+
+### XSM ###
+ KR_clan_council_sic: "ﻒﯾﺍﻮﻃ ﯼﺍﺭﻮﺷ"
+ KR_nationalist_imam: "ﺍﺮﮔﯽﻠﻣ ﻡﺎﻣﺍ"
+
+### YUN ###
+ YUN_energetic_brainwasher: "ﯼﮊﺮﻧﺍﺮﭘ ﯼﺰﻐﻣ ﯼﻮﺸﺘﺴﺷ"
+ YUN_energetic_brainwasher_lar: "ﯼﮊﺮﻧﺍﺮﭘ ﯼﺰﻐﻣ ﯼﻮﺸﺘﺴﺷ"
+ YUN_energetic_brainwasher_2: "$YUN_energetic_brainwasher$"
+ YUN_energetic_brainwasher_lar_2: "$YUN_energetic_brainwasher_lar$"
+ YUN_progenitor_of_the_new_right: "ﻦﯾﻮﻧ ﺖﺳﺍﺭ ﺭﺍﺬﮔﻪﯾﺎﭘ"
+ YUN_the_little_generalissimo_sic: "ﮏﭼﻮﮐ ﻢﺴﯿﻟﺍﺮﻧﮊ"
+ YUN_blueshirt_philosopher_sic: "ﯽﺑﺁﻦﻫﺍﺮﯿﭘ ﻑﻮﺴﻠﯿﻓ"
+ YUN_the_red_marshal: "ﺥﺮﺳ ﻝﺎﺷﺭﺎﻣ"
+ YUN_the_exceptional_legislator_sic: "ﯽﯾﺎﻨﺜﺘﺳﺍ ﺭﺍﺬﮔﻥﻮﻧﺎﻗ"
+ YUN_the_exceptional_legislator: "$YUN_the_exceptional_legislator_sic$"
+ YUN_mobility_and_envelopment: "ﻩﺮﺻﺎﺤﻣ ﻭ ﮎﺮﺤﺗ"
+ KR_entrenched_warlord_sic: "ﻦﯿﺸﻧﺮﮕﻨﺳ ﮓﻨﺟ ﺭﻻﺎﺳ"
+ KR_the_yunnan_dragon: "ﻥﺎﻨﻧﻮﯾ ﯼﺎﻫﺩﮊﺍ"
+ KR_last_man_of_the_orthodox: "ﺲﮐﻭﺪﺗﺭﺍ ﻩﺪﻧﺎﻣﺯﺎﺑ ﻦﯾﺮﺧﺁ"
+ KR_essence_of_crescent_moon: "ﻩﺎﻣ ﻝﻼﻫ ﺮﻫﻮﺟ"
+ KR_diligent_security_chief: "ﺵﻮﮐﺖﺨﺳ ﺖﯿﻨﻣﺍ ﺲﯿﺋﺭ"
+ KR_disciple_of_humanism: "ﻢﺴﯿﻧﺎﻣﻭﺍ ﺩﺮﮔﺎﺷ"
+ KR_the_second_assessor: "ﻡﻭﺩ ﺏﺎﯾﺯﺭﺍ"
+
+####################################################
+### Generic Military Staff - ported from vanilla ###
+####################################################
+
+### Theorists ###
+ KR_council_of_theorists: "ﻥﺍﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ ﯼﺍﺭﻮﺷ"
+ KR_mmic_2: ".ﮎ.ﺁ.ﻡ.ﻡ"
+ KR_mmic_exiles: "ﻞﻠﻤﻟﺍﻦﯿﺑ ﯼﺎﻫﯼﺪﯿﻌﺒﺗ"
+ KR_military_theorist: "ﯽﻣﺎﻈﻧ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_armour_theorist: "ﯽﻫﺭﺯ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_mobile_warfare_expert: "ﮎﺮﺤﺘﻣ ﮓﻨﺟ ﺺﺼﺨﺘﻣ"
+ KR_superior_firepower_expert: "ﺮﺗﺮﺑ ﺶﺗﺁ ﺺﺼﺨﺘﻣ"
+ KR_grand_battle_plan_expert: "ﻥﻼﮐ ﯽﻣﺯﺭ ﯼﺰﯾﺭﺡﺮﻃ ﺺﺼﺨﺘﻣ"
+ KR_mass_assault_expert: "ﻩﻮﺒﻧﺍ ﺵﺭﻮﯾ ﺺﺼﺨﺘﻣ"
+ KR_air_warfare_theorist: "ﯽﯾﺍﻮﻫ ﮓﻨﺟ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_dive_bomber: "ﻭﺭﻪﺟﺮﯿﺷ ﻦﮑﻓﺍﺐﻤﺑ"
+ KR_victory_through_airpower: "ﺶﺗﺁ ﺕﺭﺪﻗ ﻖﯾﺮﻃ ﺯﺍ ﯼﺯﻭﺮﯿﭘ"
+ KR_close_air_support_proponent: "ﯽﯾﺍﻮﻫ ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺭﺍﺪﻓﺮﻃ"
+ KR_assault_aviation: "ﯽﻤﺟﺎﻬﺗ ﯼﺩﺭﻮﻧﺍﻮﻫ"
+ KR_naval_theorist: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ KR_naval_aviation_pioneer: "ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ ﻡﺎﮕﺸﯿﭘ"
+ KR_grand_fleet_proponent: "ﻥﻼﮐ ﻥﺎﮔﻭﺎﻧ ﺭﺍﺪﻓﺮﻃ"
+ KR_submarine_specialist: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﺺﺼﺨﺘﻣ"
+ KR_rocket_scientist: "ﯽﮑﺷﻮﻣ ﺪﻨﻤﺸﻧﺍﺩ"
+ KR_nuclear_scientist: "ﯼﺍﻪﺘﺴﻫ ﺪﻨﻤﺸﻧﺍﺩ"
+ KR_electronic_scientist: "ﮏﯿﻧﻭﺮﺘﮑﻟﺍ ﺪﻨﻤﺸﻧﺍﺩ"
+
+### Chiefs of Army ###
+ KR_army_chief_defensive_1: "ﺶﺗﺭﺍ ﻉﺎﻓﺩ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_defensive_2: "ﺶﺗﺭﺍ ﻉﺎﻓﺩ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_defensive_3: "ﺶﺗﺭﺍ ﻉﺎﻓﺩ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_offensive_1: "ﺶﺗﺭﺍ ﻡﻮﺠﻫ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_offensive_2: "ﺶﺗﺭﺍ ﻡﻮﺠﻫ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_offensive_3: "ﺶﺗﺭﺍ ﻡﻮﺠﻫ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_old_guard: "ﯽﻤﯾﺪﻗ ﺩﺭﺎﮔ"
+ KR_army_chief_planning_1: "ﺶﺗﺭﺍ ﯼﺰﯾﺭﺡﺮﻃ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_planning_2: "ﺶﺗﺭﺍ ﯼﺰﯾﺭﺡﺮﻃ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_planning_3: "ﺶﺗﺭﺍ ﯼﺰﯾﺭﺡﺮﻃ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_drill_1: "ﺶﺗﺭﺍ ﻖﺸﻣ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_drill_2: "ﺶﺗﺭﺍ ﻖﺸﻣ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_drill_3: "ﺶﺗﺭﺍ ﻖﺸﻣ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_reform_1: "ﺶﺗﺭﺍ ﺮﮔﺡﻼﺻﺍ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_reform_2: "ﺶﺗﺭﺍ ﺮﮔﺡﻼﺻﺍ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_reform_3: "ﺶﺗﺭﺍ ﺮﮔﺡﻼﺻﺍ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_organisational_1: "ﺶﺗﺭﺍ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_organisational_2: "ﺶﺗﺭﺍ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_organisational_3: "ﺶﺗﺭﺍ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_morale_1: "ﺶﺗﺭﺍ ﻪﯿﺣﻭﺭ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_morale_2: "ﺶﺗﺭﺍ ﻪﯿﺣﻭﺭ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_morale_3: "ﺶﺗﺭﺍ ﻪﯿﺣﻭﺭ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_manoeuvre_1: "ﺶﺗﺭﺍ ﺭﻮﻧﺎﻣ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_manoeuvre_2: "ﺶﺗﺭﺍ ﺭﻮﻧﺎﻣ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_manoeuvre_3: "ﺶﺗﺭﺍ ﺭﻮﻧﺎﻣ\n(ﻪﻐﺑﺎﻧ) "
+ KR_army_chief_entrenchment_1: "ﯼﺯﺎﺳﺮﮕﻨﺳ\n(ﺺﺼﺨﺘﻣ) "
+ KR_army_chief_entrenchment_2: "ﯼﺯﺎﺳﺮﮕﻨﺳ\n(ﻩﺮﺒﺧ) "
+ KR_army_chief_entrenchment_3: "ﯼﺯﺎﺳﺮﮕﻨﺳ\n(ﻪﻐﺑﺎﻧ) "
+
+ KR_army_chief_defensive_1_tt: "(ﺺﺼﺨﺘﻣ) ﺶﺗﺭﺍ ﻉﺎﻓﺩ"
+ KR_army_chief_defensive_2_tt: "(ﻩﺮﺒﺧ) ﺶﺗﺭﺍ ﻉﺎﻓﺩ"
+ KR_army_chief_reform_1_tt: "(ﺺﺼﺨﺘﻣ) ﺶﺗﺭﺍ ﺮﮔﺡﻼﺻﺍ"
+ KR_army_chief_reform_2_tt: "(ﻩﺮﺒﺧ) ﺶﺗﺭﺍ ﺮﮔﺡﻼﺻﺍ"
+ KR_army_chief_organisational_1_tt: "(ﺺﺼﺨﺘﻣ) ﺶﺗﺭﺍ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ KR_army_chief_organisational_2_tt: "(ﻩﺮﺒﺧ) ﺶﺗﺭﺍ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ KR_army_chief_manoeuvre_1_tt: "(ﺺﺼﺨﺘﻣ) ﺶﺗﺭﺍ ﺭﻮﻧﺎﻣ"
+ KR_army_chief_manoeuvre_2_tt: "(ﻩﺮﺒﺧ) ﺶﺗﺭﺍ ﺭﻮﻧﺎﻣ"
+ KR_army_chief_entrenchment_1_tt: "(ﺺﺼﺨﺘﻣ) ﺕﺎﻣﺎﮑﺤﺘﺳﺍ"
+ KR_army_chief_entrenchment_2_tt: "(ﻩﺮﺒﺧ) ﺕﺎﻣﺎﮑﺤﺘﺳﺍ"
+
+### Chiefs of Navy ###
+ KR_navy_chief_naval_aviation_1: "ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ\n(ﺺﺼﺨﺘﻣ)"
+ KR_navy_chief_naval_aviation_2: "ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ\n(ﻩﺮﺒﺧ)"
+ KR_navy_chief_naval_aviation_3: "ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ\n(ﻪﻐﺑﺎﻧ)"
+ KR_navy_chief_decisive_battle_1: "ﺯﺎﺳﺖﺷﻮﻧﺮﺳ ﺩﺮﺒﻧ\n(ﺺﺼﺨﺘﻣ)"
+ KR_navy_chief_decisive_battle_2: "ﺯﺎﺳﺖﺷﻮﻧﺮﺳ ﺩﺮﺒﻧ\n(ﻩﺮﺒﺧ)"
+ KR_navy_chief_decisive_battle_3: "ﺯﺎﺳﺖﺷﻮﻧﺮﺳ ﺩﺮﺒﻧ\n(ﻪﻐﺑﺎﻧ)"
+ KR_navy_chief_commerce_raiding_1: "ﯼﺭﺎﺠﺗ ﻁﻮﻄﺧ ﻪﺑ ﻪﻠﻤﺣ\n(ﺺﺼﺨﺘﻣ)"
+ KR_navy_chief_commerce_raiding_2: "ﯼﺭﺎﺠﺗ ﻁﻮﻄﺧ ﻪﺑ ﻪﻠﻤﺣ\n(ﻩﺮﺒﺧ)"
+ KR_navy_chief_commerce_raiding_3: "ﯼﺭﺎﺠﺗ ﻁﻮﻄﺧ ﻪﺑ ﻪﻠﻤﺣ\n(ﻪﻐﺑﺎﻧ)"
+ KR_navy_chief_old_guard: "ﯽﻤﯾﺪﻗ ﺩﺭﺎﮔ"
+ KR_navy_chief_reform_1: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺮﮔﺡﻼﺻﺍ\n(ﺺﺼﺨﺘﻣ)"
+ KR_navy_chief_reform_2: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺮﮔﺡﻼﺻﺍ\n(ﻩﺮﺒﺧ)"
+ KR_navy_chief_reform_3: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺮﮔﺡﻼﺻﺍ\n(ﻪﻐﺑﺎﻧ)"
+ KR_navy_chief_manoeuvre_1: "ﯽﯾﺎﯾﺭﺩ ﺭﻮﻧﺎﻣ\n(ﺺﺼﺨﺘﻣ)"
+ KR_navy_chief_manoeuvre_2: "ﯽﯾﺎﯾﺭﺩ ﺭﻮﻧﺎﻣ\n(ﻩﺮﺒﺧ)"
+ KR_navy_chief_manoeuvre_3: "ﯽﯾﺎﯾﺭﺩ ﺭﻮﻧﺎﻣ\n(ﻪﻐﺑﺎﻧ)"
+
+ KR_navy_chief_naval_aviation_1_tt: "(ﺺﺼﺨﺘﻣ) ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ"
+ KR_navy_chief_naval_aviation_2_tt: "(ﻩﺮﺒﺧ) ﯽﯾﺎﯾﺭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ"
+
+### Chiefs of Air Force ###
+ KR_air_chief_reform_1: "ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﺮﮔﺡﻼﺻﺍ\n(ﺺﺼﺨﺘﻣ)"
+ KR_air_chief_reform_2: "ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﺮﮔﺡﻼﺻﺍ\n(ﻩﺮﺒﺧ)"
+ KR_air_chief_reform_3: "ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﺮﮔﺡﻼﺻﺍ\n(ﻪﻐﺑﺎﻧ)"
+ KR_air_chief_safety_1: "ﺯﺍﻭﺮﭘ ﯽﻨﻤﯾﺍ\n(ﺺﺼﺨﺘﻣ)"
+ KR_air_chief_safety_2: "ﺯﺍﻭﺮﭘ ﯽﻨﻤﯾﺍ\n(ﻩﺮﺒﺧ)"
+ KR_air_chief_safety_3: "ﺯﺍﻭﺮﭘ ﯽﻨﻤﯾﺍ\n(ﻪﻐﺑﺎﻧ)"
+ KR_air_chief_old_guard: "ﯽﻤﯾﺪﻗ ﺩﺭﺎﮔ"
+ KR_air_chief_night_operations_1: "ﻪﻧﺎﺒﺷ ﺕﺎﯿﻠﻤﻋ\n(ﺺﺼﺨﺘﻣ)"
+ KR_air_chief_night_operations_2: "ﻪﻧﺎﺒﺷ ﺕﺎﯿﻠﻤﻋ\n(ﻩﺮﺒﺧ)"
+ KR_air_chief_night_operations_3: "ﻪﻧﺎﺒﺷ ﺕﺎﯿﻠﻤﻋ\n(ﻪﻐﺑﺎﻧ)"
+ KR_air_chief_ground_support_1: "ﯽﻨﯿﻣﺯ ﯽﻧﺎﺒﯿﺘﺸﭘ\n(ﺺﺼﺨﺘﻣ)"
+ KR_air_chief_ground_support_2: "ﯽﻨﯿﻣﺯ ﯽﻧﺎﺒﯿﺘﺸﭘ\n(ﻩﺮﺒﺧ)"
+ KR_air_chief_ground_support_3: "ﯽﻨﯿﻣﺯ ﯽﻧﺎﺒﯿﺘﺸﭘ\n(ﻪﻐﺑﺎﻧ)"
+ KR_air_chief_all_weather_1: "ﯽﯾﺍﻮﻫﻭﺏﺁ ﻂﯾﺍﺮﺷﻡﺎﻤﺗ\n(ﺺﺼﺨﺘﻣ)"
+ KR_air_chief_all_weather_2: "ﯽﯾﺍﻮﻫﻭﺏﺁ ﻂﯾﺍﺮﺷﻡﺎﻤﺗ\n(ﻩﺮﺒﺧ)"
+ KR_air_chief_all_weather_3: "ﯽﯾﺍﻮﻫﻭﺏﺁ ﻂﯾﺍﺮﺷﻡﺎﻤﺗ\n(ﻪﻐﺑﺎﻧ)"
+ KR_air_chief_pursuit_doctrine_1: "ﺐﯿﻘﻌﺗ ﻦﯾﺮﺘﮐﺩ\n(ﺺﺼﺨﺘﻣ)"
+ KR_air_chief_pursuit_doctrine_2: "ﺐﯿﻘﻌﺗ ﻦﯾﺮﺘﮐﺩ\n(ﻩﺮﺒﺧ)"
+ KR_air_chief_pursuit_doctrine_3: "ﺐﯿﻘﻌﺗ ﻦﯾﺮﺘﮐﺩ\n(ﻪﻐﺑﺎﻧ)"
+
+ KR_air_chief_ground_support_1_tt: "(ﺺﺼﺨﺘﻣ) ﯽﻨﯿﻣﺯ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+ KR_air_chief_ground_support_2_tt: "(ﻩﺮﺒﺧ) ﯽﻨﯿﻣﺯ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+
+### Military High Command ###
+ KR_MHC_entrenchment_1: "ﯼﺯﺎﺳﺮﮕﻨﺳ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_entrenchment_2: "ﯼﺯﺎﺳﺮﮕﻨﺳ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_entrenchment_3: "ﯼﺯﺎﺳﺮﮕﻨﺳ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_armoured_1: "ﯽﻫﺭﺯ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_armoured_2: "ﯽﻫﺭﺯ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_armoured_3: "ﯽﻫﺭﺯ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_artillery_1: "ﻪﻧﺎﺨﭘﻮﺗ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_artillery_2: "ﻪﻧﺎﺨﭘﻮﺗ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_artillery_3: "ﻪﻧﺎﺨﭘﻮﺗ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_infantry_1: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_infantry_2: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_infantry_3: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_commando_1: "ﺭﻭﺎﮑﺗ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_commando_2: "ﺭﻭﺎﮑﺗ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_commando_3: "ﺭﻭﺎﮑﺗ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_cavalry_1: "ﻥﺍﺭﺎﮐﺭﺍﻮﺳ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_cavalry_2: "ﻥﺍﺭﺎﮐﺭﺍﻮﺳ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_cavalry_3: "ﻥﺍﺭﺎﮐﺭﺍﻮﺳ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_CombinedArms_1: "ﯽﺒﯿﮐﺮﺗ ﻡﺯﺭ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_CombinedArms_2: "ﯽﺒﯿﮐﺮﺗ ﻡﺯﺭ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_CombinedArms_3: "ﯽﺒﯿﮐﺮﺗ ﻡﺯﺭ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_army_regrouping_1: "ﯽﮕﻨﻫﺎﻤﻫ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_army_regrouping_2: "ﯽﮕﻨﻫﺎﻤﻫ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_army_regrouping_3: "ﯽﮕﻨﻫﺎﻤﻫ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_concealment_1: "ﺭﺎﺘﺘﺳﺍ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_concealment_2: "ﺭﺎﺘﺘﺳﺍ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_concealment_3: "ﺭﺎﺘﺘﺳﺍ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_army_logistics_1: "ﺶﺗﺭﺍ ﺕﺎﮐﺭﺍﺪﺗ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_army_logistics_2: "ﺶﺗﺭﺍ ﺕﺎﮐﺭﺍﺪﺗ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_army_logistics_3: "ﺶﺗﺭﺍ ﺕﺎﮐﺭﺍﺪﺗ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_army_radio_intelligence_1: "ﯽﯾﻮﯾﺩﺍﺭ ﺕﺎﻋﻼﻃﺍ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_army_radio_intelligence_2: "ﯽﯾﻮﯾﺩﺍﺭ ﺕﺎﻋﻼﻃﺍ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_army_radio_intelligence_3: "ﯽﯾﻮﯾﺩﺍﺭ ﺕﺎﻋﻼﻃﺍ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_army_surveyor_1: "ﺭﺍﺩﺮﺑﻪﺸﻘﻧ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_army_surveyor_2: "ﺭﺍﺩﺮﺑﻪﺸﻘﻧ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_army_surveyor_3: "ﺭﺍﺩﺮﺑﻪﺸﻘﻧ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_army_engineering_1: "ﯽﺳﺪﻨﻬﻣ\n(ﺺﺼﺨﺘﻣ)"
+ KR_MHC_army_engineering_2: "ﯽﺳﺪﻨﻬﻣ\n(ﻩﺮﺒﺧ)"
+ KR_MHC_army_engineering_3: "ﯽﺳﺪﻨﻬﻣ\n(ﻪﻐﺑﺎﻧ)"
+ KR_MHC_army_staffer_1: "ﺶﺗﺭﺍ ﺩﺎﺘﺳ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_army_staffer_2: "ﺶﺗﺭﺍ ﺩﺎﺘﺳ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_army_staffer_3: "ﺶﺗﺭﺍ ﺩﺎﺘﺳ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_irregular_1: "ﻢﻈﻨﻣﺎﻧ ﯼﻭﺮﯿﻧ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_irregular_2: "ﻢﻈﻨﻣﺎﻧ ﯼﻭﺮﯿﻧ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_irregular_3: "ﻢﻈﻨﻣﺎﻧ ﯼﻭﺮﯿﻧ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_anti_submarine_1: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﺪﺿ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_anti_submarine_2: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﺪﺿ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_anti_submarine_3: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﺪﺿ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_naval_air_defence_1: "ﯽﯾﺎﯾﺭﺩ ﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_naval_air_defence_2: "ﯽﯾﺎﯾﺭﺩ ﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_naval_air_defence_3: "ﯽﯾﺎﯾﺭﺩ ﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_fleet_logistics_1: "ﻥﺎﮔﻭﺎﻧ ﺕﺎﮐﺭﺍﺪﺗ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_fleet_logistics_2: "ﻥﺎﮔﻭﺎﻧ ﺕﺎﮐﺭﺍﺪﺗ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_fleet_logistics_3: "ﻥﺎﮔﻭﺎﻧ ﺕﺎﮐﺭﺍﺪﺗ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_amphibious_assault_1: "ﯽﮐﺎﺧ-ﯽﺑﺁ ﺯﻭﺎﺠﺗ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_amphibious_assault_2: "ﯽﮐﺎﺧ-ﯽﺑﺁ ﺯﻭﺎﺠﺗ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_amphibious_assault_3: "ﯽﮐﺎﺧ-ﯽﺑﺁ ﺯﻭﺎﺠﺗ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_submarine_1: "ﺎﻫﯽﯾﺎﯾﺭﺩﺮﯾﺯ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_submarine_2: "ﺎﻫﯽﯾﺎﯾﺭﺩﺮﯾﺯ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_submarine_3: "ﺎﻫﯽﯾﺎﯾﺭﺩﺮﯾﺯ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_capital_ship_1: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﯽﺘﺸﮐ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_capital_ship_2: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﯽﺘﺸﮐ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_capital_ship_3: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﯽﺘﺸﮐ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_screen_1: "ﻆﻓﺎﺤﻣ ﯼﺎﻫﯽﺘﺸﮐ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_screen_2: "ﻆﻓﺎﺤﻣ ﯼﺎﻫﯽﺘﺸﮐ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_screen_3: "ﻆﻓﺎﺤﻣ ﯼﺎﻫﯽﺘﺸﮐ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_carrier_1: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_carrier_2: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_carrier_3: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_air_combat_training_1: "ﯽﯾﺍﻮﻫ ﻡﺯﺭ ﺵﺯﻮﻣﺁ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_air_combat_training_2: "ﯽﯾﺍﻮﻫ ﻡﺯﺭ ﺵﺯﻮﻣﺁ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_air_combat_training_3: "ﯽﯾﺍﻮﻫ ﻡﺯﺭ ﺵﺯﻮﻣﺁ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_naval_strike_1: "ﯽﯾﺎﯾﺭﺩ ﻪﻠﻤﺣ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_naval_strike_2: "ﯽﯾﺎﯾﺭﺩ ﻪﻠﻤﺣ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_naval_strike_3: "ﯽﯾﺎﯾﺭﺩ ﻪﻠﻤﺣ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_bomber_interception_1: "ﻦﮑﻓﺍﺐﻤﺑ ﯼﺮﯿﮕﻫﺭ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_bomber_interception_2: "ﻦﮑﻓﺍﺐﻤﺑ ﯼﺮﯿﮕﻫﺭ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_bomber_interception_3: "ﻦﮑﻓﺍﺐﻤﺑ ﯼﺮﯿﮕﻫﺭ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_air_superiority_1: "ﯽﯾﺍﻮﻫ ﯼﺮﺗﺮﺑ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_air_superiority_2: "ﯽﯾﺍﻮﻫ ﯼﺮﺗﺮﺑ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_air_superiority_3: "ﯽﯾﺍﻮﻫ ﯼﺮﺗﺮﺑ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_close_air_support_1: "ﯽﯾﺍﻮﻫ ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_close_air_support_2: "ﯽﯾﺍﻮﻫ ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_close_air_support_3: "ﯽﯾﺍﻮﻫ ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_strategic_bombing_1: "ﯼﺩﺮﺒﻫﺍﺭ ﻥﺍﺭﺎﺒﻤﺑ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_strategic_bombing_2: "ﯼﺩﺮﺒﻫﺍﺭ ﻥﺍﺭﺎﺒﻤﺑ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_strategic_bombing_3: "ﯼﺩﺮﺒﻫﺍﺭ ﻥﺍﺭﺎﺒﻤﺑ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_tactical_bombing_1: "ﯽﮑﯿﺘﮐﺎﺗ ﻥﺍﺭﺎﺒﻤﺑ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_tactical_bombing_2: "ﯽﮑﯿﺘﮐﺎﺗ ﻥﺍﺭﺎﺒﻤﺑ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_tactical_bombing_3: "ﯽﮑﯿﺘﮐﺎﺗ ﻥﺍﺭﺎﺒﻤﺑ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_airborne_1: "ﺩﺮﺑﺍﻮﻫ ﻡﻮﺠﻫ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_airborne_2: "ﺩﺮﺑﺍﻮﻫ ﻡﻮﺠﻫ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_airborne_3: "ﺩﺮﺑﺍﻮﻫ ﻡﻮﺠﻫ\n(ﻪﻐﺑﺎﻧ) "
+ KR_MHC_pilot_training_1: "ﻥﺎﺒﻠﺧ ﺵﺯﻮﻣﺁ\n(ﺺﺼﺨﺘﻣ) "
+ KR_MHC_pilot_training_2: "ﻥﺎﺒﻠﺧ ﺵﺯﻮﻣﺁ\n(ﻩﺮﺒﺧ) "
+ KR_MHC_pilot_training_3: "ﻥﺎﺒﻠﺧ ﺵﺯﻮﻣﺁ\n(ﻪﻐﺑﺎﻧ) "
+
+ KR_MHC_artillery_1_tt: "(ﺺﺼﺨﺘﻣ) ﻪﻧﺎﺨﭘﻮﺗ"
+ KR_MHC_artillery_2_tt: "(ﻩﺮﺒﺧ) ﻪﻧﺎﺨﭘﻮﺗ"
+ KR_MHC_artillery_3_tt: "(ﻪﻐﺑﺎﻧ) ﻪﻧﺎﺨﭘﻮﺗ"
+ KR_MHC_infantry_1_tt: "(ﺺﺼﺨﺘﻣ) ﻡﺎﻈﻧﻩﺩﺎﯿﭘ"
+ KR_MHC_infantry_2_tt: "(ﻩﺮﺒﺧ) ﻡﺎﻈﻧﻩﺩﺎﯿﭘ"
+ KR_MHC_army_logistics_1_tt: "(ﺺﺼﺨﺘﻣ) ﺶﺗﺭﺍ ﺕﺎﮐﺭﺍﺪﺗ"
+ KR_MHC_army_logistics_2_tt: "(ﻩﺮﺒﺧ) ﺶﺗﺭﺍ ﺕﺎﮐﺭﺍﺪﺗ"
+ KR_MHC_close_air_support_1_tt: "(ﺺﺼﺨﺘﻣ) ﯽﯾﺍﻮﻫ ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+ KR_MHC_close_air_support_2_tt: "(ﻩﺮﺒﺧ) ﯽﯾﺍﻮﻫ ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+ KR_MHC_strategic_bombing_1_tt: "(ﺺﺼﺨﺘﻣ) ﯼﺩﺮﺒﻫﺍﺭ ﻥﺍﺭﺎﺒﻤﺑ"
+ KR_MHC_strategic_bombing_2_tt: "(ﻩﺮﺒﺧ) ﯼﺩﺮﺒﻫﺍﺭ ﻥﺍﺭﺎﺒﻤﺑ"

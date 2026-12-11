@@ -1,0 +1,851 @@
+﻿l_english:
+
+### Flags ###
+ BUK_emergency_council: ".ﺖﺳﺍ ﻩﺪﺷ ﺭﺍﺰﮔﺮﺑ ﺎﻫﻪﻧﺎﺨﺗﺭﺍﺯﻭ ﯼﺭﺍﺮﻄﺿﺍ ﺖﺴﺸﻧ"
+ BUK_flag_emir_right_hand: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﻑﺬﺣ ﺍﺭ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﯼﺎﺒﻗﺭ ﮏﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ"
+ BUK_flag_not_emir_right_hand: ".ﺖﺳﺍ ﻩﺪﺷ ﻩﺩﺯ ﺭﺎﻨﮐ ﻭ ﻩﺩﺭﻮﺧ ﺐﯾﺮﻓ ﺵﺍﯽﺳﺎﯿﺳ ﯼﺎﺒﻗﺭ ﻂﺳﻮﺗ ﮏﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ"
+ BUK_proletariats_awakened: "§Yﯽﺑﻼﻘﻧﺍ ﯼﺎﺗﺩﻮﮐ ﯼﺎﻫﺪﻣﺎﯿﭘ§! ﺩﺭﺍﺪﻧ ﺍﺭ ﯽﻠﻣ ﺡﻭﺭ"
+ #BUK_russian_made_republic: "A Russian-backed republic has been declared."
+ BUK_ongoing_favor_decision_flag: ".ﻢﯿﻨﮐﯽﻣ ﯽﻨﯿﺸﻧﻢﻫ ﺩﻮﺧ ﯼﺎﻫﺡﺎﻨﺟ ﺯﺍ ﯽﮑﯾ ﺎﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ"
+
+### Tooltips ###
+ BUK_tt_reform_bonus: "§C.ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﯼﺮﺘﺸﯿﺑ §!§Yﺕﺎﺒﺛ§!§C ،ﺪﻨﺷﺎﺑ §!§Gﻡﺍﺭﺁ§!§C ﺎﯾ §!§Gﯽﺿﺍﺭ§!§C ﺰﮐﺮﻤﺗ ﻦﯾﺍ ﻞﯿﻤﮑﺗ ﻡﺎﮕﻨﻫ §!§0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§!§C ﺮﮔﺍ§!"
+ BUK_tt_traditional_bonus: "§C.ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﯼﺮﺘﺸﯿﺑ §!§Yﯽﺳﺎﯿﺳ ﺕﺭﺪﻗ§!§C ،ﺪﻨﺷﺎﺑ §!§Gﻡﺍﺭﺁ§!§C ﺎﯾ §!§Gﯽﺿﺍﺭ§!§C ﺰﮐﺮﻤﺗ ﻦﯾﺍ ﻞﯿﻤﮑﺗ ﻡﺎﮕﻨﻫ §!§Pﺎﻫﯽﺘﻨﺳ§!§C ﺮﮔﺍ§!"
+ BUK_tt_traditional_malus: ".§Yﺩﺍﺩ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ ﺯﺍ§! ﺍﺭ ﺩﻮﺧ §Rﺕﺎﺒﺛ§! ﺯﺍ ﯼﺭﺍﺪﻘﻣ ،ﺪﻨﺷﺎﺑ §Rﯽﻏﺎﯾ§! ﺎﯾ §Rﺖﺣﺍﺭﺎﻧ§! ﺰﮐﺮﻤﺗ ﻦﯾﺍ ﻞﯿﻤﮑﺗ ﻡﺎﮕﻨﻫ §Pﺎﻫﯽﺘﻨﺳ§! ﺮﮔﺍ"
+ BUK_constitutional_draft_tooltip: ".ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺎﻄﻋﺍ ﯼﺍﻩﮋﯾﻭ ﯼﺎﻫﺵﺍﺩﺎﭘ ﺩﻮﺧ ﯼﺎﻫﺏﺎﺨﺘﻧﺍ ﺱﺎﺳﺍ ﺮﺑ ﻭ ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺲﯾﻮﻧﺶﯿﭘ ﺍﺭ §Yﻦﯿﺸﻧﺮﯿﻣﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ§! ﺎﻣ\n\n"
+ BUK_auth_constitutional_draft_tooltip: ".ﺪﻨﮐﯽﻣ ﺖﯾﺍﺪﻫ ﺪﯾﺪﺟ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﯼﺮﯿﺴﻣ ﻪﺑ ﺍﺭ ﺎﻣ ﻢﯾﮊﺭ ﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ ﻪﮐ ،ﻢﯿﻨﮐ ﺲﯾﻮﻧﺶﯿﭘ ﺍﺭ §Yﻦﯿﺸﻧﺮﯿﻣﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ§! ﺎﯾﺁ ﻪﮐ ﺖﻓﺮﮔ ﻢﯿﻫﺍﻮﺧ ﻢﯿﻤﺼﺗ ﺎﻣ\n\n"
+ BUK_leaving_russian_sphere: "!ﻢﯿﻨﮐ ﯽﮔﺪﯿﺳﺭ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﻪﺑ ﻥﺎﻣﺩﻮﺧ ﺪﯾﺎﺑ ﺎﻣ !ﻢﯾﺩﺍﺩﯽﻣ ﺖﺳﺩ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﻝﻼﻘﺘﺳﺍ ﯼﺎﯾﺎﻘﺑ ﻦﯾﺮﺧﺁ ،ﻢﯾﺩﺭﻭﺁﯽﻣ ﯼﻭﺭ ﺎﻫﺱﻭﺭ ﺖﻤﺳ ﻪﺑ ﻥﻮﻨﮐﺍ ﺮﮔﺍ"
+ BUK_left_russian_sphere: "§C.ﺖﺸﮔ ﺪﻨﻫﺍﻮﺧ ﺯﺎﺑ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻫﻥﺁ ،ﻢﯿﻨﮐ ﻝﺎﻤﻋﺍ ﺍﺩﺪﺠﻣ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺮﺑ ﺍﺭ ﺩﻮﺧ ﺖﯾﺎﻤﺣ ﻭ ﻂﻠﺴﺗ ﻪﮐ ﯽﻣﺎﮕﻨﻫ !ﺖﺳﺍ ﻩﺪﺷ ﺝﺭﺎﺧ ﺎﻣ ﮓﻨﭼ ﺯﺍ ﺎﺘﻗﻮﻣ ﺍﺭﺎﺨﺑ ،ﮏﯿﺘﯿﻠﭘﻮﺋﮊ ﺖﯿﻌﺿﻭ ﺭﺩ ﺕﺍﺮﯿﯿﻐﺗ ﻞﯿﻟﺩ ﻪﺑ§!"
+ BUK_auth_constitution_natpop_tt: ".ﺪﻨﮐﯽﻣ ﻞﯾﺪﺒﺗ $national_populist_coloured$ ﺖﯿﺑﻮﺒﺤﻣ ﻪﺑ ﺍﺭ $paternal_autocrat_coloured$ ﻭ $authoritarian_democrat_coloured$ ﺖﯿﺑﻮﺒﺤﻣ ﺯﺍ ﯽﻤﯿﻧ ﻭ ﺪﺸﮐﯽﻣ §nﻝﺎﮑﯾﺩﺍﺭ ﻥﺎﯾﺍﺮﮔﻖﻠﻄﻣ§! ﺖﺤﺗ ﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﻭ ﺪﯾﺪﺟ ﯼﺍﻩﺪﻨﯾﺁ ﻪﺑ ﺍﺭ ﺍﺭﺎﺨﺑ ﻖﯿﻟﺎﺗﺍ"
+ BUK_proletariat_popularity_tt: ".ﺩﻮﺷﯽﻣ ﻞﯾﺪﺒﺗ $radical_socialist_coloured$ ﺖﯿﺑﻮﺒﺤﻣ ﻪﺑ ﺎﻣ $authoritarian_democrat_coloured$ ﻭ $social_conservative_coloured$ ﺖﯿﺑﻮﺒﺤﻣ ﻡﺭﺎﻬﭼ ﮏﯾ"
+
+ BUK_language_unification_tt: ".ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺖﻗﻮﻣ ﻖﯿﻘﺤﺗ ﺕﻼﺳﺍ §G1§! ،ﺖﺳﺍ ﻝﺎﻌﻓ ﯽﻠﻣ ﻪﯿﺣﻭﺭ ﻦﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\n\n:ﺯﻭﺭ §Y500§! ﺯﺍ ﺲﭘ\nﺎﺑ §Yﺪﯾﺪﺟ ﯽﺷﺯﻮﻣﺁ ﺕﺎﺣﻼﺻﺍ§! ﺡﻼﺻﺍ\n§G٪§!$MODIFIER_RESEARCH_SPEED_FACTOR$: §G+15.00§!\n§G٪§!$MODIFIER_STABILITY_FACTOR$: §G+15.00§!"
+ BUK_folk_shrine_tt: ":ﺯﻭﺭ §Y100§! ﺯﺍ ﺲﭘ\nﺎﺑ §Yﺖﻔﻟﺎﺨﻣ ﻭ ﯽﻧﺰﻫﺍﺭ§! ﺡﻼﺻﺍ\n$MODIFIER_POLITICAL_POWER_GAIN$: §G-0.10§!\n§G٪§!$MODIFIER_STABILITY_WEEKLY$: §G+0.20§!\n§G٪§!$MODIFIER_COMPLIANCE_GROWTH$: §G+10§!\n§G٪§!$MODIFIER_RESISTANCE_DAMAGE_TO_GARRISONS$: §G-10.00§!"
+ BUK_revolution_secured_tt: "§Yﺏﻼﻘﻧﺍ ﻦﯿﻤﻀﺗ§! ﻪﺑ §Yﻪﯾﺎﺳ ﯼﺍﺭﻮﺷ ﻝﺮﺘﻨﮐ§! ﻭ §Yﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ§! ﺐﯿﮐﺮﺗ\n:ﺮﺛﺆﻣ ﺮﯿﯿﻐﺗ\n§R٪§!$MODIFIER_COMPLIANCE_GAIN_ADD$: §R-0.01§!\n§G٪+10§! :ﺮﮑﺸﻟ ﻥﺎﻣﺯﺎﺳ\n§G٪§!$MODIFIER_STABILITY_POPULARITY_FACTOR$: §G+20§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G+0.15§!\n§G+0.02§! :ﺖﺴﯿﻟﺎﺗﻮﺗ ﻪﻧﺍﺯﻭﺭ ﯽﻧﺎﺒﯿﺘﺸﭘ\n"
+ BUK_unified_in_party_and_purpose_tt: "§Yﻑﺪﻫ ﻭ ﺏﺰﺣ ﺭﺩ ﺪﺤﺘﻣ§! ﻪﺑ §Yﺪﻨﯾﺎﺷﻮﺧﺎﻧ ﻑﻼﺘﺋﺍ§! ﻭ §Yﺖﺴﯿﻟﻮﭘﻮﭘ ﯽﻠﻣ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ§! ﺐﯿﮐﺮﺗ\n:ﺮﺛﺆﻣ ﺮﯿﯿﻐﺗ\n§G٪§!$MODIFIER_POLITICAL_POWER_FACTOR$: §G+7§!\n§G٪§!$MODIFIER_ARMY_MORALE_FACTOR$: §G+5§!\n§G٪§!$MODIFIER_STABILITY_FACTOR$: §G+5§!\n§G٪§!$MODIFIER_STABILITY_POPULARITY_FACTOR$: §G+15§!\n§G٪§!$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY_FACTOR$: §G+15§!\n$national_populist_drift$: §G+0.01§!\n"
+
+ BUK_nazirrecruited_tt: ".(§G٪§!$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY_FACTOR$: §G+7.50§! ،§G٪§!$MODIFIER_WAR_SUPPORT_FACTOR$: §G+7.50§! ،§G٪§!$MODIFIER_STABILITY_FACTOR$: §G+7.50§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﯼﻭﻮﻟﻮﮑﻧﺎﯾﺭﻮﺗ ﺮﯾﺬﻧ§!"
+ BUK_torekulrecruited_tt: ".(§G٪§!$MODIFIER_LAND_DOCTRINE_COST_FACTOR$: §G-10§! ،§G٪§!$MODIFIER_POLITICAL_POWER_FACTOR$: §G+5§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﻑﻮﺗﺎﻤﺘﯾﺁ ﻝﻮﮐ ﻩﺭﻮﺗ§!"
+ BUK_shadzharecruited_tt: ".(§G٪§!$modifier_production_speed_industrial_complex_factor$: §G+10.00§! ،§G٪§!$MODIFIER_STABILITY_FACTOR$: §G+10.00§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﻑﻭﺮﯿﺗﺎﺑ ﺎﺟﺎﺷ§!"
+ BUK_saidnosirrecruited_tt: ".(§G٪§!$MODIFIER_PRODUCTION_SPEED_BUILDINGS_FACTOR$: §G+5.00§! ،§G٪§!$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+5.00§! ،§G٪§!$MODIFIER_POLITICAL_POWER_FACTOR$: §G+5§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﻑﺍﻞﯿﻠﺟﺮﯿﻣ ﺮﺻﺎﻧ ﺪﯿﺳ§!"
+ BUK_torokulrecruited_tt: ".(§G٪§!$MODIFIER_STABILITY_FACTOR$: §G+10.00§! ،§G٪§!$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$: §G+10§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﮎﺍﺯﺎﻧﻭﮊ ﻝﻮﮑﻧﺎﯾﺭﻮﺗ§!"
+ BUK_yusupovrecruited_tt: ".(§G٪§!$economy_cost_factor$: §G+-20§! ،§G٪§!$MODIFIER_PRODUCTION_SPEED_BUILDINGS_FACTOR$: §G+5.00§! ،§G٪§!$MODIFIER_LINE_CHANGE_PRODUCTION_EFFICIENCY_FACTOR$: §G+10.00§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﻑﺍﻒﺳﻮﯾ ﯽﺟﺎﺣ ﯼﺯﺎﯿﻧﻥﻭﻮﻠﭘ§!"
+ BUK_bobookunrecruited_tt: ".(§G٪§!$MODIFIER_RESEARCH_SPEED_FACTOR$: §G+10.00§! ،§G٪§!$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY_FACTOR$: §G+10.00§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﻑﻮﻤﯿﻟﺎﺳ ﻥﻮﺧﻭﺍﺎﺑﺎﺑ§!"
+ BUK_usmanrecruited_tt: ".(§G٪§!$MODIFIER_GLOBAL_MONTHLY_POPULATION$: §G+25§! ،§G٪§!$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$: §G+5§! ،§G٪§!$MODIFIER_GLOBAL_BUILDING_SLOTS_FACTOR$: §G+20§!) ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Yﻑﺍﻒﺳﻮﯾ ﻥﺎﻤﺜﻋ§!"
+
+ BUK_absolutists_in_charge: "!ﺖﻓﺮﮔ ﺪﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺕﺭﺪﻗ §Yﺖﯿﻐﻨﻣ ﻥﺎﻣﺩﻭﺩ§! §Pﺍﺮﮔﻖﻠﻄﻣ§! ﺡﺎﻨﺟ"
+ BUK_majlis_in_charge: "!ﺖﻓﺮﮔ ﺪﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺖﻣﻮﮑﺣ ﯽﻤﺳﺭ ﻡﺎﻣﺯ §Bﺲﻠﺠﻣ§!"
+ BUK_shuffling_the_ministries: ".ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺖﺒﺜﻣ §Yﯽﻠﻣ ﯼﺎﻫﻪﯿﺣﻭﺭ§! ،ﺡﺎﻨﺟ §Rﻢﺸﺧ§! ﻪﻧﺎﻬﺑ ﻪﺑ ،§Yﺎﻫﺩﺍﺪﯾﻭﺭ§! ﺯﺍ ﯼﺍﻪﻋﻮﻤﺠﻣ ﻖﯾﺮﻃ ﺯﺍ ﻪﮐ ﺖﺷﺍﺩ ﻢﯿﻫﺍﻮﺧ ﺍﺭ ﺖﺻﺮﻓ ﻦﯾﺍ ﺎﻣ"
+
+ BUK_yb_strength_increased: "§R!ﺪﻫﺩﯽﻣ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﺪﻨﻗﺮﻤﺳ ﻥﺎﻔﻟﺎﺨﻣ ﺕﺭﺪﻗ§!"
+ BUK_yb_strength_decreased: "§G!ﺪﻫﺩﯽﻣ ﺶﻫﺎﮐ ﺍﺭ ﺪﻨﻗﺮﻤﺳ ﻥﺎﻔﻟﺎﺨﻣ ﺕﺭﺪﻗ§!"
+
+ BUK_reformist_increase_slight: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §0ﺶﯾﺍﺰﻓﺍ§! §Gﻥﺎﺒﻠﻃﺡﻼﺻﺍ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_reformist_increase_great: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §0ﺶﯾﺍﺰﻓﺍ§! §Gﻥﺎﺒﻠﻃﺡﻼﺻﺍ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_reformist_decrease_slight: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §0ﺶﻫﺎﮐ§! §Rﻥﺎﺒﻠﻃﺡﻼﺻﺍ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_reformist_decrease_moderate: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §0ﺶﻫﺎﮐ§! §Rﻥﺎﺒﻠﻃﺡﻼﺻﺍ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﻂﺳﻮﺘﻣ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_reformist_decrease_great: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §0ﺶﻫﺎﮐ§! §Rﻥﺎﺒﻠﻃﺡﻼﺻﺍ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+
+ BUK_traditionalist_increase_slight: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §Pﺶﯾﺍﺰﻓﺍ§! §Gﻥﺎﯾﺍﺮﮔﯽﺘﻨﺳ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_traditionalist_increase_great: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §Pﺶﯾﺍﺰﻓﺍ§! §Gﻥﺎﯾﺍﺮﮔﯽﺘﻨﺳ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_traditionalist_decrease_slight: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §Pﺶﻫﺎﮐ§! §Rﻥﺎﯾﺍﺮﮔﯽﺘﻨﺳ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_traditionalist_decrease_moderate: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §Pﺶﻫﺎﮐ§! §Rﻥﺎﯾﺍﺮﮔﯽﺘﻨﺳ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﻂﺳﻮﺘﻣ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+
+ BUK_russian_increase_slight: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §cﺶﯾﺍﺰﻓﺍ§! §Gﺎﻫﺱﻭﺭ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_russian_increase_moderate: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §cﺶﯾﺍﺰﻓﺍ§! §Gﺎﻫﺱﻭﺭ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﻂﺳﻮﺘﻣ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_russian_increase_great: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §cﺶﯾﺍﺰﻓﺍ§! §Gﺎﻫﺱﻭﺭ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_russian_decrease_slight: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §cﺶﻫﺎﮐ§! §Rﺎﻫﺱﻭﺭ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_russian_decrease_moderate: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §cﺶﻫﺎﮐ§! §Rﺎﻫﺱﻭﺭ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﻂﺳﻮﺘﻣ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+ BUK_russian_decrease_great: "ﺩﺍﺩ ﺪﻫﺍﻮﺧ §cﺶﻫﺎﮐ§! §Rﺎﻫﺱﻭﺭ§! ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+
+ BUK_tt_taxes: ".ﺪﺷ ﺪﻫﺍﻮﺧ ﻦﯿﯿﻌﺗ ،ﺩﻮﺷﯽﻣ ﺯﻭﺮﯿﭘ ﻥﺍﺮﯾﺯﻭ ﯼﺭﺍﺮﻄﺿﺍ ﺖﺴﺸﻧ ﻥﺎﯾﺮﺟ ﺭﺩ ﻪﮐ ﯽﺣﺎﻨﺟ ﻂﺳﻮﺗ ﺎﻣ §Yﯼﺭﺍﺮﻄﺿﺍ ﯽﺗﺎﯿﻟﺎﻣ ﺡﺮﻃ§! ﺕﺎﯿﺋﺰﺟ"
+
+ BUK_tt_samarkand_demands: "§R!ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﻤﯿﺧﻭ ﯼﺎﻫﺪﻣﺎﯿﭘ ﺪﻧﺍﻮﺗﯽﻣ ﺪﻨﻗﺮﻤﺳ ﻭﺮﺸﯿﭘ ﻥﺍﺭﺪﭘ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ ﻦﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ§!"
+
+ BUK_tooltip_refurbishing_artillery: ".ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﻪﻧﺎﺨﭘﻮﺗ §Yﺪﯿﻟﻮﺗ ﻪﻨﯾﺰﻫ§! ﻭ §Yﻥﺎﻨﯿﻤﻃﺍ ﺖﯿﻠﺑﺎﻗ§! ﺩﻮﺒﻬﺑ ﯼﺍﺮﺑ §Yﯽﻠﻣ ﺡﻭﺭ§! ﮏﯾ ﻭ ﯽﮔﺩﺎﻣﺁ §G+7§! ﺍﺭﺎﺨﺑ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ ﻪﻓﺎﺿﺍ ﯽﻠﻣ ﺮﯾﺎﺧﺫ ﻪﺑ ﯽﯾﺍﺭﺎﺨﺑ §Y$artillery_equipment$§! ﺯﺍ ﺪﺣﺍﻭ §Y50§! ،ﯼﺯﺎﺳﺯﺎﺑ ﯼﺎﻫﺵﻼﺗ ﻡﺎﻤﺗﺍ ﺯﺍ ﺲﭘ"
+ BUK_tt_replobby: "§Y.ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﯾﺎﻤﺣ ﺪﯾﺪﺟ ﯼﺮﺒﻫﺭ ﻪﺑ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺎﻫﻥﺁ ،ﺪﻨﻨﮐ ﯽﺑﻻ ﻮﮑﺴﻣ ﺭﺩ ﺎﻣ ﻑﺮﻃ ﺯﺍ ﺎﺗ ﻢﯿﻨﮐ ﺩﺎﻤﺘﻋﺍ ﯽﻠﺤﻣ ﯼﺎﻫﺱﻭﺭ ﻪﺑ ﺮﮔﺍ§!"
+ BUK_tt_monlobby: "§Y.ﺩﺍﺩ ﺪﻨﻫﺍﻮﺧ ﻪﻣﺍﺩﺍ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺯﺍ ﻉﺎﻓﺩ ﻪﺑ ﺎﻫﻥﺁ ،ﺪﻨﻨﮐ ﯽﺑﻻ ﻮﮑﺴﻣ ﺭﺩ ﺎﻣ ﻑﺮﻃ ﺯﺍ ﺎﺗ ﻢﯿﻨﮐ ﻪﯿﮑﺗ ﯽﻠﺤﻣ ﯼﺎﻫﺱﻭﺭ ﻪﺑ ﺮﮔﺍ§!"
+
+ BUK_tt_double_agent: "§Y!ﺩﻮﺷﯽﻣ ﻮﺴﻤﻫ ﺎﻣ ﻥﺎﻣﺭﺁ ﺎﺑ ﺭﻮﻣﺎﻣ§!\n:ﺩﻮﺷ ﺯﺎﻏﺁ §Yﻩﻮﯿﺧ§! ﺎﺑ ﯽﮕﻨﺟ ﺮﮔﺍ"
+ BUK_tt_double_agent_2: "§Y!ﺖﻧﺎﯿﺧ§!\n:ﺩﻮﺷ ﺯﺎﻏﺁ §Yﻩﻮﯿﺧ§! ﺎﺑ ﯽﮕﻨﺟ ﺮﮔﺍ"
+ BUK_tt_double_agent_3: ":ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺎﻣ ﻪﺑ ﺍﺭ ﺮﯾﺯ ﻪﯿﺣﻭﺭ ﻩﻮﯿﺧ ﺭﺩ ﺎﻣ §Yﻪﺒﻧﺎﺟﻭﺩ ﺭﻮﻣﺎﻣ§!"
+
+### Parties ###
+ BUK_totalist_party: "ﺍﺭﺎﺨﺑ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ BUK_totalist_party_long: "(Buxoro Kommunistik Partiyasi) ﺍﺭﺎﺨﺑ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ BUK_syndicalist_party: "ﺪﻨﻗﺮﻤﺳ ﯼﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ"
+ BUK_syndicalist_party_long: "(Saamrqand Zehmat Ittifaq) ﺪﻨﻗﺮﻤﺳ ﯼﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ"
+ BUK_radical_socialist_party: "ﺍﺭﺎﺨﺑ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+ BUK_radical_socialist_party_long: "(Buxoro Ishchilar Partiyasi) ﺍﺭﺎﺨﺑ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+ BUK_social_democrat_party: "ﻥﺍﻮﺟ ﯼﺎﻫﯽﯾﺍﺭﺎﺨﺑ"
+ BUK_social_democrat_party_long: "(Yosh Buxoroliklar) ﻥﺍﻮﺟ ﯼﺎﻫﯽﯾﺍﺭﺎﺨﺑ"
+ BUK_social_liberal_party: "$BUK_social_democrat_party$"
+ BUK_social_liberal_party_long: "$BUK_social_democrat_party_long$"
+ BUK_market_liberal_party: "$BUK_social_democrat_party$"
+ BUK_market_liberal_party_long: "$BUK_social_democrat_party_long$"
+ BUK_social_conservative_party: "ﺖﯿﻐﻨﻣ ﻥﺎﻣﺩﻭﺩ"
+ BUK_social_conservative_party_long: "(ﺲﻠﺠﻣ) ﺖﯿﻐﻨﻣ ﻥﺎﻣﺩﻭﺩ"
+ BUK_authoritarian_democrat_party: "$BUK_social_conservative_party$"
+ BUK_authoritarian_democrat_party_long: "(ﻥﺎﮔﺪﻨﻨﮐﺖﺴﮑﺷﺭﺎﮐ) ﺖﯿﻐﻨﻣ ﻥﺎﻣﺩﻭﺩ"
+ BUK_paternal_autocrat_party: "$BUK_social_conservative_party$"
+ BUK_paternal_autocrat_party_long: "(ﻥﺎﯾﺍﺮﮔﻖﻠﻄﻣ) ﺖﯿﻐﻨﻣ ﻥﺎﻣﺩﻭﺩ"
+ BUK_national_populist_party: "ﯼﺎﮐﻮﻟ ﻥﺎﯾﺍﺮﮔﺩﺎﯿﻨﺑ"
+ BUK_national_populist_party_long: "$BUK_national_populist_party$"
+ BUK_constitutional_national_populist_party: "$BUK_social_conservative_party$"
+ BUK_constitutional_national_populist_party_long: "(ﻝﺎﮑﯾﺩﺍﺭ ﻥﺎﯾﺍﺮﮔﻖﻠﻄﻣ) ﺖﯿﻐﻨﻣ ﻥﺎﻣﺩﻭﺩ"
+
+ BUK_red_coup_radical_socialist_party: "ﻥﺎﺘﺴﮐﺮﺗ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+ BUK_red_coup_radical_socialist_party_long: "(Turkestan Ishchilar Partiyasi) ﻥﺎﺘﺴﮐﺮﺗ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+ BUK_red_coup_social_democrat_party: "$BUK_red_coup_radical_socialist_party$"
+ BUK_red_coup_social_democrat_party_long: "$BUK_red_coup_radical_socialist_party_long$"
+ BUK_red_coup_syndicalist_party: "$BUK_red_coup_radical_socialist_party$"
+ BUK_red_coup_syndicalist_party_long: "$BUK_red_coup_radical_socialist_party_long$"
+ BUK_red_coup_social_liberal_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_red_coup_social_liberal_party_long: "(ﺭﺍﺩﺎﻓﻭ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_red_coup_oppo_social_liberal_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_red_coup_oppo_social_liberal_party_long: "(ﻥﻮﯿﺴﯾﺯﻮﭘﺍ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_red_coup_market_liberal_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_red_coup_market_liberal_party_long: "(ﻥﻮﯿﺴﯾﺯﻮﭘﺍ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_red_coup_totalist_party: "ﻥﺎﺘﺴﮐﺮﺗ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+ BUK_red_coup_totalist_party_long: "(Turkestan Ishchilar Partiyasi) ﻥﺎﺘﺴﮐﺮﺗ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+
+ BUK_nprep_start_market_liberal_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_start_market_liberal_party_long: "(ﻥﻮﯿﺴﯾﺯﻮﭘﺍ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_start_social_democrat_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_start_social_democrat_party_long: "(ﻥﻮﯿﺴﯾﺯﻮﭘﺍ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_market_liberal_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_market_liberal_party_long: "(ﺭﺍﺩﺎﻓﻭ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_social_democrat_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_social_democrat_party_long: "(ﺭﺍﺩﺎﻓﻭ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_national_populist_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+ BUK_nprep_national_populist_party_long: "(ﻝﺎﮑﯾﺩﺍﺭ ﻥﺎﯾﺍﺮﮔﻮﻧ) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ"
+
+ BUK_rep_social_democrat_party: "ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ ﺏﺰﺣ"
+ BUK_rep_social_democrat_party_long: "(Yosh Turkistan Partiyasi) ﻥﺍﻮﺟ ﻥﺎﺘﺴﮐﺮﺗ ﺏﺰﺣ"
+ BUK_rep_social_liberal_party: "$BUK_rep_social_democrat_party$"
+ BUK_rep_social_liberal_party_long: "$BUK_rep_social_democrat_party_long$"
+ BUK_rep_market_liberal_party: "$BUK_social_democrat_party$"
+ BUK_rep_market_liberal_party_long: "$BUK_social_democrat_party_long$"
+
+### Country Names ###
+ BUK: "ﺍﺭﺎﺨﺑ"
+ BUK_ADJ: "ﯽﯾﺍﺭﺎﺨﺑ"
+ BUK_DEF: "$BUK$"
+
+ BUK_totalist: "ﺍﺭﺎﺨﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BUK_totalist_DEF: "ﺍﺭﺎﺨﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BUK_syndicalist: "$BUK_totalist$"
+ BUK_syndicalist_DEF: "$BUK_totalist_DEF$"
+ BUK_radical_socialist: "$BUK_totalist$"
+ BUK_radical_socialist_DEF: "$BUK_totalist_DEF$"
+
+### Characters ###
+ BUK_mohammed_alim_khan: "ﻥﺎﺧﻢﻟﺎﻋ ﺪﻤﺤﻣ"
+ BUK_mohammed_alim_khan_leader_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﺭﺩ ،1880 ﻪﯾﻮﻧﺍﮊ 3§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺍﻮﻨﻋ ﻪﺑ ﺪﻟﻮﺗ ﻭﺪﺑ ﺯﺍ ﻥﺎﺧﻢﻟﺎﻋ ﺪﻤﺤﻣ ﺮﯿﻣ ﺪﯿﺳ ﺮﯿﻣﺍ§! §Y:ﻪﻨﯿﺸﯿﭘ§!\n§Lﻩﺩﺰﯿﺳ ﺭﺩ .ﺖﻓﺎﯾ ﺵﺭﻭﺮﭘ ﯽﺟﺭﺎﺧ ﺭﻮﺗﺍﺮﭙﻣﺍ ﮏﯾ ﯼﺍﺮﺑ ﯼﺍﻩﺮﻬﻣ§!\n§Lﻪﮐ ﯽﯾﺎﺟ ،ﺪﺷ ﻩﺩﺎﺘﺳﺮﻓ ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﻪﺑ ﻥﺍﻮﺟ ﻩﺩﺍﺰﻫﺎﺷ ،ﯽﮕﻟﺎﺳ§!\n§Lﺭﺩ ﻭ ﺩﺮﮐ ﻪﻌﻟﺎﻄﻣ ﺍﺭ ﺖﯾﺮﯾﺪﻣ ﻭ ﻥﺭﺪﻣ ﯽﻣﺎﻈﻧ ﯼﮋﺗﺍﺮﺘﺳﺍ ﻭﺍ§!\n§Lﺭﻮﺘﺳﺩ ﻪﺑ 1909 ﻝﺎﺳ ﺭﺩ ﻭﺍ .ﺪﺷ ﺭﻭﻪﻃﻮﻏ ﻪﯿﺳﻭﺭ ﺭﺎﺑﺭﺩ ﮓﻨﻫﺮﻓ§!\n§Lﮏﯾ ﺎﻬﻨﺗ ﻭ ﺖﺸﮔﺯﺎﺑ ﻪﻧﺎﺧ ﻪﺑ ﮒﺭﺰﺑ ﻩﺩﺍﺰﻫﺎﺷ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺭﺍﺰﺗ§!\n§Lﻭﺍ ﻥﺎﻣﺮﻓ ﻦﯿﺘﺴﺨﻧ .ﺩﺮﮐ ﯼﺭﺍﺬﮔﺝﺎﺗ ﺮﯿﻣﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﻌﺑ ﻝﺎﺳ§!\n§Lﻊﻨﻣ ﻩﻮﺷﺭ ﺵﺮﯾﺬﭘ ﺯﺍ ﺍﺭ ﺵﺍﯽﺗﺎﯿﻟﺎﻣ ﻥﺎﯾﺩﻮﻣ ﻭ ﺕﺎﻣﺎﻘﻣ ،ﻥﺍﺮﯾﺯﻭ§!\n§Lﻪﺑ ﺍﺭ ﻭﺍ ﺪﯾﺪﺟ ﯽﻗﺮﺘﻣ ﻥﺍﺮﮑﻔﻨﺷﻭﺭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺪﺷ ﺚﻋﺎﺑ ﻭ ﺩﺮﮐ§!\n§L،ﺖﺷﺍﺩ ﺯﺎﯿﻧ ﻥﺁ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﻥﺎﺷﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﮐ ﯽﮔﺭﺰﺑ ﺢﻠﺼﻣ ﻥﺍﻮﻨﻋ§!\n§Lﺍﺮﯾﺯ ،ﺪﯿﯾﺎﭙﻧ ﯼﺮﯾﺩ ﯽﻨﯿﺑﺵﻮﺧ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﻦﯿﺴﺤﺗ§!\n§Lﺭﺩ ﺪﯿﻌﺒﺗ ﻪﺑ ﺍﺭ ﻪﺘﺴﺟﺮﺑ ﺪﯾﺪﺟ ﻦﯾﺪﻨﭼ ﻭ ﺪﺷ ﺭﺩﺎﺻ ﻭﺍ ﻡﻭﺩ ﻥﺎﻣﺮﻓ§!\n§Lﻩﺩﻮﺳﺮﻓ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﺮﺷ ﺯﺍ ﻥﺪﺷ ﺹﻼﺧ ﺯﺍ ﻥﺎﺧﻢﻟﺎﻋ .ﺩﺎﺘﺳﺮﻓ ﯼﺮﺒﯿﺳ§!\n§Lﺭﺩ ﻪﮐ ﺖﺴﻧﺍﺩﯽﻣ ﯽﺑﻮﺧ ﻪﺑ ﻭﺍ ﺎﻣﺍ ،ﺩﻮﺑ ﻝﺎﺤﺷﻮﺧ ﯽﻧﺎﺘﺳﺎﺑ§!\n§Lﻥﺎﻨﻌﻟﺍﻖﻠﻄﻣ ﺭﻮﺗﺎﺘﮑﯾﺩ ﮏﯾ ﯼﺍﺮﺑ ﯽﯾﺎﺟ ﻥﺎﺤﻠﺼﻣ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ§!\n§Lﻦﯾﺍ ﺩﻮﺧ ﺖﻨﻄﻠﺳ ﻥﺍﺭﻭﺩ ﻝﻮﻃ ﺭﺩ ﻭﺍ ﻭ ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺑﺎﺨﺘﻧﺍﺮﯿﻏ§!\n§L.ﺩﺮﮐ ﻪﯿﻔﺼﺗ ﻭ ﮏﯾﺮﺤﺗ ﺍﺭ ﻥﺎﻤﺣﺍﺰﻣ§!\n\n§Lﺭﻮﺗﺍﺮﭘﺍ ﮏﯾ ﻪﮐ ﺩﺮﮐ ﺖﺑﺎﺛ ﻪﯿﺳﻭﺭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻥﺎﯾﺮﺟ ﺭﺩ ﺮﯿﻣﺍ§!\n§Lﯽﻌﻄﻗ ﺯﻭﺮﯿﭘ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﻭﺍ .ﺖﺳﺍ ﺭﺎﮐﺪﻨﮐ ﻪﭼﺮﮔﺍ ،ﮎﺮﯾﺯ ﯽﺳﺎﯿﺳ§!\n§Lﺩﺍﺪﻧ ﺭﺍﺮﻗ ﺪﯿﻔﺳ ﻪﻧ ﻭ ﺥﺮﺳ ﻪﻧ ﺮﺳ ﺖﺸﭘ ﺍﺭ ﺩﻮﺧ ﻥﺯﻭ ،ﺩﻮﺑ ﻩﺪﺸﻧ§!\n§L،ﻪﻧﺍﺭﻻﺎﺳﻪﺘﺴﯾﺎﺷ ﻭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺩﻭﺪﺤﻣ ﺕﺎﺣﻼﺻﺍ ﺯﺍ ﯼﺍﻪﺘﺴﺑ ﺎﺑ ﻭ§!\n§Lﺢﻠﺻ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺩﺮﮐ ﻊﻓﺩ (ﯽﺘﺨﺳ ﻪﺑ) ﺭﻮﺸﮐ ﻞﺧﺍﺩ ﺭﺩ ﺍﺭ ﺏﻼﻘﻧﺍ§!\n§Lﯼﺍﺮﺑ ﻪﺘﺷﺍﺩ ﻥﺍﻮﺗ ﺭﺩ ﻪﮐ ﯼﺭﺎﮐ ﺮﻫ ﺮﯿﻣﺍ ،ﻥﻮﻨﮐﺎﺗ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ§!\n§Lﻡﻭﺍﺪﻣ ﺖﯾﺎﻤﺣ ﺎﺑ ،ﺖﺳﺍ ﻩﺩﺍﺩ ﻡﺎﺠﻧﺍ ﺕﺍﺯﺎﯿﺘﻣﺍ ﻦﯾﺍ ﻮﻐﻟ ﻭ ﻒﯿﻌﻀﺗ§!\n§Lﺍﺭ ﻭﺍ ﻪﮐ ،ﯼﺎﮐﻮﻟ ﻦﺸﺧ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﻪﻠﯿﺒﻗ ﺲﯿﺋﺭ ،Bek ﻢﯿﻫﺍﺮﺑﺍ§!\n§Lﺎﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺏﻮﺼﻨﻣ ﻭﺮﻤﻠﻗ (ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ) ﻖﯿﻟﺎﺗﺍ ﻥﺍﻮﻨﻋ ﻪﺑ§!\n§Lﻪﮐ ﺖﺳﺍ ﻥﺎﻣﺯ ﻪﻠﺌﺴﻣ ﺎﻬﻨﺗ ،ﺵﺍﻪﻧﺎﯾﺍﺮﮔﺩﺎﯿﻨﺑ ﻩﺎﮕﯾﺎﭘ ﻦﯿﻤﻀﺗ§!\n§Lﺏﻮﮐﺮﺳ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﺲﻧﺎﺷ ﺎﺗ ﺪﻨﮐ ﯽﻓﺎﮐ ﺖﯿﻨﻣﺍ ﺱﺎﺴﺣﺍ ﻥﺎﺧﻢﻟﺎﻋ§!\n§L.ﺪﻨﮐ ﻥﺎﺤﺘﻣﺍ ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺶﺸﮐﺮﺳ ﻥﺎﺘﺳﺩﻭﺮﻓ ﻥﺩﺮﮐ§!"
+ BUK_fayzullah_khodjaev: "ﻑﺍﻪﺟﺍﻮﺧ ﻪﻠﻟﺍﺾﯿﻓ"
+ BUK_fayzullah_khodjaev_leader_desc: "§Lﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﮏﯿﻠﮕﯿﺑ ،ﺍﺭﺎﺨﺑ ﺭﺩ ،1896 ﻦﺋﻭﮊ 1§! §Y:ﺪﻟﻮﺗ§!\n§Lﺍﺭﺎﺨﺑ§!"
+ BUK_sadriddin_ayni: "ﯽﻨﯿﻋ ﻦﯾﺪﻟﺍﺭﺪﺻ"
+ BUK_sadriddin_ayni_leader_desc: "§Lﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﮏﯿﻠﮕﯿﺑ ،ﻩﺭﺎﺘﮐﺎﺳ ﺭﺩ ،1878 ﻞﯾﺭﻭﺁ 15§! §Y:ﺪﻟﻮﺗ§!\n§Lﺍﺭﺎﺨﺑ§!"
+ BUK_ibrahim_bek: "ﮏﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ"
+ BUK_ibrahim_bek_leader_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺭﺎﺼﺣ ﮏﯿﻠﮕﯿﺑ ،ﺵﺎﺘﮐﻮﮐ ﺭﺩ ،1889§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_mulla_abdul_qahhor: "ﺭﺎﻬﻘﻟﺍﺪﺒﻋ ﻼﻣﻼﻣ"
+ BUK_mulla_abdul_qahhor_high_command_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﮏﯿﻠﮕﯿﺑ ،ﺪﻨﮐﺪﯿﻌﺳ ﺭﺩ ،1884§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_shahmurad_khan: "ﻥﺎﺧ ﺩﺍﺮﻣﻩﺎﺷ"
+ BUK_shahmurad_khan_leader_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﮏﯿﻠﮕﯿﺑ ،ﺍﺭﺎﺨﺑ ﺭﺩ ،1910§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_kayumz_mirza: "ﺍﺯﺮﻣﻡﻮﯿﻗ"
+ BUK_kayumz_mirza_advisor_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_nizamaddin_urganji: "ﯽﭽﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ"
+ BUK_nizamaddin_urganji_leader_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺭﺎﺼﺣ ﮏﯿﻠﮕﯿﺑ ،ﺭﺎﺼﺣ ﺭﺩ ،1871§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_usman_khojaev: "ﻑﺍﻪﺟﺍﻮﺧ ﻥﺎﻤﺜﻋ"
+ BUK_usman_khojaev_advisor_desc: "§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻪﻧﺎﻏﺮﻓ ﻥﺎﺘﺳﺍ ،ﺵﻭﺍ ﺭﺩ ،1878§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_munip_pasha: "ﯼﻮﺳﺯﻭﺍ ﺐﯿﻨﻣ ﯽﻔﻄﺼﻣ"
+ BUK_munip_pasha_theorist_desc: "§Lﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻪﯿﻨﻄﻨﻄﺴﻗ ﺖﯾﻻﻭ ،ﻪﯿﻨﻄﻨﻄﺴﻗ ﺭﺩ ،1880§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﻧﺎﻤﺜﻋ§!"
+ BUK_abdusalim_dekhkanbaev: "ﻒﯾﺎﺑﻥﺎﻘﻫﺩ ﻢﻠﺴﻟﺍﺪﺒﻋ"
+ BUK_abdusalim_dekhkanbaev_high_command_desc: "§L،ﻪﻧﺎﻏﺮﻓ ﻥﺎﺘﺳﺍ ،ﯼﺯﻮﮐﺮﺷﺁ ﺭﺩ ،1906 ﺮﺒﺘﮐﺍ 26§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!"
+ BUK_eshon_khan: "ﻥﺎﺧ ﻥﻮﺷﺍ"
+ BUK_eshon_khan_high_command_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_abdurauf_fitrat: "ﺕﺮﻄﻓ ﻑﻮﺋﺮﻟﺍﺪﺒﻋ"
+ BUK_abdurauf_fitrat_sic_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﮏﯿﻠﮕﯿﺑ ،ﺍﺭﺎﺨﺑ ﺭﺩ ،1885§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_akmal_ikramov: "ﻑﺍﻡﺍﺮﮐﺍ ﻞﻤﮐﺍ"
+ BUK_akmal_ikramov_advisor_desc: "§Lﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﺎﯾﺭﺩﺮﯿﺳ ﻥﺎﺘﺳﺍ ،ﺪﻨﮑﺷﺎﺗ ﺭﺩ ،1898 ﺮﺒﻣﺎﺘﭙﺳ§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ§!"
+ BUK_mahmudkhodja_behbudiy: "ﯼﺩﻮﺒﻬﺑ ﻪﺟﺍﻮﺧﺩﻮﻤﺤﻣ"
+ BUK_mahmudkhodja_behbudiy_leader_desc: "§L،ﺪﻨﻗﺮﻤﺳ ﻥﺎﺘﺳﺍ ،ﺪﻨﻗﺮﻤﺳ ﺭﺩ ،1875 ﻪﯾﻮﻧﺍﮊ 20§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!"
+ BUK_yuldash_akhunbabaev: "ﻒﯾﺎﺑﺎﺑﻥﻮﺧﺁ ﺵﺍﺪﻟﻮﯾ"
+ BUK_yuldash_akhunbabaev_sic_desc: "§L،ﻪﻧﺎﻏﺮﻓ ﻥﺎﺘﺳﺍ ،ﺭﺍﺯﺎﺑﯼﻮﺟ ﺭﺩ ،1885 ﻪﯿﺋﻭﮊ 13§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!"
+ BUK_ivan_belyayev: "ﻒﯾﺎﯿﻠﺑ ﻥﺍﻮﯾﺍ"
+ BUK_ivan_belyayev_theorist_desc: "§L،ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ،ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﺭﺩ ،1875§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!"
+ BUK_alla_nazar: "ﺮﻈﻧ ﻪﻠﻟﺍ"
+ BUK_alla_nazar_high_command_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_umar_khan: "ﻥﺎﺧ ﺮﻤﻋ"
+ BUK_umar_khan_advisor_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_alat_nalvan_ilmirzaev: "ﻒﯾﺍﺯﺮﯿﻤﻠﯾﺍ ﻥﺍﻮﻟﺎﻧ ﺕﻻﺍ"
+ BUK_alat_nalvan_ilmirzaev_advisor_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_aleksandr_miller: "ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ"
+ BUK_aleksandr_miller_advisor_desc: "§L،ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ،ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﺭﺩ ،1868§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!"
+ BUK_khaidar_khoja_mirbadalev: "ﻒﯿﻟﺍﺪﺑﺮﯿﻣ ﻪﺟﺍﻮﺧﺭﺪﯿﺣ"
+ BUK_khaidar_khoja_mirbadalev_advisor_desc: "§Lﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﮒﺭﻮﺒﻧﺭﻭﺍ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ،ﮒﺭﻮﺒﻧﺭﻭﺍ ﺭﺩ ،1864§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ§!"
+ BUK_rakhim_khan: "ﻥﺎﺧ ﻢﯿﺣﺭ"
+ BUK_rakhim_khan_army_chief_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_mirza_nasrullah: "ﻪﻠﻟﺍﺮﺼﻧ ﺍﺯﺮﯿﻣ"
+ BUK_mirza_nasrullah_advisor_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺰﺒﺳﺮﻬﺷ ﮏﯿﻠﮕﯿﺑ ،ﺰﺒﺳﺮﻬﺷ ﺭﺩ ،1860§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_munawwar_qori: "ﯼﺭﺎﻗ ﺭﻮﻨﻣ"
+ BUK_munawwar_qori_sic_desc: "§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﺎﯾﺭﺩﺮﯿﺳ ﻥﺎﺘﺳﺍ ،ﺪﻨﮑﺷﺎﺗ ﺭﺩ ،1878§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_muhiddin_mansurov: "ﻑﻭﺭﻮﺼﻨﻣ ﻦﯾﺪﻟﺍﯽﺤﻣ"
+ BUK_muhiddin_mansurov_sic_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_shirinsho_shotemur: "ﺭﻮﻤﯿﺗﻮﺷ ﻩﺎﺷﻦﯾﺮﯿﺷ"
+ BUK_shirinsho_shotemur_advisor_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﻥﺎﺷﻭﺭ ﮏﯿﻠﮕﯿﺑ ﺭﺩ ،1899 ﺮﺒﻣﺎﺳﺩ 1§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_nisar_muhammad_yousafzai: "ﯼﺯﻒﺳﻮﯾ ﺪﻤﺤﻣ ﺭﺎﺜﻧ"
+ BUK_nisar_muhammad_yousafzai_advisor_desc: "§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺏﺎﺠﻨﭘ ﻥﺎﺘﺳﺍ ،ﯽﺑﺍﻮﺻ ﺭﺩ ،1897§! §Y:ﺪﻟﻮﺗ§!"
+ BUK_amin_niyazov: "ﻑﻭﺯﺎﯿﻧ ﻦﯿﻣﺍ"
+ BUK_amin_niyazov_advisor_desc: "§Lﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻪﻧﺎﻏﺮﻓ ﻥﺎﺘﺳﺍ ،ﻪﻧﺎﻏﺮﻓ ﺭﺩ ،1903 ﺮﺒﻣﺍﻮﻧ 7§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ§!"
+ BUK_socialist_military_council: "ﯽﺑﻼﻘﻧﺍ ﯼﺍﺭﻮﺷ"
+ BUK_socialist_military_council_army_chief_desc: "§Lﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﺍﺭﺎﺨﺑ ﮏﯿﻠﮕﯿﺑ ،ﺍﺭﺎﺨﺑ ﺭﺩ§! §Y:ﺲﯿﺳﺄﺗ§!"
+ BUK_filipp_panov: "ﻑﻮﻧﺎﭘ ﭗﯿﻠﯿﻓ"
+ BUK_filipp_panov_sic_desc: "§Lﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻥﻮﺳﺮﺧ ﻥﺎﺘﺳﺍ ،ﻒﯾﻻﻮﮑﯿﻧ ﺭﺩ ،1870 ﺮﺒﺘﮐﺍ 11§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ§!"
+ BUK_veli_kayyum_khan: "ﻥﺎﺧﻡﻮﯿﻗ ﯽﻟﻭ"
+ BUK_veli_kayyum_khan_advisor_desc: "§L،ﺎﯾﺭﺩﺮﯿﺳ ﻥﺎﺘﺳﺍ ،ﺪﻨﮑﺷﺎﺗ ﺭﺩ ،1904 ﻪﯿﺋﻭﮊ 15§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!"
+
+ BUK_theory_of_action_theorist_desc: ""
+
+### Focus ###
+ BUK_focus: "ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ [BUK.GetName]"
+
+ BUK_parade_the_lashkarya: "ﻥﺎﯾﺮﮑﺸﻟ ﻩﮊﺭ"
+ BUK_parade_the_lashkarya_desc: "ﯼﺎﻫﺮﮑﺸﻟ ﺯﺍ ﻥﻮﮕﻤﻫﺎﻧ ﯽﺒﯿﮐﺮﺗ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﺍﺭﺎﺨﺑ ﺖﺑﺎﺛ «ﺶﺗﺭﺍ»\nﺎﻣﺍ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ﺬﻏﺎﮐ ﯼﻭﺭ ﻪﮐ ﺖﺳﺍ ﯽﻟﺎﯿﺧ ﯼﺎﻫﺶﺗﺭﺍ ﻭ ﻦﺸﺧ\nﻥﺎﻫﺪﻧﺎﻣﺮﻓ ﻭ ﻥﺍﺮﯾﺪﻣ ﺏﺎﺴﺣ ﻪﺑ ﺍﺭ ﻝﻮﭘ ﺎﻓﺮﺻ ﻭ ﺪﻧﺭﺍﺪﻧ ﯼﺯﺎﺑﺮﺳ\nﻪﮐ ﺍﺭ ﯽﯾﺎﻫﺪﺣﺍﻭ ﺩﻭﺪﻌﻣ ﻥﺁ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻨﻨﮐﯽﻣ ﺮﯾﺯﺍﺮﺳ ﻥﺍﺪﺟﻭﯽﺑ\n- ﻦﯿﺸﻧﺮﯿﻣﺍ ﻥﺎﺸﺧﺭﺩ ﻭ ﮏﯿﺷ ﻥﺎﮕﺒﺨﻧ ﻥﺁ ﯽﻨﻌﯾ - ﺪﻨﺘﺴﻫ ﺎﻨﺜﺘﺳﺍ\n.ﻢﯿﻫﺩ ﻥﺎﺸﻧ"
+
+ BUK_meet_with_cotton_barons: "ﻪﺒﻨﭘ ﯼﺎﻫﻥﻭﺭﺎﺑ ﺎﺑ ﺭﺍﺪﯾﺩ"
+ BUK_meet_with_cotton_barons_desc: "،ﺍﺭﺎﺨﺑ ﮒﺭﺍ ﻩﻮﮑﺷﺎﺑ ﯼﺎﻫﯽﺷﺍﺮﺗﮓﻨﺳ ﻭ ﺭﺍﺩﻕﺎﻃ ﯼﺎﻫﻒﻘﺳ ﺯﺍ ﺭﻭﺩ ﻪﺑ\nﻥﺍﺩﺮﻣ ﻦﯾﺮﺗﺫﻮﻔﻧ ﺎﺑ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻥﺎﺑﺰﯿﻣ ﯽﯾﺎﭘﻭﺭﺍ ﮏﭼﻮﮐ ﻪﻧﺎﺧ ﮏﯾ\nﯼﺎﻫﻕﺎﺗﺍ ﺭﺩ ﻪﺒﻨﭘ ﺖﻌﻨﺻ ﮒﺭﺰﺑ ﯼﺎﻫﻝﻮﻏ ﻦﯾﺍ .ﺖﺳﺍ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ\nﺕﺎﻬﺟ ﯼﺭﺎﯿﺴﺑ ﺯﺍ ﻭ ﺪﻨﻨﮐﯽﻣ ﻝﺪﺟ ﻭ ﺚﺤﺑ ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﺩﻭﺩ ﺯﺍ ﺮﭘ\nﺕﺭﺎﺠﺗ ﯼﺎﻫﺰﯿﻣ ﻭ ﺎﻫﻪﻣﺎﻧﺯﺍﺮﺗ ﯼﻭﺭ ﺍﺭ ﻭﺮﻤﻠﻗ ﯼﺩﺎﺼﺘﻗﺍ ﺖﺷﻮﻧﺮﺳ\nﻪﺘﺷﺍﺩ ﺎﻫﻥﺁ ﺎﺑ ﯼﺭﺍﺪﯾﺩ ﻪﮐ ﺖﺳﺍ ﻥﺁ ﺖﻗﻭ .ﺪﻨﻧﺯﯽﻣ ﻢﻗﺭ ﺩﻮﺧ\n.ﻢﯿﺷﺎﺑ"
+
+ BUK_reaffirm_emergency_taxes: "ﯼﺭﺍﺮﻄﺿﺍ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ ﺩﺪﺠﻣ ﺪﯿﯾﺄﺗ"
+ BUK_reaffirm_emergency_taxes_desc: "ﺯﺍ ﯼﺍﻪﻋﻮﻤﺠﻣ ﺎﻣ ﻥﺍﺮﯾﺯﻭ ،ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﻥﺍﺮﺤﺑ ﺝﻭﺍ ﺭﺩ\nﻦﯾﺍ ﻪﺑ ،ﺪﻧﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻫﻻﺎﮐ ﺮﺑ ﺍﺭ ﯼﺭﺍﺮﻄﺿﺍ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ\nﺭﺩ .ﺩﻮﺷ ﺮﺗﻥﺭﺪﻣ ﯽﺸﺗﺭﺍ ﻪﺑ ﺮﺠﻨﻣ ﯽﻣﺎﻈﻧ ﻪﺟﺩﻮﺑ ﻪﺑ ﮎﻮﺷ ﻪﮐ ﺪﯿﻣﺍ\n،ﺖﺳﺍ ﻩﺪﻧﺎﻣ ﺪﮐﺍﺭ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﯼﺎﻫﺵﻼﺗ ﻪﮐ ﯽﻟﺎﺣ\nﯼﺭﻭﺮﺿ ﺎﻣ ﺖﻟﻭﺩ ﻩﺮﻣﺯﻭﺭ ﺕﺎﯿﻠﻤﻋ ﯼﺍﺮﺑ ﻩﺪﻣﺁ ﺖﺳﺩ ﻪﺑ ﻩﺯﺎﺗ ﺕﻭﺮﺛ\nﺏﻮﺒﺤﻣﺎﻧ ﺮﮕﯾﺩ ﻝﺎﺳ ﮏﯾ ﯼﺍﺮﺑ ﺎﻫﺕﺎﯿﻟﺎﻣ ﻦﯾﺍ ﻪﻣﺍﺩﺍ .ﺖﺳﺍ ﻩﺩﻮﺑ\n.ﺖﺳﺍ ﯼﺭﻭﺮﺿ ﺎﻣﺍ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ"
+
+ BUK_untangling_the_administration: "ﯼﺭﺍﺩﺍ ﯼﺎﻫﻩﺮﮔ ﻥﺩﺮﮐ ﺯﺎﺑ"
+ BUK_untangling_the_administration_desc: "ﯽﯾﺍﺭﺎﮐ ،ﺖﺳﺍ ﺎﻣ ﺖﻟﻭﺩ ﻥﺩﺭﻮﺧ ﻝﺎﺣ ﺭﺩ ﯼﺩﺎﻬﻧ ﯽﮔﺪﯿﺳﻮﭘ ﻝﺎﺳ ﺎﻫﺪﺻ\nﻭ ﺩﺎﺴﻓ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ ﺎﻣ ﻭ ﺪﻨﮐﯽﻣ ﻪﻔﺧ ﺍﺭ ﺎﻣ ﺖﯾﺮﯾﺪﻣ\nﺶﯿﺑ ﻥﺎﺳﺎﻨﺷﺭﺎﮐ ﻭ ﺍﺭﻮﺷ ﯼﺎﻀﻋﺍ .ﺩﺯﺎﺳﯽﻣ ﺮﯾﺬﭘﺐﯿﺳﺁ ﺖﯾﺮﯾﺪﻣﺀﻮﺳ\nﺍﺭ ﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ﺪﻨﻧﺍﻮﺘﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﻥﺍﻮﺗﺎﻧ ﻭ ﻒﯿﻌﺿ ﺪﺣ ﺯﺍ\nﺪﻧﺍﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﺎﻣ ﺖﻟﻭﺩ ﺭﺩ ﯽﻧﺎﺴﮐ ﺯﻮﻨﻫ ﺎﻣﺍ ،ﺪﻨﺸﮑﺑ ﺶﻟﺎﭼ ﻪﺑ\nﺮﺷ ﺯﺍ ﻥﺪﺷ ﺹﻼﺧ ﯼﺍﺮﺑ ﻩﺍﺭ ﻦﯾﺮﺘﻬﺑ ،ﺕﺎﻗﻭﺍ ﯽﻫﺎﮔ ﺪﻨﻤﻬﻓﯽﻣ ﻪﮐ\n.ﺖﺳﺎﻫﻥﺁ ﻪﻤﻫ ﺮﺳ ﺮﺑ ﻥﺪﯿﺑﻮﮐ ﺎﻓﺮﺻ ﺎﻫﺵﻮﻣ ﻡﻮﺠﻫ"
+
+ BUK_shuffle_the_builders: "ﻥﺎﮔﺪﻧﺯﺎﺳ ﯼﺍﺭﻮﺷ ﺭﺩ ﻝﻮﺤﺗ ﻭ ﺮﯿﯿﻐﺗ"
+ BUK_shuffle_the_builders_desc: "ﺯﺍ ﻥﺩﺮﺑ ﺕﺬﻟ ﯼﺍﺮﺑ ﻦﺘﺷﺍﺬﮔ ﺖﻗﻭ ﻥﻭﺪﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﯽﻤﮐ ﺩﺍﺮﻓﺍ\nﯼﺮﺘﻤﮐ ﺩﺍﺪﻌﺗ ﺎﻣﺍ ،ﺪﻨﻨﮐ ﺮﻔﺳ ﺎﺠﻧﺁ ﻪﺑ ﺍﺭﺎﺨﺑ ﯼﺭﺎﻤﻌﻣ ﺖﻤﻈﻋ\nﯽﻧﺎﺘﺳﺎﺑ ﺯﺍ ﺮﯿﻏ ﯼﺰﯿﭼ ﺮﻫ ﺮﻬﺷ ﮒﺭﺰﺑ ﺭﺎﺛﺁ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺎﻋﺩﺍ\nﺩﻮﺑ ﺮﻫﺎﻣ ﻥﺍﺮﮔﺭﺎﮐ ﺯﺍ ﯽﻤﺳﺭﺮﯿﻏ ﯽﻫﻭﺮﮔ ﻥﺎﮔﺪﻧﺯﺎﺳ ﯼﺍﺭﻮﺷ .ﺪﻨﺘﺴﻫ\n.ﺪﻧﺩﻮﺑ ﻩﺪﻣﺁ ﻢﻫ ﺩﺮﮔ ﺕﺎﺣﻼﺻﺍ ﻥﺍﺭﻭﺩ ﻁﺎﻘﻧ ﻦﯾﺮﺗﮏﯾﺭﺎﺗ ﺭﺩ ﻪﮐ\nﺖﻟﻭﺩ ﻝﻮﭘ ﺎﺑ ﻪﮐ ﺪﻨﺘﺴﯿﻧ ﻮﻟﺍﺯ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﺎﻫﻥﺁ ﺯﻭﺮﻣﺍ\n.ﺪﻧﻮﺷﯽﻣ ﻕﺎﭼ"
+
+ BUK_expand_the_cotton: "ﻪﺘﺴﮑﺷﺭﻭ ﻪﺒﻨﭘ ﻉﺭﺍﺰﻣ ﺪﯾﺮﺧ"
+ BUK_expand_the_cotton_desc: "ﺖﻓﺎﯾ ﺎﻣ ﻭﺮﻤﻠﻗ ﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺰﯿﺨﻠﺻﺎﺣ ﯼﺎﻫﻦﯿﻣﺯ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\n.ﻢﯿﻨﯿﺑﯽﻤﻧ ﺩﻮﺧ ﯼﺯﺭﻭﺎﺸﮐ ﯼﺎﻫﻦﯿﻣﺯ ﺯﺍ ﯽﻧﺍﺪﻨﭼ ﺪﻣﺁﺭﺩ ،ﺩﻮﺷﯽﻣ\nﯽﺘﺒﺜﻣ ﺞﯾﺎﺘﻧ ﻪﺒﻨﭘ ﺕﻻﻮﺼﺤﻣ ﺭﺩ ﻪﯿﺳﻭﺭ ﻩﺩﺮﺘﺴﮔ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ\nﻥﺎﻧﺎﻤﻬﻣ ،ﯽﻧﺎﻬﺟ ﯼﺎﻫﺭﺍﺯﺎﺑ ﺭﺩ ﺖﯿﻌﻄﻗ ﻡﺪﻋ ﺎﺑ ﺎﻣﺍ ،ﺖﺳﺍ ﻪﺘﺷﺍﺩ\nﺎﭘ ﻭ ﺖﺳﺩ ﺩﻮﺧ ﻥﺍﺭﺎﮑﺒﻠﻃ ﯼﺎﻫﯽﻫﺪﺑ ﺖﺧﺍﺩﺮﭘ ﯼﺍﺮﺑ ﺎﻣ ﻡﺮﺘﺤﻣ\nﺐﺳﺎﻨﻣ ﯼﺍﻪﯿﺷﺎﺣ ﻉﺭﺍﺰﻣ ﻦﯾﺍ ﺯﺍ ﯽﺧﺮﺑ ﺪﯾﺮﺧ ﯼﺍﺮﺑ ﻥﺎﻣﺯ .ﺪﻨﻧﺯﯽﻣ\nﯽﺿﺍﺭﺎﻧ ﻮﮑﺴﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﯽﺗﺎﻣﺍﺪﻗﺍ ﻦﯿﻨﭼ ﺮﮔﺍ ﯽﺘﺣ ،ﺖﺳﺍ\n.ﺪﻨﮐ"
+
+ BUK_silk_road_sisters: "ﻢﺸﯾﺮﺑﺍ ﻩﺩﺎﺟ ﺮﻫﺍﻮﺧ ﻭﺩ"
+ BUK_silk_road_sisters_desc: "ﺍﺭﺎﺨﺑ ،ﺖﺷﺬﮔﯽﻣ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﺯﺍ ﻪﮐ ﯼﺍﻩﺭﺎﻗﺍﺮﻓ ﺕﺭﺎﺠﺗ ﺝﻭﺍ ﺭﺩ\nﺯﺍ ﺲﭘ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺪﻧﺩﻮﺑ ﺎﻫﭗﺘﺳﺍ ﮒﺭﺰﺑ ﺮﻫﺍﻮﺟ ﻭﺩ ﺪﻨﻗﺮﻤﺳ ﻭ\nﻭ ﻪﻘﻄﻨﻣ ﺭﺩ ﯽﻣﻼﺳﺍ ﺖﻣﻮﮑﺣ ﺰﮐﺮﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﺪﻨﻗﺮﻤﺳ ،ﻥﺁ\nﺎﺗ ﻪﺘﻓﺮﮔ ﻢﻠﺴﻣ ﻮﺑﺍ ﺯﺍ ﺭﻮﻬﺸﻣ ﻥﺎﻤﮐﺎﺣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻩﺎﮕﺘﻣﺎﻗﺍ\nﻪﺘﺴﯾﺎﺷ ﻪﮐ ﺍﺭ ﯽﻣﺍﺮﺘﺣﺍ ﺮﻬﺷ ﻦﯾﺍ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ .ﺖﻓﺎﯾ ﺭﻮﻤﯿﺗ ﺩﻮﺧ\nﺎﻄﻋﺍ ،ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﻊﺑﺎﺗ ﺎﻣﺍ ﺭﺎﺘﺨﻣﺩﻮﺧ ﯽﺸﺨﺑ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﺖﺳﺍ ﻥﺁ\n.ﻢﯿﻨﮐ"
+
+ BUK_the_emirs_right_hand: "ﺮﯿﻣﺍ ﺖﺳﺍﺭ ﺖﺳﺩ"
+ BUK_the_emirs_right_hand_desc: "ﻪﺑ ﺖﺨﺗ ﺯﺍ ﺍﺭ ﺎﻣ ﺮﯿﻣﺍ ﺎﺗ ﺩﺮﮐ ﺪﯾﺪﻬﺗ ﺥﺮﺳ ﺮﻄﺧ ﻪﮐ ﯽﻧﺎﻣﺯ ﺯﺍ\nﻭ ﮏﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ ،ﯼﺎﮐﻮﻟ ﺮﺒﻫﺭ ﻥﺎﯿﻣ ﯽﻤﯾﺪﻗ ﺖﺑﺎﻗﺭ ،ﺪﺸﮑﺑ ﺮﯾﺯ\nﺍﺭ ﺍﺭﺎﺨﺑ ﻪﮐ ﯽﻧﺎﺴﮐ ﻪﯿﻠﻋ ﻪﻧﺎﯾﺍﺮﮔﻞﻤﻋ ﺩﺎﺤﺗﺍ ﮏﯾ ﻪﺑ ﻥﺎﺧﻢﻟﺎﻋ\nﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻢﯿﻫﺍﺮﺑﺍ .ﺖﺳﺍ ﻩﺪﺷ ﻞﯾﺪﺒﺗ ﺪﻨﺷﻭﺮﻓﯽﻣ ﻥﺎﻄﯿﺷ ﻪﺑ\nﺖﻤﯿﻗﯽﺑ ﯼﺪﺤﺘﻣ ،ﻦﻣﺆﻣ ﻥﺎﻤﻠﺴﻣ ﮏﯾ ﻭ ﻩﺪﺷﺕﺎﺒﺛﺍ ﯽﻣﺎﻈﻧ ﻩﺪﻧﺎﻣﺮﻓ\nﻩﺎﮕﯾﺎﺟ ﯼﺎﻘﺗﺭﺍ ﺭﺩ ﺍﺭ ﻥﺁ ﺎﻣ ﻪﮐ ﯽﺸﻘﻧ ،ﺖﺳﺍ ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﯼﺍﺮﺑ\nﻦﺷﻭﺭ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ ﺮﮕﯾﺩ ﯼﺎﻫﺖﯿﻌﻗﻮﻣ ﻡﺎﻤﺗ ﺯﺍ ﺮﺗﻻﺎﺑ ﻖﯿﻟﺎﺗﺍ\n.ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ"
+
+ BUK_strengthen_the_militias: "ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺖﯾﻮﻘﺗ"
+ BUK_strengthen_the_militias_desc: "ﻩﺩﻮﺑ ﯽﯾﺎﺘﺳﻭﺭ ﻪﻔﯿﻇﻭ ﻥﺍﺯﺎﺑﺮﺳ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ﺎﻣ ﺶﺗﺭﺍ ﯽﻠﺻﺍ ﻪﺘﺴﻫ\nﺵﻮﮔ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﺗ ﺪﻧﻮﺷﯽﻣ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻥﺍﺮﺤﺑ ﻥﺎﻣﺯ ﺭﺩ ﻪﮐ ﺪﻧﺍ\nﻪﮐ ﺖﺳﺎﻫﻝﺎﺳ .ﺪﻨﻨﮐ ﺖﻣﺪﺧ ﻩﺰﯿﮕﻧﺍﯽﺑ ﻥﺍﺯﺎﺑﺮﺳ ﻭ ﻞﯿﻣﯽﺑ ﭖﻮﺗﻮﺗ\n،ﻢﯾﺍﻩﺩﺍﺪﻧ ﻡﺎﺠﻧﺍ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺭﺩ ﺎﻧﺍﻮﺗ ﻥﺍﺩﺮﻣ ﺯﺍ ﯽﻘﯿﻗﺩ ﺵﺭﺎﻤﺷ\nﺭﺩ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺮﺗﮎﺮﯾﺯ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ﺯﺍ ﯽﺧﺮﺑ ﻪﮐ ﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ\nﻞﺑﺎﻗﺮﯿﻏ ﻦﯾﺍ .ﺪﻨﻨﮐ ﺏﺎﻨﺘﺟﺍ ﯼﺯﺎﺑﺮﺳ ﺯﺍ ﯼﺮﯿﮔﺭﺩ ﺯﻭﺮﺑ ﺕﺭﻮﺻ\n.ﺖﺳﺍ ﻝﻮﺒﻗ"
+
+ BUK_reform_professional_army: "ﯼﺍﻪﻓﺮﺣ ﺶﺗﺭﺍ ﺡﻼﺻﺍ"
+ BUK_reform_professional_army_desc: "ﺯﺍ ﯼﺍﻪﻋﻮﻤﺠﻣ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ،«ﻥﺎﯾﺮﮑﺸﻟ» ،ﺍﺭﺎﺨﺑ ﯽﻤﺋﺍﺩ ﺶﺒﺗﺭﺍ\nﺯﺍ ﺮﺗﯼﻮﻗ ﯽﯾﻭﺮﯿﻧ ﺮﻫ ﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﯼﺍﺮﺑ ﻪﮐ ﺖﺴﯿﻧ ﻥﺎﻧﺎﺑﺯﺮﻣ\nﺕﺎﺣﻼﺻﺍ .ﺪﻨﺘﺴﻫ ﺐﺳﺎﻨﻣﺎﻧ ﺶﮐﺮﺳ ﻥﺎﻧﺎﻘﻫﺩ ﺎﯾ ﺩﺮﺴﻟﺩ ﻥﺎﻧﺰﻫﺍﺭ\nﻥﺭﺪﻣ ﯼﺎﻫﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﻪﺑ ﯽﺘﻨﻄﻠﺳ ﺶﺗﺭﺍ ﻥﺪﻧﺎﺳﺭ ﯼﺍﺮﺑ ﯼﺍﻩﺩﺮﺘﺴﮔ\nﻩﺪﻨﯾﺍﺰﻓ ﺖﻣﻭﺎﻘﻣ ﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﺭﺩ ﻩﮋﯾﻭﻪﺑ ،ﺖﺳﺍ ﺯﺎﯿﻧ ﺩﺭﻮﻣ\n.ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﺮﺗﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯼﺎﻀﻋﺍ"
+
+ BUK_expand_our_fortifications: "ﺩﻮﺧ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﺵﺮﺘﺴﮔ"
+ BUK_expand_our_fortifications_desc: "ﻦﯿﻣﺍﺩﺎﻣ ،ﯽﻏﺎﯾ ﺭﻻﺎﺳﮓﻨﺟ ﻂﺳﻮﺗ ﺎﻣ ﯽﻟﺎﻤﺷ ﺯﺮﻣ ،ﻪﺘﺷﺬﮔ ﻪﻫﺩ ﺭﺩ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ ﻩﺪﺷ ﺪﯾﺪﻬﺗ ،ﺖﺳﺍ ﺪﻨﻗﺮﻤﺳ ﺕﻭﺮﺛ ﻪﻨﺸﺗ ﻪﮐ ،ﮏﯿﺑ\nﻪﮕﻧ ﺖﯿﻨﻣﺍ ﺭﺩ ﺍﺭ ﺎﻣ ﻥﻮﻨﮐ ﺎﺗ ﺎﻣ ﺱﻭﺭ ﻥﺎﯿﻣﺎﺣ ﺐﻗﺍﺮﻣ ﻢﺸﭼ\nﯼﺍﻪﻋﻮﻤﺠﻣ .ﻢﯾﺮﯿﮕﺑ ﺩﻮﺧ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺭﻮﻣﺍ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺍ ﻪﺘﺷﺍﺩ\nﻪﯾﺎﺴﻤﻫ ﺭﺎﻬﻣ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﺎﻣ ﯽﻟﺎﻤﺷ ﺯﺮﻣ ﻝﻮﻃ ﺭﺩ ﺎﻫﻩﺎﮕﺳﺎﭘ ﺯﺍ\nﺩﻮﺧ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺎﺗ ﺩﺮﺨﺑ ﻥﺎﻣﺯ ﺎﻣ ﯼﺍﺮﺑ ﻭ ﺪﻨﮐ ﮏﻤﮐ ﺎﻣ ﺯﻭﺎﺠﺘﻣ\n.ﻢﯿﻨﮐ ﺞﯿﺴﺑ ﺍﺭ"
+
+ BUK_refurbish_artillery: "ﯽﻧﺎﺘﺳﺎﺑ ﻪﻧﺎﺨﭘﻮﺗ ﯼﺯﺎﺳﺯﺎﺑ"
+ BUK_refurbish_artillery_desc: "ﺍﺭﺎﺨﺑ ﺯﺍ ﺮﺗﺮﯿﻘﻓ ﯽﻤﮐ ﯼﺎﻫﻥﺎﮑﻣ ﻭ ﺖﺳﺍ ﺭﺎﮑﺘﺑﺍ ﻪﯾﺎﻣ ﺮﻘﻓ\nﺭﺩ ﻦﻤﮐﺮﺗ ﻞﯾﺎﺒﻗ ﻥﺩﺮﮐ ﻕﺮﻔﺘﻣ ﯼﺍﺮﺑ ﭖﻮﺗ ﮏﯾ ﻪﮑﻨﯾﺍ ﻑﺮﺻ .ﺪﻨﺘﺴﻫ\nﭖﻮﺗ ﻥﺎﻤﻫ ﻪﮐ ﺖﺴﯿﻧ ﺎﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ،ﺖﺳﺍ ﻩﺪﺷ ﻩﺩﺎﻔﺘﺳﺍ 1762 ﻝﺎﺳ\nﯽﻤﯾﺪﻗ ﯼﺎﻫﺭﺎﺒﻧﺍ ﺎﻣ .ﺪﻨﮐ ﻕﺮﻔﺘﻣ ﺍﺭ ﺯﻭﺮﻣﺍ ﯼﺎﻫﻦﻤﮐﺮﺗ ﺪﻧﺍﻮﺗﯽﻤﻧ\nﯼﺎﻫﺪﺣﺍﻭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻥﺎﮑﻣﺍ ﺪﺣ ﺎﺗ ﺎﺗ ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﯼﺯﺎﺳﺯﺎﺑ ﺍﺭ\nﺯﺍ ﺮﮔﺍ ﯽﺘﺣ ،ﻢﯿﻨﮐ ﺰﻬﺠﻣ ﻦﯿﮕﻨﺳ ﺶﺗﺁ ﺯﺍ ﯽﻠﮑﺷ ﻪﺑ ﺍﺭ ﺩﻮﺧ\n.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻪﻠﺻﺎﻓ ﺭﺎﯿﺴﺑ ﻥﺭﺪﻣ ﯼﺎﻫﺩﺭﺍﺪﻧﺎﺘﺳﺍ"
+
+ BUK_reassess_our_military: "ﺩﻮﺧ ﯽﻣﺎﻈﻧ ﺖﯿﻌﻗﻮﻣ ﺩﺪﺠﻣ ﯽﺑﺎﯾﺯﺭﺍ"
+ BUK_reassess_our_military_desc: "ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺎﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻭﺮﯿﻧ ﯽﻤﺳﺭ ﻊﺿﻮﻣ ﻪﮐ ﺖﺳﺎﻫﻝﺎﺳ\nﺎﺑ .ﺪﻨﺷﺎﺑ ﺎﻣ ﺱﻭﺭ ﻥﺎﯿﻣﺎﺣ ﯽﮑﻤﮐ ﯼﺎﻫﻭﺮﯿﻧ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﺪﯾﺎﺒﻧ\nﺭﺩ ﺭﻻﺎﺳﮓﻨﺟ ﺲﻔﻧ ﻪﺑ ﺩﺎﻤﺘﻋﺍ ﻭ ﺎﭘﻭﺭﺍ ﺭﺩ ﻉﺎﺿﻭﺍ ﻥﺪﺷ ﻡﺮﮔ\nﮎﺎﻨﺳﺮﺗ ﻭ ﺪﯾﺪﺟ ﺖﯿﻌﻗﺍﻭ ﮏﯾ ﺎﺑ ﻢﯾﻮﺷ ﺭﻮﺒﺠﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﻥﺎﺘﺴﮐﺮﺗ\n،ﺪﻨﻨﮐ ﯽﯾﺎﻤﯿﭙﻫﺍﺭ ﺏﻮﻨﺟ ﺖﻤﺳ ﻪﺑ ﺎﻫﯽﭼﺎﻤﺴﺑ ﺮﮔﺍ .ﻢﯾﻮﺷ ﻭﺮﺑﻭﺭ\n.ﺪﺷﺎﺑ ﺎﻣ ﺩﻮﺧ ﻩﺪﻬﻋ ﺮﺑ ﻼﻣﺎﮐ ﺖﺳﺍ ﻦﮑﻤﻣ ﻥﺎﻤﯾﺎﻫﻪﻧﺎﺧ ﺯﺍ ﻉﺎﻓﺩ"
+
+ BUK_import_foreign_expertise: "ﯽﺟﺭﺎﺧ ﺺﺼﺨﺗ ﺕﺍﺩﺭﺍﻭ"
+ BUK_import_foreign_expertise_desc: "ﺖﻘﯿﻘﺣ ،ﺖﺳﺍ ﻩﺪﻨﻨﮐﺪﯿﻣﺍﺎﻧ ﺎﻣ ﺖﻟﻭﺩ ﯼﺍﺮﺑ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻢﯾﺍﻪﺘﺴﺑﺍﻭ ﻥﺎﮕﻧﺎﮕﯿﺑ ﻪﺑ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺍﺮﺟﺎﻣ\nﺖﻟﻭﺩ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﻭ ﻢﯿﻨﮐ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﺩﻮﺧ ﯽﻌﯿﺒﻃ ﺕﻭﺮﺛ ﺯﺍ ﺎﺗ\nﻭ ﯼﺭﻭﺎﻨﻓ ﺩﻭﺭﻭ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻨﮐ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ ﺍﺭ ﺩﻮﺧ\nﻪﺑ ﺝﺭﺎﺧ ﺯﺍ ﻥﺎﺸﺧﺭﺩ ﯼﺎﻫﻦﻫﺫ ﻪﺑ ﺯﺎﯿﻧ ،ﯽﺟﺭﺎﺧ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ\nﯼﺎﻫﻦﻟﺎﺳ ﺭﺩ ﮒﺭﺰﺑ ﺮﯿﻣﺍ ﺩﻮﺧ ﺎﯾﺁ ،ﻪﺘﺷﺬﮔ ﻦﯾﺍ ﺯﺍ .ﺪﯾﺁﯽﻣ ﺩﻮﺟﻭ\n؟ﺩﺮﮑﻧ ﻞﯿﺼﺤﺗ ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﻑﺮﺑ ﺯﺍ ﻩﺪﯿﺷﻮﭘ"
+
+ BUK_recall_mission_to_kostantiniye: "«ﻥﺍﻮﺟ ﯼﺎﻫﮎﺮﺗ» ﺞﯾﻭﺮﺗ"
+ BUK_recall_mission_to_kostantiniye_desc: "ﯼﺮﯿﮔﺩﺎﯾ ﯼﺍﺮﺑ ﺎﻣ ﻥﺍﺮﺴﻓﺍ ﻦﯾﺮﺗﻪﺘﺴﺟﺮﺑ ﺯﺍ ﯽﺧﺮﺑ ،ﺶﯿﭘ ﻝﺎﺳ ﺪﻨﭼ\nﺮﻔﺳ ﯽﻧﺎﻤﺜﻋ ﺖﺨﺘﯾﺎﭘ ﻪﺑ ﺎﺗ ﺪﻧﺪﺷ ﺕﻮﻋﺩ ﻥﺭﺪﻣ ﮓﻨﺟ ﺮﻨﻫ ﺮﺘﻬﺑ\nﯽﺟﺭﺎﺧ ﻪﻠﺧﺍﺪﻣ ﻦﯾﺍ ﺯﺍ ﺎﻣ ﺱﻭﺭ ﻥﺎﯿﻣﺎﺣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﻨﮐ\nﻦﯿﻨﭼ ﯼﺎﯾﺍﺰﻣ ﻪﯿﻠﻋ ﺪﻨﺘﺴﻧﺍﻮﺗﯽﻤﻧ ﺰﯿﻧ ﺎﻫﻥﺁ ﯽﺘﺣ ،ﺪﻧﺪﺷ ﻦﯿﮕﻤﺸﺧ\nﯼﺎﻘﺗﺭﺍ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ ﻥﻮﻨﮐﺍ .ﺪﻨﻨﮐ ﺚﺤﺑ ﯽﺷﻼﺗ\nﯽﺘﻨﻄﻠﺳ ﺶﺗﺭﺍ ﺡﻼﺻﺍ ﻭ ﻪﺘﺴﺟﺮﺑ ﯼﺎﻫﺖﺴﭘ ﻪﺑ ﻥﺍﻮﺟ ﻥﺍﺮﺴﻓﺍ ﻦﯾﺍ\n.ﻢﯿﻨﮐ ﺖﺷﺍﺩﺮﺑ ﺍﺭ ﺖﯾﺭﻮﻣﺎﻣ ﻦﯾﺍ ﻩﻮﯿﻣ ،ﺎﻫﻥﺁ ﻥﻮﻣﺍﺮﯿﭘ"
+
+ BUK_invite_russians: "ﺱﻭﺭ ﯽﻓﺎﺿﺍ ﻥﺍﺭﺎﺸﺘﺴﻣ ﺯﺍ ﺕﻮﻋﺩ"
+ BUK_invite_russians_desc: "ﻪﮐ ﺩﺭﺍﺩ ﯽﺳﻭﺭ ﻼﻣﺎﮐ ﯼﺍﻪﻧﺪﺑ ﺎﻣ ﺪﯾﺪﺟ ﯽﺘﻨﻄﻠﺳ ﺶﺗﺭﺍ ﯼﺰﮐﺮﻣ ﻪﺘﺴﻫ\nﻦﯾﺮﺘﻬﺑ ﺯﺍ ﻭ ﻩﺪﺷ ﺰﯿﻬﺠﺗ ﻭ ﻩﺪﯾﺩ ﺵﺯﻮﻣﺁ ﺎﻫﻥﺁ ﻩﻮﯿﺷ ﻭ ﮏﺒﺳ ﻪﺑ\nﻩﺮﻬﺑ ،ﺩﺭﺍﺩ ﺍﺭ ﺵﺪﯾﺮﺧ ﻥﺍﻮﺗ ﻼﻃ ﻪﮐ ﯽﺳﻭﺭ ﺩﺍﺯﺎﻣ ﺕﺍﺰﯿﻬﺠﺗ\nﻪﺑ ﺩﻮﺧ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺭﺩ ﻪﮐ ﯽﺘﯿﻘﻓﻮﻣ ﺮﻫ .ﺩﺮﺑﯽﻣ\nﺖﺳﺍ ﺎﻣ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ ﺺﺼﺨﺗ ﻭ ﯼﺭﺎﮑﻤﻫ ﻥﻮﯾﺪﻣ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ\nﺮﮕﯾﺩ ﺭﺎﺑ ،ﻢﯾﺭﺍﺩﺮﺑ ﻮﻠﺟ ﻪﺑ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﻡﺪﻗ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ ﺮﮔﺍ ﻭ\n.ﺖﺷﺍﺩ ﻢﯿﻫﺍﻮﺧ ﺯﺎﯿﻧ ﺭﻭﺁﻮﻧ ﻭ ﻮﺟﺍﺮﺟﺎﻣ ﯼﺎﻫﯼﻭﻮﮑﺴﻣ ﺖﯾﺎﻤﺣ ﻪﺑ"
+
+ BUK_concentrated_fire: "ﻪﻧﺎﺨﭘﻮﺗ ﻭ ﯼﺭﺎﺒﺸﺗﺁ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ"
+ BUK_concentrated_fire_desc: "ﻞﺋﺎﺴﻣ ﻭ ﻥﺭﺪﻣ ﯼﺎﻫﺩﺮﺑﺭﺎﮐ ﺎﺑ ﺖﺳﺍ ﻥﺭﺪﻣ ﯼﺭﻭﺎﻨﻓ ﮏﯾ ﻪﻧﺎﺨﭘﻮﺗ\nﺖﺻﺮﻓ ﻭ ﺩﻭﺪﺤﻣ ﯽﺘﻌﻨﺻ ﻩﺎﮕﯾﺎﭘ ﺎﺑ ،ﺎﻣ ﺪﻨﻧﺎﻣ ﯼﺭﻮﺸﮐ ﯼﺍﺮﺑ .ﻥﺭﺪﻣ\nﺶﺗﺁ ﺕﺭﺪﻗ ﺖﺳﺍ ﻡﺯﻻ ،ﻪﺘﻓﺮﺸﯿﭘ ﺕﺎﺤﯿﻠﺴﺗ ﻦﯾﺍ ﺪﯾﺮﺧ ﯼﺍﺮﺑ ﮎﺪﻧﺍ\nﻢﯿﻨﮐ ﺰﮐﺮﻤﺘﻣ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﺖﻗﺩ ﺎﺑ ﻖﻃﺎﻨﻣ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻢﯿﻘﺘﺴﻣﺮﯿﻏ\nﺮﺘﻬﺑ ﺩﻮﺧ ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﻭ ﻩﺩﺮﮐ ﺖﯿﺒﺜﺗ ﺍﺭ ﯽﻠﺤﻣ ﺶﺗﺁ ﯼﺮﺗﺮﺑ ﺎﺗ\n.ﻢﯿﯾﺎﻤﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+
+ BUK_defence_in_depth: "ﯼﺍﻪﯾﻻ ﻉﺎﻓﺩ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ"
+ BUK_defence_in_depth_desc: "،ﺪﻨﮐﯽﻣ ﺭﺍﻮﺷﺩ ﺍﺭ ﯼﺪﻨﺑﻡﺎﮑﺤﺘﺳﺍ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﻦﯿﻣﺯ ﺽﺭﺍﻮﻋ\nﯽﺗﺎﮐﺭﺍﺪﺗ ﻁﻮﻄﺧ ﻥﺩﺍﺩ ﺶﮐ ﯼﺍﺮﺑ ﺎﻫﭗﺘﺳﺍ ﻭ ﺎﻫﻩﻮﮑﯾﺎﭘ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﯼﺎﻫﻭﺮﯿﻧ ﻆﻔﺣ ﺎﺑ ﻪﮐ ﺖﺳﺎﻨﻌﻣ ﻥﺍﺪﺑ ﻦﯾﺍ ؛ﺪﻨﺘﺴﻫ ﺮﯿﻈﻧﯽﺑ ﻦﻤﺷﺩ\n،ﺩﻮﺧ ﺩﻭﺪﺤﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻭﺮﯿﻧ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻭ ﻪﺟﻮﺗﻞﺑﺎﻗ ﻩﺮﯿﺧﺫ\nﺮﺘﺸﯿﺑ ﻊﺑﺎﻨﻣ ﻭ ﺩﺍﺪﻌﺗ ﯼﺍﺭﺍﺩ ﯽﻧﺎﻔﯾﺮﺣ ﺎﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻩﻮﻘﻟﺎﺑ\n.ﻢﯿﻨﮐ ﻪﻠﺑﺎﻘﻣ"
+
+ BUK_support_of_the_clans: "ﻞﯾﺎﺒﻗ ﻥﺩﺮﮐ ﺭﺎﻬﻣ"
+ BUK_support_of_the_clans_desc: "ﺯﺍ ﯼﺍﻪﮑﺒﺷ ﻖﯾﺮﻃ ﺯﺍ ﺎﺗﺪﻤﻋ ﺎﻣ ﻭﺮﻤﻠﻗ ،ﺖﺨﺘﯾﺎﭘ ﺯﺍ ﺝﺭﺎﺧ ﺭﺩ\nﺪﻨﻤﺗﺭﺪﻗ ﻥﺍﺮﺒﻫﺭ ﻭ ﺩﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﯽﻟﺍﺩﻮﺌﻓ ﺭﻭﺮﭘﯽﻣﺎﺣ ﻂﺑﺍﻭﺭ\nﻪﺋﺍﺭﺍ ﯼﺰﮐﺮﻣ ﺖﻣﻮﮑﺣ ﻪﺑ ﯼﺮﻫﺎﻇ ﯼﺎﻋﺩﺍ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﯼﺍﻪﻠﯿﺒﻗ\nﯽﯾﺍﺩﺯﺰﮐﺮﻤﺗ ﺪﻫﺎﺷ ﻪﺘﺷﺬﮔ ﻪﻫﺩ ﻭﺩ ﯽﻃ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﻫﺩﯽﻤﻧ\nﺮﯿﺧﺍ ﯼﺎﻫﯼﺭﺎﮐﻝﺎﻤﻫﺍ ،ﻢﯾﺍﻩﺩﻮﺑ ﯽﻠﺧﺍﺩ ﻖﻃﺎﻨﻣ ﺭﺩ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ\nﺭﻮﻃ ﻪﺑ ﺎﻣ ﺮﺗﻞﻘﺘﺴﻣ ﯼﺎﻫﮓﯿﺑ ﺯﺍ ﯽﺧﺮﺑ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﺚﻋﺎﺑ\nﺵﻮﻣﺍﺮﻓ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﻝﺎﺒﻗ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻩﺯﺎﺗ ﺕﺍﺪﻬﻌﺗ ﯽﻧﺎﻬﮔﺎﻧ\n.ﻢﯿﻨﮐ ﯼﺭﻭﺁﺩﺎﯾ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﺪﯾﺎﺑ .ﺪﻨﻨﮐ"
+
+ BUK_restore_magok_i_attari: "ﯼﺭﺎﻄﻋ ﮎﻮﻏﺎﻣ ﺪﺠﺴﻣ ﺖﻣﺮﻣ"
+ BUK_restore_magok_i_attari_desc: "ﺍﺭﺎﺨﺑ ﺐﻠﻗ ﺭﺩ ﯽﺘﺸﺗﺭﺯ ﺪﺒﻌﻣ ﮏﯾ ﻞﺻﺍ ﺭﺩ ﻪﮐ ﯼﺭﺎﻄﻋ ﮎﻮﻏﺎﻣ ﺪﺠﺴﻣ\nﻪﺘﺧﺎﺳ ﺏﺍﺮﻋﺍ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﺢﺘﻓ ﺯﺍ ﺲﭘ ﻪﻠﺻﺎﻓﻼﺑ ﯼﺎﻫﻝﺎﺳ ﺭﺩ ،ﺩﻮﺑ\nﻩﺪﺷ ﯼﺯﺎﺳﺯﺎﺑ ﺭﺎﺑ ﻦﯾﺪﻨﭼ ﯼﺪﻌﺑ ﻩﺭﺍﺰﻫ ﻝﻮﻃ ﺭﺩ ﻪﻋﻮﻤﺠﻣ ﻦﯾﺍ .ﺪﺷ\nﻥﺎﯾﺩﻮﻬﯾ ﺖﯿﻌﻤﺟ ﻭ ﻥﺎﻧﺎﻤﻠﺴﻣ ﻪﻧﺎﺧ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻫﻥﺮﻗ ﻝﻮﻃ ﺭﺩ ﻭ\nﻩﻮﮑﺷ ﻪﺑ ﺍﺭ ﻥﺁ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﯽﯾﺍﺮﺟﺎﻣﺮﭘ ﺦﯾﺭﺎﺗ ،ﺍﺭﺎﺨﺑ\n.ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺶﻘﺑﺎﺳ"
+
+ BUK_contacts_in_afghanistan: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺭﺩ ﺎﻣ ﻂﺑﺍﻭﺭ"
+ BUK_contacts_in_afghanistan_desc: "ﺎﻣ ﺭﻮﺸﮐ ﺭﺩ ﮏﺑﺯﺍ ﻭ ﮏﯿﺟﺎﺗ ﻞﯾﺎﺒﻗ ﻥﺍﺮﺒﻫﺭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ\n.ﺪﻧﺍﻩﺩﺍﺩ ﺵﺭﻭﺮﭘ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺯﺮﻣ ﯼﻮﺳ ﻥﺁ ﺭﺩ ﺍﺭ ﯽﯾﺎﻫﺪﻧﻮﯿﭘ\nﺕﺎﻣﺎﻘﻣ ﻪﺑ ﺩﺍﺮﻓﺍ ﯼﺭﺍﺩﺎﻓﻭ ،ﺎﻣ ﺕﺭﺎﻣﺍ ﯽﻠﺧﺍﺩ ﻖﻃﺎﻨﻣ ﺭﺩ ﻩﺮﺧﻻﺎﺑ\nﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﺍﺭﺎﺨﺑ ﺎﯾ ﻞﺑﺎﮐ ﺯﺍ ﺮﺗﺍﺮﻓ ﺭﺎﯿﺴﺑ ﯽﻠﺤﻣ\nﻭ ﻢﯿﻨﮐ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﯼﺯﺮﻣﺍﺮﻓ ﺕﺎﻃﺎﺒﺗﺭﺍ ﻦﯾﺍ ﺯﺍ ﺩﻮﺧ ﻊﻓﺎﻨﻣ\n.ﻢﯿﺸﮑﺑ ﺩﻮﺧ ﯼﻮﺳ ﻪﺑ ﺏﻮﻨﺟ ﺭﺩ ﺖﺳﻭﺩ ﻦﯿﻧﺍﻮﺧ ﺯﺍ ﺍﺭ ﻊﺑﺎﻨﻣ"
+
+ BUK_honour_the_ulama: "ﺎﻤﻠﻋ ﻢﯾﺮﮑﺗ"
+ BUK_honour_the_ulama_desc: "ﺯﺍ ﯽﯾﺍﺭﻮﺷ ،ﺪﻨﻤﺸﻧﺍﺩ ﻥﺍﺩﺮﻣ ﯼﺍﺭﻮﺷ ﻥﺎﻤﻫ ﺎﯾ ،ﺎﻤﻠﻋ ﺖﯿﻌﻤﺟ\nﻥﺁ ﻥﻮﯿﻧﺎﺣﻭﺭ ﻭ ﻡﻼﺳﺍ ﻩﺎﮕﯾﺎﺟ ﻆﻔﺣ ﺮﺑ ﻪﮐ ﺖﺳﺍ ﻥﺎﻤﻠﺴﻣ ﻥﺍﺮﺒﻫﺭ\nﻑﺮﺻ ﻭ ﺖﺳﺍ ﻖﻠﻄﻣ ﺖﻌﯾﺮﺷ ﻪﺑ ﺎﻣ ﺪﻬﻌﺗ .ﺩﺭﺍﺩ ﺰﮐﺮﻤﺗ ﻥﺎﺘﺴﮐﺮﺗ ﺭﺩ\n.ﺪﻨﻧﺯﯽﻣ ﺍﺭ ﻝﻭﺍ ﻑﺮﺣ ﺎﻣ ﻪﻌﻣﺎﺟ ﺭﺩ ﻥﺎﯾﻼﻣ ،ﻪﯿﺳﻭﺭ ﺫﻮﻔﻧ ﺯﺍ ﺮﻈﻧ\nﻪﯿﻠﻋ ﻪﮐ ﻥﺎﺷﺩﯼﺪﺟ ﻥﺍﺪﺤﺘﻣ ﻭ ﺍﺪﺧﯽﺑ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ\n.ﺖﺳﺍ ﯼﺭﻭﺮﺿ ﺎﻤﻠﻋ ﻪﻠﺧﺍﺪﻣ ،ﺪﻨﻨﮐﯽﻣ ﺏﻮﺷﺁ ﺎﻣ ﺮﯿﻣﺍ"
+
+ BUK_call_for_the_faithful: "ﻥﺎﻨﻣﺆﻣ ﻥﺍﻮﺧﺍﺮﻓ"
+ BUK_call_for_the_faithful_desc: "ﻭ ﺖﺳﺍ ﻥﺎﻤﻨﯾﺩ ﻪﺑ ﺖﺒﺴﻧ ﺎﻣ ﯼﺭﺎﮐﺍﺪﻓ ﻭ ﺪﻬﻌﺗ ،ﺎﻣ ﺕﺭﺎﻣﺍ ﺩﺎﯿﻨﺑ\nﻞﺋﺎﻗ ﺎﻫﻩﺩﻮﺗ ﺕﺍﺮﻈﻧ ﯼﺍﺮﺑ ﯽﻧﺍﺪﻨﭼ ﺵﺯﺭﺍ ﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﺍﺭ ﺎﻣ ﻉﺎﺒﺗﺍ ﻦﯾﺮﺗﺭﺍﺩﺎﻓﻭ ﻪﮐ ﺪﻨﺘﺴﻫ ﻥﺎﻨﻣﺆﻣ ﻦﯾﺍ ،ﻢﯿﺘﺴﯿﻧ\nﺭﺩ ﺍﺭ ﯽﻌﻗﺍﻭ ﻥﺎﻨﻣﺆﻣ ﺯﺍ ﻩﻭﺮﮔ ﻦﯾﺍ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻨﻫﺩﯽﻣ ﻞﯿﮑﺸﺗ\nﻭ ﻥﺎﯾﺍﺪﺧﯽﺑ ﺰﯿﻣﺁﺖﻧﺎﯿﺧ ﺕﺎﻣﺍﺪﻗﺍ ﻭ ﻦﯿﮔﺁﺮﻫﺯ ﻥﺎﻨﺨﺳ ﺮﺑﺍﺮﺑ\nﮒﺭﺰﺑ ﺕﺭﺎﻣﺍ ﯽﺷﺭﻮﺷ ﯼﺎﻫﻩﺩﻮﺗ ﻦﯾﺍ ﻪﻧﺮﮔﻭ ،ﻢﯿﻨﮐ ﮏﯾﺮﺤﺗ ﻥﺎﻫﺍﺮﻤﮔ\n.ﺪﯾﺭﺩ ﺪﻨﻫﺍﻮﺧ ﻢﻫ ﺯﺍ ﺍﺭ ﺎﻣ"
+
+ BUK_jadidism_jihad: "ﯽﻫﺍﻮﺧﺩﺪﺠﺗ ﻪﯿﻠﻋ ﺩﺎﻬﺟ"
+ BUK_jadidism_jihad_desc: "ﺎﻤﻠﻋ ،ﺩﻭﺭﯽﻣ ﻝﺍﻮﺳ ﺮﯾﺯ ﺎﻣ ﻭﺮﻤﻠﻗ ﺭﺩ ﻡﻼﺳﺍ ﯼﺎﻘﺑ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﻭ ﺪﻧﻮﺷ «ﺕﺍﻭﺰﻏ» ﻥﺎﻤﻫ ﺎﯾ ﺖﻣﻭﺎﻘﻣ ﺱﺪﻘﻣ ﮓﻨﺟ ﺭﺎﺘﺳﺍﻮﺧ ﺪﻨﻧﺍﻮﺗﯽﻣ\nﺎﻣ ﺭﺎﮐﺍﺪﻓ ﺮﯿﻣﺍ ﺖﻣﺪﺧ ﻪﺑ ﺍﺭ ﺪﻨﻤﻧﺍﻮﺗ ﻥﺎﻤﻠﺴﻣ ﻥﺍﺩﺮﻣ ﻡﺎﻤﺗ\nﻩﺪﺸﻧ ﺭﺩﺎﺻ ﻪﯿﺳﻭﺭ ﺏﻼﻘﻧﺍ ﻥﺎﻣﺯ ﺯﺍ ﯼﺍﻪﯿﻣﻼﻋﺍ ﻦﯿﻨﭼ .ﺪﻧﺭﻭﺁﺭﺩ\nﻝﺎﮑﯿﺗﺮﻫ ﯼﺎﻫﻩﺯﻮﻣﺁ ﻂﺳﻮﺗ ﺕﺪﺷ ﻪﺑ ﺎﻣ ﻦﯾﺩ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﺖﺳﺍ\n.ﺩﻮﺷﯽﻣ ﺪﯾﺪﻬﺗ ﻥﺎﺸﻧﺍﺪﺤﺘﻣ ﻭ ﺎﻫﺩﯼﺪﺟ (ﺰﯿﻣﺁﺖﻋﺪﺑ)"
+
+ BUK_manage_the_ministries: "ﺎﻫﻪﻧﺎﺨﺗﺭﺍﺯﻭ ﺖﯾﺮﯾﺪﻣ"
+ BUK_manage_the_ministries_desc: "ﻩﺪﺷ ﻞﯿﮑﺸﺗ ﺕﺎﻣﺎﻘﻣ ﺯﺍ ﻩﺪﯿﭽﯿﭘ ﯼﺍﻪﻋﻮﻤﺠﻣ ﺯﺍ ﺍﺭﺎﺨﺑ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ\nﺎﺑ ﻥﺎﺷﯽﻧﺎﺷﻮﭙﻤﻫ ﯼﺎﻫﺭﺎﯿﺘﺧﺍ ﻭ ﺎﻫﺖﯿﻟﻮﺌﺴﻣ ﺮﺳ ﺮﺑ ﺐﻠﻏﺍ ﻪﮐ ﺖﺳﺍ\nﯽﻋﻮﻧ ﻪﺑ ﺖﻟﻭﺩ ﺍﺮﯿﺧﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐﯽﻣ ﻉﺍﺰﻧ ﺮﮕﯾﺪﮑﯾ\nﯼﺍﺭﺯﻭ ﻪﮐ ﯼﺭﻮﻃ ﻪﺑ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﻁﻮﻘﺳ (ﯽﺷﺭﺎﯾﺩ) ﯼﺭﻻﺎﺳﺩﻭﺩ\nﯼﺍﻪﮑﺗ ﮏﯾ ﺮﻫ ﻖﯿﻟﺎﺗﺍ ﻪﺑ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺮﯾﺪﻣ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﻪﺑ ﺭﺍﺩﺎﻓﻭ\nﺎﻣ .ﺪﻧﺮﺑﯽﻣ ﻦﯿﺑ ﺯﺍ ﺍﺭ ﻢﻟﺎﺳ ﯽﻧﺍﺮﻤﮑﺣ ﺯﺍ ﯼﺍﻪﻧﺎﺸﻧ ﻪﻧﻮﮔﺮﻫ ﺯﺍ\n.ﻢﯿﻧﺎﺸﻨﺑ ﺩﻮﺧ ﯼﺎﺟ ﺮﺳ ﺍﺭ ﻥﺍﺯﺎﺳﺮﺳﺩﺭﺩ ﻦﯾﺍ ﺪﯾﺎﺑ"
+
+ BUK_strengthen_the_kushbeggi: "ﯽﮕﯿﺑﺵﻮﻗ ﯼﺯﺎﺳﺪﻨﻤﻧﺍﻮﺗ"
+ BUK_strengthen_the_kushbeggi_desc: "ﺍﺭ ﯽﭽﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﯽﮕﯿﺑﺵﻮﻗ ﻪﮐ ﺖﺴﯿﻧ ﺍﺭﺎﺨﺑ ﺭﺩ ﺲﮐﭻﯿﻫ\nﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﻠﯿﻟﺩ ﺎﻣﺍ ،ﺪﻨﯿﺒﻧ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﻥﺎﯾﻼﻣ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ\nﻩﺩﺮﮐ ﻆﻔﺣ ﺍﺭ ﺩﻮﺧ ﺖﺴﭘ ﻪﻫﺩ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﺪﻨﻣﺩﺮﺧ ﺩﺮﻤﺘﻟﻭﺩ ﻦﯾﺍ\nﻪﺑ ﻭ ﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺮﯿﻣﺍ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺭﺍﺩﺎﻓﻭ ﺎﻫﺭﺎﺑ ﻭﺍ .ﺖﺳﺍ\nﺮﺘﺸﯿﺑ ﻭ ﺮﺘﺸﯿﺑ ﻪﮐ ﯽﻤﺴﯿﻟﺎﮑﯾﺩﺍﺭ ﺮﺑﺍﺮﺑ ﺭﺩ ﺭﺍﻮﺘﺳﺍ ﯼﮊﺩ ﻥﺍﻮﻨﻋ\n،ﺎﻣ ﻞﻣﺎﮐ ﺖﯾﺎﻤﺣ ﺎﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻞﻤﻋ ،ﺪﻨﮐﯽﻣ ﺫﻮﻔﻧ ﺎﻣ ﺭﻮﺸﮐ ﻪﺑ\n.ﺪﻫﺩ ﻪﻣﺍﺩﺍ ﺩﻮﺧ ﻪﻧﺎﺳﺎﻨﺷﻪﻔﯿﻇﻭ ﺖﯾﺮﯾﺪﻣ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻭﺍ"
+
+ BUK_loosen_uzbekisation: "ﯼﺯﺎﺳﮏﺑﺯﺍ ﺖﺳﺎﯿﺳ ﻞﯿﻬﺴﺗ"
+ BUK_loosen_uzbekisation_desc: "ﯼﺩﺎﯾﺯ ﯼﺎﻫﺰﯿﭼ ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﺭﺩ ﻞﯿﺼﺤﺗ ﻥﺍﺭﻭﺩ ﺭﺩ ﺎﻣ ﺮﯿﻣﺍ\nﻪﻨﻬﮐ ﻢﺴﯾﺭﺍﺰﺗ ﻂﺳﻮﺗ ﻪﺘﻓﺭ ﺭﺎﮐ ﻪﺑ ﯼﺯﺎﺳﺱﻭﺭ ﯼﺎﻫﺵﻼﺗ ﻩﺭﺎﺑﺭﺩ\nﯼﺭﺎﺒﺟﺍ ﺵﺯﻮﻣﺁ ﯼﺍﺮﺑ ﺍﺭ ﯼﺍﯼﮋﺗﺍﺮﺘﺳﺍ ﺩﻮﺧ ﻪﺑﻮﻧ ﻪﺑ ﻭ ﺖﺧﻮﻣﺁ\nﻦﯾﺍ .ﺩﺮﮐ ﻦﯾﻭﺪﺗ ﯽﮑﺑﺯﺍ ﻥﺎﺑﺯ ﻭ ﻡﻮﺳﺭ ﻭ ﺏﺍﺩﺁ ﻪﺑ ﺎﻫﮏﯿﺟﺎﺗ\nﺩﻮﺧ ﺮﯿﻣﺍ ﺯﺍ ﻪﮐ ﮏﯿﺟﺎﺗ ﻉﺎﺒﺗﺍ ﺯﺍ ﯽﻠﺴﻧ ﺩﺎﺠﯾﺍ ﺰﺟ ﯼﺭﺎﮐ ﺖﺳﺎﯿﺳ\nﯼﺯﺎﺳﻥﺎﺴﻤﻫ ﺖﺳﺎﯿﺳ ﻦﯾﺍ ﻞﯿﻬﺴﺗ ﺎﺑ .ﺖﺳﺍ ﻩﺩﺍﺪﻧ ﻡﺎﺠﻧﺍ ،ﺪﻧﺭﺍﺰﯿﺑ\n.ﻢﯿﻨﮐ ﺯﺍﺭﺩ ﯽﻧﻮﺘﯾﺯ ﻪﺧﺎﺷ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﯼﺭﺎﺒﺟﺍ"
+
+ BUK_appoint_a_new_chairman: "ﺲﻠﺠﻣ ﯼﺯﺎﺳﺪﻨﻤﻧﺍﻮﺗ"
+ BUK_appoint_a_new_chairman_desc: "،ﻡﺰﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ ،ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺯﺍ ﺲﭘ ﯼﺎﻫﻝﺎﺳ ﺭﺩ\nﺍﺭ ﺭﻮﺸﮐ ﯽﻠﺧﺍﺩ ﺖﺳﺎﯿﺳ ،ﺲﻠﺠﻣ ﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﺩﯼﺪﺟ ﺪﯿﻔﺳﺶﯾﺭ\nﺖﺳﺎﯾﺭ ﻪﻃﻭﺮﺸﻣﻪﻤﯿﻧ ﺖﻣﻮﮑﺣ ﻪﻫﺩ ﮏﯾ ﺮﺑ ﻭ ﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻪﻄﻠﺳ ﺖﺤﺗ\nﺭﻭﺩ ﺍﺭ ﺕﺎﺣﻼﺻﺍ ﺎﺗ ﺩﺍﺩ ﻩﺯﺎﺟﺍ ﻥﺎﺧ ﻢﻟﺎﻋ ﻪﺑ ﻭﺍ ﮒﺮﻣ .ﺩﺮﮐ\nﺭﺎﺑ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﻮﺒﺠﻣ ﺍﺭ ﺮﯿﻣﺍ ﺮﯿﺧﺍ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﺎﻣﺍ ،ﺪﻧﺰﺑ\nﺮﺼﻋ ﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ ﻭ ﺪﻫﺩ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﻩﺯﺎﺟﺍ ﺍﺭﻮﺷ ﻪﺑ ﺮﮕﯾﺩ\n.ﺪﻨﮐ ﺯﺎﻏﺁ ﺍﺭ ﯽﯾﺍﺭﺎﺨﺑ ﯽﺒﻠﻃﺡﻼﺻﺍ ﺯﺍ ﯼﺪﯾﺪﺟ"
+
+ BUK_call_for_a_council: "ﺎﻫﻭﺭﻪﻧﺎﯿﻣ ﺖﺴﺸﻧ ﯼﺭﺍﺰﮔﺮﺑ ﻪﺑ ﺭﺎﺒﺟﺍ"
+ BUK_call_for_a_council_desc: "ﻒﻠﺘﺨﻣ ﯼﺎﻫﺡﺎﻨﺟ ،ﺕﺭﺪﻗ ﺐﺴﮐ ﯼﺍﺮﺑ ﻖﯿﻟﺎﺗﺍ ﺭﺎﻤﻗ ﯽﭘ ﺭﺩ\nﺪﯿﻟﻮﺗﺪﺿ ﯼﺎﻫﻉﺍﺰﻧ ﻥﺎﻤﻫ ﻪﺑ ﺖﺳﺭﺩ ﺎﻣ ﺭﺎﺑﺭﺩ ﺭﺩ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ\nﺞﻠﻓ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺮﮕﯾﺩ ﺭﺎﺑ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺪﯾﺪﻬﺗ ﻭ ﺪﻧﺍﻪﺘﺸﮔﺯﺎﺑ\nﺮﮕﯾﺪﮑﯾ ﺖﺳﺍ ﻦﮑﻤﻣ ﺲﻠﺠﻣ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ\nﺭﺎﮐ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﯽﯾﺎﻧﺍﻮﺗ ﻼﺒﻗ ﺎﻣﺍ ،ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺪﻧ ﺖﺳﻭﺩ ﺍﺭ\nﺭﻮﺒﺠﻣ ﺍﺭ ﺎﻫﻥﺁ ﺎﻣ .ﺪﻧﺍﻩﺩﺍﺩ ﻥﺎﺸﻧ ﻥﺍﺮﺤﺑ ﺭﺩ ﻢﻫ ﺎﺑ ﻥﺩﺮﮐ\n.ﺪﻨﻫﺩ ﻡﺎﺠﻧﺍ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﻩﺭﺎﺑﻭﺩ ﻪﮐ ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ"
+
+ BUK_strengthen_state_institutions: "ﯽﺘﻟﻭﺩ ﯼﺎﻫﺩﺎﻬﻧ ﺖﯾﻮﻘﺗ"
+ BUK_strengthen_state_institutions_desc: "ﯽﺘﻣﻮﮑﺣ ﺡﻮﻄﺳ ﻡﺎﻤﺗ ﺭﺩ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﻖﯿﻟﺎﺗﺍ ﻪﻧﺎﮔﻭﺩ ﺖﻣﻮﮑﺣ ﻥﺍﺭﻭﺩ\nﻪﮐ ﺪﻧﺩﺮﮐﯽﻣ ﺏﺎﺨﺘﻧﺍ ﻥﺍﺮﯾﺪﻣ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺎﺠﯾﺍ ﯽﻤﮔﺭﺩﺮﺳ\nﻥﺎﯾﺮﺟ ﺖﻤﺳ ﻡﺍﺪﮐ ﻪﺑ ﯽﺘﻟﻭﺩ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ ،ﺪﻨﻫﺩ ﺵﺭﺍﺰﮔ ﯽﺴﮐ ﻪﭼ ﻪﺑ\nﻩﺪﯿﺳﺭ ﻥﺁ ﺖﻗﻭ .ﺪﻨﻫﺩ ﺍﺮﻓ ﺵﻮﮔ ﯽﻗﻮﻘﺣ ﻦﯿﻧﺍﻮﻗ ﻪﭼ ﻪﺑ ﻭ ﺪﺑﺎﯾ\nﺎﻌﻗﺍﻭ ﺖﻟﻭﺩ ﻪﮐ ﺍﺭ ﯼﻮﻗ ﯼﺎﻫﺩﺎﻬﻧ ﻭ ﺕﺭﺪﻗ ﺢﺿﺍﻭ ﯼﺎﻫﻡﺮﻫ ﻪﮐ ﺖﺳﺍ\nﺖﯿﺒﺜﺗ ﻩﺭﺎﺑﻭﺩ ،ﺪﻨﮐ ﻪﯿﮑﺗ ﺎﻫﻥﺁ ﻪﺑ ﺯﺎﯿﻧ ﻥﺎﻣﺯ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ\n.ﻢﯿﻨﮐ"
+
+ BUK_central_asia_in_flames: "ﯼﺭﺍﺮﻄﺿﺍ ﻡﺎﮑﺣﺍ ﯼﺍﺮﺟﺍ"
+ BUK_central_asia_in_flames_desc: "ﻭ ﺍﺪﺧﯽﺑ ﯼﺎﻫﮓﻧﺮﯿﻧ ﺎﺑ ﻥﺎﺘﺴﮐﺮﺗ ﺭﺩ ﻥﺎﺸﻧﺍﺪﺤﺘﻣ ﻭ ﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ\nﺐﻠﻗ ﻭ ﻩﺩﺮﮐ ﺕﺎﺒﺛﯽﺑ ﺍﺭ ﺪﻨﻗﺮﻤﺳ ﺮﺑ ﺎﻣ ﻝﺮﺘﻨﮐ ،ﺰﯿﻣﺁﺖﻧﻮﺸﺧ ﺵﺭﻮﺷ\nﺭﺩ ﺮﮕﯾﺩ ﺎﻣ ﺖﻟﻭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺩﺮﮐ ﺪﯾﺪﻬﺗ ﺍﺭ ﺎﻣ ﻭﺮﻤﻠﻗ\nﯼﺮﯿﮔﺲﭘﺯﺎﺑ ﯼﺍﺮﺑ ﺖﻋﺮﺳ ﻪﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺖﺴﯿﻧ ﺭﺎﺘﻓﺮﮔ ﺖﺴﺑﻦﺑ ﺪﻨﺑ\nﺮﺘﺸﯿﺑ ﯽﺑﻼﻘﻧﺍ ﯼﺎﻫﺖﯿﻟﺎﻌﻓ ﺯﺍ ﯼﺮﯿﮕﺸﯿﭘ ﻭ ﺩﻮﺧ ﯼﺎﻫﺯﺮﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ ﺖﮐﺮﺣ"
+
+ BUK_open_the_caches: "ﺎﻫﺭﺎﺒﻧﺍ ﻥﺩﻮﺸﮔ"
+ BUK_open_the_caches_desc: "ﻝﺎﺣ ﺭﺩ ﯽﺳﻭﺭ ﯼﺎﻫﻥﺎﮔﺩﺎﭘ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻥﺍﺮﺤﺑ ﺝﻭﺍ ﺭﺩ\nﺎﺑ ﺍﺭ ﺕﺎﺤﯿﻠﺴﺗ ﯼﺩﺎﯾﺯ ﺮﯾﺩﺎﻘﻣ ﺩﺎﺑﺁﻖﺸﻋ ﻭ ﺪﻨﮑﺷﺎﺗ ﺯﺍ ﯽﻨﯿﺸﻧﺐﻘﻋ\nﺎﯾ ﻥﺎﯿﻧﺍﺮﯾﺍ ﻂﺳﻮﺗ ﺎﻫﻥﺁ ﻑﺮﺼﺗ ﺯﺍ ﺎﺗ ﺪﻧﺩﺮﮐﯽﻣ ﻞﻤﺣ ﺩﻮﺧ\nﻡﺍﺭﺁ ﻉﺎﺿﻭﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺪﻨﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﯽﭼﺎﻤﺳﺎﺑ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ\nﻭ ﺪﻧﺪﺷ ﻩﺮﯿﺧﺫ ﻩﺪﺷ ﺥﻮﺴﻨﻣ ﺎﺗﺪﻤﻋ ﺕﺎﺤﯿﻠﺴﺗ ﯼﺎﻫﺭﺎﺒﻧﺍ ﻦﯾﺍ ،ﺪﺷ\nﻪﺑ ،ﺪﻨﺘﺷﺍﺩ ﻖﻠﻌﺗ ﻥﺁ ﻪﺑ ﻪﮐ ﯽﻤﻈﻧﯽﺑ ﻭ ﮒﺭﺰﺑ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻂﺳﻮﺗ\nﺎﻫﺭ ﺍﺭ ﺎﻫﺡﻼﺳ ﻦﯾﺍ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﺱﻭﺭ .ﺪﻧﺪﺷ ﻩﺩﺮﭙﺳ ﯽﺷﻮﻣﺍﺮﻓ\nﺍﺭ ﺩﻮﺧ ﻩﺍﺭ ﺎﻫﻥﺁ ﻪﮐ ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﻦﺌﻤﻄﻣ ﺎﻣ ﺎﻣﺍ ،ﺪﻨﺷﺎﺑ ﻩﺩﺮﮐ\n!ﺪﻨﻨﮐ ﺍﺪﯿﭘ ﮓﻨﺟ ﻥﺍﺪﯿﻣ ﻪﺑ"
+
+ BUK_the_last_stand: "ﺍﺭﺎﺨﺑ ﯼﺍﺮﺑ ﺖﻣﻭﺎﻘﻣ ﻦﯾﺮﺧﺁ"
+ BUK_the_last_stand_desc: "ﺎﻣ ﺖﺨﺘﯾﺎﭘ ﯼﻮﺳ ﻪﺑ ﻥﺎﺧ ﺪﯿﻨﺟ ﻥﺎﻧﺰﻫﺍﺭ ﻭ ﮓﯿﺑ ﻦﯿﻣﺍﺩﺎﻣ ﯼﺎﻫﮓﺳ\nﺕﺭﺎﻏ ﯽﻧﺯﺮﺑ ﻭ ﻪﭼﻮﮐ ﺮﻫ ﺭﺩ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺪﯾﺪﻬﺗ ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁ ﻡﻮﺠﻫ\nﯼﺍﻪﻧﺍﺮﯾﻭ ﺰﺟ ﯼﺰﯿﭼ ﺎﻣ ﺕﺭﺎﻣﺍ ﺯﺍ ﺎﺗ ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﻝﻭﺎﭙﭼ ﻭ\nﻢﯿﻫﺍﻮﺨﻧ ﺭﺍﺮﻓ ﻭ ﺖﻓﺎﺗ ﻢﯿﻫﺍﻮﺨﻧﺮﺑ ﯼﻭﺭ ﺎﻣ .ﺪﻧﺎﻤﻧ ﯽﻗﺎﺑ ﻩﺩﺯﺩﻭﺩ\nﺖﯾﻮﻘﺗ ﺍﺭ ﯽﺷﺮﻗ ﯼﺎﻫﻩﺯﺍﻭﺭﺩ ،ﺩﺎﺘﺴﯾﺍ ﻢﯿﻫﺍﻮﺧ ﻢﮑﺤﻣ ﻪﮑﻠﺑ ،ﺩﺮﮐ\nﻭ ﺎﯾﺭﺩﮏﺸﮐ ،ﺎﯾﺭﺩﻮﻣﺁ ﯼﺎﻫﻪﻧﺎﺧﺩﻭﺭ ﯼﻭﺭ ﯽﺗﺎﯿﺣ ﯼﺎﻫﻞﭘ ﻭ ﻩﺩﺮﮐ\n.ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻦﻤﯾﺍ ﺍﺭ ﻥﺎﺸﻓﺍﺭﺯ"
+
+ BUK_reconstruction: "ﺕﺭﺎﻣﺍ ﯼﺯﺎﺳﺯﺎﺑ"
+ BUK_reconstruction_desc: "ﯼﺎﺟ ﻪﺑ ﺎﻣ ﺕﺭﺎﻣﺍ ﺮﮑﯿﭘ ﺮﺑ ﯽﻘﯿﻤﻋ ﯼﺎﻫﻢﺧﺯ ﺪﻨﻗﺮﻤﺳ ﯼﺍﺮﺑ ﺩﺮﺒﻧ\n،ﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ ﮓﻨﺟ ﺖﯾﺮﺑﺮﺑ ﺮﯿﺛﺄﺗ ﺖﺤﺗ ﺪﯾﺪﺟ ﯽﻠﺴﻧ ؛ﺖﺳﺍ ﻪﺘﺷﺍﺬﮔ\nﻪﺘﺸﮔ ﻝﺰﻟﺰﺘﻣ ﻪﯿﺳﻭﺭ ﻪﺑ ﺎﻣ ﻥﺎﻤﯾﺍ ﻭ ﻩﺪﺷ ﯽﻟﺎﺧ ﺎﻣ ﯼﺎﻫﻪﻧﺍﺰﺧ\nﺭﺍﻮﺘﺳﺍ ﯼﺮﮕﯾﺩ ﻥﺎﻣﺯ ﺮﻫ ﺪﻨﻧﺎﻣ ﺯﻭﺮﻣﺍ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ\nﺮﻓﺎﮐ ﯼﺮﯿﺠﻧﺯ ﯼﺎﻫﮓﺳ ﺍﺭ ﺎﻣ ﺪﻨﮑﺷﺎﺗ ﺭﺩ ﻥﺎﺒﻠﻃﺏﻮﺷﺁ .ﻢﯾﺍﻩﺩﺎﺘﺴﯾﺍ\nﻥﺍﺪﯿﻣ ﺭﺩ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ﺍﺭ ﺩﻮﺧ ﯼﺭﺍﺪﯾﺎﭘ ﻖﻤﻋ ﺎﻣ ﺎﻣﺍ ،ﺪﻧﺍﻩﺪﯿﻣﺎﻧ\n.ﻢﯾﺩﺍﺩ ﻥﺎﺸﻧ ﺎﻫﻥﺁ ﻪﺑ ،ﻢﯾﺩﺮﮐ ﻥﺎﺸﻏﺍﺩ ﮓﻨﺟ"
+
+ BUK_expand_the_beyliks: "ﯽﮕﻠﮕﯿﺑ ﻢﺘﺴﯿﺳ ﺵﺮﺘﺴﮔ"
+ BUK_expand_the_beyliks_desc: "ﯽﮕﻠﮕﯿﺑ ﺎﯾ ﻥﺎﺘﺳﺍ ﯼﺩﺍﺪﻌﺗ ﻪﺑ ﺍﺭﺎﺨﺑ ﺕﺭﺎﻣﺍ ،ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ\nﻩﺭﺍﺩﺍ ﯽﺑﺎﺼﺘﻧﺍ ﺭﺍﺪﻧﺎﻣﺮﻓ ﮏﯾ ﻂﺳﻮﺗ ﻡﺍﺪﮐ ﺮﻫ ﻪﮐ ﺪﺷﯽﻣ ﻢﯿﺴﻘﺗ\nﻩﺩﺮﮐ ﺖﻣﺪﺧ ﺕﺭﺎﻣﺍ ﻪﺑ ﺎﻫﻥﺮﻗ ﯼﺩﺎﯿﻨﺑ ﯼﺭﺍﺩﺍ ﻢﺘﺴﯿﺳ ﻦﯾﺍ .ﺪﻧﺪﺷﯽﻣ\nﻪﺑ ﺎﻣ ﻭﺮﻤﻠﻗ ﺪﯾﺪﺟ ﯼﺪﻨﺑﻢﯿﺴﻘﺗ ﯼﺍﺮﺑ ﯽﺑﻮﭼﺭﺎﭼ ﻭ ﺖﺳﺍ\nﺪﻧﻮﺷﯽﻣ ﺖﯾﺍﺪﻫ ﯽﮑﯿﺑ ﻂﺳﻮﺗ ﻡﺍﺪﮐ ﺮﻫ ﻪﮐ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺎﻫﯼﺭﺍﺪﻧﺎﺘﺳﺍ\nﺖﻣﻮﮑﺣ ﻪﮐ ﯽﯾﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﺶﯿﺑ ﺪﯾﺎﺑ ﺵﺍﯽﻌﻗﺍﻭ ﯼﺭﺍﺩﺎﻓﻭ ﻪﮐ\n.ﺪﺷﺎﺑ ﺮﯿﻣﺍ ﻪﺑ ،ﺪﻨﻨﮐﯽﻣ"
+
+ BUK_okhrana: "ﻥﺎﻣﺩﻮﺧ (ﺖﯿﻨﻣﺍ ﻥﺎﻣﺯﺎﺳ) ﺎﻧﺍﺮﺧﺍ"
+ BUK_okhrana_desc: "ﺵﻭﺩ ﺮﺑ ﺎﻓﺮﺻ ﺎﻣ ﻥﺍﺪﻧﻭﺮﻬﺷ ﻝﺮﺘﻨﮐ ،ﯽﻧﻻﻮﻃ ﺕﺪﻣ ﯼﺍﺮﺑ\nﺍﺭ ﻥﺎﻨﯿﭼﺮﺒﺧ ﯽﻤﺳﺭﺮﯿﻏ ﯼﺎﻫﻪﮑﺒﺷ ﻪﮐ ﺖﺷﺍﺩ ﺭﺍﺮﻗ ﻥﺎﻤﻧﺍﺭﺍﺪﻧﺎﻣﺮﻓ\nﺍﺭ ﺖﻔﻟﺎﺨﻣ ﻪﻧﺎﺸﻧ ﻪﻧﻮﮔﺮﻫ ﻪﻧﺎﯿﺸﺣﻭ ﺭﻮﻃ ﻪﺑ ﻭ ﺪﻧﺩﺍﺩﯽﻣ ﺵﺭﻭﺮﭘ\nﻩﺎﮕﻧ ﻝﺎﻤﺷ ﺭﺩ ﯽﺳﻭﺭ ﺕﺭﺎﻈﻧ ﻝﺪﻣ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻧﺩﺮﮐﯽﻣ ﺏﻮﮐﺮﺳ\nﯽﺑﻼﻘﻧﺍ ﯼﺎﻫﺖﯿﻟﺎﻌﻓ ﺮﺑ ﺕﺭﺎﻈﻧ ﯼﺍﺮﺑ ﯽﺻﺎﺼﺘﺧﺍ ﻥﺎﻣﺯﺎﺳ ﮏﯾ ﻭ ﻢﯿﻨﮐ\n.ﻢﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺎﻫﻥﺁ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﻭ"
+
+ BUK_restore_order_to_territories: "ﻖﻃﺎﻨﻣ ﻪﺑ ﻢﻈﻧ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+ BUK_restore_order_to_territories_desc: "ﺖﺑﺎﺛ ﺖﯿﻌﻄﻗ ﻪﺑ ﺍﺭ ﺰﯿﭼ ﮏﯾ ﺎﻣ ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ ﻭ ﺪﻨﻗﺮﻤﺳ ﺭﺩ ﺩﺮﺒﻧ\n،ﺖﺳﺍ ﻞﻣﺎﮐ ﻥﺁ ﻑﺍﺮﻃﺍ ﻭ ﺍﺭﺎﺨﺑ ﺮﺑ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ :ﺩﺮﮐ\nﻭ ﯽﻃﺎﺒﺗﺭﺍ ﻁﻮﻄﺧ ﺎﺑ ﻥﺁ ﺯﺍ ﺮﺗﺍﺮﻓ ﺕﺭﺪﻗ ﻝﺎﻤﻋﺍ ﺭﺩ ﺎﻣ ﯽﯾﺎﻧﺍﻮﺗ\nﯽﻣﺎﻈﻧ ﻖﻃﺎﻨﻣ ﻭ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ ﻩﺩﻮﺳﺮﻓ ﻢﺘﺴﯿﺳ ﻭ ،ﻒﯿﻌﺿ ﻞﻘﻧﻭﻞﻤﺣ\nﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﺍﺭ ﯽﻣﺎﻈﻧ ﯼﺎﻫﯽﻫﺪﻧﺎﻣﺮﻓ ﺪﯾﺎﺑ ﺎﻣ .ﺩﻮﺷﯽﻣ ﯽﺷﺍﺮﺗﻊﻧﺎﻣ\nﺖﻘﺑﺎﻄﻣ ﯽﮕﻠﮕﯿﺑ ﻢﺘﺴﯿﺳ ﺭﺩ ﺎﻣ ﺮﯿﺧﺍ ﺕﺎﺣﻼﺻﺍ ﺎﺑ ﺎﺗ ﻢﯿﻨﮐ ﺩﺪﺠﻣ\n.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ"
+
+ BUK_develop_heartland: "ﻦﯿﻣﺯﺮﺳ ﺐﻠﻗ ﻪﻌﺳﻮﺗ"
+ BUK_develop_heartland_desc: "ﺯﺍ ﺮﺗﺍﺮﻓ ﯽﻠﯿﺧ ﺍﺭ ﺩﻮﺧ ﻩﺎﮕﻧ ﻪﮐ ﺖﺳﺍ ﺰﯿﮕﻧﺍﻪﺳﻮﺳﻭ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻪﻧﺎﺧ ﻪﮐ ﻢﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺩﺎﯾ ﻪﺑ ﺪﯾﺎﺑ ،ﻢﯾﺯﻭﺪﺑ ﺖﺨﺘﯾﺎﭘ ﯼﺎﻫﺯﺮﻣ\nﻪﺑ ﯽﻠﺧﺍﺩ ﻖﻃﺎﻨﻣ ﺯﺍ ﺪﯾﺎﺑ ﺕﻭﺮﺛ .ﺖﺳﺍ ﺕﺭﺎﻣﺍ ﺐﻠﻗ ،ﺍﺭﺎﺨﺑ ﺎﻣ\nﯽﻧﺍﺮﻤﻋ ﯼﺎﻫﻩﮊﻭﺮﭘ ﯼﺮﺳ ﮏﯾ ﺎﻣ !ﺲﮑﻋﺮﺑ ﻪﻧ ،ﺩﻮﺷ ﺮﯾﺯﺍﺮﺳ ﺖﺨﺘﯾﺎﭘ\nﺩﻮﺧ ﻭﺮﻤﻠﻗ ﯼﺍﺮﺑ ﻪﺘﺴﯾﺎﺷ ﯽﺘﺨﺘﯾﺎﭘ ﺎﺗ ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﯼﺮﺒﻫﺭ ﺍﺭ\n.ﻢﯾﺯﺎﺴﺑ"
+ BUK_develop_heartland_tt: ":ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺍﺭ ﺩﺭﺍﻮﻣ ﻦﯾﺍ ﻪﮐ ﺪﻨﮐﯽﻣ ﺖﻓﺎﯾﺭﺩ ﺍﺭ §Yﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺮﻫﻮﮔ§! ﺮﯾﺎﻔﯾﺩﻮﻣ §Yﺍﺭﺎﺨﺑ§!\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: §G+15%§! \n$MODIFIER_LOCAL_BUILDING_SLOTS$: §G+3§! \n\n"
+ BUK_develop_heartland_state_spirit: "ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺮﻫﻮﮔ"
+
+ BUK_draft_a_constitution: "ﺮﯿﻣﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺲﯾﻮﻧﺶﯿﭘ"
+ BUK_draft_a_constitution_desc: "ﻂﺳﻮﺗ ﺎﻬﻨﺗ ﻭﺍ ﺕﺭﺪﻗ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﻣﻮﮑﺣ ﻥﺎﻣﺮﻓ ﺎﺑ ﺎﻫﻪﻫﺩ ﺮﯿﻣﺍ\nﻭﺭﻪﻧﺎﯿﻣ ﯼﺎﻫﺩﯼﺪﺟ .ﺖﺳﺍ ﻩﺪﺷﯽﻣ ﻝﺮﺘﻨﮐ ﺶﻧﺎﻫﺪﻧﺎﻣﺮﻓ ﻭ ﻥﺍﺭﻭﺎﺸﻣ\nﻥﺎﻤﻟﺭﺎﭘ ﺲﯿﺳﺄﺗ ﻭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻡﻼﻋﺍ ﻥﺎﻫﺍﻮﺧ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ\nﻥﻮﻧﺎﻗ ﻡﻮﻬﻔﻣ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﻥﺎﯾﺍﺮﮔﻖﻠﻄﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﺘﺴﻫ\nﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﻥﺩﺮﮐ ﯽﻤﺳﺭ ﯼﺍﺮﺑ ﯼﺭﺍﺰﺑﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﯽﺳﺎﺳﺍ\nﻞﻤﻋ ﯼﺩﺍﺯﺁ ﺎﻣ ،ﺎﻫﭗﺘﺳﺍ ﮓﻨﺟ ﺭﺩ ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﺎﺑ .ﺪﻧﺍﻩﺩﺮﮐ ﺫﺎﺨﺗﺍ\n.ﻢﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻮﻠﺟ ﻪﺑ ﯽﻫﺍﺭ ﺎﺗ ﻢﯾﺭﺍﺩ"
+
+ BUK_deal_with_tajiks: "ﺎﻫﮏﯿﺟﺎﺗ ﺎﺑ ﻪﻬﺟﺍﻮﻣ"
+ BUK_deal_with_tajiks_desc: "ﺎﻣ ﮏﯿﺟﺎﺗ ﯽﻏﺎﯾ ﻉﺎﺒﺗﺍ ﺕﺎﮑﯾﺮﺤﺗ ،ﺪﻨﻗﺮﻤﺳ ﺭﺩ ﻥﺍﺮﺤﺑ ﺝﻭﺍ ﺭﺩ\nﺎﻣ ﻪﮐ ﺖﺳﺎﻫﻝﺎﺳ .ﺩﺮﮐ ﺎﻣ ﺕﺭﺎﻣﺍ ﺖﯿﻣﺎﻤﺗ ﻥﺩﺮﮐ ﺕﺎﺒﺛﯽﺑ ﻪﺑ ﺪﯾﺪﻬﺗ\nﯼﺎﻫﮏﯿﺟﺎﺗ ﻦﯾﺍ ﻪﻠﺌﺴﻣ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﯼﺍﺮﺑ ﺍﺭ ﯽﻨﮑﻤﻣ ﺩﺮﮑﯾﻭﺭ ﺮﻫ\nﻭ ﻢﯾﺍﻩﺩﺮﮐ ﻖﻓﺍﻮﺗ ﯼﻭﺎﺴﻣ ﺩﺍﺪﻌﺗ ﻪﺑ ﻭ ،ﻢﯾﺍﻩﺩﺮﮐ ﻥﺎﺤﺘﻣﺍ ﺎﻓﻭﯽﺑ\nﻦﯾﺍ ،ﻢﯿﻨﮐ ﺖﯿﺒﺜﺗ ﺍﺭ ﻭﺮﻤﻠﻗ ﯼﺯﻭﺭ ﺖﺳﺍ ﺭﺍﺮﻗ ﺮﮔﺍ .ﻢﯾﺍﻩﺪﯾﺮﺑ ﺮﺳ\nﻪﺑ ﺖﺒﺴﻧ ﯽﻨﺷﻭﺭ ﯽﺸﻣﻂﺧ ﺪﯾﺎﺑ ﻭ ﺪﺑﺎﯾ ﻥﺎﯾﺎﭘ ﺪﯾﺎﺑ ﯽﻟﺩﻭﺩ\n.ﺩﻮﺷ ﻦﯾﻭﺪﺗ ﺎﻫﮏﯿﺟﺎﺗ"
+
+ BUK_feared_and_loved: "ﺏﻮﺒﺤﻣ ﻭ ﮎﺎﻨﺳﺮﺗ"
+ BUK_feared_and_loved_desc: "ﺩﺮﮐ ﻥﺎﯿﺑ ،ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﻑﻮﺴﻠﯿﻓ ،ﯽﻟﻭﺎﯿﮐﺎﻣ ﻮﻟﻮﮑﯿﻧ ،ﺶﯿﭘ ﺎﻫﻝﺎﺳ\nﺯﺍ ﺮﺘﻬﺑ ﻥﺪﺷ ﻩﺪﯿﺳﺮﺗ ،ﺪﺷﺎﺑ ﻭﺩ ﺮﻫ ﺪﻧﺍﻮﺘﻧ ﻥﺎﺴﻧﺍ ﺮﮔﺍ» :ﻪﮐ\nﺮﯿﻣﺍ ﻪﮐ ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺎﻣ ﻉﺎﺒﺗﺍ ﻦﻫﺫ ﺭﺩ ﯽﮑﺷ «.ﺖﺳﺍ ﻥﺩﻮﺑ ﺏﻮﺒﺤﻣ\nﯼﺭﺎﯿﺴﺑ ،ﻥﺁ ﺯﺍ ﺮﺗﻢﻬﻣ ﯽﺘﺣ .ﺪﯿﺳﺮﺗ ﻭﺍ ﺯﺍ ﺪﯾﺎﺑ ﻪﮐ ﺖﺳﺍ ﯽﺘﯿﺼﺨﺷ\nﯼﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯽﻌﻗﺍﻭ ﻊﻓﺍﺪﻣ ﺍﺭ ﺩﻮﺧ ﺮﺒﻫﺭ ﻪﮐ ﺪﻨﺘﺴﻫ ﻭﺍ ﻭﺮﻤﻠﻗ ﺭﺩ\nﺏﻼﻘﻧﺍ ﻭ ﺕﺎﺣﻼﺻﺍ ﺪﯾﺪﻬﺗ ﺮﺑﺍﺮﺑ ﺭﺩ ﻡﻼﺳﺍ ﯼﺎﻫﺵﺯﺭﺍ ﺯﺍ ﻭ ﺪﻨﻧﺍﺩﯽﻣ\n.ﺪﻨﻨﮐﯽﻣ ﺖﻈﻓﺎﺤﻣ"
+
+ BUK_new_islamic_renaissance: "ﺪﯾﺪﺟ ﯽﻣﻼﺳﺍ ﺲﻧﺎﺴﻧﺭ"
+ BUK_new_islamic_renaissance_desc: "ﯼﺍﺮﺑ ﮏﯿﺟﺎﺗ ﻭ ﮏﺑﺯﺍ ﻥﻮﯿﻧﺎﺣﻭﺭ ﻥﺎﯿﻣ ﺭﺩ ﺩﯼﺪﺟ ﯽﺣﻼﺻﺍ ﺶﺒﻨﺟ ﺭﻮﻬﻇ\nﻥﺎﻤﻫ ﻥﺍﺩﺮﻣ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺭﺎﺑﻪﻌﺟﺎﻓ ﺎﻣ ﻭﺮﻤﻠﻗ ﻦﯾﺩ ﻭ ﮓﻨﻫﺮﻓ\nﺽﻮﻋ ﺭﺩ ﻭ ،ﺪﻧﺍﻩﺩﺮﮐ ﺎﻫﺭ ﺪﻧﺭﺍﺩ ﻥﺁ ﺭﺩ ﺺﺼﺨﺗ ﯼﺎﻋﺩﺍ ﻪﮐ ﺍﺭ ﯽﻨﯾﺩ\nﮏﯾ ﺖﻨﻄﻠﺳ ﻪﯿﻠﻋ ﻭ ﺪﻨﻨﮐ ﺚﺤﺑ ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺢﯿﺟﺮﺗ\nﺯﺍ ﯼﺪﯾﺪﺟ ﻞﺴﻧ ﯼﻭﺭ ﺍﺭ ﺩﻮﺧ ﻊﺑﺎﻨﻣ ﺎﻣ .ﺪﻨﻨﮐ ﻪﺌﻃﻮﺗ ﺪﻬﻌﺘﻣ ﻢﮐﺎﺣ\nﯼﺎﻫﻩﺯﻮﻣﺁ ﺪﻨﻧﺍﻮﺘﺑ ﻪﮐ ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﻥﺍﺮﮕﺸﻫﻭﮋﭘ\n.ﺪﻨﻨﮐ ﺩﺭ ﺍﺭ ﺭﺎﻔﮐ ﺰﯿﻣﺁﺖﻋﺪﺑ"
+
+ BUK_push_our_claims: "ﺩﻮﺧ ﯼﺎﻫﻝﺎﺑ ﺵﺮﺘﺴﮔ"
+ BUK_push_our_claims_desc: "ﻪﺑ ﺩﻮﺧ ﯼﺭﺍﺩﺎﻓﻭ ﻂﺳﻮﺗ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ ﺎﻣ ،ﯽﻧﻻﻮﻃ ﺕﺪﻣ ﯼﺍﺮﺑ\nﺖﻗﻭ .ﻢﯾﺍﻩﺪﺷ ﺏﻮﮐﺮﺳ ﯽﺟﺭﺎﺧ ﯼﺎﻫﺕﺭﺪﻗ ﻊﻓﺎﻨﻣ ﻭ ﺕﻭﺎﻔﺗﯽﺑ ﻥﺎﺑﺎﺑﺭﺍ\nﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻝﺎﺑ ﯼﺍﻪﻘﻄﻨﻣ ﺕﺭﺪﻗ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺁ\nﻪﻧ ،ﻢﯿﻨﮐ ﯽﻓﺮﻌﻣ ﺮﺑﺍﺮﺑ ﯽﮑﯾﺮﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻭ ﻢﯿﻨﮐ ﺯﺎﺑ\nﻪﺑ ﺮﮕﯾﺩ ﺭﺎﺑ ﻢﯿﻫﺍﻮﺨﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﯽﺘﺣ ﺎﻣ .ﻒﯿﻌﺿ ﻩﺩﺎﺘﻓﺍﺲﭘ ﮏﯾ\nﻭﺮﻤﻠﻗ ﻪﺑ ﻖﻠﻌﺘﻣ ﻖﺣ ﻪﺑ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ ﻭ ﻢﯿﻨﮐ ﻩﺎﮕﻧ ﺩﻮﺧ ﯼﺎﻫﺯﺮﻣ\n.ﻢﯾﺮﯿﮕﺑ ﺲﭘ ﺖﺳﺍ ﺎﻣ"
+
+# BUK_expand_conscription: "Call the Levies"
+# BUK_expand_conscription_desc: "In times of crisis, the informal militias of our Emirate, the “Na-kary,” are called up to serve as the bulk of our armies. These militias must be called up to service to protect against Madamin Bek's invasion, even if their training is limited and their equipment outdated."
+
+# BUK_call_the_tribes: "Call the Tribes"
+# BUK_call_the_tribes_desc: "Most people across Central Asia hold little loyalty beyond their family and tribal affiliation, and it is the leaders of these groups which collectively hold power on the steppes. Without the support of the tribes, we cannot hope to truly rule over these lands. Our Emir shall call the headsmen to Bukhara, so that he may hear out their needs and desires, and convince them of his magnanimity."
+
+# BUK_form_a_new_council_of_ministers: "Form a New Advisory"
+# BUK_form_a_new_council_of_ministers_desc: "Ever since the disastrous March Reforms, Bukhara has been shackled by an advisory parliament, whose elected members serve as mouthpieces for the dissident and revolutionary elements of our state. Obviously, there is precious little common ground found between our learned Emir and these radicals. By forming a new Advisory, however, filled with men who share the Emir's vision for Turkestan, we can better rule our lands."
+
+# BUK_expand_the_ark: "Rebuild the Ark"
+# BUK_expand_the_ark_desc: "In legends, the Ark of Bukhara was constructed by the epic hero Siyavusha, who built a great palace within the bounds of a bull skin to win the hand of his love, the king's daughter. In reality, the fort at the heart of the city has been demolished and rebuilt countless times over hundreds of years. We must reinforce it, lest it be demolished again."
+
+ BUK_raise_urban_militias: "ﯼﺮﻬﺷ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻞﯿﮑﺸﺗ"
+ BUK_raise_urban_militias_desc: "ﻭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ ﻭ ﺪﺷ ﻥﻮﮕﻧﺮﺳ ﺮﯿﻣﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﻭ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺪﺣﺍﻭ ﻊﻃﺎﻗ ﺖﯾﺮﺜﮐﺍ ،ﺪﺷ ﻡﻼﻋﺍ ﯼﺪﯾﺪﺟ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ\nﺍﺭ ﺩﻮﺧ ﻭ ﺪﻧﺩﺮﮐ ﺎﻫﺭ ﺍﺭ ﺎﻣ ﯽﻠﻣ ﻥﺎﻣﺭﺁ ﯼﺍﻪﻠﯿﺒﻗ ﯽﻣﺎﻈﻧﻪﺒﺷ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﺘﺧﺎﺳ ﺎﻣ ﻥﺎﻨﻤﺷﺩ ﺎﯾ ﯽﻠﺤﻣ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﻪﺑ ﺪﻬﻌﺘﻣ\nﻢﯿﻧﺍﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ ،ﻢﯿﻨﮐ ﻪﯿﮑﺗ ﺩﻮﺧ ﯽﺳﻭﺭ ﻥﺍﺪﺤﺘﻣ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ\nﯼﺎﻫﻪﺘﺳﺩ ﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﻭ ﻢﯿﻨﮐ ﻡﺍﺪﻗﺍ ﯼﺮﻬﺷ ﻥﺍﺮﮔﺭﺎﮐ ﺢﯿﻠﺴﺗ ﯼﺍﺮﺑ\n.ﺪﻨﻨﮐ ﻉﺎﻓﺩ ﺩﻮﺧ ﯼﺎﻫﻪﻧﺎﺧ ﺯﺍ ﺪﻨﻧﺍﻮﺘﺑ ﺎﺗ ﻢﯿﻨﮐ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻞﺷ"
+
+ BUK_promote_overlooked_merit: "ﻩﺪﺷﻪﺘﻓﺮﮔﻩﺪﯾﺩﺎﻧ ﯽﮕﺘﺴﯾﺎﺷ ﺞﯾﻭﺮﺗ"
+ BUK_promote_overlooked_merit_desc: "ﺩﻮﮐﺭ ﻭ ﯼﺍﻪﻠﯿﺒﻗ ﺕﺎﺒﯿﺗﺮﺗ ،ﯽﺗﺎﻘﺒﻃ ﯼﺎﻫﻡﺎﻈﻧ ﻪﮐ ﺖﺳﺎﻫﻥﺮﻗ\nﻭ ﻦﺷﻭﺭ ﻦﻫﺫ ﻥﺍﺭﺍﺰﻫ ﻪﮐ ﺖﺳﺍ ﻩﺩﻮﺑ ﺎﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ﯽﺛﻭﺭﻮﻣ\nﻪﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ ﻪﺑﺮﻓ ﯼﺎﻫﮓﯿﺑ ﺩﺍﻮﺳﯽﺑ ﻥﺎﺸﯾﻮﺧ ﻊﻔﻧ ﻪﺑ ﺪﻨﻤﻧﺍﻮﺗ\nﺎﻘﺗﺭﺍ ﺍﺭ ﻦﺷﻭﺭ ﻭ ﻩﺩﺍﺭﺍﺎﺑ ﻥﺍﺮﺒﻫﺭ ﺯﺍ ﯼﺪﯾﺪﺟ ﻞﺴﻧ ﺎﻣ .ﺪﻧﺍﻩﺪﺷ\nﻁﻮﻄﺧ ﻦﯾﺮﺗﺖﺨﺳ ﺯﺍ ﻪﮑﻠﺑ ،ﺰﯿﮕﻨﭼ ﺩﺍﮋﻧ ﺯﺍ ﻪﻧ ،ﺩﺍﺩ ﻢﯿﻫﺍﻮﺧ\nﻥﻮﺧ ﻪﮐ ﯽﯾﺎﺟ ﺎﻫﻥﺁ .ﯼﺯﺭﻭﺎﺸﮐ ﯼﺎﻫﯼﺩﺎﺑﺁ ﻦﯾﺮﺗﮏﯾﺭﺎﺗ ﻭ ﻪﻧﺎﺧﺭﺎﮐ\n!ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻖﻓﻮﻣ ،ﺖﺳﺍ ﻩﺩﺭﻮﺧ ﺖﺴﮑﺷ ﻥﺎﺘﺴﻬﮐ"
+
+ BUK_complete_the_purge: "ﻪﯿﻔﺼﺗ ﻞﯿﻤﮑﺗ"
+ BUK_complete_the_purge_desc: "ﺖﯾﺮﺑﺮﺑ ،ﻪﻧﺎﻤﺣﺭﯽﺑ ﻪﻧﺎﯾﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﻢﻠﻇ ﺎﻫﻥﺮﻗ ﻦﺘﺧﺍﺪﻧﺍﺮﺑ ﺭﺎﮐ\nﻪﺑ .ﻥﺎﺳﺁ ﻪﻧ ﻭ ﺖﺳﺍ ﺪﻨﯾﺎﺷﻮﺧ ﻪﻧ ﯽﺘﻨﻄﻠﺳ ﺩﻮﮐﺭ ﻭ ﻩﺪﻧﺎﻣﺐﻘﻋ\nﺭﺎﮐ ﻪﺑ ﻡﻮﮑﺤﻣ ﺍﺭ ﻭﺍ ﻪﮐ ﻥﺎﻧﺎﻘﻫﺩ ﻥﺎﺟ ﺮﺑ ﯼﺪﺳﺎﻓ ﻮﻟﺍﺯ ﺮﻫ ﯼﺍﺯﺍ\n.ﺪﻧﺰﺧﯽﻣ ﺎﻣ ﻩﺎﮕﻧ ﺮﯾﺯ ﯽﻋﺎﺠﺗﺭﺍ ﻞﮕﻧﺍ ﻭﺩ ،ﻢﯿﻨﮐﯽﻣ ﯼﺯﻮﻣﺁﺯﺎﺑ\nﺪﯾﺎﺑ ،ﻢﯿﻨﮐ ﺖﯿﺒﺜﺗ ﺍﺭ ﺖﻠﻣ ﻢﯿﻫﺍﻮﺨﺑ ﺮﮔﺍ ،ﻦﯾﺍ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ\nﯽﻤﮐ ﯼﺰﯿﭼ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﯼﺯﺎﺴﮐﺎﭘ ﺏﺎﺗﻭﺐﺗﺮﭘ ﻪﻣﺎﻧﺮﺑ\n.ﻢﯿﻨﮐ ﻦﯾﺰﮕﯾﺎﺟ ﺮﺗﺭﺍﺪﯾﺎﭘ"
+
+ BUK_form_a_provisional_governemnt: "ﺖﻗﻮﻣ ﺖﻟﻭﺩ ﻞﯿﮑﺸﺗ"
+ BUK_form_a_provisional_governemnt_desc: "،ﻢﯾﺭﺍﺩ ﺯﺎﯿﻧ ﻥﺁ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﻪﮐ ﯽﺘﯿﻋﻭﺮﺸﻣ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ\nﺯﺍﺭﺩ ﺖﺳﺩ ﺩﻮﺧ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻥﺍﺭﺩﺍﺮﺑ ﯼﻮﺳ ﻪﺑ ﻢﯿﺷﺎﺑ ﻞﯾﺎﻣ ﺪﯾﺎﺑ\nﺎﻣ ﻥﺍﻮﺟ ﯼﺭﻮﻬﻤﺟ ﻪﮐ ﯼﺍﻩﺪﻨﯾﺁ ﺩﺭﻮﻣ ﺭﺩ ﺱﺎﺳﺍ ﺯﺍ ﺮﮔﺍ ﯽﺘﺣ ،ﻢﯿﻨﮐ\nﺯﺍ ﺎﻣ .ﻢﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺮﻈﻧ ﻑﻼﺘﺧﺍ ﺎﻫﻥﺁ ﺎﺑ ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﻥﺁ ﻪﺑ\nﻢﯿﻫﺍﻮﺧ ﻩﺩﺎﻔﺘﺳﺍ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ ﺭﺩ ﻒﯾﺎﺟﻮﺧ ﻖﯿﻓﺭ ﻂﺑﺍﻭﺭ\n.ﻢﯿﻨﮐ ﺕﻮﻋﺩ ﺎﭘﻮﻧ ﯽﺘﻟﻭﺩ ﻪﻧﺪﺑ ﮏﯾ ﻪﺑ ﺍﺭ ﺎﻀﻋﺍ ﺯﺍ ﯽﺧﺮﺑ ﺎﺗ ﺩﺮﮐ\nﻪﺑ ﺎﻫﻥﺁ ﺎﻣﺍ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺩﻭﺪﺤﻣ ﺎﻫﻥﺁ ﺖﮐﺭﺎﺸﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\n!ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﻣﺪﺧ ﺎﻣ ﺕﺪﺣﻭ ﺯﺍ ﯼﺪﻨﻤﺷﺯﺭﺍ ﯼﺎﻫﺩﺎﻤﻧ ﻥﺍﻮﻨﻋ"
+
+ BUK_draft_political_officers: "ﯽﺳﺎﯿﺳ ﻥﺍﺮﺴﻓﺍ ﻥﺍﻮﺧﺍﺮﻓ"
+ BUK_draft_political_officers_desc: ":ﺖﺳﺍ ﻩﺪﺷ ﺺﺨﺸﻣ ﺭﺎﺑﻒﺳﺄﺗ ﻞﻀﻌﻣ ﮏﯾ ﺎﺑ ﺎﻣ ﺭﻮﺸﮐ ﯽﻣﺎﻈﻧ ﺖﯿﻌﺿﻭ\nﺯﺍ ﺪﻧﺭﺍﺩ ﯽﻠﺒﻗ ﻢﯾﮊﺭ ﺭﺩ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ ﯽﻣﺎﻈﻧ ﻪﺑﺮﺠﺗ ﻪﮐ ﯽﻧﺎﺴﮐ\nﺪﻬﻌﺗ ﻦﯾﺮﺘﺸﯿﺑ ﻪﮐ ﯽﻧﺎﺴﮐ ﻭ ﺪﻨﺘﺴﻫ ﺩﺎﻤﺘﻋﺍ ﻞﺑﺎﻗﺮﯿﻏ ﯽﺳﺎﯿﺳ ﺮﻈﻧ\n.ﺪﻧﺭﺍﺪﻧ ﯽﻧﺍﺪﻨﭼ ﯽﻣﺎﻈﻧ ﻪﺑﺮﺠﺗ ﻪﻧﺎﻔﺳﺄﺘﻣ ﺪﻧﺭﺍﺩ ﺍﺭ ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ\nﯼﺎﻫﺪﺣﺍﻭ ﺭﺩ ﺍﺭ ﯽﺳﺎﯿﺳ ﻝﺎﻌﻓ ﻥﺍﺮﺴﻓﺍ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻞﺣﻩﺍﺭ ﻦﯾﺮﺘﻬﺑ\nﻪﮐ ﯽﻧﺎﻣﺭﺁ ﻩﺭﺎﺑﺭﺩ ﺪﻨﻧﺍﻮﺘﺑ ﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ ﺎﺗ ﻢﯿﻫﺩ ﯼﺎﺟ ﺩﻮﺧ\n!ﺪﻧﺯﻮﻣﺎﯿﺑ ﺮﺘﺸﯿﺑ ﺪﻨﮕﻨﺟﯽﻣ ﻥﺁ ﯼﺍﺮﺑ"
+
+ BUK_emergency_military_council: "«ﯽﮕﻨﺟ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ» ﺫﺎﺨﺗﺍ"
+ BUK_emergency_military_council_desc: "،ﯼﺮﻬﺷ ﻭ ﯼﺍﻪﻠﯿﺒﻗ ﻒﻠﺘﺨﻣ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻥﺩﺮﮐ ﮓﻨﻫﺎﻤﻫ ﯼﺍﺮﺑ ﺵﻼﺗ\nﺯﺍ ﺮﺘﻬﺑ ﯽﻤﮐ ﻪﮐ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﻖﺑﺎﺳ ﺶﺗﺭﺍ ﯼﺎﻫﺪﺣﺍﻭ\nﺎﻣ ﺢﺿﺍﻭ ﻡﺮﻫ ﻥﺍﺪﻘﻓ ﻭ ﺖﺳﺍ ﺎﺳﺁﻝﻮﻏ ﯼﺭﺎﮐ ،ﺪﻨﺘﺴﻫ ﻥﺎﻧﺰﻫﺍﺭ\nﻩﺩﺮﮐ ﺎﻣ ﯽﻣﺎﻈﻧ ﯽﮕﻨﻫﺎﻤﻫ ﺩﻮﭘﻭﺭﺎﺗ ﻦﺘﺨﯿﺴﮔ ﻢﻫ ﺯﺍ ﻪﺑ ﺪﯾﺪﻬﺗ\nﯽﻣﺎﻈﻧ ﯼﺍﺭﻮﺷ ﮏﯾ ﺮﻈﻧ ﺮﯾﺯ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﺪﺣﺍﻭ ﻡﺎﻤﺗ ﺎﻣ .ﺖﺳﺍ\nﺭﺍﺮﻗ ،ﺪﻤﺘﻌﻣ ﺎﺘﺒﺴﻧ ﻥﺍﺮﺴﻓﺍ ﺯﺍ ﯽﻤﮐ ﺩﺍﺪﻌﺗ ﺯﺍ ﻞﮑﺸﺘﻣ ،ﯼﺭﺍﺮﻄﺿﺍ\nﮎﺎﻨﺳﺮﺗ ﺎﻫﻥﺁ ﻪﺑ ﻩﺩﺮﺘﺴﮔ ﺕﺍﺭﺎﯿﺘﺧﺍ ﻦﯾﺍ ﯼﺎﻄﻋﺍ .ﺩﺍﺩ ﻢﯿﻫﺍﻮﺧ\n.ﻢﯾﺭﺍﺪﻧ ﯼﺮﮕﯾﺩ ﻩﺭﺎﭼ ﺎﻣﺍ ،ﺖﺳﺍ"
+
+ BUK_awaken_the_proletariats: "ﻪﺘﻔﺧ ﯼﺎﯾﺭﺎﺘﻟﻭﺮﭘ ﻥﺩﺮﮐ ﺭﺍﺪﯿﺑ"
+ BUK_awaken_the_proletariats_desc: "ﺭﺎﺘﻓﺮﮔ ﯽﻟﺍﺩﻮﺌﻓ ﺖﯾﺮﺑﺮﺑ ﺮﯿﺠﻧﺯ ﺭﺩ ﻪﮐ ﺖﺳﺎﻫﻥﺮﻗ ﺍﺭﺎﺨﺑ ﻡﺩﺮﻣ\nﺎﺑ ﺎﯾﺭﺎﺘﻟﻭﺮﭘ ﻪﺑ ﻩﺯﺭﺎﺒﻣ ﺵﺯﻮﻣﺁ ﯼﺍﺮﺑ ﯽﺷﻼﺗ ﺮﻫ ﻭ ﺪﻧﺍﻩﺪﺷ\nﺐﺠﻌﺗ ﯼﺎﺟ ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺳﺍ ﻩﺪﺷ ﺏﻮﮐﺮﺳ ﻪﻨﻬﮐ ﻢﺘﺴﯿﺳ ﯽﺗﺍﺫ ﺖﻧﻮﺸﺧ\n،ﺍﺭﺎﺨﺑ ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﯽﮑﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﺖﻓﺮﺸﯿﭘ ﭻﯿﻫ ﻼﻤﻋ ﻪﮐ ﺖﺴﯿﻧ\nﻪﺑ ﺪﯾﺎﺑ ﺎﻣ .ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ،ﯼﺮﻬﺷ ﻥﺍﺮﮔﺭﺎﮐ ﺯﺍ ﯼﺩﺎﯾﺯ ﺩﺍﺪﻌﺗ ﯽﺘﺣ\n!ﻢﯿﮕﻨﺟﯽﻣ ﺎﻫﻥﺁ ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ ﻪﮐ ﻢﯿﻧﺎﻤﻬﻔﺑ ﺎﻫﻥﺁ"
+
+ BUK_dawn_of_modern_turkestan: "ﻥﺭﺪﻣ ﻥﺎﺘﺴﮐﺮﺗ ﻉﻮﻠﻃ"
+ BUK_dawn_of_modern_turkestan_desc: "ﻦﯿﻧﺍﻮﺧ ﻪﻄﻠﺳ ﺖﺤﺗ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻞﯾﺎﺒﻗ ،ﻝﺎﺳ ﺭﺍﺰﻫ ﺯﺍ ﺶﯿﺑ ﯼﺍﺮﺑ\n،ﻡﺎﺠﻧﺍﺮﺳ .ﺪﻧﺍﻩﺩﻮﺑ ﯽﺟﺭﺎﺧ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ ﻭ ﻦﺸﺧ ﻥﺍﺪﺒﺘﺴﻣ ،ﺩﺮﺧ\nﯽﯾﺎﻨﺷﻭﺭ ﻪﺑ ﺎﭘ ﯽﺘﻨﻄﻠﺳ ﻝﺮﺘﻨﮐ ﯽﮑﯾﺭﺎﺗ ﺯﺍ ﺪﻧﺍﻮﺗﯽﻣ ﺎﻣ ﺖﻠﻣ\nﻥﺎﺘﺴﮐﺮﺗ ،ﺩﻮﺧ ﮏﺷﺍ ﻭ ﻕﺮﻋ ،ﻥﻮﺧ ﻖﯾﺮﻃ ﺯﺍ !ﺩﺭﺍﺬﮕﺑ ﻥﺭﺪﻣ ﯼﺎﯿﻧﺩ\n!ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻞﯾﺪﺒﺗ ﻥﺭﺪﻣ ﻭ ﻩﻮﮑﺷﺎﺑ ﯼﺍﯼﺭﻮﻬﻤﺟ ﻪﺑ ﺍﺭ"
+
+ BUK_sweeping_land_reform: "ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﺵﻼﺗ"
+ BUK_sweeping_land_reform_desc: "ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺭﺍﺩ ﯽﯾﻻﺎﺑ ﻞﯿﺴﻧﺎﺘﭘ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ\nﻪﮐ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ﯽﻘﻃﺎﻨﻣ ،ﺖﺳﺍ ﺮﯾﺎﺑ ﻭ ﻦﺸﺧ ﻪﻘﻄﻨﻣ ﺮﺘﺸﯿﺑ\n.ﺪﻧﺭﺍﺩ ﺰﯿﺨﻠﺻﺎﺣ ﯼﺯﺭﻭﺎﺸﮐ ﻊﻣﺍﻮﺟ ﻥﺍﻮﻨﻋ ﻪﺑ ﯼﺩﺎﯾﺯ ﻞﯿﺴﻧﺎﺘﭘ\nﻥﺍﺭﺍﺩﻦﯿﻣﺯ ﻂﻠﺴﺗ ﺖﺤﺗ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ،ﺎﻣ ﯼﺍﺮﺑ ﻪﻧﺎﻔﺳﺄﺘﻣ\nﯼﺍﺮﻣﺍ ﻂﺳﻮﺗ ﺎﻫﻥﺁ ﻪﺑ ﻩﺪﺷﺎﻄﻋﺍ ﺭﺎﺑﺮﭘ ﯼﺎﻫﻦﯿﻣﺯ ﻪﮐ ﺖﺳﺍ ﯼﺍﻪﺑﺮﻓ\nﻪﻧﺎﻔﺳﺄﺘﻣ .ﺪﻨﻫﺩﯽﻣ ﺭﺪﻫ ﻪﺑ ﻭ ﻩﺩﺮﮐ ﺖﯾﺮﯾﺪﻣﺀﻮﺳ ﺍﺭ ﯽﻧﺎﺘﺳﺎﺑ\nﻦﯾﺍ ﻪﮐ ﻢﯾﺭﺍﺩ ﻞﯾﺎﻤﺗ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺎﻣ ،ﻥﺍﺭﺍﺩﻦﯿﻣﺯ ﻦﯾﺍ ﯼﺍﺮﺑ\n.ﻢﯿﻨﮐ ﺐﻠﺳ ﺎﻫﻥﺁ ﻝﺮﺘﻨﮐ ﺯﺍ ﺍﺭ ﺎﻫﻦﯿﻣﺯ"
+ BUK_sweeping_land_reform_tt: ":ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺍﺭ ﺩﺭﺍﻮﻣ ﻦﯾﺍ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺖﻓﺎﯾﺭﺩ ﺍﺭ §Yﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﯼﺎﻫﺵﻼﺗ§! ﺮﯾﺎﻔﯾﺩﻮﻣ §Yﺪﻨﮐﻮﻗ§! ﻭ §Yﺪﻨﮑﺷﺎﺗ§! ،§Yﺪﻨﻗﺮﻤﺳ§! ،§Yﺍﺭﺎﺨﺑ§! ،§Yﻡﺯﺭﺍﻮﺧ§!\n$MODIFIER_LOCAL_SUPPLIES$: §G+20%§! \n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+5%§! \n$MODIFIER_LOCAL_BUILDING_SLOTS$: §G+1§! \n\n"
+ BUK_sweeping_land_reform_state_spirit: "ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﯼﺎﻫﺵﻼﺗ"
+
+ BUK_draft_a_republican_constitution: "ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺲﯾﻮﻧﺶﯿﭘ ﻪﯿﻬﺗ"
+ BUK_draft_a_republican_constitution_desc: "ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺩﺮﮐ ﺵﻼﺗ ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\n،ﺪﺷ ﻭﺮﺑﻭﺭ ﺮﯿﻣﺍ ﺖﻔﻟﺎﺨﻣ ﺎﺑ ،ﺪﻨﮐ ﻞﯿﻤﺤﺗ ﺍﺭﺎﺨﺑ ﮒﺭﺍ ﯼﺎﻫﺭﻻﺎﺗ\n،ﺩﺮﮐﯽﻣ ﺎﻄﻋﺍ ﯼﺪﻨﺳ ﻦﯿﻨﭼ ﻪﮐ «ﯽﯾﻭﺩﺎﺟ ﺕﺭﺪﻗ» ﺯﺍ ﺮﯿﻣﺍ ﺍﺮﯾﺯ\nﻂﺳﻮﺗ ﻪﮐ ﯽﯾﺎﻫﺕﺭﺪﻗ ﻥﺁ ؛ﺖﺷﺍﺩ ﻖﺣ ﺩﺭﻮﻣ ﮏﯾ ﺭﺩ ﺮﯿﻣﺍ .ﺪﯿﺳﺮﺗﯽﻣ\nﯽﺳﺎﺳﺍ ﻕﻮﻘﺣ ،ﺍﻮﻗ ﮏﯿﮑﻔﺗ - ﺩﻮﺷﯽﻣ ﺎﻄﻋﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ\nﺍﺭ ﺩﻮﺧ ﺹﺎﺧ ﯼﻭﺩﺎﺟ - ﯽﺘﻣﻮﮑﺣ ﯼﺎﻫﺩﺎﻬﻧ ﻭ ﺎﻫﻪﯾﻭﺭ ،ﻥﺍﺪﻧﻭﺮﻬﺷ\n.ﻢﯿﻨﮐ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﻥﺁ ﺯﺍ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ ﺎﻘﯿﻤﻋ ﻪﮐ ﯽﯾﻭﺩﺎﺟ ؛ﺪﻧﺭﺍﺩ"
+
+ BUK_implement_education_reforms: "ﯽﺷﺯﻮﻣﺁ ﺕﺎﺣﻼﺻﺍ ﯼﺍﺮﺟﺍ"
+ BUK_implement_education_reforms_desc: "ﯼﺎﻫﺶﺒﻨﺟ ﻦﯿﺘﺴﺨﻧ ﺯﺍ ﯽﮑﯾ ﺩﯼﺪﺟ ﯽﻗﺮﺘﻣ ﯽﺷﺯﻮﻣﺁ ﺕﺎﺣﻼﺻﺍ ﻦﯿﭙﻤﮐ\nﺯﺍ ﻦﺗ ﺎﻫﺪﺻ ﺖﯾﺎﻤﺣ ﻪﮐ ﺩﻮﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﯽﻌﻗﺍﻭ ﯽﺳﺎﯿﺳ\nﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ ﺍﺭ ﻥﺍﺩﺮﻤﺘﻟﻭﺩ ﻭ ﯼﺮﮑﻔﻨﺷﻭﺭ ﻪﺘﺴﺟﺮﺑ ﯼﺎﻫﻩﺮﻬﭼ\nﻪﯿﻤﻠﻋ ﺱﺭﺍﺪﻣ ﺥﻮﺴﻨﻣ ﯽﺘﻨﺳ ﺵﺯﻮﻣﺁ ﺭﺩ ﺭﺎﮔﺪﻧﺎﻣ ﻭ ﯽﻌﻗﺍﻭ ﺕﺎﺣﻼﺻﺍ\nﻭ ﻉﺎﺠﺷ ﻥﺎﻣﺎﮕﺸﯿﭘ ﻦﯾﺍ ﻪﺑ ﻪﮐ ﺎﻣ ﻥﺎﯿﻨﯿﺸﯿﭘ ﻑﻼﺧﺮﺑ .ﺩﺮﮐ ﺐﻠﺟ\nﻦﯾﺍ ﺯﺍ ﺎﻣ ،ﺪﻧﺩﺍﺩ ﺵﺍﺩﺎﭘ ﻡﺍﺪﻋﺍ ﻭ ﺪﯿﻌﺒﺗ ،ﻕﻼﺷ ﺎﺑ ﺎﺷﻮﮐ\nﻢﯿﻫﺍﻮﺧ ﯽﻟﺎﻣ ﯽﻧﺎﺒﯿﺘﺸﭘ ﻭ ﺖﯾﺎﻤﺣ ﺪﯾﺪﺟ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ\n!ﺩﺮﮐ"
+
+ BUK_hold_local_elections: "ﯽﻠﺤﻣ ﺕﺎﺑﺎﺨﺘﻧﺍ ﯼﺭﺍﺰﮔﺮﺑ"
+ BUK_hold_local_elections_desc: "ﺎﻣ ﺖﻟﻭﺩ ﻪﻄﺑﺍﺭ ،ﺎﻣ ﯼﺭﻮﻬﻤﺟ ﺖﯿﻋﻭﺮﺸﻣ ﯼﺭﻭﺮﺿ ﯼﺎﻫﻥﺎﯿﻨﺑ ﺯﺍ ﯽﮑﯾ\nﻭ ﻢﯿﺘﺴﻫ ﻡﺩﺮﻣ ﻩﺩﺍﺭﺍ ﻥﺎﻌﻓﺍﺪﻣ ﺎﻣ .ﺖﺳﺍ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻡﺩﺮﻣ ﺎﺑ\nﺩﻮﺧ ﻥﺍﺪﻧﻭﺮﻬﺷ ﺡﻭﺭ ﻪﮐ ﺖﺳﺍ ﯽﻠﺤﻣ ﯽﻠﻣ ﺕﺎﺑﺎﺨﺘﻧﺍ ﯼﺍﺮﺟﺍ ﻖﯾﺮﻃ ﺯﺍ\nﺎﻫﺖﯾﺩﻭﺪﺤﻣ ﯽﺧﺮﺑ ،ﻪﺘﺒﻟﺍ .ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺲﮑﻌﻨﻣ ﯽﻌﻗﺍﻭ ﺭﻮﻃ ﻪﺑ ﺍﺭ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯼﺭﻭﺮﺿ ﺎﻣ ﯼﺭﻮﻬﻤﺟ ﯽﺳﺎﺳﺍ ﺖﯿﻫﺎﻣ ﺯﺍ ﺖﻧﺎﯿﺻ ﯼﺍﺮﺑ"
+
+ BUK_eliminate_the_warlords: "ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﯼﺩﻮﺑﺎﻧ"
+ BUK_eliminate_the_warlords_desc: "ﻭ ﻥﺎﺧ ﺪﯿﻨﺟ ﻦﯿﺸﻧﻥﺰﻫﺍﺭ ﯼﺎﻫﻭﺮﻤﻠﻗ ﺮﺑ ﻥﺎﻤﯾﺎﻫﯼﺯﻭﺮﯿﭘ ﺯﺍ ﺲﭘ ﯽﺘﺣ\nﯼﺎﻫﺖﻟﻭﺩ ﯼﺎﯾﺎﻘﺑ ﺯﺍ ﻥﺎﻨﭽﻤﻫ ﺎﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ،ﮓﯿﺑ ﻦﯿﻣﺍﺩﺎﻣ\nﻭ ﻝﺫﺍﺭﺍ ﺩﺮﮔﻩﺭﻭﺩ ﯼﺎﻫﻪﺘﺳﺩ ؛ﺩﺮﺑﯽﻣ ﺞﻧﺭ ﺎﻫﻥﺁ ﻉﻭﺮﺸﻣﺎﻧ\nﺎﺑ .ﺪﻧﻮﺷﯽﻣ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯽﺷﺭﻮﺷ ﯽﻔﺨﻣ ﻖﻃﺎﻨﻣ ﻂﺳﻮﺗ ﻪﮐ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ\n،ﺖﺳﺍ ﻩﺪﺷ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻭ ﺪﻨﻤﻧﺍﻮﺗ ﻪﮐ ﺩﻮﺧ ﺪﯾﺪﺟ ﯽﻠﻣ ﺶﺗﺭﺍ\nﺯﺍ ﺩﻮﺧ ﺖﻠﻣ ﻞﻣﺎﮐ ﯼﺯﺎﺳﻦﻤﯾﺍ ﯼﺍﺮﺑ ﺍﺭ ﻡﺯﻻ ﯼﺎﻫﺭﺍﺰﺑﺍ ﻡﺎﺠﻧﺍﺮﺳ\nﺎﻫﻥﺁ ﺯﺍ ﻪﮐ ﯽﻧﺎﻔﻟﺎﺨﻣ ﻭ ﻦﺸﺧ ﻥﺍﺮﮕﺗﺭﺎﻏ ﻦﯾﺍ ﯼﺩﻮﺑﺎﻧ ﻖﯾﺮﻃ\n.ﻢﯾﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ،ﺪﻨﻨﮐﯽﻣ ﺖﻈﻓﺎﺤﻣ"
+
+ BUK_promote_a_unified_language: "ﺪﺣﺍﻭ ﻥﺎﺑﺯ ﺞﯾﻭﺮﺗ"
+ BUK_promote_a_unified_language_desc: "ﺭﺩ ﺎﻣﺍ ،ﺩﻮﺑ ﺎﻫﻥﺮﻗ ﯼﺍﺮﺑ ﺎﻣ ﻭﺮﻤﻠﻗ ﮎﺮﺘﺸﻣ ﻥﺎﺑﺯ ﯽﯾﺎﺘﻐﺟ ﯽﮐﺮﺗ\nﺄﺸﻨﻣ ﺯﺍ ﺕﺪﺷ ﻪﺑ ﯽﻠﺤﻣ ﯼﺎﻫﺶﯾﻮﮔ ،ﺮﺘﺸﯿﺑ ﺎﯾ ﻪﺘﺷﺬﮔ ﻝﺎﺳ ﺖﺴﯾﻭﺩ\nﺯﺍ ﯼﺍﻪﺘﺳﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺍﻪﺘﻓﺮﮔ ﻪﻠﺻﺎﻓ ﺩﻮﺧ ﯽﻧﺎﺘﺳﺎﺑ ﻥﻮﻨﮐﺍ\nﺎﺑ ﺪﻧﺪﻘﺘﻌﻣ ﻪﮐ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ﻉﺎﺠﺷ ﺮﮑﻔﻨﺷﻭﺭ ﻥﺍﺮﮑﻔﺘﻣ\nﯽﻧﺎﺑﺯ ﺮﮕﯾﺩ ﺭﺎﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺐﺳﺎﻨﻣ ﯼﺍﺮﺟﺍ ﻭ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ\nﯽﺧﺮﺑ ﻪﺑ ﯽﮕﺘﺴﺑﺍﻭ ﻥﻭﺪﺑ ﺎﻣﺍ ﯽﯾﺎﺘﻐﺟ ﺯﺍ ﻩﺪﺷﯼﺭﺍﺩﺮﺑﻮﮕﻟﺍ ،ﮎﺮﺘﺸﻣ\n.ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ،ﻥﺁ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻦﯾﺮﺗﺭﺍﻮﺷﺩ ﺯﺍ"
+
+ BUK_tear_down_the_folk_shrines: "ﻪﻧﺎﯿﻣﺎﻋ ﯼﺎﻫﻩﺎﮕﺗﺭﺎﯾﺯ ﻥﺩﺮﮐ ﻥﺍﺮﯾﻭ"
+ BUK_tear_down_the_folk_shrines_desc: "ﻩﺩﻮﻟﺁ ﯽﻠﺤﻣ ﺕﺎﻓﺍﺮﺧ ﺎﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺮﺳﺍﺮﺳ ﺭﺩ ﻡﻼﺳﺍ ﻪﺑ ﻞﻤﻋ\nﯽﻠﺤﻣ ﺮﯿﺴﻔﺗﺀﻮﺳ ﻝﺎﺳ ﺭﺍﺰﻫ ﺯﺍ ﺶﯿﺑ ﻂﺳﻮﺗ ﯽﻬﻟﺍ ﺖﻘﯿﻘﺣ ﻭ ﺖﺳﺍ ﻩﺪﺷ\nﺲﯿﺳﺄﺗ ﺍﺭ ﯽﻠﺤﻣ ﯽﺒﻫﺬﻣ ﯼﺎﻫﺭﻮﺷ ﺯﺍ ﯼﺍﻪﮑﺒﺷ ﺎﻣ .ﺖﺳﺍ ﻪﺘﺸﮔ ﺵﻭﺪﺨﻣ\nﻡﺩﺮﻣ ﻭ ﺖﻟﻭﺩ ﻩﺪﻨﻫﺩ ﺪﻧﻮﯿﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺖﺳﺍ ﺭﺍﺮﻗ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ\nﻭ ﯼﺭﻭﺮﺿﺮﯿﻏ ﻼﻣﺎﮐ ﯼﺎﻫ ﻩﺯﺎﺳﺮﺑﺍ ﯼﺩﻮﺑﺎﻧ ﯼﺍﺮﺑ ﻭ ﺪﻨﻨﮐ ﻞﻤﻋ\n.ﺪﻨﻨﮐ ﺵﻼﺗ ﻡﻼﺳﺍ ﺖﺳﺭﺩﺎﻧ ﺮﯿﺑﺎﻌﺗ"
+
+ BUK_empower_the_national_army: "ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺗﺭﺍ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ BUK_empower_the_national_army_desc: "ﻥﺍﻮﺟ ﯼﺭﻮﻬﻤﺟ ،ﺭﺍﺩﺎﻓﻭ ﻭ ﻪﺘﻓﺎﯾﻥﺎﻣﺯﺎﺳ ،ﺰﮐﺮﻤﺘﻣ ﺶﺗﺭﺍ ﮏﯾ ﻥﻭﺪﺑ\nﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ ،ﺎﻣ ﻥﺎﯿﻨﯿﺸﯿﭘ ﻑﻼﺧﺮﺑ .ﺩﺭﺍﺪﻧ ﯽﯾﺎﻘﺑ ﺲﻧﺎﺷ ﺎﻣ\nﯽﻫﺪﻧﺎﻣﺮﻓ ﻭ ﺖﯾﺎﻤﺣ ﻪﺑ ﺩﻮﺧ ﺖﻟﻭﺩ ﺯﺍ ﻉﺎﻓﺩ ﻭ ﺯﺎﺑﺮﺳ ﻦﯿﻣﺄﺗ ﯼﺍﺮﺑ\nﺪﯾﺎﺑ ﺎﻣ ،ﺽﻮﻋ ﺭﺩ .ﻢﯿﻨﮐ ﻪﯿﮑﺗ ﯽﻠﺤﻣ ﻝﺍﺩﻮﺌﻓ ﻥﺎﺑﺎﺑﺭﺍ ﻭ ﻦﯿﻧﺍﻮﺧ\nﺭﺩﺎﮐ ،ﻢﯾﺯﺎﺴﺑ ﻪﯾﺎﭘ ﺯﺍ ﯽﻣﺎﻈﻧ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﯼﺍﺮﺑ ﯼﺪﯾﺪﺟ ﯼﺎﻫﺩﺎﻬﻧ\nﺍﺭ ﻥﺁ ﯽﺘﻨﺳ ﺭﺎﺘﺧﺎﺳ ﻭ ﻩﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ ﺍﺭ ﺕﺭﺎﻣﺍ ﻩﺪﺷﻒﯿﻌﺿ ﻥﺍﺮﺴﻓﺍ\n.ﻢﯾﺩﺭﻮﻧﺭﺩ ﺶﺗﺁ ﻭ ﺮﯿﺸﻤﺷ ﺎﺑ"
+
+ BUK_break_the_crowns: "ﺎﻫﺝﺎﺗ ﻦﺘﺴﮑﺷ"
+ BUK_break_the_crowns_desc: "ﯽﻧﺎﺴﮐ ،ﺪﻧﺍﻩﺪﺷ ﺎﻫﺭ ﯽﺘﻨﻄﻠﺳ ﻢﺘﺳ ﻍﻮﯾ ﺯﺍ ﺎﻣ ﻡﺩﺮﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻪﻨﺷﺎﭘ ﺮﯾﺯ ﻥﺎﻨﭽﻤﻫ ﺪﻨﻨﮐﯽﻣ ﯽﮔﺪﻧﺯ ﯽﺟﺭﺎﺧ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺭﺩ ﻪﮐ\nﺎﻫﻥﺁ ﺖﻣﻮﮑﺣ ﻪﮐ ﯼﺍﯽﻧﺎﻄﯿﺷ ﯼﺎﻫﺩﺎﻬﻧ ﻭ ﻢﻟﺎﻇ ﻭ ﺖﺴﯾﺩﺎﺳ ﻥﺎﻫﺎﺷﺩﺎﭘ\nﯽﮕﻨﺟ ﺭﺩ ﻪﮐ ﻢﯿﻨﮐﯽﻣ ﺭﺎﺨﺘﻓﺍ ﺎﻣ .ﺪﻧﺮﺑﯽﻣ ﺞﻧﺭ ،ﺪﻨﻨﮐﯽﻣ ﻆﻔﺣ ﺍﺭ\n- ﮎﺎﻨﺘﺸﺣﻭ ﺕﺍﺩﻮﺟﻮﻣ ﻦﯾﺍ ﺮﺷ ﺯﺍ ﻥﺎﻬﺟ ﻥﺩﺮﮐ ﺹﻼﺧ ﯼﺍﺮﺑ ﯽﺒﯿﻠﺻ\n- ﺪﻧﻮﺷ ﻩﺪﯿﺸﮐ ﻢﺧﺯ ﺯﺍ ﺮﻫﺯ ﺪﻨﻧﺎﻣ ﺪﯾﺎﺑ ﻪﮐ ﻦﻬﮐ ﯼﺎﯿﻧﺩ ﯼﺎﯾﺎﻘﺑ\n.ﻢﯿﻨﮐﯽﻣ ﺖﻣﺪﺧ"
+
+### Scripted Loc ###
+ BUK_yb_rebellious: "§Rﺶﮐﺮﺳ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§!\n"
+ BUK_yb_upset: "§Rﺩﻮﻨﺸﺧﺎﻧ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§!\n"
+ BUK_yb_neutral: "§Lﻑﺮﻃﯽﺑ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§!\n"
+ BUK_yb_content: "§Gﯽﺿﺍﺭ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§!\n"
+ BUK_yb_supportive: "§Gﯽﻣﺎﺣ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§!\n"
+ BUK_trad_rebellious: "§Rﺶﮐﺮﺳ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §Pﺎﻫﯽﺘﻨﺳ§!\n"
+ BUK_trad_upset: "§Rﺩﻮﻨﺸﺧﺎﻧ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §Pﺎﻫﯽﺘﻨﺳ§!\n"
+ BUK_trad_neutral: "§Lﻑﺮﻃﯽﺑ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §Pﺎﻫﯽﺘﻨﺳ§!\n"
+ BUK_trad_content: "§Gﯽﺿﺍﺭ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §Pﺎﻫﯽﺘﻨﺳ§!\n"
+ BUK_trad_supportive: "§Gﯽﻣﺎﺣ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §Pﺎﻫﯽﺘﻨﺳ§!\n"
+ BUK_russians_furious: "§Rﻦﯿﮕﻤﺸﺧ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §cﺎﻫﺱﻭﺭ§!\n"
+ BUK_russians_annoyed: "§Rﺮﻃﺎﺧﻩﺩﺭﺯﺁ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §cﺎﻫﺱﻭﺭ§!\n"
+ BUK_russians_concerned: "§Lﻥﺍﺮﮕﻧ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §cﺎﻫﺱﻭﺭ§!\n"
+ BUK_russians_appeased: "§Gﻪﺘﻓﺮﮔﻡﺍﺭﺁ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §cﺎﻫﺱﻭﺭ§!\n"
+ BUK_russians_pleased: "§Gﺩﻮﻨﺸﺧ§! :ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §cﺎﻫﺱﻭﺭ§!\n"
+ BUK_yb_weak_loc: ":ﯽﺑﻼﻘﻧﺍ ﺖﯿﻟﺎﻌﻓ\n§G.ﺪﻧﺍﻩﺪﺷ ﺏﻮﮐﺮﺳ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ ﺎﯾ ﻡﺍﺭﺁ ﯽﺑﻼﻘﻧﺍ ﯼﺎﻫﺶﺒﻨﺟ§!\n\n"
+ BUK_yb_moderate_loc: ":ﯽﺑﻼﻘﻧﺍ ﺖﯿﻟﺎﻌﻓ\n§L.ﺪﺳﺭﯽﻣ ﺵﻮﮔ ﻪﺑ ﺪﻨﻗﺮﻤﺳ ﺭﺩ ﯽﺑﻼﻘﻧﺍ ﺖﯿﻟﺎﻌﻓ ﺯﺍ ﯼﺍﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ ﯼﺎﻫﺵﺭﺍﺰﮔ§!\n\n"
+ BUK_yb_strong_loc: ":ﯽﺑﻼﻘﻧﺍ ﺖﯿﻟﺎﻌﻓ\n§R!ﺪﻨﻨﮐﯽﻣ ﻡﺍﺪﻗﺍ ﺎﻣ ﻪﯿﻠﻋ ﻪﻧﻻﺎﻌﻓ ﻭ ﺍﺭﺎﮑﺷﺁ ﺪﻨﻗﺮﻤﺳ ﻥﺎﻔﻟﺎﺨﻣ§!\n\n"
+ BUK_balancing_act_prewar: "[BUK_get_balancing_act_russia] !ﺪﻨﻨﮐ ﻞﻤﻋ ﺎﻣ ﺭﺎﻤﺷﯽﺑ ﻥﺎﻨﻤﺷﺩ ﯼﺍﺮﺑ §Rﮎﺎﻧﺮﻄﺧ ﻢﺠﻨﭘ ﻥﻮﺘﺳ§! ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﺪﻨﺷﺎﺑ ﯽﺿﺍﺭﺎﻧ ﺭﻮﺸﮐ ﺮﯿﺴﻣ ﺯﺍ ﯽﻣﻮﺑ ﯼﺎﻫﻩﻭﺮﮔ ﺯﺍ ﮏﯾ ﺮﻫ ﺮﮔﺍ .ﺖﺳﺍ ﯽﺗﺎﯿﺣ ﺍﺭﺎﺨﺑ ﺖﯿﻨﻣﺍ ﯼﺍﺮﺑ ﺎﻫﺡﺎﻨﺟ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ ﻭ ﺎﻫﺯﺎﯿﻧ ﻥﺎﯿﻣ ﻝﺩﺎﻌﺗ ﺩﺎﺠﯾﺍ\n\n"
+ BUK_balancing_act_postwar: "[BUK_get_balancing_act_russia] .ﻢﯿﺷﺎﺑ ﺭﺎﯿﺷﻮﻫ ،ﺪﻨﻫﺩﯽﻣ ﻪﻣﺍﺩﺍ ﺩﻮﺧ ﯼﺎﻫﺭﺎﮐ ﻪﺑ ﺎﻫﻩﻭﺮﮔ ﻦﯾﺍ ﻪﮐ ﯼﺫﻮﻔﻧ ﻪﺑ ﺖﺒﺴﻧ ﺪﯾﺎﺑ ﻥﺎﻨﭽﻤﻫ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻨﮐ ﺖﺣﺍﺮﺘﺳﺍ ﯼﺮﺘﺸﯿﺑ ﺮﻃﺎﺧ ﯽﮔﺩﻮﺳﺁ ﺎﺑ ﻒﻠﺘﺨﻣ ﯼﺎﻫﺡﺎﻨﺟ ﺕﺍﺮﻄﺧ ﺩﺭﻮﻣ ﺭﺩ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻪﻘﻄﻨﻣ ﺮﺑ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﯿﺒﺜﺗ ﻭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﯼﺮﯿﮔﺭﺩ ﻦﺘﻓﺎﯾ ﻥﺎﯾﺎﭘ ﺎﺑ\n\n"
+ BUK_balancing_act_prerussia: "!ﻢﯾﻮﺷ ﻥﺎﺸﮐﺎﺧ ﻪﻤﯿﻤﺿ ﺎﻫﻥﺁ ﻂﺳﻮﺗ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﮓﻨﺟ ﻥﺎﯾﺎﭘ ﺯﺍ ﺲﭘ ،ﺪﺷﺎﺑ §Rﻦﯿﮕﻤﺸﺧ§! ﺎﯾ §Rﺮﻃﺎﺧﻩﺩﺭﺯﺁ§! ﺎﻣ ﻪﺑ ﺖﺒﺴﻧ ﺎﻫﻥﺁ ﺵﺮﮕﻧ ﺮﮔﺍ .ﺪﻨﻨﮑﻧ ﺖﯾﺎﻤﺣ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺮﺑ ﺎﻣ ﺮﻤﺘﺴﻣ ﯽﺘﺳﺮﭘﺮﺳ ﺯﺍ ﺍﺩﺎﺒﻣ ،ﻢﯾﺭﺍﺩ ﻪﮕﻧ ﯽﺿﺍﺭ ﺍﺭ §cﺎﻫﺱﻭﺭ§! ﺪﯾﺎﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻢﻬﻣ ﺭﺎﯿﺴﺑ ﻪﺘﮑﻧ"
+
+### Decisions ###
+ BUK_balancing_act: "ﺍﺭﺎﺨﺑ ﯽﺳﺎﯿﺳ ﯼﺯﺎﺑﺪﻨﺑ"
+ BUK_balancing_act_desc: "ﯼﺍﻪﻠﯿﺒﻗ ﻭ ﯼﺍﻪﻗﺮﻓ ،ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﻁﻮﻄﺧ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﯽﺘﻠﻣ ﺍﺭﺎﺨﺑ\nﺪﺤﺘﻣ ﺎﯾ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ﺡﻼﺻﺍ ﯼﺍﺮﺑ ﯽﻧﺍﺪﻨﭼ ﺭﺎﮐ ﻭ ﺖﺳﺍ ﻩﺪﺷ ﻢﯿﺴﻘﺗ\nﺖﻟﻭﺩ ﺖﯾﺍﺪﻫ ﯼﺍﺮﺑ .ﺖﺳﺍ ﻩﺪﺸﻧ ﻡﺎﺠﻧﺍ ﻩﺪﻨﮐﺍﺮﭘ ﻥﺎﻣﺩﺮﻣ ﻦﯾﺍ ﻥﺩﺮﮐ\n.ﺪﻧﻮﺷ ﻞﺼﻓ ﻭ ﻞﺣ ﺎﯾ ﻡﺍﺭﺁ ﺪﯾﺎﺑ ﺎﻫﻩﻭﺮﮔ ﻦﯾﺍ ،ﻮﻠﺟ ﺖﻤﺳ ﻪﺑ\nﺯﺍ ﯼﺍﻩﺪﻤﻋ ﺶﺨﺑ ﻭ ﻖﯿﻟﺎﺗﺍ ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﯽﮔﺪﻨﯾﺎﻤﻧ ﻪﺑ ،§Pﺎﻫﯽﺘﻨﺳ§!\nﺎﻫﻥﺁ ﯽﻧﺎﺘﺳﺎﺑ ﺕﺍﺯﺎﯿﺘﻣﺍ ﻪﮐ ﺪﻨﺘﺴﻫ ﻦﯾﺍ ﻥﺍﺮﮕﻧ ،ﯽﻣﺎﻈﻧ ﻩﺎﮕﺘﺳﺩ\nﺶﺨﺑ ﺯﺍ ﯽﮔﺪﻨﯾﺎﻤﻧ ﻪﺑ ،§0ﻥﺎﺒﻠﻃﺡﻼﺻﺍ§! ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺩﻮﺷ ﻮﻐﻟ\nﺭﺎﺘﺨﻣﻪﻤﯿﻧ ﺮﻬﺷ ﺖﻟﻭﺩ ﺭﺩ ﻩﮋﯾﻭﻪﺑ ،ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﺯﺍ ﯼﺍﻩﺪﻤﻋ\n.ﺪﻨﺘﺴﻫ ﺮﯿﯿﻐﺗ ﻭ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﺭﺎﺘﺳﺍﻮﺧ ،ﺪﻨﻗﺮﻤﺳ\n\n[BUK_get_balancing_act][BUK_get_yb_strength][BUK_get_young_bukharan_support][BUK_get_atalyk_support][BUK_get_russian_support]"
+ BUK_samarkand_timer: "ﺪﻧﺪﺷ ﻡﺍﺪﻗﺍ ﺭﺎﺘﺳﺍﻮﺧ ﺪﻨﻗﺮﻤﺳ ﻥﺎﺳﺎﻨﺷﺮﺳ"
+ BUK_reformists_timer: "ﺪﺷ ﻡﺍﺪﻗﺍ ﺭﺎﺘﺳﺍﻮﺧ ﻩﺪﻧﺎﻣﺕﻮﮑﺴﻣ ﺲﻠﺠﻣ"
+ BUK_traditionalist_timer: "ﺪﻧﺪﺷ ﻡﺍﺪﻗﺍ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﺮﻬﭼ"
+
+ BUK_war_preparation: "ﮓﻨﺟ ﯼﺍﺮﺑ ﺕﺎﮐﺭﺍﺪﺗ"
+ BUK_war_preparation_desc: "ﺭﺩ ﺪﻨﮑﺷﺎﺗ ﻥﺍﺮﺤﺑ ﻭ ﻪﯿﺳﻭﺭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻥﺎﯾﺮﺟ ﺭﺩ ﻪﮐ ﯼﺩﺮﺒﻧ\nﻡﺎﮕﻨﻫ :ﺩﺮﮐ ﺖﺑﺎﺛ ﺖﯿﻌﻄﻗ ﻪﺑ ﺍﺭ ﺰﯿﭼ ﮏﯾ ،ﺖﻓﺮﮔﺭﺩ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ\nﯽﺘﺣ ،ﻪﻧﺎﺨﭘﻮﺗ ﻥﺍﺭﺎﺒﻤﺑ ﻭ ﻞﺴﻠﺴﻣ ﺭﺎﺒﮔﺭ ﺎﺑ ﻥﺪﺷ ﻭﺭﻪﺑﻭﺭ\nﯼﺎﺟ ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺪﻧﺭﻭﺁﯽﻤﻧ ﯼﺩﺎﯾﺯ ﻡﺍﻭﺩ ﻥﺎﯾﻮﺠﮕﻨﺟ ﻦﯾﺮﺗﺐﺼﻌﺘﻣ\nﻪﺑ ﻑﻮﻄﻌﻣ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﺕﺭﺪﻗ ﻡﺎﻤﺗ ﻪﺟﻮﺗ ﻪﮐ ﺖﺴﯿﻧ ﺐﺠﻌﺗ\nﻦﺘﻓﺮﮔﺭﺩ ﺯﺍ ﺶﯿﭘ ﻥﺎﺸﯾﺎﻫﺶﺗﺭﺍ ﯽﯾﺍﺩﺯﺰﮐﺮﻤﺗ ﻭ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ\nﺭﺎﺠﻨﻫﺎﻧ ﯼﺎﻫﺶﺗﺭﺍ ﺯﺍ ﮏﯾ ﺮﻫ ﻪﮐ ﺖﺳﺍ ﻪﻘﻄﻨﻣ ﺭﺩ ﯼﺮﯿﮔﺭﺩ ﻩﺭﺎﺑﻭﺩ\n.ﺩﺭﺍﺬﮔﯽﻣ ﺶﯾﺎﻣﺯﺁ ﻪﺑ ﺍﺭ ﯽﭼﺎﻤﺳﺎﺑ\n\n§Y.ﺖﺳﺍ §!£GFX_supply_texticon [?BUK_prep|H0]§Y%§! ﺎﻣ ﯽﻠﻌﻓ ﯽﮔﺩﺎﻣﺁ ﺢﻄﺳ\n\nﺖﯿﻔﯿﮐ ،ﺪﺷﺎﺑ §Y50%§! ﺮﯾﺯ ﮓﻨﺟ ﻉﻮﻗﻭ ﻥﺎﻣﺯ ﺎﺗ ﺎﻣ ﯽﮔﺩﺎﻣﺁ ﺮﮔﺍ\n.ﺪﯾﺩ ﺪﻫﺍﻮﺧ ﻪﻤﻄﻟ ﺎﻣ ﯼﺭﺎﮐﻝﺎﻤﻫﺍ ﺯﺍ ﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ\n"
+ BUK_prep_stockpile_equipment: "ﻪﯾﺮﮕﺸﻟ ﻥﺩﺮﮐ ﺢﻠﺴﻣ"
+ BUK_prep_sell_supplies: "ﻪﯿﺳﻭﺭ ﯼﺎﻫﮏﻤﮐ «ﻥﺩﺮﮐ ﻢﮔ»"
+ BUK_supply_army: "ﺶﺗﺭﺍ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﺕﺎﮐﺭﺍﺪﺗ"
+ BUK_subordinate_militia_units: "ﯽﻣﺎﻈﻧﻪﺒﺷ ﯼﺎﻫﺪﺣﺍﻭ ﻥﺩﺮﮐ ﻪﻋﻮﻤﺠﻣﺮﯾﺯ"
+ BUK_flatten_military_hierarchy: "ﯽﻣﺎﻈﻧ ﻡﺮﻫ ﻥﺩﺮﮐ ﺢﻄﺴﻣ"
+ BUK_study_weltkrieg_doctrines: "ﮒﺭﺰﺑ ﮓﻨﺟ ﯼﺎﻫﻦﯾﺮﺘﮐﺩ ﻪﻌﻟﺎﻄﻣ"
+ BUK_complete_military_reforms: "ﺩﻮﺧ ﯽﻣﺎﻈﻧ ﺕﺎﺣﻼﺻﺍ ﻞﯿﻤﮑﺗ"
+
+ BUK_council_of_builders_decision: "ﻥﺎﮔﺪﻧﺯﺎﺳ ﯼﺍﺭﻮﺷ"
+ BUK_maintain_bukharan_roads: "ﺍﺭﺎﺨﺑ ﯼﺎﻫﻩﺍﺭ ﺯﺍ ﯼﺭﺍﺪﻬﮕﻧ"
+ BUK_support_domestic_industry: "ﯽﻠﺧﺍﺩ ﺖﻌﻨﺻ ﺯﺍ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+
+ BUK_favor_traditionalists_decision: "ﺎﻫﯽﺘﻨﺳ ﺎﺑ ﯽﻨﯿﺸﻨﻤﻫ"
+ BUK_favor_reformists_decision: "ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﺎﺑ ﯽﻨﯿﺸﻨﻤﻫ"
+ BUK_favor_russians_decision: "ﺎﻫﺱﻭﺭ ﺎﺑ ﯽﻨﯿﺸﻨﻤﻫ"
+
+### Ideas ###
+ BUK_southern_bulwark: "ﻮﮑﺴﻣ ﯽﺑﻮﻨﺟ ﮊﺩ"
+ BUK_russian_economic_control: "ﻪﯿﺳﻭﺭ ﯼﺩﺎﺼﺘﻗﺍ ﻝﺮﺘﻨﮐ"
+ BUK_russian_economic_control_desc: "ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺎﻣ ﻪﯿﺳﻭﺭ ﯼﺭﻮﻬﻤﺟ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺵﺭﻮﺷ ﺝﻭﺍ ﺭﺩ\n.ﺖﺧﺎﻨﺷ ﺖﯿﻤﺳﺭ ﻪﺑ ﺪﻨﻗﺮﻤﺳ ﻪﻘﻄﻨﻣ ﺮﺑ ﺖﯿﻤﮐﺎﺣ ﺎﺑ ﻞﻘﺘﺴﻣ ﺖﻟﻭﺩ\nﺎﻣ ﯽﻤﯾﺪﻗ ﻥﻮﻣﮋﻫ ،ﺪﯾﺪﺟ ﮏﯿﺘﯿﻠﭘﻮﺋﮊ ﺶﯾﺍﺭﺁ ﻦﯾﺍ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ\nﻭ ﻪﯾﺎﻣﺮﺳ .ﺪﻨﮐﯽﻣ ﻝﺎﻤﻋﺍ ﺎﻣ ﺩﺎﺼﺘﻗﺍ ﺮﺑ ﯼﺩﺎﯾﺯ ﺫﻮﻔﻧ ﻥﺎﻨﭽﻤﻫ\nﯼﺍﺮﺑ ﺍﺭ ﯼﺩﺎﺼﺘﻗﺍ ﻭ ﮏﯾﮊﻮﻟﻮﻨﮑﺗ ﮒﺭﺰﺑ ﺖﻓﺮﺸﯿﭘ ﯽﺳﻭﺭ ﺕﻻﺁﻦﯿﺷﺎﻣ\nﻡﺎﻤﺗ ﺎﺒﯾﺮﻘﺗ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﻥﺎﻐﻣﺭﺍ ﻪﺑ ﺍﺭﺎﺨﺑ\nﻥﺩﺎﻌﻣ ﻭ ﻪﺒﻨﭘ ﻉﺭﺍﺰﻣ ،ﺪﯾﺪﺟ ﯼﺎﻫﻦﻫﺁﻩﺍﺭ ﻦﯾﺍ ﺯﺍ ﻞﺻﺎﺣ ﯼﺎﻫﺪﻣﺁﺭﺩ\nﺍﺭ ﯽﯾﺎﻫﺩﻮﺳ ﺯﺍ ﯼﺰﯿﭼﺎﻧ ﻢﻬﺳ ﻭ ﺪﺳﺭﯽﻣ ﺎﻫﻥﺁ ﯽﺳﻭﺭ ﻥﺎﺒﺣﺎﺻ ﻪﺑ ﻼﻃ\nﻩﺪﺷ ﺪﯿﻟﻮﺗ ﻥﺎﻣﺭﻮﺸﮐ ﻥﺍﻭﺍﺮﻓ ﻊﺑﺎﻨﻣ ﻭ ﺰﯿﺨﻠﺻﺎﺣ ﯼﺎﻫﻦﯿﻣﺯ ﺯﺍ ﻪﮐ\n.ﺩﺭﺍﺬﮔﯽﻣ ﯽﻗﺎﺑ ﺎﻣ ﯼﺍﺮﺑ ،ﺖﺳﺍ"
+ BUK_russian_economic_control_BM: "ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ ﺯﺍ ﯽﺷﺎﻧ ﯽﻧﺍﺮﯾﻭ"
+ BUK_retaking_economic_control: "ﯼﺩﺎﺼﺘﻗﺍ ﻝﺮﺘﻨﮐ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+ BUK_reinvigorated_builders_council: "ﻥﺎﮔﺪﻧﺯﺎﺳ ﻩﺪﺷﺎﯿﺣﺍ ﯼﺍﺭﻮﺷ"
+ BUK_tribal_auxiliaries: "ﯼﺍﻪﻠﯿﺒﻗ ﯽﮑﻤﮐ ﯼﺎﻫﻭﺮﯿﻧ"
+ BUK_holding_out_for_russia: "ﻪﯿﺳﻭﺭ ﯼﺍﺮﺑ ﺭﺎﻈﺘﻧﺍ"
+ BUK_ulemma_support: "ﺎﻤﻠﻋ ﺖﯾﺎﻤﺣ"
+
+ BUK_emergency_taxes_traditionalist: "ﺶﺗﺭﺍ ﯽﻓﺎﺿﺍ ﻪﺟﺩﻮﺑ"
+ BUK_emergency_taxes_reformist: "ﯼﺩﺎﺼﺘﻗﺍ ﺖﺿﺎﯾﺭ ﺮﯿﺑﺍﺪﺗ"
+ BUK_emergency_taxes_russian: "ﮏﯿﺗﺍﺮﮐﻮﻨﮑﺗ ﯼﺎﯿﺣﺍ ﻪﻣﺎﻧﺮﺑ"
+
+ BUK_struggling_bureaucracy: "ﺮﯿﮔﺎﭘﻭﺖﺳﺩ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ"
+ BUK_struggling_bureaucracy_desc: ".ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺕﺭﺎﻣﺍ ﺖﻟﻭﺩ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻪﺧﺎﺷ ﻥﺎﯿﻣ ﯽﺼﺨﺸﻣ ﯼﺎﻫﺶﻨﺗ\n،ﺖﺳﺍ ﻩﺪﺷ ﻒﻗﻮﺘﻣ ﺖﻟﻭﺩ ﻩﺪﺷﯼﺭﺎﮐﻦﻏﻭﺭ ﻦﯿﺷﺎﻣ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ\nﺮﺗﻢﯿﻘﺘﺴﻣ ﻪﻠﺧﺍﺪﻣ ﻥﺩﺍﺩ ﺢﯿﺟﺮﺗ ﻪﺑ ﻉﻭﺮﺷ ﻥﺎﺧ ﻢﻟﺎﻋ ﺮﯿﻣﺍ ﺍﺮﯾﺯ\nﻪﻄﻠﺳ ﺖﺤﺗ ﺲﻠﺠﻣ ﺯﺍ ﻪﮐ ﺮﯿﻣﺍ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﻮﺧ ﯼﺍﺭﺯﻭ ﺭﻮﻣﺍ ﺭﺩ\nﻭ ﻩﺩﺮﮐ ﺎﻫﺭ ﺮﺒﻫﺭ ﻥﻭﺪﺑ ﺍﺭ ﺖﻟﻭﺩ ﯼﺰﮐﺮﻣ ﻥﺎﮔﺭﺍ ،ﺪﺳﺮﺗﯽﻣ ﺎﻫﺩﯼﺪﺟ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﺮﭘ ﻥﺍﺭﺍﺩﺎﻓﻭ ﻭ ﺎﻫﻮﮔﻥﺎﺑﺮﻗﻪﻠﺑ ﺎﺑ ﺍﺭ ﺎﻫﺖﺴﭘ ﺽﻮﻋ ﺭﺩ\nﯽﺘﻟﻭﺩ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺱﺮﺗ ﻦﯾﺍ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻥﺎﯿﻣ ﺭﺩ\nﻥﺍﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﺷﺎﺑ ﻞﻣﺎﮐ ﯽﺷﺎﭘﻭﺮﻓ ﻪﻧﺎﺘﺳﺁ ﺭﺩ\nﻩﺪﺷﺏﺍﺮﺧ ﻭ ﻩﺪﺷﯽﻟﺎﺧﻮﺗ ﯽﻣﺎﻈﻧ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﯽﻠﻌﻓ ﯼﺭﺍﺩﺍ ﻢﺘﺴﯿﺳ\n.ﺪﻨﻫﺩﯽﻣ ﺭﺍﺮﻗ ﺩﺎﻘﺘﻧﺍ ﺩﺭﻮﻣ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻂﺳﻮﺗ"
+ BUK_stagnant_bureaucracy: "ﻩﺩﻮﺳﺮﻓ ﺖﻟﻭﺩ"
+ BUK_stagnant_bureaucracy_desc: "ﻡﻮﺠﻫ ﺎﻣ ﺖﻟﻭﺩ ﻪﺑ 1936 ﻝﺎﺳ ﻞﯾﺍﻭﺍ ﺭﺩ ﻪﮐ ﯼﺍﯼﺩﺎﺼﺘﻗﺍ ﻥﺍﺮﺤﺑ\nﺖﺑﺎﺛ ﺎﻣ ﺭﺎﻀﺘﺣﺍ ﻝﺎﺣ ﺭﺩ ﻩﺭﺍﺩﺍ ﺕﻮﺑﺎﺗ ﺮﺑ ﺦﯿﻣ ﻦﯾﺮﺧﺁ ،ﺩﺭﻭﺁ\nﺮﯿﻣﺍ ﻪﺑ ﻞﯾﺎﻤﺘﻣ ﻥﺎﺘﺳﺩﺮﯾﺯ ﻭ ﺮﺒﻫﺭ ﻥﻭﺪﺑ ﻭ ﻝﺎﺣﯽﺑ ﺲﻠﺠﻣ ﺎﺑ .ﺪﺷ\nﯼﺎﻫﺩﺮﮑﻠﻤﻋ ،ﺪﻨﺘﺴﯿﻧ ﺎﻣ ﯽﻠﻌﻓ ﻥﺍﺮﺤﺑ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﻪﺑ ﺰﻬﺠﻣ ﻪﮐ\nﻭ ﻪﺘﻔﺷﺁ ﺎﻣ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﻭ ﻩﺪﯿﺷﺎﭘ ﻢﻫ ﺯﺍ ﯽﻧﺍﺮﻤﮑﺣ ﯽﺳﺎﺳﺍ\nﺵﻼﺗ ﻪﺠﯿﺘﻧ ﺍﺭ ﯽﻠﻌﻓ ﺖﯿﻌﺿﻭ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ .ﺖﺳﺍ ﻩﺪﻧﺎﻣ ﺎﺟﺭ ﻢﮔﺭﺩﺮﺳ\nﺭﺩ ،ﺪﻧﺍﻩﺩﺮﮐ ﻡﻮﮑﺤﻣ ﺮﻠﯿﻣ ﺕﺎﺣﻼﺻﺍ ﻥﺪﯿﭼﺮﺑ ﯼﺍﺮﺑ ﮏﯿﺗﺎﻤﺘﺴﯿﺳ\nﯼﺭﺍﺩﺍ ﻢﺘﺴﯿﺳ ﯽﯾﺎﻋﺩﺍ ﻡﺭﻮﺗ ﻭ ﺩﺎﺴﻓ ﻥﺍﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﻪﮐ ﯽﻟﺎﺣ\n.ﺪﻧﺍﻪﺘﻓﺭ ﻪﻧﺎﺸﻧ ﻥﺍﺮﺤﺑ ﻦﯾﺍ ﺖﻠﻋ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺕﺭﺎﻣﺍ"
+ BUK_antiquated_army: "ﻪﻘﯿﺘﻋ ﺶﺗﺭﺍ"
+ BUK_antiquated_army_desc: "ﻞﯿﺼﺤﺗ ﻪﯿﺳﻭﺭ ﯽﻣﺎﻈﻧ ﯼﺎﻫﯽﻣﺩﺎﮐﺁ ﺭﺩ ﺎﺼﺨﺷ ﻥﺎﺧ ﻢﻟﺎﻋ ﺮﯿﻣﺍ ﻪﭼﺮﮔﺍ\nﯼﺎﻫﺵﻼﺗ ،ﺩﺮﯿﮔﯽﻣ ﮏﻤﮐ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ ﺯﺍ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ﻭ ﻩﺩﺮﮐ\nﮎﺪﻧﺍ ﺩﺎﺷ ﺞﯾﺎﺘﻧ ﺎﺑ ﺮﻤﺘﺴﻣ ﯽﺷﻼﺗ ﺍﺭﺎﺨﺑ ﺶﺗﺭﺍ ﺡﻼﺻﺍ ﯼﺍﺮﺑ ﺎﻣ\nﯽﻣﺎﻈﻧﻪﺒﺷ ﻭ ﯼﺮﯿﮔﺯﺎﺑﺮﺳ ﮏﯾ ﻥﺎﻨﭽﻤﻫ ﺎﻣ ﯽﮕﻨﺟ ﯼﻭﺮﯿﻧ ﺮﺘﺸﯿﺑ .ﺖﺳﺍ\nﻥﺍﺮﺤﺑ ﻥﺎﻣﺯ ﺭﺩ ﺖﺳﺍ ﺭﺍﺮﻗ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷﻞﯿﻠﺠﺗ ﯼﺍﻪﻠﯿﺒﻗ\nﺭﺩ ﺎﻣﺍ ،ﺖﺳﺍ ﺶﺨﺑﺪﯾﻮﻧ ﻡﺪﻗ ﺖﺑﺎﺛ ﺎﺸﺗﺭﺍ .ﺪﻧﻮﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ\n.ﺖﺳﺍ ﻩﺩﻮﺑ ﺪﻨﮐ ﺪﯾﺪﺟ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ ﻭ ﻥﺭﺪﻣ ﺕﺍﺰﯿﻬﺠﺗ ﺎﺑ ﯼﺭﺎﮔﺯﺎﺳ\nﻡﺎﺠﻧﺍ ﯼﺭﺎﮐ ﺪﯾﺎﺑ ،ﻢﯾﻮﺷ ﺏﺎﺗﺮﭘ ﯼﺮﮕﯾﺩ ﮓﻨﺟ ﻪﺑ ﻪﮑﻧﺁ ﺯﺍ ﺶﯿﭘ\n.ﺩﻮﺷ"
+
+ BUK_tajik_trouble: "ﺎﻫﮏﯿﺟﺎﺗ ﯼﺎﻫﺮﺳﺩﺭﺩ"
+ BUK_tajik_trouble_evil: "ﻪﻧﺎﺘﺨﺳﺮﺳ ﯼﺯﺎﺳﮏﺑﺯﺍ"
+ BUK_tajik_agreement: "ﺎﻫﮏﯿﺟﺎﺗ ﺎﺑ ﻪﺤﻟﺎﺼﻣ"
+ BUK_tajik_policy: "ﺎﻫﮏﯿﺟﺎﺗ ﻪﻠﺌﺴﻣ ﻪﺑ ﯽﮔﺪﯿﺳﺭ"
+ BUK_tajik_agreement_policy: "ﺎﻫﮏﯿﺟﺎﺗ ﯽﻤﺳﺭ ﯼﺮﺑﺍﺮﺑ"
+
+ BUK_peace_at_last: "ﺢﻠﺻ ﻪﺑ ﯽﻨﯿﺑﺵﻮﺧ"
+ BUK_funding_education_conservative: "ﯽﺷﺯﻮﻣﺁ ﯼﺎﻫﻩﮊﻭﺮﭘ ﯽﻟﺎﻣ ﻦﯿﻣﺎﺗ"
+ BUK_rejuvenated_traditional_madrasas: "ﻩﺪﺷﻥﺍﻮﺟ ﯽﺘﻨﺳ ﯼﺎﻫﻪﺳﺭﺪﻣ"
+ BUK_cautious_education_experiments: "ﺩﯼﺪﺟ ﻪﻧﺎﻃﺎﺘﺤﻣ ﯽﺷﺯﻮﻣﺁ ﯼﺎﻫﺶﯾﺎﻣﺯﺁ"
+ BUK_beyliks_improved: "ﯽﮕﻠﮕﯿﺑ ﺭﺍﺪﺘﻗﺍ ﺶﯾﺍﺰﻓﺍ"
+ BUK_beholden_governors: "ﻊﯿﻄﻣ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ"
+ BUK_dem_constitution: "ﺲﻠﺠﻣ ﺲﯿﺋﺭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ BUK_mixed_constitution: "ﻪﺤﻟﺎﺼﻣ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ BUK_kushbeggi_constitution: "ﯽﮕﯿﺑﺵﻮﻗ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ BUK_auth_constitution: "ﻖﯿﻟﺎﺗﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ BUK_nascent_nationalist_zeal: "ﺎﭘﻮﻧ ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﺭﻮﺷ"
+
+ BUK_red_purge: "ﻥﺍﺮﮕﻤﺘﺳ ﯼﺯﺎﺴﮐﺎﭘ"
+ BUK_red_purge_last_hurrah: "ﺭﺎﮐ ﻥﺪﻧﺎﺳﺭ ﻡﺎﻤﺗﺍ ﻪﺑ"
+ BUK_red_coup_aftermath: "ﯽﺑﻼﻘﻧﺍ ﯼﺎﺗﺩﻮﮐ ﯼﺎﻫﺪﻣﺎﯿﭘ"
+ BUK_military_leadership_chaos: "ﯽﻣﺎﻈﻧ ﯼﺮﺒﻫﺭ ﻸﺧ"
+ BUK_political_officers: "ﯽﺳﺎﯿﺳ ﻥﺍﺮﺴﻓﺍ"
+ BUK_fresh_blood: "ﻪﻧﺍﺭﻻﺎﺳﻪﺘﺴﯾﺎﺷ ﺶﻬﺟ"
+ BUK_emergency_military_council_idea: "ﯼﺭﺍﺮﻄﺿﺍ ﯽﻣﺎﻈﻧ ﯼﺍﺭﻮﺷ"
+
+ BUK_optimism_of_the_idealists: "ﻥﺎﯾﺍﺮﮔﻥﺎﻣﺭﺁ ﯽﻨﯿﺑﺵﻮﺧ"
+ BUK_republican_constitution: "ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ BUK_the_revolution_secured: "ﺏﻼﻘﻧﺍ ﺖﯿﺒﺜﺗ"
+ BUK_dream_of_the_popular_front: "ﻖﻠﺧ ﻪﻬﺒﺟ ﯼﺎﯾﻭﺭ"
+ BUK_kill_the_monarchs: "!ﻥﺍﺮﮕﻤﺘﺳ ﯽﻧﻮﮕﻧﺮﺳ"
+
+ BUK_the_uneasy_alliance: "ﺭﺍﺪﯾﺎﭘﺎﻧ ﺩﺎﺤﺗﺍ"
+ BUK_learning_to_live_with_each_other: "ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﯽﺘﺴﯾﺰﻤﻫ ﯼﺮﯿﮔﺩﺎﯾ"
+ BUK_national_populist_constitution: "ﯽﻠﻣ ﺖﺴﯿﻟﻮﭘﻮﭘ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ BUK_unified_in_party_and_purpose: "ﻑﺪﻫ ﻭ ﺏﺰﺣ ﺭﺩ ﺪﺤﺘﻣ"
+ BUK_zealous_military_command: "ﺐﺼﻌﺘﻣ ﯽﻣﺎﻈﻧ ﯽﻫﺪﻧﺎﻣﺮﻓ"
+
+ BUK_shadow_military_council: "ﻪﯾﺎﺳ ﺭﺩ ﯼﺍﺭﻮﺷ ﻝﺮﺘﻨﮐ"
+ BUK_loyal_republican_army: "ﻥﺎﯿﻣﺎﻈﻧﺮﯿﻏ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺗﺭﺍ"
+ BUK_language_programme: "ﻥﺎﺑﺯ ﺕﺪﺣﻭ ﻪﻣﺎﻧﺮﺑ"
+ BUK_education_reform: "ﺩﯼﺪﺟ ﯽﺷﺯﻮﻣﺁ ﺕﺎﺣﻼﺻﺍ"
+ BUK_uprooting_religious_norms: "ﯽﺒﻫﺬﻣ ﯼﺎﻫﺭﺎﺠﻨﻫ ﻥﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ"
+ BUK_religious_boards: "ﯽﺒﻫﺬﻣ ﯼﺎﻫﺍﺭﻮﺷ"
+
+ BUK_reforming_army: "ﺶﺗﺭﺍ ﺡﻼﺻﺍ"
+ BUK_reformed_army_assess_supply_foreign_militia: "ﺶﺗﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻪﻣﺍﺩﺍ"
+ BUK_reformed_army_assess_supply_foreign_professional: "ﺶﺗﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻪﻣﺍﺩﺍ"
+ BUK_refurbishing_artillery: "ﻪﻧﺎﺨﭘﻮﺗ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﯼﺎﻫﺵﻼﺗ"
+ BUK_refurbished_artillery: "ﻪﻧﺎﺨﭘﻮﺗ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﯼﺎﻫﺵﻼﺗ"
+ BUK_army_tur_reforms: "ﯽﻧﺎﻤﺜﻋ ﻩﺪﯾﺩﺵﺯﻮﻣﺁ ﻥﺍﺮﺴﻓﺍ ﺭﺩﺎﮐ"
+ BUK_army_rus_reforms: "ﯽﻓﺎﺿﺍ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ"
+ BUK_army_tur_reforms_2: "ﻥﺎﺴﺸﮐ ﻉﺎﻓﺩ ﺮﺑ ﺰﮐﺮﻤﺗ"
+ BUK_army_rus_reforms_2: "ﯽﻤﺟﺎﻬﺗ ﺶﺗﺁ ﺕﺭﺪﻗ ﺮﺑ ﺰﮐﺮﻤﺗ"
+ BUK_reformed_army_militia_tur_finished: "ﯽﻋﺎﻓﺩ ﺶﺗﺭﺍ"
+ BUK_reformed_army_militia_rus_finished: "ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﺶﺗﺭﺍ"
+ BUK_reformed_army_professional_tur_finished: "ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﺶﺗﺭﺍ"
+ BUK_reformed_army_professional_rus_finished: "ﯽﻤﺟﺎﻬﺗ ﺶﺗﺭﺍ"
+ BUK_motivated_defenders: "ﻩﺰﯿﮕﻧﺍﺎﺑ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ"
+ BUK_emergency_provisions: "ﯼﺭﺍﺮﻄﺿﺍ ﻡﺎﮑﺣﺍ"
+ BUK_bukharan_last_stand: "ﺍﺭﺎﺨﺑ ﺖﻣﻭﺎﻘﻣ ﻦﯾﺮﺧﺁ"
+
+ BUK_negotiating_with_samarkand: "ﺪﻨﻗﺮﻤﺳ ﺎﺑ ﺕﺍﺮﮐﺍﺬﻣ"
+ BUK_negotiating_with_samarkand_stalling: "ﺪﻨﻗﺮﻤﺳ ﺎﺑ ﺕﺍﺮﮐﺍﺬﻣ ﻥﺪﺷ ﻒﻗﻮﺘﻣ"
+ BUK_failure_at_samarkand: "ﺪﻨﻗﺮﻤﺳ ﺭﺩ ﺖﺴﮑﺷ"
+ BUK_ministers: "ﻩﺪﺷﺎﺠﺑﺎﺟ ﯼﺎﻫﻪﻧﺎﺨﺗﺭﺍﺯﻭ"
+
+ BUK_khivan_double_agent: "ﻩﻮﯿﺧ ﻪﻓﺮﻃﻭﺩ ﺭﻮﻣﺎﻣ"
+
+### Bookmark ###
+ BUK_KR_gathering_storm_desc: "ﻪﺑ ﻭ ﺖﻓﺮﮔ ﺵﺍﺩﺎﭘ ﺪﯿﻔﺳ ﻥﺎﻣﺭﺁ ﺯﺍ ﺖﯾﺎﻤﺣ ﺮﻃﺎﺧ ﻪﺑ ﺍﺭﺎﺨﺑ ﺕﺭﺎﻣﺍ\n.ﺪﻧﺎﻣ ﯽﻗﺎﺑ ﻪﯿﺳﻭﺭ ﺭﺍﺪﻓﺮﻃ ﺭﺍﺩﺎﻓﻭ ﺪﺤﺘﻣ ﮏﯾ ﻥﺍﻮﻨﻋ\n\nﺖﻣﻮﮑﺣ ﻒﯿﻌﻀﺗ ﻝﺎﺒﻧﺩ ﻪﺑ ﻥﻭﺭﺩ ﺯﺍ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻪﮐ ﺎﺠﻧﺁ ﺯﺍ ﺎﻣﺍ\nﻢﺸﭼ ﺏﺮﻏ ﻭ ﻝﺎﻤﺷ ﺭﺩ ﺍﺭﺎﺨﺑ ﻥﺎﮕﯾﺎﺴﻤﻫ ﻭ ﺪﻨﺘﺴﻫ ﻥﺎﺧ ﻢﻟﺎﻋ ﺮﯿﻣﺍ\nﻥﺎﻨﭽﻤﻫ ﻩﺪﻨﯾﺁ ،ﺪﻧﺍﻪﺘﺧﻭﺩ ﻭﺍ ﺪﻨﻤﺗﻭﺮﺛ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻪﺑ ﻊﻤﻃ\n.ﺖﺳﺍ ﻡﻮﻠﻌﻣﺎﻧ\n\nﻁﻮﻘﺳ ﺦﯾﺭﺎﺗ ﻥﺍﺩﻪﻟﺎﺑﺯ ﻪﺑ ﺎﯾ ﺩﺭﻭﺁ ﺪﻫﺍﻮﺧ ﻡﺍﻭﺩ ﺕﺭﺎﻣﺍ ﺎﯾﺁ\n؟ﻮﮑﺴﻣ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ ﺮﮕﯾﺩ ﯽﮑﯾ ﺪﻨﻧﺎﻣ ﺩﺮﮐ ﺪﻫﺍﻮﺧ"
+
+### Intro Screen ###
+ BUK_country_intro_background: "GFX_BUK_intro"
+ BUK_country_intro_header: "ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻭ ﺍﺭﺎﺨﺑ"
+ BUK_country_intro_header_1: "ﻥﻭﺮﯿﺑ ﻭ ﻥﻭﺭﺩ ﺯﺍ"
+ BUK_country_intro_header_2: "ﻉﺎﺠﺗﺭﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﺡﻼﺻﺍ"
+
+ BUK_country_intro_content: ".ﺩﺭﺍﺬﮕﺑ ﺖﻨﻣ ﺩﻮﺧ ﺶﮐﺮﺳ ﺯﻭﺭﻪﺑﺯﻭﺭ ﻉﺎﺒﺗﺍ ﺮﺳ ﺮﺑ ،ﺩﻮﺧ ﯽﺳﻭﺭ ﯽﻤﯾﺪﻗ ﻥﺍﺪﺤﺘﻣ ﺖﯾﺎﻤﺣ ﺎﺑ ﻪﮐ ﺩﻮﺑ ﻝﺎﺤﺷﻮﺧ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺮﯿﻣﺍ ﻭ ﺪﻧﺪﺷ ﺪﯿﯾﺄﺗ ﺖﻋﺮﺳ ﻪﺑ ﮓﻨﺟ ﺯﺍ ﺶﯿﭘ ﺕﺍﺪﻫﺎﻌﻣ ﻭ ﺕﺎﺒﯿﺗﺮﺗ .ﺪﯿﻔﺳ ﻥﺎﻣﺭﺁ ﺯﺍ ﺮﯿﻣﺍ ﺖﯾﺎﻤﺣ ﺮﻃﺎﺧ ﻪﺑ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ،ﺩﺭﻭﺎﯿﺑ ﻡﺍﻭﺩ ﺖﺴﻧﺍﻮﺗ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ .ﺩﻮﻤﻧ ﺏﻮﮐﺮﺳ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺭﺩ ﺍﺭ ﺎﻫﺖﻔﻟﺎﺨﻣ ﻭ ﺩﺮﮐ ﻡﺍﺪﻋﺍ ﺍﺭ ﺥﺮﺳ ﻥﺎﮔﺩﺎﺘﺳﺮﻓ ،ﺪﻨﮐ ﻆﻔﺣ ﻩﺪﺷﻝﺎﮑﯾﺩﺍﺭ ﻭ ﻩﺪﺷﺖﯾﻮﻘﺗ ﺶﺒﻨﺟ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻖﻠﻄﻣ ﺕﺭﺪﻗ ﺖﯿﻌﻗﻮﻣ ﺎﺗ ﺩﺮﮐ ﺵﻼﺗ ﻥﺎﺧ ﻢﻟﺎﻋ ﺪﻤﺤﻣ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﺮﯿﻣﺍ ؛ﺪﻧﺩﺭﻮﺧ ﺖﺴﮑﺷ ﯽﺘﺨﺳ ﻪﺑ ﺎﻫﻥﺁ .ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺍﺭﺎﺨﺑ ﺕﺭﺎﻣﺍ ﻝﺮﺘﻨﮐ ﺪﻧﺩﺮﮐ ﺵﻼﺗ ﺎﻫﻥﺁ ،1918 ﺱﺭﺎﻣ ﺭﺩ ؛ﺩﻮﺑ ﻦﯿﻨﭼ ﺰﯿﻧ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ ،ﺩﺮﮐﯽﻣ ﺩﺍﺪﯿﺑ ﻪﯿﺳﻭﺭ ﺭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ\n\n.ﺪﻨﮐ ﯽﺿﺍﺭ ﺍﺭ ﺎﻫﺱﻭﺭ ،ﻦﮑﻤﻣ ﺕﺭﺪﻗ ﻦﯾﺮﺘﻤﮐ ﯼﺭﺍﺬﮔﺍﻭ ﻦﯿﻋ ﺭﺩ ﻪﮐ ﺪﺷ ﯽﺣﻼﺻﺍ ﻪﺘﺴﺑ ﺲﯾﻮﻧﺶﯿﭘ ﻪﯿﻬﺗ ﺭﺎﮐ ﻪﺑ ﺖﺳﺩ ﻪﻠﺻﺎﻓﻼﺑ ﻭﺍ ،ﺮﯿﻣﺍ ﺮﺳ ﺮﺑ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﺭﺩ ﻪﯿﺳﻭﺭ ﻪﻠﺧﺍﺪﻣ ﺪﯾﺪﻬﺗ ﻪﯾﺎﺳ ﺎﺑ .ﺪﻨﮐ ﻩﺮﮐﺍﺬﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ ﺎﺑ ﺎﺗ ﺖﺷﺍﺬﮔ ﺭﺎﺸﻓ ﺖﺤﺗ ﺍﺭ ﺮﯿﻣﺍ ﺕﺪﺷ ﻪﺑ ﻪﮐ ﺪﯿﺳﺭ ﻮﮑﺴﻣ ﺭﺩ ﺕﺩﺎﮐ/ﺭﺍﺱﺍ ﺲﯿﺳﺄﺗ ﻩﺯﺎﺗ ﺖﻟﻭﺩ ﺵﻮﮔ ﻪﺑ ﻩﺪﺷﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﺭﺎﺘﺸﮐ ﻦﯾﺍ ﺭﺎﺒﺧﺍ ،ﺪﻧﺍﺯﻮﺴﺑ ﺰﯿﻣﺁﺖﻧﻮﺸﺧ ﯼﺯﺎﺴﮐﺎﭘ ﮏﯾ ﻖﯾﺮﻃ ﺯﺍ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺭﺩ ﺍﺭ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ ﯽﻧﺎﻃﺮﺳ ﻩﺪﻏ ﺎﺗ ﺪﺷﯽﻣ ﻩﺩﺎﻣﺁ ﺍﺪﺘﺑﺍ ﺭﺩ ﻥﺎﺧ ﻢﻟﺎﻋ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩדרﺏ ﻢﻫ ﺯﺍ ﺍﺭ ﺮﻬﺷ ﻪﮐ ﺩﺮﮐ ﺪﯾﺪﻬﺗ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺏﻮﺒﺤﻣ ﺶﺒﻨﺟ ﻭ ﺮﯿﻣﺍ ﯼﺩﺍﺪﺒﺘﺳﺍ ﻭ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﺖﻣﻮﮑﺣ ﻦﯿﺑ ﺶﻨﺗ ،ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺝﻭﺍ ﺭﺩ ﻪﺘﺴﺟﺮﺑ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻡﺍﺪﻋﺍ ﺯﺍ ﺲﭘ .ﺖﻓﺭ ﺍﺭﺎﺨﺑ ﺮﻬﺷ ﺩﻮﺧ ﻞﺧﺍﺩ ﺭﺩ ﯼﺫﻮﻣ ﻝﺎﮑﯾﺩﺍﺭ ﺶﺒﻨﺟ ﻍﺍﺮﺳ ﻪﺑ ﺍﺭﺎﺨﺑ ﺮﯿﻣﺍ ،ﺥﺮﺳ ﯽﺟﺭﺎﺧ ﺪﯾﺪﻬﺗ ﻑﺬﺣ ﺎﺑ"
+ BUK_country_intro_content_1: ".ﺩﺍﺩ ﻪﻌﺳﻮﺗ ﺍﺭ ﺭﻻﺎﺳﻪﺘﺴﯾﺎﺷ ﯼﺎﻫﺩﺎﻬﻧ ﻭ ﺪﯿﺷﺍﺮﺗ ﺍﺭ ﮏﯿﺗﺍﺮﮐﻭﺭﻮﺑ ﯽﺑﺮﭼ ،ﺩﺮﺑ ﺶﯿﭘ ﺕﺭﺎﻣﺍ ﺭﺩ ﺍﺭ ﯽﺋﺰﺟ ﺕﺎﺣﻼﺻﺍ ﺯﺍ ﯽﻤﮐ ﺩﺍﺪﻌﺗ ﻡﺰﻨﻣ ﻭ ﺪﺷ ﺖﺑﺎﺛ ﺎﯾﻮﭘ ﯽﻫﻭﺮﮔ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺑ ﺭﺍﺰﯿﺑ ﺩﺮﮐﯽﻣ ﺭﻮﺒﻋ ﻭﺍ ﺰﯿﻣ ﯼﻭﺭ ﺯﺍ ﻪﮐ ﯼﺰﯿﭼ ﺮﻫ ﯽﻌﻗﺍﻭ ﺐﯾﻮﺼﺗ ﺯﺍ ﺮﯿﻣﺍ ﺪﻨﭼﺮﻫ ،ﺩﺍﺩ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﺩﺎﻬﻨﺸﯿﭘ ﯼﺍﺮﺑ ﯽﯾﺍﺪﺻ ﻡﺩﺮﻣ ﻪﺑ ﻭ ﺩﺍﺩ ﺶﻫﺎﮐ ﺍﺭ ﺍﺭﺎﺨﺑ ﺮﺑ ﻪﯿﺳﻭﺭ ﺭﺎﺸﻓ ﺕﺎﺣﻼﺻﺍ ﻦﯾﺍ .ﺪﺷ ﺏﻮﺼﻨﻣ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﺲﯿﺋﺭ ﻦﯿﻟﻭﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﻦﺴﻣ ﻝﺍﺮﺒﯿﻟ ،ﻡﺰﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ ،ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﻪﺑ ﯽﻓﺎﺿﺍ ﻥﻮﺘﯾﺯ ﻪﺧﺎﺷ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ .ﺪﺘﺳﺮﻔﺑ ،ﺪﻧﺩﺮﮐﯽﻣ ﺖﻣﺪﺧ ﺮﯿﻣﺍ ﻪﺑ ﺎﻤﯿﻘﺘﺴﻣ ﻪﮐ ﺪﯿﻔﺳﺶﯾﺭ ﻥﺍﺩﺮﻤﺘﻟﻭﺩ ﺯﺍ ﯽﺑﺎﺼﺘﻧﺍ ﯼﺩﺎﻬﻧ ،ﻭﺍ ﺲﯿﺳﺄﺗ ﻩﺯﺎﺗ ﯼﺍﺭﺯﻭ ﯼﺍﺭﻮﺷ ﻭ ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﯽﺳﺭﺮﺑ ﯼﺍﺮﺑ ﺍﺭ ﯽﯾﺎﻫﺩﺎﻬﻨﺸﯿﭘ ﺖﺴﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺩﻮﺸﮔ ﯽﺑﺎﺨﺘﻧﺍ ﯽﻣﻮﻤﻋ ﺲﻠﺠﻣ ﮏﯾ ﺮﯿﻣﺍ\n\n.ﺪﺷ ﻩﺩﺎﻣﺁ ﺩﻮﺧ ﻩﺪﻣﺁﺖﺳﺩﻪﺑ ﻩﺯﺎﺗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﻉﺎﻓﺩ ﯼﺍﺮﺑ ﻭ ﺩﺮﮐ ﻮﻐﻟ ﺍﺭ ﺪﻨﻗﺮﻤﺳ ﻪﺑ ﻢﺟﺎﻬﺗ ،ﺩﺍﺩﯽﻣ ﺺﯿﺨﺸﺗ ﺩﻮﺧ ﺏﻮﻨﺟ ﺭﺩ ﺍﺭ ﺖﺨﺳﺮﺳ ﻦﻤﺷﺩ ﮏﯾ ﻭ ﺩﻮﺑ ﻝﺎﻤﺷ ﺯﺍ ﺵﻻﺁ ﺎﯾ ﻪﯿﺳﻭﺭ ﻪﻠﻤﺣ ﻥﺍﺮﮕﻧ ﻪﮐ ﻦﯿﻣﺍﺩﺎﻣ .ﺩﺮﮐ ﻩﺮﺻﺎﺤﻣ ﯼﺍﺮﺑ ﻥﺪﺷ ﻩﺩﺎﻣﺁ ﻪﺑ ﻉﻭﺮﺷ ،ﻪﺘﻓﺎﯾﻁﺎﺒﻀﻧﺍ ﮓﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ ،ﺮﯿﻣﺍ ﯼﺎﻫﺶﺗﺭﺍ ﺮﺒﻫﺭ ﻭ ﺖﻓﺮﯾﺬﭘ ﺩﻮﺧ ﯼﺎﻫﻩﺯﺍﻭﺭﺩ ﺭﺩ ﺍﺭ ﺍﺭﺎﺨﺑ ﯼﺎﻫﺶﺗﺭﺍ ﺮﻬﺷ ،(ﻪﯾﺮﯿﻤﺳ) ﺩﻭﺭﺖﻔﻫ ﯽﻧﺍﺮﯾﻭ ﻥﺪﯾﺩ ﺎﺑ .ﺩﻮﻤﻧ ﻪﻠﺧﺍﺪﻣ ﯼﺮﯿﮔﺭﺩ ﺭﺩ ﻭ ﺩﺮﮐ ﻡﻼﻋﺍ «ﺪﻨﻗﺮﻤﺳ ﻆﻓﺎﺤﻣ» ﺍﺭ ﺩﻮﺧ ،ﺩﻮﺧ ﺫﻮﻔﻧ ﺵﺮﺘﺴﮔ ﯼﺍﺮﺑ ﯽﺘﺻﺮﻓ ﻥﺩﺮﮐ ﺲﺣ ﺎﺑ ﻥﺎﺧ ﻢﻟﺎﻋ ﺮﯿﻣﺍ .ﺩﺍﺩ ﻡﺎﺠﻧﺍ ﺍﺭ ﺩﻮﺧ ﺖﮐﺮﺣ ﺮﯿﻣﺍ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﻥﺁ ﺐﻗﺎﻌﺘﻣ ﺏﻮﺷﺁ ﻭ 1929 ﯼﺎﺗﺩﻮﮐ ﯼﺎﻫﺪﻣﺎﯿﭘ ﺎﺑ"
+ BUK_country_intro_content_2: ".ﺖﺷﺍﺬﮔ ﺭﺍﺪﻧﺎﮑﺳ ﻥﻭﺪﺑ ﺍﺭ ﺍﺭﻮﺷ ﻭ ﯽﻟﺎﺧ ﺍﺭ ﺖﺴﭘ ﻭ ﺩﺮﮐ ﯼﺭﺍﺩﺩﻮﺧ ﺪﯾﺪﺟ ﺲﯿﺋﺭ ﺏﺎﺼﺘﻧﺍ ﺯﺍ ،ﺕﺎﺣﻼﺻﺍ ﺝﺍﻮﻣﺍ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﺖﺻﺮﻓ ﻦﯾﺍ ﻥﺪﯾﺩ ﺎﺑ ﻥﺎﺧ ﻢﻟﺎﻋ .ﺪﻧﺪﺷ ﮒﺭﺰﺑ ﺩﺮﮔﺐﻘﻋ ﮏﯾ ﺭﺎﭼﺩ ،ﻡﺰﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ ﺍﺭﻮﺷ ﺲﯿﺋﺭ ،ﺩﻮﺧ ﯽﻠﻤﻋ ﺮﺒﻫﺭ ﮒﺮﻣ ﺎﺑ ﺎﻫﻝﺍﺮﺒﯿﻟ ،ﺪﻨﻨﮐ ﺖﻟﻭﺩ ﻥﺩﺮﮐ ﻩﺰﯿﺗﺍﺮﮐﻮﻣﺩ ﻭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﯼﺭﺍﺮﻗﺮﺑ ﻪﺑ ﺭﺍﺩﺍﻭ ﺍﺭ ﻥﺎﺧ ﻢﻟﺎﻋ ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ ﺭﺩﺎﻗ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺪﯿﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ﻪﮐ ﯽﻧﺎﻣﺯ ﺖﺳﺭﺩ .ﺩﺍﺩ ﺵﺮﺘﺴﮔ ﺮﯿﻣﺍ ﺩﻮﺧ ﺕﺭﺪﻗ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﺖﻤﯿﻗ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯽﺳﺮﺘﺳﺩ ﻭ ﺕﺭﺪﻗ ﻝﺍﺮﺒﯿﻟ ﯼﺍﺭﻮﺷ ﺍﺮﯾﺯ ،ﺪﺷ ﺮﺗﻖﯿﻤﻋ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﻭ ﺮﯿﻣﺍ ﻦﯿﺑ ﻑﺎﮑﺷ ،ﯼﺮﯿﮔﺭﺩ ﺯﺍ ﺲﭘ\n\n.ﺩﺎﺘﺴﯾﺍ ﺪﻫﺍﻮﺧ ﻮﮑﺴﻣ ﺭﺎﻨﮐ ﺭﺩ ﺭﺍﻮﺘﺳﺍ ﺪﺤﺘﻣ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺕﺭﺎﻣﺍ ،ﺪﻨﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﺍﺭﺎﺨﺑ ﮒﺭﺍ ﻭﺍ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﻪﮐ ﺪﻧﺍﺩﯽﻣ ﻭ ﺖﺳﺍ ﻩﺪﺸﻧ ﯽﯾﺎﻫﻝﻻﺪﺘﺳﺍ ﻦﯿﻨﭼ ﻪﺑ ﺪﻋﺎﻘﺘﻣ ﻥﺎﺧ ﻢﻟﺎﻋ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻪﯿﺳﻭﺭ ﺎﺑ ﯼﺮﯿﮔﺭﺩ ﺩﺭﺍﻭ ﺍﺭ ﺕﺭﺎﻣﺍ ﺪﻨﮐﯽﻣ ﺪﯾﺪﻬﺗ ﻪﮐ ﺪﻨﻨﯿﺑﯽﻣ ﻩﺪﺷﺎﻫﺭ ﻭ ﺭﺎﻫ ﮓﺳ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻩﺪﺷﺪﻨﻤﻧﺍﻮﺗ ﻩﺯﺎﺗ ﻖﯿﻟﺎﺗﺍ ﻭﺍ ﯼﺍﺭﺯﻭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ؛ﺪﻨﺘﺴﻫ ﺖﺣﺍﺭﺎﻧ ﻭﺍ ﺖﻣﻮﮑﺣ ﺯﺍ ﺩﯼﺪﺟ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﺎﻬﻨﺗ ﻪﻧ .ﺩﻮﺷﯽﻣ ﺮﺗﺪﻣﺁﺭﺎﮐﺎﻧ ﺯﻭﺭﻪﺑﺯﻭﺭ ﻢﻫ ﻭ ﺖﺴﯿﻧ ﺏﻮﺒﺤﻣ ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﻢﻫ ﺕﺎﺒﯿﺗﺮﺗ ﻦﯾﺍ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﺍﺬﮔﺍﻭ ﺱﻭﺭ ﺪﺿ ﺕﺪﺷ ﻪﺑ ﻭ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﮓﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ ﻖﯿﻟﺎﺗﺍ ﻪﺑ ﺍﺭ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﯼﺎﻫﺕﺭﺪﻗ ﺮﯿﻣﺍ ،ﺽﻮﻋ ﺭﺩ"
+ BUK_guide: ".ﺪﻣﺁ ﺪﻨﻫﺍﻮﺧ §Cﯽﻓﺎﺿﺍ ﯼﺍﻮﺘﺤﻣ ﻭ ﺎﻫﺮﯿﺴﻣ§! ﺎﺑ ﻩﺪﻨﯾﺁ ﯼﺎﻫﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺭﺩ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﺖﻠﻣ\n\n.ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ $authoritarian_democrat_coloured$ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ .ﺪﺷ ﺪﻫﺍﻮﺧ §Y ﻪﺑ ﻞﯾﺪﺒﺗ ﺍﺭﺎﺨﺑ ،ﺩﻮﺷ ﺫﺎﺨﺗﺍ §!ﯽﻫﺍﻮﺧﺩﺪﺠﺗ ﻪﯿﻠﻋ ﺩﺎﻬﺟ$paternal_autocrat_coloured$ ﺰﮐﺮﻤﺗ ﺮﮔﺍ £white_dot\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻞﯾﺪﺒﺗ $radical_socialist_coloured$ ﻪﺑ ﺖﯾﺎﻬﻧ ﺭﺩ ،ﻩﻮﯿﺧ ﻭ ﻥﺎﺘﺴﮐﺮﺗ ﺎﺑ ﮓﻨﺟ ﺯﺍ ﻞﺒﻗ ﺖﺳﺭﺩ ،ﺪﻨﻗﺮﻤﺳ ﻥﺍﺮﺤﺑ ﺯﺎﻏﺁ ﺭﺩ ﺍﺭﺎﺨﺑ ،ﺪﺷﺎﺑ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﯿﺳﻭﺭ ﺮﮔﺍ £white_dot"
+
+### Events ###
+
+### Opening Events  ###
+
+ bukhara_events.200.t: "ﺍﺭﺎﺨﺑ ﯽﺳﺎﯿﺳ ﯼﺯﺎﺑﺪﻨﺑ"
+ bukhara_events.200.d: "ﯼﺍﻪﻠﯿﺒﻗ ﻭ ﯼﺍﻪﻗﺮﻓ ،ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﻁﻮﻄﺧ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﯽﺘﻠﻣ ﺍﺭﺎﺨﺑ\nﻪﻫﺩ ﺭﺩ ﻭﺍ ﺖﻟﻭﺩ ﻭ ﻥﺎﺧ ﻢﻟﺎﻋ ﺪﯿﺳ ﺮﯿﻣﺍ ﻭ ﺖﺳﺍ ﻩﺪﺷ ﻢﯿﺴﻘﺗ\nﺖﯿﻌﺿﻭ ﻦﯾﺍ ﺡﻼﺻﺍ ﯼﺍﺮﺑ ﯽﺷﺯﺭﺍﺎﺑ ﺭﺎﯿﺴﺑ ﺭﺎﮐ ﻪﺘﺷﺬﮔ ﺏﻮﺷﺁﺮﭘ\nﻦﯿﻟﻭﺍ ﯼﺍﺮﺑ ﻪﯿﺳﻭﺭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺪﻧﺍﻩﺩﺍﺪﻧ ﻡﺎﺠﻧﺍ\nﺖﺸﺣﻭ ﻭ ،ﺪﻧﺎﻤﺑ ﻑﺮﻃﯽﺑ ﺎﺗ ﺩﺮﮐ ﺵﻼﺗ ﺕﺪﺷ ﻪﺑ ﺮﯿﻣﺍ ،ﺖﻓﺮﮔﺭﺩ ﺭﺎﺑ\nﻭﺍ .ﺩﻮﺷ ﺮﺠﻨﻣ ﻭﺍ ﺖﻣﻮﮑﺣ ﻥﺎﯾﺎﭘ ﻪﺑ ﻭﺭ ﺶﯿﭘ ﮓﻨﺟ ﻪﮐ ﺖﺷﺍﺩ\nﺍﺭ ﻪﻠﻟﺍﺮﺼﻧ ﺍﺯﺮﯿﻣ ﺩﻮﺧ ﯼﻭﺭﻪﻧﺎﯿﻣ (ﺮﯾﺯﻭﺖﺴﺨﻧ) ﯽﮕﯿﺑﺵﻮﻗ ﺕﺎﺣﻼﺻﺍ\nﻦﯾﺪﻟﺍﻡﺎﻈﻧ ،ﻥﺍﺪﯿﻔﺳﺶﯾﺭ ﺏﻮﺒﺤﻣ ﯼﻼﻣ ﻊﻔﻧ ﻪﺑ ﺍﺭ ﻭﺍ ﻭ ﺩﺮﮐ ﺩﺭ\nﻭ ﯽﭽﻨﮔﺭﻭﺍ ﺖﺑﺎﺛ ﺖﺳﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﺮﮐ ﺭﺎﻨﮐﺮﺑ ،ﯽﭽﻨﮔﺭﻭﺍ\nﺎﻫﯽﺘﻨﺳ ﻂﺳﻮﺗ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺖﻔﻟﺎﺨﻣ ﻪﻧﻮﮔﺮﻫ ﻪﺑ ﺖﺒﺴﻧ ﻦﺸﺧ ﺶﻨﮐﺍﻭ\nﺩﻮﺒﻧ ﻩﺩﺎﻣﺁ ﻼﻣﺎﮐ ﻭﺍ ،ﺪﺷﯽﻣ ﯽﻧﺍﺩﺭﺪﻗ ﻥﺎﺴﮑﯾ ﺭﻮﻃ ﻪﺑ ﺎﻫﺱﻭﺭ ﻭ\nﻢﺧﺯ ﺍﺭ ﺍﺭﺎﺨﺑ ﻪﮐ ﯽﮑﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﻖﯿﻤﻋ ﯼﺎﻫﻢﺧﺯ ﺯﺍ ﮏﯾ ﭻﯿﻫ ﺎﺗ\nﻪﺑ ﺖﻟﻭﺩ ﺩﻮﮐﺭ ،ﻥﺁ ﺯﺍ ﺲﭘ ﯼﺎﻫﻪﻫﺩ ﺭﺩ .ﺪﻨﮐ ﻢﯿﻣﺮﺗ ،ﺪﻧﺩﻮﺑ ﻩﺩﺮﮐ\nﺎﻣﺍ ،ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺴﻧﺍﺩ ﻒﺳﺎﺗ ﻪﯾﺎﻣ ﺎﻫﭗﭼ ﻂﺳﻮﺗ ﯽﭽﻨﮔﺭﻭﺍ ﯼﺮﺒﻫﺭ\nﺍﺭ ﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﻡﺎﺠﻧﺍﺮﺳ ﻪﮐ ﺩﻮﺑ ﯽﺳﺎﯿﺳ ﺖﺳﺍﺭ ﯼﻮﺳ ﺯﺍ ﺕﺍﺮﯿﯿﻐﺗ\n.ﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ\n\nﻭ ﯼﺭﺍﺩﺎﻓﻭ ﻪﮐ ،ﺍﺭﺎﺨﺑ ﻕﺮﺷ ﺯﺍ ﯼﺍﻪﻠﯿﺒﻗ ﺮﺒﻫﺭ ،ﮓﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ\n،ﺩﺮﮐ ﺖﺑﺎﺛ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﯽﻧﺎﯾﺎﭘ ﯼﺎﻫﺯﻭﺭ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﯽﯾﺎﻧﺍﻮﺗ\nﻦﯿﻟﻭﺍ ﯼﺍﺮﺑ ﻪﮐ ﻢﻬﺒﻣ ﻡﺎﻘﻣ ﮏﯾ - ﻖﯿﻟﺎﺗﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺮﯿﻣﺍ ﻂﺳﻮﺗ\nﺎﻘﺗﺭﺍ - ﺪﺷ ﺭﺍﺰﮔﺮﺑ ﻦﯾﺭﺯ ﯼﻭﺩﺭﺍ ﻪﻨﻄﻠﺴﻟﺍ ﻥﺎﺒﯾﺎﻧ ﻂﺳﻮﺗ ﺭﺎﺑ\n،ﺵﺍﻪﺘﻓﺎﯾﻩﺯﺎﺗ ﺕﺭﺪﻗ ﻢﻬﺒﻣ ﺩﻭﺪﺣ ﺎﺑ ﮓﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ .ﺖﺳﺍ ﻪﺘﻓﺎﯾ\nﻪﮐ - ﺎﻤﻠﻋ ﺭﺩ ﯽﮕﯿﺑﺵﻮﻗ ﯽﻤﯾﺪﻗ ﻥﺍﺪﺤﺘﻣ ﻦﯿﺑ ﺍﺭ ﺍﺮﮔﯽﺘﻨﺳ ﺡﺎﻨﺟ\nﻢﯾﮊﺭ ﯽﻧﻮﮕﻧﺮﺳ ﺯﺍ ﻊﻧﺎﻣ ﻪﮐ ﺪﻨﻧﺍﺩﯽﻣ ﯼﺰﯿﭼ ﺎﻬﻨﺗ ﺍﺭ ﻪﯿﺳﻭﺭ\nﯼﺍﻪﻠﯿﺒﻗ ﻥﺎﮕﺒﺨﻧ ﻭ - ﺩﻮﺷﯽﻣ ﺍﺪﺧﯽﺑ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻂﺳﻮﺗ ﯽﺘﻨﻄﻠﺳ\nﺪﺒﺘﺴﻣ ﺮﮕﻤﺘﺳ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻪﯿﺳﻭﺭ ﻪﮐ ﺩﻮﺧ ﺪﯾﺪﺟ ﯽﻣﺎﻈﻧ ﻭ\nﺎﺼﺨﺷ ﺮﯿﻣﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻢﯿﺴﻘﺗ ،ﺪﻨﻨﯿﺑﯽﻣ ﺮﮕﯾﺩ\nﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﮓﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ ﻭﺍ ،ﺖﺳﺍ ﺭﺍﺩﺎﻓﻭ ﻪﯿﺳﻭﺭ ﻪﺑ ﺎﻘﯿﻤﻋ\nﻪﺑ ﻭ ﺪﻨﯿﺑﯽﻣ ﯽﭽﻨﮔﺭﻭﺍ ﺕﺭﺪﻗ ﺮﺑﺍﺮﺑ ﺭﺩ ﺪﻨﻤﺷﺯﺭﺍ ﻝﺩﺎﻌﺗ ﻪﻧﺯﻭ ﮏﯾ\nﻦﯾﺍ ،ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﺎﺑ ﻞﮑﺸﻣ ﺪﯾﺪﺸﺗ ﺕﺭﻮﺻ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﻥﺁ ﻝﺎﺒﻧﺩ\nﻦﯾﺍ ،ﻪﺘﺒﻟﺍ .ﺪﻨﮐ ﺪﻨﻤﻧﺍﻮﺗ ﺮﺘﺸﯿﺑ ﺍﺭ ﻕﺮﺷ ﺯﺍ ﯽﺸﺣﻭ ﺩﺮﻣ\nﻥﺍﺮﮑﻔﻨﺷﻭﺭ ﻭ ﻦﯿﯾﺎﭘ ﻩﺩﺭ ﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﺎﺗﺪﻤﻋ ،ﻥﺎﺒﻠﻃﺡﻼﺻﺍ\nﯼﺍﺮﺑ ﯼﺩﻮﺟﻭ ﺪﯾﺪﻬﺗ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻖﯿﻟﺎﺗﺍ ﺭﻮﻬﻇ ،ﺩﯼﺪﺟ ﯽﻗﺮﺘﻣ\nﻩﺯﺎﺟﺍ ﺎﻫﻥﺁ .ﺪﻨﻨﯿﺑﯽﻣ ﺩﻮﺧ ﯽﮔﺪﻧﺯ ،ﻥﺁ ﺯﺍ ﺮﺗﻢﻬﻣ ﻭ ﯽﺳﺎﯿﺳ ﺫﻮﻔﻧ\n.ﺪﻨﮐ ﺖﯿﺒﺜﺗ ﮓﻨﺟ ﻥﻭﺪﺑ ﺍﺭ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻭﺍ ﻪﮐ ﺩﺍﺩ ﺪﻨﻫﺍﻮﺨﻧ"
+ bukhara_events.200.a: "!ﺪﻣﺁ ﺪﻨﻫﺍﻮﺧ ﺩﻮﺧ ﯼﺎﺟ ﺮﺳ ﯼﻮﺤﻧ ﻪﺑ ﺎﻫﻥﺁ ﻪﻤﻫ"
+
+ bukhara_events.201.t: "ﻮﮑﺴﻣ ﯽﺑﻮﻨﺟ ﮊﺩ"
+ bukhara_events.201.d: "ﻪﺘﺷﺬﮔ ﻪﻫﺩ ﻢﯿﻧ ،ﻮﻧ ﻝﺎﺳ ﯼﺎﺗﺩﻮﮐ ﯽﻧﺎﻓﻮﻃ ﯼﺎﻫﺯﻭﺭ ﺎﺑ ﻪﺴﯾﺎﻘﻣ ﺭﺩ\nﯼﺎﻫﻢﺧﺯ ﺎﻫﻑﺮﻃ ﻪﻤﻫ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺩﻮﺑ ﺩﻮﮐﺭ ﻭ ﺢﻠﺻ ﺯﺍ ﯼﺍﻩﺭﻭﺩ\nﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ .ﺪﻨﺑﺎﯾ ﺩﻮﺒﻬﺑ ﺪﻧﺭﺍﻭﺪﯿﻣﺍ ﻭ ﺪﻨﻧﺯﯽﻣ ﺲﯿﻟ ﺍﺭ ﺩﻮﺧ\nﻭ ﺩﺭﺍﺩ ﺭﺍﺮﻗ ﻦﺘﻓﺭ ﺮﺳ ﻪﺒﻟ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﯽﮕﯾﺩ ﺪﻨﻧﺎﻣ ﺯﻭﺮﻣﺍ\nﻝﺎﺒﻧﺩ ﻪﺑ ﯽﮕﻤﻫ ﻥﺍﺪﺒﺘﺴﻣ ﻭ ﻥﻮﯿﺑﻼﻘﻧﺍ ،ﻥﺎﻧﺰﻫﺍﺭ ،ﻥﺍﺮﮑﻔﻨﺷﻭﺭ\nﺎﻣ ﻥﺍﺪﺤﺘﻣ ،ﺎﻫﺯﺮﻣ ﯼﻮﺳ ﻥﺁ ﺭﺩ .ﺪﻨﺘﺴﻫ ﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﻥﺪﯿﺷﺍﺮﺗ\nﯽﯾﺎﻫﻪﺸﻘﻧ ،ﺪﻧﺭﻭﺁﺭﺩ ﺮﺳ ﺏﺍﺩﺮﮔ ﻦﯾﺍ ﺯﺍ ﺪﻨﻨﮐﯽﻣ ﺵﻼﺗ ﻪﯿﺳﻭﺭ ﺭﺩ\nﺍﺭ ﻪﻘﻄﻨﻣ ﻪﺑ ﻢﻈﻧ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻡﺯﻻ ﺕﺎﮐﺭﺍﺪﺗ ﻭ ﺪﻨﺸﮐﯽﻣ\nﻪﮐ ﻥﺎﺘﺴﮐﺮﺗ ﻥﺎﻧﺰﻫﺍﺭ ﻭ ﺶﮐﺮﺳ ﯼﺎﻫﯼﻮﯿﺧ ﺎﺑ .ﺪﻨﻨﮐﯽﻣ ﻪﺒﺳﺎﺤﻣ\n.ﺖﺳﺍ ﺖﺨﺳ ﺎﻨﺌﻤﻄﻣ ﺎﻫﻥﺁ ﺭﺎﮐ ،ﺪﻧﻮﺷﯽﻣ ﻩﺪﯿﺷﺍﺮﺗ ﺍﺭ ﺎﻣ ﯼﺎﻫﺯﺮﻣ\nﺭﺩ ﺮﮕﯾﺩ ﺭﺎﺑ ﺭﺎﮑﺷﺁ ﯼﺮﯿﮔﺭﺩ ﻪﮐ ﺖﺳﺍ ﻥﺎﻣﺯ ﻪﻠﺌﺴﻣ ﻂﻘﻓ ﻦﯾﺍ\nﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻭ ﺎﻫﺶﺗﺭﺍ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ﻭ ،ﺩﺮﯿﮔﺭﺩ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ\nﻭ ﻪﺟﺩﻮﺑﻢﮐ ،ﻁﺎﺒﻀﻧﺍﯽﺑ ﯽﻧﺎﻬﺟ ﺭﻮﻃ ﻪﺑ ﻪﻘﻄﻨﻣ ﺭﺩ ﺩﻮﺟﻮﻣ ﯼﺎﻫﺖﻟﻭﺩ\nﺵﺎﺑﻭﺍ ﺎﺗ ﺪﺸﮐﯽﻣ ﻝﻮﻃ ﺭﺎﮐ ﯽﻤﮐ .ﺪﻨﺘﺴﻫ ﯼﺩﺮﺑﺭﺎﮐ ﯽﺘﺨﺳ ﻪﺑ\nﻞﯾﺪﺒﺗ ﯽﻌﻗﺍﻭ ﯼﺎﻫﺶﺗﺭﺍ ﻪﺑ ﺍﺭ ﻪﺘﺳﺎﺧﻮﻧ ﻥﺎﻧﺰﻫﺍﺭ ﻭ ﯽﻧﺎﻘﻫﺩ\nﺩﺭﺍﺩ ﺪﺼﻗ ﻪﻧﻮﮕﭼ ﺖﻣﻮﮑﺣ ﺮﻫ ﻪﮐ ﺩﺯ ﺱﺪﺣ ﻥﺍﻮﺗﯽﻣ ﻂﻘﻓ ﻭ ،ﻢﯿﻨﮐ\n.ﺪﻨﮐ ﺡﻼﺻﺍ ﺍﺭ ﺩﻮﺧ ﺶﺗﺭﺍ\n\n§Rﺪﻫﺍﻮﺨﻧ ﻡﺍﻭﺩ 29 ﻝﺎﺳ ﺢﻠﺻ§! - ﺖﺳﺍ ﯽﻌﻄﻗ ﺰﯿﭼ ﮏﯾ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\n§R.ﺩﺭﻭﺁ§!"
+ bukhara_events.201.a: "!ﻢﯿﻧﺎﻤﺑ ﺭﺎﯿﺷﻮﻫ ﺪﯾﺎﺑ"
+
+ bukhara_events.202.t: "ﺪﺳﺭﯽﻣ ﺍﺭﺎﺨﺑ ﻪﺑ ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ"
+ bukhara_events.202.d: "ﯼﺯﺎﺑ ﻦﯿﻣﺯ ﺍﺭﺎﺨﺑ ﺎﻣﺍ ،ﻢﯾﺭﺍﺰﯿﺑ ﻥﺁ ﻪﺑ ﻑﺍﺮﺘﻋﺍ ﺯﺍ ﺪﻨﭼﺮﻫ\nﺖﺳﺎﻫﺕﺪﻣ ﻪﮐ ﺖﺳﺍ ﯽﻧﺎﻤﻟﺁ ﻭ ﯽﺳﻭﺭ ﻮﺟﺍﺮﺟﺎﻣ ﻥﺍﺮﮕﺘﻌﻨﺻ ﯼﺩﺎﺼﺘﻗﺍ\nﻪﮐ ﺪﻨﻨﯿﺑﯽﻣ ﻪﺒﻨﭘ ﺯﺍ ﻩﺩﺭﻮﺨﻧﺖﺳﺩ ﯽﻌﺒﻨﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺎﻣ ﻭﺮﻤﻠﻗ\nﻪﻄﺑﺍﺭ ﻦﯾﺍ ﺵﺍﺩﺎﭘ ﺎﻣ ﻪﮐ ﺖﺳﺎﻫﻝﺎﺳ .ﺖﺳﺍ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﺮﻈﺘﻨﻣ ﻂﻘﻓ\nﺮﺗﻪﺘﺴﺑﺍﻭ ﺎﻘﺑ ﯼﺍﺮﺑ ﺎﻣ ﺩﺎﺼﺘﻗﺍ ﻪﮐ ﯽﻧﺎﻣﺯ ﯽﺘﺣ ،ﻢﯾﺩﺮﮐ ﻭﺭﺩ ﺍﺭ\nﻁﻮﻘﺳ ﺎﺑ .ﺪﺷ ﯽﯾﺎﭘﻭﺭﺍ ﻪﻨﺳﺮﮔ ﯼﺎﻫﺭﺍﺯﺎﺑ ﻪﺑ ﺮﺗﻪﺘﺴﺑﺍﻭ ﻭ\n.ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﺮﮕﯾﺩ ﺶﻔﮐ ،ﻮﮑﺴﻣ ﻭ ﻦﯿﻟﺮﺑ ﺭﺩ ﺮﯿﺧﺍ ﯼﺩﺎﺼﺘﻗﺍ\nﻩﺪﯿﺳﻮﭘ ﺭﺎﻄﻗ ﯼﺎﻫﺭﺎﺒﻧﺍ ﻭ ﺭﺍﺯﺎﺑ ﯼﺎﻫﺭﺎﺒﻧﺍ ﺭﺩ ﻪﺒﻨﭘ ﯼﺎﻫﻝﺪﻋ\nﻢﻫ ﺯﺍ ﺎﺑ ﻥﺍﺮﮔﺍﺩﻮﺳ ﻭ ﯽﺟﺭﺎﺧ ﻥﺍﺭﻮﻣﺄﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻧﻮﺷﯽﻣ\nﻭﺮﻓ ﺎﺑ .ﺪﻨﻨﮐﯽﻣ ﺭﺍﺮﻓ ﺎﻫﻪﺘﺳﺩ ﻪﺑ ﺖﺸﺣﻭ ﻉﻭﺮﺷ ﻭ ﺎﻫﺖﮐﺮﺷ ﻥﺪﯿﺷﺎﭘ\nﯼﺭﻭﺁﻊﻤﺟ ﺍﺭ ﺕﺎﻌﻄﻗ ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﺭﻮﺒﺠﻣ ﺎﻣ ،ﺭﺎﺒﻏ ﻭ ﺩﺮﮔ ﻦﺘﺴﺸﻧ\nﯼﺍﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻢﯿﻫﺩ ﺕﺎﺠﻧ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ ﻭ ﻩﺩﺮﮐ\nﯼﺮﯿﮔﺮﺳ ﺯﺍ ﻢﯿﻧﺍﻮﺘﺑ ﺎﺗ ﻢﯾﻮﺷﯽﻣ ﻩﺩﺎﻣﺁ ﯽﻧﺎﻬﺟ ﯼﺎﻫﺭﺍﺯﺎﺑ ﺩﻮﺒﻬﺑ\n.ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﺎﭘ ﻭ ﺖﺳﺩ ﻪﺑ ﻞﺑﻭﺭ ﻭ ﻼﻃ ﮎﺭﺎﻣ ﺖﺧﺎﺳ"
+ bukhara_events.202.a: "!ﻪﻧ ﯼﺍﻭ"
+
+ bukhara_events.203.t: "ﻥﺍﺮﯾﺯﻭ ﯼﺭﺍﺮﻄﺿﺍ ﺖﺴﺸﻧ"
+ bukhara_events.203.d: "ﻭﺍ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺮﯿﻣﺍ ،ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ ﻁﻮﻘﺳ ﯽﻧﺍﺮﯾﻭ ﻝﺎﺒﻧﺩ ﻪﺑ\nﻑﺪﻫ ﻪﮐ ﺪﻧﺍﻩﺪﺷ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﻡﺎﻤﺗ ﺎﺑ ﺕﺎﺴﻠﺟ ﯼﺮﺳ ﮏﯾ ﺭﺎﺘﺳﺍﻮﺧ\nﻪﻨﯿﻣﺯ .ﺖﺳﺍ ﯼﺩﺎﺼﺘﻗﺍ ﺩﻮﮐﺭ ﺯﺍ ﺩﻮﺒﻬﺑ ﻭ ﻥﺩﺮﮐ ﺖﻔﺳ ﺪﻨﺑﺮﻤﮐ ﻥﺁ\nﻥﺍﺮﮕﻧ ﺮﺘﺸﯿﺑ ﯼﺩﺮﻓ ﻥﺍﺮﯾﺯﻭ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺪﺷ ﺍﺪﯿﭘ ﯽﻤﮐ ﮎﺮﺘﺸﻣ\nﺎﺗ ﺪﻨﺘﺴﻫ ﺩﻮﺧ ﻥﺎﯿﻣﺎﺣ ﻂﺳﻮﺗ ﻩﺪﺷ ﺩﺎﻬﻨﺸﯿﭘ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ ﺯﺍ ﺖﯾﺎﻤﺣ\nﻦﯾﺪﻟﺍﻡﺎﻈﻧ .ﺖﺴﯿﭼ ﻞﻤﻋ ﺮﯿﺴﻣ ﻦﯾﺮﺘﻬﺑ ﻪﮑﻨﯾﺍ ﻦﯿﯿﻌﺗ ﻭ ﺵﺯﺎﺳ\nﯼﺭﺎﺒﺟﺍ ﯽﮕﺘﺴﺸﻧﺯﺎﺑ ﯼﺍﺮﺑ ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﺭﺎﺸﻓ ،ﯽﮕﯿﺑﺵﻮﻗ ،ﯽﭽﻨﮔﺭﻭﺍ\nﯼﺍﺮﺑ ﻪﮐ ﯽﯾﺎﻫﺭﺎﻫﻩﺪﻨﮔ ﻭ ﺮﺗﻥﺍﺮﮔ ﯽﻣﺎﻈﻧ ﯼﺎﻫﯼﺯﺎﺑﺏﺎﺒﺳﺍ ﺯﺍ ﯽﺧﺮﺑ\nﺮﯿﻣﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﺪﻘﺘﻌﻣ ﻭﺍ .ﺪﻧﺩﺭﻭﺁ ﺭﺎﺸﻓ ﺎﻫﻥﺁ ﺵﺮﯾﺬﭘ\nﻭ ﺖﻗﻮﻣ ﯼﺎﻫﺖﺴﮑﺷ ،ﺪﻨﮐ ﺖﯾﺎﻤﺣ ﯽﻣﺎﻈﻧ ﻪﺟﺩﻮﺑ ﺶﻫﺎﮐ ﺯﺍ ﺖﺳﺍ ﺪﯿﻌﺑ\nﻪﯿﺳﻭﺭ ﺎﺑ ﺮﺗﮏﯾﺩﺰﻧ ﯽﮕﻨﻫﺎﻤﻫ ﺎﺑ ﻥﺍﻮﺗﯽﻣ ﺍﺭ ﻩﻮﻘﻟﺎﺑ ﯼﺎﻫﻥﺍﺮﺤﺑ\nﺩﺎﺼﺘﻗﺍ ﻪﺑ ﻖﯾﺭﺰﺗ ﯼﺍﺮﺑ ﯼﺮﺘﺸﯿﺑ ﺪﻣﺁﺭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺩﺮﮐ ﺏﺬﺟ\n.ﺪﻫﺩﯽﻣ ﺎﻣ ﻪﺑ ﺩﺍﺯﺁ ﻁﻮﻘﺳ ﻝﺎﺣ ﺭﺩ\n\n،ﺪﻨﮐﯽﻣ ﺖﻔﻟﺎﺨﻣ ﺵﺍﯽﻣﺎﻈﻧ ﻥﺍﺪﺤﺘﻣ ﻭ ﻖﯿﻟﺎﺗﺍ ﺎﺑ ﺕﺪﺷ ﻪﺑ ﻭﺍ\nﻪﯿﻠﻋ ﺪﯾﺪﺷ ﻦﯿﭙﻤﮐ ﮏﯾ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺽﻮﻋ ﺭﺩ ﻪﮐ ﯽﻧﺎﺴﮐ\nﺪﻫﺍﻮﺧ ﯽﻓﺎﮐ ﯽﻟﺎﻣ ﺭﺎﮑﺘﺑﺍ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﯽﺘﻟﻭﺩ ﺩﺎﺴﻓ\nﺮﺑﺍﺮﺑ ﺭﺩ ﻉﺎﻓﺩ ﯼﺍﺮﺑ ﺍﺭ ﯽﻣﺎﻈﻧ ﺕﺭﺪﻗ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺩﻮﺑ\n،ﻪﺘﺒﻟﺍ .ﺪﻨﮐﯽﻣ ﻆﻔﺣ ﺎﻣ ﻥﺎﮕﯾﺎﺴﻤﻫ ﯽﻤﺟﺎﻬﺗ ﻩﺪﻨﯾﺍﺰﻓ ﯼﺮﯿﮔﻊﺿﻮﻣ\nﻦﯿﻣﺯ ﺯﺍ ﯽﮔﺩﺎﺳ ﻪﺑ ﺩﺎﺼﺘﻗﺍ ﯼﺎﯿﺣﺍ ﯼﺍﺮﺑ ﻝﻮﭘ ﻪﮐ ﺪﻤﻬﻓﯽﻣ ﻭﺍ ﯽﺘﺣ\nﺎﮑﺗﺍ ﻪﯿﻠﻋ ﺩﻮﺧ ﯼﺎﻫﻝﻻﺪﺘﺳﺍ ﺭﺩ ﻭﺍ ﺎﻣﺍ ،ﺩﺯ ﺪﻫﺍﻮﺨﻧ ﻪﻧﺍﻮﺟ\nﺖﺳﺍ ﺪﻘﺘﻌﻣ ﻭﺍ ،ﺽﻮﻋ ﺭﺩ .ﺖﺳﺍ ﺭﻮﺷﺮﭘ ﻪﯿﺳﻭﺭ ﯼﺎﻫﮏﻤﮐ ﻪﺑ ﺮﺘﺸﯿﺑ\nﻭ ﺪﻨﮐﯽﻣ ﺩﺎﺠﯾﺍ ﻞﻐﺷ ﻥﺍﺭﺎﮑﯿﺑ ﯼﺍﺮﺑ ﺶﺗﺭﺍ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﻪﮐ\nﻭ ﺶﯾﺎﻫﺕﺎﯿﻟﺎﻣ ﯼﺍﺮﺟﺍ ﯼﺍﺮﺑ ﺍﺭ ﺮﯿﻣﺍ ﯽﯾﺎﻧﺍﻮﺗ ﻝﺎﺣ ﻦﯿﻋ ﺭﺩ\n.ﺪﻨﮐﯽﻣ ﺖﯾﻮﻘﺗ ﺖﻋﺎﻃﺍ ﻪﺑ ﻥﺍﺪﺴﻔﻣ ﻥﺩﺮﮐ ﺭﺍﺩﺍﻭ\n\nﯼﺍﺭﻮﺷ ﺯﺍ ﯽﺣﺎﻨﺟ ﭻﯿﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺩﻮﺧ ﻪﺑﻮﻧ ﻪﺑ ﺎﻫﺱﻭﺭ\nﺭﺩ .ﺩﺭﺍﺪﻧ ﺕﺭﺎﻣﺍ ﯼﺎﯿﺣﺍ ﯼﺍﺮﺑ ﯽﯾﺍﺮﺟﺍﻞﺑﺎﻗ ﻪﻣﺎﻧﺮﺑ ﻥﺍﺮﯾﺯﻭ\nﻪﺘﯿﻤﮐ ﮏﯾ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻫﻥﺁ ﯽﻣﺎﺣ ﯼﺍﺭﺯﻭ ،ﺽﻮﻋ\nﯼﺍﺮﺑ ﻩﺩﺮﺘﺴﮔ ﺕﺍﺭﺎﯿﺘﺧﺍ ﺎﺑ ﻥﺎﺼﺼﺨﺘﻣ ﻭ ﺎﻫﺕﺍﺮﮐﻮﻨﮑﺗ ﺯﺍ «ﻞﻘﺘﺴﻣ»\nﻦﯾﺍ ﺮﺘﺸﯿﺑ ،ﻪﺘﺒﻟﺍ .ﺩﻮﺷ ﻩﺩﺭﺎﻤﮔ ﺍﺭﺎﺨﺑ ﺩﺎﺼﺘﻗﺍ ﺡﻼﺻﺍ\nﯼﺍﺮﺑ ﻥﺁ ﻥﺪﯿﻌﻠﺑ ﻪﮐ ﯽﻘﯿﻘﺣ ،ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ ﯽﺳﻭﺭ ﺎﻫﺕﺍﺮﮐﻮﻨﮑﺗ\n.ﺖﺳﺍ ﺭﺍﻮﺷﺩ ،ﺮﯿﻣﺍ ﻪﻠﻤﺟ ﺯﺍ ،ﺎﻫﯽﯾﺍﺭﺎﺨﺑ ﺮﺘﺸﯿﺑ"
+ bukhara_events.203.a: "!ﻢﯿﻨﮐ ﺖﯾﻮﻘﺗ ﺍﺭ ﺩﻮﺧ ﺶﺗﺭﺍ ﺪﯾ야ﺏ"
+ bukhara_events.203.b: ".ﺩﻮﺧ ﯼﺎﻫﺪﻨﺑﺮﻤﮐ ﻥﺩﺮﮐ ﻢﮑﺤﻣ ﻭ ﯼﺭﺍﺩﺍ ﯼﺎﻫﯼﺯﺎﺑﺬﻏﺎﮐ ﻦﺘﺷﺍﺩﺮﺑ"
+ bukhara_events.203.c: ".ﻪﯿﺳﻭﺭ ﻩﺭﻭﺎﺸﻣ ﻪﺑ ﻥﺩﺭﻭﺁ ﯼﻭﺭ"
+
+ bukhara_events.204.t: "ﻪﻠﻟﺍﺮﺼﻧ ﺍﺯﺮﯿﻣ ﺭﻭﺮﺗ"
+ bukhara_events.204.d: "ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺩﻭﺭﻭ ﻭ ﺪﻨﮑﺷﺎﺗ ﯼﺍﺭﻮﺷ ﻡﻼﻋﺍ ﻪﺑ ﯽﻬﺘﻨﻣ ﯼﺎﻫﺯﻭﺭ ﺭﺩ\nﺎﺑ ﮏﯾﺩﺰﻧ ﺯﺍ ﻪﻠﻟﺍﺮﺼﻧ ﺍﺯﺮﯿﻣ ﯽﮕﯿﺑﺵﻮﻗ ،ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺏﺍﺩﺮﮔ ﻪﺑ\nﺯﺍ ﯼﺍﻪﻋﻮﻤﺠﻣ ﺎﺗ ﺩﺮﮐ ﺭﺎﮐ ،ﯽﺳﻭﺭ ﺭﻮﻣﺄﻣ ،ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ\nﻭ ﺕﺭﺎﻣﺍ ﻥﺎﯾﺍﺮﮔﭗﭼ ﻦﺘﺷﺍﺩ ﻪﮕﻧ ﻡﺍﺭﺁ ﯼﺍﺮﺑ ﺍﺭ ﻝﺍﺮﺒﯿﻟ ﺕﺎﺣﻼﺻﺍ\nﺵﻭﺮﻓ ﺭﺩ ﻪﻠﻟﺍﺮﺼﻧ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﮐ ﺲﯾﻮﻧﺶﯿﭘ ﻭﺮﻤﻠﻗ ﺕﺎﺒﺛ ﻆﻔﺣ\nﺪﻫﺍﻮﺨﻧ ﻖﻓﻮﻣ ﺮﯿﻣﺍ ﻪﺑ ،ﻞﯾﺭﻭﺁ ﺕﺎﺣﻼﺻﺍ ﻪﺑ ﻡﻮﺳﻮﻣ ،ﯽﺣﻼﺻﺍ ﻪﺘﺴﺑ\n،ﯽﺣﻼﺻﺍ ﻩﮊﻭﺮﭘ ﺭﺩ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﻪﯾﺎﻣﺮﺳ ﻑﺮﺻ ﺎﺑ ﺖﯾﺎﻬﻧ ﺭﺩ ﻭ ﺩﻮﺑ\nﻪﮑﻨﯾﺍ ﺯﺍ ﻞﺒﻗ ﻭ ﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﺍﺭ ﺎﻫﺱﻭﺭ ﻭ ﺮﯿﻣﺍ ﺖﯾﺎﻤﺣ\n،ﺩﻮﺷ ﺭﺎﻨﮐﺮﺑ ﯽﭽﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﯽﮕﯿﺑﺵﻮﻗ ﻊﻔﻧ ﻪﺑ ﻥﺎﻣﺎﺳﻭﺮﺳﯽﺑ\nﻥﺎﻤﯿﺸﭘ ﻪﻠﻟﺍﺮﺼﻧ ﻥﺩﺮﮐ ﺎﻫﺭ ﺯﺍ ﺎﻫﺱﻭﺭ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﺷ ﺩﻮﺑﺎﻧ\nﯼﺎﯿﺣﺍ ﯼﺍﺮﺑ ﺵﻼﺗ ﻦﯿﺣ ﺭﺩ ﺪﻧﺪﺷ ﺭﻮﺒﺠﻣ ﻪﮐ ﺹﻮﺼﺧ ﻪﺑ ،ﺪﺷ ﺪﻨﻫﺍﻮﺧ\nﺮﯿﻣﺍ ،ﺪﻨﻨﮐ ﺭﺎﮐ ﯽﭽﻨﮔﺭﻭﺍ ﺎﺑ 1921 ﻝﺎﺳ ﺭﺩ ﻭﺍ ﻩﺩﺮﻣ ﺕﺍﺩﺎﻬﻨﺸﯿﭘ\nﺭﺩ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺵﻮﻣﺍﺮﻓ ﻼﻣﺎﮐ ﺍﺭ ﻦﺴﻣ ﺩﺮﻤﺘﻟﻭﺩ ﻦﯾﺍ ﺶﯿﺑ ﻭ ﻢﮐ\nﺭﺩ ﯽﺳﺎﯿﺳ ﯽﻧﻻﻮﻃ ﺪﯿﻌﺒﺗ ﺯﺍ ﻪﻠﻟﺍﺮﺼﻧ ،ﻪﺘﺷﺬﮔ ﻝﺎﺳ ﺞﻨﭘ\nﺭﻮﻣﺍ ﺮﯾﺯﻭ ﺎﯾ ﻝﺍﻮﻬﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﺗ ﺖﺸﮔﺯﺎﺑ ﯽﻗﺮﺷ ﯼﺎﻫﯽﮕﻠﮕﯿﺑ\nﺭﺩ .ﺩﻮﺷ ﺖﻟﻭﺩ ﺩﺭﺍﻭ ﻪﯿﺳﻭﺭ ﺖﯾﺎﻤﺣ ﻪﻧﺍﻮﺘﺸﭘ ﺮﺑ ﺎﺗﺪﻤﻋ ،ﻪﺟﺭﺎﺧ\nﻭ ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﺮﺒﻫﺭ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻥﺎﻨﭽﻤﻫ ﻭﺍ ،ﺖﻤﺳ ﻦﯾﺍ\nﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻭ ﺎﻫﺱﻭﺭ ﻦﯿﺑ ﯽﺷﺯﺎﺳ ﯼﺎﻫﻑﻼﺘﺋﺍ ﻭ ﺩﺮﮐ ﺰﯾﺎﻤﺘﻣ ﯽﻘﻄﻨﻣ\nﺕﺭﺎﻣﺍ ﺭﺩ ﺍﺭ ﯽﺗﺎﯿﺣ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﻭ ﯼﺭﺎﺠﺗ ﺕﺎﺣﻼﺻﺍ ﺎﺗ ﺩﺮﮐ ﺩﺎﺠﯾﺍ\n.ﺩﺮﺒﺑ ﺶﯿﭘ\n\n،ﺶﯾﺎﻫﯽﺘﻨﺳ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﻦﯿﺑ ﺫﻮﻔﻧ ﮒﺭﺰﺑ «ﯼﺯﺎﺑ» ﺭﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﺩﻮﺧ ﺖﻣﺪﺧ ﺮﻄﺧ ﺯﺍ ﯼﺍﻩﺮﻬﻣ ﭻﯿﻫ ،ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻭ ﺎﻫﺱﻭﺭ ،ﻖﯿﻟﺎﺗﺍ\nﺍﺯﺮﯿﻣ ،ﯽﺘﻟﻭﺩ ﯽﻧﺎﻤﻬﻣ ﮏﯾ ﺯﺍ ﺲﭘ ﻪﻠﺻﺎﻓﻼﺑ .ﺖﺴﯿﻧ ﻥﺎﻣﺍ ﺭﺩ\nﺯﺍ ﺶﯿﭘ ،ﺖﺷﺬﮔﺭﺩ ﺐﺷ ﻝﻮﻃ ﺭﺩ ﺲﭙﺳ ﻭ ﺪﺷ ﺭﺎﻤﯿﺑ ﻥﺎﻬﮔﺎﻧ ﻪﻠﻟﺍﺮﺼﻧ\n.ﺩﻮﺷ ﻞﻘﺘﻨﻣ ﺭﻮﮔ ﮏﯾ ﻪﺑ ﯽﺘﻟﻭﺩ ﺕﺎﻣﺎﻘﻣ ﻂﺳﻮﺗ ﺖﻋﺮﺳ ﻪﺑ ﻪﮑﻧﺁ\nﺍﺭ ﻭﺍ ﻪﻧﺎﺒﺷ ﻦﻓﺩ ﺭﻮﺘﺳﺩ ﯽﺴﮐ ﻪﭼ ﺪﻨﮐ ﻦﯿﯿﻌﺗ ﺖﺳﺍ ﻪﺘﻓﺮﺘﻧ ﺲﮐﭻﯿﻫ\nﻭ ﺎﻫﺱﻭﺭ ﻥﺎﯿﻣ ﺭﺩ ﻩﮋﯾﻭ ﻪﺑ ،ﯼﺭﺎﯿﺴﺑ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﺩﺎﺻ\nﻩﺪﺷ ﻡﻮﻤﺴﻣ ﺶﻧﺎﻨﻤﺷﺩ ﻂﺳﻮﺗ ﻪﻠﻟﺍﺮﺼﻧ ﻪﮐ ﺪﻧﺪﻘﺘﻌﻣ ،ﻥﺎﺒﻠﻃﺡﻼﺻﺍ\n.ﺪﻨﺘﺴﻫ ﯽﻟﺎﻤﺘﺣﺍ ﯼﺎﻫﺩﺰﻣﺎﻧ ﻭﺩ ﺮﻫ ﻖﯿﻟﺎﺗﺍ ﺎﯾ ﯽﮕﯿﺑﺵﻮﻗ - ﺖﺳﺍ\nﺭﺩ ﺍﺭ ﺮﯿﻣﺍ ﯽﻨﻤﺿ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺪﻧﺍﻪﺘﻓﺭ ﺶﯿﭘ ﺎﺠﻧﺁ ﺎﺗ ﯽﺘﺣ ﯽﺧﺮﺑ\nﻥﺎﺧ ﻢﻟﺎﻋ ﻪﭼ ﺮﻫ ﻪﮐ ﯽﯾﺎﻫﻪﻣﺰﻣﺯ ،ﺪﻨﻨﮐ ﻞﯿﺧﺩ ﯽﯾﺎﻋﺩﺍ ﺭﻭﺮﺗ ﻦﯾﺍ\nﺮﺗﺪﻨﻠﺑ ،ﺪﻧﺎﻤﺑ ﺩﺍﺯﺁ ﺵﺍﻩﺪﻨﻨﮐﻡﻮﻤﺴﻣ ﻭ ﺪﻨﮐ ﺕﻮﮑﺳ ﺩﺭﻮﻣ ﻦﯾﺍ ﺭﺩ\n.ﺪﻧﻮﺷﯽﻣ"
+ bukhara_events.204.a: "؟ﻩﺩﻮﺑ ﺵﺭﺎﮐ ﺱﺮﺘﺳﺍ ﻂﻘﻓ ﺪﯾﺎﺷ"
+
+ bukhara_events.205.t: "ﺪﻨﻨﮐﯽﻣ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ ﺪﻨﻗﺮﻤﺳ ﻥﺎﺳﺎﻨﺷﺮﺳ"
+ bukhara_events.205.d: "ﻥﺍﺮﯾﻭ ﺍﺭ ﺎﻣ ﺩﺎﺼﺘﻗﺍ ﻪﻘﻄﻨﻣ ﻭ ﻪﯾﻻ ﺮﻫ ﻪﮐ ﯼﺩﺎﺼﺘﻗﺍ ﺩﻮﮐﺭ ﺎﺑ\nﻪﻨﯿﻣﺯﺲﭘ ﺭﺩ ﻉﺎﺒﺗﺍ ﯼﺩﺮﻓ ﺕﺎﯾﺎﮑﺷ ﻥﺪﯿﻨﺷ ﯼﺍﺮﺑ ﯽﻤﮐ ﺖﺻﺮﻓ ،ﺪﻨﮐﯽﻣ\nﯼﺩﺍﺮﻓﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺖﺴﮑﺷ ﻝﺎﺣ ﺭﺩ ﺖﻟﻭﺩ ﮏﯾ ﯼﺭﺍﺯ\nﺎﯾ ،ﺩﻮﺧ ﻩﺩﺮﺘﺴﮔ ﯽﻠﺤﻣ ﺫﻮﻔﻧ ﺎﯾ ﺖﯿﻤﻫﺍ ﻞﯿﻟﺩ ﻪﺑ ﺐﻠﻏﺍ ﻪﮐ ﺪﻨﺘﺴﻫ\nﯼﺍﺪﺻ ﺪﻨﻧﺍﻮﺗﯽﻣ ،ﺮﯿﻣﺍ ﺵﻮﮔ ﻪﺑ ﻥﺪﯿﺳﺭ ﺭﺩ ﻥﺎﺷﯽﯾﺎﻧﺍﻮﺗ ﻞﯿﻟﺩ ﻪﺑ\nﺍﺭﺎﺨﺑ ﺕﺭﺎﻣﺍ ،ﺪﻨﻗﺮﻤﺳ ﺭﺩ .ﺪﻨﻧﺎﺳﺮﺑ ﻥﺍﺮﮕﯾﺩ ﺵﻮﮔ ﻪﺑ ﺍﺭ ﺩﻮﺧ\nﺪﻨﮑﺷﺎﺗ ﻥﺍﺮﺤﺑ ﺭﺩ ﻪﮐ ﺮﻬﺷ ﻥﺍﺮﺒﻫﺭ ﯼﺍﺭﻮﺷ ﯽﻨﻤﺿ ﺖﯾﺎﻤﺣ ﺎﺑ ﺎﻬﻨﺗ\nﺮﺑ ﺍﺭ ﺭﺍﺪﺘﻗﺍ ﺯﺍ ﯼﺍﻪﻬﺒﺷ ﺖﺴﻧﺍﻮﺗ ،ﺪﻨﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺕﺭﺪﻗ\n.ﺪﻨﮐ ﻦﯿﻤﻀﺗ ﻥﺁ ﻑﺍﺮﻃﺍ ﻭ ﺮﻬﺷ\n\nﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺳﺍﻮﺧﺭﺩ ﻭ ﺪﻧﺍﻩﺪﻣﺁ ﺎﻣ ﺩﺰﻧ ﻪﺑ ﻥﻮﻨﮐﺍ ﻥﺍﺮﺒﻫﺭ ﻦﯾﺍ\nﯼﺩﺎﺼﺘﻗﺍ ﯽﺷﺎﭘﻭﺮﻓ ﺯﺍ ﻥﺎﺷﺮﻬﺷ ﺎﺗ ﻢﯿﻨﮐ ﺕﺪﻋﺎﺴﻣ ﻭ ﮏﻤﮐ ﺎﻫﻥﺁ ﻪﺑ\nﺖﺳﺍ ﺭﻭﺁﻩﺮﻬﻟﺩ ﯼﺩﺎﻬﻨﺸﯿﭘ ﻦﯿﻨﭼ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺖﻘﯿﻘﺣ .ﺪﺑﺎﯾ ﺩﻮﺒﻬﺑ\nﯼﺮﻬﺷ ﺪﻨﻗﺮﻤﺳ ،ﺖﺳﺍ ﺕﺭﺎﻣﺍ ﺖﺨﺘﯾﺎﭘ ﺍﺭﺎﺨﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ -\nﺩﻮﺑ ﺍﺭﺎﺨﺑ ﻦﯾﺍ ﻪﻧﻻﺩﺎﻋ ﻼﻣﺎﮐ ﯽﯾﺎﯿﻧﺩ ﺭﺩ ﻭ ﺖﺳﺍ ﺮﺗﻪﺘﻓﺎﯾﻪﻌﺳﻮﺗ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺭﻭﺁﯽﻣ ﯼﻭﺭ ﺩﻮﺧ ﺮﺗﯼﻮﻗ ﻪﯾﺎﺴﻤﻫ ﻪﺑ ﮏﻤﮐ ﯼﺍﺮﺑ ﻪﮐ\nﺩﻮﺧ ﻂﺑﺍﻭﺭ ﺎﺗ ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺎﻣ ﯼﺍﺮﺑ ﯽﻟﺎﻋ ﯽﺘﺻﺮﻓ ﻦﯿﻨﭽﻤﻫ ﻦﯾﺍ\nﺶﻫﺎﮐ ﯼﺪﺣ ﺎﺗ ﺍﺭ ﺎﻫﻥﺁ ﻝﻼﻘﺘﺳﺍ ﻭ ﻢﯿﻨﮐ ﺖﯾﻮﻘﺗ ﺪﻨﻗﺮﻤﺳ ﺎﺑ ﺍﺭ\n«ﻥﺎﻈﻓﺎﺤﻣ» ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﯽﻨﻓ ﺮﻈﻧ ﺯﺍ ﺯﻮﻨﻫ ﺎﻣ ﻩﺮﺧﻻﺎﺑ .ﻢﯿﻫﺩ\nﺮﯿﯿﻐﺗ ﺖﻬﺟ ﺭﺩ ﯼﺯﺍﺭﺩ ﻩﺍﺭ ﻥﻮﻨﮐﺍ ﺎﻣ ﺖﯾﺎﻤﺣ ﻭ ﻢﯿﺘﺴﯿﻧ ﺪﻨﻗﺮﻤﺳ\n.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﺮﺗﻪﻧﺍﺪﻬﻌﺘﻣ ﯼﺰﯿﭼ ﻪﺑ ﻪﻄﺑﺍﺭ ﻦﯾﺍ"
+ bukhara_events.205.a: "!ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺍﺭ ﻥﺎﻤﺷﻼﺗ ﻡﺎﻤﺗ ﻢﻨﮐﯽﻣ ﺮﮑﻓ"
+
+ bukhara_events.206.t: "ﺩﻮﺷﯽﻣ ﻡﺍﺪﻗﺍ ﺭﺎﺘﺳﺍﻮﺧ ﻖﯿﻟﺎﺗﺍ"
+ bukhara_events.206.d: "ﻭ ﺎﻣ ﺖﻠﻣ ﻦﯿﺑ ﻩﮋﯾﻭﻪﺑ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﺎﻫﺶﻨﺗ ﺶﯾﺍﺰﻓﺍ ﺎﺑ\nﻉﻭﺮﺷ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﺍﺪﺻ ،ﺝﺮﺨﻟﻭ ﮓﯿﺑ ﻦﯿﻣﺍﺩﺎﻣ ﻦﯿﺸﻧﻥﺰﻫﺍﺭ ﻭﺮﻤﻠﻗ\nﺪﻧﺍﻩﺩﺮﮐ ﺎﻣ ﺖﻟﻭﺩ ﻂﺳﻮﺗ ﻪﻧﺍﺪﻬﻌﺘﻣ ﺭﺎﺸﻓ ﮏﯾ ﯼﺍﺮﺑ ﺖﺳﺍﻮﺧﺭﺩ ﻪﺑ\nﻪﮐ ﺪﻨﻨﮐ ﻩﺩﺎﻣﺁ ﻭ ﺰﯿﻬﺠﺗ ﺍﺭ ﯼﺍﯽﮕﻨﺟ ﯼﻭﺮﯿﻧ ﯽﺘﺳﺭﺩ ﻪﺑ ﺎﺗ\nﺯﺍ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺎﯾ ﻥﺍﺮﯾﺍ ،ﻥﺎﺘﺴﮐﺮﺗ ﺕﺎﮑﯾﺮﺤﺗ ﺮﺑﺍﺮﺑ ﺭﺩ ﺪﻧﺍﻮﺘﺑ\nﻩﺩﻮﺑ ﻖﯿﻟﺎﺗﺍ ﻩﺎﮔﻭﺩﺭﺍ ﻦﯾﺍ ﺭﺩ ﺍﺪﺻ ﻦﯾﺮﺗﻪﺘﺴﺟﺮﺑ .ﺪﻨﮐ ﻉﺎﻓﺩ ﺩﻮﺧ\nﺕﺎﮐﺭﺍﺪﺗ ﻭ ﺶﺗﺭﺍ ،ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺭﺩ ﺕﺎﺣﻼﺻﺍ ﯼﺍﺮﺑ ﺕﺪﺷ ﻪﺑ ﻪﮐ ﺖﺳﺍ\n.ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﺭﺎﺸﻓ ﺎﻣ\n\nﺕﺭﺪﻗ ﯽﻗﺎﻔﺗﺍ ﺭﻮﻃ ﻪﺑ ﯼﺩﺎﻬﻨﺸﯿﭘ ﺕﺍﺮﯿﯿﻐﺗ ﻦﯾﺍ ﺮﺘﺸﯿﺑ ،ﻪﺘﺒﻟﺍ\nﺲﺣ ﺭﺩ ﻭﺍ ﺎﻣﺍ ،ﺪﻫﺩﯽﻣ ﺶﻧﺍﺪﺤﺘﻣ ﻭ ﻖﯿﻟﺎﺗﺍ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﯼﺮﺘﺸﯿﺑ\nﺎﻬﻨﺗ ﺎﻣ ﯽﻠﻌﻓ ﯼﺎﻫﺯﺍﺪﻧﺎﻤﺸﭼ ﻪﺑ ﺖﺒﺴﻧ ﺩﻮﺧ ﻦﯿﯾﺎﭘ ﺮﻈﻧ ﻭ ﺖﯾﺭﻮﻓ\nﺪﯿﻣﺍ ﻦﯾﺍ ﻪﺑ ،ﺪﻧﺍﻩﺩﺮﮐ ﺮﯿﻣﺍ ﮏﯾﺮﺤﺗ ﻪﺑ ﻉﻭﺮﺷ ﺰﯿﻧ ﺎﻫﺱﻭﺭ .ﺖﺴﯿﻧ\nﮏﯾ ﺮﺑ ﺮﺘﺸﯿﺑ ﻪﯿﮑﺗ ﺎﺑ ﺪﻨﻧﺍﻮﺘﺑ ،ﺏﺮﻏ ﺭﺩ ﺎﻫﺶﻨﺗ ﺶﯾﺍﺰﻓﺍ ﺎﺑ ﻪﮐ\nﺎﻣ ﻪﻘﻄﻨﻣ ﻪﺑ ﯼﺮﺘﻤﮐ ﻪﺟﻮﺗ ،ﺪﻨﻤﻧﺍﻮﺗ ﯽﯾﺍﺭﺎﺨﺑ ﻥﺍﺩﺮﮔﺩﻮﺧ ﺶﺗﺭﺍ\nﻭ ﺎﻫﺱﻭﺭ ﻦﯿﺑ ﯽﻤﮐ ﯽﮕﻨﻫﺎﻤﻫ ﺎﯾ ﯽﺘﺳﻭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﻨﮐ ﻑﻮﻄﻌﻣ\nﺭﺎﺸﻓ ﻝﺎﻤﻋﺍ ﻪﺑ ﻉﻭﺮﺷ ﺎﻫﻥﺁ ﯽﺒﯿﮐﺮﺗ ﯼﺍﺪﺻ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻖﯿﻟﺎﺗﺍ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻭﺍ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺮﯿﻣﺍ ﺮﺑ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ"
+ bukhara_events.206.a: "!ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺍﺭ ﻥﺎﻤﺷﻼﺗ ﻡﺎﻤﺗ ﻢﻨﮐﯽﻣ ﺮﮑﻓ"
+
+ bukhara_events.207.t.normal: "ﺪﻨﺘﺴﻫ ﺕﺎﺣﻼﺻﺍ ﺭﺎﺘﺳﺍﻮﺧ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ"
+ bukhara_events.207.t.complete: "ﺪﻨﻨﮐﯽﻣ ﺪﯿﺠﻤﺗ ﺎﻣ ﺕﺎﺣﻼﺻﺍ ﺯﺍ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ"
+ bukhara_events.207.d.normal: ".ﺪﻨﻫﺩﯽﻣ ﻞﯿﮑﺸﺗ ﺍﺭ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﯽﻨﻌﯾ ،ﯽﻔﺨﻣ ﻪﻌﻣﺎﺟ / ﻞﺷ ﯽﺳﺎﯿﺳ ﻑﻼﺘﺋﺍ ﻭ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﯽﻤﺳﺭﺮﯿﻏ ﺐﻠﻃﺡﻼﺻﺍ ﺡﺎﻨﺟ ﻢﻫ ﺎﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﯼﺍﻪﺘﺴﺟﺮﺑ ﯽﺳﺎﯿﺳ ﯼﺎﻫﻩﺮﻬﭼ ﺍﺭﻮﺷ ﻖﺑﺎﺳ ﯼﺎﻀﻋﺍ ،ﺪﻨﺘﺴﯿﻧ ﯽﺘﻟﻭﺩ ﺖﯾﺮﯾﺪﻣ ﯽﻤﺳﺭ ﯼﺎﻀﻋﺍ ﺮﮕﯾﺩ ﺎﻫﻥﺁ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺍﺩ ﺭﺍﺮﻗ ﻝﺍﺮﺒﯿﻟﺮﯿﻏ ﻖﯿﻟﺎﺗﺍ ﺖﺳﺩ ﺭﺩ ﺍﺭ ﺖﻟﻭﺩ ﺮﺑ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﻝﺮﺘﻨﮐ ﻭ - ﺪﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﺪﯾﺪﺟ ﻪﻧﺪﺑ ﮏﯾ ﻞﯿﮑﺸﺗ ﺯﺍ ﺎﺗ ﺩﺮﮐ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﺕﺭﺪﻗ ﻸﺧ ﺯﺍ ﺮﯿﻣﺍ ﺍﺮﯾﺯ ،ﺩﺯ ﻢﻗﺭ ﺍﺭ ﺎﻫﻥﺁ ﻂﺑﺭ ﻥﺎﯾﺎﭘ ﻡﺰﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ ﻥﺎﺷﺮﯾﺬﭘﺎﻧﯽﮕﺘﺳﺮﺒﻫﺭ ﮒﺮﻣ ﻭ ،ﺩﻮﺑ ﻩﺪﺷ ﺩﻭﺪﺤﻣ ﺕﺪﺷ ﻪﺑ ﺮﯿﻣﺍ ﯽﺣﻼﺻﺍ ﺕﺎﺣﻼﺻﺍ ﻂﺳﻮﺗ ﻞﺒﻗ ﺯﺍ ﺎﻫﻥﺁ ﺕﺍﺭﺎﯿﺘﺧﺍ .ﺖﺳﺍ ﻥﺍﺪﻧﺩﻭﮓﻨﭼﯽﺑ ﯽﺳﺎﯿﺳ ۀﻥﺪﺑ ﮏﯾ ﯽﻠﮐ ﺭﻮﻃ ﻪﺑ ،ﺪﺷ ﻞﯿﮑﺸﺗ ﻞﯾﺭﻭﺁ ﺕﺎﺣﻼﺻﺍ ﺭﺩ ﻪﮐ ﺮﯿﻣﺍ ﻥﺍﺭﻭﺎﺸﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻪﻧﺪﺑ ،ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ\n\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﺪﯿﻣﺍﺎﻧ ﻢﯾﺭﺍﺬﮕﺑ ﺖﺳﺩ ﯼﻭﺭ ﺖﺳﺩ ﺮﮔﺍ ﻭ ﺪﻧﺭﺍﺩ ﻡﺍﺪﻗﺍ ﺭﺎﻈﺘﻧﺍ ﺎﻣ ﺯﺍ ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ،ﻢﯾﺮﯿﮕﺑ ﻩﺪﯾﺩﺎﻧ ﺍﺭ ﻢﺣﺍﺰﻣ ﯼﺎﻫﺲﮕﻣ ﻦﯾﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﺸﯿﻤﻫ ﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺩﺍﺩ ﺶﯾﺍﺰﻓﺍ ،ﺪﻧﻮﺷ ﺮﺸﺘﻨﻣ ﻥﺎﻫﺩ ﻪﺑ ﻥﺎﻫﺩ ﻭ ﻥﺎﺸﯾﺎﻫﻪﻣﺎﻧﺯﻭﺭ ﻖﯾﺮﻃ ﺯﺍ ﻩﺩﺮﺘﺴﮔ ﺭﻮﻃ ﻪﺑ ﻭ ﺪﻨﻨﮐ ﺭﻮﺒﻋ ﺎﻣ ﯼﺎﻫﺭﻮﺴﻧﺎﺳ ﺯﺍ ﺎﺗ ﺪﻧﺍﻩﺪﺷ ﻢﯿﻈﻨﺗ ﺖﻗﺩ ﺎﺑ ﻪﮐ ﯽﯾﺎﻫﺩﺎﻘﺘﻧﺍ ﻖﯾﺮﻃ ﺯﺍ ﺭﺎﺸﻓ ﻝﺎﻤﻋﺍ ﺎﺑ ﯼﺩﺎﻬﻧ ﯼﺪﺟ ﺕﺎﺣﻼﺻﺍ ﻥﺩﺮﺑ ﺶﯿﭘ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﺵﻼﺗ ﺎﻫﻥﺁ .ﺪﻨﻨﮐﯽﻣ ﻥﺍﺮﺒﺟ ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﻭ ﺖﯿﻌﻤﺟ ﺮﺳﺍﺮﺳ ﺭﺩ ﺩﻮﺧ ﺕﺎﻃﺎﺒﺗﺭﺍ ﺯﺍ ﯽﻌﯿﺳﻭ ﻪﯾﺍﺭﺁ ﺎﺑ ،ﺪﻧﺭﺍﺩ ﻢﮐ ﯽﻌﻗﺍﻭ ﯽﺳﺎﯿﺳ ﺫﻮﻔﻧ ﺭﺩ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻪﭽﻧﺁ"
+ bukhara_events.207.d.complete: ".ﺪﻨﻫﺩﯽﻣ ﻞﯿﮑﺸﺗ ﺍﺭ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﯽﻨﻌﯾ ،ﯽﻔﺨﻣ ﻪﻌﻣﺎﺟ / ﻞﺷ ﯽﺳﺎﯿﺳ ﻑﻼﺘﺋﺍ ﻭ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﯽﻤﺳﺭﺮﯿﻏ ﺐﻠﻃﺡﻼﺻﺍ ﺡﺎﻨﺟ ﻢﻫ ﺎﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﯼﺍﻪﺘﺴﺟﺮﺑ ﯽﺳﺎﯿﺳ ﯼﺎﻫﻩﺮﻬﭼ ﺍﺭﻮﺷ ﻖﺑﺎﺳ ﯼﺎﻀﻋﺍ ،ﺪﻨﺘﺴﯿﻧ ﯽﺘﻟﻭﺩ ﺖﯾﺮﯾﺪﻣ ﯽﻤﺳﺭ ﯼﺎﻀﻋﺍ ﺮﮕﯾﺩ ﺎﻫﻥﺁ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺍﺩ ﺭﺍﺮﻗ ﻝﺍﺮﺒﯿﻟﺮﯿﻏ ﻖﯿﻟﺎﺗﺍ ﺖﺳﺩ ﺭﺩ ﺍﺭ ﺖﻟﻭﺩ ﺮﺑ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﻝﺮﺘﻨﮐ ﻭ - ﺪﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﺪﯾﺪﺟ ﻪﻧﺪﺑ ﮏﯾ ﻞﯿﮑﺸﺗ ﺯﺍ ﺎﺗ ﺩﺮﮐ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﺕﺭﺪﻗ ﻸﺧ ﺯﺍ ﺮﯿﻣﺍ ﺍﺮﯾﺯ ،ﺩﺯ ﻢﻗﺭ ﺍﺭ ﺎﻫﻥﺁ ﻂﺑﺭ ﻥﺎﯾﺎﭘ ﻡﺰﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ ﻥﺎﺷﺮﯾﺬﭘﺎﻧﯽﮕﺘﺳﺮﺒﻫﺭ ﮒﺮﻣ ﻭ ،ﺩﻮﺑ ﻩﺪﺷ ﺩﻭﺪﺤﻣ ﺕﺪﺷ ﻪﺑ ﺮﯿﻣﺍ ﯽﺣﻼﺻﺍ ﺕﺎﺣﻼﺻﺍ ﻂﺳﻮﺗ ﻞﺒﻗ ﺯﺍ ﺎﻫﻥﺁ ﺕﺍﺭﺎﯿﺘﺧﺍ .ﺖﺳﺍ ﻥﺍﺪﻧﺩﻭﮓﻨﭼﯽﺑ ﯽﺳﺎﯿﺳ ۀﻥﺪﺑ ﮏﯾ ﯽﻠﮐ ﺭﻮﻃ ﻪﺑ ،ﺪﺷ ﻞﯿﮑﺸﺗ ﻞﯾﺭﻭﺁ ﺕﺎﺣﻼﺻﺍ ﺭﺩ ﻪﮐ ﺮﯿﻣﺍ ﻥﺍﺭﻭﺎﺸﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻪﻧﺪﺑ ،ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ\n\n.ﺪﻧﺍﻩﺩﺮﮐ ﺯﺍﺮﺑﺍ ﻡﺭﻮﺘﻣ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﯼﺯﺎﺳﻩﺩﺎﺳ ﻭ ﻕﺍﺭﻭﺍ ﯼﺍﺮﺑ ﺮﯿﺧﺍ ﯼﺎﻫﺵﻼﺗ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﺖﯾﺎﻤﺣ ﻭ ﻪﻗﻼﻋ ﺎﻌﻗﺍﻭ ،ﺖﺳﺍ ﻩﺪﺷ ﻥﺎﻬﻨﭘ ﺮﯿﻣﺍ ﺯﺍ ﺖﯾﺎﻤﺣ ﺭﻮﺷﺮﭘ ﺕﺎﻤﻠﮐ ﺖﺸﭘ ﺭﺩ ﺎﻫﺩﺎﻘﺘﻧﺍ ﻪﮐ ﯽﯾﺎﺟ ،ﺪﻧﻮﺷﯽﻣ ﺺﺨﺸﻣ ﻮﻠﻬﭘﻭﺩ ﻥﺎﻨﺨﺳ ﺎﺑ ﺐﻠﻏﺍ ﻪﮐ ،ﻝﺍﺮﺒﯿﻟ ﯼﺮﺒﺧ ﯼﺎﻫﻪﻧﺎﺳﺭ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺐﻠﺟ ﺩﻮﺧ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﺶﺒﻨﺟ ﻪﺘﺴﺟﺮﺑ ﯼﺎﻫﻩﺮﻬﭼ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺮﻈﻧ ﺕﺭﺎﻣﺍ ﯼﺰﮐﺮﻣ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﺡﻼﺻﺍ ﯼﺍﺮﺑ ﺎﻣ ﺮﯿﺧﺍ ﯼﺎﻫﺵﻼﺗ ،ﺪﻨﯾﻮﮔﯽﻣ ﮏﯾﺮﺒﺗ ﺎﻣ ﺖﻟﻭﺩ ﻪﺑ ﺕﺭﺪﻧ ﻪﺑ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻦﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ"
+ bukhara_events.207.a: ".ﺪﯾﺮﯿﮕﻧ ﻩﺪﯾﺩﺎﻧ ﺍﺭ ﺎﻫﻥﺁ ﺪﯿﻨﮐ ﺵﻼﺗ"
+ bukhara_events.207.b: "!ﯽﻟﺎﻋ"
+
+ bukhara_events.208.t: "ﻑﻭﺭﻮﺼﻨﻣ ﺎﺑ ﺮﻠﯿﻣ ﺭﺍﺪﯾﺩ"
+ bukhara_events.208.d: "ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ ﺵﺭﻭﺎﺸﻣ ﻪﮐ ﺪﻨﮐ ﺭﻮﺼﺗ ﺩﺭﺍﺩ ﺖﺳﻭﺩ ﺮﯿﻣﺍ ﺪﻨﭼﺮﻫ\nﻝﺮﺘﻨﮐ ﻭﺍ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺖﻘﯿﻘﺣ ﺎﻣﺍ ،ﺖﺳﺍ ﻭﺍ ﺭﺍﺩﺎﻓﻭ ﺖﺳﺩﺮﯾﺯ\nﺮﺑ ﻮﮑﺴﻣ ﯽﻤﺳﺭﺮﯿﻏ ﻝﺮﺘﻨﮐ ﺐﻠﻗ ﺭﺩ ﯽﺳﻭﺭ ﻞﻣﺎﻋ ﺮﺑ ﯽﻧﺍﺪﻨﭼ ﯽﻌﻗﺍﻭ\nﺩﺮﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺩﻮﺧ ﺭﺎﺑﺮﭘ ﻪﻣﺎﻧﺭﺎﮐ ﻝﻮﻃ ﺭﺩ ﺮﻠﯿﻣ .ﺩﺭﺍﺪﻧ ﺕﺭﺎﻣﺍ\nﻩﺩﺎﻌﻟﺍﻕﻮﻓ ﺭﺍﺪﻤﺘﺳﺎﯿﺳ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ،ﺍﺭﺎﺨﺑ ﺭﺩ ﻪﯿﺳﻭﺭ\nﺮﯿﻣﺍ ﻭ ﻪﯿﺳﻭﺭ ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﺑﺎﺛ ﮎﺮﯾﺯ\nﺶﯿﺑ ﺮﻠﯿﻣ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻦﯾﺰﮕﯾﺎﺟ ﻞﺑﺎﻗﺮﯿﻏ ﻥﺎﺴﮑﯾ ﺭﻮﻃ ﻪﺑ ﺍﺭﺎﺨﺑ\nﺝﻭﺍ ﺭﺩ ﺍﺭﺎﺨﺑ ﯽﻓﺮﻃﯽﺑ ﺯﺍ ﻭﺍ - ﺖﺳﺍ ﺖﺴﯿﺗﺎﻤﮔﺍﺮﭘ ﺰﯿﭼ ﺮﻫ ﺯﺍ\nﯼﺍﺮﺑ ﻪﯿﺳﻭﺭ ﯽﺸﯾﺎﻣﺯﺁ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ ،ﺩﺮﮐ ﺖﯾﺎﻤﺣ ﯽﻠﺧﺍﺩ ﮓﻨﺟ\nﺩﺮﮐ ﯽﺜﻨﺧ ﺍﺭ ﺪﻨﮑﺷﺎﺗ ﻥﺍﺮﺤﺑ ﯼﺭﻮﻓ ﯼﺎﻫﺪﻣﺎﯿﭘ ﺭﺩ ﺮﯿﻣﺍ ﯼﺭﺎﻨﮐﺮﺑ\nﻖﯾﺮﻃ ﺯﺍ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﻪﻌﻣﺎﺟ ﻩﺍﻮﺧﺭﺎﺘﺨﻣﺩﻮﺧ ﻝﺎﺑ ﺖﯾﺍﺪﻫ ﻪﺑ ﻭ\n.ﺩﺮﮐ ﮏﻤﮐ ﻪﺘﺷﺬﮔ ﻪﻫﺩ ﺪﺷﺭ ﻪﺑ ﻭﺭ ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﻪﯿﺣﻭﺭ\n\nﻦﯾﺪﻟﺍﯽﺤﻣ ﻪﻧﺎﺧ ﻪﺑ ﺍﺭ ﺮﻠﯿﻣ ﻥﻮﻨﮐﺍ ﻪﮐ ﺩﻮﺑ ﺮﺧﺁ ﺶﻘﻧ ﻦﯾﺍ\nﺭﺩ ﻪﺘﺴﺟﺮﺑ ﻩﺮﻬﭼ ﻭ ﯽﯾﺍﺭﺎﺨﺑ ﯽﻗﺮﺘﻣ ﺪﻨﻤﺗﻭﺮﺛ ﺮﺒﻫﺭ ،ﻑﻭﺭﻮﺼﻨﻣ\nﻩﺩﺮﭘ ﺖﺸﭘ ﺕﻼﻣﺎﻌﻣ ﺎﺑ ﺮﻠﯿﻣ .ﺪﻨﮐﯽﻣ ﺏﺎﺗﺮﭘ ،ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ\nﻭﺍ ﺕﺍﺮﮐﺍﺬﻣ ،ﺖﺴﯿﻧ ﻪﻧﺎﮕﯿﺑ ﺮﻬﺷ ﺭﺩ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ ﺎﺑ\nﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﻼﻘﻧﺍ ﮏﯾ ﺯﺍ ﻪﮐ ﺩﻮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻝﻮﻃ ﺭﺩ ﺎﻫﻥﺁ ﺎﺑ\nﺎﺗ ﺩﺮﮐ ﺭﺎﮐ ﻝﺍﺮﺒﯿﻟ ﯼﺎﻫﻩﺮﻬﭼ ﺎﺑ ﮏﯾﺩﺰﻧ ﺯﺍ ﻭﺍ ﻭ ﺩﺮﮐ ﯼﺮﯿﮔﻮﻠﺟ\n.ﺪﻨﮐ ﺲﯾﻮﻧﺶﯿﭘ ،ﺩﻮﺑ ﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﻥﺁ ﺯﺍ ﺲﭘ ﻪﮐ ﺍﺭ ﯽﺗﺎﺣﻼﺻﺍ\nﺪﯾﺩﺯﺎﺑ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﺎﻫﻥﺁ ﺕﺎﻗﻼﻣ ﺭﺍﺮﻗ ﺎﻤﺳﺭ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\n،ﺖﺴﯿﻧ ﺍﺭﺎﺨﺑ ﻥﺍﺩﺮﻣ ﻦﯾﺮﺗﺫﻮﻔﻧ ﺎﺑ ﺯﺍ ﻦﺗ ﻭﺩ ﻦﯿﺑ ﯽﻋﺎﻤﺘﺟﺍ\nﺵﺩﺮﮔ ﻪﺑ ﺎﻫﻥﺁ ﻡﺎﺷ ﻪﻤﻟﺎﮑﻣ ﻪﻧﺎﯿﻔﺨﻣ ﺕﺎﻋﻮﺿﻮﻣ ﻩﺭﺎﺑﺭﺩ ﯽﺗﺎﻌﯾﺎﺷ\nﺎﺑ ﺍﺭ ﺮﻠﯿﻣ ﻑﻭﺭﻮﺼﻨﻣ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺯﺎﺘﺸﯿﭘ ﻥﺎﺘﺳﺍﺩ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ\nﻪﮐ ﺖﺳﺍ ﻥﺁ ﺯﺍ ﻊﻧﺎﻣ ﺮﯿﻣﺍ ﻪﮑﻨﯾﺍ ﻪﺑ ﻭﺍ ﻥﺩﺮﮐ ﺪﻋﺎﻘﺘﻣ ﻖﯿﻗﺩ ﻑﺪﻫ\nﻪﺑ ،ﺪﺷﺎﺑ ﻪﯿﺳﻭﺭ ﺪﻣﺁﺭﺎﮐ ﻭ ﺪﻟﻮﻣ ﺪﺤﺘﻣ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭﺎﺨﺑ\nﺭﺩ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﯼﺮﺒﻫﺭ ﻪﺑ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻭ ﺩﺮﮐ ﺕﻮﻋﺩ ﺩﻮﺧ ﻪﻧﺎﺧ\nﺪﻫﺍﻮﺧ ﻦﯿﻣﺄﺗ ﺮﺘﻬﺑ ﺍﺭ ﻮﮑﺴﻣ ﻊﻓﺎﻨﻣ ،ﺕﺭﺪﻗ ﻦﺘﻓﺮﮔ ﻩﺯﺎﺟﺍ ﺕﺭﻮﺻ\nﺩﺮﮐ ﯼﺰﯾﺭﺡﺮﻃ ﺍﺭ ﯼﺍﻩﻮﻘﻟﺎﺑ ﻪﻣﺎﻧﺮﺑ ﯽﺘﺣ ﻑﻭﺭﻮﺼﻨﻣ ،ﺍﺮﻫﺎﻇ .ﺩﺮﮐ\nﺮﯿﻣﺍ ﺱﻭﺭ ﺪﺿ ﻥﺍﺪﺤﺘﻣ ﻦﯾﺮﺗﮎﺎﻧﺮﻄﺧ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺶﻧﺍﺪﺤﺘﻣ ﻥﺁ ﺭﺩ ﻪﮐ\nﺯﺍ ﯽﻨﯿﻤﻀﺗ ﻭ ﮏﻤﮐ ﻪﮑﻨﯾﺍ ﺮﺑ ﻁﻭﺮﺸﻣ ،ﺪﻨﻨﮐ ﻑﺬﺣ ﻭ ﯼﻭﺰﻨﻣ ﺍﺭ\n.ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻮﮑﺴﻣ\n\nﻪﮐ ﺪﺑﺎﯾﯽﻣ ﻥﺎﯾﺎﭘ ﺎﻋﺩﺍ ﻦﯾﺍ ﺎﺑ ﺍﺭﺁ ﻕﺎﻔﺗﺍ ﻪﺑ ﺕﺎﻌﯾﺎﺷ ﻦﯾﺍ\n...ﺎﺑ ﺩﺍﺩ ﺦﺳﺎﭘ ﺎﻫﻪﻣﺎﻧﺮﺑ ﻦﯾﺍ ﻪﺑ ﺮﻠﯿﻣ"
+ bukhara_events.208.a: ".ﺖﯿﻧﺎﺒﺼﻋ ﺎﺑ ﻕﺎﺗﺍ ﺯﺍ ﺝﻭﺮﺧ..."
+ bukhara_events.208.b: ".ﺖﻗﺩ ﺎﺑ ﻥﺩﺍﺩ ﺵﻮﮔ..."
+
+ bukhara_events.209.t: "ﻦﯿﯾﺎﭘ ﺖﯿﻔﯿﮐ ﺎﺑ ﻡﺮﻓ ﯼﺎﻫﺱﺎﺒﻟ"
+ bukhara_events.209.d: "ﻥﺁ ﺯﺭﺍ ﻦﯾﺮﺗﺵﺯﺭﺍﺎﺑ ﯽﻫﺎﺷﺩﺎﭘ ﮏﯾ ﺭﺎﺒﺘﻋﺍ ،ﺕﺎﻬﺟ ﯼﺭﺎﯿﺴﺑ ﺯﺍ\nﻪﮐ ﺖﺳﺍ ﻥﺎﻣﺯ ﻪﻠﺌﺴﻣ ﻂﻘﻓ ،ﺖﺳﺍ ﻢﮐ ﺖﻨﻄﻠﺳ ﻕﺮﺑﻭﻕﺭﺯ ﯽﺘﻗﻭ .ﺖﺳﺍ\nﺎﺟ ﭻﯿﻫ .ﺪﻨﻨﮐ ﺩﻮﺧ ﻡﺎﻘﻣ ﯽﺘﺳﺭﺩ ﻥﺩﺮﺑ ﻝﺍﻮﺳ ﺮﯾﺯ ﻪﺑ ﻉﻭﺮﺷ ﻉﺎﺒﺗﺍ\nﻥﺁ ﻥﺍﺯﺎﺑﺮﺳ ﻪﮐ ﺖﺴﯿﻧ ﺕﺭﺎﻣﺍ ﯼﺎﻫﺶﺗﺭﺍ ﻑﻮﻔﺻ ﺯﺍ ﺮﺗﻢﻬﻣ ﺮﻣﺍ ﻦﯾﺍ\n،ﻪﺘﺷﺬﮔ ﻝﺎﺳ ﺪﻨﭼ ﺭﺩ .ﺪﻧﺭﺍﺩ ﻦﺗ ﻪﺑ ﯽﺗﻭﺎﻔﺘﻣ ﻡﺮﻓ ﯼﺎﻫﺱﺎﺒﻟ\n،ﺖﺳﺍ ﻩﺪﺷ ﻡﺎﺠﻧﺍ ﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ ﺱﺎﺒﻟ ﻥﺩﺮﮐﻪﭼﺭﺎﭙﮑﯾ ﯼﺍﺮﺑ ﯽﯾﺎﻫﺵﻼﺗ\nﻪﺘﻔﺷﺁ ﯼﺎﻫﺖﯾﻮﻟﻭﺍ ﻭ ﻪﺘﻓﺭ ﺖﻗﺮﺳ ﻪﺑ ﻊﺑﺎﻨﻣ ﻂﺳﻮﺗ ﯽﺷﻼﺗ ﺮﻫ ﺎﻣﺍ\n.ﺖﺳﺍ ﻩﺪﺷ ﺩﻭﺪﺴﻣ\n\nﻭ ﺎﻣ ﺰﯿﮕﻧﺍﺖﻔﮕﺷ ﺮﯿﻣﺍ ﺪﻟﻮﺗ ﺩﺮﮕﻟﺎﺳ ﺩﻮﺑ ﺭﺍﺮﻗ ﻪﮐ ﺮﯿﺧﺍ ﯼﺍﻩﮊﺭ\nﺖﻟﺎﺠﺧ ﻪﺑ ،ﺩﺮﯿﮕﺑ ﻦﺸﺟ ﺍﺭ ﺍﺭﺎﺨﺑ ﻢﮐﺎﺣ ﻡﺎﻘﻣ ﻪﺑ ﻭﺍ ﻥﺪﯿﺳﺭ\nﻞﯿﻤﮑﺗ ﯼﺍﺮﺑ ﺐﺳﺎﻨﻣ ﺱﺎﺒﻟ ﺎﺑ ﻥﺍﺩﺮﻣ ﻢﯿﺘﺴﻧﺍﻮﺘﻧ ﺍﺮﯾﺯ ،ﺪﯿﻣﺎﺠﻧﺍ\n.ﺩﺮﮐ ﻞﯾﺪﺒﺗ ﺎﻣ ﯼﺎﻫﺖﺴﮑﺷ ﺶﯾﺎﻤﻧ ﻪﺑ ﺍﺭ ﻩﮊﺭ ﻭ ﻢﯿﻨﮐ ﺍﺪﯿﭘ ﻑﻮﻔﺻ\nﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﺮﮕﯾﺩ ﺭﺎﺑ ﻪﻌﺟﺎﻓ ﻦﯾﺍ\nﺵﻼﺗ ﺎﻣ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺳﺍﻮﺧﺭﺩ ﻪﮐ ﺩﺮﮐ ﻪﺘﺴﺟﺮﺑ ﺎﻣ ﯽﻣﺎﻈﻧ ﻥﺍﺮﺒﻫﺭ\nﺎﺑ ﺍﺭﺎﺨﺑ ﯽﻧﺎﻬﺟ ﺪﺣﺍﻭ ﻡﺮﻓ ﺱﺎﺒﻟ ﮏﯾ ﺪﯿﻟﻮﺗ ﯼﺍﺮﺑ ﺍﺭ ﯽﮕﻨﻫﺎﻤﻫ\nﺩﻭﺭﯽﻣ ﺭﺎﻈﺘﻧﺍ ﻪﮐ ﯽﻧﺍﺩﺮﻣ ﻥﺁ ﯼﺍﺮﺑ ﻞﻗﺍﺪﺣ ،ﻝﻮﺒﻗ ﻞﺑﺎﻗ ﺖﯿﻔﯿﮐ\n!ﻢﯿﻨﮐ ﻝﺎﺒﻧﺩ ،ﺪﻧﻭﺭ ﻩﮊﺭ ﺕﻼﯿﻄﻌﺗ ﻪﻧﻻﺎﺳ ﯼﺎﻫﻩﮊﺭ ﺭﺩ"
+ bukhara_events.209.a: "!ﺪﯿﻨﮐ ﺽﻮﻋ ﺍﺭ ﺎﻫﺵﻮﭘﺱﺭﺪﻨﻣ ﻦﯾﺍ"
+ bukhara_events.209.b: "...ﺖﺴﯿﻧ ﺰﯿﭼ ﻪﻤﻫ ﺮﻫﺎﻇ"
+
+ bukhara_events.210.t: "ﻥﺎﻧﺰﻫﺍﺭ ﻩﺮﺻﺎﺤﻣ ﺭﺩ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ"
+ bukhara_events.210.d: "ﻭ ﯽﻠﺤﻣ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻂﺳﻮﺗ ﺪﻨﻗﺮﻤﺳ ﻭ ﺍﺭﺎﺨﺑ ﯼﺎﻫﺮﻬﺷ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻥﺎﻨﭽﻤﻫ ﺕﺭﺎﻣﺍ ﻪﻣﻮﺣ ،ﺪﻧﻮﺷﯽﻣ ﺖﻈﻓﺎﺤﻣ ﯽﺑﻮﺧ ﻪﺑ ﺮﯿﻣﺍ ﻥﺍﺯﺎﺑﺮﺳ\nﺍﺭ ﺩﻮﺧ ﺵﻼﺗ ﻡﺎﻤﺗ ﯽﻠﺤﻣ ﻞﯾﺎﺒﻗ .ﺖﺳﺍ ﻥﻮﻧﺎﻗﯽﺑ ﺎﺗﺪﻤﻋ ﯽﻨﯿﻣﺯﺮﺳ\nﺲﯿﻠﭘ ﺲﮐﭻﯿﻫ ﺎﻣﺍ ،ﺪﻨﻨﮐ ﻆﻔﺣ ﺩﻮﺧ ﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﺢﻠﺻ ﺎﺗ ﺪﻨﻨﮐﯽﻣ\nﻞﻤﻋ ﺎﻣ ﺩﺎﺼﺘﻗﺍ ﻩﺩﻮﻟﺎﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ ﯼﺍﯼﺭﺎﺠﺗ ﯼﺎﻫﻩﺩﺎﺟ\nﻥﺍﺮﺒﻫﺭ ﻭ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ ﯼﺭﺎﮐﭺﭻﭘ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺴﯿﻧ ،ﺪﻨﻨﮐﯽﻣ\n،ﺩﺭﻭﺁﺭﺩ ﺵﺩﺮﮔ ﻪﺑ ﺍﺭ ﺕﺭﺎﺠﺗ ﯼﺎﻫﺥﺮﭼ ﺖﺳﺍ ﻪﺘﺴﻧﺍﻮﺗ ﺎﻣ ﯼﺍﻪﻠﯿﺒﻗ\nﻪﺑ ﺎﻤﯿﻘﺘﺴﻣ ﻥﺎﮔﺭﺯﺎﺑ ﯼﺎﻫﻩﺩﺍﻮﻧﺎﺧ ﺯﺍ ﯽﺧﺮﺑ ،ﯼﺪﻨﮐ ﻪﺑ ﺪﻨﭼﺮﻫ\n،ﺎﻫﻥﺁ ﻪﺘﻔﮔ ﻪﺑ .ﺪﻨﺘﺴﻫ ﺎﻣ ﮏﻤﮐ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ ﺪﻧﺍﻩﺪﻣﺁ ﮒﺭﺍ\nﺪﻨﻗﺮﻤﺳ ﻭ ﯽﺷﺮﻗ ﻦﯿﺑ ﯽﺑﻮﻨﺟ ﯼﺎﻫﻩﺎﮔﺭﺬﮔ ﻝﺮﺘﻨﮐ ﻥﺰﻫﺍﺭ ﯼﺎﻫﺪﻧﺎﺑ\nﺭﺩ .ﺪﻧﺍﻩﺩﺮﮐ ﻪﻔﺧ ﺍﺭ ﻪﻘﻄﻨﻣ ﺭﺩ ﺕﺭﺎﺠﺗ ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ\nﻦﯾﺍ ﯼﺯﺎﺳﻦﻤﯾﺍ ﻪﺑ ﺭﺩﺎﻗ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻪﮐ ﯽﻟﺎﺣ\nﺍﺭ ﺩﻮﺧ ﻥﺍﺩﺮﻣ ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﻮﺒﺠﻣ ﺎﻣ ،ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ ﺎﻫﻩﺎﮔﺭﺬﮔ\nﯼﺎﻫﺎﺟ ﺭﺩ ﺍﺭ ﺎﻣ ﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ ﻭ ﻢﯿﺸﮑﺑ ﺮﮕﯾﺩ ﯼﺎﻫﺖﺴﭘ ﺯﺍ\nﻥﺎﻈﻓﺎﺤﻣ ﺪﯾﺎﺑ ﺎﻣ ﺍﺮﭼ ،ﻩﺮﺧﻻﺎﺑ .ﻢﯿﻨﮐ ﺮﯾﺬﭘﺐﯿﺳﺁ ﺮﮕﯾﺩ\nﺎﻫﻥﺁ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻢﯿﻨﮐ ﯽﻟﺎﻣ ﻦﯿﻣﺎﺗ ﺍﺭ ﻥﺎﮔﺭﺯﺎﺑ ﯼﺎﻫﻥﺍﻭﺭﺎﮐ\n؟ﺪﻨﻨﮐ ﻡﺍﺪﺨﺘﺳﺍ ﺍﺭ ﺩﻮﺧ ﻥﺎﻈﻓﺎﺤﻣ ﯽﺘﺣﺍﺭ ﻥﺎﻤﻫ ﻪﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ"
+ bukhara_events.210.a: ".ﺎﻫﻥﺍﻭﺭﺎﮐ ﻦﯾﺍ ﯼﺍﺮﺑ ﺡﻼﺳ ﻦﯿﻣﺎﺗ"
+ bukhara_events.210.b: "!ﺪﻨﻨﮐ ﻡﺍﺪﺨﺘﺳﺍ ﺍﺭ ﺩﻮﺧ ﺖﻈﻓﺎﺤﻣ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺎﻫﻥﺁ"
+
+### Post War Organisation ###
+
+ bukhara_events.700.t: "ﺪﻨﻗﺮﻤﺳ ﻥﺍﺮﺤﺑ ﺯﺍ ﻥﺩﺮﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ"
+ bukhara_events.700.d: "ﻥﺎﯿﺷﺭﻮﺷ ﻪﯿﻠﻋ «ﯽﺷﺭﻮﺷ ﻡﺍﺪﻗﺍ» ﮏﯾ ﺕﺎﯿﺋﺰﺟ ﺎﻫﺵﺭﺍﺰﮔ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﯼﺍﺪﺻ ﺎﺑ ﺕﺎﻣﺎﻘﻣ ﻭ ﺎﻫﻪﻣﺎﻧﺯﻭﺭ ﻭ ،ﺪﻨﻫﺩﯽﻣ ﺡﺮﺷ ﺍﺭ ﯽﭼﺎﻤﺳﺎﺑ\nﯽﻣﻮﺑ ﻥﺎﻣﺩﺮﻣ ﻦﯾﺍ ﺮﺑ ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﻡﻼﻋﺍ ﺪﻨﻠﺑ\nﺖﺤﺗ ﻥﺎﻄﯿﺷ ﻂﺳﻮﺗ ﻪﮐ ﺭﺪﻗﻥﺎﻤﻫ» ﺎﻫﻥﺁ ﻭ ﻩﺩﻮﺑ «ﺮﯾﺬﭘﺎﻧﺏﺎﻨﺘﺟﺍ»\nﻦﯾﺍ ﺖﻘﯿﻘﺣ ،«ﺪﻧﺪﺷ ﺩﺮﺧ ﯽﺘﺣﺍﺭ ﻪﺑ ،ﺪﻧﺩﻮﺑ ﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺮﯿﺛﺄﺗ\nﺮﺑ ﯼﺯﻭﺮﯿﭘ .ﺪﻨﺸﮐﯽﻣ ﯽﺘﺣﺍﺭ ﺲﻔﻧ ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﺖﺳﺍ\nﻪﺟﻭ ﭻﯿﻫ ﻪﺑ ﻥﺎﻣﺩﻮﺧ ﯽﻏﺎﯾ ﻥﺍﺪﻧﻭﺮﻬﺷ ﻭ ﺎﻫﻕﺍﺰﻗ ،ﻩﻮﯿﺧ ،ﻥﺎﺘﺴﮐﺮﺗ\nﺩﻮﺧ ﯽﯾﺎﻬﻧ ﺪﺣ ﺎﺗ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﻭ ﺶﺗﺭﺍ ﯼﺮﯿﮔﺭﺩ ﻦﯾﺍ .ﺩﻮﺒﻧ ﯽﻌﻄﻗ\nﻪﮐ ﺍﺭ ﯽﺗﺎﺣﻼﺻﺍ ﻪﻧﻮﮔﺮﻫ ﻪﮐ ﺩﺮﮐ ﺪﯾﺪﻬﺗ ﻭ ﺩﺍﺩ ﺭﺍﺮﻗ ﺭﺎﺸﻓ ﺖﺤﺗ\nﺭﺎﺑﻒﺳﺄﺗ ﺖﻘﯿﻘﺣ .ﺪﻨﮐ ﯽﺜﻨﺧ ،ﻢﯾﺍﻩﺩﺍﺩ ﻡﺎﺠﻧﺍ ﻪﺘﺷﺬﮔ ﻝﺎﺳ ﺪﻨﭼ ﺭﺩ\n- ﻢﯿﻨﮐ ﺮﮑﺸﺗ ﺎﻫﺱﻭﺭ ﺯﺍ ﺩﻮﺧ ﯽﯾﺎﻫﺭ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ\nﻢﻫﺭﺩ ﺍﺭ ﺎﻣ ﻥﺎﻨﻤﺷﺩ ﻪﮐ ﺩﻮﺑ ﺎﻫﻥﺁ ﻩﺪﻨﻨﮐ圧倒ﯽﻣﺎﻈﻧ ﺕﺭﺪﻗ ﻦﯾﺍ\nﺖﻘﯿﻘﺣ ﺵﺮﯾﺬﭘ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺍﺩ ﺕﺎﺠﻧ ﺍﺭ ﺎﻣ ﺖﻠﻣ ﻭ ﺪﯿﺑﻮﮐ\nﻭ ﺮﻬﺷ ﻥﺎﯿﭼﺭﺎﺟ ﻥﻮﻨﮐﺍ ﯽﺘﺣ ﻭ ﺖﺳﺍ ﯽﺘﺤﻠﺼﻣ ﯼﺎﻫﻍﻭﺭﺩ ﺯﺍ ﺮﺗﺖﺨﺳ\nﺭﺩ ﯽﯾﺍﺭﺎﺨﺑ ﺖﻋﺎﺠﺷ ﺯﺍ ﯽﻫﻮﮑﺷﺎﺑ ﯼﺎﻫﻥﺎﺘﺳﺍﺩ ﯼﺮﻬﺷ ﯼﺎﻫﻪﻣﺎﻧﺯﻭﺭ\n.ﺪﻨﻨﮐﯽﻣ ﺖﯾﺍﻭﺭ ﮓﻨﺟ ﻥﺍﺪﯿﻣ"
+ bukhara_events.700.a: "!ﻢﯾﺩﺮﺑ ﺭﺩ ﻪﺑ ﻥﺎﺟ ﻥﺎﻓﻮﻃ ﺯﺍ ﻢﻫ ﺯﺎﺑ"
+
+ bukhara_events.701.t: "ﮒﺭﺰﺑ ﯼﺯﺎﺑ ﺭﺩ ﯼﺯﺎﺑ ﯼﺎﻫﻩﺮﻬﻣ"
+ bukhara_events.701.d: "ﺩﻮﺑ ﯽﮔﺭﺰﺑ ﯼﺯﺎﺑ ﺯﺍ ﯽﺸﺨﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﭗﺘﺳﺍ ،ﺶﯿﭘ ﻥﺮﻗ ﮏﯾ\nﻪﮐ ،ﺪﺷﯽﻣ ﻡﺎﺠﻧﺍ ﻪﯿﺳﻭﺭ ﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﮒﺭﺰﺑ ﯼﺎﻫﺕﺭﺪﻗ ﻦﯿﺑ ﻪﮐ\nﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ﻭ ﻪﯿﺳﻭﺭ ﺐﻠﻗ ﻦﯿﺑ ﻖﻃﺎﻨﻣ ﻝﺮﺘﻨﮐ ﺮﺳ ﺮﺑ ﺎﻫﻪﻫﺩ\nﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺏﺍﺩﺮﮔ ﺭﺩ ﯽﺘﺣ ﺙﺍﺮﯿﻣ ﻦﯾﺍ .ﺪﻧﺩﺮﮐ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﻞﺋﻭﺩ\nﺯﺍ ﻉﺎﻓﺩ ﯼﺍﺮﺑ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ ﻥﺍﺯﺎﺑﺮﺳ ﻪﮐ ﯽﯾﺎﺟ ،ﺪﺷ ﻩﺪﯾﺩ ﺰﯿﻧ\nﻪﺑ ﻥﺁ ﺖﺸﮔﺯﺎﺑ ﯼﺍﺮﺑ ﺍﺭ ﻪﻨﯿﻣﺯ ﻭ ﺪﻧﺩﺮﮐ ﻪﻠﺧﺍﺪﻣ ﺪﯿﻔﺳ ﺩﺎﺑﺁﻖﺸﻋ\nﻪﺑ ﺎﺒﯾﺮﻘﺗ ﮒﺭﺰﺑ ﯼﺯﺎﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺩﺮﮐ ﻢﻫﺍﺮﻓ ﻥﺍﺮﯾﺍ ﻝﺮﺘﻨﮐ\n،(ﺪﯿﺸﮐ ﺭﺎﻨﮐ ﻥﺎﻨﮑﯾﺯﺎﺑ ﺯﺍ ﯽﮑﯾ ﻥﻮﭼ) ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ\nﯽﺘﺣ .ﺪﻨﻨﮐﯽﻣ ﻆﻔﺣ ﺎﻣ ﻦﻃﻭ ﺮﺑ ﺍﺭ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﮒﺭﺰﺑ ﯼﺎﻫﺕﺭﺪﻗ\nﻪﺘﺨﺗ ﯼﻭﺭ ﯼﺎﻫﻩﺮﻬﻣ ﺯﺍ ﯽﮑﯾ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﺎﻣ ﻭﺮﻤﻠﻗ ،ﺯﻭﺮﻣﺍ\nﻥﺎﺑﺎﺑﺭﺍ ﯼﺎﻫﺱﻮﻫ ﻭ ﻩﺩﺍﺭﺍ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ﻭ ﺖﺴﯿﻧ ﻮﮑﺴﻣ ﯼﺯﺎﺑ\nﺍﺭ ﺎﻣ ﻭﺮﻤﻠﻗ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﯿﺳﻭﺭ .ﻢﯿﻨﮐ ﻢﺧ ﺮﺳ ﺩﻮﺧ ﻥﺍﺩﺮﮔﮏﺳﻭﺮﻋ\nﻝﺍﻮﺳ ﻦﯾﺍ ﺎﻣﺍ ،ﺪﺷﺎﺑ ﻩﺩﺍﺩ ﺕﺎﺠﻧ ﻩﻮﯿﺧ ﻭ ﻥﺎﺘﺴﮐﺮﺗ ﺕﺍﺯﻭﺎﺠﺗ ﺯﺍ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﭼ ﯼﺪﻌﺑ ﻡﺪﻗ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ\npacified ﻩﺯﺎﺗ ﻖﻃﺎﻨﻣ ﻝﺮﺘﻨﮐ ﺩﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻮﮑﺴﻣ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ\nﺯﺍ ﺮﭘ ﺍﻮﻫ ،ﺪﻨﮐ ﺭﺍﺬﮔﺍﻭ ﺎﻣ ﻪﺑ ﻝﻮﺌﺴﻣ ﯽﮑﯾﺮﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻩﺪﺷ\n،ﻥﺎﯿﻣﻮﺑ ﺭﺮﮑﻣ ﯽﯾﺎﻓﻭﯽﺑ ﺯﺍ ﻦﺘﺧﻮﺳ ﺎﺑ ﺎﻫﺱﻭﺭ ﻪﮐ ﺖﺳﺍ ﯽﺗﺎﻌﯾﺎﺷ\nﺎﺑ ﺎﻫﻥﺁ ﺮﮔﺍ .ﺪﻨﺘﺴﻫ ﻪﻘﻄﻨﻣ ﻞﮐ ﻕﺎﺤﻟﺍ ﯼﺍﺮﺑ ﻥﺪﺷ ﻩﺩﺎﻣﺁ ﻝﺎﺣ ﺭﺩ\nﺪﯾﺁﯽﻣﺮﺑ ﺎﻣ ﺖﺳﺩ ﺯﺍ ﯽﻤﮐ ﺭﺎﮐ ،ﺪﻨﻨﮐ ﺖﮐﺮﺣ ﻮﻠﺟ ﻪﺑ ﯽﺘﻧﺎﯿﺧ ﻦﯿﻨﭼ\nﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻢﯿﻨﮐ ﺖﻣﻭﺎﻘﻣ ﺎﻫﻥﺁ ﺮﺑﺍﺮﺑ ﺭﺩ ﻪﮐ\nﻼﻣﺎﮐ ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﺮﺑ ﺎﻫﻥﺁ ﻩﺩﺮﺘﺴﮔ ﻝﺮﺘﻨﮐ ﻭ ﺮﯿﺧﺍ ﯼﺮﯿﮔﺭﺩ ﻂﺳﻮﺗ\n.ﺪﻧﺍﻩﺪﺷ ﻪﺘﺴﺧ\n\nﺪﻋﺎﻘﺘﻣ ﻪﺑ ﺎﺗ ﻢﯾﺭﺍﺩ ﺩﻮﺧ ﻦﯿﺘﺳﺁ ﺭﺩ ﺪﻨﻓﺮﺗ ﮏﯾ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\n.ﻢﯿﻨﮐ ﮏﻤﮐ ﺎﻣ ﻥﺎﻣﺭﺁ ﻪﺑ ﻪﯿﺳﻭﺭ ﯽﺳﺎﯿﺳ ﻭ ﯽﻣﺎﻈﻧ ﻥﺍﺮﺒﻫﺭ ﻥﺩﺮﮐ\nﻭ ﻢﯿﻘﻣ ﯽﻣﺎﻈﻧ ﻥﺍﺭﺎﺸﺘﺴﻣ ﻥﺎﯿﻣ ﺭﺩ ﻢﯿﻨﮐ ﺵﻼﺗ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ\nﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﻭ ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﯽﺘﯾﺎﻤﺣ ﺍﺭﺎﺨﺑ ﺭﺩ ﯽﺑﺮﺠﺗ ﻥﺍﺮﺒﻫﺭ\nﯼﺎﯿﺳﺁ ﺦﯾﺭﺎﺗ ﺯﺍ ﯼﺪﯾﺪﺟ ﻞﺼﻓ ﯼﺍﺮﺑ ﯼﺍﻩﺪﻧﻭﺮﭘ ﺎﺗ ﻢﯿﺘﺳﺮﻔﺑ ﻝﺎﻤﺷ\nﺎﻣ ﺖﻣﻮﮑﺣ ﺯﺍ ﻥﺍﺮﺒﻫﺭ ﻦﯾﺍ ﺮﮔﺍ .ﺪﻧﺯﺎﺴﺑ ﺍﺭﺎﺨﺑ ﯼﺮﺒﻫﺭ ﻪﺑ ﻪﻧﺎﯿﻣ\nﯼﺮﺒﻫﺭ ﻪﺑ» ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺖﻟﻭﺩ ﮏﯾ ﯽﯾﺍﺭﺎﮐ ﺯﺍ ﻭ ﺪﻨﺷﺎﺑ ﯽﺿﺍﺭ\nﺪﻋﺎﻘﺘﻣ ﺍﺭ ﺎﻫﺱﻭﺭ ﺪﻨﻧﺍﻮﺘﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﺪﻨﺷﺎﺑ ﺩﻮﻨﺸﺧ «ﯽﻣﻮﺑ\nﺮﮔﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺷ ﺎﻄﻋﺍ ﺎﻣ ﻪﺑ ﻪﻘﻄﻨﻣ ﺖﯿﻤﮐﺎﺣ ﻪﮐ ﺪﻨﻨﮐ\nﭻﯿﻫ ﺎﻣ ،ﺪﻨﺷﺎﺑ ﯽﺿﺍﺭﺎﻧ ﺎﻣ ﺖﻣﻮﮑﺣ ﺯﺍ ﻪﯿﺳﻭﺭ ﻝﺮﺘﻨﮐ ﯽﻠﺤﻣ ﻞﻣﺍﻮﻋ\n،ﺖﺷﺍﺩ ﻢﯿﻫﺍﻮﺨﻧ ﻮﮑﺴﻣ ﺭﺩ ﻩﺪﺷ ﺫﺎﺨﺗﺍ ﺕﺎﻤﯿﻤﺼﺗ ﺮﺑ ﯽﻟﺮﺘﻨﮐ\n.ﺖﺷﺍﺬﮔ ﺪﻫﺍﻮﺧ ﺎﻣ ﻭﺮﻤﻠﻗ ﺮﺑ ﯼﺍﻩﺩﺮﺘﺴﮔ ﺕﺍﺮﯿﺛﺄﺗ ﻪﮐ ﯽﺗﺎﻤﯿﻤﺼﺗ"
+ bukhara_events.701.a: "!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻮﮑﺴﻣ ﺭﺩ ﻥﺩﺮﮐ ﯽﺑﻻ ﯼﺍﺮﺑ ﺩﻮﺧ ﯽﺳﻭﺭ ﻥﺍﺪﺤﺘﻣ ﺯﺍ"
+ bukhara_events.701.b: ".ﺩﺮﯿﮕﺑ ﺍﺭ ﺖﺳﺭﺩ ﺕﺎﻤﯿﻤﺼﺗ ﺎﺗ ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺩﺎﻤﺘﻋﺍ ﻮﮑﺴﻣ ﻪﺑ ﺎﻣ"
+ bukhara_events.701.c: "...ﻢﯾﺭﺍﺪﻧ ﻮﮑﺴﻣ ﻪﺑ ﺩﺎﻤﺘﻋﺍ ﺰﺟ ﯼﺍﻩﺭﺎﭼ ﺎﻣ ،ﻪﻧﺎﻔﺳﺄﺘﻣ"
+
+ bukhara_events.702.t: "ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺎﺑ ﻪﻬﺟﺍﻮﻣ"
+ bukhara_events.702.d.nolobby: ".ﺪﻧﺍﻩﺩﺮﮐ ﻊﻠﻄﻣ ﺭﺎﮐ ﻪﻣﺍﺩﺍ ﻩﻮﺤﻧ ﺩﺭﻮﻣ ﺭﺩ ﯽﻧﺍﻭﺍﺮﻓ (ﻪﺘﺳﺍﻮﺧﺎﻧ ﻭ) ﻩﺪﺷ ﻪﺘﺳﺍﻮﺧ ﯼﺎﻫﻪﯿﺻﻮﺗ ﺎﺑ ﻩﺍﺮﻤﻫ ،ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻥﺎﯾﺮﺟ ﺩﺭﻮﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ ﻪﯿﮑﺗ ﺕﺭﺎﻣﺍ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ ﻩﺭﻭﺎﺸﻣ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﺎﻣ ،ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﯽﯾﺍﺭﺎﮐ ﻭ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﻊﺿﻮﻣ ،ﻪﻘﻄﻨﻣ ﻩﺭﺎﺑﺭﺩ ﻢﻬﺒﻣ ﺕﺎﻋﻼﻃﺍ ﺎﺑ .ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻪﻘﻄﻨﻣ ﻢﯿﻘﺘﺴﻣ ﻝﺮﺘﻨﮐ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯼﺩﻮﺳ ﺮﻫ ﺯﺍ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻩﺭﺍﺩﺍ ﯼﺎﻫﻪﻨﯾﺰﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺭﺍﺪﺸﻫ ﻭ ﺪﻧﺍﻭﺩ ﻪﺸﯾﺭ ﺵﺭﻮﺷ ﻩﺩﺍﺩ ﻩﺯﺎﺟﺍ ﻪﮐ ﺖﺳﺍ ﻪﻘﻄﻨﻣ ﯼﺪﻨﺑﻢﯿﺴﻘﺗ ﻦﯾﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺎﻋﺩﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﻪﻘﻄﻨﻣ ﺭﺩ «ﻞﻘﺘﺴﻣ» ﻭ ﺪﺤﺘﻣ ﮎﺮﺗ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺕﺪﺷ ﻪﺑ ﻥﺍﺮﮕﯾﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﺞﯾﻭﺮﺗ ﯽﻏﺎﯾ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺮﺗﻢﯿﻘﺘﺴﻣ ﯼﺩﺮﮑﯾﻭﺭ ﯼﺭﺎﯿﺴﺑ ﺎﺗ ﺖﺳﺍ ﻩﺪﺷ ﺚﻋﺎﺑ ﺮﻣﺍ ﻦﯾﺍ ﻭ ،ﺪﻧﺭﺍﺩ ﯼﺰﯿﮕﻧﺍﺮﺑﺶﺳﺮﭘ ﯽﮕﺘﺴﯾﺎﺷ ﻭ ﮎﻮﮑﺸﻣ ﯼﺭﺍﺩﺎﻓﻭ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺎﻣ ﯽﮑﺳﻭﺮﻋ ﻥﺍﺪﺤﺘﻣ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺩﻮﺑ ﺶﺷﺯﺭﺍ ﺯﺍ ﺮﺘﺸﯿﺑ ﺵﺮﺳﺩﺭﺩ ﺐﻠﻏﺍ ﻪﮐ ﻩﺪﯿﭽﯿﭘ ﯽﻤﺘﺴﯿﺳ ،ﻢﯾﺩﺮﮐﯽﻣ ﻩﺭﺍﺩﺍ (ﺍﺭﺎﺨﺑ ﻭ ﻩﻮﯿﺧ ﺭﺩ) ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﯼﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﻭ (ﻪﯿﺳﻭﺭ ﻥﺎﺘﺴﮐﺮﺗ ﻭ ﺎﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ ﺭﺩ) ﻢﯿﻘﺘﺴﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯽﺒﯿﮐﺮﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺎﻣ ،ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ .ﻢﯿﻨﮐ ﻪﭼ ﺏﻮﻨﺟ ﺭﺩ ﺍﺭﺎﺨﺑ ﺩﻮﺧ ﻖﺑﺎﺳ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻦﯿﻨﭽﻤﻫ ﻭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﻝﺍﻮﺳ ﻦﯾﺍ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺯﺍ ﯼﺩﺎﯾﺯ ﺶﺨﺑ ﻝﺮﺘﻨﮐ ﻪﮐ ﻥﻮﻨﮐﺍ\n\n.ﺪﻫﺩ ﻡﺎﺠﻧﺍ ﺪﯾﺎﺑ ﻪﮐ ﺖﺳﺍ ﺖﻟﻭﺩ ﺏﺎﺨﺘﻧﺍ ﺎﻌﻗﺍﻭ ﻦﯾﺍ ،ﺍﺭﺎﺨﺑ ﻥﺎﺳﺎﻨﺷﺭﺎﮐ ﯼﻮﺳ ﺯﺍ ﯽﻨﺷﻭﺭ ﯼﺮﯿﮔﺖﻬﺟ ﻥﻭﺪﺑ .ﺖﺨﯿﮕﻧﺍ ﺪﻫﺍﻮﺧﺮﺑ ﺍﺭ ﯽﻣﻮﺑ ﺖﯿﻌﻤﺟ ﻢﺸﺧ ﻻﺎﻤﺘﺣﺍ ﺮﯿﺴﻣ ﻦﯾﺍ ﺫﺎﺨﺗﺍ ،ﻢﻫ ﺯﺎﺑ .ﺩﻮﺷ ﮏﯾﺩﺰﻧ ﻊﻣﺎﺟ ﺕﺭﻮﺻ ﻪﺑ ﺎﻫﻥﺁ ﺖﯾﺮﯾﺪﻣ ﺎﺗ ﻢﯿﻨﮐ ﻕﺎﺤﻟﺍ ﺍﺭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﯽﮔﺩﺎﺳ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻩﺍﺭ ﻦﯾﺮﺗﻩﺩﺎﺳ ،ﻪﺘﺒﻟﺍ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﮎﺮﺗ ﻥﺍﺮﮑﻔﻨﺷﻭﺭ ﻥﺎﯿﻣ ﺭﺩ ﻩﮋﯾﻭﻪﺑ ،ﯽﻣﻮﺑ ﯼﺮﺒﻫﺭ ﻪﺑ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﻭﺩ ﮏﯾ ﯼﺍﺮﺑ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ ﯽﻣﻮﻤﻋ ﯼﺎﺿﺎﻘﺗ ﻭ ﺖﺳﺍ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﻩﺍﺭ ﺮﺳ ﺮﺑ ﯽﻌﻧﺎﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺮﯿﻣﺍ ،ﺮﮕﯾﺩ ﯼﻮﺳ ﺯﺍ .ﺩﻮﺷ ﺖﺑﺎﺛ ﺪﻨﻤﺷﺯﺭﺍ ﯽﺗﺎﻐﯿﻠﺒﺗ ﻪﻌﻄﻗ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ﻥﺍﺮﺒﻫﺭ ﺯﺍ ﯽﺧﺮﺑ ﺏﺬﺟ ﻪﺑ ﻞﯾﺎﻤﺗ ﺕﺭﻮﺻ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﯽﻣﻼﺳﺍ ﺖﻨﻄﻠﺳ ﮏﯾ ﺯﺍ ﺖﻇﺎﻔﺣ ﻭ ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻪﻘﻄﻨﻣ ﺭﺩ ﺢﻠﺻ ﻆﻔﺣ ﺖﻬﺟ ﺭﺩ ﯼﺯﺍﺭﺩ ﻩﺍﺭ ﻻﺎﻤﺘﺣﺍ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺪﯾﺪﺟ ﻭﺮﻤﻠﻗ ﮏﯾ ﺯﺍ ﻦﯾﺩﺎﻤﻧ ﺮﺒﻫﺭ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺮﯿﻣﺍ ﻆﻔﺣ .ﺪﻨﺘﺴﻫ ﯽﺳﻭﺭ ﺖﯾﺮﯾﺪﻣ ﻞﺑﺎﻗ ﻭﺮﻤﻠﻗ ﮏﯾ ﻪﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻭ ﺎﻣ ﺐﺳﺎﻨﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻪﺑ ﺕﺭﺎﻣﺍ ﻕﺎﺤﻟﺍ ﻥﺎﻫﺍﻮﺧ ﻥﺎﻨﭽﻤﻫ ﺮﮕﯾﺩ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﻨﮐﯽﻣ ﺖﯾﺎﻤﺣ ﻪﻘﻄﻨﻣ ﻥﺩﺮﮐ ﺪﺤﺘﻣ ﯼﺍﺮﺑ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺪﯾﺪﺟ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺮﮕﯾﺩ ﯽﺧﺮﺑ ،ﺪﻨﻨﮐﯽﻣ ﺞﯾﻭﺮﺗ ﺎﻣ ﻢﯾﮊﺭ ﮏﯾﺩﺰﻧ ﺪﺤﺘﻣ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺮﯿﻣﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﯼﺭﻮﻃ ﻪﺑ ،ﺪﻧﺍﻩﺩﻮﺑ ﻪﺘﺨﯿﻣﺁ ﺩﻮﺧ ﯼﺎﻫﻪﯿﺻﻮﺗ ﺭﺩ ﻥﺍﺪﯿﻣ ﺭﺩ ﺎﻣ ﻥﺍﺩﺮﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ"
+ bukhara_events.702.d.baselobby: ".ﺪﻧﺍﻩﺩﺮﮐ ﻊﻠﻄﻣ ﺭﺎﮐ ﻪﻣﺍﺩﺍ ﻩﻮﺤﻧ ﺩﺭﻮﻣ ﺭﺩ ﯽﻧﺍﻭﺍﺮﻓ (ﻪﺘﺳﺍﻮﺧﺎﻧ ﻭ) ﻩﺪﺷ ﻪﺘﺳﺍﻮﺧ ﯼﺎﻫﻪﯿﺻﻮﺗ ﺎﺑ ﻩﺍﺮﻤﻫ ،ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻥﺎﯾﺮﺟ ﺩﺭﻮﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ ﻪﯿﮑﺗ ﺕﺭﺎﻣﺍ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ ﻩﺭﻭﺎﺸﻣ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﺎﻣ ،ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﯽﯾﺍﺭﺎﮐ ﻭ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﻊﺿﻮﻣ ،ﻪﻘﻄﻨﻣ ﻩﺭﺎﺑﺭﺩ ﻢﻬﺒﻣ ﺕﺎﻋﻼﻃﺍ ﺎﺑ .ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻪﻘﻄﻨﻣ ﻢﯿﻘﺘﺴﻣ ﻝﺮﺘﻨﮐ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯼﺩﻮﺳ ﺮﻫ ﺯﺍ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻩﺭﺍﺩﺍ ﯼﺎﻫﻪﻨﯾﺰﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺭﺍﺪﺸﻫ ﻭ ﺪﻧﺍﻭﺩ ﻪﺸﯾﺭ ﺵﺭﻮﺷ ﻩﺩﺍﺩ ﻩﺯﺎﺟﺍ ﻪﮐ ﺖﺳﺍ ﻪﻘﻄﻨﻣ ﯼﺪﻨﺑﻢﯿﺴﻘﺗ ﻦﯾﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺎﻋﺩﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﻪﻘﻄﻨﻣ ﺭﺩ «ﻞﻘﺘﺴﻣ» ﻭ ﺪﺤﺘﻣ ﮎﺮﺗ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺕﺪﺷ ﻪﺑ ﻥﺍﺮﮕﯾﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﺞﯾﻭﺮﺗ ﯽﻏﺎﯾ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺮﺗﻢﯿﻘﺘﺴﻣ ﯼﺩﺮﮑﯾﻭﺭ ﯼﺭﺎﯿﺴﺑ ﺎﺗ ﺖﺳﺍ ﻩﺪﺷ ﺚﻋﺎﺑ ﺮﻣﺍ ﻦﯾﺍ ﻭ ،ﺪﻧﺭﺍﺩ ﯼﺰﯿﮕﻧﺍﺮﺑﺶﺳﺮﭘ ﯽﮕﺘﺴﯾﺎﺷ ﻭ ﮎﻮﮑﺸﻣ ﯼﺭﺍﺩﺎﻓﻭ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺎﻣ ﯽﮑﺳﻭﺮﻋ ﻥﺍﺪﺤﺘﻣ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺩﻮﺑ ﺶﺷﺯﺭﺍ ﺯﺍ ﺮﺘﺸﯿﺑ ﺵﺮﺳﺩﺭﺩ ﺐﻠﻏﺍ ﻪﮐ ﻩﺪﯿﭽﯿﭘ ﯽﻤﺘﺴﯿﺳ ،ﻢﯾﺩﺮﮐﯽﻣ ﻩﺭﺍﺩﺍ (ﺍﺭﺎﺨﺑ ﻭ ﻩﻮﯿﺧ ﺭﺩ) ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﯼﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﻭ (ﻪﯿﺳﻭﺭ ﻥﺎﺘﺴﮐﺮﺗ ﻭ ﺎﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ ﺭﺩ) ﻢﯿﻘﺘﺴﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯽﺒﯿﮐﺮﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺎﻣ ،ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ .ﻢﯿﻨﮐ ﻪﭼ ﺏﻮﻨﺟ ﺭﺩ ﺍﺭﺎﺨﺑ ﺩﻮﺧ ﻖﺑﺎﺳ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻦﯿﻨﭽﻤﻫ ﻭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﻝﺍﻮﺳ ﻦﯾﺍ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺯﺍ ﯼﺩﺎﯾﺯ ﺶﺨﺑ ﻝﺮﺘﻨﮐ ﻪﮐ ﻥﻮﻨﮐﺍ\n\n.ﺩﺭﺍﺩ ﺎﻣ ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﺕﻼﯾﺎﻤﺗ ﺎﺑ ﺍﺭ ﯽﯾﻮﺴﻤﻫ ﻦﯾﺮﺘﺸﯿﺑ ﺎﯾ ،ﺩﺭﺍﺩ ﯽﻠﺧﺍﺩ ﻪﻬﺒﺟ ﺭﺩ ﺎﻣ ﻥﺎﯿﻣﺎﺣ ﻭ ﻥﺍﺪﺤﺘﻣ ﺎﺑ ﺍﺭ ﯼﺭﺎﮔﺯﺎﺳ ﻦﯾﺮﺘﺸﯿﺑ ﻪﮐ ﻢﯿﻨﮐ ﺞﯾﻭﺮﺗ ﻪﻘﻄﻨﻣ ﺭﺩ ﺍﺭ ﯽﺘﻟﻭﺩ ﯽﮔﺩﺎﺳ ﻪﺑ ﻪﮐ ﺪﻨﻫﺩﯽﻣ ﺭﻮﺘﺳﺩ ﺎﻣ ﻪﺑ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﺖﯾﺮﺜﮐﺍ ،ﺐﯿﻗﺭ ﯼﺎﻫﺮﯿﺴﻣ ﻦﯾﺍ ﻦﺘﻓﺮﮔ ﺮﻈﻧ ﺭﺩ ﺎﺑ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﮎﺮﺗ ﻥﺍﺮﮑﻔﻨﺷﻭﺭ ﻥﺎﯿﻣ ﺭﺩ ﻩﮋﯾﻭﻪﺑ ،ﯽﻣﻮﺑ ﯼﺮﺒﻫﺭ ﻪﺑ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﻭﺩ ﮏﯾ ﯼﺍﺮﺑ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ ﯽﻣﻮﻤﻋ ﯼﺎﺿﺎﻘﺗ ﻭ ﺖﺳﺍ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﯽﻌﻧﺎﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺮﯿﻣﺍ ،ﺮﮕﯾﺩ ﯼﻮﺳ ﺯﺍ .ﺩﻮﺷ ﺖﺑﺎﺛ ﺪﻨﻤﺷﺯﺭﺍ ﯽﺗﺎﻐﯿﻠﺒﺗ ﻪﻌﻄﻗ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ﻥﺍﺮﺒﻫﺭ ﺯﺍ ﯽﺧﺮﺑ ﺮﻈﻧ ﺐﻠﺟ ﻪﺑ ﻞﯾﺎﻤﺗ ﺕﺭﻮﺻ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﯽﻣﻼﺳﺍ ﺖﻨﻄﻠﺳ ﮏﯾ ﺯﺍ ﺖﻇﺎﻔﺣ ﻭ ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻪﻘﻄﻨﻣ ﺭﺩ ﺢﻠﺻ ﻆﻔﺣ ﺖﻬﺟ ﺭﺩ ﯼﺯﺍﺭﺩ ﻩﺍﺭ ﻻﺎﻤﺘﺣﺍ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺪﯾﺪﺟ ﻭﺮﻤﻠﻗ ﮏﯾ ﺯﺍ ﯽﺗﺎﻔﯾﺮﺸﺗ ﺮﺒﻫﺭ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺮﯿﻣﺍ ﻆﻔﺣ :ﺖﺴﯿﻧ ﯼﺍﻪﻧﻼﻗﺎﻋ ﺏﺎﺨﺘﻧﺍ ﺕﺭﺎﻣﺍ ﻪﻧ ﻭ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻪﻧ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﻝﻻﺪﺘﺳﺍ ﺎﻫﻥﺁ .ﺪﻧﺍﻩﺪﺷ ﺵﻭﺪﺨﻣ ،ﺪﻨﺘﺴﻫ ﺕﻭﺎﻔﺗﯽﺑ ﻼﻣﺎﮐ ﻪﻘﻄﻨﻣ ﻩﺪﻨﯾﺁ ﺖﻟﻭﺩ ﻪﺑ ﺖﺒﺴﻧ ﻪﮐ ﺎﻣ ﻥﺍﺮﯾﺪﻣ ﺯﺍ ﯼﺩﺎﯾﺯ ﺩﺍﺪﻌﺗ ﻂﺳﻮﺗ ﺖﯿﻌﻗﻮﻣ ﻭﺩ ﻦﯾﺍ .ﺪﻧﺍﻩﺩﺮﮐ ﺍﺪﯿﭘ ﺶﯾﺍﺮﮔ ،ﺪﻨﻨﮐ ﻩﺩﺎﯿﭘ ﻪﻘﻄﻨﻣ ﺭﺩ ﺍﺭ ﻥﺭﺪﻣ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻣﻮﮑﺣ ﮏﯾ ﺎﺗ ﺪﻧﺍﻩﺩﺮﮐ ﻪﺌﻃﻮﺗ ﺖﺳﺎﻫﺕﺪﻣ ﻪﮐ ﺕﺭﺎﻣﺍ ﺐﻠﻃﺡﻼﺻﺍ ﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﺖﻤﺳ ﻪﺑ ﺽﻮﻋ ﺭﺩ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻩﺯﺍﺪﻧﺍ ﻥﺎﻤﻫ ﻪﺑ ﯽﮔﺭﺰﺑ ﻩﺎﮔﻭﺩﺭﺍ ،ﺪﻧﺍﻩﺩﺮﮐ ﺭﺍﺮﻗﺮﺑ ﻪﺘﺷﺬﮔ ﯼﺎﻫﻪﻫﺩ ﺭﺩ ﺶﻧﺍﺪﺤﺘﻣ ﻭ ﺮﯿﻣﺍ ﺎﺑ ﯽﮑﯾﺩﺰﻧ ﻂﺑﺍﻭﺭ ﺍﺭﺎﺨﺑ ﺭﺩ ﺎﻣ ﻥﺍﺭﻮﻣﺎﻣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺪﺷ ﻢﯿﺴﻘﺗ ﺎﻫﻥﺁ ﻪﻄﻘﻧ ﻥﺁ ﺯﺍ ﺮﺗﺍﺮﻓ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻫﺩﯽﻣ ﺭﺍﺪﺸﻫ ،ﺩﺭﻭﺁ ﺪﻫﺍﻮﺧ ﺭﺎﺑ ﻪﺑ ﺶﻤﺷ ﻭ ﻥﻮﺧ ﺎﺑ ﻪﮐ ﯼﺍﻪﻨﯾﺰﻫ ﻭ ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻩﺍﺮﻤﻫ ﻪﺑ ﺎﻣ ﯽﻠﻣ ﺕﺪﺣﻭ ﯼﺍﺮﺑ ﻕﺎﺤﻟﺍ ﻪﮐ ﯽﺗﺍﺮﻄﺧ ﺩﺭﻮﻣ ﺭﺩ ﺕﺪﺷ ﻪﺑ ﻭ ﺪﻨﺘﺴﻫ ﻥﺎﺘﺴﮐﺮﺗ ﺭﺩ ﯽﻣﻮﺑ ﺖﻣﻮﮑﺣ ﺯﺍ ﯽﻠﮑﺷ ﯼﺍﺮﺑ ﯽﺘﺨﺳﺮﺳ ﻥﺍﺭﺍﺩﺍﻮﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﻦﯿﻣﺯ ﺭﺩ ﺎﻣ ﻥﺍﺩﺮﻣ"
+ bukhara_events.702.d.replobby: ".ﺪﻧﺍﻩﺩﺮﮐ ﻊﻠﻄﻣ ﺭﺎﮐ ﻪﻣﺍﺩﺍ ﻩﻮﺤﻧ ﺩﺭﻮﻣ ﺭﺩ ﯽﻧﺍﻭﺍﺮﻓ (ﻪﺘﺳﺍﻮﺧﺎﻧ ﻭ) ﻩﺪﺷ ﻪﺘﺳﺍﻮﺧ ﯼﺎﻫﻪﯿﺻﻮﺗ ﺎﺑ ﻩﺍﺮﻤﻫ ،ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻥﺎﯾﺮﺟ ﺩﺭﻮﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ ﻪﯿﮑﺗ ﺕﺭﺎﻣﺍ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ ﻩﺭﻭﺎﺸﻣ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﺎﻣ ،ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﯽﯾﺍﺭﺎﮐ ﻭ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﻊﺿﻮﻣ ،ﻪﻘﻄﻨﻣ ﻩﺭﺎﺑﺭﺩ ﻢﻬﺒﻣ ﺕﺎﻋﻼﻃﺍ ﺎﺑ .ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻪﻘﻄﻨﻣ ﻢﯿﻘﺘﺴﻣ ﻝﺮﺘﻨﮐ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯼﺩﻮﺳ ﺮﻫ ﺯﺍ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻩﺭﺍﺩﺍ ﯼﺎﻫﻪﻨﯾﺰﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺭﺍﺪﺸﻫ ﻭ ﺪﻧﺍﻭﺩ ﻪﺸﯾﺭ ﺵﺭﻮﺷ ﻩﺩﺍﺩ ﻩﺯﺎﺟﺍ ﻪﮐ ﺖﺳﺍ ﻪﻘﻄﻨﻣ ﯼﺪﻨﺑﻢﯿﺴﻘﺗ ﻦﯾﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺎﻋﺩﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﻪﻘﻄﻨﻣ ﺭﺩ «ﻞﻘﺘﺴﻣ» ﻭ ﺪﺤﺘﻣ ﮎﺮﺗ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺕﺪﺷ ﻪﺑ ﻥﺍﺮﮕﯾﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﺞﯾﻭﺮﺗ ﯽﻏﺎﯾ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺮﺗﻢﯿﻘﺘﺴﻣ ﯼﺩﺮﮑﯾﻭﺭ ﯼﺭﺎﯿﺴﺑ ﺎﺗ ﺖﺳﺍ ﻩﺪﺷ ﺚﻋﺎﺑ ﺮﻣﺍ ﻦﯾﺍ ﻭ ،ﺪﻧﺭﺍﺩ ﯼﺰﯿﮕﻧﺍﺮﺑﺶﺳﺮﭘ ﯽﮕﺘﺴﯾﺎﺷ ﻭ ﮎﻮﮑﺸﻣ ﯼﺭﺍﺩﺎﻓﻭ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺎﻣ ﯽﮑﺳﻭﺮﻋ ﻥﺍﺪﺤﺘﻣ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺩﻮﺑ ﺶﺷﺯﺭﺍ ﺯﺍ ﺮﺘﺸﯿﺑ ﺵﺮﺳﺩﺭﺩ ﺐﻠﻏﺍ ﻪﮐ ﻩﺪﯿﭽﯿﭘ ﯽﻤﺘﺴﯿﺳ ،ﻢﯾﺩﺮﮐﯽﻣ ﻩﺭﺍﺩﺍ (ﺍﺭﺎﺨﺑ ﻭ ﻩﻮﯿﺧ ﺭﺩ) ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﯼﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﻭ (ﻪﯿﺳﻭﺭ ﻥﺎﺘﺴﮐﺮﺗ ﻭ ﺎﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ ﺭﺩ) ﻢﯿﻘﺘﺴﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯽﺒﯿﮐﺮﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺎﻣ ،ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ .ﻢﯿﻨﮐ ﻪﭼ ﺏﻮﻨﺟ ﺭﺩ ﺍﺭﺎﺨﺑ ﺩﻮﺧ ﻖﺑﺎﺳ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻦﯿﻨﭽﻤﻫ ﻭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﻝﺍﻮﺳ ﻦﯾﺍ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺯﺍ ﯼﺩﺎﯾﺯ ﺶﺨﺑ ﻝﺮﺘﻨﮐ ﻪﮐ ﻥﻮﻨﮐﺍ\n\n.ﺩﻮﺑ ﺪﻫﺍﻮﺨﻧ ﯼﺍﻪﻧﻼﻗﺎﻋ ﺭﺎﮐ ﺎﻫﻥﺁ ﻦﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ ،ﺪﻨﻨﮐﯽﻣ ﺖﯾﺎﻤﺣ ﺎﻣ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﺭﺩ ﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺍﺭﺁ ﻕﺎﻔﺗﺍ ﻪﺑ ﺎﺒﯾﺮﻘﺗ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻪﮑﻨﯾﺍ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻪﯿﻬﺗ ﺪﯾﺪﺟ ﻦﯿﻘﻔﺘﻣ ﯽﻣﻮﺑ ﻢﯾﮊﺭ ﮏﯾ ﺩﺎﺠﯾﺍ ﻭ ﻪﻘﻄﻨﻣ ﺖﯿﻨﻣﺍ ،ﺮﯿﻣﺍ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ ﯼﺍﺮﺑ ﺺﺨﺸﻣ ﻭ ﻖﯿﻗﺩ ﯽﺣﺮﻃ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ ،ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ ،ﻭﺮﻤﻠﻗ ﺭﺩ ﺎﻣ ﺯﺎﺘﺸﯿﭘ ﺭﻮﻣﺄﻣ .ﺪﻨﻨﮐ ﻩﺩﺎﯿﭘ ﻪﻘﻄﻨﻣ ﺭﺩ ﺍﺭ ﻥﺭﺪﻣ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﻭﺩ ﮏﯾ ﺎﺗ ﺪﻧﺍﻩﺩﺮﮐ ﻪﺌﻃﻮﺗ ﺖﺳﺎﻫﺕﺪﻣ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺭﺍﺮﻗﺮﺑ ﺍﺭﺎﺨﺑ ﺐﻠﻃﺡﻼﺻﺍ ﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﺎﺑ ﯽﮑﯾﺩﺰﻧ ﻂﺑﺍﻭﺭ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ،ﺮﺗﻢﻬﻣ ﻪﻤﻫ ﺯﺍ .ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺩﻮﺧ ﯽﺑﻮﻨﺟ ﺡﺎﻨﺟ ﻦﯿﻨﭽﻤﻫ ﻭ ﻪﻘﻄﻨﻣ ﺭﺩ ﺩﻮﺧ ﻊﻓﺎﻨﻣ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﯼﺍﺮﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺍﺩﺎﻓﻭ ﻭ ﺪﻨﻤﺗﺭﺪﻗ ﺖﻟﻭﺩ ﮏﯾ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺩﻮﺧ ﺺﺼﺨﺗ ﻭ ﮏﻤﮐ ﺎﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﻫﻥﺁ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺐﺴﮐ ﯽﮔﺭﺰﺑ ﺖﯿﻘﻓﻮﻣ ﯽﻣﻮﺑ ﺖﻟﻭﺩ ﺎﺑ ﺩﻮﺧ ﻡﺎﻏﺩﺍ ﺭﺩ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ .ﺪﻨﻫﺩﯽﻣ ﺭﺍﺪﺸﻫ ،ﺩﺭﻭﺁ ﺪﻫﺍﻮﺧ ﺭﺎﺑ ﻪﺑ ﺶﻤﺷ ﻭ ﻥﻮﺧ ﺎﺑ ﻪﮐ ﯼﺍﻪﻨﯾﺰﻫ ﻭ ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻩﺍﺮﻤﻫ ﻪﺑ ﺎﻣ ﯽﻠﻣ ﺕﺪﺣﻭ ﯼﺍﺮﺑ ﻕﺎﺤﻟﺍ ﻪﮐ ﯽﺗﺍﺮﻄﺧ ﺩﺭﻮﻣ ﺭﺩ ﺕﺪﺷ ﻪﺑ ﻭ ﺪﻨﺘﺴﻫ ﻥﺎﺘﺴﮐﺮﺗ ﺭﺩ ﯽﻣﻮﺑ ﺖﻣﻮﮑﺣ ﺯﺍ ﯽﻠﮑﺷ ﯼﺍﺮﺑ ﯽﺘﺨﺳﺮﺳ ﻥﺍﺭﺍﺩﺍﻮﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﻦﯿﻣﺯ ﺭﺩ ﺎﻣ ﻥﺍﺩﺮﻣ"
+ bukhara_events.702.d.monlobby: ".ﺪﻧﺍﻩﺩﺮﮐ ﻊﻠﻄﻣ ﺭﺎﮐ ﻪﻣﺍﺩﺍ ﻩﻮﺤﻧ ﺩﺭﻮﻣ ﺭﺩ ﯽﻧﺍﻭﺍﺮﻓ (ﻪﺘﺳﺍﻮﺧﺎﻧ ﻭ) ﻩﺪﺷ ﻪﺘﺳﺍﻮﺧ ﯼﺎﻫﻪﯿﺻﻮﺗ ﺎﺑ ﻩﺍﺮﻤﻫ ،ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻥﺎﯾﺮﺟ ﺩﺭﻮﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﻪﯿﮑﺗ ﺕﺭﺎﻣﺍ ﯽﺳﻭﺭ ﻥﺍﺭﺎﺸﺘﺴﻣ ﻩﺭﻭﺎﺸﻣ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﺎﻣ ،ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﯽﯾﺍﺭﺎﮐ ﻭ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﻊﺿﻮﻣ ،ﻪﻘﻄﻨﻣ ﻩﺭﺎﺑﺭﺩ ﻢﻬﺒﻣ ﺕﺎﻋﻼﻃﺍ ﺎﺑ .ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻪﻘﻄﻨﻣ ﻢﯿﻘﺘﺴﻣ ﻝﺮﺘﻨﮐ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯼﺩﻮﺳ ﺮﻫ ﺯﺍ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻩﺭﺍﺩﺍ ﯼﺎﻫﻪﻨﯾﺰﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺭﺍﺪﺸﻫ ﻭ ﺪﻧﺍﻭﺩ ﻪﺸﯾﺭ ﺵﺭﻮﺷ ﻩﺩﺍﺩ ﻩﺯﺎﺟﺍ ﻪﮐ ﺖﺳﺍ ﻪﻘﻄﻨﻣ ﯼﺪﻨﺑﻢﯿﺴﻘﺗ ﻦﯾﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺎﻋﺩﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﻪﻘﻄﻨﻣ ﺭﺩ «ﻞﻘﺘﺴﻣ» ﻭ ﺪﺤﺘﻣ ﮎﺮﺗ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺕﺪﺷ ﻪﺑ ﻥﺍﺮﮕﯾﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﺞﯾﻭﺮﺗ ﯽﻏﺎﯾ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺮﺗﻢﯿﻘﺘﺴﻣ ﯼﺩﺮﮑﯾﻭﺭ ﯼﺭﺎﯿﺴﺑ ﺎﺗ ﺖﺳﺍ ﻩﺪﺷ ﺚﻋﺎﺑ ﺮﻣﺍ ﻦﯾﺍ ﻭ ،ﺪﻧﺭﺍﺩ ﯼﺰﯿﮕﻧﺍﺮﺑﺶﺳﺮﭘ ﯽﮕﺘﺴﯾﺎﺷ ﻭ ﮎﻮﮑﺸﻣ ﯼﺭﺍﺩﺎﻓﻭ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﺎﻣ ﯽﮑﺳﻭﺮﻋ ﻥﺍﺪﺤﺘﻣ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺩﻮﺑ ﺶﺷﺯﺭﺍ ﺯﺍ ﺮﺘﺸﯿﺑ ﺵﺮﺳﺩﺭﺩ ﺐﻠﻏﺍ ﻪﮐ ﻩﺪﯿﭽﯿﭘ ﯽﻤﺘﺴﯿﺳ ،ﻢﯾﺩﺮﮐﯽﻣ ﻩﺭﺍﺩﺍ (ﺍﺭﺎﺨﺑ ﻭ ﻩﻮﯿﺧ ﺭﺩ) ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﯼﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﻭ (ﻪﯿﺳﻭﺭ ﻥﺎﺘﺴﮐﺮﺗ ﻭ ﺎﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ ﺭﺩ) ﻢﯿﻘﺘﺴﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯽﺒﯿﮐﺮﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺎﻣ ،ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ .ﻢﯿﻨﮐ ﻪﭼ ﺏﻮﻨﺟ ﺭﺩ ﺍﺭﺎﺨﺑ ﺩﻮﺧ ﻖﺑﺎﺳ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻦﯿﻨﭽﻤﻫ ﻭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﻝﺍﻮﺳ ﻦﯾﺍ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺯﺍ ﯼﺩﺎﯾﺯ ﺶﺨﺑ ﻝﺮﺘﻨﮐ ﻪﮐ ﻥﻮﻨﮐﺍ\n\n.ﺩﻮﺑ ﺪﻫﺍﻮﺨﻧ ﯼﺍﻪﻧﻼﻗﺎﻋ ﺭﺎﮐ ﺎﻫﻥﺁ ﻦﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ ،ﺪﻨﻨﮐﯽﻣ ﺖﯾﺎﻤﺣ ﺎﻣ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﺖﯾﻮﻘﺗ ﯼﺍﺮﺑ ﻪﻘﻄﻨﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﺕﺭﺎﻣﺍ ﺵﺮﺘﺴﮔ ﺯﺍ ﺍﺭﺁ ﻕﺎﻔﺗﺍ ﻪﺑ ﺎﺒﯾﺮﻘﺗ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻪﮑﻨﯾﺍ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ .ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺪﻨﻤﺷﺯﺭﺍ ﯽﯾﺍﺭﺍﺩ ﮏﯾ ﻭﺍ ﻭ ﺖﺳﺍ ﺍﺭﺎﺨﺑ ﺭﺩ ﻮﮑﺴﻣ ﺖﺳﻭﺩ ﻦﯾﺮﺗﮏﯾﺩﺰﻧ ﺮﯿﻣﺍ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﺖﯿﻌﻗﺍﻭ ﻦﯾﺍ ،ﯽﺘﻨﻄﻠﺳ ﺕﺭﺪﻗ ﺎﺑ ﻪﻄﺑﺍﺭ ﺭﺩ ﺎﻣ ﺖﯿﻌﻗﻮﻣ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ .ﺪﻧﺍﻩﺪﻧﺍﺭ ﻮﻠﺟ ﻪﻘﻄﻨﻣ ﺮﺑ ﺩﻮﺧ ﺮﻤﺘﺴﻣ ﻝﺮﺘﻨﮐ ﻩﺎﮔﻪﯿﮑﺗ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻭﺍ ﺎﻫﻥﺁ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺭﺍﺮﻗﺮﺑ ﻭﺍ ﯽﻧﻭﺭﺩ ﻪﻘﻠﺣ ﻭ ﺮﯿﻣﺍ ﺎﺑ ﯽﮑﯾﺩﺰﻧ ﻂﺑﺍﻭﺭ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ،ﺩﺭﻮﻣ ﻦﯾﺮﺗﻪﺟﻮﺗ ﻞﺑﺎﻗ .ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺩﻮﺧ ﯽﺑﻮﻨﺟ ﺡﺎﻨﺟ ﻦﯿﻨﭽﻤﻫ ﻭ ﻪﻘﻄﻨﻣ ﺭﺩ ﺩﻮﺧ ﻊﻓﺎﻨﻣ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﯼﺍﺮﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺍﺩﺎﻓﻭ ﻭ ﺪﻨﻤﺗﺭﺪﻗ ﺖﻟﻭﺩ ﮏﯾ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺩﻮﺧ ﺺﺼﺨﺗ ﻭ ﮏﻤﮐ ﺎﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﻫﻥﺁ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺐﺴﮐ ﯽﮔﺭﺰﺑ ﺖﯿﻘﻓﻮﻣ ﯽﻣﻮﺑ ﺖﻟﻭﺩ ﺎﺑ ﺩﻮﺧ ﻡﺎﻏﺩﺍ ﺭﺩ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ .ﺪﻨﻫﺩﯽﻣ ﺭﺍﺪﺸﻫ ،ﺩﺭﻭﺁ ﺪﻫﺍﻮﺧ ﺭﺎﺑ ﻪﺑ ﺶﻤﺷ ﻭ ﻥﻮﺧ ﺎﺑ ﻪﮐ ﯼﺍﻪﻨﯾﺰﻫ ﻭ ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻩﺍﺮﻤﻫ ﻪﺑ ﺎﻣ ﯽﻠﻣ ﺕﺪﺣﻭ ﯼﺍﺮﺑ ﻕﺎﺤﻟﺍ ﻪﮐ ﯽﺗﺍﺮﻄﺧ ﺩﺭﻮﻣ ﺭﺩ ﺕﺪﺷ ﻪﺑ ﻭ ﺪﻨﺘﺴﻫ ﻥﺎﺘﺴﮐﺮﺗ ﺭﺩ ﯽﻣﻮﺑ ﺖﻣﻮﮑﺣ ﺯﺍ ﯽﻠﮑﺷ ﯼﺍﺮﺑ ﯽﺘﺨﺳﺮﺳ ﻥﺍﺭﺍﺩﺍﻮﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺑﺎﺛ ﻦﯿﻣﺯ ﺭﺩ ﺎﻣ ﻥﺍﺩﺮﻣ"
+ bukhara_events.702.a: "!ﺪﯿﻨﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﺎﻫﻥﺁ - ﺖﺳﺍ ﺩﺎﯾﺯ ﯽﻠﯿﺧ ﺭﺎﮐ ﻦﯾﺍ"
+ bukhara_events.702.b: "ﺪﯿﻨﮐ ﻆﻔﺣ ﺍﺭ ﺮﯿﻣﺍ ﻭ ﺪﯿﻨﮐ ﺎﻄﻋﺍ ﺍﺭ ﻪﻘﻄﻨﻣ ﺮﺑ ﺖﯿﻤﮐﺎﺣ ﺎﻫﻥﺁ ﻪﺑ"
+ bukhara_events.702.c: "!ﺪﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺩﻮﺧ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﺭﺩ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+
+ bukhara_events.703.t: "ﻡﺍﺭﺁﺎﻧ ﺕﻮﮑﺳ"
+ bukhara_events.703.d: "ﺕﺎﻌﯾﺎﺷ .ﺖﺳﺍ ﻩﺪﻨﮑﻓﺍ ﻪﯾﺎﺳ ﺍﺭﺎﺨﺑ ﺭﺎﺑﺭﺩ ﺮﺑ ﻡﺍﺭﺁﺎﻧ ﯽﺗﻮﮑﺳ\nﺎﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﻪﯿﺳﻭﺭ ﺕﺍﺮﮐﺍﺬﻣ ﻪﺑ ﻁﻮﺑﺮﻣ\nﻪﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻡﺎﻤﺗ ﺮﺑ ﺍﺭﺎﺨﺑ ﺖﯿﻤﮐﺎﺣ ﻩﺪﺷﺍﻮﺠﻧ ﯼﺎﻫﻩﺪﻋﻭ\nﻥﻮﻣﺍﺮﯿﭘ ﺭﻮﺷﺮﭘ ﯼﺎﻫﺚﺤﺑ ﻭ ﻪﯿﺳﻭﺭ ﺭﺍﺩﺎﻓﻭ ﺪﺤﺘﻣ ﻥﺍﻮﻨﻋ\nﻦﯾﺍ ﺎﺑ .ﺪﺷ ﺯﺎﻏﺁ ﻪﻧﺎﻨﯿﺑﺵﻮﺧ ﯼﺭﺍﺩﺍ ﻭ ﯽﯾﺎﯿﻓﺍﺮﻐﺟ ﯼﺎﻫﯼﺪﻨﺑﺯﺮﻣ\nﯼﺍﻩﺮﻄﻗ ﻪﺑ ﻮﮑﺴﻣ ﺕﺎﻌﯾﺎﺷ ﻭ ﺎﻫﻪﻣﺰﻣﺯ ،ﺎﻫﺯﻭﺭ ﺖﺷﺬﮔ ﺎﺑ ،ﻝﺎﺣ\nﺖﮐﺎﺳ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﺭﻮﻃ ﻪﺑ ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﻥﻭﺭﺩ ﯼﺎﻫﺱﻭﺭ ﻭ ﺪﺷ ﻞﯾﺪﺒﺗ\nﺎﻫﻪﺷﻮﮔ ﺭﺩ ﻕﺎﯿﺘﺷﺍ ﺎﺑ ،ﺪﻧﺩﺯ ﻪﺳﺮﭘ ﮏﭼﻮﮐ ﯼﺎﻫﻩﻭﺮﮔ ﺭﺩ ،ﺪﻧﺪﺷ\n.ﺪﻧﺪﺷ ﺖﮐﺎﺳ ﺎﻣ ﺩﻮﺧ ﻥﺍﺮﯾﺪﻣ ﻭ ﻥﺍﺭﻮﻣﺄﻣ ﺭﻮﻀﺣ ﺭﺩ ﻭ ﺪﻧﺩﺮﮐ ﺚﺤﺑ\n- ﺪﺘﻓﺍﯽﻣ ﯽﻗﺎﻔﺗﺍ ﻪﭼ ﺪﻤﻬﻔﺑ ﺎﺗ ﺪﺷﺎﺑ ﯼﺍﻪﻐﺑﺎﻧ ﻡﺩﺁ ﺖﺴﯿﻧ ﯼﺯﺎﯿﻧ\nﺩﻮﺟﻭ ﯼﺍﻩﺪﻨﻫﺩﺭﺍﺪﺸﻫ ﯼﺎﻫﻪﻧﺎﺸﻧ ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﻝﻭﺍ ﯼﺎﻫﺯﻭﺭ ﺯﺍ\nﻪﮐ ﺪﻧﺍﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﺎﻫﺱﻭﺭ ،ﺎﻣ ﯼﺭﺍﺩﺎﻓﻭ ﻢﻏﺭﯽﻠﻋ ﻪﮐ ﺖﺳﺍ ﻪﺘﺷﺍﺩ\nﻩﺭﺍﺩﺍ ﻪﯿﺳﻭﺭ ﺩﻮﺧ ﺯﺍ ﯽﺸﺨﺑ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﯾﺎﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻞﮐ\nﺍﺭ ﺎﻣ ﯼﺎﻫﺱﺮﺗ ﻦﯾﺮﺗﺪﺑ ﺎﺒﯾﺮﻘﺗ ﺍﻮﻫ ﺭﺩ ﺮﯿﺧﺍ ﺕﺍﺮﯿﯿﻐﺗ .ﺩﻮﺷ\nﯼﺍﺮﺑ ﻪﮐ ﯽﺳﻭﺭ ﻥﺍﺯﺎﺑﺮﺳ ﻩﺪﻨﯾﺍﺰﻓ ﺩﺍﺪﻌﺗ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﺪﯿﯾﺄﺗ\nﺎﻣ ﻭﺮﻤﻠﻗ ﻪﺑ «ﯽﭼﺎﻤﺳﺎﺑ ﻩﺪﻧﺎﻤﯿﻗﺎﺑ ﻥﺎﯿﺷﺭﻮﺷ ﻑﺬﺣ ﻭ ﺢﻠﺻ ﻆﻔﺣ»\nﻪﺑ ﻪﮐ ﺮﯿﻣﺍ .ﺪﻨﮐﯽﻣ ﺵﺎﻓ ﺍﺭ ﻮﮑﺴﻣ ﻦﺸﺧ ﻑﺍﺪﻫﺍ ،ﺪﻧﻮﺷﯽﻣ ﺮﯾﺯﺍﺮﺳ\nﺭﺩ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﺰﺟ ﯼﺍﻩﺭﺎﭼ ،ﺖﺳﺍ ﻩﺪﺷ ﯼﻭﺰﻨﻣ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﺭﻮﻃ\nﻪﮐ ﯼﺍﻪﻣﺎﻧ ﺮﯿﺧﺍ ﺖﻓﺎﯾﺭﺩ ﺎﺑ ﻭ - ﺩﺭﺍﺪﻧ ﻮﮑﺴﻣ ﯼﺎﻫﺱﻮﻫ ﺮﺑﺍﺮﺑ\nﻥﺎﻣﺯ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ،ﺖﺳﺍ ﻪﯿﺳﻭﺭ ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﻭﺍ ﺭﻮﻀﺣ ﺭﺎﺘﺳﺍﻮﺧ\n.ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﮒﺭﺍ ﺭﺩ ﻭﺍ"
+ bukhara_events.703.a: ".ﺩﻮﺷﯽﻣ ﻝﺎﻤﺷ ﺖﻤﺳ ﻪﺑ ﯼﺭﺎﻄﻗ ﺭﺍﻮﺳ ﻦﯿﮕﻨﺳ ﯽﺒﻠﻗ ﺎﺑ ﺮﯿﻣﺍ"
+
+ bukhara_events.704.t: "ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺖﯿﻤﮐﺎﺣ ﺎﻣ ﻪﺑ ﻪﯿﺳﻭﺭ"
+ bukhara_events.704.d: "ﺎﻣ ﮒﺭﺰﺑ ﻭﺮﻤﻠﻗ ﻪﺑ !ﺎﻫﻥﺎﺑﺎﯿﺧ ﺭﺩ ﻊﻤﺠﺗ !ﮒﺭﺍ ﺭﺩ ﯽﺑﻮﮐﯼﺎﭘ\nﺖﻠﻣ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺪﺤﺘﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻡﺎﻤﺗ ﺮﺑ ﺖﯿﻤﮐﺎﺣ\nﯼﺎﻫﻩﻮﯿﻣ ﻡﺎﺠﻧﺍﺮﺳ ﺖﻣﺪﺧ ﻥﺮﻗ ﮏﯾ .ﺖﺳﺍ ﻩﺪﺷ ﺎﻄﻋﺍ ،ﻪﯿﺳﻭﺭ ﮒﺭﺰﺑ\nﻡﺎﺠﻧﺍﺮﺳ ﻮﮑﺴﻣ ﮒﺭﺰﺑ ﯼﺎﻫﺰﻐﻣ .ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﺭﺎﺑ ﻪﺑ ﺍﺭ ﺕﺭﺪﻗ\nﺖﺳﺮﭘﺮﺳ ﻥﺍﻮﻨﻋ ﻪﺑ ﻭ ﺏﻮﻨﺟ ﻥﺎﺒﻬﮕﻧ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺎﻣ ﺖﯿﻤﻫﺍ\nﻪﯿﺳﻭﺭ ﺶﺗﺭﺍ .ﺪﻧﺩﺮﮐ ﮎﺭﺩ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺎﻤﺷﯽﺑ ﻥﺎﻤﻠﺴﻣ ﻞﯾﺎﺒﻗ\nﺍﺭ ﻩﺪﺷﻝﺎﻐﺷﺍ ﻒﻠﺘﺨﻣ ﻖﻃﺎﻨﻣ ﺖﯾﺮﯾﺪﻣ ﻞﯾﻮﺤﺗ ﺪﻧﻭﺭ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﻩﺪﻧﺍﻮﺧ ﺍﺮﻓ ﺮﮕﯾﺩ ﯼﺎﻫﺎﺟ ﻪﺑ ﺎﻫﺪﺣﺍﻭ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ\nﺍﺭ ﺩﻮﺧ ﺶﺗﺭﺍ ﻭ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﺖﻋﺮﺳ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ،ﻪﺘﺒﻟﺍ .ﺪﻧﻮﺷﯽﻣ\nﻪﺑ ﻥﺎﻨﭽﻤﻫ ﻭ ﻢﯿﻫﺩ ﺵﺮﺘﺴﮔ ﺪﯾﺪﺟ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﯼﺯﺎﺳﻦﻤﯾﺍ ﯼﺍﺮﺑ\nﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ،ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻪﯿﮑﺗ ﯽﻧﺎﺒﯿﺘﺸﭘ ﻭ ﺕﺎﺒﺛ ﯼﺍﺮﺑ ﺎﻫﺱﻭﺭ\nﺩﻮﺟﻭ ﺎﻫﯼﻭﻮﮑﺴﻣ ﺯﺍ ﮏﯾﭻﯿﻫ ﻥﺪﻧﺍﺭ ﻥﻭﺮﯿﺑ ﯼﺍﺮﺑ ﯽﻤﮐ ﻩﺰﯿﮕﻧﺍ ﻪﮐ\nﮏﯾ ،ﺪﻨﮐﯽﻣ ﻩﺭﺍﺩﺍ ﺍﺭ ﯽﺘﺴﭘ ﻪﮐ ﯽﺳﻭﺭ ﺯﺎﺑﺮﺳ ﺮﻫ ،ﻩﺮﺧﻻﺎﺑ - ﺩﺭﺍﺩ\nﺎﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻩﺪﻨﯾﺁ ،ﻦﯾﺍ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ !ﺖﺳﺍ ﺮﺘﻤﮐ ﯽﯾﺍﺭﺎﺨﺑ\nﻞﺼﻓ ﻦﯾﺍ ﻦﺘﻓﺮﮔ ﻦﺸﺟ ﯼﺍﺮﺑ ﺍﺭ ﯼﺍﻩﮊﺭ ﻞﺒﻗ ﺯﺍ ﺮﯿﻣﺍ ﻭ ﺖﺳﺍ ﻦﺷﻭﺭ\n!ﺖﺳﺍ ﻩﺩﺮﮐ ﻩﺩﺎﻣﺁ ﺍﺭﺎﺨﺑ ﺦﯾﺭﺎﺗ ﺯﺍ ﺪﯾﺪﺟ"
+ bukhara_events.704.a: "!ﻩﺩﺎﻌﻟﺍﻕﻮﻓ"
+
+ bukhara_events.705.t: "ﮒﺭﺰﺑ ﻩﮊﺭ"
+ bukhara_events.705.d: "ﮒﺭﻮﺑﺯﺮﺘﭘﻦﺳ ﺭﺩ ﺵﺭﻮﻀﺣ ﻥﺍﺭﻭﺩ ﺮﯿﺛﺄﺗ ﺖﺤﺗ ﯼﺪﺣ ﺎﺗ ﻪﮐ ،ﺮﯿﻣﺍ\nﯼﺎﻫﯽﯾﺎﻧﺍﻮﺗ ﺪﺣ ﺯﺍ ﺝﺭﺎﺧﺮﭘ ﻭ ﻒﯾﺮﻇ ﯼﺎﻫﺶﯾﺎﻤﻧ ﺭﺍﺪﻓﺮﻃ ،ﺖﺳﺍ\nﺐﻠﻏﺍ ﻩﻮﮑﺷﺎﺑ ﯼﺎﻫﻩﮊﺭ ﺯﺍ ﻭﺍ ﯼﺎﻫﺎﯾﻭﺭ ﻪﭼﺮﮔﺍ .ﺖﺳﺍ ﺕﺭﺎﻣﺍ ﯽﻣﺎﻈﻧ\nﻭﺍ ،ﺩﺭﻮﺧﯽﻣ ﺖﺴﺑﻦﺑ ﻪﺑ ﯽﻣﺎﻈﻧ ﺩﺎﺴﻓ ﻭ ﺍﺭﺎﺨﺑ ﺮﻘﻓ ﺎﺑ ﻪﻬﺟﺍﻮﻣ ﺭﺩ\nﺕﺭﺎﻣﺍ ﺭﺩ ﺍﺭ ﺎﭘﻮﻧ «ﻩﮊﺭ ﮓﻨﻫﺮﻓ» ﮏﯾ ﺖﺳﺍ ﻩﺪﺷ ﻖﻓﻮﻣ ﻥﺎﻨﭽﻤﻫ\n،ﺪﺷ ﻪﺘﺷﺍﺬﮔ ﻞﻣﺎﮐ ﺶﯾﺎﻤﻧ ﻪﺑ ﯽﺘﻓﺮﺸﯿﭘ ﻦﯿﻨﭼ ،ﺯﻭﺮﻣﺍ .ﺪﻫﺩ ﺵﺭﻭﺮﭘ\nﺭﺩ ﯼﺭﺎﻤﺷﯽﺑ ﯼﺎﻫﺩﺮﺒﻧ ﻥﺍﺯﺎﺑﺮﺳﻪﻨﻬﮐ ،ﺍﺭﺎﺨﺑ ﺶﺗﺭﺍ ﯼﺎﻫﺪﺣﺍﻭ ﺍﺮﯾﺯ\nﺮﻬﺷ ﺯﺍ ﻪﺘﻓﺎﯾﻝﺎﻤﮐ ﻥﺎﺼﺼﺨﺘﻣ ﺪﻨﻧﺎﻣ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺮﺳﺍﺮﺳ\nﮏﯾ ﻪﮐ ﺪﺷ ﻪﺘﺴﮑﺷ ﯽﻧﺎﻣﺯ ﺶﻣﺍﺭﺁ ﻢﻫﻮﺗ ﻦﯾﺍ ،ﻪﺘﺒﻟﺍ .ﺪﻨﺘﺷﺬﮔ\nﺩﺮﮐ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺽﺍﺮﺘﻋﺍ ﺯﺍ ﯽﻠﮑﺷ ﯼﺍﺮﺑ ﮏﯾﺮﺤﺗ ﻪﺑ ﻉﻭﺮﺷ ﯽﭼﺎﺷﺎﻤﺗ\nﮏﯾ ﺐﺳﺍ ﺖﺳﺩ ﻪﺑ ﻭﺍ ﻊﻗﻮﻣ ﻪﺑ ﮒﺮﻣ ﺎﺑ ﺖﻋﺮﺳ ﻪﺑ ﺶﻣﺍﺭﺁ ﺎﻣﺍ -\nﻦﺘﺴﺸﻧ ﻭﺮﻓ ﺎﺑ .եցﺩﺮﮔﺯﺎﺑ ﯽﯾﺍﺭﺎﺨﺑ ﺮﺨﺘﻔﻣ (ﻥﻮﮔﺭﺩ) ﺵﻮﭘﯼﺎﻫﺩﮊﺍ\nﺮﯿﻣﺍ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ،ﺭﺎﺒﻏ ﻭ ﺩﺮﮔ\nﯼﺎﻫﻝﺎﺳ ﺭﺩ ﮏﺷ ﻥﻭﺪﺑ !ﻥﺎﺘﺴﮐﺮﺗ ﻞﮐ ﺕﺭﺎﻣﺍ - ﺩﺯﺎﺴﺑ ﺪﯾﺪﺟ ﺖﻠﻣ ﮏﯾ\nﮏﯾ ﺮﯿﻣﺍ ﺎﻣﺍ ،ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﺩﻮﺟﻭ ﯽﯾﺎﻫﺶﻟﺎﭼ ﻭ ﺎﻫﺩﺮﮔﺐﻘﻋ ﻩﺪﻨﯾﺁ\n- ﺖﺳﺍ ﻪﺘﺧﻮﻣﺁ ﻩﮊﺭ ﻞﮑﺷ ﻪﺑ ﺍﺭﺎﺨﺑ ﺶﺗﺭﺍ ﻥﺩﺮﮐ ﻡﺍﺭ ﺯﺍ ﺍﺭ ﺰﯿﭼ\n.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺭﺎﮑﺘﺸﭘ ﯼﺍﺮﺑ ﯽﻨﯾﺰﮕﯾﺎﺟ ﭻﯿﻫ"
+ bukhara_events.705.a: "!ﺪﺸﺧﺭﺩﯽﻣ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺮﺑ ﺪﯾﺪﺟ ﯼﺪﯿﺷﺭﻮﺧ"
+
+ bukhara_events.706.t: "ﺖﺳﺍ ﺮﯿﻣﺍ ﺭﻮﻀﺣ ﺭﺎﺘﺳﺍﻮﺧ ﻮﮑﺴﻣ"
+ bukhara_events.706.d: "ﺎﻣ ﮒﺭﺰﺑ ﻭﺮﻤﻠﻗ ﻪﺑ !ﺎﻫﻥﺎﺑﺎﯿﺧ ﺭﺩ ﻊﻤﺠﺗ !ﮒﺭﺍ ﺭﺩ ﯽﺑﻮﮐﯼﺎﭘ\nﺖﻠﻣ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺪﺤﺘﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻡﺎﻤﺗ ﺮﺑ ﺖﯿﻤﮐﺎﺣ\nﯼﺎﻫﻩﻮﯿﻣ ﻡﺎﺠﻧﺍﺮﺳ ﺖﻣﺪﺧ ﻥﺮﻗ ﮏﯾ .ﺖﺳﺍ ﻩﺪﺷ ﺎﻄﻋﺍ ،ﻪﯿﺳﻭﺭ ﮒﺭﺰﺑ\nﻡﺎﺠﻧﺍﺮﺳ ﻮﮑﺴﻣ ﮒﺭﺰﺑ ﯼﺎﻫﺰﻐﻣ .ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﺭﺎﺑ ﻪﺑ ﺍﺭ ﺕﺭﺪﻗ\nﺖﺳﺮﭘﺮﺳ ﻥﺍﻮﻨﻋ ﻪﺑ ﻭ ﺏﻮﻨﺟ ﻥﺎﺒﻬﮕﻧ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺎﻣ ﺖﯿﻤﻫﺍ\nﻪﯿﺳﻭﺭ ﺶﺗﺭﺍ .ﺪﻧﺩﺮﮐ ﮎﺭﺩ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺎﻤﺷﯽﺑ ﻥﺎﻤﻠﺴﻣ ﻞﯾﺎﺒﻗ\nﺍﺭ ﻩﺪﺷﻝﺎﻐﺷﺍ ﻒﻠﺘﺨﻣ ﻖﻃﺎﻨﻣ ﺖﯾﺮﯾﺪﻣ ﻞﯾﻮﺤﺗ ﺪﻧﻭﺭ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﻩﺪﻧﺍﻮﺧ ﺍﺮﻓ ﺮﮕﯾﺩ ﯼﺎﻫﺎﺟ ﻪﺑ ﺎﻫﺪﺣﺍﻭ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ\nﺍﺭ ﺩﻮﺧ ﺶﺗﺭﺍ ﻭ ﯽﺳﺍﺮﮐﻭﺭﻮﺑ ﺖﻋﺮﺳ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ،ﻪﺘﺒﻟﺍ .ﺪﻧﻮﺷﯽﻣ\nﻪﺑ ﻥﺎﻨﭽﻤﻫ ﻭ ﻢﯿﻫﺩ ﺵﺮﺘﺴﮔ ﺪﯾﺪﺟ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﯼﺯﺎﺳﻦﻤﯾﺍ ﯼﺍﺮﺑ\nﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ،ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻪﯿﮑﺗ ﯽﻧﺎﺒﯿﺘﺸﭘ ﻭ ﺕﺎﺒﺛ ﯼﺍﺮﺑ ﺎﻫﺱﻭﺭ\nﺩﻮﺟﻭ ﺎﻫﯼﻭﻮﮑﺴﻣ ﺯﺍ ﮏﯾﭻﯿﻫ ﻥﺪﻧﺍﺭ ﻥﻭﺮﯿﺑ ﯼﺍﺮﺑ ﯽﻤﮐ ﻩﺰﯿﮕﻧﺍ ﻪﮐ\nﮏﯾ ،ﺪﻨﮐﯽﻣ ﻩﺭﺍﺩﺍ ﺍﺭ ﯽﺘﺴﭘ ﻪﮐ ﯽﺳﻭﺭ ﺯﺎﺑﺮﺳ ﺮﻫ ،ﻩﺮﺧﻻﺎﺑ - ﺩﺭﺍﺩ\nﺎﺗ ﺪﻧﺍﻪﺘﺳﺍﻮﺧ ﻥﺎﺧ ﻢﻟﺎﻋ ﺮﯿﻣﺍ ﺯﺍ ﺎﻫﺱﻭﺭ !ﺖﺳﺍ ﺮﺘﻤﮐ ﯽﯾﺍﺭﺎﺨﺑ\nﻩﺭﺎﺑﺭﺩ ﺮﺘﺸﯿﺑ ﺚﺤﺑ ﻭ ﺪﯾﺪﺟ ﻞﺼﻓ ﻦﯾﺍ ﻦﺘﻓﺮﮔ ﻦﺸﺟ ﯼﺍﺮﺑ\nﺖﻤﺳ ﻪﺑ ﻢﻫ ﺎﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﻪﯿﺳﻭﺭ ﻩﺪﻨﯾﺁ ﯽﻣﺎﻈﻧ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ\nﻩﻮﯿﺧ ﻭ ﻥﺎﺘﺴﮐﺮﺗ ﻥﺎﯿﺷﺭﻮﺷ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ ﻪﺑ ﻪﮐ ﯽﻧﺎﻤﻟﺁ ﯼﺎﻫﮓﺳ\nﺎﺑ ﺮﯿﻣﺍ .ﺩﺪﻧﻮﯿﭙﺑ ﻮﮑﺴﻣ ﺭﺩ ﺎﻫﻥﺁ ﻪﺑ ،ﺪﻧﺪﻧﻮﯿﭘﯽﻣ ،ﺪﻧﺩﺮﮐ ﮏﻤﮐ\nﻩﺩﺮﮐ ﻊﻤﺟ ﺍﺭ ﻪﺘﺴﺟﺮﺑ ﺕﺎﻣﺎﻘﻣ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻭ ﺩﻮﺧ ﻩﺩﺍﻮﻧﺎﺧ ﻥﺎﺠﯿﻫ\nﻭﺍ ﻪﺑ ﺍﺭﺎﺨﺑ ﺪﺤﺘﻣ ﻦﯾﺮﺗﮒﺭﺰﺑ ﺯﺍ ﮒﺭﺰﺑ ﺭﻮﺗ ﻦﯾﺍ ﺭﺩ ﺎﺗ ﺖﺳﺍ\n.ﺪﻧﺪﻧﻮﯿﭙﺑ"
+ bukhara_events.706.a: "!ﺩﻮﺷﯽﻣ ﻝﺎﻤﺷ ﺖﻤﺳ ﻪﺑ ﯼﺭﺎﻄﻗ ﺭﺍﻮﺳ ،ﻩﺪﻨﯾﺁ ﯼﺍﺮﺑ ﻕﺎﯿﺘﺷﺍ ﺎﺑ ﺮﯿﻣﺍ"
+
+ bukhara_events.707.t: "[GetMonth] ﯼﺎﺗﺩﻮﮐ"
+ bukhara_events.707.d: "ﺖﻣﻮﮑﺣ ﻥﻭﺭﺩ ﺭﺩ ﯼﺍﻩﺰﯿﮕﻧﺍﺎﺑ ﺎﯾ ﺭﺍﺩﺎﻓﻭ ﺩﺮﻓ ﺮﻫ ﯼﺍﺮﺑ ﺎﺗﺩﻮﮐ\nﻪﺑ ،ﺪﻨﻨﮐﯽﻣ ﻞﯿﻬﺴﺗ ﺍﺭ ﺎﻫﺭﺍﺬﮔ ﺎﻫﻥﺁ :ﺩﻮﺷﯽﻣ ﺮﺗﻥﺎﺳﺁ ﺭﺎﯿﺴﺑ\nﻪﮐ ﺍﺭ ﯽﻧﺎﺴﮐ ﻭ ،ﺪﻨﺸﺨﺑﯽﻣ ﺭﺎﺒﺘﻋﺍ ﻭ ﺖﯿﻋﻭﺮﺸﻣ ﺪﯾﺪﺟ ﯼﺎﻫﻩﺮﻬﭼ\nﻭ ﯼﻭﺰﻨﻣ ،ﺪﻧﺮﺗﺭﺎﺑﻥﺎﯾﺯ ﻪﻤﻫ ﺯﺍ ﻪﺌﻃﻮﺗ ﻥﺎﺣﺍﺮﻃ ﺖﯿﻘﻓﻮﻣ ﯼﺍﺮﺑ\nﺭﺩ ﻪﮐ ﯼﺩﺮﻓ ﺮﻫ ﺎﺒﯾﺮﻘﺗ ،ﺍﺭﺎﺨﺑ ﺩﺭﻮﻣ ﺭﺩ .ﺪﻧﺯﺎﺳﯽﻣ ﻢﮔﺭﺩﺮﺳ\nﯼﺍﺮﺑ ﻪﯿﺳﻭﺭ ﻪﺌﻃﻮﺗ ﺎﺑ ﻞﻗﺍﺪﺣ ،ﺩﻮﺑ ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﺖﻣﻮﮑﺣ ﻥﻭﺭﺩ\nﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻗﻮﻣ ﺖﻟﻭﺩ ﮏﯾ ﻥﺩﺭﻭﺁ ﺭﺎﮐ ﯼﻭﺭ ﻭ ﺮﯿﻣﺍ ﯽﻧﻮﮕﻧﺮﺳ\nﯽﺧﺮﺑ ﻭ ﺱﻭﺭ ﻥﺍﺯﺎﺑﺮﺳ ،ﺪﺷ ﺭﺩﺎﺻ ﻥﺎﻣﺮﻓ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺩﻮﺑ ﻖﻓﺍﻮﻣ\nﻢﯿﻫﺍﺮﺑﺍ ﺎﺗ ﺪﻧﺩﺮﺑ ﺵﺭﻮﯾ ﮒﺭﺍ ﻪﺑ ﯼﺪﯿﻠﮐ ﯽﻣﻮﺑ ﯽﻣﺎﻈﻧ ﻥﺍﺮﺴﻓﺍ\nﯽﻧﺎﺳﺁ ﻪﺑ ﺖﺷﺍﺪﻧ ﺪﺼﻗ ﮏﺑﺯﺍ ﯽﻏﺎﯾ ﺭﺍﺩﺮﺳ .ﺪﻨﻨﮐ ﺮﯿﮕﺘﺳﺩ ﺍﺭ ﮏﯿﺑ\nﻥﺎﺟ ﻪﻌﻠﻗ ﻥﻭﺭﺩ ﺭﺩ ﯼﺰﯿﻣﺁﺖﻧﻮﺸﺧ ﻭ ﻩﺎﺗﻮﮐ ﯼﺮﯿﮔﺭﺩ ﻭ ﺩﻮﺷ ﻢﯿﻠﺴﺗ\nﻥﺎﺣﺍﺮﻃ ﻪﻠﺻﺎﻓﻼﺑ .ﺖﻓﺮﮔ ﺍﺭ ﻢﯿﻫﺍﺮﺑﺍ ﻪﻠﻤﺟ ﺯﺍ ﺮﻔﻧ ﯽﺳ ﺩﻭﺪﺣ\nﻭ ﺪﻨﻨﮐ ﺮﻘﺘﺴﻣ ﺍﺭ ﯼﺪﯾﺪﺟ ﺖﻟﻭﺩ ﺎﺗ ﺪﻧﺪﺷ ﺭﺎﮐ ﻪﺑ ﺖﺳﺩ ﻪﺌﻃﻮﺗ\nﻪﺑ ﺍﺭ ﺀﺰﺟ ﻑﺍﺮﺷﺍ ﻭ ﻭﺭ ﻪﻧﺎﯿﻣ ﺖﺳﺮﭘﻥﻪﯿﻣ ﯼﺎﻫﻩﺮﻬﭼ ،ﯼﺪﺟ ﻥﺍﺮﺒﻫﺭ\nﻪﺑ ﺮﯿﻣﺍ ﻪﮐ ﺪﺷ ﻩﺩﺍﺩ ﻉﻼﻃﺍ ﺎﻫﻥﺁ ﻪﺑ .ﺪﻧﺪﻧﺎﺸﮐ ﻪﻌﻠﻗ ﻥﻭﺭﺩ\nﺖﺷﺍﺩﺯﺎﺑ ﺭﺩ ﻮﮑﺴﻣ ﻪﺑ ﺩﻭﺭﻭ ﺯﺍ ﺲﭘ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﻧﺎﯿﺧ ﻭﺮﻤﻠﻗ\nﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻭ ﺍﺭﺎﺨﺑ .ﺖﻓﺮﮔ ﺪﻫﺍﻮﺧ ﺭﺍﺮﻗ ﯽﮕﻧﺎﺧ\nﺖﻧﺎﯿﺧ ﺕﺍﺮﻄﺧ ﺯﺍ ﺎﺗ ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻞﯾﺪﺒﺗ ﯼﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﻪﺑ ،ﻞﮐ\nﻥﺎﻤﮐﺎﺣ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻦﯿﻣﺯﺮﺳ ﺵﻭﺮﻓ ﻪﺑ ﺩﺮﺨﺑﺎﻧ ﯼﺪﯿﻣﺍ ﻩﺭﺎﺑﻭﺩ\n.ﺩﻮﺷ ﯼﺮﯿﮔﻮﻠﺟ ﯽﺟﺭﺎﺧ\n\nﻪﮐ ﺪﻨﺑﺎﯿﺑ ﺍﺭ ﯼﺩﺍﺮﻓﺍ ﺎﺗ ﺪﻧﺍﻩﺩﻮﺑ ﺵﻼﺗ ﺭﺩ ﺕﺪﺷ ﻪﺑ ﺎﻫﻪﯿﺳﻭﺭ\nﺖﯾﺮﺜﮐﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﺷﺎﺑ ﺪﯾﺪﺟ ﺖﻟﻭﺩ ﺭﺩ ﺖﮐﺮﺷ ﻪﺑ ﻞﯾﺎﻣ\nﻦﺘﻓﺎﯾ ،ﺪﻫﺩﯽﻤﻧ ﯽﺳﺎﯿﺳ ﻒﯾﺍﺮﻇ ﻪﺑ ﯽﻧﺍﺪﻨﭼ ﺖﯿﻤﻫﺍ ﯼﺭﻻﺎﺳﻥﺍﻮﯾﺩ\nﻢﯾﮊﺭ ﻦﯾﺍ ﯼﺯﺎﺑﺐﺷﻪﻤﯿﺧ ﮏﺳﻭﺮﻋ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﺷﺎﺑ ﻞﯾﺎﻣ ﻪﮐ ﯼﺩﺮﻓ\nﻪﮐ ﺪﻧﺭﺍﺩ ﻥﺁ ﻢﯿﺑ ﯼﺭﺎﯿﺴﺑ .ﺖﺳﺍ ﺮﺗﺭﺍﻮﺷﺩ ﺭﺎﯿﺴﺑ ﺪﻨﮐ ﻞﻤﻋ ﺪﯾﺪﺟ\nﯽﻟﺎﺣ ﺭﺩ ،ﺪﺷﺎﺑ ﺪﯾﺪﺟ ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﮏﯾ ﻪﯿﻠﻋ ﺕﺪﺷ ﻪﺑ ﯽﻣﻮﻤﻋ ﯼﺃﺭ\nﺖﻟﻭﺩ ﻪﻧﻮﮔﺮﻫ ﯼﺮﺒﻫﺭ ﻩﺪﯾﺍ ﺎﺑ ﯼﺮﮑﻓ ﺮﻈﻧ ﺯﺍ ﺮﮕﯾﺩ ﯽﺧﺮﺑ ﻪﮐ\nﯽﺧﺮﺑ ﮏﻤﮐ ﺎﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻔﻟﺎﺨﻣ «ﻩﺪﻧﺎﺸﻧﺖﺳﺩ»\n،ﺎﻫﻩﺪﻋﻭ ﻭ ﺎﻫﺪﯾﺪﻬﺗ ﺯﺍ ﯽﺒﯿﮐﺮﺗ ﺯﺍ ﺲﭘ ﻭ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ\n،ﯼﺩﻮﺒﻬﺑ ﻪﺟﺍﻮﺧﺩﻮﻤﺤﻣ ﺪﻧﺪﺷ ﻖﻓﻮﻣ ﺱﻭﺭ ﻥﺍﺮﮕﻧ ﺕﺪﺷ ﻪﺑ ﻥﺍﺭﻮﻣﺄﻣ\nﺍﺭ ﯽﻫﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﯼﺍﺩﺭ ﻪﮐ ﺪﻨﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ،ﯼﺪﺟ ﻪﺘﺴﺟﺮﺑ ﺮﺒﻫﺭ\nﺖﯾﺎﻤﺣ ﺎﺑ .ﺪﻨﮐ ﻦﺗ ﺮﺑ ﺪﯾﺪﺟ ﺖﻗﻮﻣ ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ\nﺮﻈﻧ ﻪﺑ ﻦﺷﻭﺭ ﺪﯾﺪﺟ ﻪﻧﺎﻫﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻩﺪﻨﯾﺁ ،ﻭﺍ (ﻪﻧﻮﮔﺕﺮﺘﻓ)\n.ﺪﺳﺭﯽﻣ"
+ bukhara_events.707.a: "!ﺩﻮﺷ ﺭﺍﻮﻤﻫ ﻦﺷﻭﺭ ﯼﺍﻩﺪﻨﯾﺁ ﯼﺍﺮﺑ ﻩﺍﺭ ﺎﺗ ﺪﯿﻨﮐ ﻊﻄﻗ ﺍﺭ ﮏﺸﺧ ﯼﺎﻫﺏﻮﭼ"
+
+ bukhara_events.708.t: "ﻥﺎﺘﺴﮐﺮﺗ ﺭﺩ ﺎﻣ ﺪﯾﺪﺟ ﻢﯾﮊﺭ"
+ bukhara_events.708.d: "ﺮﯿﻣﺍ ﻝﺰﻋ ﯼﺍﺮﺑ ﺩﻮﺧ ﺖﯾﺭﻮﻣﺄﻣ ﺭﺩ ﺎﻣ ،ﯼﺯﺎﺳﻩﺩﺎﻣﺁ ﯼﺭﺍﺪﻘﻣ ﺯﺍ ﺲﭘ\nﺖﯿﻘﻓﻮﻣ ﻪﺑ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﻭﺩ ﮏﯾ ﺎﺑ ﻥﺁ ﯽﻨﯾﺰﮕﯾﺎﺟ ﻭ\nﮒﺭﺰﺑ ﺱﺎﯿﻘﻣ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﻪﻧﻮﮔﺮﻫ .ﻢﯾﺍﻪﺘﻓﺎﯾ ﺖﺳﺩ ﯼﺍﻩﺩﺎﻌﻟﺍﻕﻮﻓ\nﺎﺗ ﻪﮐ ،ﮏﺑﺯﺍ ﺭﺍﺩﺮﺳ ،ﮏﯿﺑ ﻢﯿﻫﺍﺮﺑﺍ ﺎﺑ ﺎﻣ ﯼﺎﻫﺭﻮﻧﺎﻣ ﻪﯿﻠﻋ\nﻥﻭﺭﺩ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﺎﻫﺡﺎﻨﺟ ﺮﺘﺸﯿﺑ .ﺩﺮﻣ ،ﺪﯿﮕﻨﺟ ﻪﻈﺤﻟ ﻦﯾﺮﺧﺁ\nﺖﺤﺗ ﺎﻣ ﺪﯾﺪﺟ ﺪﺤﺘﻣ ﺖﻟﻭﺩ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﺖﻌﯿﺑ ،ﻖﺑﺎﺳ ﻦﯿﺸﻧﺮﯿﻣﺍ\nﻡﻼﻋﺍ ،ﯼﺪﺟ ﻪﺘﺴﺟﺮﺑ ﺮﮕﻨﺷﻭﺭ ،ﯼﺩﻮﺒﻬﺑ ﻪﺟﺍﻮﺧﺩﻮﻤﺤﻣ ﺖﻗﻮﻣ ﯼﺮﺒﻫﺭ\nﻪﺑ ﺖﺳﺍ ﺪﯿﻌﺑ ﻭ ﺖﺳﺍ ﻩﺩﺍﺯﺁ ﯼﺩﺮﻓ ﯼﺩﻮﺒﻬﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺩﺮﮐ\nﯼﺍﺮﺑ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺭﻮﺒﺠﻣ ﻭﺍ ،ﺩﻮﺷ ﺎﻣ ﺕﺍﺭﻮﺘﺳﺩ ﻢﯿﻠﺴﺗ ﻞﻣﺎﮐ ﺭﻮﻃ\nﯼﺍﺮﺑ ﻭﺍ ﻑﺪﻫ ﻭ ﺪﻨﮐ ﺎﮑﺗﺍ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻪﺑ ﺩﻮﺧ ﻢﯾﮊﺭ ﺯﺍ ﺖﯾﺎﻤﺣ\nﻭﺍ ﺮﮔﺍ .ﺖﺳﺍ ﻮﺴﻤﻫ ﺎﻣ ﻑﺍﺪﻫﺍ ﺎﺑ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﻪﻘﻄﻨﻣ ﯼﺯﺎﺳﻥﺭﺪﻣ\nﺭﺎﺘﺳﺍﻮﺧ ﯽﮔﺩﺎﺳ ﻪﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ ،ﺩﻮﺷ ﺖﺑﺎﺛ ﻩﺪﻧﺰﻐﻟ ﺪﺣ ﺯﺍ ﺶﯿﺑ\nﺩﺮﻓ ﺎﺗ ﻢﯾﻮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﺭﺩ ﺕﺎﺑﺎﺨﺘﻧﺍ ﯼﺭﺍﺰﮔﺮﺑ\nﺭﻮﻃﻥﺎﻤﻫ .ﻢﯿﻧﺎﺳﺮﺑ ﺕﺭﺪﻗ ﻪﺑ ﺍﺭ ﯼﺮﺗﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﻭ ﺪﯾﺪﺟ ﯽﻣﻮﺑ\nﺏﻮﻨﺟ ﺭﺩ ﻦﯿﺸﯿﭘ ﺪﺤﺘﻣ ﻭ ﺪﻨﻤﺷﺯﺭﺍ ﻞﺋﺎﺨﺣ ﺭﻮﺸﮐ ﮏﯾ ﺎﻣ ،ﺖﺴﻫ ﻪﮐ\nﻞﺑﻭﺭ ﻭ ﻊﺑﺎﻨﻣ ﺯﺍ ﯽﮐﺪﻧﺍ ﺭﺎﯿﺴﺑ ﻪﻨﯾﺰﻫ ﺎﺑ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ\nﺎﯾﺁ ﻪﮐ ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻥﺎﺸﻧ ﻥﺎﻣﺯ ﻂﻘﻓ ،ﻪﺘﺒﻟﺍ .ﻥﺎﻣﺩﻮﺧ ﺐﻧﺎﺟ ﺯﺍ\nﺎﯾ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺶﺷﺯﺭﺍ ﺯﺍ ﺮﺗﺯﺎﺳﺮﺳﺩﺭﺩ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻦﯾﺍ\nﮏﯾ ﯼﺎﻫﺵﺍﺩﺎﭘ ﯽﮔﺩﺎﺳ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ﻥﺎﯿﻣ ﻦﯾﺍ ﺭﺩ ﺎﻣﺍ ،ﺮﯿﺧ\n.ﻢﯿﻨﮐ ﻭﺭﺩ ﺍﺭ ﻩﺪﺷﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﺏﻮﺧ ﯼﺎﺗﺩﻮﮐ"
+ bukhara_events.708.a: "!ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﺮﺗﯽﻘﻄﻨﻣ ﯼﺍﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ"
+
+ bukhara_events.709.t: "ﻉﻮﺒﻄﻣﺎﻧ ﻪﻧﺎﮔﻭﺩ"
+ bukhara_events.709.d: "ﻭ ﯽﻧﺎﻓﻮﻃ ﻢﻫ ﺎﻣ ﺪﯾﺪﺟ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﻭﺩ ﺲﯿﺳﺄﺗ ﺯﺍ ﺲﭘ ﯼﺎﻫﻪﺘﻔﻫ\nﺎﻫﺏﺎﺘﮐ ﺯﺍ ﯽﻔﻠﺘﺨﻣ ﯽﻧﺎﺘﺳﺎﺑ ﻦﯿﻧﺍﻮﻗ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺰﯿﮕﻧﺍﻥﺎﺠﯿﻫ ﻢﻫ\nﺯﺍ ﯼﺍﻩﺯﺎﺗ ﯼﺍﻮﻫ ﻭ ﺪﻧﺍﻩﺪﺷ ﻪﯿﻔﺼﺗ ﻒﻟﺎﺨﻣ ﺕﺎﻣﺎﻘﻣ ،ﺪﻧﺍﻩﺪﺷ ﻑﺬﺣ\nﻥﺁ ﺯﺍ ﻪﮐ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺏﺰﺣ .ﺩﺭﺍﺩ ﻥﺎﯾﺮﺟ ﺎﻀﻓ ﺭﺩ ﺕﺎﺣﻼﺻﺍ\nﻝﺮﺘﻨﮐ ،ﺖﺳﺍ ﻩﺩﺍﺩ ﻡﺎﻧ ﺮﯿﯿﻐﺗ ﻥﺎﺘﺴﮐﺮﺗ ﻥﺎﻧﺍﻮﺟ ﺏﺰﺣ ﻪﺑ ﻥﺎﻣﺯ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﯿﺒﺜﺗ ﺖﻣﻮﮑﺣ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻪﻠﭘ ﺮﺑ ﺍﺭ ﺩﻮﺧ\nﯼﺎﻫﺡﺎﻨﺟ ﻥﺎﯿﻣ ﯽﻃﺎﺘﺤﻣ ﯽﺠﻧﺎﯿﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﯼﺩﻮﺒﻬﺑ ﻪﺟﺍﻮﺧﺩﻮﻤﺤﻣ\nﻦﯾﺍ ﺪﻨﻫﺩﯽﻣ ﺢﯿﺟﺮﺗ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ،ﺪﻨﮐﯽﻣ ﻞﻤﻋ ﻝﺍﺮﺒﯿﻟ ﺶﺒﻨﺟ ﻒﻠﺘﺨﻣ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﯿﺒﺑ ﺎﻫﺭ ﻪﯿﺳﻭﺭ ﺫﻮﻔﻧ ﺯﺍ ﺍﺭ ﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ\nﻝﺎﻤﻋﺍ ﯼﺍﺮﺑ ﺩﻮﺧ ﻑﺍﺪﻫﺍ ﺭﺩ ﯼﺍﻩﺩﺎﻌﻟﺍﻕﻮﻓ ﺖﻓﺮﺸﯿﭘ ﺎﻫﺱﻭﺭ ﺩﻮﺧ\nﺯﺍ ﯽﮑﭼﻮﮐ ﻩﻭﺮﮔ ﻥﺎﯿﻣ ﺭﺩ ﺖﯾﺎﻤﺣ ﻭ ﺪﻧﺍﻪﺘﺷﺍﺩ ﯼﺭﻮﻬﻤﺟ ﺮﺑ ﻝﺮﺘﻨﮐ\nﻮﮑﺴﻣ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺵﺭﻭﺮﭘ ﺍﺭ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻝﺎﮑﯾﺩﺍﺭ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ\nﺪﯿﻠﻘﺗ ﺭﺩ ﺪﯾﺎﺑ ﻥﺎﺘﺴﮐﺮﺗ ﻪﮐ ﺪﻨﻧﺍﺩﯽﻣ ﯽﯾﺍﺮﮔﻥﺭﺪﻣ ﺯﺍ ﯽﯾﻮﮕﻟﺍ ﺍﺭ\nﺮﯿﺛﺄﺗ ﺖﺤﺗ ﯼﺪﺣ ﺎﺗ ﻪﮐ ،ﺕﺮﻄﻓ ﻑﻮﺋﺮﻟﺍﺪﺒﻋ .ﺪﻨﮐ ﺵﻼﺗ ﻥﺁ ﺯﺍ\n،ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ ﯽﻧﺎﻤﺜﻋ ﻥﺍﻮﺟ ﯼﺎﻫﮎﺮﺗ ﺶﺒﻨﺟ ﺎﺑ ﺩﻮﺧ ﺕﺎﯿﺑﺮﺠﺗ\nﺱﺎﺴﺣﺍ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻞﯾﺪﺒﺗ ﯽﻧﺎﺴﮐ ﯼﺍﺮﺑ ﯽﯾﺎﯾﺭﺩ ﺱﻮﻧﺎﻓ ﻪﺑ\n،ﺪﻨﺘﺴﻫ ﻭﺭﻪﻧﺎﯿﻣ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﯼﺪﺟ ﯽﻤﯾﺪﻗ ﺩﺭﺎﮔ ﻭ ﯼﺩﻮﺒﻬﺑ ﺪﻨﻨﮐﯽﻣ\nﻪﺑ ﻪﯿﺳﻭﺭ ﯽﻨﻤﺿ ﺖﯾﺎﻤﺣ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﻥﺍﻮﺟ ﯼﺎﻫﻪﭼﻮﻧ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻭ\nﯼﺎﻫﺖﺴﭘ ﻭ ﻪﻨﯿﺑﺎﮐ ﯽﺳﺮﮐ ﻦﯾﺪﻨﭼ ﻭ ،ﺪﻧﺍﻪﺘﻓﺎﯾ ﻩﺪﯿﺸﮐ ﻻﺎﺑ ﺖﻋﺮﺳ\nﻥﺎﯾﺍﺮﮔﯽﻠﻣ ﺯﺍ ﺪﯾﺪﺟ ﮏﯿﻠﮐ ﻦﯾﺍ ﯼﺍﺮﺑ ﺍﺭ ﯼﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﯽﺗﺎﯿﺣ\nﺭﺩ ﻭﺭﻪﻧﺎﯿﻣ ﻭ ﯽﻗﺮﺘﻣ ﯼﺎﻫﯼﺪﺟ ،ﻪﺘﺒﻟﺍ .ﺪﻧﺍﻩﺩﺮﮐ ﻦﯿﻤﻀﺗ ﺪﯾﺪﺟ\nﺎﻋﺩﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺖﻣﻭﺎﻘﻣ ﻪﺘﻓﺮﮔ ﻥﺎﺟ ﻩﺯﺎﺗ ﺶﺒﻨﺟ ﻦﯾﺍ ﺮﺑﺍﺮﺑ\nﺭﺩ ﻪﯿﺳﻭﺭ ﻢﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﻪﻠﺧﺍﺪﻣ ﻩﺪﻨﻫﺩﻥﺎﺸﻧ ﺎﻫﻥﺁ ﻪﮐ ﺪﻨﻨﮐﯽﻣ\nﻂﺳﻮﺗ ﻒﻠﺘﺨﻣ ﯼﺎﻫﺖﺴﭘ ﻪﮐ ﯽﯾﺎﺠﻧﺁ ﺯﺍ .ﺪﻨﺘﺴﻫ ﯼﺭﻮﻬﻤﺟ ﯼﺭﺍﺩﺖﻣﻮﮑﺣ\nﺮﭘ «ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﺮﻈﻧ ﺯﺍ ﺭﺍﺩﺎﻓﻭ» ﻥﺎﯿﻣﻮﺑ ﺎﺑ ﺱﻭﺭ ﻥﺍﺭﻮﻣﺄﻣ\nﻭ - ﺖﺳﺍ ﻩﺪﺷ ﺮﺗﯼﻮﻗ ﻭ ﺮﺗﯼﻮﻗ ﺖﻟﻭﺩ ﻝﺩ ﺭﺩ ﯽﺘﻟﻭﺩ ،ﺩﻮﺷﯽﻣ\nﻒﻠﺘﺨﻣ ﻭ ﻪﯿﺳﻭﺭ ﺖﯾﺎﻤﺣ ﺖﺤﺗ ﺪﺷﺭﺍ ﻥﺍﺮﺴﻓﺍ ﻥﺎﯿﻣ ﯽﮕﻧﺎﮔﻭﺩ\n،ﺪﻨﻫﺩﯽﻣ ﺵﺭﺍﺰﮔ ﺎﻫﻥﺁ ﻪﺑ ﺍﺮﻫﺎﻇ ﻪﮐ ﯽﻤﯾﺪﻗ ﺩﺭﺎﮔ ﯼﺎﻫﺖﺴﯿﻟﺁﻩﺪﯾﺍ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺎﺑ ﺡﺎﻨﺟ ﻭﺩ ﻦﯾﺍ ،ﺩﻮﺧ ﻪﺑﻮﻧ ﻪﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺎﺠﯾﺍ\nﺪﺤﺘﻣ ﺮﯿﻣﺍ ﻢﻠﻇ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﺭﺩ ﺩﻮﺧ ﮎﺮﺘﺸﻣ ﺕﺎﯿﺑﺮﺠﺗ ﻭ ﻑﺍﺪﻫﺍ\nﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﯼﺎﻫﺚﺤﺑ ﯼﺍﺮﺑ ﯼﺩﺎﯾﺯ ﯼﺎﻫﺖﺻﺮﻓ ﻪﺑ ﺮﺠﻨﻣ ﻪﮐ ،ﺪﻧﺍﻩﺪﺷ\n.ﺩﻮﺷﯽﻣ ﯽﺑﺰﺣﻭﺩ ﯽﺣﻼﺻﺍ ﯼﺎﻫﺵﻼﺗ ﻭ ﻪﻧﺎﺒﯿﺠﻧ"
+ bukhara_events.709.a: ".ﺎﻫﺭﻻﺎﺗ ﺭﺩ ﺎﻫﺪﻨﺨﺒﻟ ﺎﻣﺍ ،ﻪﯾﺎﺳ ﺭﺩ ﺎﻫﺮﺠﻨﺧ"
+
+ bukhara_events.710.t: "!ﯼﺭﻮﻬﻤﺟ ﻉﻮﻠﻃ"
+ bukhara_events.710.d: "ﻥﺎﻣﺪﯾﺪﺟ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﻭﺩ ﺲﯿﺳﺄﺗ ﻥﺎﻣﺯ ﺯﺍ ﻩﺪﺷﯼﺮﭙﺳ ﯼﺎﻫﻪﺘﻔﻫ\nﺎﻫﺏﺎﺘﮐ ﺯﺍ ﺭﺎﯿﺴﺑ ﻦﻬﮐ ﻦﯿﻧﺍﻮﻗ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺰﯿﮕﻧﺍﻥﺎﺠﯿﻫ ﺭﺎﯿﺴﺑ\nﺯﺍ ﯼﺍﻩﺯﺎﺗ ﯼﺍﻮﻫ ﻭ ﺪﻧﺍﻩﺪﺷ ﻪﯿﻔﺼﺗ ﻒﻟﺎﺨﻣ ﺕﺎﻣﺎﻘﻣ ،ﺪﻧﺍﻩﺪﺷ ﻑﺬﺣ\nﻪﺑ ﻥﻮﻨﮐﺍ ﻪﮐ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺏﺰﺣ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺮﭘ ﺍﺭ ﺎﻀﻓ ﺕﺎﺣﻼﺻﺍ\nﻥﺎﮐﺭﺍ ﺮﺑ ﺍﺭ ﺩﻮﺧ ﻂﻠﺴﺗ ،ﻩﺩﺍﺩ ﻡﺎﻧ ﺮﯿﯿﻐﺗ ﻥﺎﺘﺴﮐﺮﺗ ﻥﺎﻧﺍﻮﺟ ﺏﺰﺣ\nﻥﺍﻮﻨﻋ ﻪﺑ ﯼﺩﻮﺒﻬﺑ ﻪﺟﺍﻮﺧﺩﻮﻤﺤﻣ ﻭ ﻩﺩﺮﮐ ﻢﯿﮑﺤﺗ ﺖﻣﻮﮑﺣ ﻒﻠﺘﺨﻣ\nﻢﻠﻋ ﺪﻗ ﻝﺍﺮﺒﯿﻟ ﺶﺒﻨﺟ ﻒﻠﺘﺨﻣ ﯼﺎﻫﺡﺎﻨﺟ ﻥﺎﯿﻣ ﯼﺭﺍﻮﺘﺳﺍ ﯽﺠﻧﺎﯿﻣ\nﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﻦﯾﺍ ﺪﻧﺩﺍﺩﯽﻣ ﺢﯿﺟﺮﺗ ﺎﻫﻥﺁ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ؛ﺖﺳﺍ ﻩﺩﺮﮐ\nﻪﺑ ﻪﮐ ﯽﯾﺎﻫﯼﺪﺟ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﻨﻨﯿﺒﺑ ﻪﯿﺳﻭﺭ ﺫﻮﻔﻧ ﺯﺍ ﺎﻫﺭ ﺍﺭ\nﻭﺍ ﻥﺎﻣﺮﻓ ﻪﺑ ﻦﺗ ﺮﯿﻣﺍ ﺖﻣﻮﮑﺣ ﺮﺘﭼ ﺮﯾﺯ ﺕﺎﺣﻼﺻﺍ ﺩﺎﺠﯾﺍ ﺪﯿﻣﺍ\nﺍﺮﯾﺯ ،ﺪﻧﺍﻪﺘﻓﺎﯾ ﻩﺪﯿﭽﯿﭘ ﯽﺘﯿﻌﺿﻭ ﺭﺩ ﺍﺭ ﺩﻮﺧ ،ﺪﻧﺩﻮﺑ ﻩﺩﺍﺩ\n.ﺪﻧﺮﺑﯽﻣ ﻩﺮﻬﺑ ﺩﻮﺧ ﯽﺘﻨﻄﻠﺳﺪﺿ ﻪﻘﺑﺎﺳ ﺯﺍ ﻥﺎﺷﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﻥﺍﺭﺩﺍﺮﺑ\nﯼﺎﻫﻝﺍﺮﺒﯿﻟ ﻦﯾﺍ ﻊﻓﺍﺪﻣ ﺶﻘﻧ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺮﺘﺸﯿﺑ ﺯﻭﺭﻪﺑﺯﻭﺭ ﯼﺩﻮﺒﻬﺑ\nﺖﺤﺗ ﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﯼﺎﻫﺡﺎﻨﺟ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻪﺘﻓﺎﯾ «ﯽﻤﯾﺪﻗ ﺩﺭﺎﮔ»\nﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺪﻣﺁ ﺩﺮﮔ ،ﺕﺮﻄﻓ ﻑﻮﺋﺮﻟﺍﺪﺒﻋ ،ﺭﺍﺪﻣﺎﻧ ﺢﻠﺼﻣ ﯼﺮﺒﻫﺭ\nﺮﺑ ﯼﺪﻣﺁﺭﺩ ﺶﯿﭘ ،ﺪﺷﺭ ﯼﺎﻫﺩﺭﺩ ﻦﯾﺍ ﺍﺩﺎﺒﻣ ﺪﻨﻧﺍﺮﮕﻧ ﯽﺧﺮﺑ ﻪﮐ\n،ﺪﺷﺎﺑ ﻥﺎﺘﺴﮐﺮﺗ ﻥﺎﻧﺍﻮﺟ ﻥﺎﯿﻣ ﺭﺩ ﯽﺣﺎﻨﺟ ﮎﺎﻧﺮﻄﺧ ﺏﺎﻌﺸﻧﺍ\nﺰﮐﺮﻤﺘﻣ ﯼﺎﻫﻩﺮﻬﭼ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ ﻪﮐ ﺪﻧﺭﺍﺩ ﻥﺎﻋﺫﺍ ﻥﺎﺷﺮﺘﺸﯿﺑ\nﺭﺩ ﺏﺰﺣ ﻪﮐ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ،ﺕﺮﻄﻓ ﻭ ﯼﺩﻮﺒﻬﺑ ﻪﻠﻤﺟ ﺯﺍ ،ﻪﺤﻟﺎﺼﻣ ﺮﺑ\nﻥﺎﺘﺴﮐﺮﺗ ﻥﺎﻧﺍﻮﺟ ﺏﺰﺣ .ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﺪﺤﺘﻣ ﻩﺪﻨﯾﺁ ﯼﺎﻫﻝﺎﺳ\nﺍﺭ ﯽﻧﻼﮐ ﯼﺎﻫﺡﺮﻃ ،ﯽﺘﻣﻮﮑﺣ ﯼﺎﻫﺩﺎﻬﻧ ﺮﺑ ﺩﻮﺧ ﻂﻠﺴﺗ ﻢﯿﮑﺤﺗ ﺎﺑ\n.ﺪﻨﮐﯽﻣ ﻦﯾﻭﺪﺗ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻩﺪﻨﯾﺁ ﺭﺩ ﻝﻮﺤﺗ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ"
+ bukhara_events.710.a: "!ﯼﺭﻮﻬﻤﺟ ﯼﺍﺮﺑ ﺍﺭﻮﻫ ﻪﺳ"
+
+ bukhara_events.711.t: "ﻦﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ ﻪﻠﺌﺴﻣ" #fires for RUS
+ bukhara_events.711.d: "ﻝﺍﻮﺳ ﮏﯾ ،ﺎﻣ ﺏﻮﻨﺟ ﺭﺩ ﺪﯾﺪﺟ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﮏﯾ ﺭﻮﻬﻇ ﺎﺑ\nﻞﮐ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ﻪﻠﺌﺴﻣ :ﺖﺳﺍ ﻩﺪﺷ ﺡﺮﻄﻣ ﺰﯿﮕﻧﺍﻪﻗﺮﻔﺗ\nﻑﺮﺼﺗ ﺎﻣ ﺯﺍ ﺍﺭ ﻭﺮﻤﻠﻗ ﻼﻤﻋ ﻩﻮﯿﺧ 1929 ﻝﺎﺳ ﺭﺩ .ﻦﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ\nﻥﺎﯿﻣ ﺭﺩ ﺏﻮﺒﺤﻣ ﻡﺍﺪﻗﺍ ﮏﯾ ﻦﯾﺍ ﻪﮐ ﺩﺮﮐ ﻑﺍﺮﺘﻋﺍ ﺪﯾﺎﺑ ﻭ ﺩﺮﮐ\nﯽﯾﺍﺪﺟ ﻦﯾﺍ ﻪﮐ ﺪﺷﺎﺑ ﺮﺗﻪﻧﻼﻗﺎﻋ ﺪﯾﺎﺷ .ﺩﻮﺑ ﺎﺠﻧﺁ ﯽﻠﺤﻣ ﻡﺩﺮﻣ\n[BUK.GetNameDef] ﻪﺑ ﺍﺭ ﻥﺁ ﻭ ﻢﯿﻨﮐ ﯽﻧﻮﻧﺎﻗ ﺍﺭ ﻦﯿﭙﺳﺎﮐﺲﻧﺍﺮﺗ ﻞﮐ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ\n.ﻢﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ"
+ bukhara_events.711.a: ".ﺪﻧﺭﺍﺩ ﺍﺭ ﺶﺘﻗﺎﯿﻟ ﺎﻫﻥﺁ"
+ bukhara_events.711.b: ".ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﯽﺳﻭﺭ"
+### Fired by Focus ###
+
+ bukhara_events.1000.t: "ﻥﺎﮑﻟﺎﻣﻩﺩﺮﺧ ﺎﺑ ﺮﺳﺩﺭﺩ"
+ bukhara_events.1000.d: "ﯼﺯﺭﻭﺎﺸﮐ ﯽﺿﺍﺭﺍ ﻭ ﻉﺭﺍﺰﻣ ﻕﺎﻔﺗﺍ ﻪﺑ ﺐﯾﺮﻗ ﺖﯾﺮﺜﮐﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻥﺍﺭﺍﺩﻦﯿﻣﺯ ﺯﺍ ﯼﺍﻩﺪﯾﺰﮔﺮﺑ ﻩﻭﺮﮔ ﻪﺑ the ﻖﻠﻌﺘﻣ ﺎﻣ ﻭﺮﻤﻠﻗ ﺭﺩ\nﺭﺩ ﻪﮐ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ﻥﺎﻤﻠﺴﻣ ﻥﺍﺯﺭﻭﺎﺸﮐ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ،ﺖﺳﺍ ﺪﻨﻤﺗﻭﺮﺛ\nﺵﻼﺗ ﺎﻘﺑ ﯼﺍﺮﺑ ﯽﺳﻭﺭ ﯼﺎﻫﺖﮐﺮﺷ ﻭ ﻪﺒﺨﻧ ﺭﺎﺠﺗ ﺖﺑﺎﻗﺭ ﺎﺑ ﻪﻬﺟﺍﻮﻣ\nﻭ ﮒﺭﺰﺑ ﻥﺍﺯﺭﻭﺎﺸﮐ ﯼﺎﻫﺭﺍﺩﻮﻤﻧ ﻂﺧ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﻨﮐﯽﻣ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ ﯼﺍﺮﺑ ،ﺖﺳﺍ ﺶﯾﺍﺰﻓﺍ ﻪﺑ ﻭﺭ ﺮﯿﻣﺍ ﺖﻟﻭﺩ ﺭﺩ ﻥﺎﺸﻧﺎﺘﺳﻭﺩ\nﺯﺍ ﺎﺑ ﺖﻤﯿﻗ ﺶﻫﺎﮐ ﮏﯾ ﺎﯾ ﻒﯿﻌﺿ ﺖﺷﺍﺩﺮﺑ ﮏﯾ ﺎﻬﻨﺗ ﺎﻫﻥﺁ ﻥﺍﺯﺭﻭﺎﺸﮐ\nﺯﺍ ﺎﯾ ﯽﺟﺭﺎﺧ ﻥﺎﮔﺪﻨﻫﺩﻡﺍﻭ ﻪﺑ ﺩﻮﺧ ﯼﺎﻫﻦﯿﻣﺯ ﻝﺮﺘﻨﮐ ﻥﺩﺍﺩ ﺖﺳﺩ\n.ﺪﻧﺭﺍﺩ ﻪﻠﺻﺎﻓ ،ﺪﻧﺍﻪﺘﺧﻭﺪﻧﺍ ﻪﮐ ﯼﺰﯿﭼﺎﻧ ﺯﺍﺪﻧﺍﺲﭘ ﺮﻫ ﻥﺩﺍﺩ ﺖﺳﺩ\nﺎﺗ ﺪﻧﺍﻩﺩﺮﮐ ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﯽﮕﻨﻫﺎﻤﻫ ﻪﺑ ﻉﻭﺮﺷ ﺍﺮﯿﺧﺍ ﻥﺍﺯﺭﻭﺎﺸﮐ ﻦﯾﺍ\n،ﺪﻨﻫﺩ ﺕﺎﺠﻧ ﯽﻫﺪﺑ ﺯﺍ ﺍﺭ ﺮﮕﯾﺪﮑﯾ ﻭ ﺪﻨﻨﮐ ﻡﺎﻏﺩﺍ ﺍﺭ ﺩﻮﺧ ﻊﺑﺎﻨﻣ\nﺏﺰﺣ ﮏﭼﻮﮐ ﯽﺿﺭﺍ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻝﺎﺑ ﻂﺳﻮﺗ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﻪﮐ ﯼﺍﻩﮊﻭﺮﭘ\nﺎﻣ ﺯﺍ ﻉﺭﺍﺰﻣ ﺯﺍ ﺎﻣ ﻥﺎﺘﺳﻭﺩ .ﺩﻮﺷﯽﻣ ﺖﯾﺎﻤﺣ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ\nﺝﺭﺎﺧ ﻝﺮﺘﻨﮐ ﺯﺍ ﺪﯾﺪﺟ ﺶﺒﻨﺟ ﻦﯾﺍ ﻪﮑﻨﯾﺍ ﺯﺍ ﻞﺒﻗ ﻪﮐ ﺪﻧﺍﻪﺘﺳﺍﻮﺧ\nﺎﺑ ﻥﺎﮑﻟﺎﻣﻩﺩﺮﺧ ﻦﯾﺍ ،ﻪﺘﺷﺬﮔ ﻦﯾﺍ ﺯﺍ - ﻢﯿﻨﮐ ﻪﻠﺧﺍﺪﻣ ،ﺩﻮﺷ\nﯽﮐﺍﺮﺘﺷﺍ ﯼﺎﻫﻪﯾﻭﺭ ﺯﺍ ﻭ ﺪﻨﻨﮐﯽﻣ ﺕﺮﺷﺎﻌﻣ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﻝﺎﮑﯾﺩﺍﺭ\nﺭﺩ ﯼﺩﻮﺧ ﺩﺍﺮﻓﺍ .ﺪﻨﻨﮐﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﻒﯿﻌﻀﺗ ﯼﺍﺮﺑ\nﻪﺑ ﻩﺩﺮﮐﺮﺳ ﮏﯾ ﯼﺮﯿﮕﺘﺳﺩ ﻪﮐ ﺪﻨﻫﺩﯽﻣ ﻥﺎﻨﯿﻤﻃﺍ ﺎﻣ ﻪﺑ ﺭﺎﺑﺭﺩ\nﻦﯾﺍ ﺎﺑ .ﺩﺭﺍﺩﯽﻣﺍﻭ ﺖﻋﺎﻃﺍ ﻪﺑ ﺍﺭ ﻥﺍﺮﮕﯾﺩ ﺖﻋﺮﺳ ﻪﺑ ﺩﺎﺴﻓ ﻥﺎﻐﻣﺭﺍ\nﺎﻣ ﻭﺮﻤﻠﻗ ﯼﺎﯾﺎﻘﺑ ﻦﯾﺮﺧﺁ ﺯﺍ ﻥﺎﻤﻠﺴﻣ ﺝﻮﺠﻟ ﻥﺍﺯﺭﻭﺎﺸﮐ ﻦﯾﺍ ،ﻝﺎﺣ\nﺶﯿﭘ ﺪﯾﺎﺑ ﺎﻣ ﻭ ﺖﺳﺍ ﻩﺪﯿﺳﺮﻧ ﺎﻫﻥﺁ ﻪﺑ ﻮﮑﺴﻣ ﯽﺳﺮﺘﺳﺩ ﻪﮐ ﺪﻨﺘﺴﻫ\nﻭﺩ ،ﻥﺎﻤﻧﺎﺘﺳﻭﺩ ﻦﺘﺷﺍﺩ ﻪﮕﻧ ﺩﺎﺷ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﻥﺩﺮﮐ ﯽﻧﺎﺑﺮﻗ ﺯﺍ\n.ﻢﯿﻨﮐ ﺮﮑﻓ ﺭﺎﺑ"
+ bukhara_events.1000.a: "ﺪﯿﻨﮐ ﻪﻔﺧ ﻪﻔﻄﻧ ﺭﺩ ﺍﺭ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﻦﯾﺍ"
+ bukhara_events.1000.b: "ﺪﯿﻨﮐ ﺎﻫﺭ ﺩﻮﺧ ﻝﺎﺣ ﻪﺑ ﺍﺭ ﻥﺍﺯﺭﻭﺎﺸﮐ ﻦﯾﺍ"
+
+ bukhara_events.1001.t: "ﻥﺍﺮﺴﻓﺍ ﺎﺑ ﺕﻼﮑﺸﻣ"
+ bukhara_events.1001.d: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﻭ ﯽﻧﺎﻤﺜﻋ ﺫﻮﻔﻧ ﺯﺍ ﯽﮑﭼﻮﮐ ﺭﺎﯿﺴﺑ ﯼﺎﯾﺎﻘﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﯼﺎﮐﺮﺷ ﺯﺍ ﺍﺭ ﺮﯿﺛﺄﺗ ﻦﯾﺮﺘﺸﯿﺑ ﺎﻣﺍ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺎﻣ ﺶﺗﺭﺍ ﺭﺩ\nﯼﻭﺭ ﺮﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﭘﺩﺭ ﻦﯾﺮﺗﻖﯿﻤﻋ ﻪﮐ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺎﻣ ﯽﺳﻭﺭ\nﺮﯿﻣﺍ ﺭﺎﺨﺘﻓﺍ ﻪﯾﺎﻣ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﯽﻤﺋﺍﺩ ﺶﺗﺭﺍ ﯼﺎﻫﺪﺣﺍﻭ\nﯼﺍﻪﻠﯿﺒﻗ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﻭﺮﯿﻧ ،ﺮﮕﯾﺩ ﯼﻮﺳ ﺯﺍ .ﺪﻧﺍﻪﺘﺷﺍﺬﮔ ،ﺪﻨﺘﺴﻫ\n،ﺪﻧﺍﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﺎﻣ ﺶﺗﺭﺍ ﻩﺩﻮﻟﺎﺷ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻥﺎﻣﺯ ﺯﺍ ﻪﮐ\nﻪﮐ ﯽﻃﺍﺮﻓﺍ ﺱﻭﺭ ﺪﺿ ﯼﺍﺮﮔﯽﺘﻨﺳ ﮏﯾ ،Bek ﻢﯿﻫﺍﺮﺑﺍ ﻩﺯﻮﺣ ﻖﻤﻋ ﺭﺩ\nﯼﺮﯿﮔﻮﻠﺟ ﺎﻫﻭﺮﯿﻧ ﻦﯾﺍ ﺭﺩ ﻮﮑﺴﻣ ﯽﻌﻗﺍﻭ ﺫﻮﻔﻧ ﻪﻧﻮﮔﺮﻫ ﺯﺍ ﻢﮑﺤﻣ\nﻢﯿﻫﺍﺮﺑﺍ ﻪﺘﻓﺎﯾ ﺎﻘﺗﺭﺍ ﻩﺯﺎﺗ ﺶﻘﻧ ﺎﺑ .ﺪﻧﺭﺍﺩ ﺭﺍﺮﻗ ،ﺖﺳﺍ ﻩﺩﺮﮐ\nﻝﺮﺘﻨﮐ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺵﻼﺗ ﻭﺍ ،ﻦﯿﺸﻧﺮﯿﻣﺍ Atalyk ﻥﺍﻮﻨﻋ ﻪﺑ Bek\nﻥﺎﯿﺑﺮﻣ ﻭ ﻥﺍﺮﻇﺎﻧ ﺖﺳﺩ ﺯﺍ ﺍﺭ Lashkarya ﯽﻤﺋﺍﺩ ﺶﺗﺭﺍ ﯼﺎﻫﺪﺣﺍﻭ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻪﺘﺷﺍﺪﻧ ﯽﻧﺍﺪﻨﭼ ﺖﯿﻘﻓﻮﻣ ﻪﮐ ،ﺪﻨﮐ ﺝﺭﺎﺧ ﯽﺳﻭﺭ\nﮓﻨﺟ ﻥﺍﺪﯿﻣ ﻪﺑ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺪﺣﺍﻭ ﻦﯾﺍ ﻦﺘﻓﺭ ﻩﮊﺭ ﯼﺍﺮﺑ ﺮﯿﺧﺍ ﻢﯿﻤﺼﺗ\nﺍﺭﺎﺨﺑ ﯽﻣﺎﻈﻧ ﻩﺎﮕﺘﺳﺩ ﺭﺩ ﺐﯿﻗﺭ ﻩﺎﮔﻭﺩﺭﺍ ﻭﺩ ﻦﯾﺍ ﯼﺍﺮﺑ ﯼﺮﮕﯾﺩ\nﻞﯾﺎﻤﺘﻣ Kushbeggi Nizamaddin Urganji ﻪﺑ ﻭ ﺖﺳﺍ ﻩﺪﺷ ﻞﯾﺪﺒﺗ\nﺪﻋﺎﻘﺘﻣ ﺍﺭ ﺮﯿﻣﺍ ﺪﻨﮐ ﺵﻼﺗ ﺮﮕﯾﺩ ﺭﺎﺑ ﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ ﻪﯿﺳﻭﺭ ﻪﺑ\nBek ﻢﯿﻫﺍﺮﺑﺍ .ﺪﻨﮐ ﺭﺎﻬﻣ ﺍﺭ ﺩﻮﺧ ﻪﻗﻼﻋ ﺩﺭﻮﻣ ﯼﺭﺎﮑﺷ ﮓﺳ ﻪﮐ ﺪﻨﮐ\nﻭﺭ ﺶﯿﭘ ﻩﮊﺭ ﺭﺩ ﺪﯾﺎﺒﻧ ﯽﺳﻭﺭ ﻪﻌﺒﺗ ﭻﯿﻫ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺎﺿﺎﻘﺗ\nﺮﯿﻣﺍ ﮏﯾﺩﺰﻧ ﺎﺠﮐ ﭻﯿﻫ ﺭﺩ ﺪﯾﺎﺒﻧ ﯽﺳﻭﺭ ﭻﯿﻫ ﻭ ،ﺪﻨﮐ ﯽﯾﺎﻤﯿﭙﻫﺍﺭ\n.ﺪﻨﮐﯽﻣ ﺎﺷﺎﻤﺗ ﺍﺭ ﯽﻠﻣ ﺕﺭﺪﻗ ﺶﯾﺎﻤﻧ ﻦﯾﺍ ﻭﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺪﻨﯿﺸﻨﺑ\nﻦﯿﻫﻮﺗ ﯽﻣﺍﺪﻗﺍ ﻦﯿﻨﭼ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﺭﺍﺪﺸﻫ Kushbeggi ،ﻪﺘﺒﻟﺍ\nﻦﯾﺍ ﺮﺑ ﻩﻭﻼﻋ ﻭ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﻦﯾﺮﺗﮏﯾﺩﺰﻧ ﻪﺑ ﯼﺪﺟ\nﺯﺍ ﺎﻣ ﺢﻟﺎﺻ ﺮﺘﻤﮐ ﯼﺎﻫﺪﺣﺍﻭ ﻥﺩﺮﮐ ﺍﺪﺟ ﺭﺩ ﯽﺗﻼﮑﺸﻣ ﺖﺳﺍ ﻦﮑﻤﻣ\n،ﻪﺘﺷﺬﮔ ﻦﯾﺍ ﺯﺍ - ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺩﻮﺟﻭ ﯽﺳﻭﺭ ﻩﺪﯾﺩ ﺵﺯﻮﻣﺁ ﻥﺍﺮﺴﻓﺍ\n.ﺪﻨﮐ ﻩﺎﺒﺘﺷﺍ ﺖﻬﺟ ﺭﺩ ﯽﯾﺎﻤﯿﭙﻫﺍﺭ ﻪﺑ ﻉﻭﺮﺷ ﯽﺴﮐ ﻢﯿﻫﺍﻮﺧﯽﻤﻧ ﺎﻣ"
+ bukhara_events.1001.a: "ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﺐﯿﮐﺮﺗ ﻦﯾﺍ ﺭﺩ ﺍﺭ ﺱﻭﺭ ﻥﺎﻧﺎﻤﻬﻣ ﻭ ﻥﺍﺭﻭﺎﺸﻣ"
+ bukhara_events.1001.b: "!ﻪﯿﺳﻭﺭ ﻝﺮﺘﻨﮐ ﻪﻧ ،ﺖﺳﺍ ﺍﺭﺎﺨﺑ ﺭﺍﺪﺘﻗﺍ ﯼﺍﺮﺑ ﯽﻨﺸﺟ ﻦﯾﺍ"
+
+ bukhara_events.1002.t: "ﺪﻨﮐﯽﻣ ﺩﺎﺴﻓ ﯼﺎﻋﺩﺍ ﻖﻟﺎﻃﺁ"
+ bukhara_events.1002.d: "،ﺩﻮﺷﯽﻣ ﻁﻮﺑﺮﻣ ﯽﺠﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﯽﮕﯿﺑﺵﻮﻗ ﻪﺑ ﻪﮐ ﺎﺠﻧﺁ ﺎﺗ\nﺭﺩ .ﺪﻨﮐﯽﻣ ﺭﺎﮐ ﺖﺳﺭﺩ ﺭﺎﺑ ﻭﺩ ﺯﻭﺭ ﺭﺩ ﻢﻫ ﺏﺍﺮﺧ ﺖﻋﺎﺳ ﮏﯾ ﯽﺘﺣ\nﺎﻣﺍ ،ﺩﺭﺍﺪﻧ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﻖﻟﺎﻃﺁ ﺎﺑ ﯼﺩﺎﯾﺯ ﮎﺍﺮﺘﺷﺍ ﻭﺍ ﻪﮐ ﯽﻟﺎﺣ\nﺕﺪﺷ ﻪﺑ ﯽﺘﻨﻄﻠﺳ ﺭﺎﺑﺭﺩ ﺯﺍ ﯽﻤﻬﻣ ﺮﺻﺎﻨﻋ ﻪﮐ ﺖﺳﺍ ﻖﻓﺍﻮﻣ ﺰﯿﻧ ﻭﺍ\nﻥﺎﻣﺯ ﺯﺍ ﻪﮐ ﻭﺍ ﺩﻮﺧ ﻩﺩﺍﻮﻧﺎﺧ ﻭ ﻥﺎﺘﺳﻭﺩ ،ﻪﺘﺒﻟﺍ .ﺪﻨﺘﺴﻫ ﺪﺳﺎﻓ\nﺪﻨﻤﺗﻭﺮﺛ ﯽﮐﺎﻨﺘﺸﺣﻭ ﺯﺮﻃ ﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ ﻥﺍﻮﻨﻋ ﻪﺑ ﺶﺑﺎﺼﺘﻧﺍ\nﻪﮐ ﺖﺴﯿﻧ ﻦﮑﻤﻣ ﻪﺟﻭ ﭻﯿﻫ ﻪﺑ - ﺪﻨﺘﺴﻫ ﺲﻧﺎﺷﺵﻮﺧ ﻂﻘﻓ ،ﺪﻧﺍﻩﺪﺷ\n.ﺪﺷﺎﺑ ﺪﺳﺎﻓ ﺮﯿﻣﺍ ﺭﻭﺎﺸﻣ ﻦﯾﺮﺗﺩﺎﻤﺘﻋﺍ ﺩﺭﻮﻣ\n\nﺍﺭ ﺩﻮﺧ ﻪﺟﻮﺗ ﺍﺮﯿﺧﺍ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ،ﯽﺠﻨﮔﺭﻭﺍ ﻦﯿﮑﺴﺗ ﻪﯾﺎﻣ\nﻥﺎﯿﻣﺎﺣ ﻭ ﺐﻠﻃﺡﻼﺻﺍ ﻥﺍﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﺖﺴﺳ ﺩﺎﺤﺗﺍ ﻪﺑ ﻑﻮﻄﻌﻣ ﺎﻤﯿﻘﺘﺴﻣ\nﻩﺩﺮﮐ ﺎﻫﺱﻭﺭ ﻭ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ ،ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ ﻥﺎﯿﻣ ﺭﺩ ﺎﻫﻥﺁ\nﯼﺍﺮﺑ ﺭﺩ ﻥﺩﺮﮐ ﺯﺎﺑ :ﺩﺮﯿﮕﺑ ﯽﻤﯿﻤﺼﺗ ﺪﯾﺎﺑ ﯽﮕﯿﺑﺵﻮﻗ .ﺖﺳﺍ\nﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﯽﺼﺨﺷ ﯼﺎﻫﻕﻭﺪﻨﺻ ﻭ ﺎﻫﻪﻣﺎﻧﺯﺍﺮﺗ ﺭﺩ ﺎﺗ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﺏﺍﺮﯿﺳ ﺖﻟﺍﺪﻋ ﻭ ﻥﻮﺧ ﯼﺍﺮﺑ ﺍﺭ ﻖﻟﺎﻃﺁ ﺶﻄﻋ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﺪﻫﺩ ﻥﻻﻮﺟ\nﺰﮐﺮﻤﺗ ﺯﺍ ﺪﻨﺘﺴﻫ ﮏﯾﺩﺰﻧ ﻭﺍ ﻪﺑ ﻪﮐ ﺍﺭ ﯽﻧﺎﺴﮐ ﺪﻧﺍﻮﺗﯽﻣ ﻭ ﺪﻨﮐ\n.ﺪﻫﺩ ﺕﺎﺠﻧ ﻪﺑﺎﺸﻣ\n\nﻪﮐ ﺖﺳﺍ ﺪﯿﻌﺑ ،ﺩﻮﺷ ﺯﺎﺑ ﺭﺩ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﯽﺿﺍﺭ ﺞﮐﺖﺳﺩ ﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﺪﻨﭼ ﻂﻘﻓ ﻥﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ ﻪﺑ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﻭ ﯽﮕﯿﺑﺵﻮﻗ ﺯﺍ ﺎﻓﺮﺻ ﻪﮐ ﺪﺷﺎﺑ ﯼﺮﺘﻬﺑ ﻩﺪﯾﺍ ﺖﺳﺍ ﻦﮑﻤﻣ .ﺩﻮﺷ\nﻪﺑ ﺍﺭ ﺩﺎﺴﻓ ﺩﺭﻮﻣ ﺭﺩ ﺮﯿﺧﺍ ﺕﺎﻘﯿﻘﺤﺗ ﻦﯾﺍ ﻝﺮﺘﻨﮐ ﻢﯿﻫﺍﻮﺨﺑ ﺵﺮﺘﻓﺩ\nﺎﺘﺒﺴﻧ ﺍﺭ ﺕﺎﻣﺎﻬﺗﺍ ﺪﻨﻫﺩ ﻩﺯﺎﺟﺍ ﯽﺠﻨﮔﺭﻭﺍ ﻪﺑ ﻭ ﺪﻧﺮﯿﮔ ﺖﺳﺩ\n.ﺩﺭﺍﺩ ﻪﮕﻧ ﺩﻭﺪﺤﻣ"
+ bukhara_events.1002.a: ".ﺪﻫﺩ ﻥﻻﻮﺟ ﻪﻧﺍﺩﺍﺯﺁ ﺪﯿﻫﺩ ﻩﺯﺎﺟﺍ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﻪﺑ"
+ bukhara_events.1002.b: ".ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﻩﺪﺷﻝﺮﺘﻨﮐ ﻭ ﺩﻭﺪﺤﻣ ﺍﺭ ﻦﯾﺍ"
+
+ bukhara_events.1003.t: "ﯼﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﺖﯿﻤﮐﺎﺣ ﻞﺋﺎﺴﻣ"
+ bukhara_events.1003.d: "،ﺎﻫﺱﻭﺭ ﮏﻤﮐ ﺎﺑ ﺮﯿﺧﺍ ﯼﺩﺎﺼﺘﻗﺍ ﻪﻌﺟﺎﻓ ﺎﺑ ﺩﺭﻮﺧﺮﺑ ﯼﺍﺮﺑ ﺎﻣ ﺪﻬﻌﺗ\nﺭﺩ .ﻥﺎﺒﻠﻃﺡﻼﺻﺍ - ﺖﺳﺍ ﻪﺘﺨﯿﮕﻧﺍﺮﺑ ﺍﺭ ﻩﺮﻈﺘﻨﻣﺮﯿﻏ ﯽﻧﺎﮑﻣ ﻢﺸﺧ\nﻖﻟﺎﻃﺁ ﯼﺍﺮﺑ ،ﺎﻣ ﺖﻟﻭﺩ ﻪﺑ ﻪﯿﺳﻭﺭ ﮏﻤﮐ ﻭ ﻪﻠﺧﺍﺪﻣ ﺩﺭﻮﻣ\nﺭﺩ ﺎﻣ ﻭﺮﻤﻠﻗ ﺭﺮﮑﻣ ﯼﺎﻫﺶﻧﺮﮐ ﺯﺍ ﻪﮐ ﺖﺳﺍ ﺞﯾﺍﺭ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﻪﮐ ﻥﺎﻣﺯ ﺮﻫ ﺎﻣﺍ ،ﺪﻨﮐ ﯽﺘﯾﺎﺿﺭﺎﻧ ﺯﺍﺮﺑﺍ ﻮﮑﺴﻣ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ ﺮﺑﺍﺮﺑ\nﺍﺪﺻ ﻦﯾﺮﺗﺪﻨﻠﺑ ﻝﺍﺮﺒﯿﻟ ﻥﺎﮕﺒﺨﻧ ،ﺪﻫﺩﯽﻣ ﻡﺎﺠﻧﺍ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﻭﺍ\nﺮﻬﻗ ﻭ ﻩﺩﺮﮐ ﺕﻮﮑﺳ ﻖﻟﺎﻃﺁ ،ﺩﺭﻮﻣ ﻦﯾﺍ ﺭﺩ .ﺪﻧﺭﺍﺩ ﻭﺍ ﻪﯿﻠﻋ ﺍﺭ\nﻩﺪﯾﺩﺎﻧ ﺩﺎﺼﺘﻗﺍ ﺕﺎﺠﻧ ﻊﻔﻧ ﻪﺑ ﺍﺭ ﺶﺗﺭﺍ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ\nﮏﯿﺗﺍﺮﮐﻮﻨﮑﺗ ﺫﻮﻔﻧ ﺕﺍﺮﻄﺧ ﺯﺍ ﺎﻫﻝﺍﺮﺒﯿﻟ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﻢﯾﺍﻪﺘﻓﺮﮔ\nﺍﺭ ﺭﻮﻄﺳ ﻦﯿﺑ ﯽﺴﮐ ﺮﮔﺍ ،ﻪﺘﺒﻟﺍ .ﺪﻨﻨﮐﯽﻣ ﺖﯾﺎﮑﺷ ﺖﻟﻭﺩ ﺭﺩ\nﯼﺍﺮﺑ ﺶﮐﺩﻭﺩ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﻦﯾﺍ ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ،ﺪﻧﺍﻮﺨﺑ\nﺯﺍ ﯼﺭﺩﺎﮐ ﯽﺼﺨﺷ ﯼﺎﻫﯽﺘﯾﺎﺿﺭﺎﻧ ﻪﺑ ﻥﺪﯿﺸﺨﺑ ﺖﯿﻋﻭﺮﺸﻣ\nﻝﺎﺣ ﺭﺩ ﻥﺎﺸﺗﻼﯿﻄﻌﺗ ﺪﻧﺪﻘﺘﻌﻣ ﻪﮐ ﺖﺴﯿﻧ ﯽﻣﻮﺑ «ﻥﺎﻧﺍﺩﺩﺎﺼﺘﻗﺍ»\nﻪﺘﮑﯾﺩ ﻖﺣ ﺎﻫﻥﺁ ﻪﺑ ﻝﻮﺒﻧﺎﺘﺳﺍ ﻭ ﺩﺍﺮﮔﻭﺮﺘﭘ ،ﻦﯿﻟﺮﺑ ﺭﺩ ﻞﯿﺼﺤﺗ\nﯼﺎﻄﻋﺍ ﺎﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ ،ﻪﺘﺒﻟﺍ .ﺪﻫﺩﯽﻣ ﺍﺭ ﻭﺮﻤﻠﻗ ﯼﺎﯿﺣﺍ ﻥﺩﺮﮐ\nﺩﻮﺧ ﯽﺳﻭﺭ ﻥﺎﺳﺎﻨﺷﺭﺎﮐ ﺎﺑ ﻥﺎﺒﻃﺎﺨﻣ ﻪﺑ ﺮﺗﻝﻮﺒﻗ ﻞﺑﺎﻗ ﻪﻧﻮﻤﻧ ﺪﻨﭼ\nﯼﺎﻀﻋﺍ ﯼﻮﺳ ﺯﺍ ﺕﺍﺩﺎﻬﻨﺸﯿﭘ ﯽﺧﺮﺑ ﺵﺮﯾﺬﭘ ﻪﺑ ﺎﻫﻥﺁ ﻥﺩﺮﮐ ﺭﻮﺒﺠﻣ ﻭ\nﻻﺎﻤﺘﺣﺍ ﻦﯾﺍ ﺪﻨﭼﺮﻫ ،ﻢﯿﻨﮐ ﻡﺍﺭﺁ ﺍﺭ ﺎﻫﺍﺪﺻ ﻦﯾﺍ ،ﺭﺎﺑﺭﺩ ﻪﻨﯾﺮﯾﺩ\nﯼﺍﺮﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻪﮐ ﺪﺷ ﺪﻫﺍﻮﺧ ﯽﻘﻠﺗ ﯽﻧﺎﺴﮐ ﯼﻮﺳ ﺯﺍ ﯽﻨﯿﻫﻮﺗ\n.ﺪﻨﻨﮐﯽﻣ ﺵﻼﺗ ﺖﻟﻭﺩ ﯽﺘﺸﮐ ﺡﻼﺻﺍ"
+ bukhara_events.1003.a: "ﺪﻨﻫﺩ ﺵﻮﮔ ﺎﻣ ﻥﺎﻧﺍﺩﺩﺎﺼﺘﻗﺍ ﻪﺑ ﺪﯿﻨﮐ ﻥﺎﺷﺭﻮﺒﺠﻣ"
+ bukhara_events.1003.b: "!ﺪﻨﻨﮑﺑ ﺍﺭ ﻥﺎﺷﺭﺎﮐ ﺎﻫﺱﻭﺭ ﺪﯾﺭﺍﺬﮕﺑ ﻭ ﺪﯾﺮﯿﮕﺑ ﻩﺪﯾﺩﺎﻧ ﺍﺭ ﻥﺎﮔﺪﻨﻨﮐﺮﻏﺮﻏ ﻦﯾﺍ"
+
+ bukhara_events.1004.t: "ﺎﻫﻥﻭﺭﺎﺑ ﺰﯾﺮﮔ"
+ bukhara_events.1004.d: "ﻭ ﻦﯾﺮﺗﻩﺪﺷﺖﻈﻓﺎﺤﻣ ﺯﺍ ﯽﺧﺮﺑ ،ﺮﯿﺧﺍ ﯼﺩﺎﺼﺘﻗﺍ ﯽﺷﺎﭘﻭﺮﻓ ﯽﭘ ﺭﺩ\nﺪﻨﺘﺴﻫ ﻦﯿﺸﻧﺮﯿﻣﺍ ﮎﺮﺗ ﻝﺎﺣ ﺭﺩ ﯽﺳﻭﺭ ﻉﺭﺍﺰﻣ ﻥﺎﺒﺣﺎﺻ ﻦﯾﺮﺗﺭﺍﺩﺎﻓﻭ\nﺵﺭﺍﺰﮔ ﺱﺎﺳﺍ ﺮﺑ .ﺪﻨﻨﮐ ﻮﺠﺑﺎﺠﺑ ﯼﺭﺩﺎﻣ ﺭﻮﺸﮐ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺖﺨﺑ ﺎﺗ\nﺮﯿﺧﺍ ﺩﻮﮐﺭ ﺯﺍ ﻞﺒﻗ ﻊﻗﺍﻭ ﺭﺩ ﺎﻫﺮﻏﺮﻏ ,ﺎﻣ ﻥﺎﻨﯿﭼﺮﺒﺧ ﺯﺍ ﯽﺧﺮﺑ\nﺎﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﺯﻭﺭ ﯼﺮﺘﺸﯿﺑ ﻥﺍﺭﺍﺩﻪﯾﺎﻣﺮﺳ ﺍﺮﯾﺯ ،ﺩﻮﺑ ﻩﺪﺷ ﺯﺎﻏﺁ\nﯼﺍﺪﺻ ﺎﺑ ﻭ ﺎﻫﺕﺪﻣ ﻪﮐ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﻖﻟﺎﻃﺁ ﺩﻮﻌﺻ ﻝﺎﺣ ﺭﺩ ﻩﺭﺎﺘﺳ\nﯼﺩﻮﺑﺎﻧ» ﻭ «ﺮﻓﺎﮐ ﯽﺟﺭﺎﺧ ﻦﯿﻃﺎﯿﺷ ﯽﻣﺎﻤﺗ ﮒﺮﻣ» ﺭﺎﺘﺳﺍﻮﺧ ﺪﻨﻠﺑ\n.ﺪﻧﺪﯾﺩﯽﻣ ﻩﺪﺷﻩﺭﺎﻤﺷ ،ﺩﻮﺑ «ﻦﻄﻗ ﺍﺪﺧﯽﺑ ﻉﺭﺍﺰﻣ\n\n،ﺪﻨﮐﯽﻤﻧ ﺖﻣﻮﮑﺣ ﺍﺭﺎﺨﺑ ﺮﺑ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﺖﺳﺍ ﺢﺿﺍﻭ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﺐﻠﺟ ﺩﻮﺧ ﻪﺑ ﺍﺭ ﺮﯿﻣﺍ ﻪﺟﻮﺗ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﺭﻮﻃ ﻪﺑ ﻭﺍ\nﯽﻧﺎﻣﺯ ﻪﭼ ﺪﻨﻨﮐ ﺐﺠﻌﺗ ﺎﺗ ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﻥﺁﺮﺑ ﺍﺭ ﺎﻫﺱﻭﺭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ\n،ﻪﺘﺒﻟﺍ .ﺩﻮﺷ ﻩﺎﺗﻮﮐ ﺍﺭﺎﺨﺑ ﺭﺩ ﻥﺎﺷﺭﻮﻀﺣ ﻥﺍﺭﻭﺩ ﺖﺳﺍ ﻦﮑﻤﻣ\nﻭ ﺪﻧﺍﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﮒﺭﺰﺑ ﻥﺍﺭﺍﺩﻦﯿﻣﺯ ﻕﺎﻔﺗﺍ ﻪﺑ ﺐﯾﺮﻗ ﺖﯾﺮﺜﮐﺍ\nﻪﺑ ﯼﺍﻩﺭﻭﺩ ﯼﺮﻔﺳ ﯽﺠﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﺎﻣ ﺭﺍﺩﺎﻓﻭ ﯽﮕﯿﺑﺵﻮﻗ\nﻥﺎﻨﯿﻤﻃﺍ ﺭﺍﺩﺎﻓﻭ ﻥﺎﻨﯾﺮﻓﺁﺭﺎﮐ ﻦﯾﺍ ﻪﺑ ﻭ ﻪﺘﺷﺍﺩ ﮒﺭﺰﺑ ﻉﺭﺍﺰﻣ\nﺪﻬﻌﺘﻣ ﺎﻫﻥﺁ ﻩﺎﻓﺭ ﻭ ﯽﯾﺎﻓﻮﮑﺷ ﻪﺑ ﻥﺎﻨﭽﻤﻫ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ\nﺯﺎﯿﻧ ﺎﻫﻥﺁ ﺪﻘﻧ ﻝﻮﭘ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﻪﮐ ﯽﻧﺎﻣﺯ ﻩﮋﯾﻭﻪﺑ ،ﻢﯿﺘﺴﻫ\n.ﻢﯾﺭﺍﺩ"
+ bukhara_events.1004.a: ".ﻢﯿﻔﺳﺄﺘﻣ ﻥﺎﺸﻨﺘﻓﺭ ﺯﺍ"
+
+ bukhara_events.1005.t: "ﻥﺍﺮﺴﻓﺍ ﻥﺎﯿﻣ ﺭﺩ ﺪﻨﻟﻭﺮﻏ"
+ bukhara_events.1005.d: "ﺖﻓﺎﯾﺭﺩ ﺩﻮﺧ ﺪﺷﺭﺍ ﻥﺍﺮﺴﻓﺍ ﺯﺍ ﻦﺗ ﻦﯾﺪﻨﭼ ﺯﺍ ﯼﺭﺎﻣﻮﻃ ﺍﺮﯿﺧﺍ ﺎﻣ\nﺎﻫﻝﺍﺪﻣ ﻥﺎﺸﻧﺎﺘﺳﺩﺮﯾﺯ ﻪﺑ ﺪﻧﺍﻩﺩﺮﮐ ﺖﺳﺍﻮﺧﺭﺩ ﻥﺁ ﺭﺩ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ\nﻩﺪﻋﻭ ﺎﻫﻥﺁ ﻪﺑ ﺶﯿﭘ ﻩﺎﻣ ﮏﯾ ﺎﻬﻨﺗ ﻪﮐ ﯼﺍﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﻪﻣﺎﻧﺮﯾﺪﻘﺗ ﻭ\nﺮﻃﺎﺧ ﯼﻼﺴﺗ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻫﺎﻘﺗﺭﺍ ﻦﯾﺍ .ﻢﯿﻨﮐ ﺎﻄﻋﺍ ،ﻢﯾﺩﻮﺑ ﻩﺩﺍﺩ\nﺮﻈﻧ ﻪﺑ ﻭ ﺪﺷ ﻪﺋﺍﺭﺍ ﻮﮔ ﻩﻭﺎﯾ ﯼﺎﻫﺩﺮﻣﺮﯿﭘ ﺯﺍ ﯽﺧﺮﺑ ﺮﯿﻘﺤﺗ ﯼﺍﺮﺑ\nﺮﺳ ﺮﺑ ﻥﺍﻮﺟ ﻥﺍﺯﺎﺑﺮﺳ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﺭﺎﺒﺘﻋﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﺪﺳﺭﯽﻣ\nﺎﻫﻥﺁ ﺎﯾﺁ .ﺪﻧﺍﻩﺩﺮﮐ ﯼﺪﻨﺒﻃﺮﺷ ﻩﺪﻨﯾﺁ ﯼﺪﻘﻧ ﺰﯾﺍﻮﺟ ﻭ ﺰﯾﺍﻮﺟ\nﺮﯿﺼﻘﺗ ؟ﻢﯿﺘﺴﻫ ﯼﺩﺎﺼﺘﻗﺍ ﯽﻧﺍﺮﯾﻭ ﻥﺎﯿﻣ ﺭﺩ ﺎﻣ ﻪﮐ ﺪﻨﻨﯿﺑﯽﻤﻧ\nﻥﺍﻮﺟ ﻥﺍﺮﺴﻓﺍ ﻪﺑ ﺍﺭ ﻝﻼﺟ ﻭ ﺞﻨﮔ ﻥﻼﮐ ﯼﺎﻫﻩﺪﻋﻭ ﻪﮐ ﺖﺳﺍ ﯼﺮﺴﻓﺍ\n.ﺪﻧﻮﺷﯽﻤﻧ ﻖﻘﺤﻣ ﺎﻫﻩﺪﻋﻭ ﻦﯾﺍ ﻪﮐ ﯽﻧﺎﻣﺯ ،ﺖﻟﻭﺩ ﻪﻧ ،ﺪﻫﺩﯽﻣ ﺩﻮﺧ\nﯼﺯﺍﺪﻧﺍﻢﺸﭼ ﻪﮐ ،ﺪﻨﻫﺩ ﺕﺭﻮﻗ ﺍﺭ ﺩﻮﺧ ﺭﻭﺮﻏ ﺪﯾﺎﺑ ﻩﮊﺭ ﯼﺍﺮﻣﺍ ﻦﯾﺍ\nﻑﻮﻔﺻ ﺵﻮﮔ ﺎﻫﻥﺁ ﻻﺎﻤﺘﺣﺍ ،ﺽﻮﻋ ﺭﺩ .ﺖﺳﺍ ﺖﻟﺎﺣ ﻦﯾﺮﺘﻬﺑ ﺭﺩ ﮎﻮﮑﺸﻣ\n،ﺩﺮﺑ ﺪﻨﻫﺍﻮﺧ ﺖﯾﺎﮑﺷ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﻪﺑ ﻭ ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﻡﻮﻤﺴﻣ ﺍﺭ\nﯼﺍﺮﺑ ﯽﺒﺳﺎﻨﻣ ﻪﻨﯿﻣﺯ ﯽﻟﺎﻣ ﻥﺍﺮﺴﻓﺍ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﺯﺍ ﺵﺮﻔﻨﺗ ﻪﮐ ﯽﺴﮐ\n،ﻦﯾﺍ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ .ﺖﺳﺍ ﻮﮔﻩﻭﺎﯾ ﻥﺍﺩﺮﻣﺮﯿﭘ ﺰﯿﮕﻧﺍﻢﻏ ﯼﺎﻫﻥﺎﺘﺳﺍﺩ\nﻪﺑ ،ﺖﺴﯿﻧ ﻪﺘﺧﺎﺳ ﺎﻣ ﺖﺳﺩ ﺯﺍ ﯼﺭﺎﮐ ﭻﯿﻫ ﻪﻤﻠﮐ ﯽﻌﻗﺍﻭ ﯼﺎﻨﻌﻣ ﻪﺑ\n.ﺎﻫﺭﻭﺮﻏ ﻦﯾﺍ ﺖﯾﻮﻘﺗ ﻊﻔﻧ ﻪﺑ ﯽﻧﺍﺮﯾﻭ ﺯﺍ ﺩﻮﺧ ﯽﺑﺎﯾﺯﺎﺑ ﻒﯿﻌﻀﺗ ﺰﺟ"
+ bukhara_events.1005.a: "ﺪﻨﻫﺩ ﺕﺭﻮﻗ ﺍﺭ ﺩﻮﺧ ﺭﻭﺮﻏ ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﺭﻮﺒﺠﻣ ﺎﻫﻥﺁ"
+
+ bukhara_events.1006.t: "[GetMonth] ﺕﺎﮐﺭﺍﺪﺗ ﺵﺭﺍﺰﮔ"
+ bukhara_events.1006.d: "ﺎﺑ ﻪﻧﺎﺤﻠﺴﻣ ﯼﺮﯿﮔﺭﺩ ﯼﺍﺮﺑ ﺩﻮﺧ ﯽﮔﺩﺎﻣﺁ ﺯﺍ ﺎﻣ ﺮﯿﺧﺍ ﺩﺪﺠﻣ ﯽﺳﺭﺮﺑ\nﯼﺍﺮﺑ ﯼﺭﺎﺑﻒﺳﺄﺗ ﺯﺮﻃ ﻪﺑ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﻥﺎﺸﻧ ﻥﺎﻤﻧﺎﮕﯾﺎﺴﻤﻫ\nﯼﺎﻫﺭﺎﺒﻧﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﻢﯿﺘﺴﯿﻧ ﻩﺩﺎﻣﺁ ﯽﻨﻠﻋ ﮓﻨﺟ ﮏﯾ ﺭﺩ ﯼﺮﯿﮔﺭﺩ\nﺎﻫﻪﺸﻘﻧ ﯼﻭﺭ ﻭ ﻩﺪﺷ ﺖﺳﺮﻬﻓ ﻪﺘﻓﺮﮔﺭﺎﺒﻏ ﯼﺎﻫﺏﺎﺘﮐ ﺭﺩ ﻪﮐ ،ﻩﺮﯿﺧﺫ\nﺭﺩ ﻪﮐ ﯽﯾﺎﻫﺡﻼﺳ ﺰﺟ ﻪﺑ ،ﺪﻨﺘﺴﻫ ﻪﻨﮑﺳ ﺯﺍ ﯽﻟﺎﺧ ،ﺪﻧﺍﻩﺪﺷ ﺺﺨﺸﻣ\nﺯﺍ ﻪﺘﺳﺩ ﻥﺁ .ﺖﺳﺍ ﯽﮕﺘﺧﺎﺳ ﺭﺎﺒﻧﺍ ﮏﯾ ﺭﺩ ﻥﺯﺖﺸﮔ ﻥﺎﻧﺎﺒﻬﮕﻧ ﺖﺳﺩ\nﻪﺋﺍﺭﺍ ﮓﻧﺭﺎﮕﻧﺭ ﯼﺍﻩﺮﻬﭼ ﺐﻠﻏﺍ ﺪﻨﺘﺴﻫ ﺢﻠﺴﻣ ﻪﮐ ﯽﯾﺎﻫﺪﺣﺍﻭ\nﯼﺎﻫﺡﻼﺳ ﺯﺍ ﯽﺧﺮﺑ ،ﻥﺯﺍﻮﺘﻣﺎﻧ ﺕﺎﺤﯿﻠﺴﺗ ﻭ ﺎﻫﻡﺮﻔﯿﻧﻮﯾ ﺎﺑ ،ﺪﻨﻫﺩﯽﻣ\nﻪﺑ ﺭﻮﺒﺠﻣ ﺮﮕﯾﺩ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺪﻨﻨﮐﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ ﻥﺭﺪﻣ ﺩﺍﺯﺎﻣ\n.ﺪﻨﺘﺴﻫ ﯽﯾﺍﺪﺘﺑﺍ ﯼﺎﻫﻩﺰﯿﻧ ﻭ ﯼﺍﻪﻠﯿﺘﻓ ﯼﺎﻫﮓﻨﻔﺗ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\n\nﻪﺑ ﺕﺎﮐﺭﺍﺪﺗ ﻥﺎﯾﺪﺼﺘﻣ ﻭ ﻥﺍﺮﺴﻓﺍ ،ﺎﻫﺩﻮﺒﻤﮐ ﻦﯾﺍ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﯼﺍﺮﺑ\nﯼﺎﻫﮓﻨﻔﺗ ﺪﯾﺮﺧ ﯼﺍﺮﺑ ﺪﯾﺪﺟ ﺪﻘﻧ ﻝﻮﭘ ﻖﯾﺭﺰﺗ ﺭﺎﺘﺳﺍﻮﺧ ﻥﺎﺴﮑﯾ ﺭﻮﻃ\n.ﺪﻨﻨﮐ ﺯﻭﺭ ﻪﺑ ﺮﺘﻬﺑ ﺍﺭ ﺩﻮﺧ ﻥﺍﺯﺎﺑﺮﺳ ﺎﺗ ﺪﻧﺍﻩﺪﺷ ﯽﺟﺭﺎﺧ ﺩﺍﺯﺎﻣ\nﺪﺳﺎﻓ ﺕﺪﺷ ﻪﺑ ﻥﺎﯿﭼﺕﺎﮐﺭﺍﺪﺗ ﻭ ﻥﺍﺮﺴﻓﺍ ﻦﯾﺍ ﺮﺘﺸﯿﺑ ،ﻪﻧﺎﻔﺳﺄﺘﻣ\nﺯﺍ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﺶﺨﺑ ﺎﯾﺁ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻝﺍﻮﺳ ﻦﯾﺍ ﻭ ﺪﻨﺘﺴﻫ\nﺪﻫﺍﻮﺧ ﻪﺤﻠﺳﺍ ﯼﺎﻫﺭﺍﺯﺎﺑ ﻪﺑ ﺎﻫﻥﺁ ﻪﺑ ﻩﺪﺷ ﻩﺩﺍﺩ ﻝﻮﭘ ﯼﺎﻫﻪﺴﯿﮐ\nﻪﺑ ﺍﺭ ﺩﻮﺧ ﻩﺍﺭ ﻪﺤﻠﺳﺍ ﯼﺎﻫﻪﺒﻌﺟ ﻼﺻﺍ ﺎﯾﺁ ﻪﮑﻨﯾﺍ ﺎﯾ ،ﺪﯿﺳﺭ\n.ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺍﺪﯿﭘ ﺎﻫﺭﺎﺒﻧﺍ ﻥﺩﺮﮐ ﺮﭘ ﺎﯾ ﺎﻣ ﻥﺎﯾﻮﺠﮕﻨﺟ ﻥﺎﺘﺳﺩ"
+ bukhara_events.1006.a: ".ﺪﯿﻫﺪﺑ ﻥﺍﺮﺴﻓﺍ ﻦﯾﺍ ﻪﺑ ﺪﻧﺭﺍﺩ ﺯﺎﯿﻧ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ"
+ bukhara_events.1006.b: ".ﻢﯾﺁﯽﻤﻧﺮﺑ ﻥﺁ ﻩﺪﻬﻋ ﺯﺍ ﯽﮔﺩﺎﺳ ﻪﺑ ﺎﻣ"
+
+ bukhara_events.1007.t: "ﯽﻗﺮﺷ ﻦﯿﻧﺍﻮﺧ ﺎﺑ ﺭﺍﺪﯾﺩ"
+ bukhara_events.1007.d: "،ﺖﺳﺍ ﺍﺭﺎﺨﺑ ﻕﺮﺷ ﺭﺩ ﺎﻫﮏﺑﺯﺍ ﮒﺭﺰﺑ ﻪﻠﯿﺒﻗ ﻦﯿﻣﻮﺳ ﯼﺎﮐﻮﻟ\nﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﻥﺎﻣﺍﯽﺑ ﻪﮐ ﮏﭼﻮﮐ ﯽﮔﺩﺍﻮﻧﺎﺧ ﻒﯾﺍﻮﻃ ﺯﺍ ﯼﺍﻪﻋﻮﻤﺠﻣ\nﺭﺩ .ﺪﻧﺍﻩﺪﯿﮕﻨﺟ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺩ ﯽﮕﺘﺴﺟﺮﺑ ﻭ ﺕﺭﺪﻗ ﺖﯿﻌﻗﻮﻣ ﻥﺩﺭﻭﺁ\nﺮﯿﻘﻓ ﺮﯿﻣﺍ ﻭ ﻥﺎﮕﯾﺎﺴﻤﻫ ﺯﺍ ﺪﻧﺪﺷ ﻖﻓﻮﻣ ﺎﻫﻥﺁ ،ﻥﺎﯿﻣ ﻦﯾﺍ\nﻥﺍﺯﺎﺳﺮﺳﺩﺭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﺕﺮﻬﺷ ﻭ ﺪﻧﺯﺎﺴﺑ ﯽﻧﺎﻨﻤﺷﺩ\nﺩﻮﺧ ﺖﯿﻌﻗﻮﻣ ﺖﯿﺒﺜﺗ ﻭ ﺕﺭﺪﻗ ﺶﯾﺍﺰﻓﺍ ﯼﺍﺮﺑ ﻪﮐ ﯽﺸﺣﻭ ﻭ ﺎﺑﺎﺤﻣﯽﺑ\n،ﻩﺎﺗﻮﮐ ﯼﺍﻪﻈﺤﻟ ﯼﺍﺮﺑ .ﺪﻨﻫﺩ ﻪﻌﺳﻮﺗ ،ﺪﻧﺩﺯﯽﻣ ﯼﺭﺎﮐ ﺮﻫ ﻪﺑ ﺖﺳﺩ\nﻦﯾﺍ ﻥﺪﻧﺎﺸﻧﻭﺮﻓ ﻭ ﯼﺎﮐﻮﻟ ﺏﻮﮐﺮﺳ ﯼﺍﺮﺑ ﺮﯿﻣﺍ ﻪﮐ ﺪﯿﺳﺭ ﯽﻣ ﺮﻈﻧ ﻪﺑ\n،ﻪﯿﺳﻭﺭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺖﻧﻮﺸﺧ ﺎﻣﺍ ،ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻡﺍﺪﻗﺍ ﻥﺍﺯﺎﺳﺮﺳﺩﺭﺩ\nﺭﺍﺪﻓﺮﻃﺮﭘ ﺭﺎﯿﺴﺑ ﯽﯾﻻﺎﮐ ﻪﺑ ﺍﺭ ﯼﺎﮐﻮﻟ ﯼﺍﺮﮔﺩﺎﯿﻨﺑ ﻼﻣﺎﮐ ﺮﯾﺎﺸﻋ\n.ﺩﺮﮐ ﻞﯾﺪﺒﺗ\n\nﺖﺳﺩ ﻪﺑ ﺍﺭ ﺮﯿﻣﺍ ﻥﺍﻮﺟ ﺵﻮﮔ ﯼﺎﮐﻮﻟ ﺭﺍﺩﺮﺳ ،ﻥﺁ ﺯﺍ ﺲﭘ ﯼﺎﻫﻝﺎﺳ ﺭﺩ\nﺎﺗ ﺪﺷ ﻞﯾﺪﺒﺗ ﯽﻣﺎﻈﻧ ﻩﺮﻬﭼ ﻭ ﺪﺷﺭﺍ ﺭﻭﺎﺸﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﻭ ﺩﺭﻭﺁ\nﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ ،ﻦﯿﺸﻧﺮﯿﻣﺍ ﻖﻟﺎﻃﺁ ﻡﺎﻘﻣ ﻪﺑ ﺍﺮﯿﺧﺍ ﻪﮑﻨﯾﺍ\nﻒﯾﺍﻮﻃ ،ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ .ﺖﻓﺎﯾ ﺎﻘﺗﺭﺍ ،ﻭﺮﻤﻠﻗ ﺭﺩ ﻡﺎﻘﻣ ﻦﯾﺮﺗﻻﺎﺑ\nﺖﻨﺳ ﯼﺎﻫﺯﺮﻣ ،ﺪﻧﺍﻩﺩﺮﮐ ﺯﺎﺗﻭﺖﺧﺎﺗ ﺩﻮﺧ ﻥﺎﮕﯾﺎﺴﻤﻫ ﺮﺳ ﺮﺑ ﯼﺎﮐﻮﻟ\nﻩﺪﯾﺩﺎﻧ ﺍﺭ ﯽﻠﺤﻣ ﺕﺎﻀﻗ ﺏﻮﻠﻄﻣﺎﻧ ﻡﺎﮑﺣﺍ ﻭ ﺪﻧﺍﻪﺘﺷﺍﺬﮔ ﺎﭘ ﺮﯾﺯ ﺍﺭ\nﺪﻧﺍﻩﺪﺷ ﺮﯾﺯﺍﺮﺳ ﺖﺨﺘﯾﺎﭘ ﻪﺑ ﯼﺍﻪﻠﯿﺒﻗ ﻡﻭﺮﺤﻣ ﻥﺍﺮﺒﻫﺭ .ﺪﻧﺍﻪﺘﻓﺮﮔ\nﺕﺎﯾﺎﮑﺷ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻞﺣ ﯼﺍﺮﺑ ﺮﯿﻣﺍ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﺵﻮﮔ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ\nﻩﺭﺎﺟﺍ ﺕﺭﻮﺻ ﺭﺩ ﻭ ﺪﻧﺍﻩﺪﻣﺁ ﻢﻫ ﺩﺮﮔ ﺎﻫﻥﺁ .ﺪﻨﺘﺴﻫ ﺩﻮﺧ ﺮﺗﯽﺋﺰﺟ\nﻥﺎﺸﻧﺍﺭﺩﺍﺮﺑ ﯼﻮﺳ ﺯﺍ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﯼﺎﻫﮏﻤﮐ ،ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﺶﮕﺳ ﻥﺩﺍﺩ\nﯼﺍﺮﺑ ﯼﺍﻪﻠﺠﻋ ﭻﯿﻫ ﺕﺮﻀﺤﯿﻠﻋﺍ ﺎﻣﺍ ،ﺪﻧﺍﻩﺩﺍﺩ ﻩﺪﻋﻭ ﯽﻠﻣ ﻥﺎﻣﺭﺁ ﻪﺑ\nﻭ ﯽﮕﯿﺑﺵﻮﻗ ﯼﻮﺳ ﺯﺍ ﯼﺪﺟ ﺭﺎﺸﻓ ﻭ ﺩﺭﺍﺪﻧ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﺦﯿﺑﻮﺗ\nﻦﯾﺍ ﻥﺎﻨﺨﺳ ﻥﺪﯿﻨﺷ ﻪﺑ ﺭﻮﺒﺠﻣ ﺍﺭ ﻭﺍ ﺎﺗ ﺖﺳﺍ ﻡﺯﻻ ﻥﺍﺮﮕﯾﺩ\n.ﺪﻨﮐ ﺪﻨﻣﺩﺭﺩ ﻥﺍﺪﯿﻔﺳﺶﯾﺭ"
+ bukhara_events.1007.a: "ﺖﺳﺍ ﺵﺯﺭﺍﺎﺑ ﺭﺎﯿﺴﺑ ﮏﭼﻮﮐ ﻞﯾﺎﺒﻗ ﺖﯾﺎﻤﺣ"
+ bukhara_events.1007.b: "ﺖﺳﺍ ﻦﻣ ﻦﻤﺷﺩ ﻦﻣ ﺖﺳﻭﺩ ﻦﻤﺷﺩ"
+
+ bukhara_events.1008.t: "«ﻥﺎﺑﺎﯿﺳﺁ ﺕﺎﻀﻗ» ﻪﺑ ﯽﮔﺪﯿﺳﺭ"
+ bukhara_events.1008.d: "،ﺖﺳﺍ ﮒﺭﺰﺑ ﯽﺘﺒﻫﻮﻣ ﯽﺘﻣﻮﮑﺣ ﺮﻬﻣ ﯼﺎﻄﻋﺍ ﺕﺭﺪﻗ ،ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ\nﻡﺎﻘﻣ ﺐﯿﮐﺮﺗ ﺮﺑ ﯼﺍﻩﺩﺮﺘﺴﮔ ﻝﺮﺘﻨﮐ ﯽﺘﻟﻭﺩ ﺩﺎﻬﻧ ﻥﺁ ﻪﺑ ﻪﮐ ﯽﺗﺭﺪﻗ\nﺖﻠﻣ ﺖﻌﯾﺮﺷ ﯼﺎﻫﻩﺎﮔﺩﺍﺩ ﻥﺍﺭﻭﺍﺩ ﺎﯾ ﺕﺎﻀﻗ ،ﺕﺎﻀﻗ ﺩﺭﻮﻣ ﺭﺩ .ﺪﻫﺩﯽﻣ\nﻥﺍﺮﻇﺎﻧ ﻭ ﻥﺎﻤﻠﻌﻣ ،ﻡﺎﺘﯾﺍ ﻥﺎﻧﺎﺒﻬﮕﻧ ،ﯽﺠﻧﺎﯿﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ ﺎﻣ\nﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ ﺐﺻﺎﻨﻣ ﯼﺎﻫﺮﻬﻣ ،ﺪﻨﻨﮐﯽﻣ ﺖﻣﺪﺧ ﺰﯿﻧ ﯽﻣﻮﻤﻋ ﯼﺎﻫﺭﺎﮐ\nﺎﻄﻋﺍ ﺎﻤﻠﻋ ﯽﯾﺎﻤﻨﻫﺍﺭ ﺎﺑ ﻭ ﻭﺍ ﯼﺍﺭﺯﻭ ﻖﯾﺮﻃ ﺯﺍ ،ﺮﯿﻣﺍ ﺩﻮﺧ ﻂﺳﻮﺗ\nﻞﯾﺭﻭﺁ ﺖﺴﻔﯿﻧﺎﻣ ﻖﯾﺮﻃ ﺯﺍ ﻪﮐ ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ ﺕﺎﺣﻼﺻﺍ .ﺪﺷﯽﻣ\nﻪﺑ ﻭ ﺪﺷ ﺎﻀﻗ ﻢﺘﺴﯿﺳ ﯼﺩﺎﯿﻨﺑ ﺡﻼﺻﺍ ﺭﺎﺘﺳﺍﻮﺧ ،ﺪﺷ ﻭﺮﻤﻠﻗ ﺩﺭﺍﻭ\nﺪﻧﻮﺷ ﺏﺎﺨﺘﻧﺍ ﯽﻠﺤﻣ ﯼﺎﻫﺍﺭﻮﺷ ﻂﺳﻮﺗ ﺩﺍﺩ ﻩﺯﺎﺟﺍ ﯽﺿﺎﻗ ﺕﺎﻀﻗ ﯽﺧﺮﺑ\nﺕﺎﻀﻗ ﻦﯾﺍ ﻪﺑ ﺍﺭ ﻡﺎﻘﻣ ﯼﺎﻫﺮﻬﻣ ﻊﯾﺯﻮﺗ ﻖﺣ ﯽﯾﺍﺭﻮﺷ ﺲﻠﺠﻣ ﻪﺑ ﻭ\n.ﺩﺮﮐ ﺎﻄﻋﺍ ﺐﺨﺘﻨﻣ\n\n،ﻢﯿﻈﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ ﮒﺮﻣ ﻝﺎﺒﻧﺩ ﻪﺑ ﺲﻠﺠﻣ ﻼﻤﻋ ﯽﻠﯿﻄﻌﺗ ﺎﺑ\nﯼﺍﺮﺑ ﯼﺩﺎﻬﻧ ﭻﯿﻫ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺪﺷ ﻒﻗﻮﺘﻣ ﻼﻤﻋ ﺕﺎﻀﻗ ﺏﺎﺨﺘﻧﺍ ﻞﻤﻋ\n،ﻦﯾﺍ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ .ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺎﻫﺖﯿﺼﺨﺷ ﻦﯾﺍ ﯼﺎﻫﺮﻬﻣ ﻊﯾﺯﻮﺗ\nﺭﺩ ﻪﮐ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻞﻏﺎﺷ ﺕﺎﻀﻗ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﺯﻮﻨﻫ\nﺎﺑ ﺍﺭ ﻪﻘﻓ ﺐﻠﻏﺍ ﻪﮐ ،ﺪﻧﺍﻩﺪﺷ ﺏﺎﺨﺘﻧﺍ ﺕﺎﺣﻼﺻﺍ ﻪﯿﻟﻭﺍ ﯼﺎﻫﺯﻭﺭ\nﻭ ﺪﻨﻨﮐﯽﻣ ﺮﯿﺴﻔﺗ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯼﺎﻤﻠﻋ ﻪﺑ ﺖﺒﺴﻧ ﯼﺮﺗﻝﺍﺮﺒﯿﻟ ﺭﻮﻧ\nﻥﺎﻓﺮﻋ ،ﯼﺍﻪﻠﯿﺒﻗ ﻦﯿﻧﺍﻮﻗ ﻪﺑ ﺩﻮﺧ ﻡﺎﮑﺣﺍ ﺭﻭﺪﺻ ﻡﺎﮕﻨﻫ ﺐﻠﻏﺍ\nﺭﺎﺸﻓ ﺕﺪﺷ ﻪﺑ ﺎﻤﻠﻋ .ﺪﻧﻮﺷﯽﻣ ﻞﺳﻮﺘﻣ ﯽﻠﺤﻣ ﻡﻮﺳﺭ ﻭ ﻪﻧﺎﯿﻓﻮﺻ\nﯽﺿﺎﻗ ﺕﺎﻀﻗ ﻦﯾﺮﺗﺲﮐﻭﺩﻭﺮﺘﻫ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﯼﺎﻫﺮﻬﻣ ﺎﻣ ﺎﺗ ﺪﻧﺍﻩﺩﺭﻭﺁ\nﺩﻮﺟﻭ ﺭﺎﮐ ﻦﯾﺍ ﯼﺍﺮﺑ ﯽﻤﮐ ﯽﻧﻮﻧﺎﻗ ﻪﻘﺑﺎﺳ ﺪﻨﭼﺮﻫ ،ﻢﯿﻨﮐ ﻞﻃﺎﺑ ﺍﺭ\n.ﺩﺭﺍﺩ"
+ bukhara_events.1008.a: ".ﺪﻨﺘﺴﻫ ﯽﮐﺎﻧﺮﻄﺧ ﻥﺍﺪﺗﺮﻣ ﺎﻫﻥﺁ"
+ bukhara_events.1008.b: ".ﺪﻧﺍﻩﺩﺮﮐ ﺖﻣﺪﺧ ﺎﻣ ﻪﺑ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ ﺎﻫﻥﺁ"
+
+ bukhara_events.1009.t: "؟ﯽﺷﺎﺑﺎﻔﺳﻕﻮﻃ ﻭ ﯽﭽﻧﺍﻭﺮﭘ ﯽﯾﺎﺠﺑﺎﺟ"
+ bukhara_events.1009.d: "ﺯﺍ (ﻢﭼﺮﭘ ﺲﯿﺋﺭ) ﯽﺷﺎﺑﺎﻔﺳﻕﻮﻃ ﻭ (ﺕﺎﻔﯾﺮﺸﺗ ﺖﺳﺮﭘﺮﺳ) ﯽﭽﻧﺍﻭﺮﭘ\nﺭﺎﺑﺭﺩ ﺭﺩ ﺖﻣﺪﺧ ﯼﺍﺮﺑ ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﻪﮐ ﺪﻨﺘﺴﻫ ﯽﺋﺰﺟ ﺕﺎﻣﺎﻘﻣ ﻪﻠﻤﺟ\nﻭ ﺕﻼﻤﺠﺗ ،ﻪﭼﺭﺎﭘ ﯽﺋﺰﺟ ﺭﻮﻣﺍ ﺮﯿﮔﺭﺩ ﺎﺗﺪﻤﻋ ﻭ ﺪﻧﻮﺷﯽﻣ ﺏﻮﺼﻨﻣ ﻭﺍ\nﻪﺑ ﺶﯿﺑﻭﻢﮐ ﺎﻫﺖﺴﭘ ﻦﯾﺍ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ .ﺪﻨﺘﺴﻫ ﺕﺎﻔﯾﺮﺸﺗ\nﻦﯾﺮﺧﺁ ﻪﮐ ﯼﺭﻮﻃ ﻪﺑ ،ﺪﻧﺍﻩﺪﺷ «ﻪﺘﺧﻭﺮﻓ» ﺝﺎﺗ ﺪﻨﻤﺗﻭﺮﺛ ﻥﺎﯿﻣﺎﺣ\nﯼﺎﻫﺖﺴﭘ ﺯﺍ ﻪﮐ ﺪﻧﺍﻩﺩﻮﺑ ﮏﺑﺯﺍ ﻪﺘﺴﺟﺮﺑ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ ﺯﺍ ﺎﺗ ﻭﺩ ﺝﻭﺯ\nﻩﺪﺷ ﯼﺭﺍﺪﯾﺮﺧ ﺮﯿﻣﺍ ﻪﺑ ﻞﻠﺠﻣ ﯼﺎﯾﺍﺪﻫ ﺎﺑ ﻪﮐ ﺩﻮﺧ ﻪﺘﻓﺎﯾ ﻩﺯﺎﺗ\nﯼﺭﺎﺠﺗ ﯼﺎﮐﺮﺷ ﻪﺑ ﻥﺩﺍﺩ ﺵﺍﺩﺎﭘ ﯼﺍﺮﺑ ﯼﺍﻪﻠﯿﺳﻭ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﺩﻮﺑ\nﺩﺎﺴﻓ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺩﺮﮐ ﻩﺩﺎﻔﺘﺳﺍ ﯽﺟﺎﺴﻧ ﺕﺭﺎﺠﺗ ﺭﺩ ﺩﻮﺧ\nﻥﺎﯿﻣ ﺭﺩ ،ﻦﯿﺸﻧﺮﯿﻣﺍ ﺮﺳﺎﺗﺮﺳ ﺭﺩ ﻥﺍﺩﺮﻣ ﻦﯾﺍ ،ﺖﺳﺍ ﯽﻬﯾﺪﺑ ﺎﻫﻥﺁ\nﯼﺭﺎﯿﺴﺑ ﻪﮐ ﺵﻮﻣﺎﺧ ﻥﻮﻨﮐﺍ ﺲﻠﺠﻣ ﻩﮋﯾﻭ ﻪﺑ ﻭ ﻑﺍﺮﺷﺍ ،ﻥﺍﺭﻻﺎﺳﻥﺍﻮﯾﺩ\nﯽﻬﻟﺍ ﺩﺍﺪﺒﺘﺳﺍ ﻥﺪﺷ ﻩﺪﯿﭼﺮﺑ ﺭﺎﺘﺳﺍﻮﺧ ﻥﺎﺸﻧﺎﮔﺭﺯﺎﺑ ﻥﺍﺭﺎﮑﻤﻫ ﺯﺍ\nﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﻥﺁ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ .ﺪﻧﺭﺍﺩ ﯽﻧﺎﺘﺳﻭﺩ ،ﺪﻨﺘﺴﻫ ﺎﻣ\nﻥﺁ ﯼﺎﯾﺍﺰﻣ ﺯﺍ ﯽﺘﺣﺍﺭ ﻪﺑ ﻥﺍﻮﺗﯽﻣ ﺍﺭ ﺮﯿﻣﺍ ﺎﻣﺍ ،ﺪﺷﺎﺑ ﺏﻮﺒﺤﻣﺎﻧ\nﻪﻧﺍﺰﺧ ﯼﺍﺮﺑ ﺭﺪﻘﭼ ﻪﻧﻻﺎﺳ ﺎﻫﻥﺁ ﺪﻨﯿﺒﺑ ﻪﮐ ﯽﻧﺎﻣﺯ ﺩﺮﮐ ﺪﻋﺎﻘﺘﻣ\n.ﺪﻧﺭﺍﺩ ﻪﻨﯾﺰﻫ"
+ bukhara_events.1009.a: "ﺪﯿﻨﮐ ﺹﻼﺧ ﺪﺳﺎﻓ ﯼﺎﻫﻞﮕﻧﺍ ﻦﯾﺍ ﺮﺷ ﺯﺍ ﺍﺭ ﺩﻮﺧ"
+ bukhara_events.1009.b: "!ﺪﻧﺭﺍﺩ ﯼﺩﺎﯾﺯ ﻥﺍﺪﺤﺘﻣ ﺎﻫﻥﺁ"
+
+ bukhara_events.1010.t: "؟ﯽﮕﯿﺑﻝﻭﺍﺮﻗ ﻭ ﺭﻮﺧﺁﺮﯿﻣ ﯼﺭﺎﻨﮐﺮﺑ"
+ bukhara_events.1010.d: "ﺭﺩ ﻥﺍﻭﺍﺮﻓ ﺭﺎﺨﺘﻓﺍ ﺎﺑ ﺖﺳﺍ ﯽﻣﺎﻘﻣ ،ﺭﻮﺧﺁﺮﺳ ﺎﯾ ﺭﻮﺧﺁﺮﯿﻣ\nﺕﺍﺩﻮﺟﻮﻣ ﻦﯾﺮﺗﻞﯿﺻﺍ ﻥﺭﺪﻣ ﺶﻘﻧ ﻥﺭﺪﻣ ﻥﺍﺭﻭﺩ ﺮﮔﺍ ﯽﺘﺣ ،ﻦﯿﺸﻧﺮﯿﻣﺍ\nﯽﺷﻮﯿﻧﻮﮐ ﯼﻭﺭ ﺯﺍ ﯼﺪﺣ ﺎﺗ ﻥﺭﺪﻣ ﺶﻘﻧ .ﺩﺮﺒﺑ ﻝﺍﻮﺳ ﺮﯾﺯ ﺍﺭ ﮓﻨﺟ ﺭﺩ\nﻝﺎﺒﻗ ﺭﺩ ﯽﻬﺑﺎﺸﻣ ﯼﺎﻫﺖﯿﻟﻮﺌﺴﻣ ﺎﺑ ،ﺖﺳﺍ ﻩﺪﺷ ﯼﺭﺍﺩﺮﺑﻮﮕﻟﺍ ﯽﺳﻭﺭ\nﻦﯾﺍ ﻪﺑ ﯼﺰﮐﺮﻣ ﻪﻧﺍﺰﺧ .ﯽﻣﺎﻈﻧ ﯼﺎﻫﺐﺳﺍ ﺵﺭﻭﺮﭘ ﻭ ﺮﯿﻣﺍ ﯼﺎﻫﻞﺒﻄﺻﺍ\nﺎﺑ ﺮﯿﻣﺍ ﺐﺳﺍ ﺰﯿﻬﺠﺗ ﻭ ﺪﯾﺮﺧ ﯼﺍﺮﺑ ﻼﻃ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﺮﯾﺩﺎﻘﻣ ﻡﺎﻘﻣ\nﻪﺑ ﻪﮐ ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺪﻟﻮﻣ ﯼﺎﻫﺐﺳﺍ ﻪﯿﻬﺗ ﻭ ﺐﺳﺍ ﻩﺭﺯ ،ﮒﺮﺑ ﻭ ﺯﺎﺳ\nﺭﻭﺁﺩﻮﺳ ﻢﻫ ﻥﺍﺪﺟﻭﯽﺑ ﻥﺎﺑﻮﺼﻨﻣ ﯼﺍﺮﺑ ﺶﻘﻧ ﻦﯾﺍ ﻪﮐ ﺖﺳﺍ ﯽﻨﻌﻣ ﻦﯾﺍ\nﺯﺍ ﻖﺑﺎﺳ ﮏﯿﻟﮏﯿﺑ ﮏﯾ ﯽﻠﻌﻓ ﺭﻮﺧﺁﺮﯿﻣ .ﺖﺳﺍ ﻩﺪﺷ ﺰﯿﻣﺁﺭﺎﺨﺘﻓﺍ ﻢﻫ ﻭ\nﺮﯿﻣﺍ ﻂﺳﻮﺗ ﻭ ﯽﺘﻨﺳ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﯽﻗﺮﺷ ﮏﺑﺯﺍ ﻞﯾﺎﺒﻗ ﺯﺍ ﯽﮑﯾ\nﯼﺍﺮﺑ ﯼﺭﺎﮑﻧﺍ ﻞﺑﺎﻗﺮﯿﻏ ﺭﻮﻃ ﻪﺑ ﺎﻣﺍ ،ﺩﻮﺷﯽﻣ ﻩﺩﺮﻤﺷ ﻡﺮﺘﺤﻣ ﺭﺎﯿﺴﺑ\nﯽﻧﺍﺮﯾﻭ ﻪﺑ ﺎﻫﻞﺒﻄﺻﺍ ،ﻭﺍ ﯼﺪﺼﺗ ﺖﺤﺗ .ﺖﺳﺍ ﺐﺳﺎﻨﻣﺎﻧ ﺩﻮﺧ ﺶﻘﻧ\nﯼﺍﺮﺑ ﺎﺗ ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﻥﺁﺮﺑ ﺍﺭ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺪﻧﺍﻩﺪﺷ ﻩﺪﯿﺸﮐ\n.ﺪﻨﮐ ﻡﺍﺪﻗﺍ ﻭﺍ ﯽﻨﯾﺰﮕﯾﺎﺟ\n\nﻪﻧﺎﻔﺳﺄﺘﻣ ﺎﻣﺍ ،ﺖﺳﺍ ﺪﻣﺁﺭﺎﮐ ﺭﺎﯿﺴﺑ ﯽﮕﯿﺑﻝﻭﺍﺮﻗ ،ﺮﮕﯾﺩ ﯼﻮﺳ ﺯﺍ\nﻦﮑﻤﻣ ﯽﮕﯿﺑﺵﻮﻗ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ ﯽﻤﯿﻤﺻ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﻖﻟﺎﻃﺁ ﺎﺑ\nﺕﺎﺒﺛﺍ ﯼﺍﺮﺑ ﯽﻤﮐ ﺪﻫﺍﻮﺷ ،ﺪﺷﺎﺑ ﻭﺍ ﯼﺭﺎﻨﮐﺮﺑ ﻥﺎﻫﺍﻮﺧ ﺎﺼﺨﺷ ﺖﺳﺍ\nﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﻤﮐ ﻝﺎﻤﺘﺣﺍ ﻭ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺮﯿﻣﺍ ﻪﺑ ﻭﺍ ﯽﺘﯾﺎﻔﮐﯽﺑ\nﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﺭﺎﺑﺭﺩ ﺏﻮﺒﺤﻣ ﻥﺩﺮﮐ ﺖﺣﺍﺭﺎﻧ ﮏﺴﯾﺭ ﻥﺎﺧ ﻢﯿﻠﻋ\n.ﺩﺮﯾﺬﭙﺑ ﻭﺍ ﯼﺭﺎﻨﮐﺮﺑ"
+ bukhara_events.1010.a: "!ﺪﯾﺰﻨﯿﺑ ﻥﻭﺮﯿﺑ ﺍﺭ ﯽﻧﺎﺘﺳﺎﺑ ﺭﻮﺧﺁﺮﯿﻣ ﻦﯾﺍ"
+ bukhara_events.1010.b: "...ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻦﯿﮕﻤﺸﺧ ﺎﻫﯽﺘﻨﺳ"
+
+ bukhara_events.1011.t: "؟ﯽﺷﺎﺑﺍﺯﺮﯿﻣ ﯽﻨﯾﺰﮕﯾﺎﺟ"
+ bukhara_events.1011.d: "ﺎﻣ ﻩﺮﻣﺯﻭﺭ ﺖﻣﻮﮑﺣ ﺯﺍ ﯽﺗﺎﯿﺣ ﯽﺋﺰﺟ ،ﺪﺷﺭﺍ ﯽﺸﻨﻣ ﺎﯾ ﯽﺷﺎﺑﺍﺯﺮﯿﻣ\nﺎﺑ ﯽﮕﻨﻫﺎﻤﻫ ﻭ ﺖﻟﻭﺩ ﺡﻮﻄﺳ ﻡﺎﻤﺗ ﻪﺑ ﯽﺳﺮﺘﺳﺩ ﺎﺑ ﯽﺷﺎﺑﺍﺯﺮﯿﻣ .ﺖﺳﺍ\nﻩﺎﮕﯾﺎﺟ ،ﻖﻟﺎﻃﺁ ﯽﺘﺣ ﻭ ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ ﺱﻭﺭ ﻞﻣﺎﻋ ،ﻒﻠﺘﺨﻣ ﯼﺍﺭﺯﻭ\nﺭﺩ .ﺩﺭﺍﺩ ﺖﻟﻭﺩ ﺖﺳﺎﯿﺳ ﺮﺑ ﯼﺭﺍﺬﮔﺮﯿﺛﺄﺗ ﯼﺍﺮﺑ ﯼﺩﺮﻓ ﻪﺑ ﺮﺼﺤﻨﻣ\nﻪﺑ ﻭﺍ ﺎﻣﺍ ،ﺖﺳﺍ ﺮﺛﺆﻣ ﺎﻨﺌﻤﻄﻣ ﺎﻣ ﯽﻠﻌﻓ ﯽﺷﺎﺑﺍﺯﺮﯿﻣ ﻪﮐ ﯽﻟﺎﺣ\nﻢﯿﺗ ﻭ ﺮﻠﯿﻣ ﺭﺪﻧﺎﺴﮑﻟﺍ ﯼﺍﺮﺑ ﯽﮑﺳﻭﺮﻋ ﻥﺍﻮﻨﻋ ﻪﺑ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﺭﻮﻃ\nﺭﺩ ﯼﺍﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺩﻮﺷﯽﻣ ﻩﺪﯾﺩ ﻭﺍ ﯽﺳﻭﺭ ﻥﺍﺭﻭﺎﺸﻣ\nﺍﺭ ﻭﺍ ﺎﻣ ﻥﺎﺳﻮﺳﺎﺟ ﺯﺍ ﯽﺧﺮﺑ .ﺪﻧﺭﺍﺩ ﺖﻟﺎﺧﺩ ﺎﻣ ﻩﺭﺍﺩﺍ ﯼﺭﺍﺪﻬﮕﻧ\nﻪﮐ ﺪﻧﺍﻩﺪﯾﺩ ﮒﺭﺍ ﻩﺩﻭﺪﺤﻣ ﺯﺍ ﺝﺭﺎﺧ ﺭﺩ ﺎﻫﺱﻭﺭ ﺎﺑ ﺕﺎﻗﻼﻣ ﻝﺎﺣ ﺭﺩ\nﻦﯾﺮﺗﺩﺎﻤﺘﻋﺍ ﺩﺭﻮﻣ ﺎﯾ ﺮﯿﻣﺍ ﯼﺭﺎﻨﮐﺮﺑ ﯼﺍﺮﺑ ﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ\nﻮﮑﺴﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﺮﺗﻒﻄﻌﻨﻣ ﯼﺩﺮﻓ ﺎﺑ ﻭﺍ ﯽﻨﯾﺰﮕﯾﺎﺟ ﻭ ﻭﺍ ﯽﮕﯿﺑﺵﻮﻗ\nﻥﺎﯾﺎﭘ ﺯﺍ ﺲﭘ ﯼﺎﻫﻝﺎﺳ ﺭﺩ ﺮﻠﯿﻣ ،ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ .ﺪﻨﻨﮐﯽﻣ ﻪﺌﻃﻮﺗ\nﯽﺠﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﯽﮕﯿﺑﺵﻮﻗ ﯼﺭﺎﻨﮐﺮﺑ ﯼﺍﺮﺑ ﻪﯿﺳﻭﺭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ\n.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺩﺮﻣ ﻭﺩ ﻦﯾﺍ ﻦﯿﺑ ﯽﺘﺳﻭﺩ ﭻﯿﻫ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﻡﺍﺪﻗﺍ\nﮏﯾ ﺭﺩ ﯽﺷﺎﺑﺍﺯﺮﯿﻣ ﺖﮐﺭﺎﺸﻣ ﺯﺍ ﻪﻧﺎﻗﻼﺧ ﮎﺭﺪﻣ ﯼﺭﺍﺪﺜﻘﻣ ﺩﺎﺠﯾﺍ ﺎﺑ\nﺍﺭ ﻭﺍ ﻢﯾﺭﺍﺩ ﻖﺣ ﺎﻣ ،ﺮﯿﻣﺍ ﻪﺑ ﺪﻫﺍﻮﺷ ﻦﯾﺍ ﺭﺎﺸﺘﻧﺍ ﺲﭙﺳ ﻭ ﻪﺌﻃﻮﺗ\nﺪﻨﻫﺍﻮﺧ ﺍﺭ ﺐﯾﺮﻓ ﻦﯾﺍ ﺎﻫﺱﻭﺭ ﺩﻮﺧ ﻻﺎﻤﺘﺣﺍ ﺎﻣﺍ ،ﻢﯿﻨﮐ ﺭﺎﻨﮐﺮﺑ\nﺩﺎﺠﯾﺍ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﺍﺭ ﯼﺭﺎﮐ ﻪﻄﺑﺍﺭ ﺮﻫ ﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ ﻭ ﺪﯾﺩ\n.ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺵﻭﺪﺨﻣ ﻢﯾﺍﻩﺩﺮﮐ"
+ bukhara_events.1011.a: "!ﺪﯿﻨﮐ ﺭﺎﻨﮐﺮﺑ ﺍﺭ ﯼﻭﻮﮑﺴﻣ ﮏﺳﻭﺮﻋ ﻦﯾﺍ"
+ bukhara_events.1011.b: "ﻢﯿﻨﮐ ﺖﺣﺍﺭﺎﻧ ﺍﺭ ﺩﻮﺧ ﺱﻭﺭ ﻥﺎﻧﺎﻤﻬﻣ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ"
+
+ bukhara_events.1012.t: "ﻖﻟﺎﻃﺁ ﻪﺌﻃﻮﺗ ﻒﺸﮐ"
+ bukhara_events.1012.d: "،ﻢﺴﯿﻟﺍﺮﺒﯿﻟ ﺎﺑ ﯽﺘﺳﻭﺩ ﯽﺠﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﯽﮕﯿﺑﺵﻮﻗ\n.ﺩﺭﺍﺪﻧ «ﺎﻫﻢﺴﯾﺍ» ﻦﯾﺍ ﺯﺍ ﻡﺍﺪﮐﭻﯿﻫ ﺎﯾ ﯽﻫﺍﻮﺧﯽﻗﺮﺗ ،ﻢﺴﯿﻟﺎﯿﺳﻮﺳ\n.ﺩﺭﺍﺩ ﺰﮐﺮﻤﺗ ﺖﻠﯿﻀﻓ ﻆﻔﺣ ﻭ ﺖﻨﺳ ،ﺍﻮﻘﺗ ﯼﻭﺭ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻭﺍ\nﺭﺩ ﺪﺷ ﺚﻋﺎﺑ ﻪﮐ ﺩﻮﺒﻧ ﺎﻤﮔﺩ ﺯﺍ ﻭﺍ ﻩﺩﺮﺘﺴﮔ ﺶﻧﺍﺩ ﻦﯾﺍ ،ﻪﺘﺒﻟﺍ\nﻪﮑﻠﺑ ،ﺩﻮﺷ ﺏﻮﺼﻨﻣ ﻢﻈﻋﺍ ﺮﯾﺯﻭ ﻥﺍﻮﻨﻋ ﻪﺑ ﺮﯿﻣﺍ ﻂﺳﻮﺗ 1917 ﻝﺎﺳ\nﻻﺎﺑ ﻪﺑ ﺍﺭ ﻭﺍ ﻪﮐ ﺩﻮﺑ ﺵﺍﯽﺿﺮﻓ ﺕﻮﺧﺭ ﻭ ﺎﻫﺱﻭﺭ ﺎﺑ ﻭﺍ ﯼﺭﺎﮔﺯﺎﺳ\nﺩﻮﺧ ﺮﻤﻋ ﺮﺘﺸﯿﺑ ﯽﺠﻨﮔﺭﻭﺍ ،ﻭﺍ ﯼﺎﻘﺗﺭﺍ ﺯﺍ ﺲﭘ ﯼﺎﻫﻪﻫﺩ ﺭﺩ .ﺪﯿﺸﮐ\nﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﻝﺎﮑﯾﺩﺍﺭ ﻭ ﺐﻠﻃﺡﻼﺻﺍ ﯼﺎﻫﻭﺮﯿﻧ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﻑﺮﺻ ﺍﺭ\nﯼﺍﺮﺑ ﺍﺭ ﺎﻫﻥﺁ ﯼﺎﻫﺵﻼﺗ ﺎﺗ ﻪﺘﻓﺮﮔ ﯽﺸﯿﭘ ﯽﻧﻮﻤﮐ ﺲﻠﺠﻣ ﺯﺍ ﺎﻫﺭﺎﺑ\n.ﺪﻨﮐ ﯽﺜﻨﺧ ﺎﻣ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻦﯾﺩﺎﯿﻨﺑ ﯽﻧﺎﺒﻣ ﺮﯿﯿﻐﺗ\n\nﻭ ﺩﺯﺎﺳﯽﻣ ﯽﺒﯿﺠﻋ ﻥﺎﺘﺳﻭﺩ ﺐﯾﺮﻏ ﻭ ﺐﯿﺠﻋ ﯼﺎﻫﻥﺎﻣﺯ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\n،ﮏﺑﺯﺍ ﺐﺼﻌﺘﻣ ﻭ ﻦﺸﺧ ﯼﺍﻪﻠﯿﺒﻗ ﺩﺮﻣ ،ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﺮﯿﮕﻤﺸﭼ ﺭﻮﻬﻇ\nﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺪﯾﺪﻬﺗ ،ﻖﻟﺎﻃﺁ ﺪﻨﻤﺗﺭﺪﻗ ﻭ ﻡﺎﻬﺑﺍ ﺯﺍ ﺮﭘ ﻡﺎﻘﻣ ﻪﺑ\nﻝﺩﺎﻌﺘﻣ ﯽﻟﺰﻟﺰﺘﻣ ﺭﻮﻃ ﻪﺑ ﻭ ﻩﺪﺷ ﻪﺘﺧﺎﺳ ﺖﻗﺩ ﺎﺑ ﯽﺘﻟﻭﺩ ﻦﯿﺷﺎﻣ\nﻥﺍﺪﻧﺩ ﻭ ﮓﻨﭼﯽﺑ ﯼﺎﺟ ﻪﺑ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ .ﺪﻨﮐ ﺩﻮﺑﺎﻧ ﺍﺭ ﯽﺠﻨﮔﺭﻭﺍ\nﻞﮑﺸﻣ ،ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﯽﺣﺎﻨﺟ ﯼﺎﻫﭗﭼ ﻥﺩﺮﮐ ﻭﺭﻪﺑﻭﺭ ﻭ ﺲﻠﺠﻣ ﻥﺩﺮﮐ\nﻭﺮﻤﻠﻗ ﺖﻨﺳ ﻪﺑ ﻞﻣﺎﮐ ﯽﻬﺟﻮﺗﯽﺑ ﻭ ﻁﺮﻔﻣ ﺖﻧﻮﺸﺧ ﺎﺑ ﺍﺭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ\nﺍﺭ ﻝﺪﺟ ﻞﻫﺍ ﻭ ﺍﺪﺻ ﻭ ﺮﺳﯽﺑ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻭ ،ﺖﺳﺍ ﻩﺩﺮﮐ «ﻞﺣ»\nﺭﺩ ﺍﺭ ﺩﻮﺧ ﻡﺰﻋ ﻭ ﺪﻧﺪﻨﺒﺑ ﺍﺭ ﺩﻮﺧ ﻑﻮﻔﺻ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﻮﺒﺠﻣ\n.ﺪﻨﻨﮐ ﻦﯾﺩﻻﻮﻓ ﺮﯿﻣﺍ ﺖﺳﺍﺭ ﺖﺳﺩ ﺮﺑﺍﺮﺑ\n\nﺰﯿﻧ ﻖﻟﺎﻃﺁ ،ﻩﺪﺷ ﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ\nﻂﺳﻮﺗ ﺍﺭ ﯼﺍﻪﺌﻃﻮﺗ ﺍﺮﯿﺧﺍ ﯽﮕﯿﺑﺵﻮﻗ ،ﻊﻗﺍﻭ ﺭﺩ .ﺖﺳﺍ ﻩﺪﺷ ﺭﻮﻃﻦﯿﻤﻫ\nﻒﺸﮐ ﺖﺨﺘﯾﺎﭘ ﺭﺩ «ﻩﺪﺷﻝﺮﺘﻨﮐ» ﺏﻼﻘﻧﺍ ﮏﯾ ﮏﯾﺮﺤﺗ ﯼﺍﺮﺑ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﺍﺭ ﻥﺎﺸﻧﺍﺪﺤﺘﻣ ﻭ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﻩﺩﺮﺘﺴﮔ ﯼﺯﺎﺴﮐﺎﭘ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ\nﻥﻮﯿﺑﻼﻘﻧﺍ ﺮﮔﺍ - ﺖﺳﺍ ﮎﺎﻧﺮﻄﺧ ﺕﺪﺷ ﻪﺑ ﻪﻣﺎﻧﺮﺑ ﻦﯾﺍ .ﺪﻨﮐ ﻪﯿﺟﻮﺗ\nﻪﮑﻨﯾﺍ ﺯﺍ ﺲﭘ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ؟ﺩﻮﺷﯽﻣ ﻪﭼ ﺪﻧﻮﺷ ﺝﺭﺎﺧ ﻝﺮﺘﻨﮐ ﺯﺍ\nﯽﮕﯿﺑﺵﻮﻗ ؟ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻪﭼ ﺩﻮﺷ ﺥﺮﺳ ﻥﻮﺧ ﺯﺍ ﺍﺭﺎﺨﺑ ﯼﺎﻫﻥﺎﺑﺎﯿﺧ\nﺪﻧﺍﻮﺗﯽﻣ ﻭﺍ :ﺖﺳﺍ ﻩﺩﺎﺘﺴﯾﺍ ﺎﺠﮐ ﺭﺩ ﻪﮐ ﺩﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ\nﻖﻟﺎﻃﺁ ﻪﯿﻠﻋ ﯽﻌﻣﺎﺟ ﻩﺪﻧﻭﺮﭘ ﻭ ﺩﺭﻭﺁ ﻢﻫ ﺩﺮﮔ ﺍﺭ ﻝﺍﺮﺒﯿﻟ ﻥﺎﻔﻟﺎﺨﻣ\nﻭ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﮎﺎﻧﺮﻄﺧ ﺵﺮﮕﻧ ﺕﺎﯿﺋﺰﺟ ﺎﺑ ،ﺪﻫﺩ ﻪﺋﺍﺭﺍ ﺮﯿﻣﺍ ﻪﺑ\nﺕﺍﺭﺎﯿﺘﺧﺍ ﺯﺍ ﯽﺧﺮﺑ ﺐﻠﺳ ﺭﺎﺘﺳﺍﻮﺧ ﻭ ﺩﺪﻌﺘﻣ ﯼﺎﻫﯽﻫﺍﻮﺧﻩﺩﺎﯾﺯ\nﺲﻧﺎﺷ ﺽﻮﻋ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﻭﺍ ،ﻪﺘﺒﻟﺍ .ﺩﻮﺷ ﻭﺍ ﺮﺗﻩﺩﺮﺘﺴﮔ ﯽﻤﺳﺭﺮﯿﻏ\nﻦﯾﺍ ﺯﺍ .ﺪﻨﮐ ﻥﺎﺤﺘﻣﺍ ﻖﻟﺎﻃﺁ ﻪﺌﻃﻮﺗ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ\nﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻨﯿﻤﻀﺗ ﭻﯿﻫ ﻭ ﺖﺳﺍ ﺮﯿﻣﺍ ﻪﻗﻼﻋ ﺩﺭﻮﻣ ﻖﻟﺎﻃﺁ ،ﻪﺘﺷﺬﮔ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﻮﺷ ﯽﻣﺍﺪﻗﺍ ﭻﯿﻫ ﻪﺑ ﺮﺠﻨﻣ ﻭﺍ ﻪﺑ ﯼﺭﺎﻣﻮﻃ ﻪﮐ\nﺭﺩ ﺍﺭ ﺩﻮﺧ ﻪﮐ ﺖﺳﺍﻮﺧ ﺪﻫﺍﻮﺧ ﯽﮕﯿﺑﺵﻮﻗ ﺯﺍ ﺎﻨﺌﻤﻄﻣ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﻝﺮﺘﻨﮐ ﻭﺍ ﺎﺑ ﺩﺎﺤﺗﺍ ﻭ ﺪﻨﮐ ﻊﯿﻄﻣ ﻼﻣﺎﮐ ﯼﺯﺎﺴﮐﺎﭘ ﺯﺍ ﺲﭘ ﺖﻟﻭﺩ\nﻦﯾﺍ ﺎﻣﺍ ،ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺭﺍﺬﮔﺍﻭ ﻩﺪﻧﺭﺩ ﯼﻮﺠﮕﻨﺟ ﮏﯾ ﻪﺑ ﺍﺭ ﺖﻟﻭﺩ\n.ﺪﺷﺎﺑ ﺎﻘﺑ ﯼﺍﺮﺑ ﯽﺠﻨﮔﺭﻭﺍ ﺲﻧﺎﺷ ﻦﯾﺮﺘﻬﺑ ﺖﺳﺍ ﻦﮑﻤﻣ"
+ bukhara_events.1012.a: "!ﺩﺮﯿﮕﺑ ﻩﺪﯾﺩﺎﻧ ﺍﺭ ﺶﻋﺎﺒﺗﺍ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﺪﻧﺍﻮﺗﯽﻤﻧ ﺮﯿﻣﺍ"
+ bukhara_events.1012.b: "ﻭﺍ ﯽﻧﺎﺑﺮﻗ ﺎﺗ ﻢﯿﺷﺎﺑ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﺖﺳﺩﺮﯾﺯ ﺖﺳﺍ ﺮﺘﻬﺑ"
+
+ bukhara_events.1013.t: "ﺲﻠﺠﻣ ﺪﯾﺪﺟ ﺲﯿﺋﺭ"
+ bukhara_events.1013.d: "ﺍﺯﺮﯿﻣ ﮒﺮﻣ ﺯﺍ ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﯽﻟﺎﺧ ﯼﺎﺟ ﺯﺍ ﺮﯿﻣﺍ ،ﻪﻫﺩ ﻢﯿﻧ ﯼﺍﺮﺑ\nﻥﺍﻮﺟ ﻪﻨﻨﻘﻣ ﻩﻮﻗ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺮﯿﻘﻓ ﻢﯿﻈﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ\nﻦﯾﺍ ﺎﺑ .ﺪﻨﮐ ﺮﯿﮔﻦﯿﻣﺯ ﺍﺭ ﻦﯿﺸﻧﺮﯿﻣﺍ ﯽﺗﺭﻮﺸﻣ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﻭ\nﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﻖﻟﺎﻃﺁ ﻦﯿﺑ ﺮﯿﺧﺍ ﯼﺮﯿﮔﺭﺩ ﻥﺩﺮﮐ ﺶﮐﻭﺮﻓ ﺎﺑ ،ﻝﺎﺣ\nﺭﺎﺸﻓ ﻭ ﯽﻣﻮﻤﻋ ﺭﺎﮑﻓﺍ ﻂﺳﻮﺗ ﻼﻤﻋ ﺮﯿﻣﺍ ،ﻝﺍﺮﺒﯿﻟ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ ﻊﻔﻧ\nﺕﺭﺪﻗ ﻩﺮﯾﺍﺩ ﻪﺑ ﺍﺭ ﺎﻫﻝﺍﺮﺒﯿﻟ ﺩﻮﺷﯽﻣ ﺭﻮﺒﺠﻣ ﺵﺍﯽﺳﻭﺭ ﻥﺍﺭﻭﺎﺸﻣ\nﺖﺳﺍ ﻪﺘﺳﺍﻮﺧ ﺲﻠﺠﻣ ﺯﺍ ﺮﮕﯾﺩ ﺭﺎﺑ ﻭﺍ ،ﺭﺎﮐ ﻦﯾﺍ ﯼﺍﺮﺑ .ﺪﻧﺍﺩﺮﮔﺯﺎﺑ\nﯽﺴﮐ ﺮﻫ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﻩﺪﻋﻭ ﺎﻫﻥﺁ ﻪﺑ ﻭ ﺪﻫﺩ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﻪﮐ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺖﺒﺜﻣ ﯼﺃﺭ ،ﺪﻨﻫﺩ ﯼﺃﺭ ﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ\n\nﯼﺪﯾﺪﺷ ﺵﻮﺟ ﻭ ﺐﻨﺟ ﻪﺑ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ،ﻝﺍﺮﺒﯿﻟ ﻩﺎﮔﻭﺩﺭﺍ ﺭﺩ\nﯽﺸﻘﻧ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﺏﺰﺣ ﻒﻠﺘﺨﻣ ﺕﺎﻣﺎﻘﻣ ﺍﺮﯾﺯ ﺪﻧﺍﻩﺪﻣﺁﺭﺩ\nﺭﺩ .ﺪﻨﻨﮐﯽﻣ ﺵﻼﺗ ﻩﺪﺷ ﯽﯾﺎﺸﮔﺯﺎﺑ ﺲﻠﺠﻣ ﺪﯾﺪﺟ ﻩﺮﻬﭼ ﻥﺍﻮﻨﻋ ﻪﺑ\nﺭﺍﺮﻗ ﯼﺪﺟ ﺭﺎﮐﻪﻨﻬﮐ ﻩﺪﻨﺴﯾﻮﻧ ﻭ ﯽﺷﺯﻮﻣﺁ ﺢﻠﺼﻣ ،ﯼﺭﺎﻗ ﺭﻮﻨﻣ ،ﻮﻠﺟ\nﯼﺍﻪﺟﺭﺩ ﻢﯿﻈﻨﻣ ﯽﻧﻭﺭﺩ ﻪﻘﻠﺣ ﺭﺩ ﻭﺍ ﺖﻣﺪﺧ ﯽﻧﻻﻮﻃ ﻪﻘﺑﺎﺳ ﻪﮐ ﺩﺭﺍﺩ\nﻦﺘﻣ ﻭ ﻪﺑﺎﻄﺧ ﺭﺩ ﻭﺍ ﺕﺭﺎﻬﻣ ﻭ ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺍﺭ ﺖﯿﻋﻭﺮﺸﻣ ﺯﺍ\n.ﺖﺳﺍ ﺭﻮﻬﺸﻣ\n\nﺯﺍ ﯽﮑﯾ ،ﻑﻭﺭﻮﺼﻨﻣ ﻦﯾﺪﻟﺍ ﯽﺤﻣ ﯼﻮﺳ ﺯﺍ ﻭﺍ ﯽﻠﺻﺍ opposition\n،ﻭﺍ ﯽﻟﺎﻣ ﺖﯾﺎﻤﺣ ﻥﻭﺪﺑ .ﺖﺳﺍ ﻩﺪﻣﺁ ﺍﺭﺎﺨﺑ ﻥﺍﺩﺮﻣ ﻦﯾﺮﺗﺪﻨﻤﺗﻭﺮﺛ\nﻭﺍ ﺶﻘﻧ ﻭ ﺖﺳﺍ ﻪﺘﻓﺭﯽﻣ ﻦﯿﺑ ﺯﺍ ﺶﯿﭘ ﺎﻫﺕﺪﻣ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ\nﯼﺍﺪﺻ ﻭﺍ ﻪﺑ «ﺪﯿﺷﺭﻮﺧ» ﻑﻭﺮﻌﻣ ﻪﻣﺎﻧﺯﻭﺭ ﯽﻠﺻﺍ ﺮﯿﺑﺩﺮﺳ ﻥﺍﻮﻨﻋ ﻪﺑ\n.ﺪﻧﺩﻮﺑ ﺖﻟﻭﺩ ﺯﺍ ﺝﺭﺎﺧ ﺎﻫﻝﺍﺮﺒﯿﻟ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺖﺳﺍ ﻩﺩﺍﺩ ﯽﮔﺭﺰﺑ\nﯼﺭﺎﯿﺴﺑ ﻥﺍﺮﮕﻧ ﻭﺍ ﯽﮐ ﯽﺟﺎﺗ ﺖﻟﺎﺻﺍ ،ﻑﻭﺭﻮﺼﻨﻣ ﯼﺍﺮﺑ ﻪﻧﺎﻔﺳﺄﺘﻣ\nﮏﺑﺯﺍ ﺮﯿﻏ ﮏﯾ ﺪﻫﺩﯽﻤﻧ ﻩﺯﺎﺟﺍ ﺰﮔﺮﻫ ﺮﯿﻣﺍ ﺪﻨﻨﮐﯽﻣ ﺮﮑﻓ ﻪﮐ ﺖﺳﺍ\n.ﺩﺮﯿﮕﺑ ﻩﺪﻬﻋ ﻪﺑ ﺍﺭ ﯽﮔﺭﺰﺑ ﻦﯾﺍ ﻪﺑ ﯼﺍﻪﺘﺴﺟﺮﺑ ﻡﺎﻘﻣ\n\nﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﻭ ﻞﻗﺎﻋ ،ﻦﺴﻣ ﺮﻋﺎﺷ ،ﻩﺎﯿﺳ ﺐﺳﺍ ﺩﺰﻣﺎﻧ ،ﻪﺘﺒﻟﺍ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺰﯿﻧ ﯽﻨﯿﻋ ﻦﯾﺪﻟﺍﺭﺪﺻ ،ﮏﯿﺟﺎﺗ ﯽﺳﺎﺳﺮﯿﻏ\nﻪﺑ ﯽﻨﯿﻋ ﻪﺑ ﯽﺧﺮﺑ ،ﺩﺮﺑﯽﻣ ﺞﻧﺭ ﺩﻮﺧ ﮏﯿﺟﺎﺗ ﺖﻟﺎﺻﺍ ﺯﺍ ﺰﯿﻧ ﯽﻨﯿﻋ\nﺮﯿﻣﺍ ﯼﺍﺮﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﻩﺭﺎﺷﺍ ﯼﺍﻩﺮﻬﭼ ﻥﺍﻮﻨﻋ\nﺖﺳﺍ ﺏﺰﺣ ﻝﺎﮑﯾﺩﺍﺭ ﺡﺎﻨﺟ ﺯﺍ ﺭﻭﺩ ﻪﺑ ﻭﺍ ﺍﺮﯾﺯ ،ﺪﺷﺎﺑ ﺮﺗﺪﻨﯾﺎﺷﻮﺧ\nﻭ ﯼﺭﺎﻗ ﺮﮔﺍ .ﺖﺴﯿﻧ ﻝﺎﻌﻓ ﯽﺳﺎﯿﺳ ﺮﻈﻧ ﺯﺍ ﺶﻧﺎﻔﻟﺎﺨﻣ ﻩﺯﺍﺪﻧﺍ ﻪﺑ ﻭ\nﻪﮐ ﯽﻧﺎﺴﮐ ،ﺪﻨﻨﮐ ﻁﻮﻘﺳ ﯼﺍﻩﺪﻨﻧﺯ ﻩﮋﯾﻭ ﻪﺑ ﯼﺎﻫﻉﺍﺰﻧ ﻪﺑ ﻑﻭﺭﻮﺼﻨﻣ\nﺮﻋﺎﺷ ،ﯽﻨﯿﻋ ﺖﺳﺍ ﻦﮑﻤﻣ ﺪﻧﺍﻩﺪﺷ ﻪﺘﺴﺧ ﺖﺳﺎﯿﺳ ﺮﺗﻉﻮﺒﻄﻣﺎﻧ ﻪﺒﻨﺟ ﺯﺍ\n.ﺪﻨﻨﯿﺒﺑ ﺪﯾﺪﺟ ﻼﻣﺎﮐ ﯼﺭﻮﻧ ﺭﺩ ﺍﺭ ﺪﻨﻤﻟﺎﺳ ﻭ ﺱﻮﺒﻋ"
+ bukhara_events.1013.a: "ﺪﻨﮐﯽﻣ ﻦﯿﻤﻀﺗ ﺍﺭ ﺩﻮﺧ ﯼﺯﻭﺮﯿﭘ ﯼﺭﺎﻗ ﺭﻮﻨﻣ"
+ bukhara_events.1013.b: "ﺩﺭﻭﺁﯽﻣ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻪﯾﺎﻣﺮﺳ ﺖﺸﮔﺯﺎﺑ ﻡﺎﺠﻧﺍﺮﺳ ﻑﻭﺭﻮﺼﻨﻣ ﻦﯾﺪﻟﺍﯽﺤﻣ"
+ bukhara_events.1013.c: "ﺩﻮﺷﯽﻣ ﻩﺩﺍﺩ ﻞﻫ ﺵﺯﺎﺳ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﯽﻨﯿﻋ ﻦﯾﺪﻟﺍﺭﺪﺻ"
+
+ bukhara_events.1014.t: "ﺩﻮﺷﯽﻣ ﻢﯿﻠﺴﺗ ﺮﯿﻣﺍ"
+ bukhara_events.1014.d: "ﻦﯾﺪﻟﺍﯽﺤﻣ ﻥﺎﺘﺳﻭﺩ ﺯﺍ ﯽﮑﯾ ﻪﻧﺎﺧ ﺭﺩ ﮏﯾﺭﺎﺗ ﯽﻗﺎﺗﺍ ﺭﺩ ﺖﺴﺸﻧ ﻦﯾﺍ\nﺭﺎﺘﻓﺭ .ﺪﺷ ﺭﺍﺰﮔﺮﺑ ﺮﻬﺷ ﻭﺎﮑﺠﻨﮐ ﯼﺎﻫﻢﺸﭼ ﺯﺍ ﻥﺎﻬﻨﭘ ،ﻑﻭﺭﻮﺼﻨﻣ\nﻦﯿﺑ ﯽﻤﮐ ﻖﺸﻋ - ﺩﻮﺒﻧ ﺪﻨﯾﺎﺷﻮﺧ ﻪﺟﻭ ﭻﯿﻫ ﻪﺑ ﻥﺎﮔﺪﻨﻨﮐﺖﮐﺮﺷ\nﻦﯾﺍ ﺎﺑ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﺠﻨﮔﺭﻭﺍ ﻦﯾﺪﻟﺍﻡﺎﻈﻧ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ\nﻡﺰﻋ ﻭ ﺖﯿﻌﺿﻭ ﺖﯾﺭﻮﻓ ﺎﺑ ،ﺖﺷﺍﺩ ﻢﮐ ﯽﺘﺳﻭﺩ ﺮﻈﻧ ﺯﺍ ﺐﺷ ﻪﭽﻧﺁ ،ﻝﺎﺣ\nﻩﻭﺮﮔ ﻭﺩ ﻦﯾﺍ .ﺪﺷ ﻥﺍﺮﺒﺟ ﻥﺪﻧﺎﻣ ﻩﺪﻧﺯ ﯼﺍﺮﺑ ﺮﯿﮔﺭﺩ ﯼﺎﻀﻋﺍ ﻪﻤﻫ\nﻦﯾﺍ ﺭﺩ ﻥﺪﺷ ﺪﺤﺘﻣ ﺎﺑ ،ﺪﻧﺩﻮﺑ ﺮﮕﯾﺪﮑﯾ ﻩﺩﺭﻮﺧﻢﺴﻗ ﻦﻤﺷﺩ ﺎﻫﺕﺪﻣ ﻪﮐ\nﻭ ﺪﻧﺩﺮﮐ ﻢﯿﻈﻨﺗ ﻖﻟﺎﻃﺁ ﻪﯿﻠﻋ ﯽﻌﻣﺎﺟ ﺭﺎﯿﺴﺑ ﻩﺪﻧﻭﺮﭘ ،ﺖﯾﺭﻮﻣﺄﻣ\n.ﺪﻧﺩﺮﮐ ﺖﮐﺮﺣ ﺮﯿﻣﺍ ﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﯼﺍﺮﺑ ﯽﮑﯾﺭﺎﺗ ﺶﺷﻮﭘ ﺮﯾﺯ ﺲﭙﺳ\n\n،ﻥﺍﺭﻭﺎﺸﻣ ﺯﺍ ﯽﮑﭼﻮﮐ ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﺮﺼﻋ ﺭﺩ ﻪﮑﻨﯾﺍ ﺯﺍ ﺮﯿﻣﺍ ﻪﭼﺮﮔﺍ\nﻪﺑ ﺎﻣﺍ ،ﺪﺷ ﺖﺣﺍﺭﺎﻧ ﻭ ﻪﮐﻮﺷ ﺩﻮﺷ ﻊﻄﻗ ﺭﻮﺸﮐ ﻥﺎﻨﻤﺷﺩ ﻭ ﻥﺍﺮﯾﺯﻭ\nﻦﻣ ﻭ ﯽﮕﭼﺎﭘﺖﺳﺩ ﺯﺍ ﺲﭘ .ﺖﺳﺍ ﻪﺘﺷﺬﮔ ﺭﺎﮐ ﺯﺍ ﺭﺎﮐ ﻪﮐ ﺪﯾﺩ ﺖﻋﺮﺳ\nﻩﻭﺮﮔ ﻦﯾﺍ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﺪﺷ ﺭﻮﺒﺠﻣ ﻭﺍ ،ﺭﺎﯿﺴﺑ ﻥﺩﺮﮐ ﻦﻣ\nﯽﻣﺎﻈﻧ ﯼﺎﻫﺪﺣﺍﻭ ﯽﺧﺮﺑ ﺮﺑ ﻝﺮﺘﻨﮐ ﺶﻫﺎﮐ ﻪﻠﻤﺟ ﺯﺍ ،ﺩﺮﯾﺬﭙﺑ ﺍﺭ\nﺐﺨﺘﻨﻣ ﯽﺘﻨﻄﻠﺳ ﺩﺭﺎﮔ ﻩﺪﻧﺎﻣﺮﻓ ﯽﻨﯾﺰﮕﯾﺎﺟ ،ﻖﻟﺎﻃﺁ ﻂﺳﻮﺗ\nﯼﺍﺮﺑ ﻢﻬﺒﻣ ﯼﺎﻫﻩﺪﻋﻭ ﻭ ،ﯽﮕﯿﺑﺵﻮﻗ ﻪﺑ ﺭﺍﺩﺎﻓﻭ ﮏﯾ ﺎﺑ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﺯﺍ ﮏﯾﭻﯿﻫ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .1920 ﻪﻫﺩ ﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ\nﺪﻨﺒﯾﺎﭘ ﺕﺍﺮﯿﯿﻐﺗ ﻦﯾﺍ ﻪﺑ ﺮﯿﻣﺍ ﻪﮐ ﺪﻨﺘﺴﯿﻧ ﻦﺌﻤﻄﻣ ﻥﺍﺮﺿﺎﺣ\nﻥﺍﺭﻮﻣﺄﻣ ﻂﺳﻮﺗ ﺎﻫﻥﺁ ﯽﻣﺮﮔﺖﺳﺩ ﺯﺍ ﻊﯾﺮﺳ ﺖﯾﺎﻤﺣ ،ﺪﻧﺎﻣ ﺪﻫﺍﻮﺨﺑ\nﯽﻨﯿﺸﻧﺐﻘﻋ ﺎﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻦﯿﻤﻀﺗ ﺎﺒﯾﺮﻘﺗ ﺍﺭ ﺎﻫﻥﺁ ﺖﯿﻌﻗﻮﻣ ﺱﻭﺭ\nﺖﯿﻌﻗﻮﻣ ﯽﮕﯿﺑﺵﻮﻗ ﺎﯾﺁ ﻪﮐ ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﻝﺍﻮﺳ ﻦﯾﺍ ،ﻖﻟﺎﻃﺁ\nﯽﻨﯿﺑﺵﻮﺧ ﺝﻮﻣ ﻂﺳﻮﺗ ﻪﮑﻨﯾﺍ ﺎﯾ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻆﻔﺣ ﺍﺭ ﺩﻮﺧ ﻪﺘﺴﺟﺮﺑ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻭﺭﺎﺟ «ﻖﻟﺎﻃﺁ ﺪﺿ ﻥﺎﻤﯿﭘ» ﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﯼﺎﻀﻋﺍ ﻥﺎﯿﻣ ﺭﺩ"
+ bukhara_events.1014.a: ".ﺪﺷ ﺭﺎﻬﻣ ﻩﺮﺧﻻﺎﺑ ﮓﺳ"
+
+ bukhara_events.1015.t: "ﯽﻠﻤﺨﻣ ﯼﺯﺎﺴﮐﺎﭘ"
+ bukhara_events.1015.d: "ﻪﺑ ﺶﻧﺍﺪﺤﺘﻣ ﻭ ﻖﻟﺎﻃﺁ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﯽﮕﯿﺑﺵﻮﻗ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﯼﺎﺗﺩﻮﮐ ﻪﺑ ﺭﺪﻘﭼ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﻪﮐ ﺪﯿﻤﻬﻓ ﺖﻋﺮﺳ ﻪﺑ ،ﺖﺧﺍﺪﻧﺍ ﮎﺎﺧ\nﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻭﺍ .ﺖﺳﺍ ﻩﺩﻮﺑ ﮏﯾﺩﺰﻧ ﺵﺍﻩﺪﺷ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﯽﻣﺎﻈﻧ\nﺎﺑ ﻭ ﺩﻮﺑ ﻩﺩﺮﮐ ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺯﺎﺑﺮﺳ ﯼﺭﻭﺁﻊﻤﺟ ﻪﺑ ﻉﻭﺮﺷ\nﻥﺍﺭﺍﺩﺎﻓﻭ ،ﯽﺘﻨﻄﻠﺳ ﺩﺭﺎﮔ ﻩﺪﻧﺎﻣﺮﻓ ﺎﺑ ﺩﻮﺧ ﯽﺘﺳﻭﺩ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\nﻪﺑ ﻪﻨﯿﻄﻧﺮﻗ ﺭﺩ ﺮﻬﺷ ﻥﺩﺍﺩ ﺭﺍﺮﻗ ﯼﺍﺮﺑ ﻪﮐ ﯽﯾﺎﻫﺖﺴﭘ ﻪﺑ ﺍﺭ ﯼﺎﮐﻮﻟ\n.ﺩﻮﺑ ﻩﺩﺮﮐ ﻕﺎﭼﺎﻗ ،ﺩﻮﺑ ﺐﺳﺎﻨﻣ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻥﺩﺮﮐ ﺩﻭﺩ ﺭﻮﻈﻨﻣ\n\nﺪﺤﺘﻣ ﺕﺍﺮﻈﻧ ﯼﺍﺮﯾﺬﭘ ﻖﻟﺎﻃﺁ ،ﺭﻭﺁﺐﺠﻌﺗ ﺎﺘﺣﺍﺮﺻ ﻭ ،ﻪﻧﺎﺘﺨﺒﺷﻮﺧ\nﺭﺩ ﻪﯿﺣﻼﺻﺍ ﺪﻨﭼ ﯽﮕﯿﺑﺵﻮﻗ ﺎﺗ ﺩﺮﺒﻧ ﯼﺩﺎﯾﺯ ﻥﺎﻣﺯ ﻭ ﺩﻮﺑ ﺩﻮﺧ ﺪﯾﺪﺟ\nﻪﺑ ﻪﻧﺎﺧ ﻦﺘﻓﺭ ﯼﺎﺟ ﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ .ﺪﻨﮐ ﺩﺎﺠﯾﺍ ﻭﺍ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ\nﺯﺍ ﺮﻬﺷ ﯼﺯﺎﺴﮐﺎﭘ ﯼﺍﺮﺑ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﯽﯾﺎﻫﻪﺘﺳﺩ ﺎﺑ ﻪﻧﺎﺧ\nﺕﺍﺭﺎﯿﺘﺧﺍ ﺯﺍ ﺽﻮﻋ ﺭﺩ ﻪﮐ ﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ،ﻒﻟﺎﺨﻣ ﻭ ﻒﻟﺎﺨﻣ ﺮﻫ\nﺯﻭﺭ ﺪﻨﭼ ﯽﻃ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻦﯾﺮﺗﺭﻮﻔﻨﻣ ﯼﺮﯿﮕﺘﺳﺩ ﯼﺍﺮﺑ ﺮﯿﻣﺍ\nﯼﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﺯﺍ ﺍﺭ ﺎﻓﻭﯽﺑ ﺩﺍﺮﻓﺍ ﻪﮑﻨﯾﺍ ﺯﺍ ﺶﯿﭘ ،ﺪﻨﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ\nﺖﺳﺍ ﻦﮑﻤﻣ ﭗﭼ ﯼﺎﻫﺵﻮﻣ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﻨﮐ ﻦﮐﻪﺸﯾﺭ ﺶﺗﺭﺍ ﻭ\nﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ «ﺮﺗﮏﯾﮋﺗﺍﺮﺘﺳﺍ» ﯼﺯﺎﺴﮐﺎﭘ ﻦﯾﺍ ﺯﺍ ﻭ ﺪﻨﻨﮐ ﺮﻔﺣ\nﺎﺑ ﻪﮐ ﺩﺯﺎﺳ ﻪﺟﻮﺘﻣ ﺍﺭ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﺖﺴﻧﺍﻮﺗ ﯽﮕﯿﺑﺵﻮﻗ ،ﺪﻧﺮﺑ\nﺍﺭ ﺩﻮﺧ ﻥﺍﺯﺎﺑﺮﺳ ﻪﮐ ﻢﯿﻨﮐ ﮏﺴﯾﺭ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ ،ﺎﻫﻦﺸﻨﺗ ﺶﯾﺍﺰﻓﺍ\nﻭﺩ ﻦﯾﺍ ،ﻥﻮﻨﮐﺍ .ﻢﯾﺯﺍﺪﻨﯿﺑ ﺮﻄﺧ ﻪﺑ ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﯼﺯﻮﺳﺶﺗﺁ ﮏﯾ ﺭﺩ\nﯽﻋﻮﻧ ﺮﻫ ﺯﺍ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ ﺮﺑﺍﺮﺑ ﺭﺩ ﺮﮕﯾﺪﮑﯾ ﺵﻭﺩﺎﺷﻭﺩ ﺩﺮﻣ\nﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻪﺟﻮﺘﻣ ﻥﻮﻨﮐﺍﻢﻫ ﺯﺍ ﯽﮕﯿﺑﺵﻮﻗ ﺪﻨﭼﺮﻫ ،ﺪﻧﺍﻩﺩﺎﺘﺴﯾﺍ\nﻪﺑ ﺶﻧﺎﺘﺳﺩﺮﯾﺯ ﺍﺮﯾﺯ ،ﺩﻭﺭﯽﻣ ﺖﺳﺩ ﺯﺍ ﺖﻟﻭﺩ ﯽﺘﺸﮐ ﺮﺑ ﻭﺍ ﻂﻠﺴﺗ\nﯼﻭﺭ ﻖﻟﺎﻃﺁ ﻪﺑ ﺕﺍﺭﻮﺘﺳﺩ ﻭ ﺖﯾﺍﺪﻫ ﯼﺍﺮﺑ ﯼﺍﻩﺪﻨﯾﺍﺰﻓ ﺭﻮﻃ\n.ﺪﻧﺭﻭﺁﯽﻣ"
+ bukhara_events.1015.a: "ﺖﻟﻭﺩ ﺕﺎﺠﻧ ﯼﺍﺮﺑ ﯼﺭﻭﺮﺿ ﯼﺭﺎﮐﺍﺪﻓ ﮏﯾ"
+
+ bukhara_events.1016.t: "ﺪﯾﺪﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻦﯾﻭﺪﺗ"
+ bukhara_events.1016.d: "،ﺪﺷ ﻪﻔﺧ ﻩﺭﺍﻮﻬﮔ ﺭﺩ 1917 «ﻞﯾﺭﻭﺁ ﺖﺴﻔﯿﻧﺎﻣ» ﻪﮐ ﯽﻧﺎﻣﺯ ﺯﺍ\nﺪﻧﺍﻩﺩﻮﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻡﻼﻋﺍ ﺭﺎﺘﺳﺍﻮﺧ ﺍﺭﺎﺨﺑ ﻝﺍﺮﺒﯿﻟ ﯼﺎﻫﻭﺮﯿﻧ\nﯼﺍﺮﺑ ﺍﺭ ﯽﺳﺎﺳﺍ ﯼﺎﻫﺖﯾﺎﻤﺣ ﻭ ﺪﻨﮐ ﺖﯾﻮﻘﺗ ﺍﺭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺪﻧﻭﺭ ﻪﮐ\nﻥﺍﺭﻭﺩ ﺝﻭﺍ ﺭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﮐ ﻢﻫﺍﺮﻓ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻥﺍﺪﻧﻭﺮﻬﺷ\nﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ﺲﻠﺠﻣ ﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ ﻢﯿﻈﻨﻣ ﺪﺣﺍﻮﻟﺍﺪﺒﻋ ﺍﺯﺮﯿﻣ\nﻪﯿﺳﻭﺭ ﻝﺍﺮﺒﯿﻟ ﺖﻟﻭﺩ ﺖﯾﺎﻤﺣ ﺎﺑ ﻭﺍ ﻪﮐ ﺖﺷﺍﺩ ﺩﻮﺟﻭ ﯼﺭﺍﻭﺪﯿﻣﺍ\n،ﺪﻫﺩ ﺭﻮﺒﻋ ﯽﺘﻣﻮﮑﺣ ﯼﺎﻫﺩﺎﻬﻧ ﺯﺍ ﺍﺭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺪﻧﺍﻮﺘﺑ\nﺩﺍﺩ ﺩﺎﺑ ﺮﺑ ﺍﺭ ﺎﻫﺪﯿﻣﺍ ﻦﯾﺍ ﺎﻬﻨﺗ ﻪﻧ ﻭﺍ ﮒﺮﻣ ﺯﺍ ﺲﭘ ﯼﺎﻫﻝﺎﺳ\nﺖﻬﺟ ﺭﺩ ﻩﺪﺷ ﻞﺻﺎﺣ ﺖﻓﺮﺸﯿﭘ ﻪﻧﻮﮔﺮﻫ ﻪﮐ ﺩﺮﮐ ﺪﯾﺪﻬﺗ ﻪﮑﻠﺑ\n.ﺪﻨﮐ ﯽﺜﻨﺧ ﺍﺭ ﺖﻠﻣ ﻥﺩﺮﮐ ﻩﺰﯿﺗﺍﺮﮐﻮﻣﺩ\n\nﻥﺎﻣﺯ ،ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﺪﯾﺪﺟ ﺲﯿﺋﺭ ﺏﺎﺼﺘﻧﺍ ﻭ ﺲﻠﺠﻣ ﯽﯾﺎﺸﮔﺯﺎﺑ ﺎﺑ\nﻭ ﻥﺭﺪﻣ ﺖﻨﻄﻠﺳ ﮏﯾ ﯼﺍﺮﺑ ﯽﻗﻮﻘﺣ ﯼﺎﻫﺩﺎﯿﻨﺑ ﯽﺧﺮﺑ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ\nﯽﻋﻮﻧ ﻥﻭﺪﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﭻﯿﻫ ،ﻪﺘﺒﻟﺍ .ﺖﺳﺍ ﻢﻫﺍﺮﻓ ﻝﺍﺮﺒﯿﻟ\nﻥﻮﻧﺎﻗ ﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﻪﺑ ﺭﺩﺎﻗ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺮﯿﻣﺍ ﯼﻮﺳ ﺯﺍ ﺖﯾﺎﻤﺣ\nﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﯼﺎﻀﻋﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ،ﺩﻮﺑ ﺪﻫﺍﻮﺨﻧ\nﻞﺑﺎﻗ ﺭﻮﻃ ﻪﺑ .ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﺪﯿﻣﺍﺎﻧ ﻞﺻﺎﺣ ﺪﻨﺳ ﺯﺍ ﻝﺍﺮﺒﯿﻟ ﺶﺒﻨﺟ\nﻦﯾﺍ ﻪﺑ ،ﺖﺳﺍ ﻪﯿﺳﻭﺭ 1906 ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻪﺘﻔﯿﺷ ﺮﯿﻣﺍ ،ﯽﻬﺟﻮﺗ\nﻞﻤﻋ ﺎﻣ ﺕﺍﺩﺎﻬﻨﺸﯿﭘ ﻩﺩﻮﻟﺎﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﯾﺎﺑ ﻪﻧﺎﻔﺳﺄﺘﻣ ﻪﮐ ﯽﻨﻌﻣ\n.ﺪﻨﮐ\n\nﺲﯾﻮﻧﺶﯿﭘ ﺪﻨﭼ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻪﺘﯿﻤﮐ ،ﻥﺍﻭﺍﺮﻓ ﯼﺎﻫﯽﺳﺭﺮﺑ ﺯﺍ ﺲﭘ\nﻩﺩﺮﮐ ﻪﺋﺍﺭﺍ ﺲﯿﺋﺭ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﻪﺑ ﯽﺳﺭﺮﺑ ﯼﺍﺮﺑ ﺍﺭ ﯼﺩﺎﻬﻨﺸﯿﭘ\nﺕﺍﺭﺎﯿﺘﺧﺍ ﻪﮐ ﺩﺮﮐ ﺖﺳﺍﻮﺧﺭﺩ ﻪﺘﯿﻤﮐ ﻪﮐ ﺖﺴﯿﻧ ﺐﺠﻌﺗ ﯼﺎﺟ .ﺖﺳﺍ\nﻭ ﺩﻮﺷ ﻡﺎﻏﺩﺍ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ﺭﺩ ﻥﺍﺮﯾﺯﻭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩﺮﯿﻏ ﯼﺍﺭﻮﺷ\nﻩﺩﺎﻔﺘﺳﺍ ﻪﻨﻨﻘﻣ ﻩﻮﻗ ﻥﺩﺯ ﺭﻭﺩ ﯼﺍﺮﺑ ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﻪﮐ ﯼﺬﻓﺎﻨﻣ\nﺡﻼﺻﺍ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻫﻥﺁ ،ﻦﯾﺍ ﺮﺑ ﻩﻭﻼﻋ .ﺩﻭﺮﺑ ﻦﯿﺑ ﺯﺍ ﺩﻮﺷﯽﻣ\n،ﯽﻠﺤﻣ ﯼﺍﺭﻮﺷ ﻪﺑ ﯼﺮﺘﺸﯿﺑ ﺕﺭﺪﻗ ﺎﺗ ﺪﻧﺍﻩﺪﺷ ﯽﻧﺎﺘﺳﺍ ﯼﺎﻫﺖﻟﻭﺩ\nﯽﺿﺎﻗ ﺕﺎﻀﻗ ﻭ ﺭﺍﺩﮎﻼﻣﺍ ﺕﺎﻣﺎﻘﻣ ﺏﺎﺼﺘﻧﺍ ﻭ ﺏﺎﺨﺘﻧﺍ ﯽﯾﺎﻧﺍﻮﺗ ﯽﻨﻌﯾ\n.ﺩﻮﺷ ﻩﺩﺍﺩ\n\nﺎﻋﺩﺍ ﻭ ﺩﺍﺩ ﺦﺳﺎﭘ ﺩﺎﻬﻨﺸﯿﭘ ﻦﯾﺍ ﻪﺑ ﺕﺍﺮﻈﻧ ﯽﺧﺮﺑ ﺎﺑ ﯽﮕﯿﺑﺵﻮﻗ\nﺮﯿﻣﺍ ﯼﺍﺮﺑ ﺎﺗ ﺩﻮﺷ ﺡﻼﺻﺍ ﯽﻤﮐ ﺪﯾﺎﺑ ﺩﺎﻨﺳﺍ ﺲﯾﻮﻧﺶﯿﭘ ﻪﮐ ﺩﺮﮐ\nﺕﺭﺪﻗ ﺮﯿﻣﺍ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﺳﺍﻮﺧﺭﺩ ﻭﺍ ﯽﻨﻌﯾ .ﺪﺷﺎﺑ ﻝﻮﺒﻗ ﻞﺑﺎﻗ\nﯼﺎﻫﻮﺗﻭ ﻮﻐﻟ ﺕﺭﺪﻗ ،ﺪﻨﮐ ﻆﻔﺣ ﺍﺭ ﻥﺍﺮﯾﺯﻭ ﺯﺍ ﯽﺧﺮﺑ ﺏﺎﺼﺘﻧﺍ\nﻪﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ ﻪﮐ ﯼﺪﻧﻭﺮﻬﺷ ﻕﻮﻘﺣ ﻭ ﺩﻮﺷ ﺩﻭﺪﺤﻣ ﺮﺘﺸﯿﺑ ﯽﺘﻨﻄﻠﺳ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﻮﺷ ﮎﺎﭘ ﺪﻨﺳ ﺯﺍ ﺪﻧﻮﺷ ﺮﯿﺒﻌﺗ «ﯽﺘﺴﯿﻧﻮﻤﮐ» ﻥﺍﻮﻨﻋ\n،ﺪﻫﺩ ﺕﺎﺠﻧ ﺍﺭ ﺩﻮﺧ ﻞﻐﺷ ﺕﺭﺪﻗ ﺩﺭﺍﺩ ﯽﻌﺳ ﻂﻘﻓ ﯽﮕﯿﺑﺵﻮﻗ ﻻﺎﻤﺘﺣﺍ\nﺎﻣ ﻭ ﺩﺭﺍﺩ ﺮﯿﻣﺍ ﺕﺍﺮﻈﻧ ﻪﺑ ﺖﺒﺴﻧ ﯽﺑﻮﺧ ﺲﺣ ﻭﺍ ﻪﮐ ﺖﺳﺍ ﺖﺳﺭﺩ ﺎﻣﺍ\n.ﻢﯾﺮﯿﮕﺑ ﯽﮔﺩﺎﺳ ﻪﺑ ﺍﺭ ﻭﺍ ﯼﺎﻫﻪﯿﺻﻮﺗ ﺪﯾﺎﺒﻧ"
+ bukhara_events.1016.a: "ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﺮﺗﻞﺼﻔﻣ ﻪﺨﺴﻧ"
+ bukhara_events.1016.b: "ﺪﯿﻫﺩ ﺵﻮﮔ ﯽﮕﯿﺑﺵﻮﻗ ﺕﺍﺩﺎﻬﻨﺸﯿﭘ ﻪﺑ"
+
+ bukhara_events.1017.t: "ﯽﮕﯿﺑﺵﻮﻗ ﯼﺎﻤﻌﻣ"
+ bukhara_events.1017.d: "ﻥﺎﮕﯾﺎﺴﻤﻫ ﻭ ﻥﺎﯿﺷﺭﻮﺷ ﺮﺑﺍﺮﺑ ﺭﺩ ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\n،ﺪﻨﻧﺍﺩﯽﻣ ﺩﻮﺧ ﯽﺘﻨﻄﻠﺳ ﺖﯾﺮﯾﺪﻣ ﯽﺸﺨﺑﺮﺛﺍ ﺮﺑ ﯽﻫﺍﻮﮔ ﺍﺭ ﺭﺎﮐﻊﻤﻃ\nﺭﺪﻘﭼ ﻭ ﻢﯾﺩﻮﺑ ﮏﯾﺩﺰﻧ ﺖﺴﮑﺷ ﻪﺑ ﺭﺪﻘﭼ ﻪﮐ ﺪﯾﺩ ﮏﯾﺩﺰﻧ ﺯﺍ ﯽﮕﯿﺑﺵﻮﻗ\nﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ .ﻢﯿﺘﺷﺍﺩ ﺀﺎﮑﺗﺍ ﺎﻫﺱﻭﺭ ﻪﺑ ﻥﺪﻧﺎﻣ ﻩﺪﻧﺯ ﯼﺍﺮﺑ\nﯽﻌﻄﻗ ﺭﻮﻃ ﻪﺑ ﺍﺭ ﯽﺑﻼﻘﻧﺍ ﻩﺩﻮﺗ ﮏﯾ ﺕﺍﺮﻄﺧ ﻭ ﯼﻮﻗ ﺖﻟﻭﺩ ﮏﯾ ﺖﯿﻤﻫﺍ\nﻪﺘﺷﺍﺬﮔ ﯼﺎﺟ ﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ ﯼﺍﺮﺑ ﺍﺭ ﯼﺪﺟ ﯼﺎﻤﻌﻣ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﺑﺎﺛ\n.ﺖﺳﺍ\n\nﺮﺘﺸﯿﺑ ﯽﮕﯿﺑﺵﻮﻗ .ﺪﻨﺘﺴﻫ ﯼﺭﻭﺮﺿ ،ﺪﻨﺷﺎﺑ ﺭﻮﻔﻨﻣ ﺪﻨﭼﺮﻫ ،ﺕﺎﺣﻼﺻﺍ\nﺖﺳﺍ ﻩﺩﺮﮐ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻦﯾﻭﺪﺗ ﻭ ﯽﺣﺍﺮﻃ ﻑﺮﺻ ﺍﺭ ﻪﺘﺷﺬﮔ ﯼﺎﻫﻪﺘﻔﻫ\nﯼﺎﻫﻩﺎﻣ ﺭﺩ ﻪﺘﻓﺎﯾ ﻪﻌﺳﻮﺗ ﯽﺳﺎﯿﺳ ﻭ ﯼﺭﺍﺩﺍ ﺕﺎﺣﻼﺻﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ\nﺯﺍ ﺍﺭ ﺮﯿﻣﺍ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐ ﯼﺭﺍﺬﮔﺰﻣﺭ ﺍﺭ ﻪﺘﺷﺬﮔ\nﯼﺍﺮﺑ ﯽﮕﯿﺑﺵﻮﻗ ،ﻪﺘﺒﻟﺍ .ﺩﺭﺍﺩﯽﻣ ﻥﻮﺼﻣ ﻦﺸﺧ ﻥﻮﯿﺑﻼﻘﻧﺍ ﯼﺎﻫﺱﻮﻫ\nﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻭ ﻞﯾﺭﻭﺁ ﺖﺴﻔﯿﻧﺎﻣ ﺩﺎﻔﻣ ﻪﺑ ﺩﻮﺧ ﺲﯾﻮﻧﺶﯿﭘ ﺩﺎﺠﯾﺍ\nﻪﺠﯿﺘﻧ ﺭﺩ ﻭ ﺖﺳﺍ ﻩﺩﻮﺑ ﺪﻨﺒﯾﺎﭘ ﺮﯿﻣﺍ ﻪﻗﻼﻋ ﺩﺭﻮﻣ ﻪﯿﺳﻭﺭ 1906\nﻭ ﺍﺭﺎﺨﺑ ﻥﺎﻧﺍﻮﺟ ﯼﺎﻫﺎﯾﻭﺭ ﺎﺑ ﯼﺩﺎﯾﺯ ﻪﻠﺻﺎﻓ ﻭﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ\n.ﺩﺭﺍﺩ ﺎﻫﻥﺁ ﻝﺎﺜﻣﺍ\n\nﯽﮕﯿﺑﺵﻮﻗ ﺩﺰﻧ ﺎﻫﻝﺍﺮﺒﯿﻟ ﺯﺍ ﯽﺘﺌﯿﻫ ﻪﮐ ﺖﺴﯿﻧ ﺐﺠﻌﺗ ﯼﺎﺟ ﻦﯾﺍﺮﺑﺎﻨﺑ\nﺮﻈﻧ ﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ ﻪﮐ ﺪﻧﺍﻪﺘﺳﺍﻮﺧ ﻭﺍ ﺯﺍ ﻭ ﻩﺪﻣﺁ\nﻡﺎﻏﺩﺍ ﺎﺑ ﻭﺮﻤﻠﻗ ﺖﻣﻮﮑﺣ ﺡﻼﺻﺍ ﯼﺍﺮﺑ ﯽﻟﺎﮑﯾﺩﺍﺭ ﺩﺎﻬﻨﺸﯿﭘ ﻭ ﺩﺮﯿﮕﺑ\nﯽﺧﺮﺑ ﻩﺍﺮﻤﻫ ﻪﺑ ﺩﺎﻬﻧ ﮏﯾ ﺭﺩ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ﻭ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ\nﻪﺋﺍﺭﺍ ﻭﺍ ﻪﺑ ،ﺪﻨﮐﯽﻣ ﺩﻭﺪﺤﻣ ﺍﺭ ﺮﯿﻣﺍ ﺕﺭﺪﻗ ﻪﮐ ﺮﮕﯾﺩ ﺩﺎﻔﻣ\nﺮﯿﻣﺍ ﻒﯿﻌﻀﺗ ﺖﻬﺟ ﺭﺩ ﺎﻬﻨﺗ ﯽﻣﺍﺪﻗﺍ ﻦﯿﻨﭼ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺩﺍﺩ\nﻪﮐ ﺖﺳﺍ ﺖﺳﺭﺩ ﻦﯾﺍ ﺎﻣﺍ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻭﺍ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺎﻣ ﻩﻮﮑﺷﺎﺑ\nﺖﻨﻄﻠﺳ ﺮﺑﺍﺮﺑ ﺭﺩ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺯﺍ ﻉﺎﻓﺩ ﯼﺍﺮﺑ ﻝﺍﺮﺒﯿﻟ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ\nﻦﮑﻤﻣ ﺎﻫﻥﺁ ﺎﺑ ﺮﺘﺸﯿﺑ ﯽﮕﻨﻫﺎﻤﻫ ﻭ ﺩﻮﺑ ﯽﺗﺎﯿﺣ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﺭﻭﺮﺗ\n.ﺪﻨﮐ ﺖﯾﻮﻘﺗ ﺍﺭ ﻭﺮﻤﻠﻗ ﺮﺑ ﺎﻣ ﺭﺍﺪﯾﺎﭘ ﻝﺮﺘﻨﮐ ﯼﺪﺟ ﺭﻮﻃ ﻪﺑ ﺖﺳﺍ"
+ bukhara_events.1017.a: "ﺪﯿﺘﺴﯾﺎﺑ ﺩﻮﺧ ﻑﺮﺣ ﯼﺎﭘ"
+ bukhara_events.1017.b: "ﺪﯾﺮﯿﮕﺑ ﺮﻈﻧ ﺭﺩ ﺍﺭ ﺎﻫﻝﺍﺮﺒﯿﻟ"
+
+ bukhara_events.1018.t: "ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻪﻠﺌﺴﻣ ﺎﺑ ﻥﺩﺯ ﻪﻠﮐ ﻭ ﺮﺳ"
+ bukhara_events.1018.d: "،ﺪﯿﻠﭘ ﻥﺍﺮﮔﻭﺩﺎﺟ ،ﻥﻻﺎﺟﺩ ﻪﻧﺎﺧ ﺎﻣ ﻭﺮﻤﻠﻗ ﺭﺎﺑﺭﺩ ،ﺎﻫﻪﻫﺩ ﯼﺍﺮﺑ\nﺍﺪﺻﻭﺮﺳﯽﺑ ﻪﮐ ﯼﺭﺎﯿﺴﺑ - ﺖﺳﺍ ﻩﺩﻮﺑ ﯽﺟﺭﺎﺧ ﯼﺎﻫﮓﺳ ﻭ ﻥﺎﺘﺳﺮﭘﻥﺎﻄﯿﺷ\nﯽﯾﻭﺩﺎﺟ ﺕﺎﻤﻠﮐ ﺮﯿﺠﻧﺯ ﺎﺑ ﺎﻣ ﻩﻮﮑﺷﺎﺑ ﺮﯿﻣﺍ ﺎﺗ ﺪﻧﺩﺯﯽﻣ ﺩﺎﯾﺮﻓ\nﺍﺭ ﺎﻣ ﮒﺭﺰﺑ ﺮﺒﻫﺭ ﻻﺎﻤﺘﺣﺍ «ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ» ﻦﯾﺍ .ﺩﻮﺷ ﻪﺘﺴﺑ\nﻥﺍﺭﻮﻣﺄﻣ ﺯﺍ ﺰﯿﻣﺁﻪﻐﻟﺎﺒﻣ ﺱﻮﺑﺎﮐ ﻦﯾﺍ ﻪﺑ ﻭ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻥﻮﺴﻓﺍ\nﻭﺮﻤﻠﻗ ﻝﺮﺘﻨﮐ ﺎﺗ ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻩﺯﺎﺟﺍ ﻝﺩﺰﺑ ﻥﺍﺭﻭﺎﺑﺎﻧﺍﺪﺧ ﻭ ﯽﺟﺭﺎﺧ\nﺎﻣ ﻖﻟﺎﻃﺁ ﻊﻗﻮﻣ ﻪﺑ ﻪﻠﺧﺍﺪﻣ ،ﻪﻧﺎﺘﺨﺒﺷﻮﺧ .ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ\nﻥﺍﺩﺮﻣ ﻦﯾﺍ ﻂﺳﻮﺗ ﺎﻫﻥﺁ ﺖﺴﭘ ﻪﺌﻃﻮﺗ ﯼﺍﺮﺟﺍ ﺯﺍ ﻊﻧﺎﻣ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ\nﺖﺒﺤﺻ ،ﺖﺳﺍ ﻩﺪﺷ ﮎﺎﭘ ﺎﻫﻥﺁ ﻥﺎﻫﺎﻨﮔ ﺯﺍ ﺎﻣ ﺭﺎﺑﺭﺩ ﻪﮐ ﻥﻮﻨﮐﺍ ﻭ ﺪﺷ\n.ﺩﺭﺍﺩ ﺩﻮﺟﻭ «ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ» ﻩﺭﺎﺑﺭﺩ ﮒﺭﺍ ﯼﺎﻫﺭﻻﺎﺗ ﺭﺩ ﯽﻤﮐ\n\nﺭﺩ ﺍﺪﺻ ﮏﯾ ﺎﻬﻨﺗ ،ﺪﻨﮐﯽﻣ ﻩﺭﺍﺩﺍ ﺍﺭ ﺭﺎﺑﺭﺩ ﻖﻟﺎﻃﺁ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻞﻣﺎﻋ - ﺪﻨﮐﯽﻣ ﻪﻣﺰﻣﺯ ﺕﺭﺪﻗ ﺏﻮﺘﮑﻣ ﯼﺎﻫﺩﻭﺩﻭﺪﺤﻣ ﯼﺎﯾﺍﺰﻣ ﺩﺭﻮﻣ\nﺖﺳﻭﺩ ،ﻑﻮﻧﺎﭘ .ﻑﻮﻧﺎﭘ ﭗﯿﻠﯿﻓ ﮓﯿﺑﻢﯿﻫﺍﺮﺑﺍ ﮎﺯﺎﻧﻝﺩ ﺪﺤﺘﻣ ﻭ ﺱﻭﺭ\nﯽﻧﻭﺭﺩ ﻪﻘﻠﺣ ﺭﺩ ﯽﺳﻭﺭ ﻪﻨﯾﺮﯾﺩ ﻩﺮﻬﭼ ﻭ ﻑﻮﮑﻨﯾﻭﺎﺳ ﺲﯾﺭﻮﺑ ﯽﻤﯾﺪﻗ\nﻦﯾﻭﺪﺗ ﺯﺍ ﺪﻧﺍﻮﺗﯽﻣ ﻖﻟﺎﻃﺁ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺎﻋﺩﺍ ﺖﺳﺎﻫﺕﺪﻣ ،ﺮﯿﻣﺍ\nﯼﺎﯾﺎﻘﺑ ﻦﯾﺮﺧﺁ ﻪﮐ ﯽﻧﻮﻧﺎﻗ ،ﺩﺮﺒﺑ ﺩﻮﺳ ﺕﺪﺷ ﻪﺑ ﺩﻮﺧ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ\nﺮﺑ ﺍﺭ ﻖﻟﺎﻃﺁ ﻂﻠﺴﺗ ﻭ ﺪﻨﮐ ﺐﻠﺳ ﻩﺪﺷﻒﯿﻌﺿ ﯽﮕﯿﺑﺵﻮﻗ ﺯﺍ ﺍﺭ ﺕﺭﺪﻗ\n.ﺪﻨﮐ ﻢﮑﺤﺘﺴﻣ ﺖﻟﻭﺩ\n\nﺪﻨﻧﺍﺩﯽﻣ ﺪﻨﺘﺴﻫ ﻖﻟﺎﻃﺁ ﯽﻧﻭﺭﺩ ﻪﻘﻠﺣ ﺭﺩ ﻪﮐ ﯽﻧﺎﺴﮐ ﺮﺘﺸﯿﺑ ،ﻪﺘﺒﻟﺍ\nﺯﺍ .ﺖﺳﺍ ﺮﯿﻣﺍ ﺖﻓﺍﺮﺷ ﻪﺑ ﻥﺩﺮﮐ ﻒﺗ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻡﻮﻬﻔﻣ ﺩﻮﺧ ﻪﮐ\nﺍﺮﭼ ﺲﭘ ،ﺖﺳﺍ ﻩﺪﺷ ﺏﻮﺼﻨﻣ ﯽﻬﻟﺍ ﺭﻮﻃ ﻪﺑ ﻭﺍ ﺮﮔﺍ ،ﻪﺘﺷﺬﮔ ﻦﯾﺍ\nﯼﺍﻪﮑﻟ ﯼﺭﻭﺁﻉﻮﻬﺗ ﺪﻨﺳ ﻦﯿﻨﭼ .ﺪﺷﺎﺑ ﺬﻏﺎﮐ ﻪﮑﺗ ﯽﻋﻮﻧ ﺭﺍﺪﻣﺍﻭ ﺪﯾﺎﺑ\nﻩﺩﺎﻔﺘﺳﺍ ﻩﺪﯾﺍ ،ﺮﮕﯾﺩ ﯼﻮﺳ ﺯﺍ !ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺎﻣ ﻭﺮﻤﻠﻗ ﺮﺑ ﺱﺪﻘﻣﺎﻧ\nﻑﻮﻧﺎﭘ ﻭ ﺖﺳﺍ ﺰﯿﮕﻧﺍﻪﺳﻮﺳﻭ ﺎﻫﻥﺁ ﻪﯿﻠﻋ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﯼﻭﺩﺎﺟ ﺯﺍ\nﻥﺍﻮﻨﻋ ﻪﺑ ﻭﺍ ﻢﻬﻣ ﻩﺎﮕﯾﺎﺟ ﺎﺑ ﻪﮐ ﺍﺭ ﯽﻘﻄﻨﻣ ﻝﻻﺪﺘﺳﺍ ﻦﯾﺪﻨﭼ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﺡﺮﻄﻣ ،ﺩﻮﺷﯽﻣ ﯽﻧﺎﺒﯿﺘﺸﭘ ﻮﮑﺴﻣ ﻭ ﺍﺭﺎﺨﺑ ﻦﯿﺑ ﯽﯾﺍﺮﺠﻣ\nﺪﯾﺎﺷ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺍﺮﺑﺍ ﯼﺪﻨﺳ ﻦﯿﻨﭼ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻪﻗﻼﻋ ﺮﯿﻣﺍ ﺩﻮﺧ\n.ﺪﻧﺍﺪﺑ ﯼﺮﺗﺐﯿﺠﻧ ﻭ ﺪﯾﺪﺟ ﻡﻭﺩ ﯼﻼﮑﯿﻧ ﺍﺭ ﺩﻮﺧ"
+ bukhara_events.1018.a: "ﺪﯿﻨﮐ ﻪﯿﻬﺗ ﺪﻨﮐ ﻢﮑﺤﺘﺴﻣ ﺍﺭ ﺎﻣ ﻂﻠﺴﺗ ﻪﮐ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﯼﺍﺮﺑ ﯽﺴﯾﻮﻧﺶﯿﭘ"
+ bukhara_events.1018.b: "!ﻥﺍﺮﮔﻭﺩﺎﺟ ﺕﺎﻤﻠﮐ ﻪﻧ ،ﻢﯿﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ ﯽﻬﻟﺍ ﺕﺭﺪﻗ ﻖﯾﺮﻃ ﺯﺍ ﺎﻣ"
+
+ bukhara_events.1019.t: "1 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ" #democratic
+ bukhara_events.1019.d: "ﻝﻼﺟ ﺖﺤﺗ ﻥﺎﺘﺴﮐﺮﺗ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﮐ ﺪﻨﮐﯽﻣ ﻡﻼﻋﺍ (1–2 ﺩﺍﻮﻣ) ﻪﻣﺪﻘﻣ\nﯽﺳﺭﺎﻓ ﯼﺎﻫﻥﺎﺑﺯ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ،ﺖﺳﺍ «ﺮﯾﺬﭘﺎﻧﻪﯾﺰﺠﺗ ﻭ ﯽﮑﯾ» ﺮﯿﻣﺍ\nﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﯽﻣﻮﻤﻋ ﯼﺎﻫﺩﺎﻬﻧ ﯽﺧﺮﺑ ﺭﺩ ﺍﺭ ﯽﮑﺑﺯﺍ ﻭ ﺭﺎﺑﺭﺩ\nﯼﺎﻫﻥﺎﺑﺯ ﺯﺍ ﻩﺪﺷﺖﻈﻓﺎﺤﻣ ﻩﺩﺎﻔﺘﺳﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐﯽﻣ ﯽﻣﺍﺰﻟﺍ\nﺭﺩ ﺍﺭ ﯽﯾﺍﺭﺎﺨﺑ ﻭ ﯽﻗﺍﺰﻗ ،ﯼﺰﯿﻗﺮﻗ ،ﯽﻨﻤﮐﺮﺗ ،ﯽﺗﺭﺎﺻ ،ﯽﮑﯿﺟﺎﺗ\n.ﺪﺳﺎﻨﺷﯽﻣ ﺖﯿﻤﺳﺭ ﻪﺑ ﯽﻠﺤﻣ ﯼﺎﻫﺖﻟﻭﺩ\n\nﺮﯿﻣﺍ ﻢﮐﺎﺣ ﻭ ﯽﻬﻟﺍ ﯼﺎﻫﺕﺭﺪﻗ ﻪﺑ ﻁﻮﺑﺮﻣ (3–17 ﺩﺍﻮﻣ) ﻝﻭﺍ ﻞﺼﻓ\nﺖﺳﺮﻬﻓ ﻥﺎﺘﺴﮐﺮﺗ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻭﺍ ﺕﺍﺭﺎﯿﺘﺧﺍ ﻭ ﺖﺳﺍ\nﻭ ﺲﻠﺠﻣ ﺲﯿﺋﺭ ﺏﺎﺨﺘﻧﺍ ﯼﻮﺗﻭ ﺕﺍﺭﺎﯿﺘﺧﺍ ﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺪﻨﮐﯽﻣ\nﻞﮐ ﯽﻫﺪﻧﺎﻣﺮﻓ ،(ﻮﻐﻟ ﯼﺍﺮﺑ ﻡﻮﺳ ﻭﺩ ﺖﯾﺮﺜﮐﺍ ﺎﺑ) ﻦﯿﻧﺍﻮﻗ ﺐﯾﻮﺼﺗ\nﺕﺭﺪﻗ ،ﻮﻔﻋ ﯼﺎﻄﻋﺍ ﻖﺣ ،ﻪﮑﺳ ﺏﺮﺿ ﺭﺎﯿﺘﺧﺍ ،ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﺪﯿﯾﺎﺗ ﺎﺑ ﻑﺎﻨﯿﺘﺳﺍ ﺏﺎﺼﺘﻧﺍ ﺕﺭﺪﻗ ﻭ ﯽﮕﯿﺑﺵﻮﻗ ﺏﺎﺼﺘﻧﺍ ﯼﺭﺎﺼﺤﻧﺍ\nﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻖﻟﺎﻃﺁ ﮏﯾ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺖﺳﺍﺭﺍﺩ ﺍﺭ ﺎﻤﻠﻋ\nﭻﯿﻫ ﻩﺮﻬﭼ ﻦﯾﺍ ﻪﭼﺮﮔﺍ ،ﺪﻨﮐ ﺏﻮﺼﻨﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻞﮐ ﻩﺪﻧﺎﻣﺮﻓ\nﯽﻣﺎﻈﻧ ﻞﺋﺎﺴﻣ ﻩﺯﻮﺣ ﺯﺍ ﺝﺭﺎﺧ ﺭﺩ ﯽﯾﺍﺮﺟﺍ ﺎﯾ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﺕﺭﺪﻗ\n.ﺩﺭﺍﺪﻧ\n\n،ﺖﺳﺍ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﻞﺋﺎﺴﻣ ﻪﺑ ﻁﻮﺑﺮﻣ (18–32 ﺩﺍﻮﻣ) ﻡﻭﺩ ﻞﺼﻓ\nﺕﺭﺪﻗ ﻭ ﺖﺳﺍ ﻝﺎﺳ ﻩﺩﺰﻧﺎﺷ ﻍﻮﻠﺑ ﻦﺳ ،ﺪﺷﺎﺑ ﺮﯿﻐﺻ ﺮﯿﻣﺍ ﺮﮔﺍ\nﯼﺍﺮﺑ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﻩﺪﺷ ﺭﺍﺬﮔﺍﻭ ﺲﻠﺠﻣ ﻪﺑ ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﺏﺎﺼﺘﻧﺍ\n.ﺖﺳﺍ ﻩﺪﺷ ﻦﯿﻤﻀﺗ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﯼﺍﺭﻮﺷ ﺭﺩ ﻦﺘﻓﺮﮔ ﺭﺍﺮﻗ\n\nﺖﻌﯿﺑ ﺪﻨﮔﻮﺳ ،ﺖﺨﺗ ﯽﻨﯿﺸﻧﺎﺟ ﻪﺑ ﻁﻮﺑﺮﻣ (33–36 ﺩﺍﻮﻣ) ﻡﻮﺳ ﻞﺼﻓ\nﻥﻮﻧﺎﻗ ﻭ ﻥﺎﻤﯾﺍ ﺱﺎﺳﺍ ﺮﺑ» ﻦﯿﺸﻧﺮﯿﻣﺍ ﻥﺍﺩﺮﻣ ﻡﺎﻤﺗ ﻂﺳﻮﺗ ﺪﯾﺎﺑ ﻪﮐ\nﺵﺍﻩﺩﺍﻮﻧﺎﺧ ﻭ ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﻪﮐ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﻥﺍﻮﻨﻋ ﻭ ،ﺩﻮﺷ ﺍﺩﺍ «ﻭﺍ\n.ﺖﺳﺍ ﯽﻠﻣ ﻥﺎﺸﻧ ﻭ ﯽﺘﻨﻄﻠﺳ ﺮﻬﻣ ﺐﯿﮐﺮﺗ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﺩﻮﺷﯽﻣ ﻞﻤﺣ\n\nﻥﺎﯾﺩﺍ ﺎﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﻄﺑﺍﺭ ﻪﺑ ﻁﻮﺑﺮﻣ (37–40 ﺩﺍﻮﻣ) ﻡﺭﺎﻬﭼ ﻞﺼﻓ\nﻪﺑ ﯽﻨﺳ ﻡﻼﺳﺍ ﻦﯾﺩ .ﺪﻧﺪﻘﺘﻌﻣ ﻥﺁ ﻪﺑ ﺶﻋﺎﺒﺗﺍ ﻪﮐ ﺖﺳﺍ ﯽﻔﻠﺘﺨﻣ\nﻦﯾﺩ ﻥﺁ ﻪﺑ ﺖﺳﺍ ﻒﻇﻮﻣ ﺮﯿﻣﺍ ﻭ ﻩﺪﺷ ﻡﻼﻋﺍ ﺭﻮﺸﮐ ﯽﻤﺳﺭ ﻦﯾﺩ ﻥﺍﻮﻨﻋ\nﻦﯿﻨﭽﻤﻫ ﻭ ﻡﻼﺳﺍ ﺮﮕﯾﺩ ﯼﺎﻫﻪﻗﺮﻓ ﻪﺑ ﻪﮐ ﯽﻧﺎﺴﮐ .ﺪﻨﮐ ﻑﺍﺮﺘﻋﺍ\nﻞﻣﺎﮐ ﯼﺩﺍﺯﺁ ﺯﺍ ،ﺪﻨﻨﮐﯽﻣ ﻞﻤﻋ ﻥﺍﺮﻓﺎﮐ ﻭ ﻥﺎﯿﺤﯿﺴﻣ ،ﻥﺎﯾﺩﻮﻬﯾ\n.ﺪﻧﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﺒﻫﺬﻣ"
+ bukhara_events.1019.a: "...ﺖﺳﺍ ﺐﻟﺎﺟ"
+
+ bukhara_events.1020.t: "2 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ bukhara_events.1020.d: "ﻥﺍﺪﻧﻭﺮﻬﺷ ﻒﯿﻟﺎﮑﺗ ﻭ ﻕﻮﻘﺣ ﻪﺑ ﻁﻮﺑﺮﻣ (41–54 ﺩﺍﻮﻣ) ﻢﺠﻨﭘ ﻞﺼﻓ\nﺶﯿﺘﻔﺗ ﻭ ﻪﻧﺍﺮﺳﺩﻮﺧ ﺖﺷﺍﺩﺯﺎﺑ ﺯﺍ ﻥﺍﺪﻧﻭﺮﻬﺷ .ﺖﺳﺍ ﯽﻧﺎﺘﺴﮐﺮﺗ ﺩﺮﻣ\nﻦﺘﺷﺍﺩ ﻖﺣ ﻭ ﺮﻔﺳ ﺩﻭﺪﺤﻣ ﻖﺣ ،ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﻒﯿﻗﻮﺗ ﻭ\nﻞﯿﮑﺸﺗ ﯼﺩﺍﺯﺁ ،ﻥﺎﯿﺑ ﯼﺩﺍﺯﺁ ،ﻊﻤﺠﺗ ﯼﺩﺍﺯﺁ ،ﯽﺻﻮﺼﺧ ﺖﯿﮑﻟﺎﻣ\n.ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ ﯽﺒﻫﺬﻣ ﯼﺩﺍﺯﺁ ﻭ ﻪﺑﺎﺸﻣ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ ﻭ ﺎﻫﻪﯾﺩﺎﺤﺗﺍ\nﯼﺭﺎﺒﺟﺍ ﻊﺑﺎﺗ ﻥﺍﺩﺮﻣ ﻪﻤﻫ ﯼﺍﺮﺑ ﺕﺎﯿﻟﺎﻣ ﺖﺧﺍﺩﺮﭘ ﻭ ﯽﻣﺎﻈﻧ ﺖﻣﺪﺧ\n.ﺖﺳﺍ\n\n56 ﻩﺩﺎﻣ .ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﻍﻼﺑﺍ ﻪﺑ ﻁﻮﺑﺮﻣ (55–62 ﺩﺍﻮﻣ) ﻢﺸﺷ ﻞﺼﻓ\nﯽﻟﺎﺣ ﺭﺩ ،ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﻪﻤﻫ ﯼﺍﺮﺑ ﺲﻠﺠﻣ ﻭ ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﺪﻨﻣﺯﺎﯿﻧ\nﯼﻮﺗﻭ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﺮﯿﻣﺍ «ﻩﺪﻧﺯﺎﺳ ﺪﯿﯾﺎﺗ» ﻥﺎﮑﻣﺍ 57 ﻩﺩﺎﻣ ﻪﮐ\nﺮﯿﻣﺍ ﻪﺑ 58 ﻩﺩﺎﻣ .ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺲﻠﺠﻣ ﺭﺩ ﻡﻮﺳ ﻭﺩ ﺖﯾﺮﺜﮐﺍ\nﻡﺎﮑﺣﺍ ،ﺪﻫﺩﯽﻤﻧ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﺲﻠﺠﻣ ﻪﮐ ﯽﻧﺎﻣﺯ ﺭﺩ ﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ\nﺪﯿﯾﺎﺗ ﻡﺪﻋ ﺕﺭﻮﺻ ﺭﺩ ﻡﺎﮑﺣﺍ ﻦﯾﺍ ﻪﺘﺒﻟﺍ ،ﺪﻨﮐ ﺭﺩﺎﺻ ﺭﻭﺁﻡﺍﺰﻟﺍ\nﺯﺍ ﺍﺭ ﺩﻮﺧ ﺭﺎﺒﺘﻋﺍ ،ﺎﻫﻥﺁ ﯽﻓﺮﻌﻣ ﺯﺍ ﻩﺎﻣ ﮏﯾ ﻑﺮﻇ ﺲﻠﺠﻣ ﻂﺳﻮﺗ\nﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ ﻡﺎﮑﺣﺍ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺯﺍ ﺮﯿﻣﺍ .ﺪﻨﻫﺩﯽﻣ ﺖﺳﺩ\n.ﺖﺳﺍ ﻩﺪﺷ ﻊﻨﻣ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻪﺑ ﻁﻮﺑﺮﻣ ﻦﯿﻧﺍﻮﻗ ﺎﯾ ﯽﺳﺎﺳﺍ\n\nﺎﻬﻨﺗ .ﺪﻨﮐﯽﻣ ﻢﯿﻈﻨﺗ ﺍﺭ ﺲﻠﺠﻣ ﺩﺮﮑﻠﻤﻋ (63–77 ﺩﺍﻮﻣ) ﻢﺘﻔﻫ ﻞﺼﻓ\n.ﺲﻠﺠﻣ ﺎﯾ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﺩﺎﻬﻧ ﮏﯾ\nﮏﯾ ﯽﻟﺎﺳ ﻞﻗﺍﺪﺣ ﺖﺳﺍ ﻡﺰﻠﻣ ﺲﻠﺠﻣ .ﺖﺳﺍ ﻩﺪﺷ ﻑﺬﺣ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ\nﯽﻧﺎﻣﺯ ﺮﻫ ﺭﺩ ﺍﺭ ﻥﺁ ﺖﺳﺍ ﺭﺩﺎﻗ ﺮﯿﻣﺍ ﺎﻣﺍ ،ﺪﻫﺩ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﺭﺎﺑ\nﻩﺎﻣ ﮏﯾ ﻑﺮﻇ ﯼﺪﯾﺪﺟ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻪﮑﻨﯾﺍ ﺮﺑ ﻁﻭﺮﺸﻣ ،ﺪﻨﮐ ﻞﺤﻨﻣ\nﺎﺑ ﻪﻟﺎﺳ ﺞﻨﭘ ﻩﺭﻭﺩ ﮏﯾ ﯼﺍﺮﺑ ﺲﻠﺠﻣ ﯼﺎﻀﻋﺍ .ﺩﻮﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ\nﯽﻠﺤﻣ ﯼﺎﻫﺶﺨﺑ ﻥﺁ ﺭﺩ ﻪﮐ ﻢﯿﻘﺘﺴﻣﺮﯿﻏ ﯼﺮﯿﮔﯼﺃﺭ ﻢﺘﺴﯿﺳ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\nﻪﺑ ﻥﺩﺍﺩ ﯼﺃﺭ ﯼﺍﺮﺑ ﺍﺭ ﯼﺍﻩﺪﻨﯾﺎﻤﻧ ﺩﺮﻣ ﺪﻧﻭﺮﻬﺷ ﺪﺼﻧﺎﭘ ﺎﺗ ﺪﺻ ﻪﺳ\nﻭ ﺲﻠﺠﻣ ﻢﻫ .ﺪﻧﻮﺷﯽﻣ ﺏﺎﺨﺘﻧﺍ ،ﺪﻨﻨﮐﯽﻣ ﺩﺰﻣﺎﻧ ﺎﻫﻥﺁ ﺯﺍ ﯽﮔﺪﻨﯾﺎﻤﻧ\nﺍﺭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻪﯿﺣﻼﺻﺍ ﻪﻠﻤﺟ ﺯﺍ ،ﻦﯿﻧﺍﻮﻗ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ ﻢﻫ\nﯼﺍﺮﺑ ﺩﻮﺧ ﯼﺍﻪﺟﺩﻮﺑ ﺕﺭﺪﻗ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺯﺍ ﺲﻠﺠﻣ .ﺪﻨﻨﮐ ﺩﺎﻬﻨﺸﯿﭘ\n- ﺖﺳﺍ ﻩﺪﺷ ﻊﻨﻣ ﺶﺗﺭﺍ ﯽﻧﺎﺴﻧﺍ ﯼﻭﺮﯿﻧ ﺎﯾ ﻪﺟﺩﻮﺑ ﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ ﺩﺭ\nﺪﯾﺎﺑ ،ﺪﻨﮐ ﺩﺭ ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﻥﻭﺪﺑ ﺍﺭ ﯽﺘﺳﺍﻮﺧﺭﺩ ﻦﯿﻨﭼ ﺲﻠﺠﻣ ﺮﮔﺍ\n.ﺪﻨﮐ ﻦﯿﻣﺎﺗ ﻞﺒﻗ ﻝﺎﺳ ﻝﺩﺎﻌﻣ ﯼﺍﻪﺟﺩﻮﺑ"
+ bukhara_events.1020.a: "!ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺍﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ"
+
+ bukhara_events.1021.t: "1 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ" #mixed
+ bukhara_events.1021.d: "ﻝﻼﺟ ﺖﺤﺗ ﻥﺎﺘﺴﮐﺮﺗ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﮐ ﺪﻨﮐﯽﻣ ﻡﻼﻋﺍ (1–2 ﺩﺍﻮﻣ) ﻪﻣﺪﻘﻣ\nﯽﺳﺭﺎﻓ ﯼﺎﻫﻥﺎﺑﺯ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ،ﺖﺳﺍ «ﺮﯾﺬﭘﺎﻧﻪﯾﺰﺠﺗ ﻭ ﯽﮑﯾ» ﺮﯿﻣﺍ\nﯽﻣﺍﺰﻟﺍ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﯽﻣﻮﻤﻋ ﯼﺎﻫﺩﺎﻬﻧ ﺭﺩ ﺍﺭ ﯽﮑﺑﺯﺍ ﻭ ﺭﺎﺑﺭﺩ\nﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺍﺮﺑ ﺍﺭ ﯼﺩﻭﺪﺤﻣ ﯼﺎﻫﻅﺎﻔﺣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐﯽﻣ\nﯽﯾﺍﺭﺎﺨﺑ ﻭ ﯽﻗﺍﺰﻗ ،ﯼﺰﯿﻗﺮﻗ ،ﯽﻨﻤﮐﺮﺗ ،ﯽﺗﺭﺎﺻ ،ﯽﮑﯿﺟﺎﺗ ﯼﺎﻫﻥﺎﺑﺯ\n.ﺪﺳﺎﻨﺷﯽﻣ ﺖﯿﻤﺳﺭ ﻪﺑ ﯽﻠﺤﻣ ﯼﺎﻫﺖﻟﻭﺩ ﺭﺩ\n\nﺮﯿﻣﺍ ﻢﮐﺎﺣ ﻭ ﯽﻬﻟﺍ ﯼﺎﻫﺕﺭﺪﻗ ﻪﺑ ﻁﻮﺑﺮﻣ (3–19 ﺩﺍﻮﻣ) ﻝﻭﺍ ﻞﺼﻓ\nﺖﺳﺮﻬﻓ ﻥﺎﺘﺴﮐﺮﺗ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻭﺍ ﺕﺍﺭﺎﯿﺘﺧﺍ ﻭ ﺖﺳﺍ\nﺯﺍ ﺾﺤﻣ ﺖﻋﺎﻃﺍ ﻭ ﺖﺳﺍ ﯽﻟﺎﻋ ﻢﮐﺎﺣ ﺕﺭﺪﻗ ﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺪﻨﮐﯽﻣ\nﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺖﺳﺍ ﻩﺪﺷ ﯽﻣﺍﺰﻟﺍ ﺪﻧﻭﺍﺪﺧ ﻂﺳﻮﺗ ﻭﺍ ﻦﯿﻣﺍﺮﻓ\nﻞﮐ ﯽﻫﺪﻧﺎﻣﺮﻓ ﻭ ،ﺖﺳﺍ ﻥﻮﺼﻣ ﺎﺼﺨﺷ ﻭ ﺖﺳﺍ ﻩﺩﺮﺘﺴﮔ ﺕﺍﺭﺎﯿﺘﺧﺍ\nﺕﺭﺪﻗ ،ﻮﻔﻋ ﯼﺎﻄﻋﺍ ﻖﺣ ،ﻪﮑﺳ ﺏﺮﺿ ﺭﺎﯿﺘﺧﺍ ،ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﺎﻄﻋﺍ ﻭﺍ ﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ ﻪﻠﻤﺟ ﺯﺍ ،ﻥﺍﺮﯾﺯﻭ ﺮﺜﮐﺍ ﺏﺎﺼﺘﻧﺍ ﯼﺭﺎﺼﺤﻧﺍ\nﺏﺎﺨﺘﻧﺍ ﺯﺍ ﯼﺮﯿﮔﻮﻠﺟ ﯼﺍﺮﺑ ﯽﺗﺍﺭﺎﯿﺘﺧﺍ ﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺖﺳﺍ ﻩﺪﺷ\nﯼﺃﺭ ﺎﺑ ﺎﻬﻨﺗ ﻮﺗﻭ ﺕﺭﺪﻗ ﻦﯾﺍ ﻭ ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﺐﯾﻮﺼﺗ ﻭ ﺲﻠﺠﻣ ﺲﯿﺋﺭ\nﻪﺑ ﺍﺭ ﻖﻟﺎﻃﺁ ﮏﯾ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺩﻮﺷﯽﻣ ﻮﻐﻟ ﺲﻠﺠﻣ ﻡﺭﺎﻬﭼ ﻪﺳ\nﻩﺮﻬﭼ ﻦﯾﺍ ﻪﭼﺮﮔﺍ ،ﺪﻨﮐ ﺏﻮﺼﻨﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻞﮐ ﻩﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ\nﻞﺋﺎﺴﻣ ﻩﺯﻮﺣ ﺯﺍ ﺝﺭﺎﺧ ﺭﺩ ﯽﯾﺍﺮﺟﺍ ﺎﯾ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﺕﺭﺪﻗ ﭻﯿﻫ\n.ﺩﺭﺍﺪﻧ ﯽﻣﺎﻈﻧ\n\nﺕﺭﻮﺻ ﺭﺩ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﻞﺋﺎﺴﻣ ﻪﺑ ﻁﻮﺑﺮﻣ (20–34 ﺩﺍﻮﻣ) ﻡﻭﺩ ﻞﺼﻓ\nﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺖﺳﺍ ﻝﺎﺳ ﻩﺩﺰﻧﺎﺷ ﻍﻮﻠﺑ ﻦﺳ .ﺖﺳﺍ ﺮﯿﻣﺍ ﻥﺩﻮﺑ ﺮﯿﻐﺻ\nﻩﺪﺷ ﻢﯿﺴﻘﺗ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﯼﺍﺭﻮﺷ ﺎﺑ ﺮﯿﻣﺍ ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﻥﺍﻮﻨﻋ\nﺖﻣﺪﺧ ﺲﻠﺠﻣ ﻂﺳﻮﺗ ﻩﺪﺷ ﺏﻮﺼﻨﻣ ﯼﺎﻀﻋﺍ ﻭ ﻦﯿﺸﯿﭘ ﺖﻟﻭﺩ ﯼﺍﺭﺯﻭ ﻦﯿﺑ\n.ﺪﻨﮐﯽﻣ\n\nﺖﻌﯿﺑ ﺪﻨﮔﻮﺳ ،ﺖﺨﺗ ﯽﻨﯿﺸﻧﺎﺟ ﻪﺑ ﻁﻮﺑﺮﻣ (35–38 ﺩﺍﻮﻣ) ﻡﻮﺳ ﻞﺼﻓ\nﻥﻮﻧﺎﻗ ﻭ ﻥﺎﻤﯾﺍ ﺱﺎﺳﺍ ﺮﺑ» ﻦﯿﺸﻧﺮﯿﻣﺍ ﻥﺍﺩﺮﻣ ﻡﺎﻤﺗ ﻂﺳﻮﺗ ﺪﯾﺎﺑ ﻪﮐ\nﺵﺍﻩﺩﺍﻮﻧﺎﺧ ﻭ ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﻪﮐ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﻥﺍﻮﻨﻋ ﻭ ،ﺩﻮﺷ ﺍﺩﺍ «ﻭﺍ\n.ﺖﺳﺍ ﯽﻠﻣ ﻥﺎﺸﻧ ﻭ ﯽﺘﻨﻄﻠﺳ ﺮﻬﻣ ﺐﯿﮐﺮﺗ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﺩﻮﺷﯽﻣ ﻞﻤﺣ\n\nﻥﺎﯾﺩﺍ ﺎﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﻄﺑﺍﺭ ﻪﺑ ﻁﻮﺑﺮﻣ (39–42 ﺩﺍﻮﻣ) ﻡﺭﺎﻬﭼ ﻞﺼﻓ\nﻪﺑ ﯽﻨﺳ ﻡﻼﺳﺍ ﻦﯾﺩ .ﺪﻧﺪﻘﺘﻌﻣ ﻥﺁ ﻪﺑ ﺶﻋﺎﺒﺗﺍ ﻪﮐ ﺖﺳﺍ ﯽﻔﻠﺘﺨﻣ\nﻥﺁ ﻪﺑ ﺖﺳﺍ ﻒﻇﻮﻣ ﺮﯿﻣﺍ ﻭ ﻩﺪﺷ ﻡﻼﻋﺍ ﻡﺎﻘﻣ ﯽﻟﺎﻋ ﯽﻤﺳﺭ ﻦﯾﺩ ﻥﺍﻮﻨﻋ\nﻦﯿﻨﭽﻤﻫ ﻭ ﻡﻼﺳﺍ ﺮﮕﯾﺩ ﯼﺎﻫﻪﻗﺮﻓ ﻪﺑ ﻪﮐ ﯽﻧﺎﺴﮐ .ﺪﻨﮐ ﻑﺍﺮﺘﻋﺍ ﻦﯾﺩ\nﻞﻣﺎﮐ ﯼﺩﺍﺯﺁ ﺯﺍ ،ﺪﻨﻨﮐﯽﻣ ﻞﻤﻋ ﻥﺍﺮﻓﺎﮐ ﻭ ﻥﺎﯿﺤﯿﺴﻣ ،ﻥﺎﯾﺩﻮﻬﯾ\n.ﺪﻧﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﺒﻫﺬﻣ"
+ bukhara_events.1021.a: "...ﺖﺳﺍ ﺐﻟﺎﺟ"
+
+ bukhara_events.1022.t: "2 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ bukhara_events.1022.d: "ﻥﺍﺪﻧﻭﺮﻬﺷ ﻒﯿﻟﺎﮑﺗ ﻭ ﻕﻮﻘﺣ ﻪﺑ ﻁﻮﺑﺮﻣ (43–53 ﺩﺍﻮﻣ) ﻢﺠﻨﭘ ﻞﺼﻓ\nﺶﯿﺘﻔﺗ ﻭ ﻪﻧﺍﺮﺳﺩﻮﺧ ﺖﺷﺍﺩﺯﺎﺑ ﺯﺍ ﻥﺍﺪﻧﻭﺮﻬﺷ .ﺖﺳﺍ ﯽﻧﺎﺘﺴﮐﺮﺗ ﺩﺮﻣ\nﻦﺘﺷﺍﺩ ﻖﺣ ﻭ ﺮﻔﺳ ﺩﻭﺪﺤﻣ ﻖﺣ ،ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﻒﯿﻗﻮﺗ ﻭ\nﯽﺒﻫﺬﻣ ﯼﺩﺍﺯﺁ ﻭ ﻥﺎﯿﺑ ﯼﺩﺍﺯﺁ ،ﻊﻤﺠﺗ ﯼﺩﺍﺯﺁ ،ﯽﺻﻮﺼﺧ ﺖﯿﮑﻟﺎﻣ\nﻥﺍﺩﺮﻣ ﻪﻤﻫ ﯼﺍﺮﺑ ﺕﺎﯿﻟﺎﻣ ﺖﺧﺍﺩﺮﭘ ﻭ ﯽﻣﺎﻈﻧ ﺖﻣﺪﺧ .ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ\n.ﺖﺳﺍ ﯼﺭﺎﺒﺟﺍ ﻊﺑﺎﺗ\n\n55 ﻩﺩﺎﻣ .ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﻍﻼﺑﺍ ﻪﺑ ﻁﻮﺑﺮﻣ (54–61 ﺩﺍﻮﻣ) ﻢﺸﺷ ﻞﺼﻓ\nﯽﻟﺎﺣ ﺭﺩ ،ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﻪﻤﻫ ﯼﺍﺮﺑ ﺲﻠﺠﻣ ﻭ ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﺪﻨﻣﺯﺎﯿﻧ\nﯼﻮﺗﻭ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﺮﯿﻣﺍ «ﻩﺪﻧﺯﺎﺳ ﺪﯿﯾﺎﺗ» ﻥﺎﮑﻣﺍ 56 ﻩﺩﺎﻣ ﻪﮐ\nﺮﯿﻣﺍ ﻪﺑ 57 ﻩﺩﺎﻣ .ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺲﻠﺠﻣ ﺭﺩ ﻡﺭﺎﻬﭼ ﻪﺳ ﺖﯾﺮﺜﮐﺍ\nﻡﺎﮑﺣﺍ ،ﺪﻫﺩﯽﻤﻧ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﺲﻠﺠﻣ ﻪﮐ ﯽﻧﺎﻣﺯ ﺭﺩ ﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ\nﺪﯿﯾﺎﺗ ﻡﺪﻋ ﺕﺭﻮﺻ ﺭﺩ ﻡﺎﮑﺣﺍ ﻦﯾﺍ ﻪﺘﺒﻟﺍ ،ﺪﻨﮐ ﺭﺩﺎﺻ ﺭﻭﺁﻡﺍﺰﻟﺍ\nﺯﺍ ﺍﺭ ﺩﻮﺧ ﺭﺎﺒﺘﻋﺍ ،ﺎﻫﻥﺁ ﯽﻓﺮﻌﻣ ﺯﺍ ﻝﺎﺳ ﮏﯾ ﻑﺮﻇ ﺲﻠﺠﻣ ﻂﺳﻮﺗ\nﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ ﻡﺎﮑﺣﺍ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺯﺍ ﺮﯿﻣﺍ .ﺪﻨﻫﺩﯽﻣ ﺖﺳﺩ\nﺎﯾ ﺖﻟﻭﺩ ﯼﺍﺭﺯﻭ ﺪﻧﺍﻮﺗﯽﻣ ﯽﻣﻮﻤﻋ ﺲﻠﺠﻣ .ﺖﺳﺍ ﻩﺪﺷ ﻊﻨﻣ ﯽﺳﺎﺳﺍ\n.ﺪﻨﮐ ﺡﺎﻀﯿﺘﺳﺍ ﻡﺭﺎﻬﭼ ﻪﺳ ﯼﺃﺭ ﺎﺑ ﺍﺭ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﯼﺍﺭﻮﺷ ﯼﺎﻀﻋﺍ\n\nﺎﻬﻨﺗ .ﺪﻨﮐﯽﻣ ﻢﯿﻈﻨﺗ ﺍﺭ ﺲﻠﺠﻣ ﺩﺮﮑﻠﻤﻋ (62–76 ﺩﺍﻮﻣ) ﻢﺘﻔﻫ ﻞﺼﻓ\n.ﺲﻠﺠﻣ ﺎﯾ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﺩﺎﻬﻧ ﮏﯾ\nﮏﯾ ﯽﻟﺎﺳ ﻞﻗﺍﺪﺣ ﺖﺳﺍ ﻡﺰﻠﻣ ﺲﻠﺠﻣ .ﺖﺳﺍ ﻩﺪﺷ ﻑﺬﺣ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ\nﯽﻧﺎﻣﺯ ﺮﻫ ﺭﺩ ﺍﺭ ﻥﺁ ﺖﺳﺍ ﺭﺩﺎﻗ ﺮﯿﻣﺍ ﺎﻣﺍ ،ﺪﻫﺩ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﺭﺎﺑ\nﻩﺎﻣ ﮏﯾ ﻑﺮﻇ ﯼﺪﯾﺪﺟ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻪﮑﻨﯾﺍ ﺮﺑ ﻁﻭﺮﺸﻣ ،ﺪﻨﮐ ﻞﺤﻨﻣ\nﺎﺑ ﻪﻟﺎﺳ ﺞﻨﭘ ﻩﺭﻭﺩ ﮏﯾ ﯼﺍﺮﺑ ﺲﻠﺠﻣ ﯼﺎﻀﻋﺍ .ﺩﻮﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ\nﯽﻠﺤﻣ ﯼﺎﻫﺶﺨﺑ ﻥﺁ ﺭﺩ ﻪﮐ ﻢﯿﻘﺘﺴﻣﺮﯿﻏ ﯼﺮﯿﮔﯼﺃﺭ ﻢﺘﺴﯿﺳ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\nﻪﺑ ﻥﺩﺍﺩ ﯼﺃﺭ ﯼﺍﺮﺑ ﺍﺭ ﯼﺍﻩﺪﻨﯾﺎﻤﻧ ﺩﺮﻣ ﺪﻧﻭﺮﻬﺷ ﺪﺼﺘﺸﻫ ﺎﺗ ﺪﺼﻧﺎﭘ\nﻭ ﺲﻠﺠﻣ ﻢﻫ .ﺪﻧﻮﺷﯽﻣ ﺏﺎﺨﺘﻧﺍ ،ﺪﻨﻨﮐﯽﻣ ﺩﺰﻣﺎﻧ ﺎﻫﻥﺁ ﺯﺍ ﯽﮔﺪﻨﯾﺎﻤﻧ\nﺍﺭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻪﯿﺣﻼﺻﺍ ﻪﻠﻤﺟ ﺯﺍ ،ﻦﯿﻧﺍﻮﻗ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ ﻢﻫ\nﯼﺍﺮﺑ ﺩﻮﺧ ﯼﺍﻪﺟﺩﻮﺑ ﺕﺭﺪﻗ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺯﺍ ﺲﻠﺠﻣ .ﺪﻨﻨﮐ ﺩﺎﻬﻨﺸﯿﭘ\n- ﺖﺳﺍ ﻩﺪﺷ ﻊﻨﻣ ﺶﺗﺭﺍ ﯽﻧﺎﺴﻧﺍ ﯼﻭﺮﯿﻧ ﺎﯾ ﻪﺟﺩﻮﺑ ﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ ﺩﺭ\nﺪﯾﺎﺑ ،ﺪﻨﮐ ﺩﺭ ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﻥﻭﺪﺑ ﺍﺭ ﯽﺘﺳﺍﻮﺧﺭﺩ ﻦﯿﻨﭼ ﺲﻠﺠﻣ ﺮﮔﺍ\n.ﺪﻨﮐ ﻦﯿﻣﺎﺗ ﻞﺒﻗ ﻝﺎﺳ ﻝﺩﺎﻌﻣ ﯼﺍﻪﺟﺩﻮﺑ"
+ bukhara_events.1022.a: "!ﺮﮕﯾﺪﮑﯾ ﺭﺎﻨﮐ ﺭﺩ ﺕﺎﺒﺛﺎﺑ ﯼﺍﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ"
+
+ bukhara_events.1023.t: "1 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ" #kushbeggi
+ bukhara_events.1023.d: "ﻝﻼﺟ ﺖﺤﺗ ﻥﺎﺘﺴﮐﺮﺗ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﮐ ﺪﻨﮐﯽﻣ ﻡﻼﻋﺍ (1–2 ﺩﺍﻮﻣ) ﻪﻣﺪﻘﻣ\nﯽﺳﺭﺎﻓ ﯼﺎﻫﻥﺎﺑﺯ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ،ﺖﺳﺍ «ﺮﯾﺬﭘﺎﻧﻪﯾﺰﺠﺗ ﻭ ﯽﮑﯾ» ﺮﯿﻣﺍ\nﯽﻣﺍﺰﻟﺍ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﯽﻣﻮﻤﻋ ﯼﺎﻫﺩﺎﻬﻧ ﺭﺩ ﺍﺭ ﯽﮑﺑﺯﺍ ﻭ ﺭﺎﺑﺭﺩ\nﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺍﺮﺑ ﺩﻭﺪﺤﻣ ﯼﺎﻫﻅﺎﻔﺣ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐﯽﻣ\nﯽﯾﺍﺭﺎﺨﺑ ﻭ ﯽﻗﺍﺰﻗ ،ﯼﺰﯿﻗﺮﻗ ،ﯽﻨﻤﮐﺮﺗ ،ﯽﺗﺭﺎﺻ ،ﯽﮑﯿﺟﺎﺗ ﯼﺎﻫﻥﺎﺑﺯ\n.ﺪﺳﺎﻨﺷﯽﻣ ﺖﯿﻤﺳﺭ ﻪﺑ ﺍﺭ\n\nﺮﯿﻣﺍ ﻢﮐﺎﺣ ﻭ ﯽﻬﻟﺍ ﯼﺎﻫﺕﺭﺪﻗ ﻪﺑ ﻁﻮﺑﺮﻣ (3–24 ﺩﺍﻮﻣ) ﻝﻭﺍ ﻞﺼﻓ\nﺖﺳﺮﻬﻓ ﻥﺎﺘﺴﮐﺮﺗ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻭﺍ ﺕﺍﺭﺎﯿﺘﺧﺍ ﻭ ﺖﺳﺍ\nﺯﺍ ﺾﺤﻣ ﺖﻋﺎﻃﺍ ﻭ ﺖﺳﺍ ﯽﻟﺎﻋ ﻢﮐﺎﺣ ﺕﺭﺪﻗ ﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺪﻨﮐﯽﻣ\nﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺖﺳﺍ ﻩﺪﺷ ﯽﻣﺍﺰﻟﺍ ﺪﻧﻭﺍﺪﺧ ﻂﺳﻮﺗ ﻭﺍ ﻦﯿﻣﺍﺮﻓ\nﯼﺭﺎﺼﺤﻧﺍ ﺕﺭﺪﻗ ﻭ ،ﺖﺳﺍ ﻥﻮﺼﻣ ﺎﺼﺨﺷ ﻭ ﺖﺳﺍ ﻩﺩﺮﺘﺴﮔ ﺕﺍﺭﺎﯿﺘﺧﺍ\nﯼﺎﻫﻭﺮﯿﻧ ﻞﮐ ﯽﻫﺪﻧﺎﻣﺮﻓ ،ﺕﺍﺪﻫﺎﻌﻣ ﻩﺮﮐﺍﺬﻣ ﻭ ﺢﻠﺻ ،ﮓﻨﺟ ﻡﻼﻋﺍ\nﯽﯾﺎﻀﻗ ﯼﺎﻫﯽﺳﺭﺩﺍﺩ ﻮﻐﻟ ،ﻮﻔﻋ ﯼﺎﻄﻋﺍ ﻖﺣ ،ﻪﮑﺳ ﺏﺮﺿ ﺭﺎﯿﺘﺧﺍ ،ﺢﻠﺴﻣ\nﺎﻄﻋﺍ ﻭﺍ ﻪﺑ ﺩﻮﺧ ﻥﺍﺮﯾﺯﻭ ﯼﺭﺎﻨﮐﺮﺑ ﻭ ﺏﺎﺼﺘﻧﺍ ﯼﺭﺎﺼﺤﻧﺍ ﺕﺭﺪﻗ ﻭ\nﺏﺎﺨﺘﻧﺍ ﺯﺍ ﯼﺮﯿﮔﻮﻠﺟ ﯼﺍﺮﺑ ﯽﺗﺍﺭﺎﯿﺘﺧﺍ ﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺖﺳﺍ ﻩﺪﺷ\nﺭﺩ ﺍﺭ ﻪﻘﻠﻄﻣ ﯼﻮﺗﻭ ﻭ ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﺐﯾﻮﺼﺗ ﻭ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ﺲﯿﺋﺭ\nﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺭﺩ ﺮﻈﻧﺪﯾﺪﺠﺗ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ ﻂﻘﻓ .ﺩﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ\nﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺪﻨﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺍﺭ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻥﻮﻧﺎﻗ ﺭﺩ ﺕﺍﺮﯿﯿﻐﺗ ﺎﯾ\nﺏﻮﺼﻨﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻞﮐ ﻩﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻖﻟﺎﻃﺁ ﮏﯾ ﺖﺳﺍ\nﺭﺩ ﯽﯾﺍﺮﺟﺍ ﺎﯾ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﺕﺭﺪﻗ ﭻﯿﻫ ﻩﺮﻬﭼ ﻦﯾﺍ ﻪﭼﺮﮔﺍ ،ﺪﻨﮐ\n.ﺩﺭﺍﺪﻧ ﯽﻣﺎﻈﻧ ﻞﺋﺎﺴﻣ ﻩﺯﻮﺣ ﺯﺍ ﺝﺭﺎﺧ\n\nﺕﺭﻮﺻ ﺭﺩ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﻞﺋﺎﺴﻣ ﻪﺑ ﻁﻮﺑﺮﻣ (25–39 ﺩﺍﻮﻣ) ﻡﻭﺩ ﻞﺼﻓ\nﻪﺑ ﯽﮕﯿﺑﺵﻮﻗ ﻭ ﺖﺳﺍ ﻝﺎﺳ ﻩﺩﺰﻧﺎﺷ ﻍﻮﻠﺑ ﻦﺳ .ﺖﺳﺍ ﺮﯿﻣﺍ ﻥﺩﻮﺑ ﺮﯿﻐﺻ\nﺖﺑﺎﯿﻧ ﯼﺍﺭﻮﺷ ﺏﺎﺨﺘﻧﺍ ﺕﺭﺪﻗ ﻭ ﺪﻨﮐﯽﻣ ﺖﻣﺪﺧ ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﻥﺍﻮﻨﻋ\n.ﺩﺭﺍﺩ ﺮﯿﻣﺍ ﯼﺎﺟ ﻪﺑ ﺭﻮﻣﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺖﻨﻄﻠﺳ\n\nﺖﻌﯿﺑ ﺪﻨﮔﻮﺳ ،ﺖﺨﺗ ﯽﻨﯿﺸﻧﺎﺟ ﻪﺑ ﻁﻮﺑﺮﻣ (40–43 ﺩﺍﻮﻣ) ﻡﻮﺳ ﻞﺼﻓ\nﻥﻮﻧﺎﻗ ﻭ ﻥﺎﻤﯾﺍ ﺱﺎﺳﺍ ﺮﺑ» ﻦﯿﺸﻧﺮﯿﻣﺍ ﻥﺍﺩﺮﻣ ﻡﺎﻤﺗ ﻂﺳﻮﺗ ﺪﯾﺎﺑ ﻪﮐ\nﺵﺍﻩﺩﺍﻮﻧﺎﺧ ﻭ ﺮﯿﻣﺍ ﻂﺳﻮﺗ ﻪﮐ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﻥﺍﻮﻨﻋ ﻭ ،ﺩﻮﺷ ﺍﺩﺍ «ﻭﺍ\n.ﺖﺳﺍ ﯽﻠﻣ ﻥﺎﺸﻧ ﻭ ﯽﺘﻨﻄﻠﺳ ﺮﻬﻣ ﺐﯿﮐﺮﺗ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﺩﻮﺷﯽﻣ ﻞﻤﺣ"
+ bukhara_events.1023.a: "...ﺖﺳﺍ ﺐﻟﺎﺟ"
+
+ bukhara_events.1024.t: "2 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ bukhara_events.1024.d: "ﻥﺎﯾﺩﺍ ﺎﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﻄﺑﺍﺭ ﻪﺑ ﻁﻮﺑﺮﻣ (44–47 ﺩﺍﻮﻣ) ﻡﺭﺎﻬﭼ ﻞﺼﻓ\nﻪﺑ ﯽﻨﺳ ﻡﻼﺳﺍ ﻦﯾﺩ .ﺪﻧﺪﻘﺘﻌﻣ ﻥﺁ ﻪﺑ ﺶﻋﺎﺒﺗﺍ ﻪﮐ ﺖﺳﺍ ﯽﻔﻠﺘﺨﻣ\nﻥﺁ ﻪﺑ ﺖﺳﺍ ﻒﻇﻮﻣ ﺮﯿﻣﺍ ﻭ ﻩﺪﺷ ﻡﻼﻋﺍ ﻡﺎﻘﻣ ﯽﻟﺎﻋ ﯽﻤﺳﺭ ﻦﯾﺩ ﻥﺍﻮﻨﻋ\nﻦﯿﻨﭽﻤﻫ ﻭ ﻡﻼﺳﺍ ﺮﮕﯾﺩ ﯼﺎﻫﻪﻗﺮﻓ ﻪﺑ ﻪﮐ ﯽﻧﺎﺴﮐ .ﺪﻨﮐ ﻑﺍﺮﺘﻋﺍ ﻦﯾﺩ\nﯽﺒﻫﺬﻣ ﯼﺩﺍﺯﺁ ﺯﺍ ،ﺪﻨﻨﮐﯽﻣ ﻞﻤﻋ ﻥﺍﺮﻓﺎﮐ ﻭ ﻥﺎﯿﺤﯿﺴﻣ ،ﻥﺎﯾﺩﻮﻬﯾ\n.ﺪﻧﺭﺍﺩﺭﻮﺧﺮﺑ\n\nﻥﺍﺪﻧﻭﺮﻬﺷ ﻒﯿﻟﺎﮑﺗ ﻭ ﻕﻮﻘﺣ ﻪﺑ ﻁﻮﺑﺮﻣ (48–58 ﺩﺍﻮﻣ) ﻢﺠﻨﭘ ﻞﺼﻓ\nﺶﯿﺘﻔﺗ ﻭ ﻪﻧﺍﺮﺳﺩﻮﺧ ﺖﺷﺍﺩﺯﺎﺑ ﺯﺍ ﻥﺍﺪﻧﻭﺮﻬﺷ .ﺖﺳﺍ ﯽﻧﺎﺘﺴﮐﺮﺗ ﺩﺮﻣ\nﻦﺘﺷﺍﺩ ﻖﺣ ﻭ ﺮﻔﺳ ﺩﻭﺪﺤﻣ ﻖﺣ ،ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﻒﯿﻗﻮﺗ ﻭ\nﯽﺒﻫﺬﻣ ﯼﺩﺍﺯﺁ ﻭ ﻥﺎﯿﺑ ﯼﺩﺍﺯﺁ ،ﻊﻤﺠﺗ ﯼﺩﺍﺯﺁ ،ﯽﺻﻮﺼﺧ ﺖﯿﮑﻟﺎﻣ\nﻥﺍﺩﺮﻣ ﻪﻤﻫ ﯼﺍﺮﺑ ﺕﺎﯿﻟﺎﻣ ﺖﺧﺍﺩﺮﭘ ﻭ ﯽﻣﺎﻈﻧ ﺖﻣﺪﺧ .ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ\n.ﺖﺳﺍ ﯼﺭﺎﺒﺟﺍ ﻊﺑﺎﺗ\n\n55 ﻩﺩﺎﻣ .ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ ﻍﻼﺑﺍ ﻪﺑ ﻁﻮﺑﺮﻣ (59–68 ﺩﺍﻮﻣ) ﻢﺸﺷ ﻞﺼﻓ\nﻪﻤﻫ ﯼﺍﺮﺑ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ﻭ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ،ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﺪﻨﻣﺯﺎﯿﻧ\nﻭﺍ ﻪﻨﯿﺑﺎﮐ ﻭ ﺮﯿﻣﺍ ﻪﺑ 56 ﻩﺩﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺖﺳﺍ ﻦﯿﻧﺍﻮﻗ\nﻡﺎﮑﺣﺍ ،ﺪﻫﺩﯽﻤﻧ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﺲﻠﺠﻣ ﻪﮐ ﯽﻧﺎﻣﺯ ﺭﺩ ﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ\nﺪﯿﯾﺎﺗ ﻡﺪﻋ ﺕﺭﻮﺻ ﺭﺩ ﻡﺎﮑﺣﺍ ﻦﯾﺍ ﻪﺘﺒﻟﺍ ،ﺪﻨﻨﮐ ﺭﺩﺎﺻ ﺭﻭﺁﻡﺍﺰﻟﺍ\nﺯﺍ ﺍﺭ ﺩﻮﺧ ﺭﺎﺒﺘﻋﺍ ،ﺎﻫﻥﺁ ﯽﻓﺮﻌﻣ ﺯﺍ ﻝﺎﺳ ﮏﯾ ﻑﺮﻇ ﺲﻠﺠﻣ ﻂﺳﻮﺗ\nﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ ﻡﺎﮑﺣﺍ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺯﺍ ﺮﯿﻣﺍ .ﺪﻨﻫﺩﯽﻣ ﺖﺳﺩ\n.ﺖﺳﺍ ﻩﺪﺷ ﻊﻨﻣ ﯽﺳﺎﺳﺍ\n\nﯼﺍﺭﻮﺷ ﻭ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ) ﺲﻠﺠﻣ ﺩﺮﮑﻠﻤﻋ (69–87 ﺩﺍﻮﻣ) ﻢﺘﻔﻫ ﻞﺼﻓ\nﻞﻗﺍﺪﺣ ﻪﺴﻠﺟ ﻞﯿﮑﺸﺗ ﻪﺑ ﻡﺰﻠﻣ ﻭﺩ ﺮﻫ .ﺪﻨﮐﯽﻣ ﻢﯿﻈﻨﺗ ﺍﺭ (ﯽﻣﻮﻤﻋ\nﯼﺍﺭﻮﺷ ﺯﺍ ﯽﻤﯿﻧ ﺎﺗ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺪﻨﺘﺴﻫ ﺭﺎﺑ ﮏﯾ ﯽﻟﺎﺳ\nﯼﺍﺮﺑ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ ﯼﺎﻀﻋﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐ ﺏﻮﺼﻨﻣ ﺍﺭ ﻥﺍﺮﯾﺯﻭ\nﻢﯿﻘﺘﺴﻣﺮﯿﻏ ﯼﺮﯿﮔﯼﺃﺭ ﻢﺘﺴﯿﺳ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺎﺑ ﻪﻟﺎﺳ ﺞﻨﭘ ﻩﺭﻭﺩ ﮏﯾ\nﺩﺮﻣ ﺪﻧﻭﺮﻬﺷ ﺪﺼﺘﺸﻫ ﺎﺗ ﺪﺼﻧﺎﭘ ﯽﻠﺤﻣ ﯼﺎﻫﺶﺨﺑ ﻥﺁ ﺭﺩ ﻪﮐ\nﺩﺰﻣﺎﻧ ﺎﻫﻥﺁ ﺯﺍ ﯽﮔﺪﻨﯾﺎﻤﻧ ﻪﺑ ﻥﺩﺍﺩ ﯼﺃﺭ ﯼﺍﺮﺑ ﺍﺭ ﯼﺍﻩﺪﻨﯾﺎﻤﻧ\nﻥﻮﻧﺎﻗ ﺩﺎﻬﻨﺸﯿﭘ ﻖﺣ ﺯﺍ ﺲﻠﺠﻣ ﻭﺩ ﺮﻫ .ﺪﻧﻮﺷﯽﻣ ﺏﺎﺨﺘﻧﺍ ،ﺪﻨﻨﮐﯽﻣ\nﻂﺳﻮﺗ ﻂﻘﻓ ﻪﮐ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺕﺎﺣﻼﺻﺍ ﺰﺟ ﻪﺑ ،ﺪﻧﺩﻮﺑ ﺭﺍﺩﺭﻮﺧﺮﺑ\nﯼﺍﺭﻮﺷ ﻪﺑ ﻩﺪﺷ ﺎﻄﻋﺍ ﯼﺍﻪﺟﺩﻮﺑ ﯼﺎﻫﺕﺭﺪﻗ .ﺩﻮﺷﯽﻣ ﺩﺎﻬﻨﺸﯿﭘ ﺮﯿﻣﺍ\nﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ ﺩﺭ ﯼﺍﺮﺑ ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﻥﻭﺪﺑ ﺪﻧﺍﻮﺗﯽﻤﻧ ﻥﺍﺮﯾﺯﻭ\nﺮﯿﻣﺍ ﻂﻘﻓ .ﺩﻮﺷ ﻩﺩﺎﻔﺘﺳﺍ ﺶﺗﺭﺍ ﯽﻧﺎﺴﻧﺍ ﯼﻭﺮﯿﻧ ﺎﯾ ﻪﺟﺩﻮﺑ\n،ﺕﺍﺭﺮﻘﻣ ﻭ ﺪﻨﮐ ﺭﺎﻨﮐﺮﺑ ﺍﺭ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﯼﺎﻀﻋﺍ ﺪﻧﺍﻮﺗﯽﻣ\nﺩﻮﺟﻮﻣ ﻥﻮﻧﺎﻗ ﺎﺑ ﺪﻧﺍﻮﺗﯽﻤﻧ ﺩﺎﻬﻧ ﻦﯾﺍ ﻡﺎﮑﺣﺍ ﻭ ﺎﻫﻞﻤﻌﻟﺍﺭﻮﺘﺳﺩ\n.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺾﻗﺎﻨﺗ"
+ bukhara_events.1024.a: "!ﯽﮕﯿﺑﺵﻮﻗ ﺖﺤﺗ ﺕﺎﺒﺛﺎﺑ ﻭ ﯽﻘﺘﻣ ﯼﺍﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ"
+
+ bukhara_events.1025.t: "1 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ" #auth
+ bukhara_events.1025.d: "ﻝﻼﺟ ﺖﺤﺗ ﻥﺎﺘﺴﮐﺮﺗ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﮐ ﺪﻨﮐﯽﻣ ﻡﻼﻋﺍ (1–2 ﺩﺍﻮﻣ) ﻪﻣﺪﻘﻣ\n«ﺮﯾﺬﭘﺎﻧﻪﯾﺰﺠﺗ ﻭ ﯽﮑﯾ» ﻖﻟﺎﻃﺁ ﻭﺍ ﺭﺍﺰﮕﺘﻣﺪﺧ ﻦﯾﺮﺗﺭﺍﺩﺎﻓﻭ ﻭ ﺮﯿﻣﺍ\n.ﺪﻨﮐﯽﻣ ﯽﻣﺍﺰﻟﺍ ﺭﺎﺑﺭﺩ ﺭﺩ ﺍﺭ ﯽﯾﺎﺘﻐﺟ ﯽﺳﺭﺎﻓ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻭ ﺖﺳﺍ\n\nﺮﯿﻣﺍ ﻢﮐﺎﺣ ﻭ ﯽﻬﻟﺍ ﯼﺎﻫﺕﺭﺪﻗ ﻪﺑ ﻁﻮﺑﺮﻣ (3–37 ﺩﺍﻮﻣ) ﻝﻭﺍ ﻞﺼﻓ\nﺖﺳﺮﻬﻓ ﻥﺎﺘﺴﮐﺮﺗ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻭﺍ ﺕﺍﺭﺎﯿﺘﺧﺍ ﻭ ﺖﺳﺍ\nﺯﺍ ﺾﺤﻣ ﺖﻋﺎﻃﺍ ﻭ ﺖﺳﺍ ﯽﻟﺎﻋ ﻢﮐﺎﺣ ﺕﺭﺪﻗ ﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺪﻨﮐﯽﻣ\nﯼﺍﺭﺍﺩ ﺮﯿﻣﺍ .ﺖﺳﺍ ﻩﺪﺷ ﯽﻣﺍﺰﻟﺍ ﺪﻧﻭﺍﺪﺧ ﻂﺳﻮﺗ ﻭﺍ ﻦﯿﻣﺍﺮﻓ\nﯼﺭﺎﺼﺤﻧﺍ ﺕﺭﺪﻗ ﻭﺍ .ﺖﺳﺍ ﻥﻮﺼﻣ ﺎﺼﺨﺷ ﻭ ﺖﺳﺍ ﻩﺩﺮﺘﺴﮔ ﺕﺍﺭﺎﯿﺘﺧﺍ\nﯼﺎﻫﻭﺮﯿﻧ ﻞﮐ ﯽﻫﺪﻧﺎﻣﺮﻓ ،ﺕﺍﺪﻫﺎﻌﻣ ﻩﺮﮐﺍﺬﻣ ﻭ ﺢﻠﺻ ،ﮓﻨﺟ ﻡﻼﻋﺍ\nﯼﺎﻫﯽﺳﺭﺩﺍﺩ ﻮﻐﻟ ،ﻮﻔﻋ ﯼﺎﻄﻋﺍ ﻖﺣ ،ﻪﮑﺳ ﺏﺮﺿ ﺭﺎﯿﺘﺧﺍ ،ﺢﻠﺴﻣ\nﯽﺟﺭﺎﺧ ﻭ ﯼﺭﺍﺩﺍ ﺭﻮﻣﺍ ﯼﺭﺎﺼﺤﻧﺍ ﺖﯿﻟﻮﺌﺴﻣ ،ﻡﺎﮑﺣﺍ ﻍﻼﺑﺍ ،ﯽﯾﺎﻀﻗ\nﻖﺣ ﻭ ﺩﻮﺧ ﻥﺍﺮﯾﺯﻭ ﯼﺭﺎﻨﮐﺮﺑ ﻭ ﺏﺎﺼﺘﻧﺍ ﯼﺭﺎﺼﺤﻧﺍ ﺕﺭﺪﻗ ،ﻦﯿﺸﻧﺮﯿﻣﺍ\nﺕﺭﺪﻗ ﺮﯿﻣﺍ .ﺖﺳﺍﺭﺍﺩ ﺍﺭ ﺎﻫﻥﺁ ﻒﯾﺎﻇﻭ ﻪﻨﻣﺍﺩ ﻭ ﺖﯿﻫﺎﻣ ﻦﯿﯿﻌﺗ\nﻭ ﺩﺭﺍﺩ ﺩﻮﺧ ﯼﻮﮕﻨﺨﺳ ﻭ ﻩﺪﻨﯾﺎﻤﻧ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻖﻟﺎﻃﺁ ﮏﯾ ﺏﺎﺼﺘﻧﺍ\nﺎﻬﻨﺗ ﻖﻟﺎﻃﺁ ﻭ ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﯽﻬﺑﺎﺸﻣ ﺭﺍﺪﺘﻗﺍ ﻭ ﺕﺭﺪﻗ\nﯽﻧﺎﻣﺯ ﺮﻫ ﺭﺩ ﺍﺭ ﻭﺍ ﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺖﺳﺍ ﻮﮕﺨﺳﺎﭘ ﺮﯿﻣﺍ ﺮﺑﺍﺮﺑ ﺭﺩ\n.ﺪﻨﮐ ﻝﺰﻋ\n\nﻭ ﺖﻨﻄﻠﺳ ﺖﺑﺎﯿﻧ ﻞﺋﺎﺴﻣ ﻪﺑ ﻁﻮﺑﺮﻣ (38–50 ﺩﺍﻮﻣ) ﻡﻭﺩ ﻞﺼﻓ\nﻪﺑ ﻖﻟﺎﻃﺁ ﻭ ﺖﺳﺍ ﻝﺎﺳ ﻩﺩﺰﻧﺎﺷ ﻍﻮﻠﺑ ﻦﺳ .ﺖﺳﺍ ﺮﯿﻣﺍ ﯽﻨﯿﺸﻧﺎﺟ\nﺖﺑﺎﯿﻧ ﯼﺍﺭﻮﺷ ﺏﺎﺨﺘﻧﺍ ﺕﺭﺪﻗ ﻭ ﺪﻨﮐﯽﻣ ﺖﻣﺪﺧ ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﻥﺍﻮﻨﻋ\nﻥﺍﺩﺮﻣ ﻡﺎﻤﺗ .ﺩﺭﺍﺩ ﺮﯿﻣﺍ ﯼﺎﺟ ﻪﺑ ﺭﻮﻣﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺖﻨﻄﻠﺳ\nﺖﻌﯿﺑ ﺪﻨﮔﻮﺳ ،ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ ﻭﺍ ﻥﺪﯿﺳﺭ ﺯﺍ ﺲﭘ ﺪﯾﺎﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ\n.ﺪﻨﻨﮐ ﺩﺎﯾ ﻭﺍ ﻖﻟﺎﻃﺁ ﻭ ﺮﯿﻣﺍ ﺎﺑ"
+ bukhara_events.1025.a: "...ﺖﺳﺍ ﺐﻟﺎﺟ"
+
+ bukhara_events.1026.t: "2 ﺶﺨﺑ ،ﺍﺭﺎﺨﺑ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ bukhara_events.1026.d: "ﻥﺎﯾﺩﺍ ﺎﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ﻪﻄﺑﺍﺭ ﻪﺑ ﻁﻮﺑﺮﻣ (51–54 ﺩﺍﻮﻣ) ﻡﻮﺳ ﻞﺼﻓ\nﻪﺑ ﯽﻨﺳ ﻡﻼﺳﺍ ﻦﯾﺩ .ﺪﻧﺪﻘﺘﻌﻣ ﻥﺁ ﻪﺑ ﺶﻋﺎﺒﺗﺍ ﻪﮐ ﺖﺳﺍ ﯽﻔﻠﺘﺨﻣ\nﻥﺁ ﻪﺑ ﺖﺳﺍ ﻒﻇﻮﻣ ﺮﯿﻣﺍ ﻭ ﻩﺪﺷ ﻡﻼﻋﺍ ﻡﺎﻘﻣ ﯽﻟﺎﻋ ﯽﻤﺳﺭ ﻦﯾﺩ ﻥﺍﻮﻨﻋ\n.ﺪﻨﮐ ﻑﺍﺮﺘﻋﺍ ﻦﯾﺩ\n\nﻥﺍﺪﻧﻭﺮﻬﺷ ﻒﯿﻟﺎﮑﺗ ﻭ ﻕﻮﻘﺣ ﻪﺑ ﻁﻮﺑﺮﻣ (55–61 ﺩﺍﻮﻣ) ﻡﺭﺎﻬﭼ ﻞﺼﻓ\nﺶﯿﺘﻔﺗ ﻭ ﻪﻧﺍﺮﺳﺩﻮﺧ ﺖﺷﺍﺩﺯﺎﺑ ﺯﺍ ﻥﺍﺪﻧﻭﺮﻬﺷ .ﺖﺳﺍ ﯽﻧﺎﺘﺴﮐﺮﺗ ﺩﺮﻣ\nﻦﺘﺷﺍﺩ ﻖﺣ ﻭ ﺮﻔﺳ ﺩﻭﺪﺤﻣ ﻖﺣ ،ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﻒﯿﻗﻮﺗ ﻭ\nﺭﺩ ﺍﺭ ﻕﻮﻘﺣ ﻦﯾﺍ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺪﻧﺍﻩﺪﺷ ﻦﯿﻤﻀﺗ ﯽﺻﻮﺼﺧ ﺖﯿﮑﻟﺎﻣ\nﺮﻫ ﯼﺍﺮﺑ ﻕﻮﻘﺣ ﻦﯾﺍ ﻭ ﺩﺭﻭﺁﺭﺩ ﻖﯿﻠﻌﺗ ﺖﻟﺎﺣ ﻪﺑ ﯼﺭﺍﺮﻄﺿﺍ ﯼﺎﻫﻥﺎﻣﺯ\nﻪﺑ ﺖﺳﺍ ﯽﺑﻼﻘﻧﺍ ﺕﺎﻣﺍﺪﻗﺍ ﺎﯾ ﯼﺭﺍﺩﺎﻓﻭ ﻪﺑ ﻥﻮﻨﻈﻣ ﻪﮐ ﯼﺪﻧﻭﺮﻬﺷ\nﻪﻤﻫ ﯼﺍﺮﺑ ﺕﺎﯿﻟﺎﻣ ﺖﺧﺍﺩﺮﭘ ﻭ ﯽﻣﺎﻈﻧ ﺖﻣﺪﺧ .ﺪﯾﺁﯽﻣﺭﺩ ﻖﯿﻠﻌﺗ ﺖﻟﺎﺣ\n.ﺖﺳﺍ ﯼﺭﺎﺒﺟﺍ ﻊﺑﺎﺗ ﻥﺍﺩﺮﻣ\n\nﻦﯿﻧﺍﻮﻗ ﻍﻼﺑﺍ ﻭ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﺩﺮﮑﻠﻤﻋ (62–70 ﺩﺍﻮﻣ) ﻢﺠﻨﭘ ﻞﺼﻓ\nﺕﺍﺭﺎﯿﺘﺧﺍ ﻡﺎﻤﺗ ﻭ ﻩﺪﺷ ﻞﺤﻨﻣ ﯽﻣﻮﻤﻋ ﯼﺍﺭﻮﺷ .ﺪﻨﮐﯽﻣ ﻢﯿﻈﻨﺗ ﺍﺭ\nﺎﻤﯿﻘﺘﺴﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺩﻮﺷﯽﻣ ﻞﻘﺘﻨﻣ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﻪﺑ ﺎﻫﻥﺁ\nﻢﯿﻧ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐ ﺏﻮﺼﻨﻣ ﺍﺭ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﺯﺍ ﯽﻤﯿﻧ ﺎﺗ\n.ﺪﻧﻮﺷﯽﻣ ﺏﻮﺼﻨﻣ ﯽﻠﺤﻣ ﯼﺎﻫﺍﺭﻮﺷ ﻭ ﺎﻤﻠﻋ ،ﺎﻫﮏﯿﻟﮓﯿﺑ ﻂﺳﻮﺗ ﺮﮕﯾﺩ\nﻭ ﺮﯿﻣﺍ ﺪﯿﯾﺎﺗ ﻪﺑ ﻁﻭﺮﺸﻣ ﺍﺭ ﻦﯿﻧﺍﻮﻗ ﺖﺳﺍ ﻦﮑﻤﻣ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ\nﺭﻭﺁﻡﺍﺰﻟﺍ ﻡﺎﮑﺣﺍ ﺖﺳﺍ ﻦﮑﻤﻣ ﺮﯿﻣﺍ .ﺪﻨﻨﮐ ﺩﺎﻬﻨﺸﯿﭘ ﻭﺍ ﻖﻟﺎﻃﺁ\nﺪﻨﻫﺩﯽﻣ ﺮﯿﯿﻐﺗ ﺍﺭ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻪﮐ ﯽﻣﺎﮑﺣﺍ ﻪﺘﺒﻟﺍ ،ﺪﻨﮐ ﺭﺩﺎﺻ\nﻪﮐ ﯼﺍﻪﺟﺩﻮﺑ ﺕﺭﺪﻗ ﺮﻫ .ﺪﻧﻮﺷ ﺪﯿﯾﺎﺗ ﻥﺍﺮﯾﺯﻭ ﯼﺍﺭﻮﺷ ﻂﺳﻮﺗ ﺪﯾﺎﺑ\nﻪﺑ ﺯﺎﯿﻧ ﺕﺭﻮﺻ ﺭﺩ ،ﺪﺷﺎﺑ ﻡﺯﻻ ﺶﺗﺭﺍ ﺵﺮﺘﺴﮔ ﻭ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ ﯼﺍﺮﺑ\n.ﺩﻮﺷﯽﻣ ﺎﻄﻋﺍ ﻖﻟﺎﻃﺁ"
+ bukhara_events.1026.a: "!ﻖﻟﺎﻃﺁ ﺖﺤﺗ ﻩﻮﮑﺷﺎﺑ ﯼﺍﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ"
+
+ bukhara_events.1027.t: "ﻪﯿﺳﻭﺭ ﺯﺍ ﯽﻌﻗﺍﻭ ﻝﻼﻘﺘﺳﺍ ﺖﺳﺍﻮﺧﺭﺩ"
+ bukhara_events.1027.d: "ﺎﺑ ﻞﻘﺘﺴﻣ ﻼﻣﺎﮐ ﺖﻟﻭﺩ ﮏﯾ ﺍﺭﺎﺨﺑ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﯽﻨﻓ ﺮﻈﻧ ﺯﺍ\nﭻﯿﻫ ﺎﻣﺍ ،ﺖﺳﺍ ﻪﯿﺳﻭﺭ ﮒﺭﺰﺑ ﺖﻠﻣ ﺎﺑ ﮏﯾﺩﺰﻧ ﯽﺘﺳﻭﺩ ﯼﺎﻫﺪﻧﻮﯿﭘ\nﻝﺮﺘﻨﮐ ﺍﺭ ﺎﻣ ﺖﯿﻤﮐﺎﺣ ﺪﻧﺍﻮﺘﺑ ﻪﯿﺳﻭﺭ ﻪﮐ ﺩﺭﺍﺪﻧ ﯽﻧﻮﻧﺎﻗ ﻢﺴﯿﻧﺎﮑﻣ\nﻖﯾﺮﻃ ﺯﺍ ﻪﯿﺳﻭﺭ ،ﺖﯿﻌﻗﺍﻭ ﺭﺩ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﮐ ﯼﺭﺎﮑﺘﺳﺩ ﺎﯾ\nﺵﺭﺍﺰﮔ ﻮﮑﺴﻣ ﻪﺑ ﺎﻤﯿﻘﺘﺴﻣ ﻪﮐ ﻥﺍﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﻭ ﻥﺍﺭﻭﺎﺸﻣ ﺯﺍ ﯼﺮﮑﺸﻟ\nﻩﺪﯾﺩﺎﻧ ﺍﺭ ﺩﻮﺧ ﯽﻣﻮﺑ «ﯼﺎﻫﻕﻮﻓﺎﻣ» ﺕﺍﺭﻮﺘﺳﺩ ﺐﻠﻏﺍ ﻭ ﺪﻨﻫﺩﯽﻣ\nﯽﻋﻮﻧ ﻭ ﺪﻨﮐﯽﻣ ﻝﺎﻤﻋﺍ ﺎﻣ ﺖﻟﻭﺩ ﺮﺑ ﯼﺍﻩﺩﺮﺘﺴﮔ ﻝﺮﺘﻨﮐ ،ﺪﻧﺮﯿﮔﯽﻣ\nﺎﻣ ﻞﻣﺎﮐ ﻥﺩﺮﺑ ﺕﺬﻟ ﺯﺍ ﻊﻧﺎﻣ ﻪﮐ ﺪﻨﮐﯽﻣ ﺩﺎﺠﯾﺍ «ﺖﻟﻭﺩ ﺭﺩ ﺖﻟﻭﺩ»\nﺪﺤﺘﻣ ﻪﺑ ﻼﻣﺎﮐ ﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﻮﺷﯽﻣ ﻥﺎﻣﯽﻧﻮﻧﺎﻗ ﻝﻼﻘﺘﺳﺍ ﺯﺍ\nﻥﺩﺮﮐ ﻞﺷ ﯼﺍﺮﺑ ﯽﻧﻭﺰﻓﺍﺯﻭﺭ ﯼﺎﻫﺵﻼﺗ ،ﻢﯿﺘﺴﻫ ﺭﺍﺩﺎﻓﻭ ﺩﻮﺧ ﯽﺳﻭﺭ\nﻡﺎﺠﻧﺍ ،ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﻪﮕﻧ ﺎﻣ ﺭﻭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻪﯿﺳﻭﺭ ﻪﮐ ﯼﺮﯿﺠﻧﺯ\nﻪﻠﺌﺴﻣ ،ﻪﺘﺒﻟﺍ .ﻢﯾﻮﺷﯽﻣ ﺮﺗﺪﻨﻤﺗﺭﺪﻗ ﺎﻣ ﻪﮐ ﻩﮋﯾﻭﻪﺑ ،ﺩﻮﺷﯽﻣ\nﻭ ﺖﻌﻨﺻ ﻖﻧﻭﺭ ﺎﺑ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺰﯿﻧ ﻪﯿﺳﻭﺭ ﯼﺩﺎﺼﺘﻗﺍ ﻝﺮﺘﻨﮐ\nﻪﺒﻧﺎﺟﻪﻤﻫ ﺯﺍ) ﺖﺳﺍ ﻩﺩﺮﮐ ﺶﮐﻭﺮﻓ ﯼﺩﻭﺪﺣ ﺎﺗ ﻥﺎﻣﺩﻮﺧ ﯽﻠﺧﺍﺩ ﺪﯿﻟﻮﺗ\nﻢﯿﻧﺍﻮﺗﯽﻣ :ﻢﯾﺭﺍﺩ ﯽﻤﮐ ﯼﺎﻫﻪﻨﯾﺰﮔ ﺎﻣ .(ﻪﻧﺍﺮﮕﺑﻮﮐﺮﺳ ﺎﻓﺮﺻ ﻪﺑ\nﺲﭘ ﺍﺭ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﻝﺮﺘﻨﮐ ﺯﺍ ﯼﺭﺍﺪﻘﻣ ﻪﯿﺳﻭﺭ ﻪﮐ ﻢﯿﻨﮐ ﺖﺳﺍﻮﺧﺭﺩ\nﺖﻣﺍﺮﻏ ﺎﯾ ﯼﺩﺎﺼﺘﻗﺍ ﻝﺮﺘﻨﮐ ﻥﺁ ﯼﺍﺯﺍ ﺭﺩ ﻩﻮﻘﻟﺎﺑ ﺭﻮﻃ ﻪﺑ ﻭ ﺩﺮﯿﮕﺑ\nﺎﺑ ﯽﮔﺩﺎﺳ ﻪﺑ ﺽﻮﻋ ﺭﺩ ﺎﯾ ،ﻢﯿﻨﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺍﺭ ﯼﺍﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ\n.ﻢﯿﯾﺎﯿﺑ ﺭﺎﻨﮐ ﺩﻮﺧ ﯽﻠﻌﻓ ﺖﯿﻌﻗﻮﻣ"
+ bukhara_events.1027.a: "ﺮﺘﺸﯿﺑ ﻝﻼﻘﺘﺳﺍ ﺖﺳﺍﻮﺧﺭﺩ"
+ bukhara_events.1027.b: "ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﺖﻣﺍﺮﻏ ﺩﺎﻬﻨﺸﯿﭘ"
+ bukhara_events.1027.c: "؟ﻢﯿﻨﮐ ﺖﯾﺫﺍ ﺍﺭ ﺎﻫﻥﺁ ﻭ ﻢﯿﺘﻔﯿﺑ ﺖﻤﺣﺯ ﻪﺑ ﻼﺻﺍ ﺍﺮﭼ"
+
+ bukhara_events.1028.t: "ﺪﻨﺘﺴﻫ ﺮﺘﺸﯿﺑ ﻝﻼﻘﺘﺳﺍ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻣ ﯽﻧﺎﺘﺴﮐﺮﺗ ﻥﺍﺪﺤﺘﻣ"
+ bukhara_events.1028.d: "ﺍﺭ ﺩﻮﺧ ﯽﺑﻮﻨﺟ ﺯﺮﻣ ﺎﺗ ﻢﯾﺩﺮﮐ ﺩﺎﺠﯾﺍ ﺍﺭ ﻥﺎﺘﺴﮐﺮﺗ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺎﻣ\nﺍﺭ ﻪﻘﻄﻨﻣ ﻥﺎﺑﺯﯽﺳﺭﺎﻓ ﻭ ﺕﺭﺎﺻ ،ﮎﺮﺗ ﯽﻣﻮﺑ ﻞﯾﺎﺒﻗ ﻭ ﻢﯿﻨﮐ ﻦﻤﯾﺍ\nﻞﺑﺎﻗ ﺶﺨﺑ ،ﺎﻫﻥﺁ ﯼﺭﺍﺩﺎﻓﻭ ﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ ﯼﺍﺮﺑ .ﻢﯿﻨﮐ ﻢﯿﻈﻨﺗ ﺮﺘﻬﺑ\nﻥﺍﺭﻮﻣﺄﻣ ﺕﺭﺎﻈﻧ ﺖﺤﺗ ﺍﺭ ﺎﻫﻥﺁ ﺖﻟﻭﺩ ﻭ ﯼﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﺯﺍ ﯽﻬﺟﻮﺗ\nﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ ﻪﮐ ﻢﯾﺩﺮﮐ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﺍﺭﺎﺨﺑ ﺭﺎﺑﺭﺩ ﺭﺩ ﺱﻭﺭ\nﻪﺑ ﻥﺎﺘﺴﮐﺮﺗ ﻦﯿﺸﻧﺮﯿﻣﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺍﻩﺪﺷ ﺮﺗﺪﻨﻤﺗﺭﺪﻗ ﺎﻬﻨﺗ\nﻥﺎﻧﺰﻫﺍﺭ ﺯﺍ ﯼﺪﺷﺭ ﻪﺑ ﻭﺭ ﺶﺗﺭﺍ ﻭ ،ﺖﺳﺍ ﻩﺪﺷ ﺪﻨﻤﺗﺭﺪﻗ ﺩﻮﺧ ﯼﺩﻮﺧ\nﮒﺭﺰﺑ ﯼﺮﯿﮔﺭﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ،ﺪﻧﺩﻮﺑ ﺎﻓﻭﯽﺑ ﯼﺭﺎﮔﺯﻭﺭ ﻪﮐ ﯽﭼﺎﻤﺴﺑ\n،ﺍﺮﯿﺧﺍ .ﺪﻨﻨﮐﯽﻣ ﯽﯾﺎﻤﯿﭙﻫﺍﺭ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﺎﺑ ﻡﺎﮔﻪﺑﻡﺎﮔ ﯽﯾﺎﭘﻭﺭﺍ\nﺶﻘﻧ ﺭﺩ ﯼﺍﻩﺪﻤﻋ ﺕﺍﺮﯿﯿﻐﺗ ﺎﺗ ﺪﻧﺍﻩﺩﺭﻭﺁ ﺭﺎﺸﻓ ﯽﻣﻮﺑ ﯼﺎﻫﺕﺎﻤﻠﭙﯾﺩ\nﻪﮐ ﯽﺗﺍﺮﯿﯿﻐﺗ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺭﺎﺑﺭﺩ ﺭﺩ ﯽﺳﻭﺭ ﻥﺍﺭﻭﺎﺸﻣ\nﻦﯿﺸﻧﺮﯿﻣﺍ ﯽﻤﺳﺭ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﮐﯽﻣ ﺮﺗﻞﻘﺘﺴﻣ ﺍﺭ ﺎﻫﻥﺁ\nﺩﻭﺪﺤﻣ ﺖﯿﻤﮐﺎﺣ ،ﺖﺳﺍ ﺎﻣ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﺭﺩ ﺪﺤﺘﻣ ﺭﻮﺸﮐ ﮏﯾ ﺎﻓﺮﺻ\nﻝﺮﺘﻨﮐ ﺖﻗﺩ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﺭﻮﻣﺍ ﺎﺗ ﺖﺳﺍ ﻩﺩﺍﺩ ﻩﺯﺎﺟﺍ ﺎﻣ ﻪﺑ ﺎﻫﻥﺁ\nﺎﻨﺌﻤﻄﻣ ﯽﻟﺮﺘﻨﮐ ﯼﺎﻫﺖﺴﭘ ﺯﺍ ﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﯼﺭﺎﻨﮐﺮﺑ .ﻢﯿﻨﮐ\nﻥﺍﺮﮕﻧ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﯽﻬﯾﺪﺑ ﺎﻣﺍ - ﺪﻨﮐﯽﻣ ﻝﺎﺤﺷﻮﺧ ﺍﺭ ﺎﻫﯽﻧﺎﺘﺴﮐﺮﺗ\nﻝﻼﻘﺘﺳﺍ ﺮﯿﺴﻣ ﺭﺩ ﻮﻨﯿﻣﻭﺩ ﻦﯿﻟﻭﺍ ﺎﻬﻨﺗ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ ﻪﮐ ﻢﯿﺘﺴﻫ\n.ﺪﺷﺎﺑ ﯽﻧﺎﺘﺴﮐﺮﺗ ﺵﺭﻮﺷ ﻭ ﻞﻣﺎﮐ"
+ bukhara_events.1028.a: "ﺪﯿﻨﮐ ﺖﺑﺎﺟﺍ ﺍﺭ ﻥﺎﺸﺘﺳﺍﻮﺧﺭﺩ"
+ bukhara_events.1028.b: "!ﻪﺟﻭ ﭻﯿﻫ ﻪﺑ"
+
+ bukhara_events.1029.t: "ﺩﺮﯿﮔﯽﻣ ﺲﭘ ﺍﺭ ﻝﺮﺘﻨﮐ ﯼﺎﻫﻪﺘﺷﺭ ﺯﺍ ﯽﺧﺮﺑ ﻪﯿﺳﻭﺭ"
+ bukhara_events.1029.d: "ﻪﻨﯾﺮﯾﺩ ﯼﺭﺍﺩﺎﻓﻭ ﻭ ﻥﻭﺰﻓﺍﺯﻭﺭ ﺕﺭﺪﻗ ﻦﺘﺧﺎﻨﺷ ﺖﯿﻤﺳﺭ ﻪﺑ ﺎﺑ ﻪﯿﺳﻭﺭ\nﻭ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﺍﺭ ﺩﻮﺧ ﻭﺮﺸﯿﭘ «ﻥﺍﺭﻭﺎﺸﻣ» ﺯﺍ ﯼﺩﺍﺪﻌﺗ ،ﺎﻣ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻞﺷ ﺎﻣ ﺖﯾﺮﯾﺪﻣ ﺮﺑ ﺍﺭ ﺩﻮﺧ ﻢﯿﻘﺘﺴﻣ ﻝﺮﺘﻨﮐ ﯼﺎﻫﻪﯾﺎﭘ\nﺎﻣ ،ﯽﻣﻮﺑ ﯼﺎﻫﮏﺑﺯﺍ ﻂﺳﻮﺗ ﺮﺘﺸﯿﺑ ﻭ ﺮﺘﺸﯿﺑ ﯼﺎﻫﺶﻘﻧ ﻥﺪﺷ ﺮﭘ ﺎﺑ\n،ﻪﺘﺒﻟﺍ .ﻢﯿﺘﺴﯿﻧ ﺩﻮﺧ ﯽﺳﻭﺭ ﻥﺍﺪﺤﺘﻣ ﻡﻭﺍﺪﻣ ﺪﯿﯾﺎﺗ ﺭﺍﺩﻡﺍﻭ ﺮﮕﯾﺩ\nﻪﯿﺳﻭﺭ ﺖﯾﺎﻤﺣ - ﺖﺳﺍ ﻩﺩﺮﮑﻧ ﯽﻧﺍﺪﻨﭼ ﺮﯿﯿﻐﺗ ،ﻩﺮﻣﺯﻭﺭ ﺢﻄﺳ ﺭﺩ\nﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻭ ﺖﺳﺍ ﯽﺗﺎﯿﺣ ﻦﯿﺸﻧﺮﯿﻣﺍ ﺖﯾﺮﯾﺪﻣ ﻆﻔﺣ ﯼﺍﺮﺑ ﻥﺎﻨﭽﻤﻫ\nﺱﻭﺭ ﻩﺩﺮﮐﻞﯿﺼﺤﺗ ﺎﯾ ﺱﻭﺭ ﻥﺎﺳﺎﻨﺷﺭﺎﮐ ﻂﺳﻮﺗ ﺯﻮﻨﻫ ﯽﺋﺰﺟ ﯼﺎﻫﺖﺴﭘ\nﺎﺗ ﺲﻠﮐﻮﻣﺍﺩ ﺮﯿﺸﻤﺷ ﻪﮐ ﺖﺴﯿﻧ ﯽﮑﺷ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ\nﻭ ﺮﯿﻣﺍ ﻪﮐ ﺖﺳﺍ ﺪﯿﻌﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁ ﻦﯿﯾﺎﭘ ﯼﺩﻭﺪﺣ\nﺖﻠﻣ ﯼﺭﺍﺩﺖﻣﻮﮑﺣ ﺯﺍ ﺍﺪﺻﯽﺑ ﺭﻮﻃ ﻪﺑ ﺪﻨﻧﺍﻮﺘﺑ ﺶﻧﺍﺪﺤﺘﻣ ﻦﯾﺮﺗﮏﯾﺩﺰﻧ\nﻥﻮﮕﻧﺮﺳ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ ﺪﻨﻫﺍﻮﺨﺑ ﺯﻭﺮﻣﺍ ﺎﻫﺱﻭﺭ ﺮﮔﺍ ﻭ ﺪﻧﻮﺷ ﻑﺬﺣ ﺎﻣ\nﺪﻨﻫﺍﻮﺧ ﻪﺟﺍﻮﻣ ﻪﺘﺷﺬﮔ ﻪﺑ ﺖﺒﺴﻧ ﯼﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﺖﻣﻭﺎﻘﻣ ﺎﺑ ،ﺪﻨﻨﮐ\nﺎﻣ ﻪﺑ ﻭ ﺪﻧﺯﯽﻣ ﻢﻗﺭ ﺎﻣ ﺦﯾﺭﺎﺗ ﺭﺩ ﺍﺭ ﯼﺪﯾﺪﺟ ﻞﺼﻓ ﺶﺧﺮﭼ ﻦﯾﺍ .ﺪﺷ\nﻭ ﻢﯿﻧﺍﺮﺘﺴﮕﺑ ﯽﻌﻗﺍﻭ ﺭﻮﻃ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻝﺎﺑ ﺎﺗ ﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ\nﺪﻨﻤﺗﺭﺪﻗ ﺪﻧﺍﻮﺗﯽﻣ ﺭﺪﻘﭼ ﻪﻧﺎﯿﻣ ﯼﺎﯿﺳﺁ ﻪﮐ ﻢﯿﻫﺩ ﻥﺎﺸﻧ ﻥﺎﻬﺟ ﻪﺑ\n!ﺪﺷﺎﺑ"
+ bukhara_events.1029.a: "!ﻩﺩﺎﻌﻟﺍﻕﻮﻓ"
+
+ bukhara_events.1030.t: "ﺪﻨﮐﯽﻣ ﺩﺭ ﺍﺭ ﺎﻣ ﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ ﻪﯿﺳﻭﺭ"
+ bukhara_events.1030.d: "ﻮﮑﺴﻣ ﺯﺍ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ ﻩﺪﺷ ﻦﯾﻭﺪﺗ ﺏﻮﺧ ﻭ ﯽﻘﻄﻨﻣ ﺖﯿﻫﺎﻣ ﻢﻏﺮﯿﻠﻋ\nﻼﻣﺎﮐ ﺎﻣ ،ﺎﻣ ﺖﻟﻭﺩ ﺮﺑ ﺎﻫﻥﺁ ﯽﻤﺳﺭﺮﯿﻏ ﯼﺎﻫﻝﺮﺘﻨﮐ ﻥﺩﺮﮐ ﻞﺷ ﯼﺍﺮﺑ\nﺖﺸﭘ ﯼﺎﻫﻝﺎﻧﺎﮐ ﻖﯾﺮﻃ ﺯﺍ ﺎﻣ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﻥﺎﯾﺎﺘﻤﻫ .ﻢﯾﺍﻩﺪﺷ ﺩﺮﻃ\nﻦﮑﻤﻣ ﻪﭼﺮﮔﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺢﯿﺿﻮﺗ ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺱﺎﻤﺗ ﺎﻣ ﺎﺑ ﻩﺩﺮﭘ\nﺯﺍ ﺮﺘﺸﯿﺑ ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻞﯾﺎﻤﺗ ﻪﯿﺳﻭﺭ ﻪﮐ ﺪﺳﺮﺑ ﺍﺮﻓ ﯽﻧﺎﻣﺯ ﺖﺳﺍ\nﺎﻣﺍ ،ﺪﻨﮐ ﯽﻨﯿﺸﻧﺐﻘﻋ ﺎﻣ ﻭﺮﻤﻠﻗ ﺭﺩ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﯼﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ\nﺎﻓﺮﺻ ﻪﯿﺳﻭﺭ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺖﻘﯿﻘﺣ .ﺖﺳﺍ ﻩﺪﯿﺳﺮﻧ ﺍﺮﻓ ﺯﻮﻨﻫ ﺯﻭﺭ ﻥﺁ\nﻭﺮﻤﻠﻗ ﺭﺩ ﺎﻣ ﺖﻠﻣ ﻥﺩﺮﮐ ﻦﻣﺍ ﯼﺍﺮﺑ ﺍﺭ ﯼﺩﺎﯾﺯ ﯼﺎﻫﻪﻨﯿﺠﻨﮔ ﻭ ﻥﻮﺧ\nﻦﺘﺨﯾﺭ ﻢﻫ ﻪﺑ ﯽﯾﺎﻧﺍﻮﺗ ﻥﻮﻨﮐﺍ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺩﻮﺧ\nﺭﺍﺪﺸﻫ ﺎﻣ ﻪﺑ ﺎﻫﻥﺁ ،ﺭﻮﻈﻨﻣ ﻦﯾﺍ ﯼﺍﺮﺑ .ﺩﺭﺍﺪﻧ ﺍﺭ ﻉﺎﺿﻭﺍ\nﺎﯾ ﻥﺩﺯ ﺭﻭﺩ ﯼﺍﺮﺑ ﺎﻣ ﯼﻮﺳ ﺯﺍ ﯽﻣﺍﺪﻗﺍ ﻪﻧﻮﮔﺮﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ\n،ﺪﺷ ﺪﻫﺍﻮﺧ ﯼﺭﻮﻓ ﯽﻣﺎﻈﻧ ﻪﻠﺧﺍﺪﻣ ﻪﺑ ﺮﺠﻨﻣ ﺎﻫﻥﺁ ﻝﺮﺘﻨﮐ ﻒﯿﻌﻀﺗ\nﻢﯿﻫﺍﻮﺨﻧ ﻥﺁ ﺮﺑﺍﺮﺑ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﻪﺑ ﺭﺩﺎﻗ ﻼﻣﺎﮐ ﺎﻣ ﻪﮐ ﯽﺘﻟﺎﺧﺩ\n،ﺖﺴﯿﻧ ﻪﺘﺧﺎﺳ ﺎﻣ ﺖﺳﺩ ﺯﺍ ﯼﺩﺎﯾﺯ ﺭﺎﮐ ﻥﻮﻨﮐﺍ ،ﻪﻧﺎﻔﺳﺄﺘﻣ .ﺩﻮﺑ\nﯽﺳﻭﺭ ﯼﺎﺘﻤﻫ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﺖﺳﺩ ﺩﻮﺧ ﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ ﺎﺑ ﻪﮐ ﻩﮋﯾﻭﻪﺑ\nﺭﺩ ﯼﺯﺍﺩﺮﭘﺎﯾﺅﺭ ﻪﺑ ﺪﯾﺎﺑ ﯽﮔﺩﺎﺳ ﻪﺑ ﺎﻣ .ﻢﯾﺍﻩﺩﺍﺩ ﻥﺎﺸﻧ ﺩﻮﺧ\nﻭ ﺩﺍﺯﺁ ﯽﮑﯾﺮﺷ ﻢﯿﻧﺍﻮﺘﺑ ﻥﺁ ﺭﺩ ﻪﮐ ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﯼﺍﻩﺪﻨﯾﺁ ﺩﺭﻮﻣ\n.ﻢﯿﺷﺎﺑ ﺩﻮﺧ ﯽﺳﻭﺭ ﺪﺤﺘﻣ ﯼﺍﺮﺑ ﺮﺑﺍﺮﺑ"
+ bukhara_events.1030.a: "...ﻢﯿﻨﮐ ﯽﻨﯿﺸﻧﺐﻘﻋ ﺪﯾﺎﺑ ﺲﭘ"
+
+### Leader Traits ###
+ BUK_progressive_grey_eminence_leader: "ﻭﺮﺸﯿﭘ ﺹﻮﺼﺨﻟﺍﯽﻨﯿﻣﺍ"
+ BUK_progressive_puppet: "ﯽﻗﺮﺘﻣ ﯼﺯﺎﺑﺐﺷﻪﻤﯿﺧ ﮏﺳﻭﺮﻋ"
+ BUK_tenacious_autocrat: "ﺖﺨﺳﺮﺳ ﺭﺎﮐﺩﻮﺧ"
+ BUK_the_peoples_poet: "ﻖﻠﺧ ﺮﻋﺎﺷ"
+ BUK_aloof_ideologue: "ﮎﺮﯾﺯ ﺯﺍﺩﺮﭘﻪﯾﺮﻈﻧ"
+ BUK_loved_but_feared: "ﮎﺎﻨﺳﺮﺗ ﺎﻣﺍ ،ﺏﻮﺒﺤﻣ"
+ BUK_feared_and_loved_equally: "ﻩﺯﺍﺪﻧﺍ ﮏﯾ ﻪﺑ ،ﺏﻮﺒﺤﻣ ﻭ ﮎﺎﻨﺳﺮﺗ"
+ BUK_feared_and_loved_leader: "؟ﺏﻮﺒﺤﻣ ﻭ ...ﮎﺎﻨﺳﺮﺗ"
+ BUK_terror_of_the_party_state: "ﯽﺑﺰﺣ ﺖﻟﻭﺩ ﺱﺮﺗ"
+
+ KR_kushbeggi_of_the_ulemma_leader_1: "ﺎﻤﻠﻋ ﯽﮕﯿﺑﺵﻮﻗ"
+ KR_kushbeggi_of_the_ulemma_leader_2: "ﺎﻤﻠﻋ ﯽﮕﯿﺑﺵﻮﻗ"
+ KR_emirs_fist_leader: "ﺮﯿﻣﺍ ﺖﺸﻣ"
+ KR_napoleon_of_the_lokai_leader: "ﯼﺎﮐﻮﻟ ﻥﻮﺌﻠﭘﺎﻧ"
+
+ KR_revolutionary_pioneer: "ﺏﻼﻘﻧﺍ ﻡﺎﮕﺸﯿﭘ"
+ KR_revolutionary_pioneer_sic: "ﺏﻼﻘﻧﺍ ﻡﺎﮕﺸﯿﭘ"
+ KR_patron_of_progressives: "ﻥﺎﯿﻗﺮﺘﻣ ﯽﻣﺎﺣ"
+ KR_patron_of_progressives_sic: "ﻥﺎﯿﻗﺮﺘﻣ ﯽﻣﺎﺣ"
+ KR_islamic_modernist: "ﯽﻣﻼﺳﺍ ﯼﺍﺮﮔﻮﻧ"
+ KR_islamic_modernist_sic: "ﯽﻣﻼﺳﺍ ﯼﺍﺮﮔﻮﻧ"
+ KR_father_of_the_tajiks: "ﺎﻫﮏﯿﺟﺎﺗ ﺭﺪﭘ"
+ KR_father_of_the_tajiks_sic: "ﺎﻫﮏﯿﺟﺎﺗ ﺭﺪﭘ"
+ KR_progressive_grey_eminence: "ﻭﺮﺸﯿﭘ ﺹﻮﺼﺨﻟﺍﯽﻨﯿﻣﺍ"
+ KR_progressive_grey_eminence_sic: "ﻭﺮﺸﯿﭘ ﺹﻮﺼﺨﻟﺍﯽﻨﯿﻣﺍ"
+ KR_kushbeggi_of_the_ulemma_sic: "ﺎﻤﻠﻋ ﯽﮕﯿﺑﺵﻮﻗ"
+ KR_kushbeggi_of_the_ulemma_2_sic: "ﺎﻤﻠﻋ ﯽﮕﯿﺑﺵﻮﻗ"
+ KR_emirs_fist_sic: "ﺮﯿﻣﺍ ﺖﺸﻣ"
+ KR_napoleon_of_the_lokai_sic: "ﯼﺎﮐﻮﻟ ﻥﻮﺌﻠﭘﺎﻧ"
+ KR_red_afghan_exile: "ﻥﺎﻐﻓﺍ ﯼﺪﯿﻌﺒﺗ"
+ KR_tireless_meddler: "ﺮﯾﺬﭘﺎﻧﯽﮕﺘﺴﺧ ﻝﻮﻀﻓ"

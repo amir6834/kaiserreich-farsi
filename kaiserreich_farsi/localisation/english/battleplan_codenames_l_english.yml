@@ -1,0 +1,484 @@
+﻿l_english:
+ 
+ o_operation:0 "ﺕﺎﯿﻠﻤﻋ"
+ o_unternehmen:0 "ﻦﻤﻧﺮﺘﻧﻭﺍ"
+ o_storm:0 "ﻥﺎﻓﻮﺗ"
+ o_fox:0 "ﻩﺎﺑﻭﺭ"
+ ###Default Adjective
+ o_umbral:0 "ﯽﻧﺎﻤﻠﻇ"
+ o_shadow:0 "ﻪﯾﺎﺳ"
+ o_sunlight:0 "ﺪﯿﺷﺭﻮﺧ ﺭﻮﻧ"
+ o_starry:0 "ﻩﺭﺎﺘﺳ"
+ o_mountain:0 "ﻥﺎﺘﺴﻫﻮﮐ"
+ o_crescent:0 "ﻝﻼﻫ"
+ o_active:0 "ﻝﺎﻌﻓ"
+ o_joint:0 "ﮎﺮﺘﺸﻣ"
+ o_allied:0 "ﺪﺤﺘﻣ"
+ o_unified:0 "ﻪﭼﺭﺎﭙﮑﯾ"
+ o_resolute:0 "ﻢﻤﺼﻣ"
+ o_courageous:0 "ﻉﺎﺠﺷ"
+ o_dark:0 "ﮏﯾﺭﺎﺗ"
+ o_bright:0 "ﻥﺎﺸﺧﺭﺩ"
+ o_defiant:0 "ﺶﮐﺮﺳ"
+ o_poised:0 "ﻩﺩﺎﻣﺁ"
+ o_proud:0 "ﺯﺍﺮﻓﺍﺮﺳ"
+ o_spotless:0 "ﺐﯿﻋﯽﺑ"
+ o_steel:0 "ﺩﻻﻮﻓ"
+ o_iron:0 "ﻦﻫﺁ"
+ o_bronze:0 "ﺰﻧﺮﺑ"
+ o_alpha:0 "ﺎﻔﻟﺁ"
+ o_beta:0 "ﺎﺘﺑ"
+ o_gamma:0 "ﺎﻣﺎﮔ"
+ o_reckless:0 "ﮎﺎﺑﯽﺑ"
+ o_stalwart:0 "ﺭﺍﻮﺘﺳﺍ"
+ o_red:0 "ﺥﺮﺳ"
+ o_green:0 "ﺰﺒﺳ"
+ o_orange:0 "ﯽﺠﻧﺭﺎﻧ"
+ o_blue:0 "ﯽﺑﺁ"
+ o_ochre:0 "ﯽﯾﺍﺮﺧﺍ"
+ o_grey:0 "ﯼﺮﺘﺴﮐﺎﺧ"
+ o_purple:0 "ﯽﻧﺍﻮﻏﺭﺍ"
+ o_restless:0 "ﻡﺍﺭﺁﺎﻧ"
+ ###Default Noun
+ o_scimitar:0 "ﯽﻟﻼﻫ ﺮﯿﺸﻤﺷ"
+ o_sword:0 "ﺮﯿﺸﻤﺷ"
+ o_spirit:0 "ﺡﻭﺭ"
+ o_wolf:0 "ﮒﺮﮔ"
+ o_panther:0 "ﮓﻨﻠﭘ"
+ o_slingshot:0 "ﮓﻨﺳﺏﻼﻗ"
+ o_wind:0 "ﺩﺎﺑ"
+ o_garden:0 "ﻍﺎﺑ"
+ o_thunder:0 "ﺭﺪﻨﺗ"
+ o_rain:0 "ﻥﺍﺭﺎﺑ"
+ o_hail:0 "ﮒﺮﮕﺗ"
+ o_pegasus:0 "ﺱﻮﺳﺎﮕﭘ"
+ o_star:0 "ﻩﺭﺎﺘﺳ"
+ o_apron:0 "ﺪﻨﺑﺶﯿﭘ"
+ o_dome:0 "ﺪﺒﻨﮔ"
+ o_homecoming:0 "ﻪﻧﺎﺧ ﻪﺑ ﺖﺸﮔﺯﺎﺑ"
+ o_laser:0 "ﺭﺰﯿﻟ"
+ o_default_operation:0 "ﺲﮑﻧﻻﺎﻓ"
+ o_phalanx:0 "ﺲﮑﻧﻻﺎﻓ"
+ o_resolve:0 "ﻡﺰﻋ"
+ o_heart:0 "ﺐﻠﻗ"
+ o_support:0 "ﯽﻧﺎﺒﯿﺘﺸﭘ"
+ o_heat:0 "ﺎﻣﺮﮔ"
+ o_moon:0 "ﻩﺎﻣ"
+ o_oak:0 "ﻁﻮﻠﺑ"
+ o_ash:0 "ﺮﺘﺴﮐﺎﺧ"
+ o_fire:0 "ﺶﺗﺁ"
+ o_force:0 "ﻭﺮﯿﻧ"
+ o_hill:0 "ﻪﭙﺗ"
+ o_river:0 "ﻪﻧﺎﺧﺩﻭﺭ"
+ o_eagle:0 "ﺏﺎﻘﻋ"
+ o_raptor:0 "ﯼﺭﺎﮑﺷ ﻩﺪﻧﺮﭘ"
+ o_hawk:0 "ﻦﯿﻫﺎﺷ"
+ o_lion:0 "ﺮﯿﺷ"
+ o_tiger:0 "ﺮﺒﺑ"
+ o_shield:0 "ﺮﭙﺳ"
+
+ ###German
+ o_barbarossa:0 "ﺎﺳﻭﺭﺎﺑﺭﺎﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_fall_blau:0 "ﯽﺑﺁ ﺩﺭﻮﻣ"
+ o_fall_rot:0 "ﺥﺮﺳ ﺩﺭﻮﻣ"
+ o_fall_gelb:0 "ﺩﺭﺯ ﺩﺭﻮﻣ"
+ o_fall_braun:0 "ﯼﺍﻩﻮﻬﻗ ﺩﺭﻮﻣ"
+ o_fall_weiss:0 "ﺪﯿﻔﺳ ﺩﺭﻮﻣ"
+ o_seelowe:0 "ﯽﯾﺎﯾﺭﺩ ﺮﯿﺷ ﺕﺎﯿﻠﻤﻋ"
+ o_weserubung:0 "ﮓﻧﻮﺑﻭﺍﺭﺯﻭ ﺕﺎﯿﻠﻤﻋ"
+ o_fall_grun:0 "ﺰﺒﺳ ﺩﺭﻮﻣ"
+ o_merkur:0 "ﺭﻮﮐﺮﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_marita:0 "ﺎﺘﯾﺭﺎﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_herkules:0 "ﻝﻮﮐﺮﻫ ﺕﺎﯿﻠﻤﻋ"
+ o_silberfuchs:0 "ﯼﺍﻩﺮﻘﻧ ﻩﺎﺑﻭﺭ ﺕﺎﯿﻠﻤﻋ"
+ o_blaufuchs:0 "ﯽﺑﺁ ﻩﺎﺑﻭﺭ ﺕﺎﯿﻠﻤﻋ"
+ o_polarfuchs:0 "ﯽﺒﻄﻗ ﻩﺎﺑﻭﺭ ﺕﺎﯿﻠﻤﻋ"
+ o_platinfuchs:0 "ﯽﻨﯿﺗﻼﭘ ﻩﺎﺑﻭﺭ ﺕﺎﯿﻠﻤﻋ"
+ o_taifun:0 "ﻥﻮﻔﯾﺎﺗ ﺕﺎﯿﻠﻤﻋ"
+ o_zitadelle:0 "ﻝﺩﺎﺘﯿﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_herbstnebel:0 "ﯼﺰﯿﯾﺎﭘ ﻪﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_buffel:0 "ﻮﻟﺎﻓﻮﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_sizilien:0 "ﻞﯿﺴﯿﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_birke:0 "ﻪﮐﺮﯿﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_tanne_ost:0 "ﺖﺳﻭﺍ ﻪﻧﺎﺗ ﺕﺎﯿﻠﻤﻋ"
+ o_tanne_west:0 "ﺖﺳﻭ ﻪﻧﺎﺗ ﺕﺎﯿﻠﻤﻋ"
+
+ o_fruhlingserwachen: "ﯼﺭﺎﻬﺑ ﯼﺭﺍﺪﯿﺑ ﺕﺎﯿﻠﻤﻋ" #hungary
+ o_konrad: "ﺩﺍﺮﻨﮐ ﺕﺎﯿﻠﻤﻋ" #hungary
+ o_margarethe: "ﻪﺗﺭﺎﮔﺭﺎﻣ ﺕﺎﯿﻠﻤﻋ" #hungary
+ o_sudwind: "ﺏﻮﻨﺟ ﺩﺎﺑ ﺕﺎﯿﻠﻤﻋ" #hungary
+
+ o_eiche: "ﻁﻮﻠﺑ ﺕﺎﯿﻠﻤﻋ" #italy
+ o_achse: "ﺭﻮﺤﻣ ﺡﺮﻃ" #italy
+ o_alarich: "ﮏﯾﺭﻻﺁ ﺕﺎﯿﻠﻤﻋ" #italy
+ o_scwartz: "ﺰﺗﺭﺍﻮﺷ ﺕﺎﯿﻠﻤﻋ" #italy
+ o_konstantin: "ﻦﯿﺘﻧﺎﺘﺴﻨﮐ ﺕﺎﯿﻠﻤﻋ" #italy
+
+ o_wildente:0 "ﯽﺸﺣﻭ ﮎﺩﺭﺍ"
+ o_biene:0 "ﺭﻮﺒﻧﺯ"
+ o_gneisenau:0 "ﻭﺎﻧﺰﯾﺎﻨﮔ"
+ o_granit:0 "ﺖﯿﻧﺍﺮﮔ"
+ o_stahl:0 "ﺩﻻﻮﻓ"
+ o_scharnhorst:0 "ﺖﺳﺭﻮﻬﻧﺭﺎﺷ"
+ o_nebelubung:0 "ﻪﻣ ﺭﻮﻧﺎﻣ"
+ o_eisen:0 "ﻦﻫﺁ"
+ o_festung:0 "ﮊﺩ"
+ o_Geier:0 "ﺲﮐﺮﮐ"
+ o_habicht:0 "ﻦﯿﻫﺎﺷ"
+ o_luchs:0 "ﺵﻮﮔﻩﺎﯿﺳ"
+ o_morgenrote:0 "ﯽﻫﺎﮕﺤﺒﺻ ﻖﻔﺷ"
+ o_grunpfeil:0 "ﻞﯾﺎﻔﭘﻥﻭﺮﮔ"
+
+ o_ikarus:0 "ﺱﻭﺭﺎﮑﯾﺍ ﺕﺎﯿﻠﻤﻋ" #Iceland
+ o_herbstreise:0 "ﻩﺰﯾﺍﺭﺖﺴﺑﺮﻫ ﺕﺎﯿﻠﻤﻋ" #Scotland
+ o_kathleen:0 "ﻦﯿﻠﺗﺎﮐ ﺕﺎﯿﻠﻤﻋ" #Ireland
+
+ o_brandung:0 "ﮓﻧﻭﺪﻧﺍﺮﺑ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_skorpion:0 "ﻥﻮﯿﭘﺭﻮﮑﺳﺍ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_aida:0 "ﺍﺪﯾﺁ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_capri:0 "ﯼﺮﭘﺎﮐ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_theseus:0 "ﺱﻮﺋﺰﺗ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_ochsenkopf:0 "ﻒﭘﻮﮐﻦﺴﮐﻭﺍ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_venezie:0 "ﯼﺰﺘﻧﻭ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_fruhlingswind:0 "ﺪﻨﯾﻭﺰﮕﻨﯿﻟﻭﺮﻓ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_ausladung:0 "ﮓﻧﻭﺩﻻﺱﻭﺁ ﺕﺎﯿﻠﻤﻋ"
+ o_eilbote:0 "ﻪﺗﻮﺑﻞﯾﺁ ﺕﺎﯿﻠﻤﻋ"
+ o_fliederblute:0 "ﻪﺗﻮﻠﺑﺭﺪﯿﻠﻓ ﺕﺎﯿﻠﻤﻋ"
+ o_kuckuksei:0 "ﯼﺍﺲﮐﻮﮐﻮﮐ ﺕﺎﯿﻠﻤﻋ"
+
+ o_beowulf:0 "ﻒﻟﻭﻮﯿﺑ ﺕﺎﯿﻠﻤﻋ" #baltics
+ o_doppelkopf:0 "ﻒﭘﻮﮐﻞﭘﻭﺩ ﺕﺎﯿﻠﻤﻋ" #baltics
+ o_laura:0 "ﺍﺭﻮﻟ ﺕﺎﯿﻠﻤﻋ" #baltics
+ o_haifisch:0 "ﺶﯿﻔﯾﺎﻫ"
+ o_nordwind:0 "ﺪﻨﯾﻭﺩﺭﻮﻧ"
+ o_schlussjagd:0 "ﺪﮔﺎﯾﺱﻮﻠﺷ"
+ o_sturmflut:0 "ﺕﻮﻠﻓﻡﻭﺮﺘﺷﺍ"
+ o_taube:0 "ﻪﺑﻭﺎﺗ"
+ o_siegfried:0 "ﺪﯾﺮﻔﮕﯾﺯ"
+ o_westwind:0 "ﺪﻨﯾﻭﺖﺳﻭ"
+
+ o_edelweiss:0 "ﺲﯾﺍﻮﻟﺩﺍ ﺕﺎﯿﻠﻤﻋ" #Caucasus
+ o_attika:0 "ﺎﮑﯿﺗﺁ ﺕﺎﯿﻠﻤﻋ" #caucasus
+ o_bussard:0 "ﺩﺭﺎﺳﻮﺑ ﺕﺎﯿﻠﻤﻋ" #Caucasus
+ o_herbstlaub:0 "ﺏﻭﻻﺖﺴﺑﺮﻫ ﺕﺎﯿﻠﻤﻋ" #caucasus
+ o_herbstzeitlose:0 "ﻩﺯﻮﻟﺖﯾﺍﺯﺖﺴﺑﺮﻫ ﺕﺎﯿﻠﻤﻋ" #caucasus
+ o_schamil:0 "ﻞﯿﻣﺎﺷ ﺕﺎﯿﻠﻤﻋ" #caucasus
+ o_clausewitz:0 "ﺲﺘﯾﻭﺯﻭﻼﮐ ﺕﺎﯿﻠﻤﻋ" #caucasus
+ o_brunhild:0 "ﺪﻠﯿﻬﻧﻭﺮﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_krimhilde:0 "ﻩﺪﻠﯿﻫﻢﯾﺮﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_wikinger:0 "ﺮﮕﻨﯿﮑﯾﺍﻭ ﺕﺎﯿﻠﻤﻋ"
+
+ o_gisella:0 "ﻻﺰﯿﮔ ﺕﺎﯿﻠﻤﻋ" # Iberia
+ o_ilona:0 "ﺎﻧﻮﻠﯾﺍ ﺕﺎﯿﻠﻤﻋ" #Iberia
+ o_isabella:0 "ﻼﺑﺍﺰﯾﺍ ﺕﺎﯿﻠﻤﻋ" #Iberia
+ o_felix: "ﺲﮑﯿﻠﻓ ﺕﺎﯿﻠﻤﻋ" #Iberia
+
+ o_munchen: "ﺦﯿﻧﻮﻣ ﺕﺎﯿﻠﻤﻋ" # Bessarabia
+
+ o_maus:0 "ﺱﻭﺎﻣ"
+ o_derfflinger:0 "ﺮﮕﻨﯿﻠﻓﺭﺩ"
+ o_moorbrand:0 "ﺪﻧﺍﺮﺑﺭﻮﻣ"
+ o_bettelstab:0 "ﺏﺎﺘﺷﺍﻞﺘﺑ"
+ o_blucher:0 "ﺮﺷﻮﻠﺑ"
+ o_braunschweig:0 "ﮓﯾﺍﻮﺸﻧﻭﺍﺮﺑ"
+ o_bruckenschlag:0 "ﮒﻼﺷﻦﮐﻭﺮﺑ"
+ o_feuerzauber:0 "ﺮﺑﻭﺎﺴﺗﺮﯾﻮﻓ ﺕﺎﯿﻠﻤﻋ" #Leningrad
+ o_nordlicht:0 "ﺖﺸﯿﻟﺩﺭﻮﻧ ﺕﺎﯿﻠﻤﻋ" #Leningrad
+ o_sumpf:0 "ﻒﭙﻣﻭﺯ ﺕﺎﯿﻠﻤﻋ" #Leningrad
+ o_fredericus:0 "ﺱﻮﮑﯾﺭﺩﺮﻓ"
+ o_gertrud:0 "ﺩﻭﺮﺗﺮﮔ ﺕﺎﯿﻠﻤﻋ" #turkey
+ o_fischreiher:0 "ﺮﻬﯾﺍﺭﺶﯿﻓ"
+ o_lichtschlag:0 "ﮒﻼﺷﺖﺸﯿﻟ"
+ o_nordpol:0 "ﻝﻮﭘﺩﺭﻮﻧ"
+ o_orkan:0 "ﻥﺎﮐﺭﻭﺍ"
+ o_raubtier:0 "ﺮﯿﺗﭖﻭﺍﺭ"
+ o_storfang:0 "ﮓﻧﺎﻓﺭﻮﺘﺷﺍ"
+ o_taubenschlag:0 "ﮒﻼﺷﻦﺑﻭﺎﺗ"
+ o_trappenjagd:0 "ﻍﺮﻣﺶﯿﻣ ﺭﺎﮑﺷ"
+ o_wiesengrund:0 "ﺭﺍﺰﻨﻤﭼ"
+ o_wintermarchen:0 "ﯽﻧﺎﺘﺴﻣﺯ ﻪﻧﺎﺴﻓﺍ"
+ o_eisbar:0 "ﯽﺒﻄﻗ ﺱﺮﺧ"
+ o_lehrgang:0 "ﯽﺷﺯﻮﻣﺁ ﻩﺭﻭﺩ"
+ o_leopard:0 "ﮓﻨﻠﭘ"
+ o_michael:0 "ﻞﯿﺋﺎﮑﯿﻣ"
+ o_poseidon:0 "ﻥﻭﺪﯿﺋﺯﻮﭘ"
+ o_zwischenspiel:0 "ﻩﺩﺮﭘﻥﺎﯿﻣ"
+ o_wintergewitter:0 "ﯽﻧﺎﺘﺴﻣﺯ ﻥﺎﻓﻮﻃ"
+ o_aster:0 "ﯼﺍﻩﺭﺎﺘﺳ ﻞﮔ"
+ o_blei:0 "ﺏﺮﺳ"
+ o_blume:0 "ﻞﮔ"
+ o_fischfang:0 "ﯽﻫﺎﻣ ﺪﯿﺻ"
+ o_ludwig:0 "ﮓﯾﻭﺩﻮﻟ"
+ o_luttich:0 "ﺶﯿﺗﻮﻟ"
+ o_martin:0 "ﻦﯿﺗﺭﺎﻣ"
+ o_morgenwind:0 "ﯼﺩﺍﺪﻣﺎﺑ ﻢﯿﺴﻧ"
+ o_sonnenaufgang:0 "ﺪﯿﺷﺭﻮﺧ ﻉﻮﻠﻃ"
+ o_wacht_am_rhein:0 "ﻦﯾﺍﺭ ﺭﺩ ﯽﻧﺎﺒﻬﮕﻧ ﺕﺎﯿﻠﻤﻋ"
+ o_schneeman:0 "ﯽﻓﺮﺑﻡﺩﺁ"
+ o_sonnenwende:0 "ﯼﺪﯿﺷﺭﻮﺧ ﺏﻼﻘﻧﺍ"
+ o_sudwing:0 "ﺏﻮﻨﺟ ﺩﺎﺑ"
+
+ o_ostwind:0 "ﻕﺮﺷ ﺩﺎﺑ" #fictional below
+ o_wetzstein:0 "ﻩﺩﺎﺒﻨﺳ ﮓﻨﺳ"
+ o_oderubung:0 "ﺭﺩﻭﺍ ﺭﻮﻧﺎﻣ"
+ o_donauubung:0 "ﺏﻮﻧﺍﺩ ﺭﻮﻧﺎﻣ"
+ o_osterspaziergang:0 "ﮎﺎﭘ ﺪﯿﻋ ﯼﻭﺭﻩﺩﺎﯿﭘ"
+ o_reibeisen:0 "ﻩﺪﻧﺭ"
+ o_einbaum:0 "ﯽﺘﺧﺭﺩ ﻖﯾﺎﻗ"
+ o_apfelbaum:0 "ﺐﯿﺳ ﺖﺧﺭﺩ"
+ o_fuchsjagd:0 "ﻩﺎﺑﻭﺭ ﺭﺎﮑﺷ"
+ o_bismarck:0 "ﮎﺭﺎﻤﺴﯿﺑ"
+ o_dorffest:0 "ﯽﯾﺎﺘﺳﻭﺭ ﻦﺸﺟ"
+ o_gelandemarsch:0 "ﯽﻧﺍﺪﯿﻣ ﯽﯾﺎﻤﯿﭙﻫﺍﺭ"
+ o_freiherr:0 "ﺮﻫﯼﺍﺮﻓ"
+ o_deichgraf:0 "ﻑﺍﺮﮔﮏﯾﺍﺩ"
+ o_heimfahrt:0 "ﻪﻧﺎﺧ ﻪﺑ ﺖﺸﮔﺯﺎﺑ ﺮﻔﺳ"
+ o_heimspiel:0 "ﯽﮕﻧﺎﺧ ﯼﺯﺎﺑ"
+ o_hasenjagd:0 "ﺵﻮﮔﺮﺧ ﺭﺎﮑﺷ"
+ o_ingwer:0 "ﻞﯿﺒﺠﻧﺯ"
+ o_jahreswechsel:0 "ﻮﻧ ﻝﺎﺳ ﺯﺎﻏﺁ"
+ o_kannonenkugel:0 "ﭖﻮﺗ ﻪﻟﻮﻠﮔ"
+ o_lastkahn:0 "ﯼﺮﺑﺭﺎﺑ ﺝﺭﺎﺑ"
+ o_mondschein:0 "ﺏﺎﺘﻬﻣ"
+ o_neuland:0 "ﻮﻧ ﻦﯿﻣﺯﺮﺳ"
+ o_ofenrohr:0 "ﯼﺭﺎﺨﺑ ﻪﻟﻮﻟ"
+ o_pistole:0 "ﻪﭽﻧﺎﭙﺗ"
+ o_ruckreise:0 "ﺖﺸﮔﺯﺎﺑ ﺮﻔﺳ"
+ o_sandbank:0 "ﯽﻨﺷ ﻪﺘﺸﭘ"
+ o_tankwart:0 "ﯼﺮﯿﮔﺖﺧﻮﺳ ﯼﺪﺼﺘﻣ"
+ o_vogelsang:0 "ﻩﺪﻧﺮﭘ ﺯﺍﻭﺁ"
+ o_winkel:0 "ﻪﯾﻭﺍﺯ"
+ o_zebra:0 "ﺮﺧﺭﻮﮔ"
+
+
+ ###Soviet Union
+ o_operatsiya:0 "ﺕﺎﯿﻠﻤﻋ"
+ o_bagration:0 "ﻥﻮﯿﺗﺍﺮﮔﺎﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_suvorov:0 "ﻑﻭﺭﻭﻮﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_iskra:0 "ﺍﺮﮑﺴﯾﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_lyuban:0 "ﻥﺎﺑﻮﯿﻟ ﺕﺎﯿﻠﻤﻋ"
+ o_sinyavino:0 "ﻮﻨﯾﻭﺎﯿﻨﯿﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_mars:0 "ﺱﺭﺎﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_jupiter:0 "ﺮﺘﯿﭘﻭﮊ ﺕﺎﯿﻠﻤﻋ"
+ o_kutuzov:0 "ﻑﻭﺯﻮﺗﻮﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_polar_star:0 "ﯽﺒﻄﻗ ﻩﺭﺎﺘﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_belgrade_strategic_offensive:0 "ﺩﺍﺮﮕﻠﺑ"
+ o_berlin_strategic_offensive:0 "ﻦﯿﻟﺮﺑ"
+ o_ring:0 "ﻪﻘﻠﺣ ﺕﺎﯿﻠﻤﻋ"
+ o_saturn:0 "ﻥﺮﺗﺎﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_uranus:0 "ﺱﻮﻧﺍﺭﻭﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_samland:0 "ﺪﻨﻠﻣﺍﺯ ﺕﺎﯿﻠﻤﻋ"
+ o_mercury:0 "ﯼﺭﻮﮐﺮﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_venus:0 "ﺱﻮﻧﻭ ﺕﺎﯿﻠﻤﻋ"
+ o_neptune:0 "ﻥﻮﺘﭙﻧ ﺕﺎﯿﻠﻤﻋ"
+ o_maly_saturn:0 "ﮏﭼﻮﮐ ﻥﺮﺗﺎﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_maly_neptun:0 "ﮏﭼﻮﮐ ﻥﻮﺘﭙﻧ ﺕﺎﯿﻠﻤﻋ"
+ o_kontsert:0 "ﺕﺮﺴﻨﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_rumyantsev:0 "ﻒﺴﺘﻧﺎﯿﻣﻭﺭ ﻩﺪﻧﺎﻣﺮﻓ ﺕﺎﯿﻠﻤﻋ"
+ o_strat_offensive_ru:0 "ﯼﺩﺮﺒﻫﺍﺭ ﯽﻤﺟﺎﻬﺗ ﺕﺎﯿﻠﻤﻋ"
+ o_strat_defensive_ru:0 "ﯼﺩﺮﺒﻫﺍﺭ ﯽﻋﺎﻓﺩ ﺕﺎﯿﻠﻤﻋ"
+ o_strat_naval_ru:0 "ﯼﺩﺮﺒﻫﺍﺭ ﯼﺯﺎﺳﻩﺩﺎﯿﭘ ﺕﺎﯿﻠﻤﻋ"
+ o_strat_offensive_default:0 "ﯽﻤﺟﺎﻬﺗ ﺕﺎﯿﻠﻤﻋ"
+ o_strat_defensive_default:0 "ﯽﻋﺎﻓﺩ ﺭﻮﺘﺳﺩ"
+ o_strat_naval_default:0 "ﯼﺯﺎﺳﻩﺩﺎﯿﭘ ﺕﺎﯿﻠﻤﻋ"
+ ###Japan
+ o_ichi:0 "ﯽﭽﯾﺍ"
+ o_ni:0 "ﯽﻧ"
+ o_san:0 "ﻥﺎﺳ"
+ o_yon:0 "ﻥﻮﯾ"
+ o_ko:0 "ﻮﮐ"
+ o_roku:0 "ﻮﮐﻭﺭ"
+ o_nana:0 "ﺎﻧﺎﻧ"
+ o_hachi:0 "ﯽﭼﺎﻫ"
+ o_kyu:0 "ﻮﯿﮐ"
+ o_ju:0 "ﻮﺟ"
+ o_ju_ichi:0 "ﯽﭽﯾﺍ ﻮﺟ"
+ o_ju_ni:0 "ﯽﻧ ﻮﺟ"
+ o_ju_san:0 "ﻥﺎﺳ ﻮﺟ"
+ o_ju_yon:0 "ﻥﻮﯾ ﻮﺟ"
+ o_ju_ko:0 "ﻮﮐ ﻮﺟ"
+ o_ju_roku:0 "ﻮﮐﻭﺭ ﻮﺟ"
+ o_ju_hachi:0 "ﯽﭼﺎﻫ ﻮﺟ"
+ o_ju_kyu:0 "ﻮﯿﮐ ﻮﺟ"
+ o_ni_ju:0 "ﻮﺟ-ﯽﻧ"
+ o_ni_ju_ichi:0 "ﯽﭽﯾﺍ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_ni:0 "ﯽﻧ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_san:0 "ﻥﺎﺳ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_yon:0 "ﻥﻮﯾ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_ko:0 "ﻮﮐ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_roku:0 "ﻮﮐﻭﺭ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_hachi:0 "ﯽﭼﺎﻫ ﻮﺟ-ﯽﻧ"
+ o_ni_ju_kyu:0 "ﻮﯿﮐ ﻮﺟ-ﯽﻧ"
+ o_san_ju:0 "ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_ichi:0 "ﯽﭽﯾﺍ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_ni:0 "ﯽﻧ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_san:0 "ﻥﺎﺳ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_yon:0 "ﻥﻮﯾ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_ko:0 "ﻮﮐ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_roku:0 "ﻮﮐﻭﺭ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_hachi:0 "ﯽﭼﺎﻫ ﻮﺟ-ﻥﺎﺳ"
+ o_san_ju_kyu:0 "ﻮﯿﮐ ﻮﺟ-ﻥﺎﺳ"
+ o_yon_ju:0 "ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_ichi:0 "ﯽﭽﯾﺍ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_ni:0 "ﯽﻧ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_san:0 "ﻥﺎﺳ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_yon:0 "ﻥﻮﯾ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_ko:0 "ﻮﮐ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_roku:0 "ﻮﮐﻭﺭ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_hachi:0 "ﯽﭼﺎﻫ ﻮﺟ-ﻥﻮﯾ"
+ o_yon_ju_kyu:0 "ﻮﯿﮐ ﻮﺟ-ﻥﻮﯾ"
+ o_roku_ju:0 "ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_ichi:0 "ﯽﭽﯾﺍ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_ni:0 "ﯽﻧ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_san:0 "ﻥﺎﺳ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_yon:0 "ﻥﻮﯾ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_ko:0 "ﻮﮐ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_roku:0 "ﻮﮐﻭﺭ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_hachi:0 "ﯽﭼﺎﻫ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_roku_ju_kyu:0 "ﻮﯿﮐ ﻮﺟ-ﻮﮐﻭﺭ"
+ o_go:0 "ﻮﮔ-"
+ o_fu:0 "ﻮﯾ ﻑﺍ"
+ o_ai:0 "ﯼﺁ ﯼﺍ"
+ o_e:0 "ﯼﺍ"
+ o_b:0 "ﯽﺑ"
+ o_de:0 "ﯼﺍ ﯼﺩ"
+ o_l:0 "ﻝﺍ"
+ o_t:0 "ﯽﺗ"
+ o_sr:0 "ﺭﺁ ﺱﺍ"
+ o_m:0 "ﻡﺍ"
+ o_al:0 "ﻝﺍ ﯼﺍ"
+ o_d:0 "ﯼﺩ"
+ o_j:0 "ﯽﺟ"
+ o_fs:0 "ﺱﺍ ﻑﺍ"
+ o_mo:0 "ﻭﺍ ﻡﺍ"
+ o_ry:0 "ﯼﺍﻭ ﺭﺁ"
+ o_mi:0 "ﯼﺁ ﻡﺍ"
+ ###USA
+ o_bold:0 "ﺭﻮﺴﺟ"
+ o_striking:0 "ﻩﺪﻨﺑﻮﮐ"
+ o_cobra:0 "ﺍﺮﺒﮐ"
+ 
+ #USA historical
+ o_musketeer:0 "ﺭﺍﺪﮕﻨﻔﺗ ﺕﺎﯿﻠﻤﻋ" #Philippines
+ o_diplomat:0 "ﺕﺎﻤﻠﭙﯾﺩ ﺕﺎﯿﻠﻤﻋ"
+
+ #South Pacific
+ o_cartwheel:0 "ﮏﻠﻓﺥﺮﭼ ﺕﺎﯿﻠﻤﻋ"
+ o_chronicle:0 "ﻪﻣﺎﻧﻊﯾﺎﻗﻭ ﺕﺎﯿﻠﻤﻋ"
+ o_postern:0 "ﻥﺮﺘﺳﻮﭘ ﺕﺎﯿﻠﻤﻋ"
+ o_blissful:0 "ﺶﺨﺑﺕﺩﺎﻌﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_dexterity:0 "ﺕﺭﺎﻬﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_cleanslate:0 "ﮎﺎﭘ ﺡﻮﻟ ﺕﺎﯿﻠﻤﻋ"
+ o_cyclone:0 "ﺩﺎﺑﺩﺮﮔ ﺕﺎﯿﻠﻤﻋ"
+ o_oboe:0 "ﺍﻮﺑﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_watchtower:0 "ﯽﻧﺎﺑﻩﺪﯾﺩ ﺝﺮﺑ ﺕﺎﯿﻠﻤﻋ" #Guadalcanal
+
+ #central pacific
+ o_detachment:0 "ﯼﺯﺎﺳﺍﺪﺟ ﺕﺎﯿﻠﻤﻋ" #Iwo Jima
+ o_flintlock:0 "ﯽﻗﺎﻤﺨﭼ ﮓﻨﻔﺗ ﺕﺎﯿﻠﻤﻋ" # marshall islands
+ o_catchpole:0 "ﻝﻮﭘﭻﮐ ﺕﺎﯿﻠﻤﻋ" #Eniwetok
+ o_forager:0 "ﺮﮕﺷﻭﺎﮐ ﺕﺎﯿﻠﻤﻋ" #Marianas
+ o_galvanic:0 "ﮏﯿﻧﺍﻮﻟﺎﮔ ﺕﺎﯿﻠﻤﻋ" #gilberts
+ o_iceberg:0 "ﺦﯾ ﻩﻮﮐ ﺕﺎﯿﻠﻤﻋ" #okinawa
+ o_stalemate:0 "ﺖﺴﺑﻦﺑ ﺕﺎﯿﻠﻤﻋ" #Peleliu
+
+ o_downfall:0 "ﻁﻮﻘﺳ ﺕﺎﯿﻠﻤﻋ" #invasion of Japan
+ o_olympic:0 "ﮏﯿﭙﻤﻟﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_coronet:0 "ﺖﻧﻭﺮﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_majestic:0 "ﻩﻮﮑﺷﺎﺑ ﺕﺎﯿﻠﻤﻋ"
+
+ o_cottage:0 "ﻪﺒﻠﮐ ﺕﺎﯿﻠﻤﻋ" #Alaska
+ o_sandcrab:0 "ﺏﺮﮐﺪﻨﺳ ﺕﺎﯿﻠﻤﻋ"
+
+ o_causway:0 "ﯼﻭﺯﺎﮐ ﺕﺎﯿﻠﻤﻋ" #Taiwan
+
+ o_avalanche:0 "ﭻﻧﻻﺍﻭﺁ ﺕﺎﯿﻠﻤﻋ" #Italy
+ o_giant:0 "ﺖﻨﯾﺎﺟ ﺕﺎﯿﻠﻤﻋ"
+ o_buffalo:0 "ﻮﻟﺎﻓﻮﺑ ﺕﺎﯿﻠﻤﻋ"
+
+ o_anvil:0 "ﻞﯾﻮﻧﺍ ﺕﺎﯿﻠﻤﻋ" #south France
+ o_dragoon:0 "ﻥﻮﮔﺍﺭﺩ ﺕﺎﯿﻠﻤﻋ"
+
+ o_roundup:0 "ﭖﺁﺪﻧﺍﺭ ﺕﺎﯿﻠﻤﻋ" #France
+ o_sledgehammer:0 "ﺮﻤﻫﺞﻠﺳﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_overlord:0 "ﺩﺮﻟﺭﻭﺍ ﺕﺎﯿﻠﻤﻋ"
+
+ o_blackstone:0 "ﻥﻮﺘﺳﺍﮏﻠﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_brushwood:0 "ﺩﻭﻭﺵﺍﺮﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_goalpost:0 "ﺖﺴﭘﻞﮔ ﺕﺎﯿﻠﻤﻋ"
+
+ ###British
+
+ #Historical
+ o_abstention:0 "ﻦﺸﻨﺘﺴﺑﺁ ﺕﺎﯿﻠﻤﻋ"
+
+ o_acrobat:0 "ﺕﺎﺑﻭﺮﮐﺁ ﺕﺎﯿﻠﻤﻋ" #Nafrica
+ o_agreement:0 "ﺖﻨﻤﯾﺮﮔﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_daffodil:0 "ﻞﯾﺩﻮﻓﺍﺩ ﺕﺎﯿﻠﻤﻋ"
+ o_snowdrop:0 "ﭖﺍﺭﺩﻮﻨﺳﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_battleaxe:0 "ﺲﮐﺍﻞﺘﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_brevity:0 "ﯽﺘﯾﻭﺮﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_compass:0 "ﺲﭙﻣﺎﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_crusader:0 "ﺭﺪﯿﺳﻭﺮﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_guillotine:0 "ﻦﯿﺗﻮﯿﮔ ﺕﺎﯿﻠﻤﻋ"
+ o_lightfoot:0 "ﺕﻮﻓﺖﯾﻻ ﺕﺎﯿﻠﻤﻋ"
+ o_supercharge:0 "ﮊﺭﺎﺷﺮﭘﻮﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_pugilist:0 "ﺖﺴﯿﻠﯿﺟﻮﭘ ﺕﺎﯿﻠﻤﻋ"
+ o_vulcan:0 "ﻥﺎﮑﻟﻭ ﺕﺎﯿﻠﻤﻋ"
+
+ o_torch:0 "ﭺﺭﻮﺗ ﺕﺎﯿﻠﻤﻋ" #Morroco
+
+ o_jubilee:0 "ﯽﻠﯿﺑﻮﺟ ﺕﺎﯿﻠﻤﻋ" #France
+ o_bluecoat:0 "ﺕﻮﮐﻮﻠﺑ ﺕﺎﯿﻠﻤﻋ"
+ o_Astonia:0 "ﺎﯿﻧﻮﺘﺳﺁ ﺕﺎﯿﻠﻤﻋ"
+ o_charnwood:0 "ﺩﻭﻭﻥﺭﺎﭼ ﺕﺎﯿﻠﻤﻋ"
+ o_epsom:0 "ﻡﻮﺴﭘﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_goodwood:0 "ﺩﻭﻭﺩﻮﮔ ﺕﺎﯿﻠﻤﻋ"
+ o_greenline:0 "ﻦﯾﻻﻦﯾﺮﮔ ﺕﺎﯿﻠﻤﻋ"
+ o_pomegranate:0 "ﺖﯿﻧﺍﺮﮕﻣﺎﭘ ﺕﺎﯿﻠﻤﻋ"
+ o_totalize:0 "ﺰﯾﻻﺎﺗﻮﺗ ﺕﺎﯿﻠﻤﻋ"
+
+ o_plunder:0 "ﺭﺪﻧﻼﭘ ﺕﺎﯿﻠﻤﻋ" #Germany
+ o_varsity:0 "ﯽﺘﯿﺳﺭﺍﻭ ﺕﺎﯿﻠﻤﻋ"
+
+ o_accolade:0 "ﺪﯿﻟﻮﮐﺍ ﺕﺎﯿﻠﻤﻋ" #East Med
+ o_exporter:0 "ﺮﺗﺭﻮﭙﺴﮐﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_mandibles:0 "ﺰﻠﺒﯾﺪﻨﻣ ﺕﺎﯿﻠﻤﻋ"
+ o_manna:0 "ﺎﻧﺎﻣ ﺕﺎﯿﻠﻤﻋ"
+
+ o_baytown:0 "ﻥﻭﺎﺗﯽﺑ ﺕﺎﯿﻠﻤﻋ" #Italy
+ o_slapstick:0 "ﮏﯿﺘﺳﺍﭗﻠﺳﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_chesterfield:0 "ﺪﻠﯿﻓﺮﺘﺴﭼ ﺕﺎﯿﻠﻤﻋ"
+ o_diadem:0 "ﻡﺩﺎﯾﺩ ﺕﺎﯿﻠﻤﻋ"
+ o_encore:0 "ﺭﻮﮑﻧﺍ ﺕﺎﯿﻠﻤﻋ"
+ o_husky:0 "ﯽﮑﺳﺎﻫ ﺕﺎﯿﻠﻤﻋ" # Sicily
+ o_shingle:0 "ﻞﮕﻨﯿﺷ ﺕﺎﯿﻠﻤﻋ"
+ o_olive:0 "ﻮﯿﻟﻭﺍ ﺕﺎﯿﻠﻤﻋ"
+
+ o_anakim:0 "ﻢﯿﮐﺎﻧﺁ ﺕﺎﯿﻠﻤﻋ" #India/Burma
+ o_capital:0 "ﻝﺎﺘﯿﭙﮐ ﺕﺎﯿﻠﻤﻋ"
+ o_dracula:0 "ﻻﻮﮐﺍﺭﺩ ﺕﺎﯿﻠﻤﻋ"
+ o_longcloth:0 "ﺙﻮﻠﮐﮓﻧﻻ ﺕﺎﯿﻠﻤﻋ"
+ o_talon:0 "ﻥﻮﻟﺎﺗ ﺕﺎﯿﻠﻤﻋ"
+ o_thursday:0 "ﯼﺩﺯﺮﺗ ﺕﺎﯿﻠﻤﻋ"
+
+ o_krohcol:0 "ﻝﻮﮐﻭﺮﮐ ﺕﺎﯿﻠﻤﻋ" #Thailand
+ o_matador:0 "ﺭﻭﺩﺎﺗﺎﻣ ﺕﺎﯿﻠﻤﻋ"
+
+ o_countenance:0 "ﺲﻨﻨﺘﻧﺎﮐ ﺕﺎﯿﻠﻤﻋ" #Iran
+
+ o_zipper:0 "ﭗﯾﺯ ﺕﺎﯿﻠﻤﻋ" #Malaya
+ o_broadsword:0 "ﻦﻬﭘ ﺮﯿﺸﻤﺷ ﺕﺎﯿﻠﻤﻋ"
+
+ o_fork:0 "ﻝﺎﮕﻨﭼ ﺕﺎﯿﻠﻤﻋ" #Iceland
+ o_primrose:0 "ﻝﺎﭽﻣﺎﭘ ﺕﺎﯿﻠﻤﻋ" #Norway
+ o_r4:0 "۴ ﺭﺁ" #Norway
+
+ o_infatuate:0 "ﯽﮕﺘﻔﯿﺷ ﺕﺎﯿﻠﻤﻋ" #Netherlands
+ o_comet:0 "ﺭﺍﺩﻪﻟﺎﺒﻧﺩ ﻩﺭﺎﺘﺳ ﺕﺎﯿﻠﻤﻋ"
+ o_market_garden:0 "ﻥﺩﺭﺎﮔ ﺖﮐﺭﺎﻣ ﺕﺎﯿﻠﻤﻋ"
+
+ o_constellation:0 "ﯽﮑﻠﻓ ﺕﺭﻮﺻ"
+ o_clipper:0 "ﺮﭙﯿﻠﮐ"
+ o_aintree:0 "ﯼﺮﺘﻨﯾﺍ"
+ o_fusilade:0 "ﻥﺍﺭﺎﺑﺮﯿﺗ"

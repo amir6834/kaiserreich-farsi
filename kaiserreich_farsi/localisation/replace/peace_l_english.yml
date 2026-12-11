@@ -1,0 +1,7 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#edited to account for KR scripted peaces
+ PEACE_CONFERENCE_WHITE_PEACE: " ﻥﺎﯿﻣ §Yﯽﺤﻠﺻ ﻥﺎﻤﯿﭘ§!\n$RECIPIENT_COUNTRY|Y$@$RECIPIENT_TAG$ ﻭ $ACTOR_TAG$$ACTOR_COUNTRY|Y$@\n.ﺩﺍﺩ ﻥﺎﯾﺎﭘ ﺎﻫﻥﺁ ﯼﺎﻫﺖﻣﻮﺼﺧ ﻪﺑ ﻭ ﺪﯿﺳﺭ ﺎﻀﻣﺍ ﻪﺑ "

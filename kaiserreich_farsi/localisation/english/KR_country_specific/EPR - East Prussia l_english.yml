@@ -1,0 +1,35 @@
+﻿l_english:
+
+### Country Names ###
+ EPR: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ"
+ EPR_ADJ: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ"
+ EPR_DEF: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ"
+
+ EPR_totalist: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ EPR_totalist_DEF: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ EPR_syndicalist: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ EPR_syndicalist_DEF: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ EPR_radical_socialist: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ EPR_radical_socialist_DEF: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+
+### Parties ###
+ EPR_totalist_party: "KAPD"
+ EPR_totalist_party_long: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ - ﻥﺎﻤﻟﺁ ﯼﺮﮔﺭﺎﮐ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ EPR_syndicalist_party: "KAPD"
+ EPR_syndicalist_party_long: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ - ﻥﺎﻤﻟﺁ ﯼﺮﮔﺭﺎﮐ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ EPR_radical_socialist_party: "KAPD"
+ EPR_radical_socialist_party_long: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ - ﻥﺎﻤﻟﺁ ﯼﺮﮔﺭﺎﮐ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ EPR_social_democrat_party: "SPOP"
+ EPR_social_democrat_party_long: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﺕﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ ﺏﺰﺣ"
+ EPR_social_liberal_party: "ﺰﺒﺳ ﻪﻬﺒﺟ"
+ EPR_social_liberal_party_long: "ﺰﺒﺳ ﻪﻬﺒﺟ"
+ EPR_market_liberal_party: "BfWuA"
+ EPR_market_liberal_party_long: "ﯽﮔﺪﻧﺯﺎﺳ ﻭ ﺩﺎﺼﺘﻗﺍ ﯼﺍﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ"
+ EPR_social_conservative_party: "ﺱﻭﺮﭘ ﮎﻮﻠﺑ"
+ EPR_social_conservative_party_long: "ﺱﻭﺮﭘ ﮎﻮﻠﺑ"
+ EPR_authoritarian_democrat_party: "NBMB"
+ EPR_authoritarian_democrat_party_long: "ﻂﺳﻮﺘﻣ ﻪﻘﺒﻃ ﻭ ﻥﺎﻧﺎﻘﻫﺩ ﯽﻠﻣ ﮎﻮﻠﺑ"
+ EPR_paternal_autocrat_party: "NBMB"
+ EPR_paternal_autocrat_party_long: "ﻂﺳﻮﺘﻣ ﻪﻘﺒﻃ ﻭ ﻥﺎﻧﺎﻘﻫﺩ ﯽﻠﻣ ﮎﻮﻠﺑ"
+ EPR_national_populist_party: "DvP"
+ EPR_national_populist_party_long: "ﻥﺎﻤﻟﺁ ﺶﯿﮑﻟﻮﻓ ﺏﺰﺣ"

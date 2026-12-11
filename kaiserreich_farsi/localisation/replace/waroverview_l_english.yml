@@ -1,0 +1,10 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ WARSCORE_PROGRESSBAR: "§Tﺩﻭﺭﯽﻣ ﺶﯿﭘ $SIDE$ ﻊﻔﻧ ﻪﺑ $VAL|H0%$ ﮓﻨﺟ§!"
+
+#fixed typos
+ CAN_SURRENDER_FACTION_MEMBERS: ".ﺪﻨﺷﺎﺑ ﻩﺩﺭﻮﺧ ﺖﺴﮑﺷ ﮓﻨﺟ ﻦﯾﺍ ﺭﺩ ﺡﺎﻨﺟ ﯽﻠﺻﺍ ﯼﺎﻀﻋﺍ ﻡﺎﻤﺗ ﻪﮐ ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻢﯿﻠﺴﺗ ﯽﻧﺎﻣﺯ ﺎﻬﻨﺗ ﻭ ﺪﻨﮕﻨﺟﯽﻣ ﺩﻮﺧ ﺡﺎﻨﺟ ﺎﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻫﻥﺁ\n:ﻢﯿﻠﺴﺗ ﺎﺗ ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﺡﺎﻨﺟ ﯽﻠﺻﺍ ﯼﺎﻀﻋﺍ\n$MEMBER_LIST|Y$"

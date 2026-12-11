@@ -1,0 +1,17 @@
+﻿l_english:
+
+### BRT: Barotseland
+ BRT: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ"
+ BRT_ADJ: "ﻪﺴﺗﻭﺭﺎﺑ"
+ BRT_DEF: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ"
+
+ BRT_totalist: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﻥﻮﻤﮐ"
+ BRT_totalist_DEF: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﻥﻮﻤﮐ"
+ BRT_syndicalist: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﻥﻮﻤﮐ"
+ BRT_syndicalist_DEF: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﻥﻮﻤﮐ"
+ BRT_radical_socialist: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﻥﻮﻤﮐ"
+ BRT_radical_socialist_DEF: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﻥﻮﻤﮐ"
+
+ ### Characters ###
+ BRT_Yeta_III: "ﻡﻮﺳ ﺎﺘﯾ"
+ BRT_Yeta_III_leader_desc: "§Lﺪﻨﻠﺴﺗﻭﺭﺎﺑ ﯽﻫﺎﺷﺩﺎﭘ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"

@@ -1,0 +1,29 @@
+﻿l_english:
+
+### Country Names ###
+ ERI: "ﻩﺮﺘﯾﺭﺍ"
+ ERI_ADJ: "ﯼﺍﻩﺮﺘﯾﺭﺍ"
+ ERI_DEF: "ﻩﺮﺘﯾﺭﺍ"
+
+ ERI_totalist: "ﻩﺮﺘﯾﺭﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ ERI_totalist_DEF: "ﻩﺮﺘﯾﺭﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ ERI_syndicalist: "ﻩﺮﺘﯾﺭﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ ERI_syndicalist_DEF: "ﻩﺮﺘﯾﺭﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ ERI_radical_socialist: "ﻩﺮﺘﯾﺭﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ ERI_radical_socialist_DEF: "ﻩﺮﺘﯾﺭﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+
+### Characters ###
+ ERI_woldeab_woldemariam: "ﻡﺎﯾﺭﺎﻣﺪﻟﻭ ﺏﺍﺍﺪﻟﻭ"
+ ERI_woldeab_woldemariam_leader_desc: "§L،ﻦﯿﺳﺎﻤﺣ ﻥﺎﺘﺳﺍ ،ﺎﻧﺭﺍﺯ ﯼﺩﺁ ﺭﺩ ،1905 ﻞﯾﺭﻭﺁ 27§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻩﺮﺘﯾﺭﺍ ﻩﺮﻤﻌﺘﺴﻣ§!"
+ ERI_blatta_mohammed_omer_qadi: "ﯽﺿﺎﻗ ﺮﻤﻋ ﺪﻤﺤﻣ ﺎﺗﻼﺑ"
+ ERI_blatta_mohammed_omer_qadi_leader_desc: "§Lﻩﺮﺘﯾﺭﺍ ﻩﺮﻤﻌﺘﺴﻣ ،ﺮﻬﻤﺳ ﻥﺎﺘﺳﺍ ،ﻭﺭﻮﻓ ﺭﺩ ،1909§! §Y:ﺪﻟﻮﺘﻣ§!"
+ ERI_ibrahim_sultan_ali: "ﯽﻠﻋ ﻥﺎﻄﻠﺳ ﻢﯿﻫﺍﺮﺑﺍ"
+ ERI_ibrahim_sultan_ali_leader_desc: "§Lﻩﺮﻤﻌﺘﺴﻣ ،ﯼﺍﺯﻮﮔ ﻪﻠﮐﺁ ﻥﺎﺘﺳﺍ ﺭﺩ ،1900 ﻦﺋﻭﮊ 30§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻩﺮﺘﯾﺭﺍ§!"
+ ERI_ras_tessema_asberom: "ﻡﻭﺮﺒﺳﺍ ﺎﻤﺴﺗ ﺱﺍﺭ"
+ ERI_ras_tessema_asberom_leader_desc: "§Lﻩﺮﺘﯾﺭﺍ ﻩﺮﻤﻌﺘﺴﻣ ،ﺖﯿﻬﻨﺳ ﻥﺎﺘﺳﺍ ،ﻥﺮﮐ ﺭﺩ ،1909 ﺱﺭﺎﻣ§! §Y:ﺪﻟﻮﺘﻣ§!"
+ ERI_abdulkadir_kebire: "ﻩﺮﯿﺒﮐ ﺭﺩﺎﻘﻟﺍﺪﺒﻋ"
+ ERI_abdulkadir_kebire_leader_desc: "§Lﻩﺮﺘﯾﺭﺍ ﻩﺮﻤﻌﺘﺴﻣ ،ﺮﻬﻤﺳ ﻥﺎﺘﺳﺍ ،ﻪﯿﺳﺩ ﻩﺮﯾﺰﺟ ﺭﺩ ،1902§! §Y:ﺪﻟﻮﺘﻣ§!"
+ ERI_ibrahim_mukhtar: "ﺭﺎﺘﺨﻣ ﻢﯿﻫﺍﺮﺑﺍ"
+ ERI_ibrahim_mukhtar_leader_desc: "§Lﻩﺮﺘﯾﺭﺍ ﻩﺮﻤﻌﺘﺴﻣ ،ﯼﺍﺯﻮﮔ ﻪﻠﮐﺁ ﻥﺎﺘﺳﺍ ﺭﺩ ،1909§! §Y:ﺪﻟﻮﺗ§!"
+ ERI_ibrahim_farag_mohammed: "ﺪﻤﺤﻣ ﺝﺮﻓ ﻢﯿﻫﺍﺮﺑﺍ"
+ ERI_ibrahim_farag_mohammed_leader_desc: "§Lﻩﺮﺘﯾﺭﺍ ﻩﺮﻤﻌﺘﺴﻣ ،ﯼﺍﺯﻮﮔ ﻪﻠﮐﺁ ﻥﺎﺘﺳﺍ ،ﻮﻄﻗﻮﻧﺁ ﺭﺩ ،1909§! §Y:ﺪﻟﻮﺗ§!"

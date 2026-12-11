@@ -1,0 +1,85 @@
+﻿l_english:
+
+### Parties ###
+ CAM_totalist_party: "ﺮﻤﺧ ﻖﻠﺧ ﯽﺑﻼﻘﻧﺍ ﺏﺰﺣ"
+ CAM_totalist_party_long: "ﺮﻤﺧ ﻖﻠﺧ ﯽﺑﻼﻘﻧﺍ ﺏﺰﺣ"
+ CAM_radical_socialist_party: "ﻥﻮﺧﺎﺌﭼﺍﺮﭘ ﻡﻭﺮﮐ"
+ CAM_radical_socialist_party_long: "(ﻖﻠﺧ ﻩﻭﺮﮔ) ﻥﻮﺧﺎﺌﭼﺍﺮﭘ ﻡﻭﺮﮐ"
+ CAM_syndicalist_party: "ﺎﺌﭼﻮﭙﻣﺎﮐ ﻥﺭﺎﮐﺎﻫﺎﺳ ﻡﻭﺮﮐ"
+ CAM_syndicalist_party_long: "(ﺝﻮﺒﻣﺎﮐ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﯿﺳ ﺏﺰﺣ) ﺎﺌﭼﻮﭙﻣﺎﮐ ﻥﺭﺎﮐﺎﻫﺎﺳ ﻡﻭﺮﮐ"
+ CAM_social_democrat_party: "ﻥﻮﺧﺎﺌﭼﺍﺮﭘ ﻡﻭﺮﮐ"
+ CAM_social_democrat_party_long: "(ﻖﻠﺧ ﻩﻭﺮﮔ) ﻥﻮﺧﺎﺌﭼﺍﺮﭘ ﻡﻭﺮﮐ"
+ CAM_social_liberal_party: "ﯽﺘﺒﯿﺗﺎﭼﺍﺮﭘ ﻡﻭﺮﮐ"
+ CAM_social_liberal_party_long: "(ﺕﺍﺮﮐﻮﻣﺩ ﺏﺰﺣ) ﯽﺘﺒﯿﺗﺎﭼﺍﺮﭘ ﻡﻭﺮﮐ"
+ CAM_market_liberal_party: "ﻡﻮﯿﯿﻨﯾﺮﺳ ﺎﺴﮐﺎﺑﺎﻧﻮﮐ"
+ CAM_market_liberal_party_long: "(ﻝﺍﺮﺒﯿﻟ ﺏﺰﺣ) ﻡﻮﯿﯿﻨﯾﺮﺳ ﺎﺴﮐﺎﺑﺎﻧﻮﮐ"
+ CAM_social_conservative_party: "ﻡﻮﯿﻧ ﺮﺘﺳﺎﺋﺭ ﻡﻮﮑﮕﻧﺎﺳ"
+ CAM_social_conservative_party_long: "(ﻖﻠﺧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﻌﻣﺎﺟ) ﻡﻮﯿﻧ ﺮﺘﺳﺎﺋﺭ ﻡﻮﮑﮕﻧﺎﺳ"
+ CAM_authoritarian_democrat_party: "ﻡﻮﯿﻧ ﺮﺘﺳﺎﺋﺭ ﻡﻮﮑﮕﻧﺎﺳ"
+ CAM_authoritarian_democrat_party_long: "(ﻖﻠﺧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﻌﻣﺎﺟ) ﻡﻮﯿﻧ ﺮﺘﺳﺎﺋﺭ ﻡﻮﮑﮕﻧﺎﺳ"
+ CAM_paternal_autocrat_party: "ﺭﺎﮐﺎﻧﻮﭘ ﺭﺎﻤﺧ ﮏﭘﺎﻧﺎﮐ"
+ CAM_paternal_autocrat_party_long: "(ﺮﻤﺧ ﯼﺯﺎﺳﺯﺎﺑ) ﺭﺎﮐﺎﻧﻮﭘ ﺭﺎﻤﺧ ﮏﭘﺎﻧﺎﮐ"
+ CAM_national_populist_party: "ﺭﺎﮐﺎﻧﻮﭘ ﺭﺎﻤﺧ ﮏﭘﺎﻧﺎﮐ"
+ CAM_national_populist_party_long: "(ﺮﻤﺧ ﯼﺯﺎﺳﺯﺎﺑ) ﺭﺎﮐﺎﻧﻮﭘ ﺭﺎﻤﺧ ﮏﭘﺎﻧﺎﮐ"
+
+### Country Names ###
+ CAM: "ﺝﻮﺒﻣﺎﮐ"
+ CAM_ADJ: "ﺮﻤﺧ"
+ CAM_DEF: "ﺝﻮﺒﻣﺎﮐ"
+
+ CAM_totalist: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﯿﭼﻮﭙﻣﺎﮐ"
+ CAM_totalist_DEF: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﯿﭼﻮﭙﻣﺎﮐ"
+ CAM_syndicalist: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﯿﭼﻮﭙﻣﺎﮐ"
+ CAM_syndicalist_DEF: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﯿﭼﻮﭙﻣﺎﮐ"
+ CAM_radical_socialist: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﯿﭼﻮﭙﻣﺎﮐ"
+ CAM_radical_socialist_DEF: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﯿﭼﻮﭙﻣﺎﮐ"
+
+ CAM_monarchy_social_democrat: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_social_democrat_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_social_liberal: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_social_liberal_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_market_liberal: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_market_liberal_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_social_conservative: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_social_conservative_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_authoritarian_democrat: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_authoritarian_democrat_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_paternal_autocrat: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_paternal_autocrat_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_national_populist: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+ CAM_monarchy_national_populist_DEF: "ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ"
+
+### Events ###
+
+# Sisowath Line
+ # 1941.4.23:
+ cambodia_events.1011.t: "ﮓﻧﻭﻮﯿﻧﻮﻣ ﺕﺍﻭﻮﺴﯿﺳ ﮒﺮﻣ"
+ cambodia_events.1011.d: "،ﺕﺍﻭﻮﺴﯿﺳ ﻥﺎﻣﺩﻭﺩ ﻩﺎﺷﺩﺎﭘ ﻦﯿﻣﻭﺩ ،[CAM.GetName] ﺯﺍ ﮓﻧﻭﻮﯿﻧﻮﻣ ﺕﺍﻭﻮﺴﯿﺳ ﻩﺎﺷ\nﺕﺍﻭﻮﺴﯿﺳ ،ﻭﺍ ﺪﺷﺭﺍ ﺮﺴﭘ .ﺖﺷﺬﮔﺭﺩ ﻦﺳ ﺖﻟﻮﻬﮐ ﺮﺛﺍ ﺮﺑ ﺢﺒﺻ ﺯﻭﺮﻣﺍ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻩﺎﺷﺩﺎﭘ ﻦﯿﺸﻧﺎﺟ ،ﺕﺮﯿﻧﻮﻣ"
+ cambodia_events.1011.a: "$siam_events.15.a$"
+
+# Norodom Line
+ # 1960.4.3:
+ cambodia_events.1012.t: "ﺖﯾﺭﺎﻣﺍﺭﻮﺳ ﻡﻭﺩﺭﻮﻧ ﮒﺮﻣ"
+ cambodia_events.1012.d: "،ﻡﻭﺩﺭﻮﻧ ﻥﺎﻣﺩﻭﺩ ﻩﺎﺷﺩﺎﭘ ﻦﯿﻣﻭﺩ ،[CAM.GetName] ﺯﺍ ﺖﯾﺭﺎﻣﺍﺭﻮﺳ ﻡﻭﺩﺭﻮﻧ ﻩﺎﺷ\nﻡﻭﺩﺭﻮﻧ ،ﻭﺍ ﺪﺷﺭﺍ ﺮﺴﭘ .ﺖﺷﺬﮔﺭﺩ ﻦﺳ ﺖﻟﻮﻬﮐ ﺮﺛﺍ ﺮﺑ ﺐﺸﯾﺩ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻩﺎﺷﺩﺎﭘ ﻦﯿﺸﻧﺎﺟ ،ﮎﻮﻧﺎﻬﯿﺳ"
+ cambodia_events.1012.a: "$siam_events.15.a$"
+
+### Characters ###
+ CAM_tou_samouth: "ﺙﻮﻣﺎﺳ ﻮﺗ"
+ CAM_tou_samouth_leader_desc: "§Lﻦﯿﭼﻭﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ﺭﺩ ،1915§! §Y:ﺪﻟﻮﺗ§!"
+ CAM_son_ngoc_thanh: "ﻥﺎﺗ ﮏﮕﻧ ﻥﻮﺳ"
+ CAM_son_ngoc_thanh_leader_desc: "§Lﻩﺮﻤﻌﺘﺴﻣ ،ﻦﯾﻭ ﺍﺮﺗ ﻥﺎﺘﺳﺍ ،ﻦﯾﻭ ﺍﺮﺗ ﺭﺩ ،1908 ﺮﺒﻣﺎﺳﺩ 7§! §Y:ﺪﻟﻮﺗ§!\n§Lﻦﯿﭼﻭﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ§!"
+ CAM_norodom_sihanouk: "ﮎﻮﻧﺎﻬﯿﺳ ﻡﻭﺩﺭﻮﻧ"
+ CAM_norodom_sihanouk_leader_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﻝﺍﺪﻨﮐ ﻥﺎﺘﺳﺍ ،ﻦﭘ ﻡﻮﻨﭘ ﺭﺩ ،1922 ﺮﺒﺘﮐﺍ 31§! §Y:ﺪﻟﻮﺗ§!\n§Lﻦﯿﭼﻭﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﺝﻮﺒﻣﺎﮐ§!"
+ CAM_norodom_suramarit: "ﺖﯾﺭﺎﻣﺍﺭﻮﺳ ﻡﻭﺩﺭﻮﻧ"
+ CAM_norodom_suramarit_leader_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﻝﺍﺪﻨﮐ ﻥﺎﺘﺳﺍ ،ﻦﭘ ﻡﻮﻨﭘ ﺭﺩ ،1896 ﺱﺭﺎﻣ 6§! §Y:ﺪﻟﻮﺗ§!\n§Lﻦﯿﭼﻭﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﺝﻮﺒﻣﺎﮐ§!"
+ CAM_sisowath_monivong: "ﮓﻧﻭﻮﯿﻧﻮﻣ ﺕﺍﻭﻮﺴﯿﺳ"
+ CAM_sisowath_monivong_leader_desc: "§Lﻥﺎﺘﺳﺍ ،ﻦﭘﻡﻮﻨﭘ ،ﻦﯾﺭﺎﻤﺧ ﺥﺎﮐ ﺭﺩ ،1875 ﺮﺒﻣﺎﺳﺩ 27§! §Y:ﺪﻟﻮﺗ§!\n§Lﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ ،ﻝﺍﺪﻧﺎﮐ§!"
+ CAM_sisowath_monireth: "ﺙﺮﯿﻧﻮﻣ ﺕﺍﻮﺴﯿﺳ"
+ CAM_sisowath_monireth_army_chief_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﻝﺍﺪﻧﺎﮐ ﻥﺎﺘﺳﺍ ،ﻦﭘﻡﻮﻨﭘ ﺭﺩ ،1909 ﺮﺒﻣﺍﻮﻧ 25§! §Y:ﺪﻟﻮﺗ§!\n§Lﻦﯿﭼﻭﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﺝﻮﺒﻣﺎﮐ§!"
+ CAM_lon_nol: "ﻝﻮﻧ ﻥﻮﻟ" # AI-only, no need for DOBs
+ CAM_penn_nouth: "ﺕﻮﻧ ﻦﭘ" # AI-only, no need for DOBs
+ CAM_chhean_vam: "ﻡﺍﻭ ﻥﺎﯿﭼ" # AI-only, no need for DOBs
+ CAM_sisowath_youtevong: "ﮓﻧﻭﻮﺗﻮﯾ ﺕﺍﻮﺴﯿﺳ" # AI-only, no need for DOBs
+ CAM_oum_chheang_sun: "ﻥﻮﺳ ﮓﻧﺎﯿﭼ ﻡﻭﺍ" # AI-only, no need for DOBs
+ CAM_sisowath_watchayavong: "ﮓﻧﻭﻭﺎﯾﺎﭼﺍﻭ ﺕﺍﻮﺴﯿﺳ" # AI-only, no need for DOBs
+ CAM_sam_an: "ﻥﺁ ﻡﺎﺳ" # AI-only, no need for DOBs

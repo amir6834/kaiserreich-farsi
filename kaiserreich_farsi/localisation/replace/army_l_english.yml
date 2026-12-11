@@ -1,0 +1,35 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ ARMY_DIVISIONS_THEATRES: "ﯽﺗﺎﯿﻠﻤﻋ (ﯼﺎﻫ)ﺮﺗﺎﺌﺗ $N$ ﺭﺩ ﻝﺎﻌﻓ"
+ ARMY_DIVISIONS_FILTER_DESC: "ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺍﺭ ﺢﻄﺳ ﺎﯾ ﺕﺍﺰﯿﻬﺠﺗ ﻡﺎﻧ ،ﺮﺒﻫﺭ ﻡﺎﻧ ،ﺖﻟﺎﯾﺍ ،ﺮﺗﺎﺌﺗ ،ﺮﮑﺸﻟ ﻉﻮﻧ ،ﺪﺣﺍﻭ ﻡﺎﻧ ﺯﺍ ﯽﺸﺨﺑ"
+ ARMY_SORT_THEATRE: "ﯽﺗﺎﯿﻠﻤﻋ ﺮﺗﺎﺌﺗ"
+
+#fixed typo
+ PLAN_VALUE_NO_THREAT: "§Gﺪﺸﻧ ﯽﯾﺎﺳﺎﻨﺷ ﯼﺪﯾﺪﻬﺗ ﭻﯿﻫ§!"
+ MILITA_ARMY_NAME: "$NUMBER$ ﯽﻣﺎﻈﻧﻪﺒﺷ $TEMPLATE$"
+
+#changed to British spelling
+ SWITCH_STRATEGIC_REDEPLOYMENT_MODE_DETAILED: ".ﺪﻨﻨﮐﯽﻣ ﺖﻓﺎﯾﺭﺩ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ $ORG|R%$ ﻪﻤﯾﺮﺟ ،ﺖﻟﺎﺣ ﻦﯾﺍ ﺭﺩ ﺖﮐﺮﺣ ﻦﯿﺣ ﺭﺩ ﺎﻣﺍ ،ﺪﻨﺳﺮﺑ ﺪﺼﻘﻣ ﻪﺑ ﺎﻌﯾﺮﺳ ﺎﺗ ﺪﻨﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺟﻮﻣ §Yﯼﺎﻫﺖﺧﺎﺳﺮﯾﺯ§! ﻭ §Yﺎﻫﻦﻫﺁﻩﺍﺭ§! ﺯﺍ ﺪﻨﻨﮐﯽﻣ ﯽﻌﺳ ﺎﻫﻥﺁ .ﺖﺳﺎﻫﻭﺮﯿﻧ ﯽﯾﺎﺠﺑﺎﺟ ﯼﺍﺮﺑ ﻊﯾﺮﺳ ﯽﺷﻭﺭ ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﺭﺍﺮﻘﺘﺳﺍﺯﺎﺑ"
+ THEATER_GROUP_NAME_PATTERN: "$NUMBER$ ﺮﺗﺎﺌﺗ $ADJECTIVE$"
+ NEW_THEATER_GROUP: "ﺪﯾﺪﺟ ﺮﺗﺎﺌﺗ"
+ THEATER_GROUP_ASSIGN_CLICK_BUTTON_DESC: "§Gﺪﯿﻨﮐ ﮏﯿﻠﮐ ﯽﻠﻌﻓ ﺮﺗﺎﺌﺗ ﯼﺎﻫﺪﺣﺍﻭ ﻡﺎﻤﺗ ﺏﺎﺨﺘﻧﺍ ﯼﺍﺮﺑ§!"
+ THEATER_GROUP_ASSIGN_RIGHT_CLICK_BUTTON_DESC: "§Gﯽﻠﻌﻓ ﺮﺗﺎﺌﺗ ﻪﺑ ﺶﺗﺭﺍ ﺹﺎﺼﺘﺧﺍ ﯼﺍﺮﺑ ﮏﯿﻠﮐﺖﺳﺍﺭ§!"
+ THEATER_GROUP_ASSIGN_TO_VOLUNTEERS_DESC: "§Rﺩﺍﺩ ﺹﺎﺼﺘﺧﺍ ﻪﻧﺎﺒﻠﻃﻭﺍﺩ ﺮﺗﺎﺌﺗ ﻪﺑ ﺍﺭ ﺐﻠﻃﻭﺍﺩ ﺮﯿﻏ ﯼﺎﻫﺶﺗﺭﺍ ﻥﺍﻮﺗﯽﻤﻧ§!"
+ THEATER_GROUP_ASSIGN_FROM_VOLUNTEERS_DESC: "§Rﺩﺍﺩ ﺹﺎﺼﺘﺧﺍ ﻪﻧﺎﺒﻠﻃﻭﺍﺩ ﺮﯿﻏ ﺮﺗﺎﺌﺗ ﻪﺑ ﺍﺭ ﺐﻠﻃﻭﺍﺩ ﯼﺎﻫﺶﺗﺭﺍ ﻥﺍﻮﺗﯽﻤﻧ§!"
+
+#fixed typo
+ THEATER_ORDER_GROUP_BAD_COMBATS: "ﺩﺮﺒﻧ $NAME|H$: $COUNT|0R$"
+
+#changed to British spelling
+ THEATER_GROUP_OFFENSIVE_TROUBLES: "§R.ﺖﺳﺍ ﻞﮑﺸﻣ ﺭﺎﭼﺩ ،ﺩﺭﻮﻣ $COUNT|H$ ﻉﻮﻤﺠﻣ ﺯﺍ ﯽﻤﺟﺎﻬﺗ ﺩﺮﺒﻧ $BAD_COUNT|H$ ﺭﺩ ﺮﺗﺎﺌﺗ ﻦﯾﺍ§!\n§R:ﺯﺎﺳﻞﮑﺸﻣ ﺩﺮﺒﻧ§!\n$LIST$"
+ THEATER_GROUP_DEFENSIVE_TROUBLES: "§R.ﺖﺳﺍ ﻞﮑﺸﻣ ﺭﺎﭼﺩ ،ﺩﺭﻮﻣ $COUNT|H$ ﻉﻮﻤﺠﻣ ﺯﺍ ﯽﻋﺎﻓﺩ ﺩﺮﺒﻧ $BAD_COUNT|H$ ﺭﺩ ﺮﺗﺎﺌﺗ ﻦﯾﺍ§!\n§R:ﺯﺎﺳﻞﮑﺸﻣ ﺩﺮﺒﻧ§!\n$LIST$"
+ THEATER_GROUP_OFFENSIVE_NO_TROUBLES: "§Gﺩﻭﺭﯽﻣ ﺶﯿﭘ ﯽﺑﻮﺧ ﻪﺑ ﺎﻣ ﻪﻠﻤﺣ§!"
+ THEATER_GROUP_DEFENSIVE_NO_TROUBLES: "§Gﺩﻭﺭﯽﻣ ﺶﯿﭘ ﯽﺑﻮﺧ ﻪﺑ ﺎﻣ ﻉﺎﻓﺩ§!"
+ NEW_THEATER_GROUP_BUTTON_DESC: "§Gﺪﯿﻨﮐ ﮏﯿﻠﮐ ﻥﺁ ﻪﺑ ﻩﺪﺷ ﺏﺎﺨﺘﻧﺍ ﯼﺎﻫﺶﺗﺭﺍ ﻡﺎﻤﺗ ﺹﺎﺼﺘﺧﺍ ﻭ ﺪﯾﺪﺟ ﺮﺗﺎﺌﺗ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ§!"
+ THEATER_GROUP_DISBAND_BUTTON_DESC: "ﺮﺗﺎﺌﺗ ﻝﻼﺤﻧﺍ"
+ THEATER_GROUP_DISBAND_TITLE: "ﺮﺗﺎﺌﺗ ﻝﻼﺤﻧﺍ"
+ ARMY_MOTORIZATION_PRIORITY: "§Hﻥﺩﺮﮐ ﻩﺰﯾﺭﻮﺗﻮﻣ ﺖﯿﻟﻭﺍ§!\n.ﺪﻨﮐ ﻢﻫﺍﺮﻓ ﺶﺗﺭﺍ ﻦﯾﺍ ﯼﺍﺮﺑ ،ﺪﻧﺩﻮﺑ ﻩﺩﻭﺪﺤﻣ ﺯﺍ ﺝﺭﺎﺧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﻪﮐ ﯽﺗﺎﮐﺭﺍﺪﺗ ﺰﮐﺍﺮﻣ ﺯﺍ ﺍﺭ ﻡﺯﻻ ﺕﺎﮐﺭﺍﺪﺗ ﺎﺗ ﺪﻫﺩﯽﻣ ﺮﯾﺎﺧﺫ ﺭﺩ ﺩﻮﺟﻮﻣ ﯼﺎﻫﻥﻮﯿﻣﺎﮐ ﻪﺑ ﺍﺭ ﺖﯾﻮﻟﻭﺍ ،ﻥﺩﺮﮐ ﻩﺰﯾﺭﻮﺗﻮﻣ\n.ﺪﯾﻮﺷ ﺎﺠﺑﺎﺟ ﺎﻫﺖﯾﻮﻟﻭﺍ ﻦﯿﺑ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!"

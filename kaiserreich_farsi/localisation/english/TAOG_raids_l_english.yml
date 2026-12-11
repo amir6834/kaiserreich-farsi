@@ -1,0 +1,48 @@
+﻿l_english:
+  ### Indonesia
+  INS_naval_steal_crit_tt: "ﺖﻤﯿﻨﻏ ﻪﺑ [THIS.GetAdjective] ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺯﺍ §Y20%§!\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻓﺮﮔ"
+  INS_naval_steal_success_tt: "ﺖﻤﯿﻨﻏ ﻪﺑ [THIS.GetAdjective] ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺯﺍ §Y35%§!\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻓﺮﮔ"
+  INS_naval_steal_limited_success_tt: "ﺖﻤﯿﻨﻏ ﻪﺑ [THIS.GetAdjective] ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺯﺍ §Y50%§!\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻓﺮﮔ"
+  INS_unlock_naval_steal_raid_tt: "ﺭﺩ ﺍﺭ §Yﯼﺭﺎﻤﻌﺘﺳﺍ ﯼﺎﻫﯽﺘﺸﮐ ﻑﺮﺼﺗ§! ﺕﺎﯿﻠﻤﻋ\nﻥﺎﻣﺭﺁ ﯼﺍﺮﺑ ﻢﯿﻧﺍﻮﺘﺑ ﺎﺗ ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ [1058.GetName]\nﻪﺑ ﺪﻨﻠﻫ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺯﺍ ﺍﺭ ﯽﯾﺎﻫﯽﺘﺸﮐ ﺩﻮﺧ\n.ﻢﯾﺮﯿﮕﺑ ﺖﻤﯿﻨﻏ"
+  INS_activate_naval_raid_tt: "ﻪﯿﻠﻋ ﺍﺭ §Yﯽﯾﺎﯾﺭﺩ ﻩﺎﮕﯾﺎﭘ ﻝﺎﻐﺷﺍ§! ِﻥﻮﺨﯿﺒﺷ ﺕﺎﯿﻠﻤﻋ\nﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺎﻫﻥﺎﺘﺳﺍ ﺭﺩ ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﻩﺎﮕﯾﺎﭘ\n.ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ ﺪﻨﻠﻫ"
+  INS_militia_knil_supply_raid_unlock_tt: "ﺰﮐﺍﺮﻣ ﻪﯿﻠﻋ ﺍﺭ §Yﺡﻼﺳ ﯼﺎﻫﺭﺎﺒﻧﺍ ﻪﺑ ﻥﻮﺨﯿﺒﺷ§! ﺕﺎﯿﻠﻤﻋ\nﺪﻨﻠﻫ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺎﻫﻥﺎﺘﺳﺍ ﺭﺩ ﯽﺗﺎﮐﺭﺍﺪﺗ\n.ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ"
+  INS_mobilize_the_pemuda_trigger_tt: "ﻪﺑ ﺍﺭ ﺍﺩﻮﻤﭘ ﯽﻨﯿﻣﺯ ﻥﻮﺨﯿﺒﺷ §Y3§! ﻢﮐﺖﺳﺩ\nﺪﺷﺎﺑ ﻩﺪﻧﺎﺳﺭ ﻥﺎﯾﺎﭘ"
+  INS_weapons_caches_unlock_tt: "ﺭﺩ ﺍﺭ §Yﺡﻼﺳ ﯼﺎﻫﻩﺎﮕﯿﻔﺨﻣ ﻪﺑ ﻥﻮﺨﯿﺒﺷ§! ﺕﺎﯿﻠﻤﻋ\n.ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ ﻩﻭﺎﺟ ﺭﺩ ﺪﻨﻠﻫ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺎﻫﻥﺎﺘﺳﺍ\n.ﺖﺳﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻞﺑﺎﻗ ﺭﺎﺑﮏﯾ ﺎﻬﻨﺗ ﺕﺎﯿﻠﻤﻋ ﻦﯾﺍ"
+  INS_militia_increase_activity_raid_unlock_tt: "ﺭﺩ ﺍﺭ §YKNIL ﯼﺎﻫﻩﺎﮕﯾﺎﭘ ﻪﺑ ﻥﻮﺨﯿﺒﺷ§! ﺕﺎﯿﻠﻤﻋ\n،ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ ﺪﻨﻠﻫ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ِﺭﺍﻮﺠﻤﻫ ﯼﺎﻫﻥﺎﺘﺳﺍ\nﻥﺎﺘﺳﺍ ﻥﺁ ﻪﺑ ﯽﻣﺯﺭ ﯼﺎﻫﺮﺛﺍ ،ﺖﯿﻘﻓﻮﻣ ﺕﺭﻮﺻ ﺭﺩ ﻪﮐ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺎﻄﻋﺍ"
+
+  SIA_activate_naval_raid_tt: "ﻪﯿﻠﻋ ﺍﺭ §Yﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﮤﺮﯾﺰﺟ ﻪﺑ ﻥﻮﺨﯿﺒﺷ§! ﺕﺎﯿﻠﻤﻋ\n.ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﺮﯾﺍﺰﺟ"
+
+  ### AST - Malaya Foothold Raid
+  AST_malaya_foothold_raid_unlock_tt: "ﺍﺭ §Yﺎﯾﻻﺎﻣ ﺭﺩ ﯽﺘﺴﯿﻧﻮﻤﮐ ﯼﺎﭘﯼﺎﺟ ﺖﯿﺒﺜﺗ§! ﺕﺎﯿﻠﻤﻋ\nﺎﯾﻻﺎﻣ ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺎﻫﻥﺎﺘﺳﺍ ﻪﯿﻠﻋ\n.ﺪﻨﮐﯽﻣ ﺩﺍﺯﺁ"
+  raid_type_AST_malaya_communist_foothold_raid: "ﺎﯾﻻﺎﻣ ﺭﺩ ﯽﺘﺴﯿﻧﻮﻤﮐ ﯼﺎﭘﯼﺎﺟ ﺖﯿﺒﺜﺗ"
+  AST_malaya_communist_foothold_raid: "ﺎﯾﻻﺎﻣ ﺭﺩ ﯽﺘﺴﯿﻧﻮﻤﮐ ﯼﺎﭘﯼﺎﺟ ﺖﯿﺒﺜﺗ"
+  AST_malaya_communist_foothold_raid_desc: "ﺍﺪﺟ ﻩﺮﯾﺰﺟﻪﺒﺷ ﺯﺍ ﺎﯾﻻﺎﻣ ﺖﺴﯿﻧﻮﻤﮐ ﯼﺎﻫﻭﺮﯿﻧ\nﻪﻧﺎﯿﻔﺨﻣ ﯼﺯﺎﺳﻩﺩﺎﯿﭘ ﺕﺎﯿﻠﻤﻋ ﮏﯾ .ﺪﻧﺍﻩﺩﺎﺘﻓﺍ\nﻑﺮﺼﺗ ﻪﺑ ﺍﺭ ﯽﻠﺻﺍ ﻦﯿﻣﺯﺮﺳ ﺭﺩ ﯽﻧﺎﺘﺳﺍ ﺪﻧﺍﻮﺗﯽﻣ\nﺩﺯﺎﺳ ﺮﻘﺘﺴﻣ ﻥﺁ ﺭﺩ ﺍﺭ ﺢﻠﺴﻣ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻭ ﻩﺩﺭﻭﺁﺭﺩ\n.ﺩﻮﺷ ﻢﻫﺍﺮﻓ ﺏﻼﻘﻧﺍ ﯼﺎﻘﺑ ﯼﺍﺮﺑ ﻡﺯﻻ ﺮﺘﺴﺑ ﺎﺗ"
+
+  success_modifier_INS_has_influence_mod: "§Hﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺖﯿﻟﺎﻌﻓ§!"
+  success_modifier_INS_has_influence_mod_improvement: "ﻥﺎﺘﺳﺍ ﺭﺩ §Yﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺖﯿﻟﺎﻌﻓ§! ﺶﯾﺍﺰﻓﺍ -"
+  success_modifier_INS_has_influence_mod_counterplay: "ﻥﺎﺘﺳﺍ ﺭﺩ §Yﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺖﯿﻟﺎﻌﻓ§! ﺶﻫﺎﮐ -"
+
+  success_modifier_INS_infrastructure_modifier_militia: "§Hﺖﺧﺎﺳﺮﯾﺯ§!"
+  success_modifier_INS_infrastructure_modifier_militia_counterplay: "§Hﻥﺎﺘﺳﺍ ﺭﺩ ﺖﺧﺎﺳﺮﯾﺯ ﺶﯾﺍﺰﻓﺍ§!"
+
+  success_modifier_INS_militia_leader_modifier: "§Hﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺮﺒﻫﺭ§!"
+  success_modifier_INS_militia_leader_modifier_improvement: "§Yﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺮﺒﻫﺭ§! ﯽﮔﮋﯾﻭ ﯼﺍﺭﺍﺩ ﯽﻫﺪﻧﺎﻣﺮﻓ ﺏﺎﺼﺘﻧﺍ -"
+
+  success_modifier_INS_militia_leader_level_modifier: "§Hﻝﺍﺮﻧﮊ ﺢﻄﺳ§!"
+  success_modifier_INS_militia_leader_level_modifier_improvement: "ﺮﺗﻻﺎﺑ §Yﺢﻄﺳ§! ﺎﺑ ﯽﻫﺪﻧﺎﻣﺮﻓ ﺏﺎﺼﺘﻧﺍ -"
+
+  success_modifier_INS_is_batavia_mod: "§Y§Hﻦﻤﺷﺩ ﺖﺨﺘﯾﺎﭘ§!§!"
+
+  success_modifier_INS_defense_modifier: "§Y§Hﻦﻤﺷﺩ ﯼﺎﻫﺮﮑﺸﻟ§!§!"
+  success_modifier_INS_defense_modifier_counterplay: "ﻥﺎﺘﺳﺍ §Yﯼﺎﻫﺮﮑﺸﻟ§! ﺶﯾﺍﺰﻓﺍ -"
+  success_modifier_INS_defense_modifier_improvement: "ﻦﻤﺷﺩ §Yﯼﺎﻫﺮﮑﺸﻟ§! ﺶﻫﺎﮐ -"
+
+  success_modifier_INS_marine_modifier: "§Y§Hﯽﯾﺎﯾﺭﺩ ﻥﺍﺭﺍﺪﮕﻨﻔﺗ ﯼﺮﯿﮔﺭﺎﮐﻪﺑ§!§!"
+  success_modifier_INS_marine_modifier_improvement: "§Yﯽﯾﺎﯾﺭﺩ ﺭﺍﺪﮕﻨﻔﺗ ﯼﺎﻫﻥﺍﺩﺮﮔ§! ﯼﺮﯿﮔﺭﺎﮐﻪﺑ -"
+
+  success_modifier_INS_naval_dominance_modifier: "§Y§Hﯽﯾﺎﯾﺭﺩ ﯼﺮﺗﺮﺑ§!§!"
+  success_modifier_INS_naval_dominance_modifier_counterplay: "§Yﯽﯾﺎﯾﺭﺩ ﯼﺮﺗﺮﺑ§! ﺶﯾﺍﺰﻓﺍ -"
+  success_modifier_INS_naval_dominance_modifier_improvement: "§Yﯽﯾﺎﯾﺭﺩ ﯼﺮﺗﺮﺑ§! ﺶﯾﺍﺰﻓﺍ -"
+
+  success_modifier_INS_militia_unit_level_modifier: "§Y§Hﻥﺎﮕﯾ ﯼﺎﻫﻥﺍﺩﺮﮔ§!§!"
+  success_modifier_INS_militia_unit_level_modifier_improvement: "§Yﻥﺎﮕﯾ ﯼﺎﻫﻥﺍﺩﺮﮔ§! ﺶﯾﺍﺰﻓﺍ -"

@@ -1,0 +1,19 @@
+﻿l_english:
+ POPS_invalid-email:0 "ﺖﺳﺍ ﺮﺒﺘﻌﻣﺎﻧ ﻞﯿﻤﯾﺍ"
+ POPS_account-exists:0 "ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻞﺒﻗ ﺯﺍ ﻞﯿﻤﯾﺍ ﻦﯾﺍ ﺎﺑ ﯽﺑﺎﺴﺣ"
+ POPS_dynamodb-failure:0 "ﺪﺸﻧ ﺭﺍﺮﻗﺮﺑ ﻝﺎﺼﺗﺍ"
+ POPS_ua:0 "ﺪﯿﺘﺴﯿﻧ ﻂﯾﺍﺮﺷ ﺪﺟﺍﻭ"
+ POPS_not-authorized:0 "ﺪﻧﺭﺍﺪﻧ ﺖﻘﺑﺎﻄﻣ ﺪﯾﺩﺮﮐ ﺩﺭﺍﻭ ﻪﮐ ﯼﺭﻮﺒﻋ ﺰﻣﺭ ﻭ ﻞﯿﻤﯾﺍ"
+# These should "never" happen, we should have validated before we sent the data
+ POPS_bad-password-length:0 "ﺖﺳﺍ ﻩﺎﺗﻮﮐ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺭﻮﺒﻋ ﺰﻣﺭ" #Might be too long to, but upper limit is 128 chars (at the time of writing)
+ POPS_missing-required-account-details-keys:0 "ﺪﯾﺍﻩﺩﺮﮑﻧ ﺩﺭﺍﻭ ﺍﺭ ﻡﺯﻻ ﺕﺎﻋﻼﻃﺍ"
+ POPS_invalid-country-code:0 "ﺖﺳﺍ ﺮﺒﺘﻌﻣﺎﻧ ﺭﻮﺸﮐ ﺪﮐ"
+ POPS_invalid-language-code:0 "ﺖﺳﺍ ﺮﺒﺘﻌﻣﺎﻧ ﻥﺎﺑﺯ ﺪﮐ"
+ POPS_invalid-ISO-8601-format:0 "ﺖﺳﺍ ﺮﺒﺘﻌﻣﺎﻧ ﺦﯾﺭﺎﺗ ﺐﻟﺎﻗ"
+# These should also not happen, but are not related to validating our form
+ POPS_parse-failure:0 "(ﻪﯾﺰﺠﺗ) ﺖﻨﯾﻼﮐ ﯼﺎﻄﺧ"
+ POPS_unsupported-account-details-keys:0 "(ﻩﺪﺸﻧﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﺪﯿﻠﮐ) ﺖﻨﯾﻼﮐ ﯼﺎﻄﺧ"
+ POPS_invalid-script-code:0 "(ﺮﺒﺘﻌﻣﺎﻧ ﺖﭙﯾﺮﮑﺳﺍ) ﺖﻨﯾﻼﮐ ﯼﺎﻄﺧ"
+#These can happen sometimes, when connection failed or some other error occured
+ POPS_NO_MESSAGE:0 "ﺩﺍﺩ ﺥﺭ ﯼﺍﻩﺮﻈﺘﻨﻣﺮﯿﻏ ﯼﺎﻄﺧ"
+ POPS_UNEXPECTED_ERROR:0 ".ﺩﺍﺩ ﺥﺭ ﻩﺮﻈﺘﻨﻣﺮﯿﻏ ﯼﺎﻄﺧ ﮏﯾ"

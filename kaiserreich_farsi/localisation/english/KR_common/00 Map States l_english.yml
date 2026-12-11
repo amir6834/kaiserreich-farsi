@@ -1,0 +1,4244 @@
+﻿l_english:
+
+ STATE_1: "ﺎﮑﯿﺳﺭﻮﮐ"
+ STATE_1_RENAME: "[THIS.Controller.GetStateName_1]"
+ STATE_1_FRENCH: "ﺱﺭﻮﮐ"
+
+ STATE_2: "ﻡﻮﯾﺰﺗﻻ"
+ STATE_2_RENAME: "[THIS.Controller.GetStateName_2]"
+ STATE_2_ITALIAN: "ﻮﯾﺰﺗﻻ"
+
+ STATE_3: "ﺲﯿﺋﻮﺳ ﺕﻼﻓ"
+ STATE_3_RENAME: "[THIS.Controller.GetStateName_3]"
+ STATE_3_FRENCH: "ﺲﯿﺋﻮﺳ ﺕﻼﻓ"
+ STATE_3_GERMAN: "ﺲﯿﺋﻮﺳ ﺕﻼﻓ"
+ STATE_3_ITALIAN: "ﺲﯿﺋﻮﺳ ﺕﻼﻓ"
+ STATE_3_SWISS: "ﺪﻨﻠﺘﯿﻣ"
+
+ STATE_4: "ﯽﻠﻔﺳ ﺶﯾﺮﺗﺍ"
+ STATE_4_RENAME: "[THIS.Controller.GetStateName_4]"
+ STATE_4_GERMAN: "ﯽﻠﻔﺳ ﺶﯾﺮﺗﺍ"
+
+ STATE_5: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ"
+ STATE_5_RENAME: "[THIS.Controller.GetStateName_5]"
+ STATE_5_GERMAN: "ﯽﻗﺮﺷ ﺱﻭﺮﭘ"
+ STATE_5_POLISH: "ﺱﻭﺮﭘ"
+ STATE_5_KALEDINGRAD: "ﺩﺍﺮﮕﻨﯿﻨﯿﻟﺎﮐ"
+
+ STATE_6: "ﺭﺪﻧﻼﻓ"
+ STATE_6_RENAME: "[THIS.Controller.GetStateName_6]"
+ STATE_6_DUTCH: "ﺭﺪﻧﻼﻓ"
+ STATE_6_FRENCH: "ﺭﺪﻧﻼﻓ"
+ STATE_6_GERMAN: "ﺭﺪﻧﻼﻓ"
+
+ STATE_7: "ﺪﻨﻠﻫ"
+ STATE_7_RENAME: "[THIS.Controller.GetStateName_7]"
+
+ STATE_8: "$VICTORY_POINTS_6583$"
+ STATE_8_RENAME: "[THIS.Controller.GetStateName_8]"
+
+ STATE_9: "$VICTORY_POINTS_11542$"
+ STATE_9_RENAME: "[THIS.Controller.GetStateName_9]"
+
+ STATE_10: "$VICTORY_POINTS_3544$"
+ STATE_10_RENAME: "[THIS.Controller.GetStateName_10]"
+
+ STATE_11: "$VICTORY_POINTS_6296$"
+ STATE_11_RENAME: "[THIS.Controller.GetStateName_11]"
+ STATE_11_LITHUANIAN: "ﺎﯿﺘﯾﺎﺘﺸﮐﻭﺍ"
+
+ STATE_12: "ﯽﻧﻭﻮﯿﻟ"
+ STATE_12_RENAME: "[THIS.Controller.GetStateName_12]"
+ STATE_12_FINNISH: "ﯽﻧﻭﻮﯿﻟ"
+ STATE_12_GERMAN: "ﯽﻧﻭﻮﯿﻟ"
+ STATE_12_LATVIAN: "ﻪﻣﺯﺪﯾﻭ"
+ STATE_12_LITHUANIAN: "ﻪﻣﺯﺪﯾﻭ"
+ STATE_12_RUSSIAN: "ﯽﻧﻭﻮﯿﻟ"
+
+ STATE_13: "ﯽﻧﻮﺘﺳﺍ"
+ STATE_13_RENAME: "[THIS.Controller.GetStateName_13]"
+ STATE_13_ESTONIAN: "ﻮﯾﺭﺎﻫ"
+ STATE_13_FINNISH: "ﯽﻧﻮﺘﺳﺍ"
+ STATE_13_GERMAN: "ﯽﻧﻮﺘﺳﺍ"
+ STATE_13_RUSSIAN: "ﯽﻧﻮﺘﺳﺍ"
+
+ STATE_14: "ﺎﯿﻠﻋ ﯽﻧﺎﺘﯾﺮﺑ"
+ STATE_14_RENAME: "[THIS.Controller.GetStateName_14]"
+ STATE_14_BRETON: "ﺎﯿﻠﻋ ﯽﻧﺎﺘﯾﺮﺑ"
+ STATE_14_FRENCH: "ﺎﯿﻠﻋ ﯽﻧﺎﺘﯾﺮﺑ"
+
+ STATE_15: "ﯼﺪﻧﺎﻣﺮﻧ"
+ STATE_15_RENAME: "[THIS.Controller.GetStateName_15]"
+ STATE_15_FRENCH: "ﯼﺪﻧﺎﻣﺮﻧ"
+
+ STATE_16: "ﺲﻧﺍﺮﻓ-ﻭﺩ-ﻞﯾﺍ"
+ STATE_16_RENAME: "[THIS.Controller.GetStateName_16]"
+
+ STATE_17: "ﻪﻟﺎﮐ-ﻭﺩ-ﺎﭘ"
+ STATE_17_RENAME: "[THIS.Controller.GetStateName_17]"
+ STATE_17_DUTCH: "ﻪﻟﺎﮐ-ﻭﺩ-ﺎﭘ"
+ STATE_17_GERMAN: "ﻪﻟﺎﮐ-ﻭﺩ-ﺎﭘ"
+
+ STATE_18: "ﻦﯾﺎﭙﻣﺎﺷ"
+ STATE_18_RENAME: "[THIS.Controller.GetStateName_18]"
+
+ STATE_19: "ﻦﺘﯿﮐﺁ"
+ STATE_19_RENAME: "[THIS.Controller.GetStateName_19]"
+
+ STATE_20: "ﻪﻧﻮﯿﻟ"
+ STATE_20_RENAME: "[THIS.Controller.GetStateName_20]"
+
+ STATE_21: "ﺲﻧﺍﻭﻭﺮﭘ"
+ STATE_21_RENAME: "[THIS.Controller.GetStateName_21]"
+
+ STATE_22: "ﮎﺍﺪﮕﻧﻻ"
+ STATE_22_RENAME: "[THIS.Controller.GetStateName_22]"
+
+ STATE_23: "ﻮﺗﺍﻮﭘ"
+ STATE_23_RENAME: "[THIS.Controller.GetStateName_23]"
+
+ STATE_24: "ﯼﺩﺭﺎﮑﯿﭘ"
+ STATE_24_RENAME: "[THIS.Controller.GetStateName_24]"
+ STATE_24_FRENCH: "ﯼﺩﺭﺎﮑﯿﭘ"
+
+ STATE_25: "ﻥﺯﻮﻤﯿﻟ"
+ STATE_25_RENAME: "[THIS.Controller.GetStateName_25]"
+
+ STATE_26: "ﯽﻧﺭﻭﻭﺍ"
+ STATE_26_RENAME: "[THIS.Controller.GetStateName_26]"
+
+ STATE_27: "ﯽﻧﻮﮔﺭﻮﺑ"
+ STATE_27_RENAME: "[THIS.Controller.GetStateName_27]"
+ STATE_27_FRENCH: "ﯽﻧﻮﮔﺭﻮﺑ"
+
+ STATE_28: "ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ"
+ STATE_28_RENAME: "[THIS.Controller.GetStateName_28]"
+ STATE_28_GERMAN: "ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ"
+
+ STATE_29: "$VICTORY_POINTS_575$"
+ STATE_29_RENAME: "[THIS.Controller.GetStateName_29]"
+
+ STATE_30: "ﻦﻣ"
+ STATE_30_RENAME: "[THIS.Controller.GetStateName_30]"
+
+ STATE_31: "ﻥﻭﺭﺎﮔ"
+ STATE_31_RENAME: "[THIS.Controller.GetStateName_31]"
+
+ STATE_32: "ﻥﻭﺭ"
+ STATE_32_RENAME: "[THIS.Controller.GetStateName_32]"
+
+ STATE_33: "ﻪﻧﺎﺌﻟﺭﻭﺍ"
+ STATE_33_RENAME: "[THIS.Controller.GetStateName_33]"
+
+ STATE_34: "ﻩﻮﻧﺍ"
+ STATE_34_RENAME: "[THIS.Controller.GetStateName_34]"
+ STATE_34_DUTCH: "ﻩﻮﻧﺍ"
+ STATE_34_GERMAN: "ﻩﻮﻧﺍ"
+
+ STATE_35: "ﯽﻟﺎﻤﺷ ﺖﻧﺎﺑﺍﺮﺑ"
+ STATE_35_RENAME: "[THIS.Controller.GetStateName_35]"
+ STATE_35_DUTCH: "ﯽﻟﺎﻤﺷ ﺖﻧﺎﺑﺍﺮﺑ"
+ STATE_35_GERMAN: "ﯽﻟﺎﻤﺷ ﺖﻧﺎﺑﺍﺮﺑ"
+
+ STATE_36: "ﺪﻨﻟﺰﯾﺮﻓ"
+ STATE_36_RENAME: "[THIS.Controller.GetStateName_36]"
+ STATE_36_DUTCH: "ﺪﻨﻟﺰﯾﺮﻓ"
+
+ STATE_37: "ﺪﻧﻼﯾﺯ"
+ STATE_37_RENAME: "[THIS.Controller.GetStateName_37]"
+ STATE_37_DANISH: "ﺪﻧﻼﯾﺯ"
+
+ STATE_38: "ﺪﻨﻟﺭﻮﻧ"
+ STATE_38_RENAME: "[THIS.Controller.GetStateName_38]"
+
+ STATE_39: "ﯽﺑﻮﻨﺟ ﻝﻭﺮﯿﺗ"
+ STATE_39_RENAME: "[THIS.Controller.GetStateName_39]"
+ STATE_39_GERMAN: "ﯽﺑﻮﻨﺟ ﻝﻭﺮﯿﺗ"
+ STATE_39_ITALIAN: "ﯽﺑﻮﻨﺟ ﻝﻭﺮﯿﺗ"
+
+ STATE_40: "$VICTORY_POINTS_1794$"
+ STATE_40_RENAME: "[THIS.Controller.GetStateName_40]"
+
+ STATE_41: "$VICTORY_POINTS_3938$"
+ STATE_41_RENAME: "[THIS.Controller.GetStateName_41]"
+
+ STATE_42: "ﺕﺎﻨﯿﺗﻻﺎﭘ"
+ STATE_42_RENAME: "[THIS.Controller.GetStateName_42]"
+ STATE_42_FRENCH: "ﺕﺎﻨﯿﺗﻻﺎﭘ"
+ STATE_42_GERMAN: "ﺕﺎﻨﯿﺗﻻﺎﭘ"
+
+ STATE_43: "ﯼﺰﮐﺮﻣ ﻥﺎﺘﺳﺭﺎﺠﻣ"
+ STATE_43_RENAME: "[THIS.Controller.GetStateName_43]"
+ STATE_43_GERMAN: "ﯼﺰﮐﺮﻣ ﻥﺎﺘﺳﺭﺎﺠﻣ"
+ STATE_43_HUNGARIAN: "ﯼﺰﮐﺮﻣ ﻥﺎﺘﺳﺭﺎﺠﻣ"
+
+ STATE_44: "ﯼﺮﮑﺳﻮﺗ"
+ STATE_44_RENAME: "[THIS.Controller.GetStateName_44]"
+ STATE_44_ALBANIAN: "ﯼﺮﮑﺳﻮﺗ"
+ STATE_44_ITALIAN: "ﯼﺮﮑﺳﻮﺗ"
+
+ STATE_45: "ﺎﻨﯾﺩﻭﻮﯾﻭﻭ"
+ STATE_45_RENAME: "[THIS.Controller.GetStateName_45]"
+ STATE_45_GERMAN: "ﺎﻨﯾﺩﻭﻮﯾﻭﻭ"
+ STATE_45_HUNGARIAN: "ﺎﻨﯾﺩﻭﻮﯾﻭﻭ"
+ STATE_45_ROMANIAN: "ﺎﻨﯾﺩﻭﻮﯾﻭﻭ"
+
+ STATE_46: "ﺎﯿﻨﺘﻧﻮﻣ"
+ STATE_46_RENAME: "[THIS.Controller.GetStateName_46]"
+
+ STATE_47: "ﯼﺰﮐﺮﻣ ﻥﺎﻧﻮﯾ"
+ STATE_47_RENAME: "[THIS.Controller.GetStateName_47]"
+ STATE_47_GREEK: "ﯼﺰﮐﺮﻣ ﻥﺎﻧﻮﯾ"
+
+ STATE_48: "$VICTORY_POINTS_949$"
+ STATE_48_RENAME: "[THIS.Controller.GetStateName_48]"
+
+ STATE_49: "$VICTORY_POINTS_11747$"
+ STATE_49_RENAME: "[THIS.Controller.GetStateName_49]"
+
+ STATE_50: "ﮒﺮﺒﻤﺗﺭﻭﻭ"
+ STATE_50_RENAME: "[THIS.Controller.GetStateName_50]"
+
+ STATE_51: "ﯽﻗﺮﺷ ﺪﻨﻠﻨﯾﺍﺭ"
+ STATE_51_RENAME: "[THIS.Controller.GetStateName_51]"
+ STATE_51_GERMAN: "ﯽﻗﺮﺷ ﺪﻨﻠﻨﯾﺍﺭ"
+
+ STATE_52: "ﺎﯿﻠﻋ ﻥﺮﯾﺎﺑ"
+ STATE_52_RENAME: "[THIS.Controller.GetStateName_52]"
+ STATE_52_GERMAN: "ﺎﯿﻠﻋ ﻥﺮﯾﺎﺑ"
+
+ STATE_53: "ﯽﻠﻔﺳ ﻥﺮﯾﺎﺑ"
+ STATE_53_RENAME: "[THIS.Controller.GetStateName_53]"
+ STATE_53_GERMAN: "ﯽﻠﻔﺳ ﻥﺮﯾﺎﺑ"
+
+ STATE_54: "ﺎﯿﻧﻮﮑﻧﺍﺮﻓ"
+ STATE_54_RENAME: "[THIS.Controller.GetStateName_54]"
+ STATE_54_GERMAN: "ﺎﯿﻧﻮﮑﻧﺍﺮﻓ"
+
+ STATE_55: "ﻦﺴﻫ"
+ STATE_55_RENAME: "[THIS.Controller.GetStateName_55]"
+ STATE_55_GERMAN: "ﻦﺴﻫ"
+
+ STATE_56: "$VICTORY_POINTS_11360$"
+ STATE_56_RENAME: "[THIS.Controller.GetStateName_56]"
+
+ STATE_57: "ﺎﯿﻟﺎﻔﺘﺳﻭ"
+ STATE_57_RENAME: "[THIS.Controller.GetStateName_57]"
+ STATE_57_GERMAN: "ﻦﻟﺎﻔﺘﺳﻭ"
+
+ STATE_58: "ﻦﯾﺎﺘﺸﻟﻮﻫ-ﮓﯾﻮﺴﻠﺷ"
+ STATE_58_RENAME: "[THIS.Controller.GetStateName_58]"
+ STATE_58_DANISH: "ﻦﺘﺴﻟﻮﻫ-ﮓﯾﻮﺴﻠﺳﺍ"
+
+ STATE_59: "$VICTORY_POINTS_6377$"
+ STATE_59_RENAME: "[THIS.Controller.GetStateName_59]"
+
+ STATE_60: "ﻦﮕﻨﯾﺭﻮﺗ"
+ STATE_60_RENAME: "[THIS.Controller.GetStateName_60]"
+ STATE_60_GERMAN: "ﻦﮕﻨﯾﺭﻮﺗ"
+
+ STATE_61: "ﮒﺭﻮﺒﻨﻠﮑﻣ"
+ STATE_61_RENAME: "[THIS.Controller.GetStateName_61]"
+
+ STATE_62: "ﯽﺑﺮﻏ ﺎﯿﻧﺍﺮﻣﻮﭘ"
+ STATE_62_RENAME: "[THIS.Controller.GetStateName_62]"
+ STATE_62_GERMAN: "ﻥﺮﻣﻮﭘﺭﻮﻓ"
+
+ STATE_63: "ﺮﺗﺭﻭﺩ ﯼﺎﯿﻧﺍﺮﻣﻮﭘ"
+ STATE_63_RENAME: "[THIS.Controller.GetStateName_63]"
+ STATE_63_GERMAN: "ﻥﺮﻣﻮﭘﺮﺘﻨﯿﻫ"
+ STATE_63_POLISH: "ﻪﻨﻠﯿﺗ ﻩﮊﺭﻮﻣﻮﭘ"
+
+ STATE_64: "ﮒﺭﻮﺒﻧﺪﻧﺍﺮﺑ"
+ STATE_64_RENAME: "[THIS.Controller.GetStateName_64]"
+
+ STATE_65: "ﯽﻧﻮﺴﮐﺎﺳ"
+ STATE_65_RENAME: "[THIS.Controller.GetStateName_65]"
+ STATE_65_GERMAN: "ﻦﺴﮐﺍﺯ"
+
+ STATE_66: "ﯽﻠﻔﺳ ﯼﺰﻠﯿﺳ"
+ STATE_66_RENAME: "[THIS.Controller.GetStateName_66]"
+ STATE_66_GERMAN: "ﻦﯾﺰﻠﺷﺭﺪﯿﻧ"
+ STATE_66_POLISH: "ﮏﺳﻮﻠﺷ ﯽﻨﻟﻭﺩ"
+
+ STATE_67: "ﺎﯿﻠﻋ ﯼﺰﻠﯿﺳ"
+ STATE_67_RENAME: "[THIS.Controller.GetStateName_67]"
+ STATE_67_GERMAN: "ﻦﯾﺰﻠﺷﺮﺑﻭﺍ"
+ STATE_67_POLISH: "ﮏﺳﻮﻠﺷ ﯽﻧﺭﻮﮔ"
+
+ STATE_68: "ﮎﺭﺎﻣﯼﻮﻧ"
+ STATE_68_RENAME: "[THIS.Controller.GetStateName_68]"
+ STATE_68_POLISH: "ﺎﮑﺳﻮﺑﻮﻟ ﺎﯿﻤﯿﺟ"
+
+ STATE_69: "$VICTORY_POINTS_11401$"
+ STATE_69_RENAME: "[THIS.Controller.GetStateName_69]"
+
+ STATE_70: "ﯽﮐﺍﻮﻠﺳﺍ"
+ STATE_70_RENAME: "[THIS.Controller.GetStateName_70]"
+ STATE_70_CZECH: "ﻮﮑﺴﻧﻭﻮﻠﺳﺍ"
+ STATE_70_GERMAN: "ﯽﮐﺍﻭﻮﻠﺳﺍ"
+ STATE_70_HUNGARIAN: "ﮎﺪﯾﻮﻠﻓ"
+ STATE_70_POLISH: "ﺎﯿﮐﺍﻭﻭﻮﺳ"
+
+ STATE_71: "ﺏﻮﻧﺍﺩ ﺖﺷﺩ"
+ STATE_71_RENAME: "[THIS.Controller.GetStateName_71]"
+ STATE_71_CZECH: "ﺎﻨﯾﻭﻭﺭ ﺎﮑﺴﯾﺎﻧﻭﺩﻮﭘ"
+ STATE_71_GERMAN: "ﻪﻨﺑﻭﺎﻧﻭﺩ"
+ STATE_71_HUNGARIAN: "ﺪﻟﻮﻔﻟﺁ ﯽﺘﻨﻣﺎﻧﻭﺩ"
+ STATE_71_POLISH: "ﺎﮑﺴﯾﺎﻧﻭﺩﺎﻧ ﺎﻨﯾﺰﯿﻧ"
+
+ STATE_72: "ﺎﯿﻠﻋ ﻥﺎﺷ"
+ STATE_72_RENAME: "[THIS.Controller.GetStateName_72]"
+ STATE_72_BURMESE: "ﯼﺎﻨﯿﻧﺍﺮﭘ ﻡﺍﺮﻫ ﺎﯿﻧﺁ"
+ STATE_72_CHINESE: "ﯼﮋﮕﻧﻭﺩ"
+ STATE_72_SHAN_FULL: "ﯽﺠﮕﻧﻭﺎﺗ"
+ STATE_72_SHAN_HALF: "ﯼﺎﺗ ﮓﻧﻮﻣ"
+ STATE_72_THAI: "ﻥﻮﻬﮐﺎﻧﺎﺜﻨﯾﺍ"
+
+ STATE_73: "ﺎﯿﺗﺎﭘﺭﺎﮐﺲﻧﺍﺮﺗ"
+ STATE_73_RENAME: "[THIS.Controller.GetStateName_73]"
+ STATE_73_CZECH: "ﻮﮑﺴﺗﺎﭘﺭﺎﮐﺩﻮﭘ"
+ STATE_73_GERMAN: "ﻦﯿﺗﺎﭘﺭﺎﮑﺑﺎﺳ"
+ STATE_73_HUNGARIAN: "ﺵﻭﺭﺎﻣﺍﺭﺎﻣ"
+ STATE_73_POLISH: "ﻪﯿﭼﺎﭘﺭﺎﮐﺍﺯ"
+ STATE_73_UKRAINIAN: "ﺎﯿﺗﺎﭘﺭﺎﮐﺍﺯ"
+ STATE_73_RUSSIAN: "ﻪﯿﺗﺎﭘﺭﺎﮐﺍﺯ"
+
+ STATE_74: "ﮏﭼ ﯼﺰﻠﯿﺳ"
+ STATE_74_RENAME: "[THIS.Controller.GetStateName_74]"
+ STATE_74_CZECH: "ﻮﮐﺰﻠﺳﺍ ﻪﮑﺴﭼ"
+ STATE_74_GERMAN: "ﻭﺎﭘﻭﺮﺗ"
+ STATE_74_POLISH: "ﯽﮑﺴﭼ ﮏﺳﻮﻠﺷ"
+
+ STATE_75: "ﺎﯾﻭﺍﺭﻮﻣ"
+ STATE_75_RENAME: "[THIS.Controller.GetStateName_75]"
+ STATE_75_CZECH: "ﺍﻭﺍﺭﻮﻣ"
+ STATE_75_GERMAN: "ﺎﯾﻭﺍﺭﻮﻣ"
+ STATE_75_POLISH: "ﺎﯾﻭﺍﺭﻮﻣ"
+
+ STATE_76: "$VICTORY_POINTS_6711$"
+ STATE_76_RENAME: "[THIS.Controller.GetStateName_76]"
+ STATE_76_GERMAN: "ﺕﺎﺘﯿﻣﻮﮐ ﯼﺎﻫﻦﯿﻣﺯ"
+ STATE_76_ROMANIAN: "ﯽﻟﺎﻤﺷ ﻝﺩﺭﺍ"
+
+ STATE_77: "ﺎﯾﺮﺘﺴﯿﻠﯿﺳ"
+ STATE_77_RENAME: "[THIS.Controller.GetStateName_77]"
+ STATE_77_BULGARIAN: "ﺍﺮﺘﺴﯿﻠﯿﺳ"
+ STATE_77_ROMANIAN: "ﺮﺗﻼﯾﺭﺩﺎﮐ"
+
+ STATE_78: "ﺎﯿﺑﺍﺭﺎﺴﺑ"
+ STATE_78_RENAME: "[THIS.Controller.GetStateName_78]"
+ STATE_78_ROMANIAN: "ﺎﯿﺑﺍﺭﺎﺴﺑ"
+
+ STATE_79: "ﯼﻭﺍﺪﻟﻮﻣ"
+ STATE_79_RENAME: "[THIS.Controller.GetStateName_79]"
+ STATE_79_ROMANIAN: "ﯼﻭﺍﺪﻟﻮﻣ"
+
+ STATE_80: "$VICTORY_POINTS_9548$"
+ STATE_80_RENAME: "[THIS.Controller.GetStateName_80]"
+
+ STATE_81: "ﺎﯿﻨﺘﻟﻭﺍ"
+ STATE_81_RENAME: "[THIS.Controller.GetStateName_81]"
+
+ STATE_82: "ﺕﺎﻧﺎﺑ"
+ STATE_82_RENAME: "[THIS.Controller.GetStateName_82]"
+ STATE_82_HUNGARIAN: "ﺕﺎﻧﺎﺑ"
+
+ STATE_83: "ﻡﻮﯿﺗﺭﺎﭘ"
+ STATE_83_RENAME: "[THIS.Controller.GetStateName_83]"
+ STATE_83_GERMAN: "ﺶﯾﺮﮐ ﻪﻘﻄﻨﻣ"
+ STATE_83_HUNGARIAN: "ﮎﺪﯾﻭﺵﻭﺭﻮﮐ"
+ STATE_83_ROMANIAN: "ﺎﻧﺎﺸﯾﺮﮐ"
+
+ STATE_84: "$VICTORY_POINTS_3676$"
+ STATE_84_RENAME: "[THIS.Controller.GetStateName_84]"
+
+ STATE_85: "ﺪﻨﻟﻮﺗﻮﺳﺎﺑ"
+ STATE_85_RENAME: "[THIS.Controller.GetStateName_85]"
+ STATE_85_SOUTH_AFRICAN: "ﻮﺗﻮﺴﻟ"
+
+ STATE_86: "$VICTORY_POINTS_6558$"
+ STATE_86_RENAME: "[THIS.Controller.GetStateName_86]"
+ STATE_86_POLISH: "ﺎﮑﺴﻟﻮﭘﻮﮑﻠﯾﻭ"
+
+ STATE_87: "$VICTORY_POINTS_9546$"
+ STATE_87_RENAME: "[THIS.Controller.GetStateName_87]"
+
+ STATE_88: "$VICTORY_POINTS_9427$"
+ STATE_88_RENAME: "[THIS.Controller.GetStateName_88]"
+
+ STATE_89: "$VICTORY_POINTS_11411$"
+ STATE_89_RENAME: "[THIS.Controller.GetStateName_89]"
+
+ STATE_90: "$VICTORY_POINTS_6416$"
+ STATE_90_RENAME: "[THIS.Controller.GetStateName_90]"
+
+ STATE_91: "$VICTORY_POINTS_11479$"
+ STATE_91_RENAME: "[THIS.Controller.GetStateName_91]"
+
+ STATE_92: "$VICTORY_POINTS_3559$"
+ STATE_92_RENAME: "[THIS.Controller.GetStateName_92]"
+
+ STATE_93: "ﺖﺳﺮﺑ"
+ STATE_93_RENAME: "[THIS.Controller.GetStateName_93]"
+
+ STATE_94: "$VICTORY_POINTS_13736$"
+ STATE_94_RENAME: "[THIS.Controller.GetStateName_94]"
+
+ STATE_95: "$VICTORY_POINTS_560$"
+ STATE_95_RENAME: "[THIS.Controller.GetStateName_95]"
+
+ STATE_96: "$VICTORY_POINTS_3320$"
+ STATE_96_RENAME: "[THIS.Controller.GetStateName_96]"
+
+ STATE_97: "$VICTORY_POINTS_11301$"
+ STATE_97_RENAME: "[THIS.Controller.GetStateName_97]"
+
+ STATE_98: "$VICTORY_POINTS_6259$"
+ STATE_98_RENAME: "[THIS.Controller.GetStateName_98]"
+
+ STATE_99: "ﺪﻧﻼﺗﻮﯾ"
+ STATE_99_RENAME: "[THIS.Controller.GetStateName_99]"
+ STATE_99_DANISH: "ﺪﻧﻼﺗﻮﯾ"
+
+ STATE_100: "ﺪﻨﻠﺴﯾﺍ"
+ STATE_100_RENAME: "[THIS.Controller.GetStateName_100]"
+ STATE_100_DANISH: "ﺪﻨﻠﺴﯾﺍ"
+
+ STATE_101: "ﺪﻨﻠﻨﯾﺮﮔ"
+ STATE_101_RENAME: "[THIS.Controller.GetStateName_101]"
+ STATE_101_DANISH: "ﺪﻨﻠﻨﯾﺮﮔ"
+
+ STATE_102: "ﻻﻮﯿﻧﺭﺎﮐ"
+ STATE_102_RENAME: "[THIS.Controller.GetStateName_102]"
+ STATE_102_GERMAN: "ﻦﯾﺍﺮﮐ"
+ STATE_102_SERBIAN: "ﺎﮑﺴﯿﻧﺍﺮﮐ"
+
+ STATE_103: "$VICTORY_POINTS_11564$"
+ STATE_103_RENAME: "[THIS.Controller.GetStateName_103]"
+ STATE_103_ITALIAN: "ﻭﺭﺎﻧﺭﺎﮐ"
+
+ STATE_104: "ﯽﻨﺳﻮﺑ"
+ STATE_104_RENAME: "[THIS.Controller.GetStateName_104]"
+ STATE_104_GERMAN: "ﯽﻨﺳﻮﺑ"
+ STATE_104_SERBIAN: "ﯽﻨﺳﻮﺑ"
+
+ STATE_105: "ﻭﺮﮕﻧﻪﺘﻧﻮﻣ"
+ STATE_105_RENAME: "[THIS.Controller.GetStateName_105]"
+ STATE_105_SERBIAN: "ﻭﺮﮕﻧﻪﺘﻧﻮﻣ"
+
+ STATE_106: "ﻪﯿﻧﻭﺪﻘﻣ"
+ STATE_106_RENAME: "[THIS.Controller.GetStateName_106]"
+ STATE_106_ALBANIAN: "ﻪﯿﻧﻭﺪﻘﻣ"
+ STATE_106_BULGARIAN: "ﻪﯿﻧﻭﺪﻘﻣ"
+ STATE_106_SERBIAN: "ﻪﯿﻧﻭﺪﻘﻣ"
+
+ STATE_107: "$VICTORY_POINTS_11586$"
+ STATE_107_RENAME: "[THIS.Controller.GetStateName_107]"
+
+ STATE_108: "$VICTORY_POINTS_3939$"
+ STATE_108_RENAME: "[THIS.Controller.GetStateName_108]"
+
+ STATE_109: "ﯼﺰﮐﺮﻣ ﯽﺳﺍﻭﺮﮐ"
+ STATE_109_RENAME: "[THIS.Controller.GetStateName_109]"
+ STATE_109_GERMAN: "ﯼﺰﮐﺮﻣ ﯽﺳﺍﻭﺮﮐ"
+ STATE_109_HUNGARIAN: "ﯼﺰﮐﺮﻣ ﯽﺳﺍﻭﺮﮐ"
+ STATE_109_SERBIAN: "ﯼﺰﮐﺮﻣ ﯽﺳﺍﻭﺮﮐ"
+
+ STATE_110: "ﺪﻧﻼﺘﺳﻭﺍ"
+ STATE_110_RENAME: "[THIS.Controller.GetStateName_110]"
+
+ STATE_111: "ﺎﯿﺘﺳﺍﻭﺎﺗ"
+ STATE_111_RENAME: "[THIS.Controller.GetStateName_111]"
+ STATE_111_FINNISH: "ﻪﻣﺎﻫ"
+ STATE_111_RUSSIAN: "ﻩﺮﭙﻣﺎﺗ"
+ STATE_111_SWEDISH: "ﺪﻧﻼﺘﺳﺍﻭﺎﺗ"
+
+ STATE_112: "$VICTORY_POINTS_11805$"
+ STATE_112_RENAME: "[THIS.Controller.GetStateName_112]"
+
+ STATE_113: "ﺮﺘﺴﻨﻟ"
+ STATE_113_RENAME: "[THIS.Controller.GetStateName_113]"
+ STATE_113_IRISH: "ﻦﯿﯾﻻ"
+
+ STATE_114: "ﺎﯿﻨﯾﺩﺭﺎﺳ"
+ STATE_114_RENAME: "[THIS.Controller.GetStateName_114]"
+ STATE_114_ITALIAN: "ﺎﯿﻨﯾﺩﺭﺎﺳ"
+
+ STATE_115: "ﻞﯿﺴﯿﺳ"
+ STATE_115_RENAME: "[THIS.Controller.GetStateName_115]"
+ STATE_115_ITALIAN: "ﻞﯿﺴﯿﺳ"
+
+ STATE_116: "ﺖﻟﺎﻣ"
+ STATE_116_RENAME: "[THIS.Controller.GetStateName_116]"
+ STATE_116_FRENCH: "ﺖﻟﺎﻣ"
+
+ STATE_117: "ﺎﯿﻧﺎﭙﻣﺎﮐ"
+ STATE_117_RENAME: "[THIS.Controller.GetStateName_117]"
+
+ STATE_118: "$VICTORY_POINTS_4135$"
+ STATE_118_RENAME: "[THIS.Controller.GetStateName_118]"
+
+ STATE_119: "ﯽﻟﺎﻤﺷ ﺪﻨﻟﺮﯾﺍ"
+ STATE_119_RENAME: "[THIS.Controller.GetStateName_119]"
+ STATE_119_IRISH: "ﯽﻟﺎﻤﺷ ﺪﻨﻟﺮﯾﺍ"
+
+ STATE_120: "ﺪﻨﻠﺗﺎﮑﺳﺍ ﯼﺎﻫﯼﺪﻨﻠﺑ"
+ STATE_120_RENAME: "[THIS.Controller.GetStateName_120]"
+ STATE_120_IRISH: "ﺪﻨﻠﺗﺎﮑﺳﺍ ﯼﺎﻫﯼﺪﻨﻠﺑ"
+ STATE_120_SCOTTISH: "ﺯﺪﻨﻠﯾﺎﻫ"
+
+ STATE_121: "ﻥﺎﯿﺗﻮﻟ"
+ STATE_121_RENAME: "[THIS.Controller.GetStateName_121]"
+ STATE_121_SCOTTISH: "ﻥﺩﻮﻟ"
+
+ STATE_122: "ﯽﺑﻮﻨﺟ ﺰﻟﻭ"
+ STATE_122_RENAME: "[THIS.Controller.GetStateName_122]"
+ STATE_122_WELSH: "ﯽﺑﻮﻨﺟ ﺰﻟﻭ"
+
+ STATE_123: "ﻝﺍﻭﻥﺭﻮﮐ"
+ STATE_123_RENAME: "[THIS.Controller.GetStateName_123]"
+ STATE_123_CORNISH: "ﻝﺍﻭﻥﺭﻮﮐ"
+
+ STATE_124: "ﺪﻧﻼﺗﻮﮔ"
+ STATE_124_RENAME: "[THIS.Controller.GetStateName_124]"
+
+ STATE_125: "ﯽﻗﺮﺷ ﯼﺎﯿﻠﮕﻧﺍ"
+ STATE_125_RENAME: "[THIS.Controller.GetStateName_125]"
+
+ STATE_126: "ﮒﺭﺰﺑ ﻥﺪﻨﻟ"
+ STATE_126_RENAME: "[THIS.Controller.GetStateName_126]"
+
+ STATE_127: "ﯼﺰﮐﺮﻣ ﯼﺎﻫﻥﺎﺘﺳﺍ"
+ STATE_127_RENAME: "[THIS.Controller.GetStateName_127]"
+
+ STATE_128: "ﯽﺑﺮﻏ ﺪﻨﻟﺪﯿﻣ"
+ STATE_128_RENAME: "[THIS.Controller.GetStateName_128]"
+
+ STATE_129: "ﯽﻗﺮﺷ ﺪﻨﻟﺪﯿﻣ"
+ STATE_129_RENAME: "[THIS.Controller.GetStateName_129]"
+
+ STATE_130: "ﺮﯾﺎﺸﮐﺭﻮﯾ"
+ STATE_130_RENAME: "[THIS.Controller.GetStateName_130]"
+
+ STATE_131: "ﺎﯾﺮﺒﻣﺎﺛﺭﻮﻧ"
+ STATE_131_RENAME: "[THIS.Controller.GetStateName_131]"
+
+ STATE_132: "ﺮﺷﺩﺭﻮﻔﻟﺎﺳ"
+ STATE_132_RENAME: "[THIS.Controller.GetStateName_132]"
+
+ STATE_133: "ﺪﯾﻼﮑﺛﺍﺮﺘﺳﺍ"
+ STATE_133_RENAME: "[THIS.Controller.GetStateName_133]"
+
+ STATE_134: "ﺖﺷﺎﻨﮐ"
+ STATE_134_RENAME: "[THIS.Controller.GetStateName_134]"
+
+ STATE_135: "ﺮﺘﺴﻧﺎﻣ"
+ STATE_135_RENAME: "[THIS.Controller.GetStateName_135]"
+ STATE_135_IRISH: "ﺮﺘﺴﻧﺎﻣ"
+
+ STATE_136: "ﻥﺎﯿﭙﻣﺍﺮﮔ"
+ STATE_136_RENAME: "[THIS.Controller.GetStateName_136]"
+ STATE_136_SCOTTISH: "ﻥﺎﯿﭙﻣﺍﺮﮔ"
+
+ STATE_137: "ﻪﻤﯾﺮﮐ"
+ STATE_137_RENAME: "[THIS.Controller.GetStateName_137]"
+ STATE_137_UKRAINIAN: "ﻪﻤﯾﺮﮐ"
+
+ STATE_138: "ﺪﻧﻼﻧﻮﮑﺳﺍ"
+ STATE_138_RENAME: "[THIS.Controller.GetStateName_138]"
+ STATE_138_DANISH: "ﺪﻧﻼﻧﻮﮑﺳﺍ"
+
+ STATE_139: "ﺪﻧﻻﻮﻤﺳﺍ"
+ STATE_139_RENAME: "[THIS.Controller.GetStateName_139]"
+
+ STATE_140: "ﺪﻧﻼﺗﻮﮔﺮﺘﺳﻭ"
+ STATE_140_RENAME: "[THIS.Controller.GetStateName_140]"
+
+ STATE_141: "ﺪﻧﻻﻪﺋﻮﺳ"
+ STATE_141_RENAME: "[THIS.Controller.GetStateName_141]"
+
+ STATE_142: "ﺕﺪﻧﻼﺘﺳﻭ"
+ STATE_142_RENAME: "[THIS.Controller.GetStateName_142]"
+
+ STATE_143: "ﮒﻻﺪﻧﻭﺮﺗ"
+ STATE_143_RENAME: "[THIS.Controller.GetStateName_143]"
+
+ STATE_144: "ﺲﻣﻭﺮﺗ ﻭ ﺪﻧﻻﺩﺭﻮﻧ"
+ STATE_144_RENAME: "[THIS.Controller.GetStateName_144]"
+ STATE_144_FINNISH: "ﺲﻣﻭﺮﺗ ﻭ ﺪﻧﻻﺩﺭﻮﻧ"
+ STATE_144_NORWEGIAN: "ﺲﻣﻭﺮﺗ ﻭ ﺪﻧﻻﺩﺭﻮﻧ"
+
+ STATE_145: "ﺪﻧﻻﺁ"
+ STATE_145_RENAME: "[THIS.Controller.GetStateName_145]"
+ STATE_145_RUSSIAN: "ﺪﻨﻟﺁ ﺮﯾﺍﺰﺟ"
+
+ STATE_146: "ﺎﯿﻟﺭﺎﮐ"
+ STATE_146_RENAME: "[THIS.Controller.GetStateName_146]"
+ STATE_146_FINNISH: "ﺎﯿﻟﺭﺎﮐ"
+ STATE_146_RUSSIAN: "ﺎﯿﻟﺭﺎﮐ"
+ STATE_146_SWEDISH: "ﺎﯿﻟﺭﺎﮐ"
+
+ STATE_147: "ﺱﻭﺮﭘ ﯽﻧﻮﺴﮐﺎﺳ"
+ STATE_147_RENAME: "[THIS.Controller.GetStateName_147]"
+ STATE_147_GERMAN: "ﺱﻭﺮﭘ ﯽﻧﻮﺴﮐﺎﺳ"
+
+ STATE_148: "$VICTORY_POINTS_11125$"
+ STATE_148_RENAME: "[THIS.Controller.GetStateName_148]"
+
+ STATE_149: "ﯽﻨﺗﻮﺑﻭﺮﺘﺳﻭﺍ"
+ STATE_149_RENAME: "[THIS.Controller.GetStateName_149]"
+ STATE_149_FINNISH: "ﯽﻨﺗﻮﺑﻭﺮﺘﺳﻭﺍ"
+ STATE_149_RUSSIAN: "ﯽﻨﺗﻮﺑﻭﺮﺘﺳﻭﺍ"
+ STATE_149_SWEDISH: "ﯽﻨﺗﻮﺑﻭﺮﺘﺳﻭﺍ"
+
+ STATE_150: "ﺎﻧﺎﯾﺰﯿﺋﻮﻟ"
+ STATE_150_RENAME: "[THIS.Controller.GetStateName_150]"
+
+ STATE_151: "ﯽﻗﺮﺷ ﺲﯿﺋﻮﺳ"
+ STATE_151_RENAME: "[THIS.Controller.GetStateName_151]"
+ STATE_151_FRENCH: "ﯽﻗﺮﺷ ﺲﯿﺋﻮﺳ"
+ STATE_151_GERMAN: "ﯽﻗﺮﺷ ﺲﯿﺋﻮﺳ"
+ STATE_151_ITALIAN: "ﯽﻗﺮﺷ ﺲﯿﺋﻮﺳ"
+
+ STATE_152: "ﺎﯿﻠﻋ ﺶﯾﺮﺗﺍ"
+ STATE_152_RENAME: "[THIS.Controller.GetStateName_152]"
+ STATE_152_GERMAN: "ﺎﯿﻠﻋ ﺶﯾﺮﺗﺍ"
+
+ STATE_153: "ﯽﻟﺎﻤﺷ ﻝﻭﺮﯿﺗ"
+ STATE_153_RENAME: "[THIS.Controller.GetStateName_153]"
+ STATE_153_GERMAN: "ﯽﻟﺎﻤﺷ ﻝﻭﺮﯿﺗ"
+
+ STATE_154: "ﺪﻟﻮﻔﻟﺁ"
+ STATE_154_RENAME: "[THIS.Controller.GetStateName_154]"
+ STATE_154_GERMAN: "ﺎﯿﺴﯿﺗﺲﻧﺍﺮﺗ"
+ STATE_154_ROMANIAN: "ﻥﺎﺘﺳﺭﺎﺠﻣ ﺖﺷﺩ"
+
+ STATE_155: "ﺎﯿﺑﻮﻧﺍﺩﺲﻧﺍﺮﺗ"
+ STATE_155_RENAME: "[THIS.Controller.GetStateName_155]"
+ STATE_155_GERMAN: "ﺎﯿﺑﻮﻧﺍﺩﺲﻧﺍﺮﺗ"
+ STATE_155_HUNGARIAN: "ﺎﯿﺑﻮﻧﺍﺩﺲﻧﺍﺮﺗ"
+
+ STATE_156: "ﺎﯾﺮﺑﻻﺎﮐ"
+ STATE_156_RENAME: "[THIS.Controller.GetStateName_156]"
+
+ STATE_157: "ﻪﮐﺭﺎﻣ"
+ STATE_157_RENAME: "[THIS.Controller.GetStateName_157]"
+ STATE_157_ITALIAN: "ﻪﮐﺭﺎﻣ"
+
+ STATE_158: "ﺖﻧﻮﻤﯿﭘ"
+ STATE_158_RENAME: "[THIS.Controller.GetStateName_158]"
+ STATE_158_ITALIAN: "ﺖﻧﻮﻤﯿﭘ"
+
+ STATE_159: "ﯼﺩﺭﺎﺒﻣﻮﻟ"
+ STATE_159_RENAME: "[THIS.Controller.GetStateName_159]"
+ STATE_159_ITALIAN: "ﯼﺩﺭﺎﺒﻣﻮﻟ"
+
+ STATE_160: "ﻮﺘﻧﻭ"
+ STATE_160_RENAME: "[THIS.Controller.GetStateName_160]"
+ STATE_160_ITALIAN: "ﻮﺘﻧﻭ"
+
+ STATE_161: "ﺎﯿﻧﺎﻣﻭﺭ"
+ STATE_161_RENAME: "[THIS.Controller.GetStateName_161]"
+
+ STATE_162: "ﯽﻧﺎﮑﺳﻮﺗ"
+ STATE_162_RENAME: "[THIS.Controller.GetStateName_162]"
+ STATE_162_ITALIAN: "ﯽﻧﺎﮑﺳﻮﺗ"
+
+ STATE_163: "ﯽﺳﺎﻤﻟﺍﺩ"
+ STATE_163_RENAME: "[THIS.Controller.GetStateName_163]"
+ STATE_163_GERMAN: "ﯽﺳﺎﻤﻟﺍﺩ"
+ STATE_163_ITALIAN: "ﯽﺳﺎﻤﻟﺍﺩ"
+ STATE_163_SERBIAN: "ﯽﺳﺎﻤﻟﺍﺩ"
+
+ STATE_164: "ﺲﻧﺎﮐﺩﻭﺩ"
+ STATE_164_RENAME: "[THIS.Controller.GetStateName_164]"
+ STATE_164_GREEK: "ﺲﻧﺎﮐﺩﻭﺩ"
+ STATE_164_TURKISH: "ﺲﻧﺎﮐﺩﻭﺩ"
+
+ STATE_165: "ﺎﯿﻧﻮﻟﺎﺗﺎﮐ"
+ STATE_165_RENAME: "[THIS.Controller.GetStateName_165]"
+ STATE_165_CATALAN: "ﺎﯿﻧﻮﻟﺎﺗﺎﮐ"
+ STATE_165_FRENCH: "ﺎﯿﻧﻮﻟﺎﺗﺎﮐ"
+ STATE_165_SPANISH: "ﺎﯿﻧﻮﻟﺎﺗﺎﮐ"
+
+ STATE_166: "ﺎﯿﻠﻋ ﻥﻮﮔﺍﺭﺁ"
+ STATE_166_RENAME: "[THIS.Controller.GetStateName_166]"
+ STATE_166_SPANISH: "ﻥﻮﮔﺍﺭﺁ ﻮﺘﻟﺁ"
+
+ STATE_167: "$VICTORY_POINTS_6906$"
+ STATE_167_RENAME: "[THIS.Controller.GetStateName_167]"
+
+ STATE_168: "ﺎﯿﺳﺭﻮﻣ"
+ STATE_168_RENAME: "[THIS.Controller.GetStateName_168]"
+
+ STATE_169: "$VICTORY_POINTS_7183$"
+ STATE_169_RENAME: "[THIS.Controller.GetStateName_169]"
+
+ STATE_170: "ﺍﺭﻭﺩﺍremﺖﺴﮐﺍ"
+ STATE_170_RENAME: "[THIS.Controller.GetStateName_170]"
+
+ STATE_171: "ﺎﯿﺴﯿﻟﺎﮔ"
+ STATE_171_RENAME: "[THIS.Controller.GetStateName_171]"
+ STATE_171_PORTUGUESE: "ﺎﯿﺴﯿﻟﺎﮔ"
+
+ STATE_172: "ﺍﺭﺎﺑﺎﻧ"
+ STATE_172_RENAME: "[THIS.Controller.GetStateName_172]"
+ STATE_172_BASQUE: "ﺍﺭﺎﺑﺎﻧ"
+ STATE_172_SPANISH: "ﺍﺭﺎﺑﺎﻧ"
+
+ STATE_173: "$VICTORY_POINTS_9979$"
+ STATE_173_RENAME: "[THIS.Controller.GetStateName_173]"
+
+ STATE_174: "$VICTORY_POINTS_12738$"
+ STATE_174_RENAME: "[THIS.Controller.GetStateName_174]"
+
+ STATE_175: "$VICTORY_POINTS_6832$"
+ STATE_175_RENAME: "[THIS.Controller.GetStateName_175]"
+
+ STATE_176: "$VICTORY_POINTS_885$"
+ STATE_176_RENAME: "[THIS.Controller.GetStateName_176]"
+
+ STATE_177: "ﺭﺎﺌﻟﺎﺑ ﺮﯾﺍﺰﺟ"
+ STATE_177_RENAME: "[THIS.Controller.GetStateName_177]"
+ STATE_177_CATALAN: "ﺭﺎﺌﻟﺎﺑ ﺮﯾﺍﺰﺟ"
+ STATE_177_SPANISH: "ﺭﺎﺌﻟﺎﺑ ﺮﯾﺍﺰﺟ"
+
+ STATE_178: "ﯼﺭﺎﻨﻗ ﺮﯾﺍﺰﺟ"
+ STATE_178_RENAME: "[THIS.Controller.GetStateName_178]"
+ STATE_178_SPANISH: "ﯼﺭﺎﻨﻗ ﺮﯾﺍﺰﺟ"
+
+ STATE_179: "$VICTORY_POINTS_6933$"
+ STATE_179_RENAME: "[THIS.Controller.GetStateName_179]"
+
+ STATE_180: "$VICTORY_POINTS_9817$"
+ STATE_180_RENAME: "[THIS.Controller.GetStateName_180]"
+
+ STATE_181: "$VICTORY_POINTS_6996$"
+ STATE_181_RENAME: "[THIS.Controller.GetStateName_181]"
+
+ STATE_182: "ﺕﺮﮐ"
+ STATE_182_RENAME: "[THIS.Controller.GetStateName_182]"
+ STATE_182_GERMAN: "ﺕﺮﮐ"
+ STATE_182_GREEK: "ﺕﺮﮐ"
+ STATE_182_ITALIAN: "ﺕﺮﮐ"
+ STATE_182_TURKISH: "ﺕﺮﮐ"
+
+ STATE_183: "ﺱﺮﺒﻗ"
+ STATE_183_RENAME: "[THIS.Controller.GetStateName_183]"
+ STATE_183_GERMAN: "ﺱﺮﺒﻗ"
+ STATE_183_GREEK: "ﺱﺮﺒﻗ"
+ STATE_183_ITALIAN: "ﺱﺮﺒﻗ"
+ STATE_183_TURKISH: "ﺱﺮﺒﻗ"
+
+ STATE_184: "$VICTORY_POINTS_11774$"
+ STATE_184_RENAME: "[THIS.Controller.GetStateName_184]"
+
+ STATE_185: "ﺱﻭﺮﯿﭘﺍ"
+ STATE_185_RENAME: "[THIS.Controller.GetStateName_185]"
+ STATE_185_ALBANIAN: "ﺱﻭﺮﯿﭘﺍ"
+ STATE_185_GREEK: "ﺱﻭﺮﯿﭘﺍ"
+
+ STATE_186: "ﺰﻧﻮﭘﻮﻠﭘ"
+ STATE_186_RENAME: "[THIS.Controller.GetStateName_186]"
+ STATE_186_GREEK: "ﺰﻧﻮﭘﻮﻠﭘ"
+
+ STATE_187: "ﻩﮊﺍ ﺮﯾﺍﺰﺟ"
+ STATE_187_RENAME: "[THIS.Controller.GetStateName_187]"
+ STATE_187_GREEK: "ﻩﮊﺍ ﺮﯾﺍﺰﺟ"
+ STATE_187_TURKISH: "ﻩﮊﺍ ﺮﯾﺍﺰﺟ"
+
+ STATE_188: "$VICTORY_POINTS_3288$"
+ STATE_188_RENAME: "[THIS.Controller.GetStateName_188]"
+
+ STATE_189: "ﺎﯿﺘﯿﮔﻮﻣﺎﺳ"
+ STATE_189_RENAME: "[THIS.Controller.GetStateName_189]"
+ STATE_189_GERMAN: "ﺎﯿﺘﯿﮔﻮﻣﺎﺳ"
+ STATE_189_LITHUANIAN: "ﺎﯿﺘﯿﮔﻮﻣﺎﺳ"
+ STATE_189_POLISH: "ﺎﯿﺘﯿﮔﻮﻣﺎﺳ"
+ STATE_189_RUSSIAN: "ﺎﯿﺘﯿﮔﻮﻣﺎﺳ"
+
+ STATE_190: "ﺪﻨﻟﺭﻮﮐ"
+ STATE_190_RENAME: "[THIS.Controller.GetStateName_190]"
+ STATE_190_FINNISH: "ﺪﻨﻟﺭﻮﮐ"
+ STATE_190_GERMAN: "ﺪﻨﻟﺭﻮﮐ"
+ STATE_190_LATVIAN: "ﺪﻨﻟﺭﻮﮐ"
+ STATE_190_LITHUANIAN: "ﺪﻨﻟﺭﻮﮐ"
+ STATE_190_RUSSIAN: "ﺪﻨﻟﺭﻮﮐ"
+
+ STATE_191: "ﯽﻟﺎﻤﺷ ﯽﻧﻭﻮﯿﻟ"
+ STATE_191_RENAME: "[THIS.Controller.GetStateName_191]"
+ STATE_191_ESTONIAN: "ﻮﺗﺭﺎﺗ"
+ STATE_191_FINNISH: "ﻮﺗﺭﺎﺗ"
+ STATE_191_GERMAN: "ﯽﻟﺎﻤﺷ ﯽﻧﻭﻮﯿﻟ"
+ STATE_191_RUSSIAN: "ﻒﯾﺭﻮﯾ"
+
+ STATE_192: "$VICTORY_POINTS_11670$"
+ STATE_192_RENAME: "[THIS.Controller.GetStateName_192]"
+
+ STATE_193: "$VICTORY_POINTS_3568$"
+ STATE_193_RENAME: "[THIS.Controller.GetStateName_193]"
+
+ STATE_194: "$VICTORY_POINTS_6232$"
+ STATE_194_RENAME: "[THIS.Controller.GetStateName_194]"
+
+ STATE_195: "$VICTORY_POINTS_6174$"
+ STATE_195_RENAME: "[THIS.Controller.GetStateName_195]"
+ STATE_195_FINNISH: "ﺪﻨﻠﻧﺎﻣﺮﮕﻨﯾﺍ"
+ STATE_195_SWEDISH: "ﺪﻨﻠﻧﺎﻣﺮﮕﻨﯾﺍ"
+
+ STATE_196: "ﺍﺪﯾﺭﻭﺎﺗ"
+ STATE_196_RENAME: "[THIS.Controller.GetStateName_196]"
+ STATE_196_UKRAINIAN: "ﺎﯾﺭﻭﺎﺗ"
+ STATE_196_RUSSIAN: "ﺍﺪﯾﺭﻭﺎﺗ"
+
+ STATE_197: "$VICTORY_POINTS_3755$"
+ STATE_197_RENAME: "[THIS.Controller.GetStateName_197]"
+
+ STATE_198: "$VICTORY_POINTS_9481$"
+ STATE_198_RENAME: "[THIS.Controller.GetStateName_198]"
+
+ STATE_199: "$VICTORY_POINTS_3457$"
+ STATE_199_RENAME: "[THIS.Controller.GetStateName_199]"
+
+ STATE_200: "$VICTORY_POINTS_11405$"
+ STATE_200_RENAME: "[THIS.Controller.GetStateName_200]"
+
+ STATE_201: "$VICTORY_POINTS_11514$"
+ STATE_201_RENAME: "[THIS.Controller.GetStateName_201]"
+
+ STATE_202: "$VICTORY_POINTS_525$"
+ STATE_202_RENAME: "[THIS.Controller.GetStateName_202]"
+
+ STATE_203: "$VICTORY_POINTS_488$"
+ STATE_203_RENAME: "[THIS.Controller.GetStateName_203]"
+
+ STATE_204: "$VICTORY_POINTS_9359$"
+ STATE_204_RENAME: "[THIS.Controller.GetStateName_204]"
+
+ STATE_205: "$VICTORY_POINTS_382$"
+ STATE_205_RENAME: "[THIS.Controller.GetStateName_205]"
+
+ STATE_206: "$VICTORY_POINTS_11370$"
+ STATE_206_RENAME: "[THIS.Controller.GetStateName_206]"
+
+ STATE_207: "$VICTORY_POINTS_233$"
+ STATE_207_RENAME: "[THIS.Controller.GetStateName_207]"
+
+ STATE_208: "$VICTORY_POINTS_9098$"
+ STATE_208_RENAME: "[THIS.Controller.GetStateName_208]"
+
+ STATE_209: "$VICTORY_POINTS_11202$"
+ STATE_209_RENAME: "[THIS.Controller.GetStateName_209]"
+
+ STATE_210: "$VICTORY_POINTS_11234$"
+ STATE_210_RENAME: "[THIS.Controller.GetStateName_210]"
+
+ STATE_211: "$VICTORY_POINTS_9919$"
+ STATE_211_RENAME: "[THIS.Controller.GetStateName_211]"
+
+ STATE_212: "$VICTORY_POINTS_6923$"
+ STATE_212_RENAME: "[THIS.Controller.GetStateName_212]"
+
+ STATE_213: "$VICTORY_POINTS_3134$"
+ STATE_213_RENAME: "[THIS.Controller.GetStateName_213]"
+
+ STATE_214: "$VICTORY_POINTS_3338$"
+ STATE_214_RENAME: "[THIS.Controller.GetStateName_214]"
+
+ STATE_215: "ﺪﯿﻔﺳ ﯼﺎﯿﻟﺭﺎﮐ"
+ STATE_215_RENAME: "[THIS.Controller.GetStateName_215]"
+ STATE_215_FINNISH: "ﻥﺎﻨﯾﻭ ﯼﺎﯿﻟﺭﺎﮐ"
+ STATE_215_RUSSIAN: "ﺎﯾﻼﺑ ﯼﺎﯿﻟﺭﺎﮐ"
+
+ STATE_216: "ﺲﺘﻧﻮﻟﻭﺍ"
+ STATE_216_RENAME: "[THIS.Controller.GetStateName_216]"
+ STATE_216_FINNISH: "ﺱﻮﻧﻭﺁ"
+
+ STATE_217: "$VICTORY_POINTS_3529$"
+ STATE_217_RENAME: "[THIS.Controller.GetStateName_217]"
+
+ STATE_218: "$VICTORY_POINTS_9417$"
+ STATE_218_RENAME: "[THIS.Controller.GetStateName_218]"
+
+ STATE_219: "$VICTORY_POINTS_6380$"
+ STATE_219_RENAME: "[THIS.Controller.GetStateName_219]"
+
+ STATE_220: "$VICTORY_POINTS_3580$"
+ STATE_220_RENAME: "[THIS.Controller.GetStateName_220]"
+
+ STATE_221: "$VICTORY_POINTS_418$"
+ STATE_221_RENAME: "[THIS.Controller.GetStateName_221]"
+
+ STATE_222: "$VICTORY_POINTS_9355$"
+ STATE_222_RENAME: "[THIS.Controller.GetStateName_222]"
+
+ STATE_223: "$VICTORY_POINTS_6262$"
+ STATE_223_RENAME: "[THIS.Controller.GetStateName_223]"
+
+ STATE_224: "$VICTORY_POINTS_3335$"
+ STATE_224_RENAME: "[THIS.Controller.GetStateName_224]"
+
+ STATE_225: "$VICTORY_POINTS_11462$"
+ STATE_225_RENAME: "[THIS.Controller.GetStateName_225]"
+
+ STATE_226: "$VICTORY_POINTS_11437$"
+ STATE_226_RENAME: "[THIS.Controller.GetStateName_226]"
+
+ STATE_227: "$VICTORY_POINTS_6474$"
+ STATE_227_RENAME: "[THIS.Controller.GetStateName_227]"
+
+ STATE_228: "$VICTORY_POINTS_523$"
+ STATE_228_RENAME: "[THIS.Controller.GetStateName_228]"
+
+ STATE_229: "ﻥﺎﺠﯾﺎﺑﺭﺫﺁ"
+ STATE_229_RENAME: "[THIS.Controller.GetStateName_229]"
+ STATE_229_AZERBAIJANI: "ﻥﺎﺠﯾﺎﺑﺭﺫﺁ"
+ STATE_229_PERSIAN: "ﻥﺎﺠﯾﺎﺑﺭﺫﺁ"
+ STATE_229_RUSSIAN: "ﻥﺎﺠﯾﺎﺑﺭﺫﺁ"
+
+ STATE_230: "$VICTORY_POINTS_12320$"
+ STATE_230_RENAME: "[THIS.Controller.GetStateName_230]"
+
+ STATE_231: "ﻥﺎﺘﺴﺟﺮﮔ"
+ STATE_231_RENAME: "[THIS.Controller.GetStateName_231]"
+ STATE_231_GEORGIAN: "ﻮﻟﻮﺗﺭﺎﮐﺎﺳ"
+ STATE_231_RUSSIAN: "ﺎﯾﺯﻭﺮﮔ"
+
+ STATE_232: "ﻥﺎﺘﺴﻏﺍﺩ"
+ STATE_232_RENAME: "[THIS.Controller.GetStateName_232]"
+ STATE_232_KUMYK: "ﻥﺎﺘﺴﻏﺍﺩ"
+
+ STATE_233: "$VICTORY_POINTS_9628$"
+ STATE_233_RENAME: "[THIS.Controller.GetStateName_233]"
+
+ STATE_234: "$VICTORY_POINTS_3734$"
+ STATE_234_RENAME: "[THIS.Controller.GetStateName_234]"
+
+ STATE_235: "$VICTORY_POINTS_748$"
+ STATE_235_RENAME: "[THIS.Controller.GetStateName_235]"
+
+ STATE_236: "$VICTORY_POINTS_9753$"
+ STATE_236_RENAME: "[THIS.Controller.GetStateName_236]"
+
+ STATE_237: "$VICTORY_POINTS_6794$"
+ STATE_237_RENAME: "[THIS.Controller.GetStateName_237]"
+
+ STATE_238: "$VICTORY_POINTS_3417$"
+ STATE_238_RENAME: "[THIS.Controller.GetStateName_238]"
+
+ STATE_239: "$VICTORY_POINTS_3578$"
+ STATE_239_RENAME: "[THIS.Controller.GetStateName_239]"
+
+ STATE_240: "$VICTORY_POINTS_9449$"
+ STATE_240_RENAME: "[THIS.Controller.GetStateName_240]"
+
+ STATE_241: "$VICTORY_POINTS_9288$"
+ STATE_241_RENAME: "[THIS.Controller.GetStateName_241]"
+
+ STATE_242: "$VICTORY_POINTS_306$"
+ STATE_242_RENAME: "[THIS.Controller.GetStateName_242]"
+
+ STATE_243: "$VICTORY_POINTS_9247$"
+ STATE_243_RENAME: "[THIS.Controller.GetStateName_243]"
+
+ STATE_244: "$VICTORY_POINTS_9164$"
+ STATE_244_RENAME: "[THIS.Controller.GetStateName_244]"
+
+ STATE_245: "$VICTORY_POINTS_11476$"
+ STATE_245_RENAME: "[THIS.Controller.GetStateName_245]"
+
+ STATE_246: "$VICTORY_POINTS_11349$"
+ STATE_246_RENAME: "[THIS.Controller.GetStateName_246]"
+
+ STATE_247: "$VICTORY_POINTS_3215$"
+ STATE_247_RENAME: "[THIS.Controller.GetStateName_247]"
+
+ STATE_248: "$VICTORY_POINTS_121$"
+ STATE_248_RENAME: "[THIS.Controller.GetStateName_248]"
+
+ STATE_249: "$VICTORY_POINTS_6338$"
+ STATE_249_RENAME: "[THIS.Controller.GetStateName_249]"
+
+ STATE_250: "$VICTORY_POINTS_392$"
+ STATE_250_RENAME: "[THIS.Controller.GetStateName_250]"
+
+ STATE_251: "$VICTORY_POINTS_11225$"
+ STATE_251_RENAME: "[THIS.Controller.GetStateName_251]"
+
+ STATE_252: "$VICTORY_POINTS_11375$"
+ STATE_252_RENAME: "[THIS.Controller.GetStateName_252]"
+
+ STATE_253: "$VICTORY_POINTS_378$"
+ STATE_253_RENAME: "[THIS.Controller.GetStateName_253]"
+
+ STATE_254: "$VICTORY_POINTS_11248$"
+ STATE_254_RENAME: "[THIS.Controller.GetStateName_254]"
+
+ STATE_255: "$VICTORY_POINTS_9258$"
+ STATE_255_RENAME: "[THIS.Controller.GetStateName_255]"
+
+ STATE_256: "$VICTORY_POINTS_9259$"
+ STATE_256_RENAME: "[THIS.Controller.GetStateName_256]"
+
+ STATE_257: "$VICTORY_POINTS_11381$"
+ STATE_257_RENAME: "[THIS.Controller.GetStateName_257]"
+
+ STATE_258: "$VICTORY_POINTS_3346$"
+ STATE_258_RENAME: "[THIS.Controller.GetStateName_258]"
+
+ STATE_259: "$VICTORY_POINTS_511$"
+ STATE_259_RENAME: "[THIS.Controller.GetStateName_259]"
+
+ STATE_260: "$VICTORY_POINTS_413$"
+ STATE_260_RENAME: "[THIS.Controller.GetStateName_260]"
+
+ STATE_261: "ﻮﯾﺎﻫﻭﺍ"
+ STATE_261_RENAME: "[THIS.Controller.GetStateName_261]"
+
+ STATE_262: "ﺍﺭﻮﭽﭘ"
+ STATE_262_RENAME: "[THIS.Controller.GetStateName_262]"
+
+ STATE_263: "$VICTORY_POINTS_117$"
+ STATE_263_RENAME: "[THIS.Controller.GetStateName_263]"
+
+ STATE_264: "$VICTORY_POINTS_3140$"
+ STATE_264_RENAME: "[THIS.Controller.GetStateName_264]"
+
+ STATE_265: "$VICTORY_POINTS_6506$"
+ STATE_265_RENAME: "[THIS.Controller.GetStateName_265]"
+
+ STATE_266: "$VICTORY_POINTS_10837$"
+ STATE_266_RENAME: "[THIS.Controller.GetStateName_266]"
+
+ STATE_267: "$VICTORY_POINTS_10737$"
+ STATE_267_RENAME: "[THIS.Controller.GetStateName_267]"
+
+ STATE_268: "$VICTORY_POINTS_8124$"
+ STATE_268_RENAME: "[THIS.Controller.GetStateName_268]"
+
+ STATE_269: "$VICTORY_POINTS_5068$"
+ STATE_269_RENAME: "[THIS.Controller.GetStateName_269]"
+
+ STATE_270: "ﺮﺘﺴﯾﺍ ﻩﺮﯾﺰﺟ"
+ STATE_270_RENAME: "[THIS.Controller.GetStateName_270]"
+ STATE_270_SPANISH: "ﺮﺘﺴﯾﺍ ﻩﺮﯾﺰﺟ"
+
+ STATE_271: "ﺍﻮﺷ"
+ STATE_271_RENAME: "[THIS.Controller.GetStateName_271]"
+ STATE_271_ITALIAN: "ﺍﻮﺷ"
+
+ STATE_272: "ﻝﺎﮕﻨﺳ"
+ STATE_272_RENAME: "[THIS.Controller.GetStateName_272]"
+ STATE_272_FRENCH: "ﻝﺎﮕﻨﺳ"
+
+ STATE_273: "ﻥﺍﺰﻓ"
+ STATE_273_RENAME: "[THIS.Controller.GetStateName_273]"
+ STATE_273_ARABIC: "ﻥﺍﺰﻓ"
+ STATE_273_TURKISH: "ﻥﺍﺰﻓ"
+
+ STATE_274: "ﻼﻃ ﻞﺣﺎﺳ"
+ STATE_274_RENAME: "[THIS.Controller.GetStateName_274]"
+ STATE_274_FRENCH: "ﻼﻃ ﻞﺣﺎﺳ"
+ STATE_274_GERMAN: "ﻼﻃ ﻞﺣﺎﺳ"
+
+ STATE_275: "ﻝﺎﻔﺴﻧﺍﺮﺗ"
+ STATE_275_RENAME: "[THIS.Controller.GetStateName_275]"
+
+ STATE_276: "ﯽﺑﻮﻨﺟ ﯼﻮﯾﺭﺎﺘﻧﺍ"
+ STATE_276_RENAME: "[THIS.Controller.GetStateName_276]"
+
+ STATE_277: "ﮏﯾﺰﮑﻣ"
+ STATE_277_RENAME: "[THIS.Controller.GetStateName_277]"
+ STATE_277_SPANISH: "ﮏﯾﺰﮑﻣ"
+
+ STATE_278: "$VICTORY_POINTS_12364$"
+ STATE_278_RENAME: "[THIS.Controller.GetStateName_278]"
+
+ STATE_279: "$VICTORY_POINTS_650$"
+ STATE_279_RENAME: "[THIS.Controller.GetStateName_279]"
+
+ STATE_280: "ﻮﺳﻭﺮﮔ ﻮﺗﺎﻣ"
+ STATE_280_RENAME: "[THIS.Controller.GetStateName_280]"
+
+ STATE_281: "ﻮﯾﺪﻟﺎﻣ"
+ STATE_281_RENAME: "[THIS.Controller.GetStateName_281]"
+ STATE_281_GERMAN: "ﻮﯾﺪﻟﺎﻣ"
+ STATE_281_JAPANESE: "ﻮﯾﺪﻟﺎﻣ"
+
+ STATE_282: "$VICTORY_POINTS_1182$"
+ STATE_282_RENAME: "[THIS.Controller.GetStateName_282]"
+
+ STATE_283: "$VICTORY_POINTS_1630$"
+ STATE_283_RENAME: "[THIS.Controller.GetStateName_283]"
+
+ STATE_284: "ﯽﻟﺎﻤﺷ ﻩﺮﯾﺰﺟ"
+ STATE_284_RENAME: "[THIS.Controller.GetStateName_284]"
+
+ STATE_285: "ﺰﻟﻭ ﺕﻭﺎﺳ ﻮﯿﻧ"
+ STATE_285_RENAME: "[THIS.Controller.GetStateName_285]"
+
+ STATE_286: "ﻦﯿﭼﻦﯿﭼﻮﮐ"
+ STATE_286_RENAME: "[THIS.Controller.GetStateName_286]"
+ STATE_286_CAMBODIAN: "ﺭﻮﮐﻮﻧ ﯼﺮﭘ"
+ STATE_286_THAI: "ﻥﻮﺧﺎﻧﯼﺍﺮﭘ"
+ STATE_286_VIETNAMESE: "ﻥﻮﮕﯾﺎﺳ"
+
+ STATE_287: "$VICTORY_POINTS_13390$"
+ STATE_287_RENAME: "[THIS.Controller.GetStateName_287]"
+
+ STATE_288: "$VICTORY_POINTS_1330$"
+ STATE_288_RENAME: "[THIS.Controller.GetStateName_288]"
+
+ STATE_289: "ﻡﺎﯿﺳ"
+ STATE_289_RENAME: "[THIS.Controller.GetStateName_289]"
+ STATE_289_THAI: "ﮓﻧﻼﮔ ﮎﺭﺎﭘ"
+
+ STATE_290: "ﻒﯾﺭ"
+ STATE_290_RENAME: "[THIS.Controller.GetStateName_290]"
+ STATE_290_ARABIC: "ﻒﯾﺭ"
+ STATE_290_SPANISH: "ﻒﯾﺭ"
+
+ STATE_291: "$VICTORY_POINTS_2097$"
+ STATE_291_RENAME: "[THIS.Controller.GetStateName_291]"
+
+ STATE_292: "ﻖﯾﻮﻃ ﻞﺒﺟ"
+ STATE_292_RENAME: "[THIS.Controller.GetStateName_292]"
+ STATE_292_ARABIC: "ﻖﯾﻮﻃ ﻞﺒﺟ"
+ STATE_292_TURKISH: "ﻖﯾﻮﻃ ﻞﺒﺟ"
+
+ STATE_293: "ﻦﻤﯾ"
+ STATE_293_RENAME: "[THIS.Controller.GetStateName_293]"
+ STATE_293_ARABIC: "ﻦﻤﯿﻟﺍ"
+
+ STATE_294: "$VICTORY_POINTS_10760$"
+ STATE_294_RENAME: "[THIS.Controller.GetStateName_294]"
+
+ STATE_295: "$VICTORY_POINTS_5117$"
+ STATE_295_RENAME: "[THIS.Controller.GetStateName_295]"
+
+ STATE_296: "$VICTORY_POINTS_12891$"
+ STATE_296_RENAME: "[THIS.Controller.GetStateName_296]"
+
+ STATE_297: "ﯽﻧﻮﻣ ﻮﯾﺭ"
+ STATE_297_RENAME: "[THIS.Controller.GetStateName_297]"
+
+ STATE_298: "ﺎﯾﺮﺒﯿﻟ"
+ STATE_298_RENAME: "[THIS.Controller.GetStateName_298]"
+ STATE_298_FRENCH: "ﺎﯾﺮﺒﯿﻟ"
+ STATE_298_GERMAN: "ﻞﻔﻠﻓ ﻞﺣﺎﺳ"
+
+ STATE_299: "ﺪﻨﻠﮑﻟﺎﻓ ﺮﯾﺍﺰﺟ"
+ STATE_299_RENAME: "[THIS.Controller.GetStateName_299]"
+ STATE_299_SPANISH: "ﺪﻨﻠﮑﻟﺎﻓ ﺮﯾﺍﺰﺟ"
+
+ STATE_300: "ﻪﺋﻮﮔﻭﺭﻭﺍ"
+ STATE_300_RENAME: "[THIS.Controller.GetStateName_300]"
+ STATE_300_CISPLATINA: "ﺎﻨﯿﺗﻼﭙﺴﯿﺳ"
+ STATE_300_PORTUGUESE: "ﻪﺋﻮﮔﻭﺭﻭﺍ"
+
+ STATE_301: "ﻪﺋﻮﮔﺍﺭﺎﭘ"
+ STATE_301_RENAME: "[THIS.Controller.GetStateName_301]"
+ STATE_301_PORTUGUESE: "ﻪﺋﻮﮔﺍﺭﺎﭘ"
+
+ STATE_302: "$VICTORY_POINTS_5230$"
+ STATE_302_RENAME: "[THIS.Controller.GetStateName_302]"
+
+ STATE_303: "$VICTORY_POINTS_12997$"
+ STATE_303_RENAME: "[THIS.Controller.GetStateName_303]"
+
+ STATE_304: "ﺎﻣﺎﻧﺎﭘ"
+ STATE_304_RENAME: "[THIS.Controller.GetStateName_304]"
+ STATE_304_SPANISH: "ﺎﻣﺎﻧﺎﭘ"
+
+ STATE_305: "$VICTORY_POINTS_12798$"
+ STATE_305_RENAME: "[THIS.Controller.GetStateName_305]"
+
+ STATE_306: "ﺎﮐﺭﺎﻣﺎﻨﯾﺪﻧﻮﮐ"
+ STATE_306_RENAME: "[THIS.Controller.GetStateName_306]"
+
+ STATE_307: "ﺱﻮﻧﺎﯾﺍ"
+ STATE_307_RENAME: "[THIS.Controller.GetStateName_307]"
+
+ STATE_308: "ﺩﺭﺍﻮﯿﻟ ﺮﯾﺍﺰﺟ"
+ STATE_308_RENAME: "[THIS.Controller.GetStateName_308]"
+
+ STATE_309: "$VICTORY_POINTS_10906$"
+ STATE_309_RENAME: "[THIS.Controller.GetStateName_309]"
+
+ STATE_310: "$VICTORY_POINTS_12885$"
+ STATE_310_RENAME: "[THIS.Controller.GetStateName_310]"
+
+ STATE_311: "$VICTORY_POINTS_2077$"
+ STATE_311_RENAME: "[THIS.Controller.GetStateName_311]"
+
+ STATE_312: "ﺱﺍﺭﻭﺪﻨﻫ"
+ STATE_312_RENAME: "[THIS.Controller.GetStateName_312]"
+
+ STATE_313: "ﻻﺎﻤﺗﺍﻮﮔ"
+ STATE_313_RENAME: "[THIS.Controller.GetStateName_313]"
+
+ STATE_314: "ﺭﻭﺩﺍﻮﻟﺎﺴﻟﺍ"
+ STATE_314_RENAME: "[THIS.Controller.GetStateName_314]"
+
+ STATE_315: "$VICTORY_POINTS_7622$"
+ STATE_315_RENAME: "[THIS.Controller.GetStateName_315]"
+
+ STATE_316: "ﺎﮑﯾﺭﺎﺘﺳﺎﮐ"
+ STATE_316_RENAME: "[THIS.Controller.GetStateName_316]"
+
+ STATE_317: "$VICTORY_POINTS_13437$"
+ STATE_317_RENAME: "[THIS.Controller.GetStateName_317]"
+
+ STATE_318: "ﯽﺘﯿﺋﺎﻫ"
+ STATE_318_RENAME: "[THIS.Controller.GetStateName_318]"
+ STATE_318_FRENCH: "ﯽﺘﯿﺋﺎﻫ"
+
+ STATE_319: "$VICTORY_POINTS_7660$"
+ STATE_319_RENAME: "[THIS.Controller.GetStateName_319]"
+
+ STATE_320: "$VICTORY_POINTS_10278$"
+ STATE_320_RENAME: "[THIS.Controller.GetStateName_320]"
+
+ STATE_321: "$VICTORY_POINTS_1273$"
+ STATE_321_RENAME: "[THIS.Controller.GetStateName_321]"
+
+ STATE_322: "$VICTORY_POINTS_5033$"
+ STATE_322_RENAME: "[THIS.Controller.GetStateName_322]"
+
+ STATE_323: "ﻝﺎﭙﻧ"
+ STATE_323_RENAME: "[THIS.Controller.GetStateName_323]"
+ STATE_323_INDIAN: "ﻝﺎﭙﻧ"
+
+ STATE_324: "ﻥﺎﺗﻮﺑ"
+ STATE_324_RENAME: "[THIS.Controller.GetStateName_324]"
+ STATE_324_BHUTAN: "ﻝﻮﯾ ﮎﻭﺭﺩ"
+ STATE_324_CHINESE: "ﻥﺎﺗﻮﺑ"
+ STATE_324_TIBETAN: "ﻝﻮﯿﮔﻭﮊ"
+ STATE_324_INDIAN: "ﻥﺎﺗﻮﺑ"
+
+ STATE_325: "$VICTORY_POINTS_1319$"
+ STATE_325_RENAME: "[THIS.Controller.GetStateName_325]"
+
+ STATE_326: "$VICTORY_POINTS_10062$"
+ STATE_326_RENAME: "[THIS.Controller.GetStateName_326]"
+
+ STATE_327: "ﯼﺰﮐﺮﻣ ﻥﻭﺯﻮﻟ"
+ STATE_327_RENAME: "[THIS.Controller.GetStateName_327]"
+ STATE_327_DUTCH: "ﯼﺰﮐﺮﻣ ﻥﻭﺯﻮﻟ"
+ STATE_327_FILIPINO: "ﯼﺰﮐﺮﻣ ﻥﻭﺯﻮﻟ"
+ STATE_327_GERMAN: "ﯼﺰﮐﺮﻣ ﻥﻭﺯﻮﻟ"
+ STATE_327_INDONESIAN: "ﯼﺰﮐﺮﻣ ﻥﻭﺯﻮﻟ"
+ STATE_327_SPANISH: "ﯼﺰﮐﺮﻣ ﻥﻭﺯﻮﻟ"
+
+ STATE_328: "$VICTORY_POINTS_6981$"
+ STATE_328_RENAME: "[THIS.Controller.GetStateName_328]"
+
+ STATE_329: "ﺍﻭﻮﺗ"
+ STATE_329_RENAME: "[THIS.Controller.GetStateName_329]"
+ STATE_329_MONGOLIAN: "ﯼﺎﻬﻧﺎﯾﺭﻭﺍ"
+ STATE_329_RUSSIAN: "ﯼﺎﺨﻧﺎﯾﺭﻭﺍ"
+
+ STATE_330: "$VICTORY_POINTS_4801$"
+ STATE_330_RENAME: "[THIS.Controller.GetStateName_330]"
+
+ STATE_331: "ﺪﻨﻟﺪﻧﺎﻓﻮﯿﻧ"
+ STATE_331_RENAME: "[THIS.Controller.GetStateName_331]"
+
+ STATE_332: "ﺍﻭﺎﮕﻧﻭﺍ"
+ STATE_332_RENAME: "[THIS.Controller.GetStateName_332]"
+
+ STATE_333: "ﯽﻟﺎﻤﺷ ﯼﻮﺌﻧﺭﻮﺑ"
+ STATE_333_RENAME: "[THIS.Controller.GetStateName_333]"
+ STATE_333_DUTCH: "ﯽﻟﺎﻤﺷ ﻥﺎﺘﻧﺎﻤﯿﻟﺎﮐ"
+ STATE_333_GERMAN: "ﯽﻟﺎﻤﺷ ﯼﻮﺌﻧﺭﻮﺑ"
+ STATE_333_INDONESIAN: "ﮎﺍﻭﺍﺭﺎﺳ"
+
+ STATE_334: "ﻮﺌﻧﺭﻮﺑ ﻡﻮﺑﻥﻭﺭﺩ"
+ STATE_334_RENAME: "[THIS.Controller.GetStateName_334]"
+ STATE_334_DUTCH: "ﻮﺌﻧﺭﻮﺑ ﻡﻮﺑﻥﻭﺭﺩ"
+ STATE_334_GERMAN: "ﯽﻠﺧﺍﺩ ﯼﻮﺌﻧﺭﻮﺑ"
+ STATE_334_INDONESIAN: "ﯽﻠﺧﺍﺩ ﻥﺎﺘﻧﺎﻤﯿﻟﺎﮐ"
+
+ STATE_335: "ﯼﺰﮐﺮﻣ ﻭ ﯽﺑﺮﻏ ﻩﻭﺎﺟ"
+ STATE_335_RENAME: "[THIS.Controller.GetStateName_335]"
+ STATE_335_DUTCH: "ﯼﺰﮐﺮﻣ ﻭ ﯽﺑﺮﻏ ﻩﻭﺎﺟ"
+ STATE_335_GERMAN: "ﻩﻭﺎﺟ"
+ STATE_335_INDONESIAN: "ﻩﻭﺎﺟ"
+
+ STATE_336: "$VICTORY_POINTS_12299$"
+ STATE_336_RENAME: "[THIS.Controller.GetStateName_336]"
+
+ STATE_337: "ﻭﺭﺎﻓ ﺮﯾﺍﺰﺟ"
+ STATE_337_RENAME: "[THIS.Controller.GetStateName_337]"
+ STATE_337_DANISH: "ﻭﺭﺎﻓ ﺮﯾﺍﺰﺟ"
+ STATE_337_NORWEGIAN: "ﻭﺭﺎﻓ ﺮﯾﺍﺰﺟ"
+
+ STATE_338: "ﻥﻮﯾﺍ"
+ STATE_338_RENAME: "[THIS.Controller.GetStateName_338]"
+
+ STATE_339: "$VICTORY_POINTS_4112$"
+ STATE_339_RENAME: "[THIS.Controller.GetStateName_339]"
+
+ STATE_340: "$VICTORY_POINTS_947$"
+ STATE_340_RENAME: "[THIS.Controller.GetStateName_340]"
+
+ STATE_341: "$VICTORY_POINTS_11842$"
+ STATE_341_RENAME: "[THIS.Controller.GetStateName_341]"
+
+ STATE_342: "$VICTORY_POINTS_11917$"
+ STATE_342_RENAME: "[THIS.Controller.GetStateName_342]"
+ STATE_342_GREEK: "ﺲﯾﺭﺎﻣﺭﺎﻣ"
+
+ STATE_343: "ﻥﻮﯿﻓﺁ"
+ STATE_343_RENAME: "[THIS.Controller.GetStateName_343]"
+ STATE_343_GREEK: "ﻥﻮﯾﻼﯾﺭﻭﺩ"
+
+ STATE_344: "$VICTORY_POINTS_11746$"
+ STATE_344_RENAME: "[THIS.Controller.GetStateName_344]"
+
+ STATE_345: "$VICTORY_POINTS_3903$"
+ STATE_345_RENAME: "[THIS.Controller.GetStateName_345]"
+
+ STATE_346: "$VICTORY_POINTS_940$"
+ STATE_346_RENAME: "[THIS.Controller.GetStateName_346]"
+
+ STATE_347: "$VICTORY_POINTS_7960$"
+ STATE_347_RENAME: "[THIS.Controller.GetStateName_347]"
+
+ STATE_348: "ﺎﺸﻟﺁ"
+ STATE_348_RENAME: "[THIS.Controller.GetStateName_348]"
+ STATE_348_MONGOLIAN: "ﺎﺸﻟﺁ"
+ STATE_348_CHINESE: "ﻥﺎﺷﻻﺁ"
+
+ STATE_349: "$VICTORY_POINTS_8123$"
+ STATE_349_RENAME: "[THIS.Controller.GetStateName_349]"
+
+ STATE_350: "$VICTORY_POINTS_4512$"
+ STATE_350_RENAME: "[THIS.Controller.GetStateName_350]"
+
+ STATE_351: "$VICTORY_POINTS_9131$"
+ STATE_351_RENAME: "[THIS.Controller.GetStateName_351]"
+
+ STATE_352: "$VICTORY_POINTS_6935$"
+ STATE_352_RENAME: "[THIS.Controller.GetStateName_352]"
+
+ STATE_353: "$VICTORY_POINTS_4964$"
+ STATE_353_RENAME: "[THIS.Controller.GetStateName_353]"
+ STATE_353_TIBETAN: "ﻭﺪﻣﻮﮕﯿﮔ"
+
+ STATE_354: "$VICTORY_POINTS_11853$"
+ STATE_354_RENAME: "[THIS.Controller.GetStateName_354]"
+
+ STATE_355: "$VICTORY_POINTS_9932$"
+ STATE_355_RENAME: "[THIS.Controller.GetStateName_355]"
+ STATE_355_GREEK: "ﺱﻮﺘﻧﻮﭘ"
+ STATE_355_TURKISH: "$VICTORY_POINTS_11881$"
+
+ STATE_356: "$VICTORY_POINTS_6938$"
+ STATE_356_RENAME: "[THIS.Controller.GetStateName_356]"
+
+ STATE_357: "ﻦﻣ"
+ STATE_357_RENAME: "[THIS.Controller.GetStateName_357]"
+
+ STATE_358: "$VICTORY_POINTS_3878$"
+ STATE_358_RENAME: "[THIS.Controller.GetStateName_358]"
+
+ STATE_359: "ﯽﺳﺮﺟﻮﯿﻧ"
+ STATE_359_RENAME: "[THIS.Controller.GetStateName_359]"
+
+ STATE_360: "$VICTORY_POINTS_6845$"
+ STATE_360_RENAME: "[THIS.Controller.GetStateName_360]"
+
+ STATE_361: "ﺪﻨﻠﯾﺮﻣ"
+ STATE_361_RENAME: "[THIS.Controller.GetStateName_361]"
+
+ STATE_362: "ﺎﯿﻨﯿﺟﺮﯾﻭ"
+ STATE_362_RENAME: "[THIS.Controller.GetStateName_362]"
+
+ STATE_363: "ﯽﻟﺎﻤﺷ ﯼﺎﻨﯿﻟﻭﺭﺎﮐ"
+ STATE_363_RENAME: "[THIS.Controller.GetStateName_363]"
+
+ STATE_364: "ﯽﺑﻮﻨﺟ ﯼﺎﻨﯿﻟﻭﺭﺎﮐ"
+ STATE_364_RENAME: "[THIS.Controller.GetStateName_364]"
+
+ STATE_365: "ﻥﺎﺘﺴﺟﺮﮔ"
+ STATE_365_RENAME: "[THIS.Controller.GetStateName_365]"
+
+ STATE_366: "ﺍﺪﯾﺭﻮﻠﻓ"
+ STATE_366_RENAME: "[THIS.Controller.GetStateName_366]"
+
+ STATE_367: "ﺎﻣﺎﺑﻻﺁ"
+ STATE_367_RENAME: "[THIS.Controller.GetStateName_367]"
+
+ STATE_368: "ﯽﺴﻨﺗ"
+ STATE_368_RENAME: "[THIS.Controller.GetStateName_368]"
+
+ STATE_369: "ﯽﮐﺎﺘﻨﮐ"
+ STATE_369_RENAME: "[THIS.Controller.GetStateName_369]"
+
+ STATE_370: "ﯽﭘﯽﺳﯽﺳﯽﻣ"
+ STATE_370_RENAME: "[THIS.Controller.GetStateName_370]"
+
+ STATE_371: "$VICTORY_POINTS_7552$"
+ STATE_371_RENAME: "[THIS.Controller.GetStateName_371]"
+
+ STATE_372: "ﺱﺍﺰﻧﺎﮐﺭﺁ"
+ STATE_372_RENAME: "[THIS.Controller.GetStateName_372]"
+
+ STATE_373: "ﯼﺭﻭﺰﯿﻣ"
+ STATE_373_RENAME: "[THIS.Controller.GetStateName_373]"
+
+ STATE_374: "ﺎﻤﻫﻼﮐﻭﺍ"
+ STATE_374_RENAME: "[THIS.Controller.GetStateName_374]"
+
+ STATE_375: "ﯽﻟﺎﻤﺷ ﺱﺍﺰﮕﺗ"
+ STATE_375_RENAME: "[THIS.Controller.GetStateName_375]"
+ STATE_375_SPANISH: "ﯽﻟﺎﻤﺷ ﺱﺍﺰﮕﺗ"
+
+ STATE_376: "ﻮﮑﯾﺰﮑﻣﻮﯿﻧ"
+ STATE_376_RENAME: "[THIS.Controller.GetStateName_376]"
+ STATE_376_SPANISH: "ﻮﮑﯾﺰﮑﻣﻮﯿﻧ"
+
+ STATE_377: "ﺎﻧﻭﺰﯾﺭﺁ"
+ STATE_377_RENAME: "[THIS.Controller.GetStateName_377]"
+
+ STATE_378: "ﯽﻟﺎﻤﺷ ﯼﺎﯿﻧﺮﻔﯿﻟﺎﮐ"
+ STATE_378_RENAME: "[THIS.Controller.GetStateName_378]"
+ STATE_378_SPANISH: "ﯽﻟﺎﻤﺷ ﯼﺎﯿﻧﺮﻔﯿﻟﺎﮐ"
+
+ STATE_379: "ﺍﺩﺍﻮﻧ"
+ STATE_379_RENAME: "[THIS.Controller.GetStateName_379]"
+
+ STATE_380: "ﺎﺗﻮﯾ"
+ STATE_380_RENAME: "[THIS.Controller.GetStateName_380]"
+
+ STATE_381: "ﮓﻨﯿﻣﻮﯾﺍﻭ"
+ STATE_381_RENAME: "[THIS.Controller.GetStateName_381]"
+
+ STATE_382: "ﻭﺩﺍﺮﻠﮐ"
+ STATE_382_RENAME: "[THIS.Controller.GetStateName_382]"
+
+ STATE_383: "ﺱﺍﺰﻧﺎﮐ"
+ STATE_383_RENAME: "[THIS.Controller.GetStateName_383]"
+
+ STATE_384: "ﺎﮑﺳﺍﺮﺒﻧ"
+ STATE_384_RENAME: "[THIS.Controller.GetStateName_384]"
+
+ STATE_385: "ﻦﮔﺭﻭﺍ"
+ STATE_385_RENAME: "[THIS.Controller.GetStateName_385]"
+
+ STATE_386: "ﻦﺘﮕﻨﯿﺷﺍﻭ"
+ STATE_386_RENAME: "[THIS.Controller.GetStateName_386]"
+
+ STATE_387: "ﻮﻫﺍﺪﯾﺁ"
+ STATE_387_RENAME: "[THIS.Controller.GetStateName_387]"
+
+ STATE_388: "ﺎﻧﺎﺘﻧﻮﻣ"
+ STATE_388_RENAME: "[THIS.Controller.GetStateName_388]"
+
+ STATE_389: "ﯽﻟﺎﻤﺷ ﯼﺎﺗﻮﮐﺍﺩ"
+ STATE_389_RENAME: "[THIS.Controller.GetStateName_389]"
+
+ STATE_390: "ﯽﺑﻮﻨﺟ ﯼﺎﺗﻮﮐﺍﺩ"
+ STATE_390_RENAME: "[THIS.Controller.GetStateName_390]"
+
+ STATE_391: "ﺎﺗﻮﺳﻪﻨﯿﻣ"
+ STATE_391_RENAME: "[THIS.Controller.GetStateName_391]"
+
+ STATE_392: "ﺍﻭﻮﯾﺁ"
+ STATE_392_RENAME: "[THIS.Controller.GetStateName_392]"
+
+ STATE_393: "ﻥﺎﮕﯿﺸﯿﻣ"
+ STATE_393_RENAME: "[THIS.Controller.GetStateName_393]"
+
+ STATE_394: "ﻦﯿﺴﻧﺎﮑﺴﯾﻭ"
+ STATE_394_RENAME: "[THIS.Controller.GetStateName_394]"
+
+ STATE_395: "ﯼﻮﻨﯿﻠﯾﺍ"
+ STATE_395_RENAME: "[THIS.Controller.GetStateName_395]"
+
+ STATE_396: "ﺎﻧﺎﯾﺪﻨﯾﺍ"
+ STATE_396_RENAME: "[THIS.Controller.GetStateName_396]"
+
+ STATE_397: "$VICTORY_POINTS_6121$"
+ STATE_397_RENAME: "[THIS.Controller.GetStateName_397]"
+
+ STATE_398: "$VICTORY_POINTS_7375$"
+ STATE_398_RENAME: "[THIS.Controller.GetStateName_398]"
+
+ STATE_399: "$VICTORY_POINTS_6217$"
+ STATE_399_RENAME: "[THIS.Controller.GetStateName_399]"
+
+ STATE_400: "$VICTORY_POINTS_6124$"
+ STATE_400_RENAME: "[THIS.Controller.GetStateName_400]"
+
+ STATE_401: "$VICTORY_POINTS_11523$"
+ STATE_401_RENAME: "[THIS.Controller.GetStateName_401]"
+
+ STATE_402: "$VICTORY_POINTS_10164$"
+ STATE_402_RENAME: "[THIS.Controller.GetStateName_402]"
+
+ STATE_403: "$VICTORY_POINTS_1387$"
+ STATE_403_RENAME: "[THIS.Controller.GetStateName_403]"
+
+ STATE_404: "$VICTORY_POINTS_4250$"
+ STATE_404_RENAME: "[THIS.Controller.GetStateName_404]"
+ STATE_404_RUSSIAN: "ﺰﯿﻗﺮﻗ ﭗﺘﺳﺍ"
+
+ STATE_405: "$VICTORY_POINTS_9605$"
+ STATE_405_RENAME: "[THIS.Controller.GetStateName_405]"
+
+ STATE_406: "$VICTORY_POINTS_11455$"
+ STATE_406_RENAME: "[THIS.Controller.GetStateName_406]"
+
+ STATE_407: "$VICTORY_POINTS_1459$"
+ STATE_407_RENAME: "[THIS.Controller.GetStateName_407]"
+
+ STATE_408: "$VICTORY_POINTS_957$"
+ STATE_408_RENAME: "[THIS.Controller.GetStateName_408]"
+
+ STATE_409: "$VICTORY_POINTS_12189$"
+ STATE_409_RENAME: "[THIS.Controller.GetStateName_409]"
+
+ STATE_410: "ﻥﺎﺘﺴﯿﺳ"
+ STATE_410_RENAME: "[THIS.Controller.GetStateName_410]"
+ STATE_410_PERSIAN: "ﻥﺎﺘﺴﯿﺳ"
+
+ STATE_411: "$VICTORY_POINTS_2026$"
+ STATE_411_RENAME: "[THIS.Controller.GetStateName_411]"
+
+ STATE_412: "ﺱﺭﺎﻓ"
+ STATE_412_RENAME: "[THIS.Controller.GetStateName_412]"
+ STATE_412_PERSIAN: "ﺱﺭﺎﻓ"
+ STATE_412_SYRIAC: "ﻪﯾﺎﺳﺭﺎﭘ ﺖﺑ"
+
+ STATE_413: "ﻥﺎﺘﺳﺯﻮﺧ"
+ STATE_413_RENAME: "[THIS.Controller.GetStateName_413]"
+ STATE_413_ARABIC: "ﻥﺎﺘﺳﺯﻮﺧ"
+ STATE_413_PERSIAN: "ﻥﺎﺘﺳﺯﻮﺧ"
+ STATE_413_SYRIAC: "ﯼﺎﺿﻮﻫ ﺖﺑ"
+ STATE_413_TURKISH: "ﻥﺎﺘﺳﺯﻮﺧ"
+
+ STATE_414: "$VICTORY_POINTS_10913$"
+ STATE_414_RENAME: "[THIS.Controller.GetStateName_414]"
+
+ STATE_415: "$VICTORY_POINTS_4893$"
+ STATE_415_RENAME: "[THIS.Controller.GetStateName_415]"
+
+ STATE_416: "ﻥﺎﺳﺍﺮﺧ"
+ STATE_416_RENAME: "[THIS.Controller.GetStateName_416]"
+ STATE_416_PERSIAN: "ﻥﺎﺳﺍﺮﺧ"
+
+ STATE_417: "$VICTORY_POINTS_7604$"
+ STATE_417_RENAME: "[THIS.Controller.GetStateName_417]"
+
+ STATE_418: "$VICTORY_POINTS_12333$"
+ STATE_418_RENAME: "[THIS.Controller.GetStateName_418]"
+
+ STATE_419: "$VICTORY_POINTS_1896$"
+ STATE_419_RENAME: "[THIS.Controller.GetStateName_419]"
+
+ STATE_420: "ﻥﺍﺭﺪﻧﺯﺎﻣ"
+ STATE_420_RENAME: "[THIS.Controller.GetStateName_420]"
+ STATE_420_PERSIAN: "ﻥﺍﺭﺪﻧﺯﺎﻣ"
+
+ STATE_421: "$VICTORY_POINTS_12773$"
+ STATE_421_RENAME: "[THIS.Controller.GetStateName_421]"
+
+ STATE_422: "$VICTORY_POINTS_7260$"
+ STATE_422_RENAME: "[THIS.Controller.GetStateName_422]"
+
+ STATE_423: "$VICTORY_POINTS_1409$"
+ STATE_423_RENAME: "[THIS.Controller.GetStateName_423]"
+
+ STATE_424: "ﺍﺭﺪﻧﺁ"
+ STATE_424_RENAME: "[THIS.Controller.GetStateName_424]"
+ STATE_424_INDIAN: "ﺍﺭﺪﻧﺁ"
+
+ STATE_425: "$VICTORY_POINTS_4344$"
+ STATE_425_RENAME: "[THIS.Controller.GetStateName_425]"
+
+ STATE_426: "ﺎﺴﯾﺭﻭﺍ"
+ STATE_426_RENAME: "[THIS.Controller.GetStateName_426]"
+ STATE_426_INDIAN: "ﺎﺴﯾﺭﻭﺍ"
+
+ STATE_427: "$VICTORY_POINTS_8087$"
+ STATE_427_RENAME: "[THIS.Controller.GetStateName_427]"
+
+ STATE_428: "ﺕﺍﺮﺠﮔ"
+ STATE_428_RENAME: "[THIS.Controller.GetStateName_428]"
+ STATE_428_INDIAN: "ﺕﺍﺮﺠﮔ"
+
+ STATE_429: "$VICTORY_POINTS_1349$"
+ STATE_429_RENAME: "[THIS.Controller.GetStateName_429]"
+
+ STATE_430: "ﯽﻗﺮﺷ ﻝﺎﮕﻨﺑ"
+ STATE_430_RENAME: "[THIS.Controller.GetStateName_430]"
+ STATE_430_INDIAN: "ﻝﺎﮕﻨﺑ ﯼﻭﺭﻮﭘ"
+
+ STATE_431: "ﯽﺑﺮﻏ ﻝﺎﮕﻨﺑ"
+ STATE_431_RENAME: "[THIS.Controller.GetStateName_431]"
+ STATE_431_INDIAN: "ﻝﺎﮕﻨﺑ ﻢﯿﭽﺷﺎﭘ"
+
+ STATE_432: "ﻡﺎﺳﺁ"
+ STATE_432_RENAME: "[THIS.Controller.GetStateName_432]"
+ STATE_432_INDIAN: "ﻡﺎﺳﺁ"
+
+ STATE_433: "ﺎﻧﺎﺗﻮﭙﺟﺍﺭ"
+ STATE_433_RENAME: "[THIS.Controller.GetStateName_433]"
+
+ STATE_434: "ﺭﻮﭙﯿﻧﺎﻣ"
+ STATE_434_RENAME: "[THIS.Controller.GetStateName_434]"
+
+ STATE_435: "ﺭﺎﻬﯿﺑ"
+ STATE_435_RENAME: "[THIS.Controller.GetStateName_435]"
+ STATE_435_INDIAN: "ﺭﺎﻬﯿﺑ"
+
+ STATE_436: "$VICTORY_POINTS_10401$"
+ STATE_436_RENAME: "[THIS.Controller.GetStateName_436]"
+
+ STATE_437: "ﯼﺰﮐﺮﻣ ﯼﺎﻫﺖﻟﺎﯾﺍ"
+ STATE_437_RENAME: "[THIS.Controller.GetStateName_437]"
+ STATE_437_INDIAN: "ﺖﻧﺍﺮﭘ ﺎﯾﺩﺎﻣ"
+
+ STATE_438: "ﺩﻭﺍ"
+ STATE_438_RENAME: "[THIS.Controller.GetStateName_438]"
+ STATE_438_INDIAN: "ﺩﻭﺍ"
+
+ STATE_439: "$VICTORY_POINTS_2086$"
+ STATE_439_RENAME: "[THIS.Controller.GetStateName_439]"
+
+ STATE_440: "ﯽﻗﺮﺷ ﺏﺎﺠﻨﭘ"
+ STATE_440_RENAME: "[THIS.Controller.GetStateName_440]"
+ STATE_440_INDIAN: "ﺏﺎﺠﻨﭘ ﯼﻭﺭﻮﭘ"
+
+ STATE_441: "ﺮﯿﻤﺸﮐ"
+ STATE_441_RENAME: "[THIS.Controller.GetStateName_441]"
+ STATE_441_INDIAN: "ﺮﯿﻤﺸﮐ"
+
+ STATE_442: "$VICTORY_POINTS_12717$"
+ STATE_442_RENAME: "[THIS.Controller.GetStateName_442]"
+
+ STATE_443: "ﺪﻨﺳ"
+ STATE_443_RENAME: "[THIS.Controller.GetStateName_443]"
+
+ STATE_444: "ﻥﺎﺘﺴﭼﻮﻠﺑ"
+ STATE_444_RENAME: "[THIS.Controller.GetStateName_444]"
+ STATE_444_INDIAN: "ﻥﺎﺘﺴﭼﻮﻠﺑ"
+
+ STATE_445: "$VICTORY_POINTS_5105$"
+ STATE_445_RENAME: "[THIS.Controller.GetStateName_445]"
+
+ STATE_446: "$VICTORY_POINTS_7011$"
+ STATE_446_RENAME: "[THIS.Controller.GetStateName_446]"
+
+ STATE_447: "$VICTORY_POINTS_4076$"
+ STATE_447_RENAME: "[THIS.Controller.GetStateName_447]"
+
+ STATE_448: "$VICTORY_POINTS_1149$"
+ STATE_448_RENAME: "[THIS.Controller.GetStateName_448]"
+ STATE_448_ITALIAN: "ﺎﯿﻧﺎﻄﯿﻟﻮﭙﯾﺮﺗ"
+ STATE_448_TURKISH: "ﺏﺮﻏ ﺲﻠﺑﺍﺮﻃ"
+
+ STATE_449: "ﺎﭙﻣﺎﭘ ﻻ"
+ STATE_449_RENAME: "[THIS.Controller.GetStateName_449]"
+
+ STATE_450: "$VICTORY_POINTS_11954$"
+ STATE_450_RENAME: "[THIS.Controller.GetStateName_450]"
+
+ STATE_451: "$VICTORY_POINTS_1127$"
+ STATE_451_RENAME: "[THIS.Controller.GetStateName_451]"
+
+ STATE_452: "ﯽﺒﯿﻟ ﺕﻼﻓ"
+ STATE_452_RENAME: "[THIS.Controller.GetStateName_452]"
+ STATE_452_ARABIC: "ﻪﻓﺪﻟﺍ"
+ STATE_452_TURKISH: "ﯽﺒﯿﻟ ﺕﻼﻓ"
+
+ STATE_453: "ﺎﻨﯿﺳ"
+ STATE_453_RENAME: "[THIS.Controller.GetStateName_453]"
+ STATE_453_ARABIC: "ﺎﻨﯿﺳ"
+ STATE_453_TURKISH: "ﺎﻨﯿﺳ"
+
+ STATE_454: "$VICTORY_POINTS_1086$"
+ STATE_454_RENAME: "[THIS.Controller.GetStateName_454]"
+
+ STATE_455: "ﮎﺮﮐ"
+ STATE_455_RENAME: "[THIS.Controller.GetStateName_455]"
+ STATE_455_ARABIC: "ﮎﺮﮑﻟﺍ"
+ STATE_455_SYRIAC: "ﺎﮐﺮﮐ"
+ STATE_455_TURKISH: "ﮎﺮﮐ"
+
+ STATE_456: "$VICTORY_POINTS_11999$"
+ STATE_456_RENAME: "[THIS.Controller.GetStateName_456]"
+
+ STATE_457: "ﯽﻗﺮﺷ ﯼﺍﺮﺤﺻ"
+ STATE_457_RENAME: "[THIS.Controller.GetStateName_457]"
+ STATE_457_ARABIC: "ﯽﻗﺮﺷ ﯼﺍﺮﺤﺻ"
+ STATE_457_TURKISH: "ﯽﻗﺮﺷ ﯼﺍﺮﺤﺻ"
+
+ STATE_458: "$VICTORY_POINTS_11969$"
+ STATE_458_RENAME: "[THIS.Controller.GetStateName_458]"
+
+ STATE_459: "$VICTORY_POINTS_1145$"
+ STATE_459_RENAME: "[THIS.Controller.GetStateName_459]"
+
+ STATE_460: "$VICTORY_POINTS_12051$"
+ STATE_460_RENAME: "[THIS.Controller.GetStateName_460]"
+
+ STATE_461: "ﯼﺰﮐﺮﻣ ﺶﮐﺍﺮﻣ"
+ STATE_461_RENAME: "[THIS.Controller.GetStateName_461]"
+ STATE_461_ARABIC: "ﯼﺰﮐﺮﻣ ﺶﮐﺍﺮﻣ"
+
+ STATE_462: "ﺶﮐﺍﺮﻣ ﯽﺑﺮﻏ ﺏﻮﻨﺟ"
+ STATE_462_RENAME: "[THIS.Controller.GetStateName_462]"
+ STATE_462_ARABIC: "ﺯﻮﺤﻟﺍ ﻭ ﺱﻮﺳ"
+
+ STATE_463: "ﺎﮑﺳﻻﺁ"
+ STATE_463_RENAME: "[THIS.Controller.GetStateName_463]"
+ STATE_463_JAPANESE: "ﺎﮑﺳﻻﺁ"
+ STATE_463_RUSSIAN: "ﺎﮑﺳﻻﺁ"
+
+ STATE_464: "ﺎﯿﺷﻮﮑﺳﺍ ﺍﻮﻧ"
+ STATE_464_RENAME: "[THIS.Controller.GetStateName_464]"
+
+ STATE_465: "ﮏﯾﻭﺰﻧﺍﺮﺑﻮﯿﻧ"
+ STATE_465_RENAME: "[THIS.Controller.GetStateName_465]"
+
+ STATE_466: "ﻪﻨﮕﺳ"
+ STATE_466_RENAME: "[THIS.Controller.GetStateName_466]"
+
+ STATE_467: "ﺎﺑﻮﺘﯿﻧﺎﻣ"
+ STATE_467_RENAME: "[THIS.Controller.GetStateName_467]"
+
+ STATE_468: "ﺲﻧﺭﻻ ﺖﻨﺳ"
+ STATE_468_RENAME: "[THIS.Controller.GetStateName_468]"
+ STATE_468_FRENCH: "ﺲﻧﺭﻻ ﺖﻨﺳ"
+
+ STATE_469: "ﻥﺍﻮﭼﺎﮑﺳﺎﺳ"
+ STATE_469_RENAME: "[THIS.Controller.GetStateName_469]"
+
+ STATE_470: "ﺎﺗﺮﺒﻟﺁ"
+ STATE_470_RENAME: "[THIS.Controller.GetStateName_470]"
+
+ STATE_471: "ﻥﺎﮐﻮﯾ"
+ STATE_471_RENAME: "[THIS.Controller.GetStateName_471]"
+
+ STATE_472: "ﺕﻭﻭﺎﻧﻮﻧ"
+ STATE_472_RENAME: "[THIS.Controller.GetStateName_472]"
+
+ STATE_473: "ﺎﯿﺒﻤﻠﮐ ﺶﯿﺘﯾﺮﺑ"
+ STATE_473_RENAME: "[THIS.Controller.GetStateName_473]"
+
+ STATE_474: "ﻥﺎﺗﺎﮐﻮﯾ"
+ STATE_474_RENAME: "[THIS.Controller.GetStateName_474]"
+
+ STATE_475: "ﺱﺎﭘﺎﯿﭼ"
+ STATE_475_RENAME: "[THIS.Controller.GetStateName_475]"
+
+ STATE_476: "$VICTORY_POINTS_13451$"
+ STATE_476_RENAME: "[THIS.Controller.GetStateName_476]"
+
+ STATE_477: "$VICTORY_POINTS_12810$"
+ STATE_477_RENAME: "[THIS.Controller.GetStateName_477]"
+
+ STATE_478: "ﻮﮑﺴﯿﻟﺎﺧ"
+ STATE_478_RENAME: "[THIS.Controller.GetStateName_478]"
+
+ STATE_479: "ﺱﺎﭙﯿﻟﻮﺋﺎﻣﺎﺗ"
+ STATE_479_RENAME: "[THIS.Controller.GetStateName_479]"
+
+ STATE_480: "ﻼﯾﻭﺍﻮﮐ"
+ STATE_480_RENAME: "[THIS.Controller.GetStateName_480]"
+
+ STATE_481: "$VICTORY_POINTS_12804$"
+ STATE_481_RENAME: "[THIS.Controller.GetStateName_481]"
+
+ STATE_482: "$VICTORY_POINTS_2037$"
+ STATE_482_RENAME: "[THIS.Controller.GetStateName_482]"
+
+ STATE_483: "ﺍﺭﻮﻧﻮﺳ"
+ STATE_483_RENAME: "[THIS.Controller.GetStateName_483]"
+
+ STATE_484: "ﯽﻠﻔﺳ ﯼﺎﯿﻧﺮﻔﯿﻟﺎﮐ"
+ STATE_484_RENAME: "[THIS.Controller.GetStateName_484]"
+ STATE_484_SPANISH: "ﺎﯿﻧﺮﻔﯿﻟﺎﮐ ﺎﺧﺎﺑ"
+
+ STATE_485: "ﻭﺭﺮﮔ"
+ STATE_485_RENAME: "[THIS.Controller.GetStateName_485]"
+
+ STATE_486: "ﺎﺘﻣ"
+ STATE_486_RENAME: "[THIS.Controller.GetStateName_486]"
+
+ STATE_487: "ﺯﻭﺮﮐ ﺎﺘﻧﺎﺳ"
+ STATE_487_RENAME: "[THIS.Controller.GetStateName_487]"
+ STATE_487_AYMARA: "ﺯﻭﺮﮐ ﺎﺘﻧﺎﺳ"
+
+ STATE_488: "$VICTORY_POINTS_6626$"
+ STATE_488_RENAME: "[THIS.Controller.GetStateName_488]"
+
+ STATE_489: "ﺎﯿﻟﻭﺯ"
+ STATE_489_RENAME: "[THIS.Controller.GetStateName_489]"
+
+ STATE_490: "ﺍﺯﺎﺘﺳﺎﭘ"
+ STATE_490_RENAME: "[THIS.Controller.GetStateName_490]"
+ STATE_490_QUECHUA: "ﺍﺯﺎﺘﺳﺎﭘ"
+
+ STATE_491: "ﻮﺗﺭﻮﻟ"
+ STATE_491_RENAME: "[THIS.Controller.GetStateName_491]"
+ STATE_491_QUECHUA: "ﻮﺗﺭﻮﻟ"
+
+ STATE_492: "$VICTORY_POINTS_13674$"
+ STATE_492_RENAME: "[THIS.Controller.GetStateName_492]"
+
+ STATE_493: "ﺐﯿﺋﺍﺭﺎﮐ"
+ STATE_493_RENAME: "[THIS.Controller.GetStateName_493]"
+
+ STATE_494: "$VICTORY_POINTS_5166$"
+ STATE_494_RENAME: "[THIS.Controller.GetStateName_494]"
+
+ STATE_495: "ﺱﺎﻧﻭﺯﺎﻣﺁ"
+ STATE_495_RENAME: "[THIS.Controller.GetStateName_495]"
+
+ STATE_496: "ﺲﯾﺍﺮﮔ ﺱﺎﻨﯿﻣ"
+ STATE_496_RENAME: "[THIS.Controller.GetStateName_496]"
+
+ STATE_497: "ﯼﻭﺎﯿﭘ"
+ STATE_497_RENAME: "[THIS.Controller.GetStateName_497]"
+
+ STATE_498: "ﻞﯾﺯﺮﺑ ﯽﻗﺮﺷ ﻝﺎﻤﺷ"
+ STATE_498_RENAME: "[THIS.Controller.GetStateName_498]"
+ STATE_498_PORTUGUESE: "ﻪﺘﺴﻫﺩﺭﻮﻧ"
+
+ STATE_499: "ﺎﯿﻫﺎﺑ"
+ STATE_499_RENAME: "[THIS.Controller.GetStateName_499]"
+
+ STATE_500: "$VICTORY_POINTS_10980$"
+ STATE_500_RENAME: "[THIS.Controller.GetStateName_500]"
+
+ STATE_501: "$VICTORY_POINTS_10513$"
+ STATE_501_RENAME: "[THIS.Controller.GetStateName_501]"
+
+ STATE_502: "ﻝﻮﺳ ﻭﺩ ﻩﺪﻧﺍﺮﮔ ﻮﯾﺭ"
+ STATE_502_RENAME: "[THIS.Controller.GetStateName_502]"
+
+ STATE_503: "ﺎﻧﺍﺭﺎﭘ"
+ STATE_503_RENAME: "[THIS.Controller.GetStateName_503]"
+
+ STATE_504: "$VICTORY_POINTS_13251$"
+ STATE_504_RENAME: "[THIS.Controller.GetStateName_504]"
+
+ STATE_505: "$VICTORY_POINTS_13268$"
+ STATE_505_RENAME: "[THIS.Controller.GetStateName_505]"
+
+ STATE_506: "$VICTORY_POINTS_12994$"
+ STATE_506_RENAME: "[THIS.Controller.GetStateName_506]"
+
+ STATE_507: "ﻥﻻﮊﺎﻣ"
+ STATE_507_RENAME: "[THIS.Controller.GetStateName_507]"
+
+ STATE_508: "$VICTORY_POINTS_8216$"
+ STATE_508_RENAME: "[THIS.Controller.GetStateName_508]"
+
+ STATE_509: "$VICTORY_POINTS_5143$"
+ STATE_509_RENAME: "[THIS.Controller.GetStateName_509]"
+
+ STATE_510: "ﺎﯿﻣﺎﺗﻮﭘﻭﺰﻣ ﻻ"
+ STATE_510_RENAME: "[THIS.Controller.GetStateName_510]"
+
+ STATE_511: "$VICTORY_POINTS_8215$"
+ STATE_511_RENAME: "[THIS.Controller.GetStateName_511]"
+
+ STATE_512: "ﺕﻮﺑﻮﭼ"
+ STATE_512_RENAME: "[THIS.Controller.GetStateName_512]"
+
+ STATE_513: "ﯽﺑﻮﻨﺟ ﺮﯾﺍﺰﺠﻟﺍ"
+ STATE_513_RENAME: "[THIS.Controller.GetStateName_513]"
+ STATE_513_ARABIC: "ﺮﯾﺍﺰﺠﻟﺍ ﺏﻮﻨﺟ"
+ STATE_513_FRENCH: "ﯽﺑﻮﻨﺟ ﯼﺎﻫﻭﺮﻤﻠﻗ"
+ STATE_513_TURKISH: "ﯽﺑﻮﻨﺟ ﻖﻃﺎﻨﻣ"
+
+ STATE_514: "ﺍﺮﺻ"
+ STATE_514_RENAME: "[THIS.Controller.GetStateName_514]"
+ STATE_514_ARABIC: "ﺀﺍﺮﺤﺼﻟﺍ"
+ STATE_514_TURKISH: "ﺍﺮﺻ"
+
+ STATE_515: "ﺩﺎﭼ"
+ STATE_515_RENAME: "[THIS.Controller.GetStateName_515]"
+ STATE_515_FRENCH: "ﺩﺎﭼ"
+
+ STATE_516: "ﺮﯿﻤﯾﺎﺗ"
+ STATE_516_RENAME: "[THIS.Controller.GetStateName_516]"
+
+ STATE_517: "ﺎﯾﺭﻮﺘﮑﯾﻭ"
+ STATE_517_RENAME: "[THIS.Controller.GetStateName_517]"
+
+ STATE_518: "ﺎﯿﻧﺎﻤﺳﺎﺗ"
+ STATE_518_RENAME: "[THIS.Controller.GetStateName_518]"
+
+ STATE_519: "ﯽﺑﻮﻨﺟ ﯼﺎﯿﻟﺍﺮﺘﺳﺍ"
+ STATE_519_RENAME: "[THIS.Controller.GetStateName_519]"
+
+ STATE_520: "ﯽﻟﺎﻤﺷ ﻭﺮﻤﻠﻗ"
+ STATE_520_RENAME: "[THIS.Controller.GetStateName_520]"
+ STATE_520_INDONESIAN: "ﻪﮔﺭﺎﻣ"
+
+ STATE_521: "ﯽﺑﻮﻨﺟ ﺪﻨﻟﺰﻨﯿﺋﻮﮐ"
+ STATE_521_RENAME: "[THIS.Controller.GetStateName_521]"
+
+ STATE_522: "ﯽﺑﺮﻏ ﯼﺎﯿﻟﺍﺮﺘﺳﺍ"
+ STATE_522_RENAME: "[THIS.Controller.GetStateName_522]"
+ STATE_522_INDONESIAN: "ﺍﻭﺎﺟ ﻮﯾﺎﮐ"
+
+ STATE_523: "ﯽﺑﻮﻨﺟ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_523_RENAME: "[THIS.Controller.GetStateName_523]"
+ STATE_523_DUTCH: "ﯽﺑﻮﻨﺟ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_523_GERMAN: "ﯽﻗﺮﺷ ﺏﻮﻨﺟ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_523_INDONESIAN: "ﺍﺭﺎﮕﻨﺗ ﻥﺎﯾﺮﯾﺍ"
+ STATE_523_JAPANESE: "ﺎﯿﻨﯿﮔ ﻮﯿﻧ ﻮﺘﻧﺎﻧ"
+
+ STATE_524: "ﻥﺍﻮﯾﺎﺗ"
+ STATE_524_RENAME: "[THIS.Controller.GetStateName_524]"
+
+ STATE_525: "ﯽﮕﮕﻧﻮﯿﮔ"
+ STATE_525_RENAME: "[THIS.Controller.GetStateName_525]"
+ STATE_525_CHINESE: "ﯽﺠﮕﻨﯿﺟ"
+ STATE_525_JAPANESE: "ﯽﮑﯿﮐ"
+
+ STATE_526: "ﻮﯿﮐﻮﯾﺭ ﺮﯾﺍﺰﺟ"
+ STATE_526_RENAME: "[THIS.Controller.GetStateName_526]"
+ STATE_526_CHINESE: "ﻮﺋﺍﺪﻧﻮﺷ ﻮﯿﮐﻮﯿﻟ"
+ STATE_526_JAPANESE: "ﻮﺗﻮﺷ ﻮﯿﮐﻮﯾﺭ"
+
+ STATE_527: "ﻮﺌﺴﮕﻧﺎﯾ"
+ STATE_527_RENAME: "[THIS.Controller.GetStateName_527]"
+ STATE_527_CHINESE: "ﯽﺸﮕﻧﺎﯿﻟ"
+ STATE_527_JAPANESE: "ﯼﺎﺳﻮﯾﺭ"
+
+ STATE_528: "ﯽﻟﺎﻤﺷ ﯼﻮﺷﻮﯿﮐ"
+ STATE_528_RENAME: "[THIS.Controller.GetStateName_528]"
+ STATE_528_JAPANESE: "ﻮﺷﻮﯿﮐ-ﺎﺘﯿﮐ"
+
+ STATE_529: "ﻮﯿﻧﺎﺳ"
+ STATE_529_RENAME: "[THIS.Controller.GetStateName_529]"
+ STATE_529_JAPANESE: "ﻮﯿﻧﺎﺳ"
+
+ STATE_530: "ﻮﮐﻮﮑﯿﺷ"
+ STATE_530_RENAME: "[THIS.Controller.GetStateName_530]"
+
+ STATE_531: "ﯼﺎﺴﻧﺎﮐ"
+ STATE_531_RENAME: "[THIS.Controller.GetStateName_531]"
+
+ STATE_532: "ﯼﺎﮐﻮﺗ"
+ STATE_532_RENAME: "[THIS.Controller.GetStateName_532]"
+ STATE_532_JAPANESE: "ﯼﺎﮐﻮﺗ"
+
+ STATE_533: "ﯽﺑﻮﻨﺟ ﻮﮐﻮﻫﻮﺗ"
+ STATE_533_RENAME: "[THIS.Controller.GetStateName_533]"
+ STATE_533_JAPANESE: "ﻮﮐﻮﻫﻮﺗ-ﯽﻣﺎﻨﯿﻣ"
+
+ STATE_534: "$VICTORY_POINTS_1117$"
+ STATE_534_RENAME: "[THIS.Controller.GetStateName_534]"
+
+ STATE_535: "ﻮﮑﯾﺭﻮﮐﻮﻫ"
+ STATE_535_RENAME: "[THIS.Controller.GetStateName_535]"
+
+ STATE_536: "ﻭﺪﯾﺎﮐﻮﻫ"
+ STATE_536_RENAME: "[THIS.Controller.GetStateName_536]"
+ STATE_536_JAPANESE: "ﻭﺪﯾﺎﮐﻮﻫ"
+ STATE_536_RUSSIAN: "ﮏﺴﻓﻭﺰﯾ"
+
+ STATE_537: "ﯽﺑﻮﻨﺟ ﻦﯿﻟﺎﺧﺎﺳ"
+ STATE_537_RENAME: "[THIS.Controller.GetStateName_537]"
+ STATE_537_CHINESE: "ﻮﺋﺍﺩﻪﯾﻮﮐ ﻥﺎﻧ"
+ STATE_537_JAPANESE: "ﻮﺗﻮﻓﺍﺭﺎﮐ-ﯽﻣﺎﻨﯿﻣ"
+ STATE_537_RUSSIAN: "ﻦﯿﻟﺎﺧﺎﺳ ﯽﻧﮊﻮﯾ"
+
+ STATE_538: "ﺎﭘﺁﻮﭼ"
+ STATE_538_RENAME: "[THIS.Controller.GetStateName_538]"
+ STATE_538_GERMAN: "ﺎﭘﺁﻮﭼ"
+
+ STATE_539: "ﻦﺑﺎﮔ"
+ STATE_539_RENAME: "[THIS.Controller.GetStateName_539]"
+ STATE_539_GERMAN: "ﻦﺑﺎﮔ"
+
+ STATE_540: "$VICTORY_POINTS_8248$"
+ STATE_540_RENAME: "[THIS.Controller.GetStateName_540]"
+ STATE_540_PORTUGUESE: "ﺍﺪﻧﺁﻮﻟ"
+
+ STATE_541: "ﺪﻨﻟﺍﺭﺎﻣﺍﺩ"
+ STATE_541_RENAME: "[THIS.Controller.GetStateName_541]"
+
+ STATE_542: "ﺪﻨﻟﺎﻧﺍﻮﭽﺑ"
+ STATE_542_RENAME: "[THIS.Controller.GetStateName_542]"
+ STATE_542_BOER: "ﺪﻨﻟﻼﺘﺳﺍ"
+ STATE_542_SOUTH_AFRICAN: "ﺎﻧﺍﻮﺴﺗﻮﺑ"
+
+ STATE_543: "ﺭﺎﮑﺳﺎﮔﺍﺩﺎﻣ"
+ STATE_543_RENAME: "[THIS.Controller.GetStateName_543]"
+ STATE_543_GERMAN: "ﺭﺎﮑﺳﺎﮔﺍﺩﺎﻣ"
+
+ STATE_544: "$VICTORY_POINTS_2123$"
+ STATE_544_RENAME: "[THIS.Controller.GetStateName_544]"
+
+ STATE_545: "ﺎﯾﺯﺩﻭﺭ"
+ STATE_545_RENAME: "[THIS.Controller.GetStateName_545]"
+ STATE_545_SOUTH_AFRICAN: "ﺎﭘﺎﺗﻮﻣﻮﻧﻮﻣ"
+
+ STATE_546: "$VICTORY_POINTS_12911$"
+ STATE_546_RENAME: "[THIS.Controller.GetStateName_546]"
+
+ STATE_547: "ﺎﯿﻨﮐ"
+ STATE_547_RENAME: "[THIS.Controller.GetStateName_547]"
+ STATE_547_GERMAN: "ﺎﯿﻨﮐ"
+
+ STATE_548: "ﺍﺪﻧﺎﮔﻭﺍ"
+ STATE_548_RENAME: "[THIS.Controller.GetStateName_548]"
+
+ STATE_549: "ﺎﯿﻠﻋ ﻞﯿﻧ"
+ STATE_549_RENAME: "[THIS.Controller.GetStateName_549]"
+ STATE_549_ARABIC: "ﺎﯿﻠﻋ ﻞﯿﻧ"
+ STATE_549_TURKISH: "ﺎﯿﻠﻋ ﻞﯿﻧ"
+
+ STATE_550: "ﻩﺮﺘﯾﺭﺍ"
+ STATE_550_RENAME: "[THIS.Controller.GetStateName_550]"
+ STATE_550_ETHIOPIAN: "ﻩﺮﺘﯾﺭﺍ"
+
+ STATE_551: "$VICTORY_POINTS_12806$"
+ STATE_551_RENAME: "[THIS.Controller.GetStateName_551]"
+
+ STATE_552: "ﯽﺑﺮﻏ ﯼﺍﺮﺤﺻ"
+ STATE_552_RENAME: "[THIS.Controller.GetStateName_552]"
+ STATE_552_ARABIC: "ﯽﺑﺮﻏ ﯼﺍﺮﺤﺻ"
+ STATE_552_TURKISH: "ﯽﺑﺮﻏ ﯼﺍﺮﺤﺻ"
+
+ STATE_553: "$VICTORY_POINTS_792$"
+ STATE_553_RENAME: "[THIS.Controller.GetStateName_553]"
+
+ STATE_554: "$VICTORY_POINTS_4111$"
+ STATE_554_RENAME: "[THIS.Controller.GetStateName_554]"
+
+ STATE_555: "ﻞﯾﺭﻮﮐ ﺮﯾﺍﺰﺟ"
+ STATE_555_RENAME: "[THIS.Controller.GetStateName_555]"
+ STATE_555_CHINESE: "ﻮﺋﺍﺪﻧﻮﮐ ﻮﺋﺍﺪﻧﺎﯿﭼ"
+ STATE_555_JAPANESE: "ﻮﺗﺭ ﺎﻤﯿﺸﯿﮐ"
+ STATE_555_RUSSIAN: "ﺍﻭﻭﺮﺘﺳﻭﺍ ﻪﯿﮑﺴﻠﯾﺭﻮﮐ"
+
+ STATE_556: "$VICTORY_POINTS_12751$"
+ STATE_556_RENAME: "[THIS.Controller.GetStateName_556]"
+ STATE_556_FRENCH: "ﻪﺴﻧﺍﺮﻓ ﻥﺍﺩﻮﺳ"
+
+ STATE_557: "ﯽﻧﺎﺘﯾﺭﻮﻣ"
+ STATE_557_RENAME: "[THIS.Controller.GetStateName_557]"
+ STATE_557_FRENCH: "ﯽﻧﺎﺘﯾﺭﻮﻣ"
+
+ STATE_558: "ﯽﺑﻮﻨﺟ ﻪﯾﺮﺠﯿﻧ"
+ STATE_558_RENAME: "[THIS.Controller.GetStateName_558]"
+ STATE_558_GERMAN: "ﯽﺑﻮﻨﺟ ﻪﯾﺮﺠﯿﻧ"
+
+ STATE_559: "$VICTORY_POINTS_10928$"
+ STATE_559_RENAME: "[THIS.Controller.GetStateName_559]"
+
+ STATE_560: "$VICTORY_POINTS_12559$"
+ STATE_560_RENAME: "[THIS.Controller.GetStateName_560]"
+
+ STATE_561: "$VICTORY_POINTS_7851$"
+ STATE_561_RENAME: "[THIS.Controller.GetStateName_561]"
+
+ STATE_562: "$VICTORY_POINTS_12518$"
+ STATE_562_RENAME: "[THIS.Controller.GetStateName_562]"
+
+ STATE_563: "$VICTORY_POINTS_1672$"
+ STATE_563_RENAME: "[THIS.Controller.GetStateName_563]"
+
+ STATE_564: "$VICTORY_POINTS_7835$"
+ STATE_564_RENAME: "[THIS.Controller.GetStateName_564]"
+
+ STATE_565: "$VICTORY_POINTS_4868$"
+ STATE_565_RENAME: "[THIS.Controller.GetStateName_565]"
+
+ STATE_566: "$VICTORY_POINTS_4797$"
+ STATE_566_RENAME: "[THIS.Controller.GetStateName_566]"
+
+ STATE_567: "$VICTORY_POINTS_1813$"
+ STATE_567_RENAME: "[THIS.Controller.GetStateName_567]"
+
+ STATE_568: "$VICTORY_POINTS_12691$"
+ STATE_568_RENAME: "[THIS.Controller.GetStateName_568]"
+
+ STATE_569: "$VICTORY_POINTS_7757$"
+ STATE_569_RENAME: "[THIS.Controller.GetStateName_569]"
+
+ STATE_570: "$VICTORY_POINTS_7274$"
+ STATE_570_RENAME: "[THIS.Controller.GetStateName_570]"
+
+ STATE_571: "$VICTORY_POINTS_10696$"
+ STATE_571_RENAME: "[THIS.Controller.GetStateName_571]"
+
+ STATE_572: "$VICTORY_POINTS_9292$"
+ STATE_572_RENAME: "[THIS.Controller.GetStateName_572]"
+
+ STATE_573: "$VICTORY_POINTS_10329$"
+ STATE_573_RENAME: "[THIS.Controller.GetStateName_573]"
+
+ STATE_574: "$VICTORY_POINTS_10641$"
+ STATE_574_RENAME: "[THIS.Controller.GetStateName_574]"
+
+ STATE_575: "$VICTORY_POINTS_7828$"
+ STATE_575_RENAME: "[THIS.Controller.GetStateName_575]"
+
+ STATE_576: "$VICTORY_POINTS_12595$"
+ STATE_576_RENAME: "[THIS.Controller.GetStateName_576]"
+
+ STATE_577: "ﯽﻟﺎﻤﺷ ﻦﯿﻟﺎﺧﺎﺳ"
+ STATE_577_RENAME: "[THIS.Controller.GetStateName_577]"
+ STATE_577_CHINESE: "ﻮﺋﺍﺩﻪﯾﻮﮐ ﯽﺑ"
+ STATE_577_JAPANESE: "ﻮﺗﻮﻓﺍﺭﺎﮐ-ﺎﺘﯿﮐ"
+ STATE_577_RUSSIAN: "ﻦﯿﻟﺎﺧﺎﺳ ﯽﻧﺭﻮﺳ"
+
+ STATE_578: "$VICTORY_POINTS_7789$"
+ STATE_578_RENAME: "[THIS.Controller.GetStateName_578]"
+
+ STATE_579: "$VICTORY_POINTS_12306$"
+ STATE_579_RENAME: "[THIS.Controller.GetStateName_579]"
+
+ STATE_580: "$VICTORY_POINTS_1880$"
+ STATE_580_RENAME: "[THIS.Controller.GetStateName_580]"
+
+ STATE_581: "$VICTORY_POINTS_11537$"
+ STATE_581_RENAME: "[THIS.Controller.GetStateName_581]"
+
+ STATE_582: "$VICTORY_POINTS_4261$"
+ STATE_582_RENAME: "[THIS.Controller.GetStateName_582]"
+
+ STATE_583: "$VICTORY_POINTS_7874$"
+ STATE_583_RENAME: "[THIS.Controller.GetStateName_583]"
+
+ STATE_584: "ﻡﻮﻗﻩﺮﻗ"
+ STATE_584_RENAME: "[THIS.Controller.GetStateName_584]"
+ STATE_584_CENTRAL_ASIAN: "ﻡﻮﻗﻩﺮﻗ"
+ STATE_584_RUSSIAN: "ﺎﯾﺎﮑﺴﯿﭙﺳﺎﮐﺍﺯ ﭗﺘﺳﺍ"
+
+ STATE_585: "$VICTORY_POINTS_3653$"
+ STATE_585_RENAME: "[THIS.Controller.GetStateName_585]"
+
+ STATE_586: "$VICTORY_POINTS_12581$"
+ STATE_586_RENAME: "[THIS.Controller.GetStateName_586]"
+
+ STATE_587: "ﻕﻼﺸﻗﮓﻨﻣ"
+ STATE_587_RENAME: "[THIS.Controller.GetStateName_587]"
+ STATE_587_CENTRAL_ASIAN: "ﻕﻼﺸﻗﮓﻨﻣ"
+
+ STATE_588: "$VICTORY_POINTS_7708$"
+ STATE_588_RENAME: "[THIS.Controller.GetStateName_588]"
+
+ STATE_589: "ﺩﻭﺭﻩﺪﻔﻫ"
+ STATE_589_RENAME: "[THIS.Controller.GetStateName_589]"
+ STATE_589_KAZAKH: "ﻮﺳﯽﺗﮊ"
+ STATE_589_RUSSIAN: "ﺩﻭﺭﻩﺪﻔﻫ"
+
+ STATE_590: "$VICTORY_POINTS_10308$"
+ STATE_590_RENAME: "[THIS.Controller.GetStateName_590]"
+
+ STATE_591: "ﺎﯾﮓﻧﻮﯿﭼ"
+ STATE_591_RENAME: "[THIS.Controller.GetStateName_591]"
+
+ STATE_592: "$VICTORY_POINTS_1047$"
+ STATE_592_RENAME: "[THIS.Controller.GetStateName_592]"
+
+ STATE_593: "$VICTORY_POINTS_12095$"
+ STATE_593_RENAME: "[THIS.Controller.GetStateName_593]"
+
+ STATE_594: "$VICTORY_POINTS_7137$"
+ STATE_594_RENAME: "[THIS.Controller.GetStateName_594]"
+
+ STATE_595: "$VICTORY_POINTS_1138$"
+ STATE_595_RENAME: "[THIS.Controller.GetStateName_595]"
+
+ STATE_596: "$VICTORY_POINTS_7191$"
+ STATE_596_RENAME: "[THIS.Controller.GetStateName_596]"
+
+ STATE_597: "$VICTORY_POINTS_1069$"
+ STATE_597_RENAME: "[THIS.Controller.GetStateName_597]"
+
+ STATE_598: "$VICTORY_POINTS_12067$"
+ STATE_598_RENAME: "[THIS.Controller.GetStateName_598]"
+
+ STATE_599: "$VICTORY_POINTS_10404$"
+ STATE_599_RENAME: "[THIS.Controller.GetStateName_599]"
+
+ STATE_600: "$VICTORY_POINTS_1053$"
+ STATE_600_RENAME: "[THIS.Controller.GetStateName_600]"
+
+ STATE_601: "ﮓﻧﺎﮑﯿﺷ"
+ STATE_601_RENAME: "[THIS.Controller.GetStateName_601]"
+ STATE_601_CHINESE: "ﻥﺎﯿﺒﻧﺍﻮﭼ"
+ STATE_601_TIBETAN: "ﻩﺯﺭﺎﮔ"
+
+ STATE_602: "$VICTORY_POINTS_7097$"
+ STATE_602_RENAME: "[THIS.Controller.GetStateName_602]"
+
+ STATE_603: "$VICTORY_POINTS_10763$"
+ STATE_603_RENAME: "[THIS.Controller.GetStateName_603]"
+
+ STATE_604: "ﻮﺋﺎﺑﺎﺑ"
+ STATE_604_RENAME: "[THIS.Controller.GetStateName_604]"
+ STATE_604_TIBETAN: "ﮓﻧﻮﺧﻮﻣﻥﻭﺯ"
+
+ STATE_605: "$VICTORY_POINTS_4925$"
+ STATE_605_RENAME: "[THIS.Controller.GetStateName_605]"
+
+ STATE_606: "$VICTORY_POINTS_1083$"
+ STATE_606_RENAME: "[THIS.Controller.GetStateName_606]"
+
+ STATE_607: "$VICTORY_POINTS_11931$"
+ STATE_607_RENAME: "[THIS.Controller.GetStateName_607]"
+
+ STATE_608: "$VICTORY_POINTS_9843$"
+ STATE_608_RENAME: "[THIS.Controller.GetStateName_608]"
+
+ STATE_609: "$VICTORY_POINTS_10068$"
+ STATE_609_RENAME: "[THIS.Controller.GetStateName_609]"
+
+ STATE_610: "ﻪﻫﺭ"
+ STATE_610_RENAME: "[THIS.Controller.GetStateName_610]"
+ STATE_610_MONGOLIAN: "ﻞﮔﻥﻮﺌﻟﺎﻫ"
+ STATE_610_RUSSIAN: "ﻪﮐﮊ"
+
+ STATE_611: "$VICTORY_POINTS_6904$"
+ STATE_611_RENAME: "[THIS.Controller.GetStateName_611]"
+
+ STATE_612: "ﻞﮔﻦﯿﻠﯿﺳ"
+ STATE_612_RENAME: "[THIS.Controller.GetStateName_612]"
+ STATE_612_MONGOLIAN: "ﻞﮔ ﻦﯿﻠﯿﺷ"
+ STATE_612_RUSSIAN: "ﻝﻮﻫ-ﻦﯿﻠﯿﺷ"
+
+ STATE_613: "$VICTORY_POINTS_11913$"
+ STATE_613_RENAME: "[THIS.Controller.GetStateName_613]"
+
+ STATE_614: "$VICTORY_POINTS_12043$"
+ STATE_614_RENAME: "[THIS.Controller.GetStateName_614]"
+
+ STATE_615: "$VICTORY_POINTS_12432$"
+ STATE_615_RENAME: "[THIS.Controller.GetStateName_615]"
+
+ STATE_616: "$VICTORY_POINTS_10451$"
+ STATE_616_RENAME: "[THIS.Controller.GetStateName_616]"
+
+ STATE_617: "$VICTORY_POINTS_4709$"
+ STATE_617_RENAME: "[THIS.Controller.GetStateName_617]"
+
+ STATE_618: "ﻥﻮﯾﻮﻓ"
+ STATE_618_RENAME: "[THIS.Controller.GetStateName_618]"
+
+ STATE_619: "$VICTORY_POINTS_10870$"
+ STATE_619_RENAME: "[THIS.Controller.GetStateName_619]"
+
+ STATE_620: "$VICTORY_POINTS_4009$"
+ STATE_620_RENAME: "[THIS.Controller.GetStateName_620]"
+
+ STATE_621: "$VICTORY_POINTS_10424$"
+ STATE_621_RENAME: "[THIS.Controller.GetStateName_621]"
+
+ STATE_622: "ﻦﯿﻟﻮﯾ"
+ STATE_622_RENAME: "[THIS.Controller.GetStateName_622]"
+
+ STATE_623: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﻮﻟ"
+ STATE_623_RENAME: "[THIS.Controller.GetStateName_623]"
+ STATE_623_DUTCH: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﻮﻟ"
+ STATE_623_FILIPINO: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﻮﻟ"
+ STATE_623_GERMAN: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﻮﻟ"
+ STATE_623_INDONESIAN: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﻮﻟ"
+ STATE_623_SPANISH: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﻮﻟ"
+
+ STATE_624: "ﯽﺑﻮﻨﺟ ﻥﻭﺯﻮﻟ"
+ STATE_624_RENAME: "[THIS.Controller.GetStateName_624]"
+ STATE_624_DUTCH: "ﯽﺑﻮﻨﺟ ﻥﻭﺯﻮﻟ"
+ STATE_624_FILIPINO: "ﯽﺑﻮﻨﺟ ﻥﻭﺯﻮﻟ"
+ STATE_624_GERMAN: "ﯽﺑﻮﻨﺟ ﻥﻭﺯﻮﻟ"
+ STATE_624_INDONESIAN: "ﯽﺑﻮﻨﺟ ﻥﻭﺯﻮﻟ"
+ STATE_624_SPANISH: "ﯽﺑﻮﻨﺟ ﻥﻭﺯﻮﻟ"
+
+ STATE_625: "ﯽﻗﺮﺷ ﺱﺎﯾﺎﺴﯾﻭ"
+ STATE_625_RENAME: "[THIS.Controller.GetStateName_625]"
+ STATE_625_FILIPINO: "ﯽﺑﻮﻨﺟ ﺱﺎﯾﺎﺴﯾﻭ"
+
+ STATE_626: "ﻥﺍﻭﻻﺎﭘ"
+ STATE_626_RENAME: "[THIS.Controller.GetStateName_626]"
+ STATE_626_SPANISH: "ﺍﻮﮔﻻﺎﭘ ﻻ"
+
+ STATE_627: "ﻮﺋﺎﻧﺍﺪﻨﯿﻣ"
+ STATE_627_RENAME: "[THIS.Controller.GetStateName_627]"
+
+ STATE_628: "ﯽﺑﺮﻏ ﺱﺎﯾﺎﺴﯾﻭ"
+ STATE_628_RENAME: "[THIS.Controller.GetStateName_628]"
+ STATE_628_DUTCH: "ﯽﺑﺮﻏ ﺱﺎﯾﺎﺴﯾﻭ"
+ STATE_628_FILIPINO: "ﯽﺑﺮﻏ ﺱﺎﯾﺎﺴﯾﻭ"
+ STATE_628_GERMAN: "ﯽﺑﺮﻏ ﺱﺎﯾﺎﺴﯾﻭ"
+ STATE_628_INDONESIAN: "ﯽﺑﺮﻏ ﺱﺎﯾﺎﺴﯾﻭ"
+ STATE_628_SPANISH: "ﯽﺑﺮﻏ ﺱﺎﯾﺎﺴﯾﻭ"
+
+ STATE_629: "ﯽﯾﺍﻭﺎﻫ"
+ STATE_629_RENAME: "[THIS.Controller.GetStateName_629]"
+ STATE_629_HAWAIIAN: "ﯽﯾﺍﻭﺎﻫ"
+ STATE_629_JAPANESE: "ﯽﯾﺍﻭﺎﻫ"
+
+ STATE_630: "ﻥﻮﺘﺴﻧﺎﺟ ﮓﻨﺳﺏﺁ"
+ STATE_630_RENAME: "[THIS.Controller.GetStateName_630]"
+ STATE_630_GERMAN: "ﻥﻮﺘﺴﻧﺎﺟ ﺮﯾﺍﺰﺟ"
+ STATE_630_HAWAIIAN: "ﯽﮑﯿﮐﻮﻣ ﺎﻣﻻﺎﮐ"
+ STATE_630_JAPANESE: "ﻥﻮﺘﺴﻧﺎﺟ ﮓﻨﺳﺏﺁ"
+
+ STATE_631: "ﯼﻭﺪﯿﻣ ﻩﺮﯾﺰﺟ"
+ STATE_631_RENAME: "[THIS.Controller.GetStateName_631]"
+ STATE_631_GERMAN: "ﯼﻭﺪﯿﻣ ﺮﯾﺍﺰﺟ"
+ STATE_631_HAWAIIAN: "ﯽﻧﻼﻬﯿﺋﻮﺋﺎﮐ ﻮﻧﺎﻤﻬﯿﭘ"
+ STATE_631_JAPANESE: "ﯽﮐﻭﺯﺎﻨﯿﻣ ﻩﺮﯾﺰﺟ"
+
+ STATE_632: "ﮏﯾﻭ ﻩﺮﯾﺰﺟ"
+ STATE_632_RENAME: "[THIS.Controller.GetStateName_632]"
+ STATE_632_GERMAN: "ﮏﯾﻭ ﺮﯾﺍﺰﺟ"
+ STATE_632_JAPANESE: "ﺎﻤﯿﺷﯼﺭﻮﺗﻭﺍ"
+
+ STATE_633: "ﻝﺎﺷﺭﺎﻣ ﺮﯾﺍﺰﺟ"
+ STATE_633_RENAME: "[THIS.Controller.GetStateName_633]"
+ STATE_633_GERMAN: "ﻝﺎﺷﺭﺎﻣ ﺮﯾﺍﺰﺟ"
+ STATE_633_JAPANESE: "ﻝﺎﺷﺭﺎﻣ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_634: "ﻥﺎﻤﯿﻠﺳ ﺮﯾﺍﺰﺟ"
+ STATE_634_RENAME: "[THIS.Controller.GetStateName_634]"
+ STATE_634_GERMAN: "ﻥﺎﻤﯿﻠﺳ ﺮﯾﺍﺰﺟ"
+ STATE_634_INDONESIAN: "ﻥﺎﻤﯿﻠﺳ ﺮﯾﺍﺰﺟ"
+ STATE_634_JAPANESE: "ﻥﺎﻤﯿﻠﺳ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_635: "ﺪﯾﺪﺟ ﯼﺎﯿﻧﻭﺪﻟﺎﮐ"
+ STATE_635_RENAME: "[THIS.Controller.GetStateName_635]"
+ STATE_635_FRENCH: "ﺪﯾﺪﺟ ﯼﺎﯿﻧﻭﺪﻟﺎﮐ"
+ STATE_635_GERMAN: "ﺪﯾﺪﺟ ﯼﺎﯿﻧﻭﺪﻟﺎﮐ"
+ STATE_635_INDONESIAN: "ﻮﺗﺍﻮﻧﺍﻭ"
+ STATE_635_JAPANESE: "ﺪﯾﺪﺟ ﯼﺎﯿﻧﻭﺪﻟﺎﮐ"
+
+ STATE_636: "ﯽﺠﯿﻓ"
+ STATE_636_RENAME: "[THIS.Controller.GetStateName_636]"
+ STATE_636_GERMAN: "ﯽﺠﯿﻓ"
+
+ STATE_637: "ﺎﮑﺗﺎﭽﻣﺎﮐ"
+ STATE_637_RENAME: "[THIS.Controller.GetStateName_637]"
+
+ STATE_638: "ﻡﺍﻮﮔ"
+ STATE_638_RENAME: "[THIS.Controller.GetStateName_638]"
+ STATE_638_JAPANESE: "ﺎﻤﯿﺟ-ﺎﯿﻣﻭﺍ"
+ STATE_638_SPANISH: "ﻡﺍﻮﮔ"
+
+ STATE_639: "ﺕﺮﺒﻠﯿﮔ ﺮﯾﺍﺰﺟ"
+ STATE_639_RENAME: "[THIS.Controller.GetStateName_639]"
+ STATE_639_GERMAN: "ﺕﺮﺒﻠﯿﮔ ﺮﯾﺍﺰﺟ"
+ STATE_639_JAPANESE: "ﺕﺮﺒﻠﯿﮔ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_640: "$VICTORY_POINTS_1492$"
+ STATE_640_RENAME: "[THIS.Controller.GetStateName_640]"
+
+ STATE_641: "ﯽﺘﯿﻫﺎﺗ"
+ STATE_641_RENAME: "[THIS.Controller.GetStateName_641]"
+ STATE_641_JAPANESE: "ﯽﺘﯿﻫﺎﺗ"
+
+ STATE_642: "ﺲﮑﯿﻨﯿﻓ ﻩﺮﯾﺰﺟ"
+ STATE_642_RENAME: "[THIS.Controller.GetStateName_642]"
+ STATE_642_GERMAN: "ﺲﮑﯿﻨﯿﻓ ﺮﯾﺍﺰﺟ"
+ STATE_642_JAPANESE: "ﺲﮑﯿﻨﯿﻓ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_643: "ﺲﯿﻟﺍ ﺮﯾﺍﺰﺟ"
+ STATE_643_RENAME: "[THIS.Controller.GetStateName_643]"
+ STATE_643_GERMAN: "ﺲﯿﻟﺍ ﺮﯾﺍﺰﺟ"
+ STATE_643_JAPANESE: "ﺲﯿﻟﺍ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_644: "ﺎﻤﯿﻟﻮﮐ-ﺎﻧﺎﯾ ﺖﺴﭘ ﯼﺎﻫﻦﯿﻣﺯ"
+ STATE_644_RENAME: "[THIS.Controller.GetStateName_644]"
+ STATE_644_RUSSIAN: "ﺎﻤﯿﻟﻮﮐ-ﺎﻧﺎﯾ ﺖﺴﭘ ﯼﺎﻫﻦﯿﻣﺯ"
+
+ STATE_645: "ﺎﻤﯿﺟ ﻭﻮﯾﺍ"
+ STATE_645_RENAME: "[THIS.Controller.GetStateName_645]"
+ STATE_645_JAPANESE: "ﻮﺗ-ﻮﯾﺍ"
+
+ STATE_646: "ﺎﻧﺎﯾﺭﺎﻣ ﺮﯾﺍﺰﺟ"
+ STATE_646_RENAME: "[THIS.Controller.GetStateName_646]"
+ STATE_646_GERMAN: "ﺎﻧﺎﯾﺭﺎﻣ ﺮﯾﺍﺰﺟ"
+ STATE_646_JAPANESE: "ﺎﻧﺎﯾﺭﺎﻣ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+ STATE_646_SPANISH: "ﺎﻧﺎﯾﺭﺎﻣ ﺮﯾﺍﺰﺟ"
+
+ STATE_647: "ﻮﺋﻻﺎﭘ"
+ STATE_647_RENAME: "[THIS.Controller.GetStateName_647]"
+ STATE_647_GERMAN: "ﻮﺋﻻﺎﭘ ﺮﯾﺍﺰﺟ"
+ STATE_647_JAPANESE: "ﻮﺋﻻﺎﭘ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+ STATE_647_SPANISH: "ﺱﻮﮔﺎﭘﻻﺎﮔ ﺮﯾﺍﺰﺟ"
+
+ STATE_648: "ﺱﻮﮐﺭﺎﻣ ﻩﺮﯾﺰﺟ"
+ STATE_648_RENAME: "[THIS.Controller.GetStateName_648]"
+ STATE_648_GERMAN: "ﺱﻮﮐﺭﺎﻣ ﻩﺮﯾﺰﺟ"
+ STATE_648_JAPANESE: "ﺎﻤﯿﺸﯾﺭﻮﺗﯽﻣﺎﻨﯿﻣ"
+
+ STATE_649: "ﺱﻮﮔﺎﭘﻻﺎﮔ ﺮﯾﺍﺰﺟ"
+ STATE_649_RENAME: "[THIS.Controller.GetStateName_649]"
+ STATE_649_SPANISH: "ﺱﻮﮔﺎﭘﻻﺎﮔ ﺮﯾﺍﺰﺟ"
+
+ STATE_650: "$VICTORY_POINTS_6999$"
+ STATE_650_RENAME: "[THIS.Controller.GetStateName_650]"
+
+ STATE_651: "$VICTORY_POINTS_1278$"
+ STATE_651_RENAME: "[THIS.Controller.GetStateName_651]"
+
+ STATE_652: "$VICTORY_POINTS_12128$"
+ STATE_652_RENAME: "[THIS.Controller.GetStateName_652]"
+
+ STATE_653: "$VICTORY_POINTS_1821$"
+ STATE_653_RENAME: "[THIS.Controller.GetStateName_653]"
+
+ STATE_654: "$VICTORY_POINTS_4800$"
+ STATE_654_RENAME: "[THIS.Controller.GetStateName_654]"
+
+ STATE_655: "ﺎﯾﻭﺩﻮﺳ"
+ STATE_655_RENAME: "[THIS.Controller.GetStateName_655]"
+ STATE_655_GERMAN: "ﻥﺍﻭﺍﺩﻮﺳ"
+ STATE_655_LITHUANIAN: "ﺍﻭﻭﺩﻮﺳ"
+ STATE_655_POLISH: "ﮋﯾﻮﭼﺎﯾ"
+ STATE_655_RUSSIAN: "ﺎﯾﻭﻭﺩﻮﺳ"
+
+ STATE_656: "ﺎﺴﺣﺍ"
+ STATE_656_RENAME: "[THIS.Controller.GetStateName_656]"
+ STATE_656_ARABIC: "ﺀﺎﺴﺣﻷﺍ"
+ STATE_656_TURKISH: "ﺎﺴﺣﻻﺍ"
+
+ STATE_657: "$VICTORY_POINTS_7763$"
+ STATE_657_RENAME: "[THIS.Controller.GetStateName_657]"
+
+ STATE_658: "$VICTORY_POINTS_2048$"
+ STATE_658_RENAME: "[THIS.Controller.GetStateName_658]"
+
+ STATE_659: "$VICTORY_POINTS_5074$"
+ STATE_659_RENAME: "[THIS.Controller.GetStateName_659]"
+
+ STATE_660: "ﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ"
+ STATE_660_RENAME: "[THIS.Controller.GetStateName_660]"
+ STATE_660_FRENCH: "ﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ"
+ STATE_660_GERMAN: "ﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ"
+
+ STATE_661: "$VICTORY_POINTS_11865$"
+ STATE_661_RENAME: "[THIS.Controller.GetStateName_661]"
+
+ STATE_662: "ﯽﻟﺎﻤﺷ ﻪﯾﺮﺠﯿﻧ"
+ STATE_662_RENAME: "[THIS.Controller.GetStateName_662]"
+ STATE_662_GERMAN: "ﯽﻟﺎﻤﺷ ﻪﯾﺮﺠﯿﻧ"
+
+ STATE_663: "$VICTORY_POINTS_1060$"
+ STATE_663_RENAME: "[THIS.Controller.GetStateName_663]"
+
+ STATE_664: "$VICTORY_POINTS_6751$"
+ STATE_664_RENAME: "[THIS.Controller.GetStateName_664]"
+
+ STATE_665: "$VICTORY_POINTS_7005$"
+ STATE_665_RENAME: "[THIS.Controller.GetStateName_665]"
+
+ STATE_666: "ﯽﺑﺮﻏ ﺎﯿﻨﺋﻮﺑ"
+ STATE_666_RENAME: "[THIS.Controller.GetStateName_666]"
+ STATE_666_FINNISH: "ﺎﯿﻫﻮﭘﯽﺳﻻ"
+ STATE_666_SWEDISH: "ﻦﺗﻮﺑﺮﺘﺳﻭ"
+
+ STATE_667: "ﺍﻭﺎﺒﻣﻮﺳ ﻭ ﯽﻟﺎﺑ"
+ STATE_667_RENAME: "[THIS.Controller.GetStateName_667]"
+ STATE_667_DUTCH: "ﺍﻭﺎﺒﻣﻮﺳ ﻭ ﯽﻟﺎﺑ"
+ STATE_667_GERMAN: "ﮏﭼﻮﮐ ﺍﺪﻧﻮﺳ ﺮﯾﺍﺰﺟ"
+ STATE_667_INDONESIAN: "ﺍﺭﺎﮕﻨﺗ ﺎﺳﻮﻧ"
+
+ STATE_668: "ﺎﮐﻻﻮﻣ ﺮﯾﺍﺰﺟ"
+ STATE_668_RENAME: "[THIS.Controller.GetStateName_668]"
+ STATE_668_DUTCH: "ﺎﮐﻻﻮﻣ"
+ STATE_668_INDONESIAN: "ﻮﮐﻮﻟﺎﻣ"
+
+ STATE_669: "ﯽﺑﺮﻏ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_669_RENAME: "[THIS.Controller.GetStateName_669]"
+ STATE_669_DUTCH: "ﯽﺑﺮﻏ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_669_GERMAN: "ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_669_INDONESIAN: "ﺍﺭﺎﺗﻭﺍ ﺕﺍﺭﺎﺑ ﻥﺎﯾﺮﯾﺍ"
+ STATE_669_JAPANESE: "ﺎﯿﻨﯿﺟ-ﻮﯿﻧ ﯽﺳﻮﮐﻮﻫ"
+
+ STATE_670: "ﺱﻮﺋﻻ"
+ STATE_670_RENAME: "[THIS.Controller.GetStateName_670]"
+ STATE_670_THAI: "ﻮﺋﻻ"
+
+ STATE_671: "ﻦﯿﮑﻧﻮﺗ"
+ STATE_671_RENAME: "[THIS.Controller.GetStateName_671]"
+ STATE_671_VIETNAMESE: "ﯽﮐ ﮎﺎﺑ"
+
+ STATE_672: "ﺍﺮﺗﺎﻣﻮﺳ ﯽﻗﺮﺷ ﻞﺣﺎﺳ"
+ STATE_672_RENAME: "[THIS.Controller.GetStateName_672]"
+ STATE_672_DUTCH: "ﺍﺮﺗﺎﻣﻮﺳ ﯽﻗﺮﺷ ﻞﺣﺎﺳ"
+ STATE_672_GERMAN: "ﯽﻗﺮﺷ ﺍﺮﺗﺎﻣﻮﺳ"
+ STATE_672_INDONESIAN: "ﺭﻮﻤﯿﺗ ﺍﺮﺗﺎﻣﻮﺳ"
+
+ STATE_673: "ﺲﺒﻠﺳ"
+ STATE_673_RENAME: "[THIS.Controller.GetStateName_673]"
+ STATE_673_INDONESIAN: "ﯽﺳﻭﻻﻮﺳ"
+
+ STATE_674: "ﯼﺰﮐﺮﻣ ﯼﺎﯿﻟﺍﺮﺘﺳﺍ"
+ STATE_674_RENAME: "[THIS.Controller.GetStateName_674]"
+
+ STATE_675: "ﻢﯿﺴﻗ"
+ STATE_675_RENAME: "[THIS.Controller.GetStateName_675]"
+ STATE_675_ARABIC: "ﻢﯿﺼﻘﻟﺍ"
+ STATE_675_TURKISH: "ﻢﯿﺼﻘﻟﺍ"
+
+ STATE_676: "$VICTORY_POINTS_10106$"
+ STATE_676_RENAME: "[THIS.Controller.GetStateName_676]"
+
+ STATE_677: "$VICTORY_POINTS_12473$"
+ STATE_677_RENAME: "[THIS.Controller.GetStateName_677]"
+
+ STATE_678: "ﻥﺎﺘﺴﺑﺮﻋ ﻥﺎﺑﺎﯿﺑ"
+ STATE_678_RENAME: "[THIS.Controller.GetStateName_678]"
+ STATE_678_ARABIC: "ﯽﻟﺎﺨﻟﺍ ﻊﺑﺭ"
+ STATE_678_TURKISH: "ﯽﻟﺎﺨﻟﺍ ﻊﺑﺭ ﯼﺍﺮﺤﺻ"
+
+ STATE_679: "$VICTORY_POINTS_5037$"
+ STATE_679_RENAME: "[THIS.Controller.GetStateName_679]"
+
+ STATE_680: "$VICTORY_POINTS_1088$"
+ STATE_680_RENAME: "[THIS.Controller.GetStateName_680]"
+
+ STATE_681: "ﯽﺑﺮﻏ ﭗﯿﮐ"
+ STATE_681_RENAME: "[THIS.Controller.GetStateName_681]"
+
+ STATE_682: "ﯽﻟﺎﻤﺷ ﯼﻮﯾﺭﺎﺘﻧﺍ"
+ STATE_682_RENAME: "[THIS.Controller.GetStateName_682]"
+
+ STATE_683: "ﺎﯿﺴﺘﯾﺭﻮﮔ"
+ STATE_683_RENAME: "[THIS.Controller.GetStateName_683]"
+ STATE_683_GERMAN: "ﺲﺘﯾﺭﻮﮔ"
+ STATE_683_SLOVENIAN: "ﺎﺴﺘﯾﺭﻮﮔ"
+
+ STATE_684: "ﻦﯿﻟﻭﺭﺎﮐ ﺮﯾﺍﺰﺟ"
+ STATE_684_RENAME: "[THIS.Controller.GetStateName_684]"
+ STATE_684_DUTCH: "ﻦﻨﯿﻟﻭﺭﺎﮐ"
+ STATE_684_GERMAN: "ﻦﻨﯿﻟﻭﺭﺎﮐ"
+ STATE_684_JAPANESE: "ﻮﺗﻮﺷ-ﻦﯾﺭﻭﺭﺎﮐ"
+ STATE_684_SPANISH: "ﻦﯿﻟﻭﺭﺎﮐ ﺮﯾﺍﺰﺟ"
+
+ STATE_685: "ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ"
+ STATE_685_RENAME: "[THIS.Controller.GetStateName_685]"
+ STATE_685_SPANISH: "ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ"
+
+ STATE_686: "ﻮﮑﯾﺭﻮﺗﺭﻮﭘ"
+ STATE_686_RENAME: "[THIS.Controller.GetStateName_686]"
+
+ STATE_687: "ﺍﺭﺍﺮﻣﺩ"
+ STATE_687_RENAME: "[THIS.Controller.GetStateName_687]"
+
+ STATE_688: "ﯽﻟﺎﻤﺷ ﯼﻮﮐﺎﭼ"
+ STATE_688_RENAME: "[THIS.Controller.GetStateName_688]"
+ STATE_688_GUARANI: "ﻮﮐﺎﭼ ﯽﯿﻧﺍﺭﺍﻭ"
+ STATE_688_SPANISH: "ﻝﺎﺋﺭﻮﺑ ﻮﮐﺎﭼ"
+
+ STATE_689: "ﺎﮑﯿﺋﺎﻣﺎﺟ"
+ STATE_689_RENAME: "[THIS.Controller.GetStateName_689]"
+
+ STATE_690: "ﺎﻣﺎﻫﺎﺑ"
+ STATE_690_RENAME: "[THIS.Controller.GetStateName_690]"
+
+ STATE_691: "ﻮﮔﺎﺑﻮﺗ ﻭ ﺩﺍﺪﯿﻨﯾﺮﺗ"
+ STATE_691_RENAME: "[THIS.Controller.GetStateName_691]"
+
+ STATE_692: "ﻩﺎﻨﭘﺩﺎﺑ ﺮﯾﺍﺰﺟ"
+ STATE_692_RENAME: "[THIS.Controller.GetStateName_692]"
+
+ STATE_693: "$VICTORY_POINTS_8059$"
+ STATE_693_RENAME: "[THIS.Controller.GetStateName_693]"
+
+ STATE_694: "ﻪﺴﻧﺍﺮﻓ ﺐﯿﺋﺍﺭﺎﮐ"
+ STATE_694_RENAME: "[THIS.Controller.GetStateName_694]"
+ STATE_694_FRENCH: "ﻪﺴﻧﺍﺮﻓ ﺐﯿﺋﺍﺭﺎﮐ"
+
+ STATE_695: "ﻮﺋﺎﺳﺍﺭﻮﮐ"
+ STATE_695_RENAME: "[THIS.Controller.GetStateName_695]"
+
+ STATE_696: "ﺍﺩﻮﻣﺮﺑ"
+ STATE_696_RENAME: "[THIS.Controller.GetStateName_696]"
+
+ STATE_697: "ﺍﺮﯾﺩﺎﻣ"
+ STATE_697_RENAME: "[THIS.Controller.GetStateName_697]"
+
+ STATE_698: "ﺭﻭﺯﺁ"
+ STATE_698_RENAME: "[THIS.Controller.GetStateName_698]"
+ STATE_698_PORTUGUESE: "ﺭﻭﺯﺁ"
+
+ STATE_699: "ﻭﺭﻭﺍ ﺩ ﻮﯾﺭ"
+ STATE_699_RENAME: "[THIS.Controller.GetStateName_699]"
+ STATE_699_ARABIC: "ﺐﻫﺬﻟﺍ ﯼﺩﺍﻭ"
+ STATE_699_FRENCH: "ﯽﺑﺮﻏ ﯼﺍﺮﺤﺻ"
+
+ STATE_700: "ﻥﻮﺌﻟﺍﺮﯿﺳ"
+ STATE_700_RENAME: "[THIS.Controller.GetStateName_700]"
+
+ STATE_701: "ﻦﯿﭼﺎﮐ"
+ STATE_701_RENAME: "[THIS.Controller.GetStateName_701]"
+ STATE_701_BURMESE: "ﻥﺍﺪﮕﻧﻮﻣ ﮓﻧﻭﺎﭙﻧﻭﻭ"
+ STATE_701_CHINESE: "ﻦﯿﭽﮐ"
+ STATE_701_KACHIN: "ﻭﺍﺪﮕﻧﻮﻣ ﻭﺎﭙﮕﻨﯿﺟ"
+
+ STATE_702: "ﺩﺭﻭ ﭗﯿﮐ"
+ STATE_702_RENAME: "[THIS.Controller.GetStateName_702]"
+ STATE_702_PORTUGUESE: "ﺩﺭﻭ ﭗﯿﮐ"
+
+ STATE_703: "ﻦﺸﻨﺳﺍ"
+ STATE_703_RENAME: "[THIS.Controller.GetStateName_703]"
+
+ STATE_704: "ﻦﻠﻫ ﺖﻨﺳ"
+ STATE_704_RENAME: "[THIS.Controller.GetStateName_704]"
+
+ STATE_705: "$VICTORY_POINTS_13015$"
+ STATE_705_RENAME: "[THIS.Controller.GetStateName_705]"
+
+ STATE_706: "ﻥﻮﯿﻧﻮﺋﺭ"
+ STATE_706_RENAME: "[THIS.Controller.GetStateName_706]"
+ STATE_706_FRENCH: "ﻥﻮﯿﻧﻮﺋﺭ ﻩﺮﯾﺰﺟ"
+
+ STATE_707: "ﺲﯾﺭﻮﻣ"
+ STATE_707_RENAME: "[THIS.Controller.GetStateName_707]"
+ STATE_707_FRENCH: "ﺲﯾﺭﻮﻣ ﻩﺮﯾﺰﺟ"
+
+ STATE_708: "ﺭﻮﻣﻮﮐ"
+ STATE_708_RENAME: "[THIS.Controller.GetStateName_708]"
+ STATE_708_FRENCH: "ﺭﻮﻣﻮﮐ"
+ STATE_708_GERMAN: "ﻥﺭﻮﻣﻮﮐ"
+
+ STATE_709: "ﻞﺸﯿﺳ"
+ STATE_709_RENAME: "[THIS.Controller.GetStateName_709]"
+ STATE_709_GERMAN: "ﻞﺸﯿﺳ"
+
+ STATE_710: "ﺎﯿﺳﺭﺎﮔ ﻮﮕﯾﺩ"
+ STATE_710_RENAME: "[THIS.Controller.GetStateName_710]"
+ STATE_710_JAPANESE: "ﻮﺗ ﺎﯿﺷﺭﺎﮔ ﻮﮕﯾﺩ"
+
+ STATE_711: "ﺱﻮﮐﻮﮐ ﻭ ﺲﻤﺴﯾﺮﮐ"
+ STATE_711_RENAME: "[THIS.Controller.GetStateName_711]"
+
+ STATE_712: "ﻡﻮﻗﻝﺰﯿﻗ"
+ STATE_712_RENAME: "[THIS.Controller.GetStateName_712]"
+ STATE_712_CENTRAL_ASIAN: "ﻡﻮﻗﻝﺰﯿﻗ"
+ STATE_712_RUSSIAN: "ﻒﺳﻭﺮﭘ"
+
+ STATE_713: "$VICTORY_POINTS_6761$"
+ STATE_713_RENAME: "[THIS.Controller.GetStateName_713]"
+
+ STATE_714: "$VICTORY_POINTS_1588$"
+ STATE_714_RENAME: "[THIS.Controller.GetStateName_714]"
+
+ STATE_715: "ﯽﺌﺑﻭﺎﯿﻟ"
+ STATE_715_RENAME: "[THIS.Controller.GetStateName_715]"
+ STATE_715_RUSSIAN: "ﯽﺌﺑﻭﺎﯿﻟ"
+
+ STATE_716: "ﮓﻨﯿﻧﻭﺎﯿﻟ"
+ STATE_716_RENAME: "[THIS.Controller.GetStateName_716]"
+ STATE_716_RUSSIAN: "ﮓﻨﯿﻧﻭﺎﯿﻟ"
+
+ STATE_717: "ﮓﻧﺎﯿﺠﻫ"
+ STATE_717_RENAME: "[THIS.Controller.GetStateName_717]"
+ STATE_717_RUSSIAN: "ﮓﻧﺎﯿﺠﻫ"
+
+ STATE_718: "ﻪﻠﺋﻭ"
+ STATE_718_RENAME: "[THIS.Controller.GetStateName_718]"
+ STATE_718_FRENCH: "ﻪﻠﺋﻭ"
+ STATE_718_GERMAN: "ﻪﻠﺋﻭ"
+
+ STATE_719: "ﻝﺎﺗﺎﻧ"
+ STATE_719_RENAME: "[THIS.Controller.GetStateName_719]"
+ STATE_719_SOUTH_AFRICAN: "ﺪﻨﻟﻮﻟﻭﺯ"
+
+ STATE_720: "ﯽﺑﻮﻨﺟ ﯼﺎﯿﺟﺭﻮﺟ"
+ STATE_720_RENAME: "[THIS.Controller.GetStateName_720]"
+ STATE_720_SPANISH: "ﻭﺭﺪﭘ ﻦﺳ ﻩﺮﯾﺰﺟ"
+
+ STATE_721: "ﯽﻗﺮﺷ ﺭﻮﻤﯿﺗ"
+ STATE_721_RENAME: "[THIS.Controller.GetStateName_721]"
+ STATE_721_DUTCH: "ﯽﻗﺮﺷ ﺭﻮﻤﯿﺗ"
+ STATE_721_GERMAN: "ﯽﻗﺮﺷ ﺭﻮﻤﯿﺗ"
+ STATE_721_INDONESIAN: "ﯽﻗﺮﺷ ﺭﻮﻤﯿﺗ"
+ STATE_721_PORTUGUESE: "ﻝﺎﻐﺗﺮﭘ ﺭﻮﻤﯿﺗ"
+
+ STATE_722: "$VICTORY_POINTS_9140$"
+ STATE_722_RENAME: "[THIS.Controller.GetStateName_722]"
+
+ STATE_723: "ﯽﺑﻮﻨﺟ ﻩﺮﯾﺰﺟ"
+ STATE_723_RENAME: "[THIS.Controller.GetStateName_723]"
+
+ STATE_724: "ﺍﺮﮐ ﻪﮑﯾﺭﺎﺑ"
+ STATE_724_RENAME: "[THIS.Controller.GetStateName_724]"
+ STATE_724_DUTCH: "ﺍﺮﮐ ﻪﮑﯾﺭﺎﺑ"
+ STATE_724_GERMAN: "ﺍﺮﮐ ﻪﮑﯾﺭﺎﺑ"
+ STATE_724_INDONESIAN: "ﺍﺮﮐ ﻪﮑﯾﺭﺎﺑ"
+ STATE_724_THAI: "ﯼﺎﺗ ﮎﺎﭘ"
+
+ STATE_725: "ﻭﺭﻮﺋﺎﻧ"
+ STATE_725_RENAME: "[THIS.Controller.GetStateName_725]"
+ STATE_725_JAPANESE: "ﻭﺭﻮﺋﺎﻧ"
+
+ STATE_726: "ﺁﻮﻣﺎﺳ"
+ STATE_726_RENAME: "[THIS.Controller.GetStateName_726]"
+ STATE_726_GERMAN: "ﯽﻗﺮﺷ ﯼﺁﻮﻣﺎﺳ"
+ STATE_726_JAPANESE: "ﯽﻗﺮﺷ ﯼﺁﻮﻣﺎﺳ"
+
+ STATE_727: "ﻦﯾﻻ ﺮﯾﺍﺰﺟ"
+ STATE_727_RENAME: "[THIS.Controller.GetStateName_727]"
+ STATE_727_GERMAN: "ﻦﯾﻻ ﺮﯾﺍﺰﺟ"
+ STATE_727_JAPANESE: "ﻦﯾﻻ ﺮﯾﺍﺰﺟ"
+
+ STATE_728: "ﻥﺍﻭﻭﮋﮕﻧﺍﻮﮔ"
+ STATE_728_RENAME: "[THIS.Controller.GetStateName_728]"
+ STATE_728_FRENCH: "ﻥﺍﻭﻭﮋﮕﻧﺍﻮﮔ"
+ STATE_728_GERMAN: "ﻥﺍﻭﻭﮋﮕﻧﺍﻮﮔ"
+
+ STATE_729: "$VICTORY_POINTS_4189$"
+ STATE_729_RENAME: "[THIS.Controller.GetStateName_729]"
+
+ STATE_730: "ﺮﯿﭘ ﻦﺳ"
+ STATE_730_RENAME: "[THIS.Controller.GetStateName_730]"
+ STATE_730_FRENCH: "ﺮﯿﭘ ﻦﺳ"
+
+ STATE_731: "$VICTORY_POINTS_9837$"
+ STATE_731_RENAME: "[THIS.Controller.GetStateName_731]"
+
+ STATE_732: "$VICTORY_POINTS_10671$"
+ STATE_732_RENAME: "[THIS.Controller.GetStateName_732]"
+
+ STATE_733: "ﺭﺎﺑﻮﮑﯿﻧ ﻭ ﻥﺎﻣﺍﺪﻧﺁ"
+ STATE_733_RENAME: "[THIS.Controller.GetStateName_733]"
+ STATE_733_INDIAN: "ﺭﺎﺑﻮﮑﯿﻧ ﻭ ﻥﺎﻣﺍﺪﻧﺁ"
+
+ STATE_734: "ﻭﺪﻧ"
+ STATE_734_RENAME: "[THIS.Controller.GetStateName_734]"
+
+ STATE_735: "ﯼﻭﻭﺎﺳ"
+ STATE_735_RENAME: "[THIS.Controller.GetStateName_735]"
+ STATE_735_FRENCH: "ﺍﻭﻭﺎﺳ"
+ STATE_735_GERMAN: "ﯼﻭﻭﺎﺳ"
+ STATE_735_ITALIAN: "ﯼﻭﻭﺎﺳ"
+
+ STATE_736: "ﺎﯾﺮﯿﺘﺴﯾﺍ"
+ STATE_736_RENAME: "[THIS.Controller.GetStateName_736]"
+ STATE_736_GERMAN: "ﺎﯾﺮﯿﺘﺴﯾﺍ"
+ STATE_736_SERBIAN: "ﺍﺮﺘﺴﯾﺍ"
+
+ STATE_737: "ﮎﺭﺎﻤﺴﯿﺑ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+ STATE_737_RENAME: "[THIS.Controller.GetStateName_737]"
+ STATE_737_GERMAN: "ﮎﺭﺎﻤﺴﯿﺑ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+ STATE_737_INDONESIAN: "ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﺮﯾﺍﺰﺟ"
+ STATE_737_JAPANESE: "ﮎﺭﺎﻤﺴﯿﺑ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_738: "ﯽﻨﯿﺗﺍﻮﺳﺍ"
+ STATE_738_RENAME: "[THIS.Controller.GetStateName_738]"
+
+ STATE_739: "$VICTORY_POINTS_3778$"
+ STATE_739_RENAME: "[THIS.Controller.GetStateName_739]"
+
+ STATE_740: "ﺭﻭﻮﮑﻧﻭ ﻩﺮﯾﺰﺟ"
+ STATE_740_RENAME: "[THIS.Controller.GetStateName_740]"
+
+ STATE_741: "$VICTORY_POINTS_3488$"
+ STATE_741_RENAME: "[THIS.Controller.GetStateName_741]"
+
+ STATE_742: "ﻭﺰﺗﻭﺮﺑﺁ"
+ STATE_742_RENAME: "[THIS.Controller.GetStateName_742]"
+
+ STATE_743: "$VICTORY_POINTS_7014$"
+ STATE_743_RENAME: "[THIS.Controller.GetStateName_743]"
+
+ STATE_744: "$VICTORY_POINTS_13669$"
+ STATE_744_RENAME: "[THIS.Controller.GetStateName_744]"
+ STATE_744_GERMAN: "ﻮﭼﻭﺎﯿﮐ"
+
+ STATE_745: "$VICTORY_POINTS_1150$"
+ STATE_745_RENAME: "[THIS.Controller.GetStateName_745]"
+ STATE_745_JAPANESE: "ﻥﺎﯿﻟﺍﺩ"
+
+ STATE_746: "$VICTORY_POINTS_9974$"
+ STATE_746_RENAME: "[THIS.Controller.GetStateName_746]"
+
+ STATE_747: "$VICTORY_POINTS_4196$"
+ STATE_747_RENAME: "[THIS.Controller.GetStateName_747]"
+
+ STATE_748: "ﯽﯾﻥﻮﺴﺗ"
+ STATE_748_RENAME: "[THIS.Controller.GetStateName_748]"
+ STATE_748_CHINESE: "ﻮﻫﮓﻧﺍﻮﺷ"
+
+ STATE_749: "ﻢﯾﺮﺴﻧﺎﻨﺗ"
+ STATE_749_RENAME: "[THIS.Controller.GetStateName_749]"
+ STATE_749_BURMESE: "ﯼﺭﺎﺘﻨﯿﻨﺗ"
+ STATE_749_THAI: "ﯼﺮﺳﻭﺎﻧﺎﺗ"
+
+ STATE_750: "$VICTORY_POINTS_7376$"
+ STATE_750_RENAME: "[THIS.Controller.GetStateName_750]"
+
+ STATE_751: "ﻮﻧﺎﮕﻧﺮﺗ-ﻥﺎﺘﻧﻼﮐ"
+ STATE_751_RENAME: "[THIS.Controller.GetStateName_751]"
+ STATE_751_CHINESE: "ﻮﻧﺎﮕﻧﺮﺗ-ﻥﺎﺘﻧﻼﮐ"
+ STATE_751_JAPANESE: "ﻮﻧﺎﮕﻧﺮﺗ-ﻥﺎﺘﻧﻼﮐ"
+ STATE_751_THAI: "ﻮﻧﺎﮕﻧﺮﺗ-ﻥﺎﺘﻧﻼﮐ"
+
+ STATE_752: "ﺕﻮﻣﺮﻀﺣ"
+ STATE_752_RENAME: "[THIS.Controller.GetStateName_752]"
+ STATE_752_ARABIC: "ﺕﻮﻣﺮﻀﺣ"
+ STATE_752_TURKISH: "ﺕﻮﻣﺮﻀﺣ"
+
+ STATE_753: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ"
+ STATE_753_RENAME: "[THIS.Controller.GetStateName_753]"
+ STATE_753_ARABIC: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ"
+ STATE_753_FRENCH: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ"
+ STATE_753_GERMAN: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ"
+ STATE_753_ITALIAN: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ"
+ STATE_753_TURKISH: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ"
+
+ STATE_754: "$VICTORY_POINTS_10835$"
+ STATE_754_RENAME: "[THIS.Controller.GetStateName_754]"
+
+ STATE_755: "$VICTORY_POINTS_11241$"
+ STATE_755_RENAME: "[THIS.Controller.GetStateName_755]"
+
+ STATE_756: "ﯽﻠﻔﺳ ﻥﺎﺷ"
+ STATE_756_RENAME: "[THIS.Controller.GetStateName_756]"
+ STATE_756_BURMESE: "ﮓﻧﻮﺗﮓﻧﺎﯿﮐ"
+ STATE_756_CHINESE: "ﻦﮔﮓﻨﻣ"
+ STATE_756_SHAN: "ﮓﻧﻮﺗﮓﻨﮐ"
+ STATE_756_THAI_FULL: "ﯼﺭﻮﺑﺎﺗﺍﺭﺎﻤﺧ"
+ STATE_756_THAI_HALF: "ﻢﺋﻭﺩ ﯼﺎﺗ ﺕﺍﺭﺎﻫﺎﺳ"
+
+ STATE_757: "ﯽﻗﺮﺷ ﻝﺎﻤﺷ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_757_RENAME: "[THIS.Controller.GetStateName_757]"
+ STATE_757_DUTCH: "ﯽﻗﺮﺷ ﻝﺎﻤﺷ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_757_GERMAN: "ﻢﻠﻬﻠﯾﻭ ﺮﺼﯿﻗ ﻦﯿﻣﺯﺮﺳ"
+ STATE_757_INDONESIAN: "ﯽﻗﺮﺷ ﻝﺎﻤﺷ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_757_JAPANESE: "ﯽﻗﺮﺷ ﻝﺎﻤﺷ ﻮﻧ ﻪﻨﯿﮔ"
+
+ STATE_758: "ﯽﻧﻮﯾﺍ ﺮﯾﺍﺰﺟ"
+ STATE_758_RENAME: "[THIS.Controller.GetStateName_758]"
+ STATE_758_GREEK: "ﯽﻧﻮﯾﺍ ﺮﯾﺍﺰﺟ"
+ STATE_758_ITALIAN: "ﯽﻧﻮﯾﺍ ﺮﯾﺍﺰﺟ"
+
+ STATE_759: "ﯽﻟﻮﯾﺮﻓ"
+ STATE_759_RENAME: "[THIS.Controller.GetStateName_759]"
+ STATE_759_GERMAN: "ﯽﻟﻮﯾﺮﻓ"
+
+ STATE_760: "ﯼﺪﻧﺎﻣﻭﺭ"
+ STATE_760_RENAME: "[THIS.Controller.GetStateName_760]"
+ STATE_760_FRENCH: "ﯼﺪﻧﺎﻣﻭﺭ"
+ STATE_760_GERMAN: "ﯼﺪﻧﺎﻣﻭﺭ"
+ STATE_760_ITALIAN: "ﯼﺪﻧﺎﻣﻭﺭ"
+
+ STATE_761: "ﻮﻨﯿﭽﯿﺗ"
+ STATE_761_RENAME: "[THIS.Controller.GetStateName_761]"
+ STATE_761_GERMAN: "ﻮﻨﯿﭽﯿﺗ"
+
+ STATE_762: "$VICTORY_POINTS_9909$"
+ STATE_762_RENAME: "[THIS.Controller.GetStateName_762]"
+
+ STATE_763: "ﭗﻟﺁ"
+ STATE_763_RENAME: "[THIS.Controller.GetStateName_763]"
+
+ STATE_764: "ﻮﺑﺮﺘﯾﻭ"
+ STATE_764_RENAME: "[THIS.Controller.GetStateName_764]"
+
+ STATE_765: "ﻭﻭﺯﻮﮐ"
+ STATE_765_RENAME: "[THIS.Controller.GetStateName_765]"
+ STATE_765_ALBANIAN: "ﺍﻭﻭﺯﻮﮐ"
+ STATE_765_ITALIAN: "ﻭﻮﺳﻮﮐ"
+
+ STATE_766: "ﯽﻟﺎﻤﺷ ﺱﻭﺮﯿﭘﺍ"
+ STATE_766_RENAME: "[THIS.Controller.GetStateName_766]"
+ STATE_766_ALBANIAN: "ﺕﻮﯾﺭﻭ ﺍ ﯼﺮﯿﭘﺍ"
+ STATE_766_GREEK: "ﺱﻭﺮﯿﭙﯾﺍ ﺱﻮﯾﺭﻭ"
+ STATE_766_ITALIAN: "ﯽﻟﺎﻤﺷ ﺱﻭﺮﯿﭘﺍ"
+
+ STATE_767: "$VICTORY_POINTS_11887$"
+ STATE_767_RENAME: "[THIS.Controller.GetStateName_767]"
+
+ STATE_768: "ﯽﻟﺎﺴﺗ"
+ STATE_768_RENAME: "[THIS.Controller.GetStateName_768]"
+ STATE_768_GREEK: "ﺎﯿﻟﺎﺴﺗ"
+
+ STATE_769: "$VICTORY_POINTS_6990$"
+ STATE_769_RENAME: "[THIS.Controller.GetStateName_769]"
+
+ STATE_770: "$VICTORY_POINTS_3796$"
+ STATE_770_RENAME: "[THIS.Controller.GetStateName_770]"
+
+ STATE_771: "$VICTORY_POINTS_9783$"
+ STATE_771_RENAME: "[THIS.Controller.GetStateName_771]"
+
+ STATE_772: "$VICTORY_POINTS_9635$"
+ STATE_772_RENAME: "[THIS.Controller.GetStateName_772]"
+
+ STATE_773: "$VICTORY_POINTS_9833$"
+ STATE_773_RENAME: "[THIS.Controller.GetStateName_773]"
+
+ STATE_774: "ﯽﺴﮑﻫ ﻥﻻﺍﺩ"
+ STATE_774_RENAME: "[THIS.Controller.GetStateName_774]"
+ STATE_774_CHINESE: "ﮓﻧﻻﻭﺯ ﯽﺴﮑﻫ"
+
+ STATE_775: "ﻪﯾﺮﯾﺎﺘﺷﺍ"
+ STATE_775_RENAME: "[THIS.Controller.GetStateName_775]"
+ STATE_775_GERMAN: "ﮎﺭﺎﻣﺮﯾﺎﺘﺷﺍ"
+
+ STATE_776: "ﯽﺑﺮﻏ ﺱﻭﺮﭘ"
+ STATE_776_RENAME: "[THIS.Controller.GetStateName_776]"
+ STATE_776_GERMAN: "ﻦﺴﯾﻭﺮﭘﺖﺳﻭ"
+ STATE_776_POLISH: "ﯽﮑﺴﻧﺍﺪﮔ ﻩﮊﺭﻮﻣﻮﭘ"
+
+ STATE_777: "ﺎﯾﺭﻭﺯﺎﻣ"
+ STATE_777_RENAME: "[THIS.Controller.GetStateName_777]"
+ STATE_777_GERMAN: "ﻥﺭﻭﺯﺎﻣ"
+ STATE_777_POLISH: "ﯼﺭﻭﺯﺎﻣ"
+
+ STATE_778: "ﺪﻧﻼﺘﻤﯾ"
+ STATE_778_RENAME: "[THIS.Controller.GetStateName_778]"
+ STATE_778_DANISH: "ﺪﻧﻼﺘﻤﯾ"
+
+ STATE_779: "ﺩﺭﻮﺑﻻ"
+ STATE_779_RENAME: "[THIS.Controller.GetStateName_779]"
+ STATE_779_BASQUE: "ﻩﺪﻟﺍﺭﺭﺎﭙﯾﺍ"
+ STATE_779_SPANISH: "ﺕﺭﻮﺑﻻ"
+
+ STATE_780: "ﻥﺩﺎﺑ"
+ STATE_780_RENAME: "[THIS.Controller.GetStateName_780]"
+
+ STATE_781: "ﯽﺑﺮﻏ ﺪﻨﻟﻦﯾﺍﺭ"
+ STATE_781_RENAME: "[THIS.Controller.GetStateName_781]"
+ STATE_781_DUTCH: "ﺪﻨﻟﻦﯾﺍﺭ ﺖﺳﻭ"
+ STATE_781_FRENCH: "ﯽﺑﺮﻏ ﯽﻧﺎﻧﺭ"
+ STATE_781_GERMAN: "ﺪﻧﻼﻨﯾﺍﺭﺖﺳﻭ"
+
+ STATE_782: "ﯽﻟﺎﻤﺷ ﮓﯾﻮﺴﻠﺷ"
+ STATE_782_RENAME: "[THIS.Controller.GetStateName_782]"
+ STATE_782_DANISH: "ﮓﯾﻮﺴﻠﺷﺭﻮﻧ"
+ STATE_782_GERMAN: "ﮓﯾﻮﺴﻠﺷﺭﻮﻧ"
+
+ STATE_783: "ﻮﻨﯿﺘﻧﺮﺗ"
+ STATE_783_RENAME: "[THIS.Controller.GetStateName_783]"
+ STATE_783_GERMAN: "ﻝﻭﺮﯿﺗﺶﻟﻭ"
+
+ STATE_784: "ﺪﻧﻻﻦﮔﺭﻮﺑ"
+ STATE_784_RENAME: "[THIS.Controller.GetStateName_784]"
+ STATE_784_HUNGARIAN: "ﮎﺪﯾﻭﺭﻭﺍ"
+
+ STATE_785: "ﻥﺭﻮﻟ"
+ STATE_785_RENAME: "[THIS.Controller.GetStateName_785]"
+ STATE_785_GERMAN: "ﻦﮕﻨﯾﺮﺗﻮﻟ"
+
+ STATE_786: "$VICTORY_POINTS_9541$"
+ STATE_786_RENAME: "[THIS.Controller.GetStateName_786]"
+
+ STATE_787: "ﮎﺮﺗ"
+ STATE_787_RENAME: "[THIS.Controller.GetStateName_787]"
+ STATE_787_KUMYK: "ﮏﯾﺮﺗ"
+
+ STATE_788: "ﺎﺑﺁ"
+ STATE_788_RENAME: "[THIS.Controller.GetStateName_788]"
+ STATE_788_TIBETAN: "ﺍﻭﺎﮕﻧ"
+
+ STATE_789: "ﺪﻨﻟﺮﻠﮑﺳ"
+ STATE_789_RENAME: "[THIS.Controller.GetStateName_789]"
+ STATE_789_HUNGARIAN: "ﺪﻟﻮﻔﯿﮑﺳ"
+ STATE_789_ROMANIAN: "ﺎﻤﯾﻮﮑﺳ"
+
+ STATE_790: "ﻥﺎﮐﺍﺭﺁ"
+ STATE_790_RENAME: "[THIS.Controller.GetStateName_790]"
+ STATE_790_BURMESE: "ﯼﺎﻧﯽﻧﺍﺮﭘ ﮓﻨﯾﻮﮑﺧﺍﺭ"
+
+ STATE_791: "$VICTORY_POINTS_11229$"
+ STATE_791_RENAME: "[THIS.Controller.GetStateName_791]"
+
+ STATE_792: "ﺎﯿﻨﯿﻟﻭﻭ"
+ STATE_792_RENAME: "[THIS.Controller.GetStateName_792]"
+ STATE_792_POLISH: "ﯽﻨﯿﻫﻭﻭ"
+ STATE_792_UKRAINIAN: "ﻦﯿﻟﻭﻭ"
+
+ STATE_793: "ﺱﺎﯾﺭﻮﺘﺳﺁ"
+ STATE_793_RENAME: "[THIS.Controller.GetStateName_793]"
+
+ STATE_794: "ﺎﯿﻣﺮﯿﺳ"
+ STATE_794_RENAME: "[THIS.Controller.GetStateName_794]"
+ STATE_794_CROATIAN: "ﻢﯾﺮﺳ"
+ STATE_794_GERMAN: "ﻦﯿﻣﺮﯿﺳ"
+ STATE_794_HUNGARIAN: "ﮓﺷﻡﺮﺳ"
+ STATE_794_SERBIAN: "ﻡﺮﺳ"
+
+ STATE_795: "$VICTORY_POINTS_875$"
+ STATE_795_RENAME: "[THIS.Controller.GetStateName_795]"
+
+ STATE_796: "$VICTORY_POINTS_9693$"
+ STATE_796_RENAME: "[THIS.Controller.GetStateName_796]"
+
+ STATE_797: "$VICTORY_POINTS_9671$"
+ STATE_797_RENAME: "[THIS.Controller.GetStateName_797]"
+
+ STATE_798: "$VICTORY_POINTS_9814$"
+ STATE_798_RENAME: "[THIS.Controller.GetStateName_798]"
+
+ STATE_799: "ﮓﻧﻭﮋﻧﺍﻮﮔ"
+ STATE_799_RENAME: "[THIS.Controller.GetStateName_799]"
+
+ STATE_800: "$VICTORY_POINTS_1120$"
+ STATE_800_RENAME: "[THIS.Controller.GetStateName_800]"
+
+ STATE_801: "$VICTORY_POINTS_9938$"
+ STATE_801_RENAME: "[THIS.Controller.GetStateName_801]"
+
+ STATE_802: "$VICTORY_POINTS_7071$"
+ STATE_802_RENAME: "[THIS.Controller.GetStateName_802]"
+
+ STATE_803: "$VICTORY_POINTS_4013$"
+ STATE_803_RENAME: "[THIS.Controller.GetStateName_803]"
+
+ STATE_804: "ﺮﯿﻣﺎﭘ"
+ STATE_804_RENAME: "[THIS.Controller.GetStateName_804]"
+ STATE_804_CENTRAL_ASIAN: "ﺮﯿﻣﺎﭘ"
+
+ STATE_805: "$VICTORY_POINTS_7132$"
+ STATE_805_RENAME: "[THIS.Controller.GetStateName_805]"
+
+ STATE_806: "$VICTORY_POINTS_1909$"
+ STATE_806_RENAME: "[THIS.Controller.GetStateName_806]"
+
+ STATE_807: "ﺝﺎﻋ ﻞﺣﺎﺳ"
+ STATE_807_RENAME: "[THIS.Controller.GetStateName_807]"
+ STATE_807_FRENCH: "ﺝﺎﻋ ﻞﺣﺎﺳ"
+ STATE_807_GERMAN: "ﺝﺎﻋ ﻞﺣﺎﺳ"
+
+ STATE_808: "ﺎﯿﻠﻋ ﯼﺎﺘﻟﻭ"
+ STATE_808_RENAME: "[THIS.Controller.GetStateName_808]"
+ STATE_808_FRENCH: "ﺎﯿﻠﻋ ﯼﺎﺘﻟﻭ"
+
+ STATE_809: "ﺮﺠﯿﻧ"
+ STATE_809_RENAME: "[THIS.Controller.GetStateName_809]"
+
+ STATE_810: "$VICTORY_POINTS_12594$"
+ STATE_810_RENAME: "[THIS.Controller.GetStateName_810]"
+
+ STATE_811: "$VICTORY_POINTS_4690$"
+ STATE_811_RENAME: "[THIS.Controller.GetStateName_811]"
+
+ STATE_812: "$VICTORY_POINTS_2089$"
+ STATE_812_RENAME: "[THIS.Controller.GetStateName_812]"
+
+ STATE_813: "ﯽﺑﻮﻨﺟ ﯼﺎﯾﺰﺒﻣﺍﺯ"
+ STATE_813_RENAME: "[THIS.Controller.GetStateName_813]"
+ STATE_813_ENGLISH: "ﻥﻮﺘﺴﮕﻨﯾﻮﯿﻟ"
+ STATE_813_GERMAN: "ﯽﺑﻮﻨﺟ ﯼﺎﯾﺰﺒﻣﺍﺯ"
+ STATE_813_PORTUGUESE: "ﯽﺑﻮﻨﺟ ﯼﺎﯾﺰﺒﻣﺍﺯ"
+
+ STATE_814: "ﻝﺎﭽﻧﺍﺭﺎﺗﻭﺍ"
+ STATE_814_RENAME: "[THIS.Controller.GetStateName_814]"
+ STATE_814_INDIAN: "ﻝﺎﭽﻧﺍﺭﺎﺗﻭﺍ"
+
+ STATE_815: "$VICTORY_POINTS_13854$"
+ STATE_815_RENAME: "[THIS.Controller.GetStateName_815]"
+
+ STATE_816: "$VICTORY_POINTS_7965$"
+ STATE_816_RENAME: "[THIS.Controller.GetStateName_816]"
+
+ STATE_817: "ﻥﻮﯿﺳﻭﺭ"
+ STATE_817_RENAME: "[THIS.Controller.GetStateName_817]"
+ STATE_817_CATALAN: "ﻥﻮﯿﺳﻭﺭ"
+ STATE_817_SPANISH: "ﻥﻮﯿﺳﻭﺭ"
+
+ STATE_818: "$VICTORY_POINTS_10149$"
+ STATE_818_RENAME: "[THIS.Controller.GetStateName_818]"
+
+ STATE_819: "$VICTORY_POINTS_6826$"
+ STATE_819_RENAME: "[THIS.Controller.GetStateName_819]"
+
+ STATE_820: "$VICTORY_POINTS_1550$"
+ STATE_820_RENAME: "[THIS.Controller.GetStateName_820]"
+
+ STATE_821: "$VICTORY_POINTS_453$"
+ STATE_821_RENAME: "[THIS.Controller.GetStateName_821]"
+
+ STATE_822: "ﺎﻧ ﻥﻻ"
+ STATE_822_RENAME: "[THIS.Controller.GetStateName_822]"
+ STATE_822_BURMESE: "ﺎﻧ ﻥﻻ"
+ STATE_822_THAI: "ﺎﻧ ﻥﻻ"
+
+ STATE_823: "ﻥﺎﺴﯾﺍ"
+ STATE_823_RENAME: "[THIS.Controller.GetStateName_823]"
+
+ STATE_824: "ﮓﻧﻮﯾﺍﺭ"
+ STATE_824_RENAME: "[THIS.Controller.GetStateName_824]"
+
+ STATE_825: "$VICTORY_POINTS_10177$"
+ STATE_825_RENAME: "[THIS.Controller.GetStateName_825]"
+
+ STATE_826: "$VICTORY_POINTS_7645$"
+ STATE_826_RENAME: "[THIS.Controller.GetStateName_826]"
+
+ STATE_827: "ﻡﺎﻨﻧﺁ"
+ STATE_827_RENAME: "[THIS.Controller.GetStateName_827]"
+ STATE_827_VIETNAMESE: "ﻡﺎﻨﻧﺁ"
+
+ STATE_828: "ﺡﺎﺒﺻ"
+ STATE_828_RENAME: "[THIS.Controller.GetStateName_828]"
+
+ STATE_829: "ﯽﺑﻮﻨﺟ ﯼﺎﯿﻧﺮﻔﯿﻟﺎﮐ"
+ STATE_829_RENAME: "[THIS.Controller.GetStateName_829]"
+ STATE_829_SPANISH: "ﯼﺰﮐﺮﻣ ﯼﺎﯿﻧﺮﻔﯿﻟﺎﮐ"
+
+ STATE_830: "ﯽﻧﺎﺗﺎﭘ"
+ STATE_830_RENAME: "[THIS.Controller.GetStateName_830]"
+ STATE_830_CHINESE: "ﯽﻧﺎﺗﺎﭘ"
+ STATE_830_INDONESIAN: "ﯽﻧﺎﺗﺎﭘ"
+ STATE_830_JAPANESE: "ﯽﻧﺎﺗﺎﭘ"
+
+ STATE_831: "$VICTORY_POINTS_1403$"
+ STATE_831_RENAME: "[THIS.Controller.GetStateName_831]"
+
+ STATE_832: "$VICTORY_POINTS_12149$"
+ STATE_832_RENAME: "[THIS.Controller.GetStateName_832]"
+
+ STATE_833: "ﯽﺑﻮﻨﺟ ﺱﺍﺰﮕﺗ"
+ STATE_833_RENAME: "[THIS.Controller.GetStateName_833]"
+ STATE_833_SPANISH: "ﯽﺑﻮﻨﺟ ﺱﺍﺰﮕﺗ"
+
+ STATE_834: "ﺎﯿﺒﻣﺎﮔ"
+ STATE_834_RENAME: "[THIS.Controller.GetStateName_834]"
+ STATE_834_FRENCH: "ﺎﯿﺒﻣﺎﮔ"
+
+ STATE_835: "ﺎﯿﺘﻨﯾﺭﺎﮐ"
+ STATE_835_RENAME: "[THIS.Controller.GetStateName_835]"
+ STATE_835_GERMAN: "ﺎﯿﺘﻨﯾﺭﺎﮐ"
+
+ STATE_836: "$VICTORY_POINTS_688$"
+ STATE_836_RENAME: "[THIS.Controller.GetStateName_836]"
+
+ STATE_837: "ﺎﯿﻟﻮﭘﺁ"
+ STATE_837_RENAME: "[THIS.Controller.GetStateName_837]"
+ STATE_837_ITALIAN: "ﺎﯿﻟﻮﭘ"
+
+ STATE_838: "ﺎﯾﺭﻮﮕﯿﻟ"
+ STATE_838_RENAME: "[THIS.Controller.GetStateName_838]"
+
+ STATE_839: "ﯽﻟﺍﻭﺍﺭﺁ"
+ STATE_839_RENAME: "[THIS.Controller.GetStateName_839]"
+
+ STATE_840: "ﺪﻨﻠﯿﻧ"
+ STATE_840_RENAME: "[THIS.Controller.GetStateName_840]"
+ STATE_840_FINNISH: "ﺎﻤﯿﺳﻭﺍ"
+ STATE_840_RUSSIAN: "ﺪﻨﻟﻮﯿﻧ"
+
+ STATE_841: "$VICTORY_POINTS_7623$"
+ STATE_841_RENAME: "[THIS.Controller.GetStateName_841]"
+
+ STATE_842: "$VICTORY_POINTS_9340$"
+ STATE_842_RENAME: "[THIS.Controller.GetStateName_842]"
+
+ STATE_843: "ﯽﺑﺮﻏ ﺏﻮﻨﺟ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_843_RENAME: "[THIS.Controller.GetStateName_843]"
+ STATE_843_DUTCH: "ﯽﺑﺮﻏ ﺏﻮﻨﺟ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_843_GERMAN: "ﯽﺑﺮﻏ ﺏﻮﻨﺟ ﻮﻧ ﻪﻨﯿﮔ"
+ STATE_843_INDONESIAN: "ﯽﺑﻮﻨﺟ ﯽﺑﺮﻏ ﻥﺎﯾﺮﯾﺍ"
+ STATE_843_JAPANESE: "ﺎﯿﻨﯿﮔ-ﻮﯿﻧ ﯽﺴﻧﺎﻧ"
+
+ STATE_844: "ﺪﻨﻠﭘﻻ"
+ STATE_844_RENAME: "[THIS.Controller.GetStateName_844]"
+ STATE_844_FINNISH: "ﯽﭘﻻ"
+ STATE_844_RUSSIAN: "ﺎﯾﺪﻨﻠﭘﻻ"
+ STATE_844_SWEDISH: "ﯽﻗﺮﺷ ﺪﻨﻠﭘﻻ"
+
+ STATE_845: "$VICTORY_POINTS_13209$"
+ STATE_845_RENAME: "[THIS.Controller.GetStateName_845]"
+
+ STATE_846: "ﺭﻮﻫﻮﺟ"
+ STATE_846_RENAME: "[THIS.Controller.GetStateName_846]"
+ STATE_846_CHINESE: "ﻮﻓﻭﺭ"
+ STATE_846_JAPANESE: "ﻭﺭﻮﻫﻮﺟ"
+ STATE_846_THAI: "ﻮﻫﺎﯾ"
+
+ STATE_847: "ﯽﻨﺑ"
+ STATE_847_RENAME: "[THIS.Controller.GetStateName_847]"
+ STATE_847_AYMARA: "ﻮﯾﻮﺴﯿﻨﯾﻭ"
+
+ STATE_848: "$VICTORY_POINTS_12930$"
+ STATE_848_RENAME: "[THIS.Controller.GetStateName_848]"
+
+ STATE_849: "$VICTORY_POINTS_8113$"
+ STATE_849_RENAME: "[THIS.Controller.GetStateName_849]"
+
+ STATE_850: "$VICTORY_POINTS_5179$"
+ STATE_850_RENAME: "[THIS.Controller.GetStateName_850]"
+
+ STATE_851: "ﺎﺘﮐﺎﮐ"
+ STATE_851_RENAME: "[THIS.Controller.GetStateName_851]"
+
+ STATE_852: "ﺎﮐﻮﺋﺎﮐ"
+ STATE_852_RENAME: "[THIS.Controller.GetStateName_852]"
+
+ STATE_853: "ﻮﮐﻮﭼ"
+ STATE_853_RENAME: "[THIS.Controller.GetStateName_853]"
+
+ STATE_854: "ﻮﯾﺎﻣﻮﺗﻮﭘ"
+ STATE_854_RENAME: "[THIS.Controller.GetStateName_854]"
+
+ STATE_855: "ﯼﺮﮐﺁ"
+ STATE_855_RENAME: "[THIS.Controller.GetStateName_855]"
+
+ STATE_856: "ﮓﻧﻮﮑﻣ ﺎﺘﻟﺩ"
+ STATE_856_RENAME: "[THIS.Controller.GetStateName_856]"
+ STATE_856_CAMBODIAN: "ﯽﺳﻭﺭ ﮎﺮﭘ"
+ STATE_856_THAI: "ﺕﺭﺎﻤﯾﺎﺗﻮﭘ"
+ STATE_856_VIETNAMESE: "ﻮﺑ ﻡﺎﻧ ﯼﺎﺗ"
+
+ STATE_857: "ﮎﺎﺑ ﮓﻧﻭﺩ"
+ STATE_857_RENAME: "[THIS.Controller.GetStateName_857]"
+ STATE_857_VIETNAMESE: "ﻮﺑ ﮎﺎﺑ ﮓﻧﻭﺩ"
+
+ STATE_858: "$VICTORY_POINTS_12730$"
+ STATE_858_RENAME: "[THIS.Controller.GetStateName_858]"
+ STATE_858_CHINESE: "ﻥﺎﻨﮕﻧﺍﺯ"
+ STATE_858_INDIAN: "ﺵﺩﺍﺮﭘ ﻝﺎﭼﺎﻧﻭﺭﺁ"
+
+ STATE_859: "ﻥﺎﻤﻋ"
+ STATE_859_RENAME: "[THIS.Controller.GetStateName_859]"
+ STATE_859_ARABIC: "ﻥﺎﻤﻋ"
+ STATE_859_TURKISH: "ﻥﺎﻤﻋ"
+
+ STATE_860: "ﺩﺍﻭﺍﺯﺁ"
+ STATE_860_RENAME: "[THIS.Controller.GetStateName_860]"
+ STATE_860_FRENCH: "ﺩﺍﻭﺍﺯﺁ"
+
+ STATE_861: "ﻡﺯﺭﺍﻮﺧ"
+ STATE_861_RENAME: "[THIS.Controller.GetStateName_861]"
+ STATE_861_CENTRAL_ASIAN: "ﻡﺯﺭﺍﻮﺧ"
+
+ STATE_862: "ﺭﻮﻓﺭﺍﺩ ﯼﺍﺮﺤﺻ"
+ STATE_862_RENAME: "[THIS.Controller.GetStateName_862]"
+ STATE_862_ARABIC: "ﺭﻮﻓﺭﺍﺩ ﯼﺍﺮﺤﺻ"
+ STATE_862_TURKISH: "ﺭﻮﻓﺭﺍﺩ ﯼﺍﺮﺤﺻ"
+
+ STATE_863: "ﯽﻠﺻﺍ ﺪﻧﻼﻨﻓ"
+ STATE_863_RENAME: "[THIS.Controller.GetStateName_863]"
+ STATE_863_FINNISH: "ﯽﻣﻭﻮﺳ-ﺲﯾﺎﻨﯿﺳﺭﺍﻭ"
+ STATE_863_RUSSIAN: "ﮒﺮﺒﻧﺭﻮﯿﺑ-ﻮﺑﺁ"
+ STATE_863_SWEDISH: "ﯽﻠﺻﺍ ﺪﻧﻼﻨﻓ"
+
+ STATE_864: "ﻭﻭﺎﺳ"
+ STATE_864_RENAME: "[THIS.Controller.GetStateName_864]"
+ STATE_864_RUSSIAN: "ﮏﺴﻓﻮﻠﯾﺎﺨﯿﻣﻮﺗﺎﯾﻮﺳ"
+ STATE_864_SWEDISH: "ﺲﮐﻻﻭﺎﺳ"
+
+ STATE_865: "ﺱﺭﻭﺍ"
+ STATE_865_RENAME: "[THIS.Controller.GetStateName_865]"
+ STATE_865_ARABIC: "ﺱﺍﺭﻭﺍ"
+ STATE_865_TURKISH: "ﺱﺍﺭﻭﺍ"
+
+ STATE_866: "ﺭﺪﻠﺧ"
+ STATE_866_RENAME: "[THIS.Controller.GetStateName_866]"
+ STATE_866_DUTCH: "ﺪﻨﻟﺭﺪﻠﮔ"
+
+ STATE_867: "ﺭﻮﮑﻧﺍﻭﺍﺮﺗ"
+ STATE_867_RENAME: "[THIS.Controller.GetStateName_867]"
+
+ STATE_868: "$VICTORY_POINTS_12295$"
+ STATE_868_RENAME: "[THIS.Controller.GetStateName_868]"
+
+ STATE_869: "ﺍﺪﻧﺍﻭﺭ"
+ STATE_869_RENAME: "[THIS.Controller.GetStateName_869]"
+ STATE_869_GERMAN: "ﺍﺪﻧﺍﻭﺭ"
+
+ STATE_870: "ﯼﺪﻧﻭﺭﻭﺍ"
+ STATE_870_RENAME: "[THIS.Controller.GetStateName_870]"
+
+ STATE_871: "ﺪﻨﻟﺎﺳﺎﯿﻧ"
+ STATE_871_RENAME: "[THIS.Controller.GetStateName_871]"
+ STATE_871_GERMAN: "ﺪﻨﻟﺎﺳﺎﯿﻧ"
+ STATE_871_PORTUGUESE: "ﺪﻨﻟﺎﺳﺎﯿﻧ"
+
+ STATE_872: "$VICTORY_POINTS_5131$"
+ STATE_872_RENAME: "[THIS.Controller.GetStateName_872]"
+
+ STATE_873: "ﺎﮐﺎﭘﺍﺭﺎﺗ"
+ STATE_873_RENAME: "[THIS.Controller.GetStateName_873]"
+ STATE_873_QUECHUA: "ﺎﮐﺎﭘﺍﺭﺎﺗ"
+
+ STATE_874: "ﺎﻣﺎﮐﺎﺗﺁ"
+ STATE_874_RENAME: "[THIS.Controller.GetStateName_874]"
+
+ STATE_875: "ﯽﺑﺮﻏ ﺕﺎﻧﺎﺑ"
+ STATE_875_RENAME: "[THIS.Controller.GetStateName_875]"
+ STATE_875_GERMAN: "ﯽﺑﺮﻏ ﺕﺎﻧﺎﺑ"
+ STATE_875_HUNGARIAN: "ﯽﺑﺮﻏ ﺕﺎﻧﺎﺑ"
+ STATE_875_ROMANIAN: "ﯽﺑﺮﻏ ﺕﺎﻧﺎﺑ"
+ STATE_875_SERBIAN: "ﯽﺑﺮﻏ ﺕﺎﻧﺎﺑ"
+
+ STATE_876: "ﯽﻣﻮﻫﺍﺩ"
+ STATE_876_RENAME: "[THIS.Controller.GetStateName_876]"
+
+ STATE_877: "ﺪﻨﻟﻮﮔﻮﺗ"
+ STATE_877_RENAME: "[THIS.Controller.GetStateName_877]"
+
+ STATE_878: "ﺪﻨﻟﺎﺳﻮﻫ"
+ STATE_878_RENAME: "[THIS.Controller.GetStateName_878]"
+
+ STATE_879: "ﺎﮕﻧﺎﺗﺎﮐ"
+ STATE_879_RENAME: "[THIS.Controller.GetStateName_879]"
+ STATE_879_PORTUGUESE: "ﺎﺠﻧﺎﮕﻧﺍﺭﺎﮔ"
+
+ STATE_880: "ﻪﻟﺎﮕﺗﻻ"
+ STATE_880_RENAME: "[THIS.Controller.GetStateName_880]"
+ STATE_880_BELARUSIAN: "ﻪﻟﺎﮕﺗﻻ"
+ STATE_880_FINNISH: "ﻪﻟﺎﮕﺗﻻ"
+ STATE_880_GERMAN: "ﻪﻟﺎﮕﺗﻻ"
+ STATE_880_LITHUANIAN: "ﻪﻟﺎﮕﺗﻻ"
+ STATE_880_RUSSIAN: "ﻪﻟﺎﮕﺗﻻ"
+
+ STATE_881: "ﯽﻠﻔﺳ ﯼﻮﮕﻨﮐ"
+ STATE_881_RENAME: "[THIS.Controller.GetStateName_881]"
+ STATE_881_GERMAN: "ﯽﻠﻔﺳ ﯼﻮﮕﻨﮐ"
+ STATE_881_PORTUGUESE: "ﯽﻠﻔﺳ ﯼﻮﮕﻨﮐ"
+
+ STATE_882: "ﯽﻟﻮﺑﺎﻣﺎﺳ"
+ STATE_882_RENAME: "[THIS.Controller.GetStateName_882]"
+ STATE_882_LAOTIAN: "ﯽﻟﻮﺑﺎﻣﺎﺳ"
+ STATE_882_THAI: "ﯽﻟﻮﺑﺎﻣﺎﺳ"
+
+ STATE_883: "$VICTORY_POINTS_7832$"
+ STATE_883_RENAME: "[THIS.Controller.GetStateName_883]"
+
+ STATE_884: "ﮓﻨﯿﻟﮓﻧﻮﺳ"
+ STATE_884_RENAME: "[THIS.Controller.GetStateName_884]"
+ STATE_884_RUSSIAN: "ﻦﭼﻭﺭﻭﺍ"
+ STATE_884_MONGOLIAN: "ﻦﭼﻭﺭﻭﺍ"
+
+ STATE_885: "ﮓﻧﺎﯿﺟﮓﻧﻮﺳ"
+ STATE_885_RENAME: "[THIS.Controller.GetStateName_885]"
+ STATE_885_RUSSIAN: "ﮓﻧﺎﯿﺟﮓﻧﻮﺳ"
+
+ STATE_886: "$VICTORY_POINTS_7663$"
+ STATE_886_RENAME: "[THIS.Controller.GetStateName_886]"
+
+ STATE_887: "$VICTORY_POINTS_12338$"
+ STATE_887_RENAME: "[THIS.Controller.GetStateName_887]"
+
+ STATE_888: "ﻢﯿﮑﯿﺳ"
+ STATE_888_RENAME: "[THIS.Controller.GetStateName_888]"
+ STATE_888_CHINESE: "ﻦﯿﺠﯿﺷ"
+
+ STATE_889: "$VICTORY_POINTS_10255$"
+ STATE_889_RENAME: "[THIS.Controller.GetStateName_889]"
+
+ STATE_890: "$VICTORY_POINTS_12708$"
+ STATE_890_RENAME: "[THIS.Controller.GetStateName_890]"
+
+ STATE_891: "ﯽﺑﺮﻏ ﺏﺎﺠﻨﭘ"
+ STATE_891_RENAME: "[THIS.Controller.GetStateName_891]"
+ STATE_891_INDIAN: "ﯽﺑﺮﻏ ﺏﺎﺠﻨﭘ"
+
+ STATE_892: "ﺪﻨﻟﺎﺑﻮﺟ"
+ STATE_892_RENAME: "[THIS.Controller.GetStateName_892]"
+
+ STATE_893: "ﺭﺍﺮﺑ"
+ STATE_893_RENAME: "[THIS.Controller.GetStateName_893]"
+ STATE_893_INDIAN: "ﺭﺍﺮﺑ"
+
+ STATE_894: "ﺎﻨﯾﺭﺎﺗﺎﮐ ﺎﺘﻧﺎﺳ"
+ STATE_894_RENAME: "[THIS.Controller.GetStateName_894]"
+
+ STATE_895: "ﻮﺘﻧﺎﺳ ﻮﺘﯾﺮﯿﭙﺳﺍ"
+ STATE_895_RENAME: "[THIS.Controller.GetStateName_895]"
+
+ STATE_896: "ﻮﺋﺎﯿﻧﺍﺭﺎﻣ"
+ STATE_896_RENAME: "[THIS.Controller.GetStateName_896]"
+
+ STATE_897: "ﻦﯿﭼ ﯼﺎﺴﮐﺁ"
+ STATE_897_RENAME: "[THIS.Controller.GetStateName_897]"
+ STATE_897_CHINESE: "ﻦﯿﭼ ﯼﺎﺴﮐﺁ"
+ STATE_897_UIGHUR: "ﻦﯿﭼ ﯼﺎﺼﻗﺍ"
+ STATE_897_INDIAN: "ﻦﯿﭼ ﯼﺎﺼﻗﺍ"
+
+ STATE_898: "ﺍﺭﺎﭘ"
+ STATE_898_RENAME: "[THIS.Controller.GetStateName_898]"
+
+ STATE_899: "ﺎﻣﻭﻭﺭ"
+ STATE_899_RENAME: "[THIS.Controller.GetStateName_899]"
+ STATE_899_GERMAN: "ﺎﻣﻭﻭﺭ"
+
+ STATE_900: "ﻩﺭﻮﭘﺍﻮﮔ"
+ STATE_900_RENAME: "[THIS.Controller.GetStateName_900]"
+
+ STATE_901: "ﯽﺑﻮﻨﺟ ﯼﻮﮐﺎﭼ"
+ STATE_901_RENAME: "[THIS.Controller.GetStateName_901]"
+ STATE_901_SPANISH: "ﯽﺑﻮﻨﺟ ﯼﻮﮐﺎﭼ"
+
+ STATE_902: "$VICTORY_POINTS_5918$"
+ STATE_902_RENAME: "[THIS.Controller.GetStateName_902]"
+
+ STATE_903: "ﯼﻮﺧﻮﺧ"
+ STATE_903_RENAME: "[THIS.Controller.GetStateName_903]"
+
+ STATE_904: "ﺎﺧﻮﯾﺭ ﻻ"
+ STATE_904_RENAME: "[THIS.Controller.GetStateName_904]"
+
+ STATE_905: "$VICTORY_POINTS_13551$"
+ STATE_905_RENAME: "[THIS.Controller.GetStateName_905]"
+
+ STATE_906: "ﻥﺩﺎﮔﻭﺍ"
+ STATE_906_RENAME: "[THIS.Controller.GetStateName_906]"
+ STATE_906_ETHIOPIAN: "ﻥﺩﺎﮔﻭﺍ"
+ STATE_906_SOMALI: "ﻥﺩﺎﮔﻭﺍ"
+
+ STATE_907: "ﻦﯾﺮﺤﺑ"
+ STATE_907_RENAME: "[THIS.Controller.GetStateName_907]"
+ STATE_907_ARABIC: "ﻦﯾﺮﺤﺑ"
+ STATE_907_SYRIAC: "ﻝﺍﻭﺍ"
+ STATE_907_TURKISH: "ﻦﯾﺮﺤﺑ"
+
+ STATE_908: "ﻦﻠﺳﻮﻫﻮﺑ"
+ STATE_908_RENAME: "[THIS.Controller.GetStateName_908]"
+ STATE_908_DANISH: "ﻦﻠﺳﻮﻫﻮﺑ"
+
+ STATE_909: "$VICTORY_POINTS_9147$"
+ STATE_909_RENAME: "[THIS.Controller.GetStateName_909]"
+
+ STATE_910: "ﺮﯾﺍ"
+ STATE_910_RENAME: "[THIS.Controller.GetStateName_910]"
+ STATE_910_FRENCH: "ﺮﯾﺍ"
+
+ STATE_911: "ﯼﺪﻧﺍ-ﻮﮐﺭﻮﺑ"
+ STATE_911_RENAME: "[THIS.Controller.GetStateName_911]"
+ STATE_911_FRENCH: "ﯼﺪﻧﺍ-ﻮﮐﺭﻮﺑ"
+
+ STATE_912: "ﻭﺭﻮﮐﺎﻣﺁ ﺎﺘﻟﺩ"
+ STATE_912_RENAME: "[THIS.Controller.GetStateName_912]"
+ STATE_912_SPANISH: "ﻭﺭﻮﮐﺎﻣﺁ ﺎﺘﻟﺩ"
+
+ STATE_913: "ﻮﻧﺭﻮﺑ"
+ STATE_913_RENAME: "[THIS.Controller.GetStateName_913]"
+ STATE_913_FRENCH: "ﻮﻧﺭﻮﺑ"
+
+ STATE_914: "$VICTORY_POINTS_2115$"
+ STATE_914_RENAME: "[THIS.Controller.GetStateName_914]"
+
+ STATE_915: "$VICTORY_POINTS_7934$"
+ STATE_915_RENAME: "[THIS.Controller.GetStateName_915]"
+
+ STATE_916: "ﻢﯾﺪﻗ ﯼﻮﮕﻨﮐ"
+ STATE_916_RENAME: "[THIS.Controller.GetStateName_916]"
+ STATE_916_GERMAN: "ﻢﯾﺪﻗ ﯼﻮﮕﻨﮐ"
+ STATE_916_PORTUGUESE: "ﻢﯾﺪﻗ ﯼﻮﮕﻨﮐ"
+
+ STATE_917: "ﯽﺑﻮﻨﺟ ﯼﻻﻮﮕﻧﺁ"
+ STATE_917_RENAME: "[THIS.Controller.GetStateName_917]"
+ STATE_917_GERMAN: "ﯽﺑﻮﻨﺟ ﯼﻻﻮﮕﻧﺁ"
+ STATE_917_PORTUGUESE: "ﯽﺑﻮﻨﺟ ﯼﻻﻮﮕﻧﺁ"
+
+ STATE_918: "$VICTORY_POINTS_4171$"
+ STATE_918_RENAME: "[THIS.Controller.GetStateName_918]"
+
+ STATE_919: "ﻮﻣﺍﺪﯿﺳ"
+ STATE_919_RENAME: "[THIS.Controller.GetStateName_919]"
+ STATE_919_ETHIOPIAN: "ﻮﻣﺍﺪﯿﺳ"
+ STATE_919_ITALIAN: "ﺎﻣﺍﺪﯿﺳ"
+
+ STATE_920: "ﺭﺪﻤﮕﺑ"
+ STATE_920_RENAME: "[THIS.Controller.GetStateName_920]"
+ STATE_920_ETHIOPIAN: "ﺭﺪﻤﮕﺑ"
+ STATE_920_ITALIAN: "ﺭﺍﺪﻧﻮﮔ"
+
+ STATE_921: "ﺮﻔﻋ"
+ STATE_921_RENAME: "[THIS.Controller.GetStateName_921]"
+ STATE_921_ETHIOPIAN: "ﺮﻔﻋ"
+
+ STATE_922: "ﺎﻓﺎﮐ"
+ STATE_922_RENAME: "[THIS.Controller.GetStateName_922]"
+ STATE_922_ETHIOPIAN: "ﺎﻔﮐ"
+ STATE_922_ITALIAN: "ﻻﺎﮔ"
+
+ STATE_923: "ﯼﺍﺮﮕﯿﺗ"
+ STATE_923_RENAME: "[THIS.Controller.GetStateName_923]"
+ STATE_923_ITALIAN: "ﯼﺍﺮﮕﯿﺗ"
+
+ STATE_924: "$VICTORY_POINTS_13553$"
+ STATE_924_RENAME: "[THIS.Controller.GetStateName_924]"
+ STATE_924_CZECH: "ﻮﮑﺴﻨﯿﺴﺗ"
+
+ STATE_925: "ﺖﻧﺎﺑﺍﺮﺑ"
+ STATE_925_RENAME: "[THIS.Controller.GetStateName_925]"
+
+ STATE_926: "ﺪﻨﻠﻨﯾﺮﮔ ﯽﺨﯾ ﻪﻗﺭﻭ"
+ STATE_926_RENAME: "[THIS.Controller.GetStateName_926]"
+ STATE_926_DANISH: "ﺪﻨﻠﻨﯾﺮﮔ ﯽﺨﯾ ﻪﻗﺭﻭ"
+
+ STATE_927: "ﻻﺍﻭﺩ"
+ STATE_927_RENAME: "[THIS.Controller.GetStateName_927]"
+ STATE_927_GERMAN: "ﻻﺍﻭﺩ"
+
+ STATE_928: "ﻪﻧﺎﯿﻣ ﯼﻮﮕﻨﮐ"
+ STATE_928_RENAME: "[THIS.Controller.GetStateName_928]"
+ STATE_928_FRENCH: "ﻪﻧﺎﯿﻣ ﯼﻮﮕﻨﮐ"
+ STATE_928_GERMAN: "ﻪﻧﺎﯿﻣ ﯼﻮﮕﻨﮐ"
+
+ STATE_929: "ﯽﺑﺮﻏ ﯼﺎﯿﻨﯿﺟﺮﯾﻭ"
+ STATE_929_RENAME: "[THIS.Controller.GetStateName_929]"
+
+ STATE_930: "$VICTORY_POINTS_11654$"
+ STATE_930_RENAME: "[THIS.Controller.GetStateName_930]"
+
+ STATE_931: "ﺖﮑﯿﺘﻨﮐ"
+ STATE_931_RENAME: "[THIS.Controller.GetStateName_931]"
+
+ STATE_932: "ﺖﺳﻮﭼﺎﺳﺎﻣ"
+ STATE_932_RENAME: "[THIS.Controller.GetStateName_932]"
+
+ STATE_933: "ﺖﻧﺎﻣﺭﻭ"
+ STATE_933_RENAME: "[THIS.Controller.GetStateName_933]"
+
+ STATE_934: "ﺮﯾﺎﺸﭙﻤﻫﻮﯿﻧ"
+ STATE_934_RENAME: "[THIS.Controller.GetStateName_934]"
+
+ STATE_935: "ﺪﻨﻠﯾﺁ ﺩﻭﺭ"
+ STATE_935_RENAME: "[THIS.Controller.GetStateName_935]"
+
+ STATE_936: "$VICTORY_POINTS_10807$"
+ STATE_936_RENAME: "[THIS.Controller.GetStateName_936]"
+
+ STATE_937: "ﮎﺭﺎﻤﻨﯿﻓ"
+ STATE_937_RENAME: "[THIS.Controller.GetStateName_937]"
+ STATE_937_FINNISH: "ﮎﺭﺎﻤﻨﯿﻓ"
+
+ STATE_938: "ﺪﻨﻠﺘﺷ ﻭ ﯽﻨﮐﺭﻭﺍ"
+ STATE_938_RENAME: "[THIS.Controller.GetStateName_938]"
+ STATE_938_GERMAN: "ﺪﻨﻠﺘﺷ ﻭ ﯽﻨﮐﺭﻭﺍ"
+ STATE_938_NORWEGIAN: "ﺪﻨﻠﺘﺷ ﻭ ﯽﻨﮐﺭﻭﺍ"
+
+ STATE_939: "$VICTORY_POINTS_9869$"
+ STATE_939_RENAME: "[THIS.Controller.GetStateName_939]"
+
+ STATE_940: "ﯽﻠﻔﺳ ﻥﻮﮔﺍﺭﺁ"
+ STATE_940_RENAME: "[THIS.Controller.GetStateName_940]"
+ STATE_940_SPANISH: "ﯽﻠﻔﺳ ﻥﻮﮔﺍﺭﺁ"
+
+ STATE_941: "ﯽﺑﺮﻏ ﯼﺍﻮﻣﺎﺳ"
+ STATE_941_RENAME: "[THIS.Controller.GetStateName_941]"
+ STATE_941_GERMAN: "ﯽﺑﺮﻏ ﯼﺍﻮﻣﺎﺳ"
+ STATE_941_JAPANESE: "ﯽﺑﺮﻏ ﯼﺍﻮﻣﺎﺳ"
+
+ STATE_942: "ﮒﺮﺒﻟﺭﺍﺭﻮﻓ"
+ STATE_942_RENAME: "[THIS.Controller.GetStateName_942]"
+
+ STATE_943: "ﺎﯿﻠﻋ ﯼﻭﻭﺎﺳ"
+ STATE_943_RENAME: "[THIS.Controller.GetStateName_943]"
+ STATE_943_FRENCH: "ﺎﯿﻠﻋ ﯼﻭﻭﺎﺳ"
+ STATE_943_GERMAN: "ﺎﯿﻠﻋ ﯼﻭﻭﺎﺳ"
+ STATE_943_ITALIAN: "ﺎﯿﻠﻋ ﯼﻭﻭﺎﺳ"
+
+ STATE_944: "ﻪﮔﺭﺮﻫ"
+ STATE_944_RENAME: "[THIS.Controller.GetStateName_944]"
+ STATE_944_ETHIOPIAN: "ﻪﮔﺭﺮﻫ"
+ STATE_944_ITALIAN: "ﻪﮔﺭﺮﻫ"
+ STATE_944_SOMALI: "ﻪﮔﺭﺮﻫ"
+
+ STATE_945: "ﯽﻟﺎﻤﺷ ﭗﯿﮐ"
+ STATE_945_RENAME: "[THIS.Controller.GetStateName_945]"
+
+ STATE_946: "ﯽﻗﺮﺷ ﭗﯿﮐ"
+ STATE_946_RENAME: "[THIS.Controller.GetStateName_946]"
+
+ STATE_947: "ﺞﻧﺭﻭﺍ ﺩﺍﺯﺁ ﺖﻟﺎﯾﺍ"
+ STATE_947_RENAME: "[THIS.Controller.GetStateName_947]"
+ STATE_947_ENGLISH: "ﺞﻧﺭﻭﺍ ﺩﺍﺯﺁ ﺖﻟﺎﯾﺍ"
+ STATE_947_SOUTH_AFRICAN: "ﺞﻧﺭﻭﺍ ﺩﺍﺯﺁ ﺖﻟﺎﯾﺍ"
+
+ STATE_948: "$VICTORY_POINTS_11519$"
+ STATE_948_RENAME: "[THIS.Controller.GetStateName_948]"
+
+ STATE_949: "ﺎﻤﯿﻧﺎﻣ"
+ STATE_949_RENAME: "[THIS.Controller.GetStateName_949]"
+
+ STATE_950: "$VICTORY_POINTS_8245$"
+ STATE_950_RENAME: "[THIS.Controller.GetStateName_950]"
+
+ STATE_951: "$VICTORY_POINTS_3874$"
+ STATE_951_RENAME: "[THIS.Controller.GetStateName_951]"
+
+ STATE_952: "ﺍﻭﺎﻣﺍﺩﺁ"
+ STATE_952_RENAME: "[THIS.Controller.GetStateName_952]"
+ STATE_952_FRENCH: "ﺍﻭﺎﻣﺍﺩﺁ"
+ STATE_952_GERMAN: "ﺍﻭﺎﻣﺍﺩﺁ"
+
+ STATE_953: "ﺪﻨﻠﮑﺗ"
+ STATE_953_RENAME: "[THIS.Controller.GetStateName_953]"
+
+ STATE_954: "$VICTORY_POINTS_13810$"
+ STATE_954_RENAME: "[THIS.Controller.GetStateName_954]"
+
+ STATE_955: "ﯽﻗﺮﺷ ﯼﺍﻮﮕﻧﺁﻮﻟ"
+ STATE_955_RENAME: "[THIS.Controller.GetStateName_955]"
+ STATE_955_GERMAN: "ﯽﻗﺮﺷ ﯼﺍﻮﮕﻧﺁﻮﻟ"
+ STATE_955_PORTUGUESE: "ﯽﻗﺮﺷ ﯼﺍﻮﮕﻧﺁﻮﻟ"
+
+ STATE_956: "ﯽﻟﺎﻤﺷ ﯼﺎﯾﺰﺒﻣﺍﺯ"
+ STATE_956_RENAME: "[THIS.Controller.GetStateName_956]"
+ STATE_956_ENGLISH: "ﯼﺰﮐﺮﻣ ﺲﻣ ﺪﻨﺑﺮﻤﮐ"
+ STATE_956_GERMAN: "ﯽﻟﺎﻤﺷ ﯼﺎﯾﺰﺒﻣﺍﺯ"
+ STATE_956_PORTUGUESE: "ﯽﻟﺎﻤﺷ ﯼﺎﯾﺰﺒﻣﺍﺯ"
+
+ STATE_957: "ﯽﻟﺎﻤﺷ ﺰﻟﻭ"
+ STATE_957_RENAME: "[THIS.Controller.GetStateName_957]"
+ STATE_957_WELSH: "ﯽﻟﺎﻤﺷ ﺰﻟﻭ"
+
+ STATE_958: "ﺪﻨﻠﺴﺗﻭﺭﺎﺑ"
+ STATE_958_RENAME: "[THIS.Controller.GetStateName_958]"
+ STATE_958_PORTUGUESE: "ﺱﻭﺭﺎﺑ"
+
+ STATE_959: "ﯽﻗﺮﺷ ﯼﻻﻮﮕﻧﺁ"
+ STATE_959_RENAME: "[THIS.Controller.GetStateName_959]"
+ STATE_959_GERMAN: "ﯽﻗﺮﺷ ﯼﻻﻮﮕﻧﺁ"
+ STATE_959_PORTUGUESE: "ﯽﻗﺮﺷ ﯼﻻﻮﮕﻧﺁ"
+
+ STATE_960: "ﺪﻨﻠﭘﻻ"
+ STATE_960_RENAME: "[THIS.Controller.GetStateName_960]"
+ STATE_960_FINNISH: "ﯽﺑﺮﻏ ﺪﻨﻠﭘﻻ"
+
+ STATE_961: "ﻦﭽﭼ"
+ STATE_961_RENAME: "[THIS.Controller.GetStateName_961]"
+ STATE_961_CHECHEN: "ﻮﭽﯿﭽﺧﻮﻧ"
+
+ STATE_962: "ﺍﻭﺭﺎﻣ"
+ STATE_962_RENAME: "[THIS.Controller.GetStateName_962]"
+ STATE_962_GERMAN: "ﺍﻭﺭﺎﻣ"
+
+ STATE_963: "ﺭﻮﮕﻧﻼﺳ-ﮎﺍﺮﭘ"
+ STATE_963_RENAME: "[THIS.Controller.GetStateName_963]"
+ STATE_963_CHINESE: "ﺭﻮﮕﻧﻼﺳ-ﮎﺍﺮﭘ"
+ STATE_963_JAPANESE: "ﺭﻮﮕﻧﻼﺳ-ﮎﺍﺮﭘ"
+ STATE_963_THAI: "ﺭﻮﮕﻧﻼﺳ-ﮎﺍﺮﭘ"
+
+ STATE_964: "ﻪﮑﻫﺎﻣﻭﺍ ﻭ ﻮﺒﻣﺍﻭﺍ"
+ STATE_964_RENAME: "[THIS.Controller.GetStateName_964]"
+ STATE_964_GERMAN: "ﻪﮑﻫﺎﻣﻭﺍ ﻭ ﻮﺒﻣﺍﻭﺍ"
+
+ STATE_965: "$VICTORY_POINTS_2196$"
+ STATE_965_RENAME: "[THIS.Controller.GetStateName_965]"
+
+ STATE_966: "ﺮﮕﺴﯿﺘﭼ"
+ STATE_966_RENAME: "[THIS.Controller.GetStateName_966]"
+ STATE_966_INDIAN: "ﺮﮕﺴﯿﺘﭼ"
+
+ STATE_967: "ﺭﺍﺭﺩﺍ"
+ STATE_967_RENAME: "[THIS.Controller.GetStateName_967]"
+
+ STATE_968: "$VICTORY_POINTS_12857$"
+ STATE_968_RENAME: "[THIS.Controller.GetStateName_968]"
+
+ STATE_969: "ﺖﻔﯾﺭ ﻩﺭﺩ"
+ STATE_969_RENAME: "[THIS.Controller.GetStateName_969]"
+ STATE_969_GERMAN: "ﺖﻔﯾﺭ ﻩﺭﺩ"
+
+ STATE_970: "$VICTORY_POINTS_5210$"
+ STATE_970_RENAME: "[THIS.Controller.GetStateName_970]"
+
+ STATE_971: "ﺪﯾﺪﺟ ﻥﻭﺮﻣﺎﮐ"
+ STATE_971_RENAME: "[THIS.Controller.GetStateName_971]"
+ STATE_971_FRENCH: "ﺪﯾﺪﺟ ﻥﻭﺮﻣﺎﮐ"
+ STATE_971_GERMAN: "ﺪﯾﺪﺟ ﻥﻭﺮﻣﺎﮐ"
+
+ STATE_972: "ﻭﺭﺁ ﺮﯾﺍﺰﺟ"
+ STATE_972_RENAME: "[THIS.Controller.GetStateName_972]"
+ STATE_972_GERMAN: "ﻭﺭﺁ ﺮﯾﺍﺰﺟ"
+ STATE_972_INDONESIAN: "ﻭﺭﺁ ﺮﯾﺍﺰﺟ"
+
+ STATE_973: "$VICTORY_POINTS_2050$"
+ STATE_973_RENAME: "[THIS.Controller.GetStateName_973]"
+
+ STATE_974: "ﯽﻠﻔﺳ ﯼﺎﮕﻧﺎﺳ"
+ STATE_974_RENAME: "[THIS.Controller.GetStateName_974]"
+ STATE_974_FRENCH: "ﯽﻠﻔﺳ ﯼﺎﮕﻧﺎﺳ"
+ STATE_974_GERMAN: "ﯽﻠﻔﺳ ﯼﺎﮕﻧﺎﺳ"
+
+ STATE_975: "$VICTORY_POINTS_11800$"
+ STATE_975_RENAME: "[THIS.Controller.GetStateName_975]"
+
+ STATE_976: "ﯼﺎﺳﺎﮐ"
+ STATE_976_RENAME: "[THIS.Controller.GetStateName_976]"
+ STATE_976_FRENCH: "ﯼﺎﺳﺎﮐ"
+
+ STATE_977: "ﻭﻮﯿﮐ"
+ STATE_977_RENAME: "[THIS.Controller.GetStateName_977]"
+ STATE_977_GERMAN: "ﻭﻮﯿﮐ"
+
+ STATE_978: "ﮒﺭﻮﺒﻤﯿﻟ"
+ STATE_978_RENAME: "[THIS.Controller.GetStateName_978]"
+
+ STATE_979: "ﻩﺪﻠﺨﺳﺮﺘﺳﻭ"
+ STATE_979_RENAME: "[THIS.Controller.GetStateName_979]"
+ STATE_979_DUTCH: "ﻥﺭﺪﻧﻼﻓ-ﺱﻮﯾﺯ"
+ STATE_979_GERMAN: "ﻩﺪﻠﺨﺳﺮﺘﺳﻭ"
+
+ STATE_980: "$VICTORY_POINTS_11483$"
+ STATE_980_RENAME: "[THIS.Controller.GetStateName_980]"
+
+ STATE_981: "$VICTORY_POINTS_13875$"
+ STATE_981_RENAME: "[THIS.Controller.GetStateName_981]"
+
+ STATE_982: "ﺮﯿﺴﻋ"
+ STATE_982_RENAME: "[THIS.Controller.GetStateName_982]"
+ STATE_982_ARABIC: "ﺮﯿﺴﻋ"
+
+ STATE_983: "ﯽﻧﺎﺘﯾﺮﺑ"
+ STATE_983_RENAME: "[THIS.Controller.GetStateName_983]"
+ STATE_983_BRETON: "ﯽﻧﺎﺘﯾﺮﺑ"
+ STATE_983_FRENCH: "ﯽﻧﺎﺘﯾﺮﺑ"
+
+ STATE_984: "ﻪﻧﺮﯿﭘ"
+ STATE_984_RENAME: "[THIS.Controller.GetStateName_984]"
+ STATE_984_FRENCH: "ﻪﻧﺮﯿﭘ"
+
+ STATE_985: "$VICTORY_POINTS_7859$"
+ STATE_985_RENAME: "[THIS.Controller.GetStateName_985]"
+
+ STATE_986: "ﯽﻟﺎﻤﺷ ﺪﻨﻟﺰﻨﯿﯾﻮﮐ"
+ STATE_986_RENAME: "[THIS.Controller.GetStateName_986]"
+
+ STATE_987: "ﯽﻟﺮﺒﻤﯿﮐ"
+ STATE_987_RENAME: "[THIS.Controller.GetStateName_987]"
+
+ STATE_988: "ﺍﺭﺎﺒﻠﯿﭘ"
+ STATE_988_RENAME: "[THIS.Controller.GetStateName_988]"
+
+ STATE_989: "ﯽﮑﯾﺪﯿﮑﻟﺎﺧ"
+ STATE_989_RENAME: "[THIS.Controller.GetStateName_989]"
+ STATE_989_BULGARIAN: "ﯽﮑﯾﺪﯿﮑﻟﺎﺧ"
+ STATE_989_GREEK: "ﯽﮑﯾﺪﯿﮑﻟﺎﺧ"
+ STATE_989_TURKISH: "ﯽﮑﯾﺪﯿﮑﻟﺎﻫ"
+
+ STATE_990: "$VICTORY_POINTS_9771$"
+ STATE_990_RENAME: "[THIS.Controller.GetStateName_990]"
+
+ STATE_991: "ﻥﺎﻤﺻ"
+ STATE_991_RENAME: "[THIS.Controller.GetStateName_991]"
+ STATE_991_ARABIC: "ﻥﺎﻤﺼﻟﺍ"
+
+ STATE_992: "$VICTORY_POINTS_1065$"
+ STATE_992_RENAME: "[THIS.Controller.GetStateName_992]"
+
+ STATE_993: "ﺮﻄﻗ"
+ STATE_993_RENAME: "[THIS.Controller.GetStateName_993]"
+ STATE_993_SYRIAC: "ﻪﯾﺮﻄﻗ ﺖﯿﺑ"
+ STATE_993_TURKISH: "ﺮﻄﻗ"
+
+ STATE_994: "$VICTORY_POINTS_10901$"
+ STATE_994_RENAME: "[THIS.Controller.GetStateName_994]"
+
+ STATE_995: "$VICTORY_POINTS_11919$"
+ STATE_995_RENAME: "[THIS.Controller.GetStateName_995]"
+
+ STATE_996: "ﻪﻗﺮﺑ"
+ STATE_996_RENAME: "[THIS.Controller.GetStateName_996]"
+ STATE_996_CHINESE: "ﻮﻫ ﺮﺌﺑ"
+
+ STATE_997: "ﻪﯿﺴﻟﻮﭘ"
+ STATE_997_RENAME: "[THIS.Controller.GetStateName_997]"
+ STATE_997_BELARUSIAN: "ﻪﯿﺴﯿﻟﺎﭘ"
+ STATE_997_LITHUANIAN: "ﻪﺴﻟﻮﭘ"
+ STATE_997_POLISH: "ﻪﯿﺴﻟﻮﭘ"
+ STATE_997_RUSSIAN: "ﻪﯿﺴﻟﻮﭘ"
+ STATE_997_UKRAINIAN: "ﺎﯿﺴﯿﻟﻮﭘ"
+
+ STATE_998: "ﻍﺎﺑﻩﺮﻗ"
+ STATE_998_RENAME: "[THIS.Controller.GetStateName_998]"
+ STATE_998_ARMENIAN: "ﻍﺎﺑﻩﺮﻗ"
+ STATE_998_AZERBAIJANI: "ﻍﺎﺑﻩﺮﻗ"
+ STATE_998_PERSIAN: "ﻍﺎﺑﻩﺮﻗ"
+ STATE_998_RUSSIAN: "ﻍﺎﺑﻩﺮﻗ"
+ STATE_998_TURKISH: "ﻍﺎﺑﻩﺮﻗ"
+
+ STATE_999: "ﺍﺪﮐ"
+ STATE_999_RENAME: "[THIS.Controller.GetStateName_999]"
+ STATE_999_CHINESE: "ﻭﮊﺍﺪﯿﺟ"
+ STATE_999_JAPANESE: "ﺍﺪﮐ"
+ STATE_999_THAI: "ﯼﺭﻮﺒﯾﺎﺳ"
+
+ STATE_1000: "$VICTORY_POINTS_10472$"
+ STATE_1000_RENAME: "[THIS.Controller.GetStateName_1000]"
+ STATE_1000_ARMENIAN: "ﺕﺍﺭﺍﺭﺁ"
+
+ STATE_1001: "ﻥﺎﺘﺴﯾﺯﻻ"
+ STATE_1001_RENAME: "[THIS.Controller.GetStateName_1001]"
+ STATE_1001_GEORGIAN: "ﯽﺗﺯﻻ"
+ STATE_1001_GREEK: "ﯽﮑﯾﺯﻻ"
+
+ STATE_1002: "ﮓﻧﺎﻫﺎﭘ"
+ STATE_1002_RENAME: "[THIS.Controller.GetStateName_1002]"
+ STATE_1002_CHINESE: "ﮓﻨﻫﮓﻨﭘ"
+ STATE_1002_JAPANESE: "ﻥﺎﻫﺎﭘ"
+
+ STATE_1003: "ﺎﺘﺳﻮﺋﺁ ﻩﺭﺩ"
+ STATE_1003_RENAME: "[THIS.Controller.GetStateName_1003]"
+ STATE_1003_FRENCH: "ﺎﺘﺳﻮﺋﺁﺩ ﻪﻟﺍﻭ"
+ STATE_1003_GERMAN: "ﻝﺎﺗﺎﺘﺳﻮﺋﺁ"
+ STATE_1003_ITALIAN: "ﺎﺘﺳﻮﺋﺁﺩ ﻪﻟﺍﻭ"
+
+ STATE_1004: "ﺎﯿﻠﯿﻣﺍ"
+ STATE_1004_RENAME: "[THIS.Controller.GetStateName_1004]"
+
+ STATE_1005: "ﺎﯾﺮﺒﻣﻭﺍ"
+ STATE_1005_RENAME: "[THIS.Controller.GetStateName_1005]"
+
+ STATE_1006: "$VICTORY_POINTS_11668$"
+ STATE_1006_RENAME: "[THIS.Controller.GetStateName_1006]"
+
+ STATE_1007: "ﻪﯿﺑﻮﻧ"
+ STATE_1007_RENAME: "[THIS.Controller.GetStateName_1007]"
+ STATE_1007_ARABIC: "ﻪﺑﻮﻨﻟﺍ"
+ STATE_1007_TURKISH: "ﻪﯿﺑﻮﻧ"
+
+ STATE_1008: "$VICTORY_POINTS_11974$"
+ STATE_1008_RENAME: "[THIS.Controller.GetStateName_1008]"
+
+ STATE_1009: "ﻩﺮﻔﮐ"
+ STATE_1009_RENAME: "[THIS.Controller.GetStateName_1009]"
+ STATE_1009_ARABIC: "ﻩﺮﻔﮑﻟﺍ"
+ STATE_1009_FRENCH: "ﻩﺮﻔﮐ"
+ STATE_1009_ITALIAN: "ﻩﺮﻔﮐ"
+ STATE_1009_TURKISH: "ﻩﺮﻔﮑﻟﺍ"
+
+ STATE_1010: "ﺭﻮﻓﺭﺍﺩ"
+ STATE_1010_RENAME: "[THIS.Controller.GetStateName_1010]"
+ STATE_1010_ARABIC: "ﺭﻮﻓﺭﺍﺩ"
+
+ STATE_1011: "ﻪﯿﺑﻮﻧ ﯼﺍﺮﺤﺻ"
+ STATE_1011_RENAME: "[THIS.Controller.GetStateName_1011]"
+ STATE_1011_ARABIC: "ﻪﯿﺑﻮﻧ ﯼﺍﺮﺤﺻ"
+ STATE_1011_TURKISH: "ﯽﺑﻮﻧ ﯼﺍﺮﺤﺻ"
+
+ STATE_1012: "$VICTORY_POINTS_4050$"
+ STATE_1012_RENAME: "[THIS.Controller.GetStateName_1012]"
+
+ STATE_1013: "$VICTORY_POINTS_7101$"
+ STATE_1013_RENAME: "[THIS.Controller.GetStateName_1013]"
+
+ STATE_1014: "$VICTORY_POINTS_1099$"
+ STATE_1014_RENAME: "[THIS.Controller.GetStateName_1014]"
+
+ STATE_1015: "$VICTORY_POINTS_10841$"
+ STATE_1015_RENAME: "[THIS.Controller.GetStateName_1015]"
+
+ STATE_1016: "ﯽﺑﻮﻨﺟ ﯼﻮﺌﻧﺭﻮﺑ"
+ STATE_1016_RENAME: "[THIS.Controller.GetStateName_1016]"
+ STATE_1016_DUTCH: "ﯽﺑﻮﻨﺟ ﯼﻮﺌﻧﺭﻮﺑ"
+ STATE_1016_GERMAN: "ﯽﺑﻮﻨﺟ ﯼﻮﺌﻧﺭﻮﺑ"
+ STATE_1016_INDONESIAN: "ﯽﺑﻮﻨﺟ ﻥﺎﺘﻧﺎﻤﯿﻟﺎﮐ"
+
+ STATE_1017: "ﯽﺑﺮﻏ ﺭﻮﻤﯿﺗ"
+ STATE_1017_RENAME: "[THIS.Controller.GetStateName_1017]"
+ STATE_1017_DUTCH: "ﯽﺑﺮﻏ ﺭﻮﻤﯿﺗ"
+ STATE_1017_GERMAN: "ﯽﺑﺮﻏ ﺭﻮﻤﯿﺗ"
+ STATE_1017_INDONESIAN: "ﯽﺑﺮﻏ ﺭﻮﻤﯿﺗ"
+
+ STATE_1018: "ﺎﺒﻣﻮﺳ ﻭ ﺱﺭﻮﻠﻓ"
+ STATE_1018_RENAME: "[THIS.Controller.GetStateName_1018]"
+ STATE_1018_DUTCH: "ﺎﺒﻣﻮﺳ ﻭ ﺱﺭﻮﻠﻓ"
+ STATE_1018_GERMAN: "ﺱﺭﻮﻠﻓ ﺮﯾﺍﺰﺟ"
+ STATE_1018_INDONESIAN: "ﺱﺭﻮﻠﻓ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ"
+
+ STATE_1019: "ﯽﻗﺮﺷ ﻩﻭﺎﺟ"
+ STATE_1019_RENAME: "[THIS.Controller.GetStateName_1019]"
+ STATE_1019_DUTCH: "ﯽﻗﺮﺷ ﻩﻭﺎﺟ"
+ STATE_1019_GERMAN: "ﯽﻗﺮﺷ ﻩﻭﺎﺟ"
+ STATE_1019_INDONESIAN: "ﯽﻗﺮﺷ ﻩﻭﺎﺟ"
+
+ STATE_1020: "ﺎﯾﻭﺎﺗﺎﺑ ﻪﯿﺣﺎﻧ"
+ STATE_1020_RENAME: "[THIS.Controller.GetStateName_1020]"
+ STATE_1020_DUTCH: "ﺎﯾﻭﺎﺗﺎﺑ ﻪﯿﺣﺎﻧ"
+ STATE_1020_INDONESIAN: "ﺎﺗﺭﺎﮐﺎﺟ"
+
+ STATE_1021: "$VICTORY_POINTS_12268$"
+ STATE_1021_RENAME: "[THIS.Controller.GetStateName_1021]"
+ STATE_1021_GERMAN: "ﯽﺑﻮﻨﺟ ﺍﺮﺗﺎﻣﻮﺳ"
+ STATE_1021_INDONESIAN: "ﯽﺑﻮﻨﺟ ﺍﺮﺗﺎﻣﻮﺳ"
+
+ STATE_1022: "ﺍﺮﺗﺎﻣﻮﺳ ﯽﺑﺮﻏ ﻞﺣﺎﺳ"
+ STATE_1022_RENAME: "[THIS.Controller.GetStateName_1022]"
+ STATE_1022_DUTCH: "ﺍﺮﺗﺎﻣﻮﺳ ﯽﺑﺮﻏ ﻞﺣﺎﺳ"
+ STATE_1022_GERMAN: "ﯼﺰﮐﺮﻣ ﺍﺮﺗﺎﻣﻮﺳ"
+ STATE_1022_INDONESIAN: "ﯼﺰﮐﺮﻣ ﺍﺮﺗﺎﻣﻮﺳ"
+
+ STATE_1023: "ﯽﻟﻮﻧﺎﭘﺎﺗ ﻭ ﻪﭼﺁ"
+ STATE_1023_RENAME: "[THIS.Controller.GetStateName_1023]"
+ STATE_1023_DUTCH: "ﯽﻟﻮﻧﺎﭘﺎﺗ ﻭ ﻪﭼﺁ"
+ STATE_1023_GERMAN: "ﯽﻟﺎﻤﺷ ﺍﺮﺗﺎﻣﻮﺳ"
+ STATE_1023_INDONESIAN: "ﯽﻟﺎﻤﺷ ﺍﺮﺗﺎﻣﻮﺳ"
+
+ STATE_1024: "ﺭﺎﻔﻇ"
+ STATE_1024_RENAME: "[THIS.Controller.GetStateName_1024]"
+ STATE_1024_ARABIC: "ﺭﺎﻔﻇ"
+ STATE_1024_TURKISH: "ﺭﺎﻔﻇ"
+
+ STATE_1025: "ﯽﮕﻧﺎﺑﻭﺍ-ﻮﮕﻨﮐ"
+ STATE_1025_RENAME: "[THIS.Controller.GetStateName_1025]"
+ STATE_1025_FRENCH: "ﯽﮕﻧﺎﺑﻭﺍ-ﻮﮕﻨﮐ"
+ STATE_1025_GERMAN: "ﯽﮕﻧﺎﺑﻭﺍ-ﻮﮕﻨﮐ"
+
+ STATE_1026: "$VICTORY_POINTS_1950$"
+ STATE_1026_RENAME: "[THIS.Controller.GetStateName_1026]"
+
+ STATE_1027: "ﺎﯿﻠﻋ ﯼﻮﮐﺎﭼ"
+ STATE_1027_RENAME: "[THIS.Controller.GetStateName_1027]"
+ STATE_1027_SPANISH: "ﺎﯿﻠﻋ ﯼﻮﮐﺎﭼ"
+
+ STATE_1028: "ﻮﮕﺋﻮﻓ ﻝﺩ ﺍﺮﯿﺗ"
+ STATE_1028_RENAME: "[THIS.Controller.GetStateName_1028]"
+
+ STATE_1029: "ﺯﻭﺮﮐ ﺎﺘﻧﺎﺳ"
+ STATE_1029_RENAME: "[THIS.Controller.GetStateName_1029]"
+
+ STATE_1030: "ﯽﺑﺮﻏ ﻥﻭﺯﺎﻣﺁ"
+ STATE_1030_RENAME: "[THIS.Controller.GetStateName_1030]"
+ STATE_1030_PORTUGUESE: "ﯽﺑﺮﻏ ﻥﻭﺯﺎﻣﺁ"
+
+ STATE_1031: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﺎﻣﺁ"
+ STATE_1031_RENAME: "[THIS.Controller.GetStateName_1031]"
+ STATE_1031_PORTUGUESE: "ﯽﻟﺎﻤﺷ ﻥﻭﺯﺎﻣﺁ"
+
+ STATE_1032: "ﮒﺭﺰﺑ ﯼﺯﻮﻣﺎﯿﻧﻭ"
+ STATE_1032_RENAME: "[THIS.Controller.GetStateName_1032]"
+ STATE_1032_GERMAN: "ﮒﺭﺰﺑ ﯼﺯﻮﻣﺎﯿﻧﻭ"
+
+ STATE_1033: "ﯽﻗﺮﺷ ﻥﻭﺯﺎﻣﺁ"
+ STATE_1033_RENAME: "[THIS.Controller.GetStateName_1033]"
+ STATE_1033_PORTUGUESE: "ﯽﻗﺮﺷ ﻥﻭﺯﺎﻣﺁ"
+
+ STATE_1034: "ﺭﺎﺑﻻﺎﻣ ﻞﺣﺎﺳ"
+ STATE_1034_RENAME: "[THIS.Controller.GetStateName_1034]"
+ STATE_1034_INDIAN: "ﺭﺎﺑﻻﺎﻣ ﻞﺣﺎﺳ"
+
+ STATE_1035: "ﻩﺰﻨﻋ"
+ STATE_1035_RENAME: "[THIS.Controller.GetStateName_1035]"
+ STATE_1035_ARABIC: "ﻩﺰﻨﻋ"
+ STATE_1035_TURKISH: "ﻩﺰﻨﻋ"
+
+ STATE_1036: "ﺭﺍﻮﯿﻟﻮﺑ"
+ STATE_1036_RENAME: "[THIS.Controller.GetStateName_1036]"
+
+ STATE_1037: "ﯽﻨﯿﻨﯾﺍ"
+ STATE_1037_RENAME: "[THIS.Controller.GetStateName_1037]"
+
+ STATE_1038: "ﻡﺎﻨﯾﺭﻮﺳ"
+ STATE_1038_RENAME: "[THIS.Controller.GetStateName_1038]"
+
+ STATE_1039: "ﺲﯿﺑﺮﺑ"
+ STATE_1039_RENAME: "[THIS.Controller.GetStateName_1039]"
+
+ STATE_1040: "ﺮﮐﺁ ﯼﺎﻫﻞﮕﻨﺟ"
+ STATE_1040_RENAME: "[THIS.Controller.GetStateName_1040]"
+ STATE_1040_PORTUGUESE: "ﺮﮐﺁ ﯼﺎﻫﻞﮕﻨﺟ"
+
+ STATE_1041: "ﻮﺳﺍﻮﮕﯾﺍ"
+ STATE_1041_RENAME: "[THIS.Controller.GetStateName_1041]"
+ STATE_1041_PORTUGUESE: "ﻮﺳﺍﻮﮕﯾﺍ"
+ STATE_1041_SPANISH: "ﻮﺳﺍﻮﮕﯾﺍ"
+
+ STATE_1042: "ﻥﺎﺸﺧﺪﺑ"
+ STATE_1042_RENAME: "[THIS.Controller.GetStateName_1042]"
+ STATE_1042_CENTRAL_ASIAN: "ﻥﺎﺸﺧﺪﺑ"
+ STATE_1042_CHINESE: "ﻥﺎﺸﺧﺪﺑ"
+ STATE_1042_FARSI: "ﻥﺎﺸﺧﺪﺑ"
+
+ STATE_1043: "ﺍﺭﻮﭘ ﺎﺘﻧﻮﭘ"
+ STATE_1043_RENAME: "[THIS.Controller.GetStateName_1043]"
+ STATE_1043_SPANISH: "ﺍﺭﻮﭘ ﺎﺘﻧﻮﭘ"
+
+ STATE_1044: "$VICTORY_POINTS_3992$"
+ STATE_1044_RENAME: "[THIS.Controller.GetStateName_1044]"
+
+ STATE_1045: "$VICTORY_POINTS_12732$"
+ STATE_1045_RENAME: "[THIS.Controller.GetStateName_1045]"
+
+ STATE_1046: "$VICTORY_POINTS_1006$"
+ STATE_1046_RENAME: "[THIS.Controller.GetStateName_1046]"
+
+ STATE_1047: "$VICTORY_POINTS_12055$"
+ STATE_1047_RENAME: "[THIS.Controller.GetStateName_1047]"
+
+ STATE_1048: "ﻥﺎﻫﻭﻭ"
+ STATE_1048_RENAME: "[THIS.Controller.GetStateName_1048]"
+
+ STATE_1049: "ﻪﻬﯿﺷ"
+ STATE_1049_RENAME: "[THIS.Controller.GetStateName_1049]"
+
+ STATE_1050: "$VICTORY_POINTS_1001$"
+ STATE_1050_RENAME: "[THIS.Controller.GetStateName_1050]"
+
+ STATE_1051: "$VICTORY_POINTS_4504$"
+ STATE_1051_RENAME: "[THIS.Controller.GetStateName_1051]"
+
+ STATE_1052: "$VICTORY_POINTS_7577$"
+ STATE_1052_RENAME: "[THIS.Controller.GetStateName_1052]"
+
+ STATE_1053: "ﺎﯾﺮﮕﮔ"
+ STATE_1053_RENAME: "[THIS.Controller.GetStateName_1053]"
+ STATE_1053_ALBANIAN: "ﺎﯾﺮﮕﮔ"
+ STATE_1053_ITALIAN: "ﯽﻧﺎﺒﻟﺁ ﻝﺎﻤﺷ"
+ STATE_1053_SERBIAN: "ﺭﺩﻮﮑﺳﺍ"
+
+ STATE_1054: "$VICTORY_POINTS_10459$"
+ STATE_1054_RENAME: "[THIS.Controller.GetStateName_1054]"
+
+ STATE_1055: "$VICTORY_POINTS_1597$"
+ STATE_1055_RENAME: "[THIS.Controller.GetStateName_1055]"
+
+ STATE_1056: "$VICTORY_POINTS_4023$"
+ STATE_1056_RENAME: "[THIS.Controller.GetStateName_1056]"
+
+ STATE_1057: "$VICTORY_POINTS_10801$"
+ STATE_1057_RENAME: "[THIS.Controller.GetStateName_1057]"
+
+ STATE_1058: "$VICTORY_POINTS_10446$"
+ STATE_1058_RENAME: "[THIS.Controller.GetStateName_1058]"
+
+ STATE_1059: "$VICTORY_POINTS_7656$"
+ STATE_1059_RENAME: "[THIS.Controller.GetStateName_1059]"
+
+ STATE_1060: "$VICTORY_POINTS_4144$"
+ STATE_1060_RENAME: "[THIS.Controller.GetStateName_1060]"
+
+ STATE_1061: "$VICTORY_POINTS_1188$"
+ STATE_1061_RENAME: "[THIS.Controller.GetStateName_1061]"
+
+ STATE_1062: "$VICTORY_POINTS_7109$"
+ STATE_1062_RENAME: "[THIS.Controller.GetStateName_1062]"
+
+ STATE_1063: "$VICTORY_POINTS_7189$"
+ STATE_1063_RENAME: "[THIS.Controller.GetStateName_1063]"
+
+ STATE_1064: "$VICTORY_POINTS_1124$"
+ STATE_1064_RENAME: "[THIS.Controller.GetStateName_1064]"
+
+ STATE_1065: "$VICTORY_POINTS_1184$"
+ STATE_1065_RENAME: "[THIS.Controller.GetStateName_1065]"
+
+ STATE_1066: "$VICTORY_POINTS_11986$"
+ STATE_1066_RENAME: "[THIS.Controller.GetStateName_1066]"
+
+ STATE_1067: "$VICTORY_POINTS_11920$"
+ STATE_1067_RENAME: "[THIS.Controller.GetStateName_1067]"
+
+ STATE_1068: "$VICTORY_POINTS_3900$"
+ STATE_1068_RENAME: "[THIS.Controller.GetStateName_1068]"
+
+ STATE_1069: "$VICTORY_POINTS_11947$"
+ STATE_1069_RENAME: "[THIS.Controller.GetStateName_1069]"
+
+ STATE_1070: "ﮏﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ"
+ STATE_1070_RENAME: "[THIS.Controller.GetStateName_1070]"
+ STATE_1070_BASQUE: "ﮏﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ"
+ STATE_1070_SPANISH: "ﮏﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ"
+
+ STATE_1071: "$VICTORY_POINTS_13688$"
+ STATE_1071_RENAME: "[THIS.Controller.GetStateName_1071]"
+
+ STATE_1072: "$VICTORY_POINTS_1962$"
+ STATE_1072_RENAME: "[THIS.Controller.GetStateName_1072]"
+
+ STATE_1073: "$VICTORY_POINTS_5229$"
+ STATE_1073_RENAME: "[THIS.Controller.GetStateName_1073]"
+
+ STATE_1074: "ﺲﻧﻮﯿﺴﯿﻣ"
+ STATE_1074_RENAME: "[THIS.Controller.GetStateName_1074]"
+
+ STATE_1075: "$VICTORY_POINTS_13707$"
+ STATE_1075_RENAME: "[THIS.Controller.GetStateName_1075]"
+
+ STATE_1076: "ﺎﯾﺭﻭ"
+ STATE_1076_RENAME: "[THIS.Controller.GetStateName_1076]"
+ STATE_1076_BULGARIAN: "ﺎﯾﺭﻭ"
+ STATE_1076_GREEK: "ﺎﯾﺭﻭ"
+ STATE_1076_TURKISH: "ﻪﯾﺮﻓﻩﺮﻗ"
+
+ STATE_1077: "ﻦﯿﺗﺭﺎﻣ ﺖﻨﺳ"
+ STATE_1077_RENAME: "[THIS.Controller.GetStateName_1077]"
+ STATE_1077_DUTCH: "ﻦﯿﺗﺭﺎﻣ ﺖﻨﺳ"
+
+ STATE_1078: "ﺎﻤﯾﺭﺎﺑ"
+ STATE_1078_RENAME: "[THIS.Controller.GetStateName_1078]"
+
+ STATE_1079: "ﻮﺒﯿﮑﺳﺍ"
+ STATE_1079_RENAME: "[THIS.Controller.GetStateName_1079]"
+
+ STATE_1080: "ﺯﺎﺨﺑﺁ"
+ STATE_1080_RENAME: "[THIS.Controller.GetStateName_1080]"
+ STATE_1080_GEORGIAN: "ﺯﺎﺨﺑﺁ"
+ STATE_1080_RUSSIAN: "ﻪﯾﺭﻮﻣﻮﻧﺮﭼ"
+
+ STATE_1081: "$VICTORY_POINTS_11825$"
+ STATE_1081_RENAME: "[THIS.Controller.GetStateName_1081]"
+
+ STATE_1082: "$VICTORY_POINTS_13089$"
+ STATE_1082_RENAME: "[THIS.Controller.GetStateName_1082]"
+
+ STATE_1083: "$VICTORY_POINTS_4704$"
+ STATE_1083_RENAME: "[THIS.Controller.GetStateName_1083]"
+
+ STATE_1084: "$VICTORY_POINTS_7799$"
+ STATE_1084_RENAME: "[THIS.Controller.GetStateName_1084]"
+
+ STATE_1085: "ﻥﺎﮑﻣﻪﻠﮑﺗ ﻥﺎﺑﺎﯿﺑ"
+ STATE_1085_RENAME: "[THIS.Controller.GetStateName_1085]"
+ STATE_1085_CHINESE: "ﻥﺎﮑﻣﻪﻠﮑﺗ ﻥﺎﺑﺎﯿﺑ"
+ STATE_1085_UIGHUR: "ﻥﺎﮑﻣﻪﻠﮑﺗ ﻥﺎﺑﺎﯿﺑ"
+
+ STATE_1086: "$VICTORY_POINTS_1961$"
+ STATE_1086_RENAME: "[THIS.Controller.GetStateName_1086]"
+
+ STATE_1087: "$VICTORY_POINTS_9289$"
+ STATE_1087_RENAME: "[THIS.Controller.GetStateName_1087]"
+
+ STATE_1088: "$VICTORY_POINTS_9452$"
+ STATE_1088_RENAME: "[THIS.Controller.GetStateName_1088]"
+
+ STATE_1089: "ﯽﻟﺎﺟﺮﮐ"
+ STATE_1089_RENAME: "[THIS.Controller.GetStateName_1089]"
+ STATE_1089_BULGARIAN: "ﯽﻟﺎﺟﺮﮐ"
+ STATE_1089_GREEK: "ﯽﻟﺎﺟﺮﮐ"
+ STATE_1089_TURKISH: "ﯽﻟﺎﺟﺮﮐ"
+
+ STATE_1090: "$VICTORY_POINTS_9692$"
+ STATE_1090_RENAME: "[THIS.Controller.GetStateName_1090]"
+
+ STATE_1091: "ﺎﮕﻟﻭ"
+ STATE_1091_RENAME: "[THIS.Controller.GetStateName_1091]"
+ STATE_1091_ITALIAN: "ﺎﮕﻟﻭ"
+
+ STATE_1092: "ﻡﺎﺟﻮﮔ"
+ STATE_1092_RENAME: "[THIS.Controller.GetStateName_1092]"
+ STATE_1092_ETHIOPIAN: "ﻡﺎﺟﻮﮔ"
+ STATE_1092_ITALIAN: "ﻡﺎﺟﻮﮔ"
+
+ STATE_1093: "ﻮﻟﻭﻭ"
+ STATE_1093_RENAME: "[THIS.Controller.GetStateName_1093]"
+ STATE_1093_ETHIOPIAN: "ﻮﻟﻭ"
+ STATE_1093_ITALIAN: "ﻮﻟﻭﻭﺍ"
+
+ STATE_1094: "ﻪﻟﺎﺑ"
+ STATE_1094_RENAME: "[THIS.Controller.GetStateName_1094]"
+ STATE_1094_ETHIOPIAN: "ﻪﻟﺎﺑ"
+
+ STATE_1095: "$VICTORY_POINTS_10788$"
+ STATE_1095_RENAME: "[THIS.Controller.GetStateName_1095]"
+
+ STATE_1096: "$VICTORY_POINTS_2080$"
+ STATE_1096_RENAME: "[THIS.Controller.GetStateName_1096]"
+
+ STATE_1097: "ﺖﻠﮑﺳﺍ ﻞﺣﺎﺳ"
+ STATE_1097_RENAME: "[THIS.Controller.GetStateName_1097]"
+ STATE_1097_GERMAN: "ﺪﻠﻓ-ﻮﮐﻮﺋﺎﮐ"
+
+ STATE_1098: "ﺪﻨﻟﺍﻮﮐﺎﻣﺎﻧ"
+ STATE_1098_RENAME: "[THIS.Controller.GetStateName_1098]"
+ STATE_1098_GERMAN: "ﺪﻨﻟﺎﻣﺎﻧﺱﻭﺮﮔ"
+
+ STATE_1099: "ﻡﺎﻨﻣﺎﺳ"
+ STATE_1099_RENAME: "[THIS.Controller.GetStateName_1099]"
+ STATE_1099_CHINESE: "ﻥﺎﻨﺳ"
+
+ STATE_1100: "ﮎﻮﺒﻧﺍﻮﮔ"
+ STATE_1100_RENAME: "[THIS.Controller.GetStateName_1100]"
+ STATE_1100_CHINESE: "ﯽﺒﻧﺍﻮﮔ"
+ STATE_1100_JAPANESE: "ﻮﮐﻮﻬﻧﺎﮐ"
+
+ STATE_1101: "ﯽﻟﺎﻤﺷ ﯼﻮﺘﻧﺎﮐ"
+ STATE_1101_RENAME: "[THIS.Controller.GetStateName_1101]"
+ STATE_1101_JAPANESE: "ﻮﺘﻧﺎﮐ-ﺎﺘﯿﮐ"
+
+ STATE_1102: "ﯽﺑﻮﻨﺟ ﯼﻮﺷﻮﯿﮐ"
+ STATE_1102_RENAME: "[THIS.Controller.GetStateName_1102]"
+ STATE_1102_JAPANESE: "ﻮﺷﻮﯿﮐ-ﯽﻣﺎﻨﯿﻣ"
+
+ STATE_1103: "ﻦﯿﻧﺎﺳ"
+ STATE_1103_RENAME: "[THIS.Controller.GetStateName_1103]"
+
+ STATE_1104: "ﻮﮔﻮﯿﻫ"
+ STATE_1104_RENAME: "[THIS.Controller.GetStateName_1104]"
+ STATE_1104_JAPANESE: "ﻮﮔﻮﯿﻫ"
+
+ STATE_1105: "ﯽﺴﻨﯿﺷﻮﮐ"
+ STATE_1105_RENAME: "[THIS.Controller.GetStateName_1105]"
+ STATE_1105_JAPANESE: "ﯽﺴﻨﯿﺷﻮﮐ"
+
+ STATE_1106: "ﯽﻟﺎﻤﺷ ﻮﮐﻮﻫﻮﺗ"
+ STATE_1106_RENAME: "[THIS.Controller.GetStateName_1106]"
+ STATE_1106_JAPANESE: "ﻮﮐﻮﻫﻮﺗ-ﺎﺘﯿﮐ"
+
+ STATE_1107: "ﺲﮑﻧﺍﻭﺍﺭﺎﮐ"
+ STATE_1107_RENAME: "[THIS.Controller.GetStateName_1107]"
+ STATE_1107_GERMAN: "ﺪﻨﻟﺍﻭﺭﺩ"
+ STATE_1107_SLOVENIAN: "ﻪﯾﻭﺍﺭﺩﻮﭘ"
+
+ STATE_1108: "ﺎﯾﺮﺒﻣﺎﮐ"
+ STATE_1108_RENAME: "[THIS.Controller.GetStateName_1108]"
+
+ STATE_1109: "ﻦﯾﻮﮔﺯﺮﻫ"
+ STATE_1109_RENAME: "[THIS.Controller.GetStateName_1109]"
+ STATE_1109_GERMAN: "ﻦﯾﻮﮔﺯﺮﻫ"
+ STATE_1109_SERBIAN: "ﻦﯾﻮﮔﺯﺮﻫ"
+
+ STATE_1110: "ﺶﮐﺍﺮﻣ ﺯﺮﻣ"
+ STATE_1110_RENAME: "[THIS.Controller.GetStateName_1110]"
+ STATE_1110_ARABIC: "ﺝﺍﺮﺴﻟﺍ"
+
+ STATE_1111: "ﮓﻧﻭﺎﮐﻮﻫ ﻩﺭﺩ"
+ STATE_1111_RENAME: "[THIS.Controller.GetStateName_1111]"
+ STATE_1111_BURMESE: "ﻥﺍﻮﻬﻧﺎﯿﺟ ﮓﻧﻭﺎﮐﻮﻫ"
+ STATE_1111_CHINESE: "ﻮﭙﻨﯿﺳﮓﻧﺎﯿﺟ"
+
+ STATE_1112: "ﻦﻧﻮﻓ"
+ STATE_1112_RENAME: "[THIS.Controller.GetStateName_1112]"
+ STATE_1112_DANISH: "ﻥﻮﻓ"
+
+ STATE_1113: "ﻦﯿﺗﻭﻭﺎﮐ"
+ STATE_1113_RENAME: "[THIS.Controller.GetStateName_1113]"
+
+ STATE_1114: "ﯽﺑﻮﮔ ﻥﺎﺑﺎﯿﺑ"
+ STATE_1114_RENAME: "[THIS.Controller.GetStateName_1114]"
+ STATE_1114_MONGOLIAN: "ﯽﺑﻮﮔ"
+ STATE_1114_CHINESE: "ﯽﺒﮔ"
+
+ STATE_1115: "$VICTORY_POINTS_1834$"
+ STATE_1115_RENAME: "[THIS.Controller.GetStateName_1115]"
+
+ STATE_1116: "$VICTORY_POINTS_10708$"
+ STATE_1116_RENAME: "[THIS.Controller.GetStateName_1116]"
+
+ STATE_1117: "$VICTORY_POINTS_5064$"
+ STATE_1117_RENAME: "[THIS.Controller.GetStateName_1117]"
+
+ STATE_1118: "ﻦﻐﻄﻗ"
+ STATE_1118_RENAME: "[THIS.Controller.GetStateName_1118]"
+
+ STATE_1119: "$VICTORY_POINTS_10229$"
+ STATE_1119_RENAME: "[THIS.Controller.GetStateName_1119]"
+
+ STATE_1120: "$VICTORY_POINTS_10724$"
+ STATE_1120_RENAME: "[THIS.Controller.GetStateName_1120]"
+
+ STATE_1121: "ﺮﯿﺷﺮﯾﺍ"
+ STATE_1121_RENAME: "[THIS.Controller.GetStateName_1121]"
+
+ STATE_1122: "ﺲﮑﺳﻭ"
+ STATE_1122_RENAME: "[THIS.Controller.GetStateName_1122]"
+
+ STATE_1123: "ﯼﺮﺘﻧﺎﮐ ﺖﺳﻭ"
+ STATE_1123_RENAME: "[THIS.Controller.GetStateName_1123]"
+
+ STATE_1124: "ﻦﻣ ﻩﺮﯾﺰﺟ"
+ STATE_1124_RENAME: "[THIS.Controller.GetStateName_1124]"
+ STATE_1124_IRISH: "ﻥﺎﻨﻣ ﻥﻼﯾﺍ"
+
+ STATE_1125: "ﯽﻧﻭﻭﻼﺳﺍ"
+ STATE_1125_RENAME: "[THIS.Controller.GetStateName_1125]"
+ STATE_1125_GERMAN: "ﯽﻧﻭﻭﻼﺳﺍ"
+ STATE_1125_HUNGARIAN: "ﯽﻧﻭﻭﻼﺳﺍ"
+ STATE_1125_SERBIAN: "ﯽﻧﻭﻭﻼﺳﺍ"

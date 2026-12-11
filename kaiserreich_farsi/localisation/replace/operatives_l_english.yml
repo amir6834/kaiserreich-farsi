@@ -1,0 +1,17 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#fixed capitalisations, changed to British spelling
+ upgrade_passive_defense: "ﻝﺎﻌﻓﺮﯿﻏ ﻉﺎﻓﺩ"
+ upgrade_anti_partisan: "ﻥﺍﺰﯿﺗﺭﺎﭘ ﺪﺿ"
+ upgrade_blueprint_stealing: "ﻪﺸﻘﻧ ﺖﻗﺮﺳ"
+ upgrade_portable_radios: "ﻞﻤﺣ ﻞﺑﺎﻗ ﯼﺎﻫﻮﯾﺩﺍﺭ"
+ upgrade_plastic_explosives: "ﯽﮑﯿﺘﺳﻼﭘ ﻩﺮﺠﻔﻨﻣ ﺩﺍﻮﻣ"
+ upgrade_suicide_pills: "ﯽﺸﮐﺩﻮﺧ ﯼﺎﻫﺹﺮﻗ"
+ upgrade_training_centers: "ﯽﻠﺤﻣ ﯽﺷﺯﻮﻣﺁ ﺰﮐﺍﺮﻣ"
+ upgrade_commando_training: "ﯽﯾﻭﺪﻧﺎﻤﮐ ﺵﺯﻮﻣﺁ"
+
+#edited to reference KR version of spymaster trait
+ CANNOT_RECRUITE_OPERATIVE_NO_SLOT_DESC: ".ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ ﺱﺮﺘﺳﺩ ﺭﺩ §H$KR_head_of_intelligence$§! ﺭﻭﺎﺸﻣ ﮏﯾ ﻦﯿﯿﻌﺗ ﺎﺑ ﺎﯾ ﺎﻘﺗﺭﺍ ﻦﯿﻤﺠﻨﭘ ﺯﺍ ﺲﭘ ﺮﮕﯾﺩ ﯼﺎﻫﺕﻼﺳﺍ .ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯽﺗﺎﻋﻼﻃﺍ ﺲﻧﺍﮊﺁ ﺖﺧﺎﺳ ﺎﺑ ﺍﺭ ﺕﻼﺳﺍ ﻦﯿﻟﻭﺍ ﺪﯿﻧﺍﻮﺗﯽﻣ ﺎﻤﺷ\n.ﺪﻨﻨﮐﯽﻤﻧ ﮏﻤﮐ ﺮﺘﺸﯿﺑ ﯽﺗﺎﯿﻠﻤﻋ ﯼﺎﻫﺕﻼﺳﺍ ﻪﺑ ،ﻢﮐ ﺭﺎﯿﺴﺑ ﻪﻧﺎﺧﺭﺎﮐ ﺩﺍﺪﻌﺗ ﺎﺑ ﯽﯾﺎﻫﺭﻮﺸﮐ ﺎﯾ ﺎﻫﻩﺪﻧﺎﺸﻧﺖﺳﺩ .ﺪﻧﻮﺷﯽﻣ ﺯﺎﺑ ﺩﻮﺧ ﺡﺎﻨﺟ ﺭﺩ ﺮﺘﺸﯿﺑ ﯼﺎﻫﺭﻮﺸﮐ ﻦﺘﺷﺍﺩ ﺎﺑ ﯼﺮﺘﺸﯿﺑ ﯽﺗﺎﯿﻠﻤﻋ ﯼﺎﻫﺕﻼﺳﺍ ،ﺡﺎﻨﺟ ﮏﯾ ﯽﺳﻮﺳﺎﺟ ﺩﺎﺘﺳﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"

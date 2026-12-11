@@ -1,0 +1,107 @@
+﻿l_english:
+
+### Country Names ###
+ GAB: "ﻦﺑﺎﮔ"
+ GAB_ADJ: "ﯽﻨﺑﺎﮔ"
+ GAB_DEF: "ﻦﺑﺎﮔ"
+
+ GAB_totalist: "ﻦﺑﺎﮔ ﻥﻮﻤﮐ"
+ GAB_totalist_DEF: "ﻦﺑﺎﮔ ﻥﻮﻤﮐ"
+ GAB_syndicalist: "ﻦﺑﺎﮔ ﻥﻮﻤﮐ"
+ GAB_syndicalist_DEF: "ﻦﺑﺎﮔ ﻥﻮﻤﮐ"
+ GAB_radical_socialist: "ﻦﺑﺎﮔ ﻥﻮﻤﮐ"
+ GAB_radical_socialist_DEF: "ﻦﺑﺎﮔ ﻥﻮﻤﮐ"
+
+### Characters ###
+ GAB_jean_baptiste_ndende_dibantsa: "ﺎﺘﺴﻧﺎﺒﯾﺩ ﻩﺪﻧﺪﻧ ﺖﺴﯿﺘﭘﺎﺑ ﻥﺍﮊ"
+ GAB_jean_baptiste_ndende_dibantsa_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﻦﺑﺎﮔ ،ﻮﮔﻮﺴﺗ ﺭﻮﺸﮐ ﺭﺩ ،1875§! §Y:ﺪﻟﻮﺗ§!"
+ GAB_Charles_NTchorere: "ﻩﺭﺭﻮﭽﻧﺍ ﻝﺭﺎﺷ"
+ GAB_charles_ntchorere_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﻦﺑﺎﮔ ،ﻞﯾﻭﺮﺒﯿﻟ ﺭﺩ ،1896 ﺮﺒﻣﺍﻮﻧ 16§! §Y:ﺪﻟﻮﺗ§!"
+ GAB_Gabriel_Leon_Mba: "ﺎﺒﻣﺍ ﻥﻮﺌﻟ ﻞﯾﺮﺑﺎﮔ"
+ GAB_gabriel_leon_mba_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﻦﺑﺎﮔ ،ﻞﯾﻭﺮﺒﯿﻟ ﺭﺩ ،1902 ﻪﯾﺭﻮﻓ 9§! §Y:ﺪﻟﻮﺗ§!"
+
+### Focus tree ###
+ KR_gabon_focus: "ﻦﺑﺎﮔ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ"
+
+ GAB_Declaration_of_Independence: "ﻝﻼﻘﺘﺳﺍ ﻪﯿﻧﺎﯿﺑ"
+ GAB_Declaration_of_Independence_desc: "ﻢﮐﺎﺣ ﻭ ﻞﻘﺘﺴﻣ ﻼﻣﺎﮐ ﺖﻟﺎﯾﺍ ﮏﯾ ﻦﯾﺍ ؛ﺩﺭﺍﺪﻧ ﯽﺑﺎﺑﺭﺍ ﭻﯿﻫ ﻦﺑﺎﮔ\n.ﯼﺮﺗﻻﺎﺑ ﻢﮐﺎﺣ ﺮﻫ ﺯﺍ ﺩﺍﺯﺁ ،ﺖﺳﺍ"
+
+ GAB_Democracy_Remains: "ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﯽﺳﺍﺮﮐﻮﻣﺩ"
+ GAB_Democracy_Remains_desc: "!ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﻞﻘﺘﺴﻣ ﻭ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺖﻟﺎﯾﺍ ﮏﯾ ﺪﺑﺍ ﺎﺗ ﻦﺑﺎﮔ"
+
+ GAB_Socialist_Coup: "ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﺗﺩﻮﮐ"
+ GAB_Socialist_Coup_desc: "،ﺪﻨﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﻦﺑﺎﮔ ﺖﻟﺎﯾﺍ ﺖﻟﻭﺩ ﻥﻮﻨﮐﺍ ﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ\n!ﺩﻮﺑﯽﻣ ﺪﯾﺎﺑ ﻪﺸﯿﻤﻫ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ"
+
+ GAB_Contact_French_Exiles: "ﯼﻮﺴﻧﺍﺮﻓ ﻥﺎﯾﺪﯿﻌﺒﺗ ﺎﺑ ﺱﺎﻤﺗ"
+ GAB_Contact_French_Exiles_desc: "ﻊﻓﺎﻨﻣ ﺎﻘﯾﺮﻓﺁ ﺭﺩ ﻩﺪﻧﺎﻤﯿﻗﺎﺑ ﺖﻠﻣ ﻦﯾﺮﺗﮒﺭﺰﺑ ﺎﺑ ﺩﺎﺤﺗﺍ ﻦﺘﺷﺍﺩ\n.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﺎﻣ ﯼﺍﺮﺑ ﯼﺩﺎﯾﺯ"
+
+ GAB_Contact_Commune: "ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ﺎﺑ ﺱﺎﻤﺗ"
+ GAB_Contact_Commune_desc: "ﺎﻫﻥﺁ ﻦﺘﺷﺍﺩ ؛ﺖﺳﺍ ﺎﻫﺏﻼﻘﻧﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺶﺨﺑﻡﺎﻬﻟﺍ ﻭ ﻊﺒﻨﻣ ﻥﻮﻤﮐ\n!ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﯽﮔﺭﺰﺑ ﮏﻤﮐ ﺎﻣ ﻪﺑ ﻥﺍﺪﺤﺘﻣ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ GAB_Cooperate_with_Dahomey: "ﯽﻣﻮﻫﺍﺩ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+ GAB_Cooperate_with_Dahomey_desc: "ﺭﺩ ﻭ ﺖﺳﺍ ﯼﻮﺴﻧﺍﺮﻓ ﻥﺎﯾﺪﯿﻌﺒﺗ ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﺮﮕﯾﺩ ﯽﮑﯾ ﯽﻣﻮﻫﺍﺩ\nﺎﻣ ﯼﻭﺩ ﺮﻫ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﺎﻣ ﻦﯿﺑ ﯼﺭﺎﮑﻤﻫ .ﺩﺭﺍﺩ ﺭﺍﺮﻗ ﯽﮑﯾﺩﺰﻧ\n.ﺪﻧﺎﺳﺮﺑ ﺩﻮﺳ"
+
+ GAB_Invite_French_Advisors: "ﯼﻮﺴﻧﺍﺮﻓ ﻥﺍﺭﻭﺎﺸﻣ ﺯﺍ ﺕﻮﻋﺩ"
+ GAB_Invite_French_Advisors_desc: "ﻥﻮﻤﮐ ﺭﺩ ﯼﺪﯿﻠﮐ ﻩﺮﻬﭼ ﻦﯾﺪﻨﭼ ،ﻢﯿﻨﮐ ﺕﻮﻋﺩ ﺍﺭ ﺎﻫﻥﺁ ﺎﻣ ﺮﮔﺍ\nﻥﺎﻣﺭﺁ ﺎﺑ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﮐ ﺪﻧﺭﺍﺩ ﺩﻮﺟﻭ ﻪﺴﻧﺍﺮﻓ\n.ﺪﻨﻨﮐ ﮏﻤﮐ ﺮﺗﻢﯿﻘﺘﺴﻣ ﺭﻮﻃ ﻪﺑ ﺎﺗ ﺪﻨﺷﺎﺑ ﻝﺪﻤﻫ ﺎﻣ"
+
+ GAB_Draft_Constitution: "ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺲﯾﻮﻧﺶﯿﭘ"
+ GAB_Draft_Constitution_desc: "ﯼﺍﺮﺑ ﯼﺍﻪﯾﺎﭘ ﺯﻮﻨﻫ ﻦﺑﺎﮔ ،ﻞﻘﺘﺴﻣ ﻭ ﻥﺍﻮﺟ ﺖﻟﺎﯾﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ\nﺎﻣ ﺖﯿﻤﮐﺎﺣ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ ﻡﺎﺠﻧﺍ .ﺖﺳﺍ ﻪﺘﺷﻮﻨﻧ ﺩﻮﺧ ﻦﯿﻧﺍﻮﻗ\n!ﺪﺸﺨﺑﯽﻣ ﺖﯿﻋﻭﺮﺸﻣ"
+
+ GAB_First_Elections: "ﺕﺎﺑﺎﺨﺘﻧﺍ ﻦﯿﻟﻭﺍ"
+ GAB_First_Elections_desc: "ﺕﺎﺑﺎﺨﺘﻧﺍ ﮏﯾ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻣ ﻩﺪﺷﻦﯾﻭﺪﺗ ﻩﺯﺎﺗ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ\nﺖﯾﺎﻤﺣ ﺏﺰﺣ ﻦﯾﺪﻨﭼ !ﺖﺳﺍ ﺎﻣ ﺪﯾﺪﺟ ﺮﺒﻫﺭ ﻦﯿﻟﻭﺍ ﯼﺍﺮﺑ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ\nﺮﻫ ﻪﺑ ﺕﺎﺑﺎﺨﺘﻧﺍ ﺐﺷ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻪﮐ ﺪﻧﺭﺍﺩ ﯽﻓﺎﮐ\n!ﺪﺧﺮﭽﺑ ﯽﺘﻤﺳ"
+
+ GAB_Syndicalist_Convention: "ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﻥﻮﯿﺴﻧﺍﻮﻨﮐ"
+ GAB_Syndicalist_Convention_desc: "ﻪﮐ ﺪﻨﺳﺮﺑ ﻪﺠﯿﺘﻧ ﻦﯾﺍ ﻪﺑ ﺪﯾﺎﺑ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯽﻠﺻﺍ ﺡﺎﻨﺟ ﻪﺳ\n!ﺪﺷ ﺪﻫﺍﻮﺧ ﻦﺑﺎﮔ ﻢﮐﺎﺣ ﺏﺰﺣ ﮏﯾ ﻡﺍﺪﮐ"
+
+ GAB_Apply_Constitution: "ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻝﺎﻤﻋﺍ"
+ GAB_Apply_Constitution_desc: "ﺖﯿﻤﮐﺎﺣ ﻪﺑ ﯼﺯﺎﯿﻧ ﺩﺭﻮﻣ ﺭﺎﯿﺴﺑ ﺖﯿﻋﻭﺮﺸﻣ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺐﯾﻮﺼﺗ\nﺪﻫﺍﻮﺧ ﻢﻫ ﺩﺮﮔ ﺎﻣ ﺖﻠﻣ ﺭﺩ ﺍﺭ ﯼﺭﺎﯿﺴﺑ ﻭ ﺪﯿﺸﺨﺑ ﺪﻫﺍﻮﺧ ﻦﺑﺎﮔ\n.ﺩﺭﻭﺁ"
+
+# Introduction
+
+ GAB_guide: "($social_conservative_coloured$ / $market_liberal_coloured$ / $social_liberal_coloured$) §Mﺪﻧﺎﻣﯽﻣ ﻩﺪﻧﺯ ﯽﺳﺍﺮﮐﻮﻣﺩ§!\n.ﺪﯿﻧﺰﺑ ﻢﻗﺭ ﺍﺭ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯼﺎﺗﺩﻮﮐ ﺖﺴﮑﺷ ﻭ ﺪﯿﻨﮐ ﻞﻣﺎﮐ ﺍﺭ \"ﻝﻼﻘﺘﺳﺍ ﻪﯿﻧﺎﯿﺑ\" ﺰﮐﺮﻤﺗ £white_dot\nﺩﻮﺷ ﺏﺎﺨﺘﻧﺍ $social_liberal_coloured$ ﺎﯾ $market_liberal_coloured$ ،$social_conservative_coloured$ ﺎﺗ ﺪﯿﻨﮐ ﻞﻣﺎﮐ ﺍﺭ \"ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺲﯾﻮﻧﺶﯿﭘ\" ﺰﮐﺮﻤﺗ £white_dot\n\n($radical_socialist_coloured$ / $syndicalist_coloured$ / $totalist_coloured$) §Mﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯼﺎﺗﺩﻮﮐ§!\n.ﺪﯿﻧﺰﺑ ﻢﻗﺭ ﺍﺭ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯼﺎﺗﺩﻮﮐ ﺖﯿﻘﻓﻮﻣ ﻭ ﺪﯿﻨﮐ ﻞﻣﺎﮐ ﺍﺭ \"ﻝﻼﻘﺘﺳﺍ ﻪﯿﻧﺎﯿﺑ\" ﺰﮐﺮﻤﺗ £white_dot\n.ﺪﻧﻮﺷ ﺏﺎﺨﺘﻧﺍ $totalist_coloured$ ﺎﯾ §rﺎﻫﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ-ﻮﮐﺭﺎﻧﺁ§! ،$radical_socialist_coloured$ ﺎﺗ ﺪﯿﻨﮐ ﻞﻣﺎﮐ ﺍﺭ \"ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺲﯾﻮﻧﺶﯿﭘ\" ﺰﮐﺮﻤﺗ £white_dot"
+
+### Events ###
+ gabon_events.1.t: "ﺖﻟﻭﺩ ﺎﺑ ﺎﺘﺴﻧﺎﺒﯾﺩ ﺶﻟﺎﭼ"
+ gabon_events.1.d: "ﺖﺴﯿﺘﭘﺎﺑ ﻥﺍﮊ ،ﺎﻘﯾﺮﻓﺁﻞﺘﯿﻣ ﻁﻮﻘﺳ ﺯﺍ ﯽﺷﺎﻧ ﯽﺗﺎﺒﺛﯽﺑ ﻝﺎﺒﻧﺩ ﻪﺑ\n،ﻥﺍﺪﻧﻭﺮﻬﺷ ﻭ ﺮﺸﺑ ﻕﻮﻘﺣ ﮓﯿﻟ ﯽﻨﺑﺎﮔ ﺶﺨﺑ ﺮﺒﻫﺭ ،ﺎﺘﺴﻧﺎﺒﯾﺩ ﻩﺪﻧﺪﻧ\nﻢﻫ ﺩﺮﮔ ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﻦﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﺍﺭ ﯽﻣﺩﺮﻣ ﺖﯾﺎﻤﺣ\n.ﺖﺳﺍ ﻩﺩﺭﻭﺁ"
+ gabon_events.1.a: "!ﺖﺳﺍ ﻖﻓﻮﻣ ﯽﻣﺩﺮﻣ ﺏﻼﻘﻧﺍ"
+ gabon_events.1.b: ".ﺪﻨﻧﺎﻣﯽﻣ ﻩﺪﻧﺯ ﺩﻮﺧ ﻊﻧﺎﻣ ﻦﯿﻟﻭﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﺎﻣ ﻥﺍﻮﺟ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﻫﺩﺎﻬﻧ"
+
+ gabon_events.6.t: "!ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﮓﻨﻔﺗ ﻪﺑ [FROM.GetNameDefCap]"
+ gabon_events.6.d: "ﺕﺍﺰﯿﻬﺠﺗ ﻦﯿﻣﺎﺗ ﺭﺩ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ ﺎﻣ ﺯﺍ [FROM.GetNameDef] ﯽﯾﺎﻘﯾﺮﻓﺁ ﺖﻟﺎﯾﺍ\nﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﯽﺑﻮﺧ ﺖﺻﺮﻓ ﻦﯾﺍ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺎﻘﯾﺮﻓﺁﻞﺘﯿﻣ ﻖﺑﺎﺳ ﻭﺮﻤﻠﻗ ﺭﺩ ﺮﺘﻬﺑ ﯼﺎﭘ ﯼﺎﺟ"
+ gabon_events.6.a: ".ﺪﯿﻫﺪﺑ ﺎﻫﻥﺁ ﻪﺑ ﺪﻨﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ"
+ gabon_events.6.b: ".ﺪﯿﻨﮐ ﺩﺭ"
+
+ gabon_events.7.t: "!ﺪﻫﺩﯽﻣ ﺖﺒﺜﻣ ﺦﺳﺎﭘ [FROM.GetNameDefCap]"
+ gabon_events.7.d: "ﺕﺪﺷ ﻪﺑ ﻪﮐ ﺍﺭ ﯽﯾﺎﻫﺡﻼﺳ ﻭ ﻩﺩﺍﺩ ﺍﺮﻓ ﺵﻮﮔ ﺎﻣ ﮏﻤﮐ ﺩﺎﯾﺮﻓ ﻪﺑ [FROM.GetNameDefCap]\n!ﺖﺳﺍ ﻩﺪﻧﺎﺳﺭ ﺎﻣ ﻪﺑ ﻢﯿﺘﺷﺍﺩ ﺯﺎﯿﻧ"
+ gabon_events.7.a: "!ﺖﺳﺍ ﯽﻟﺎﻋ"
+
+ gabon_events.8.t: "!ﺪﻫﺩﯽﻣ ﯽﻔﻨﻣ ﺦﺳﺎﭘ [FROM.GetNameDefCap]"
+ gabon_events.8.d: "ﻪﺑ ﺍﺭ ﺎﻣ ﻭ ﻩﺪﯾﺯﺭﻭ ﻉﺎﻨﺘﻣﺍ ﺎﻣ ﮏﻤﮐ ﺩﺎﯾﺮﻓ ﻪﺑ ﻥﺩﺍﺩ ﺵﻮﮔ ﺯﺍ [FROM.GetNameDefCap]\n!ﻢﯿﻨﮐ ﻉﺎﻓﺩ ﺩﻮﺧ ﺯﺍ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺎﻫﺭ ﺩﻮﺧ ﻝﺎﺣ"
+ gabon_events.8.a: "؟ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺎﻫﻥﺁ ﻪﺑ ﯽﺴﮐ ﻪﭼ"
+
+ gabon_events.15.t: "!ﻦﺑﺎﮔ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻦﯿﻟﻭﺍ"
+ gabon_events.15.d: "ﺕﺎﺑﺎﺨﺘﻧﺍ ﮏﯾ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻣ ﻩﺪﺷﻦﯾﻭﺪﺗ ﻩﺯﺎﺗ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ\nﺖﯾﺎﻤﺣ ﺏﺰﺣ ﻦﯾﺪﻨﭼ !ﺖﺳﺍ ﺎﻣ ﺐﺨﺘﻨﻣ ﺮﺒﻫﺭ ﻦﯿﻟﻭﺍ ﯼﺍﺮﺑ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ\nﻪﺑ ﺐﺸﻣﺍ ﺪﻧﺍﻮﺗﯽﻣ ﺕﺎﺑﺎﺨﺘﻧﺍ ﻪﮐ ﺪﻧﺭﺍﺩ ﯽﻬﺑﺎﺸﻣ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ\n!ﺪﺧﺮﭽﺑ ﯽﺘﻬﺟ ﺮﻫ"
+ gabon_events.15.a: "!ﺪﻧﻮﺷﯽﻣ ﻩﺪﻧﺮﺑ ﯽﻋﺎﻤﺘﺟﺍ ﻥﺍﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+ gabon_events.15.b: "!ﺪﻧﻮﺷﯽﻣ ﻩﺪﻧﺮﺑ ﺭﺍﺯﺎﺑ ﯼﺎﻫﻝﺍﺮﺒﯿﻟ"
+ gabon_events.15.c: "!ﺪﻧﻮﺷﯽﻣ ﻩﺪﻧﺮﺑ ﯽﻋﺎﻤﺘﺟﺍ ﯼﺎﻫﻝﺍﺮﺒﯿﻟ"
+
+ gabon_events.16.t: "!ﻦﺑﺎﮔ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﻥﻮﯿﺴﻧﺍﻮﻨﮐ ﻦﯿﻟﻭﺍ"
+ gabon_events.16.d: "ﻒﮐ ﺭﺩ ﯽﺜﺤﺑ ،ﻦﺑﺎﮔ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺲﯾﻮﻧﺶﯿﭘ ﻪﯿﻬﺗ ﺯﺍ ﺲﭘ\nﻦﯾﺍ ﻪﺑ ﺪﯾﺎﺑ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯽﻠﺻﺍ ﺡﺎﻨﺟ ﻪﺳ ،ﺖﻓﺮﮔﺭﺩ ﻥﻮﯿﺴﻧﺍﻮﻨﮐ\nﮏﯾ !ﺪﺷ ﺪﻫﺍﻮﺧ ﻦﺑﺎﮔ ﻢﮐﺎﺣ ﺏﺰﺣ ﮏﯾ ﻡﺍﺪﮐ ﻪﮐ ﺪﻨﺳﺮﺑ ﻪﺠﯿﺘﻧ\n...ﺩﻮﺷﯽﻣ ﺯﺎﻏﺁ ﮒﺭﺰﺑ ﻩﺮﻇﺎﻨﻣ"
+ gabon_events.16.a: "!ﺪﻨﻨﮐﯽﻣ ﺖﻨﻄﻠﺳ ﻝﺎﮑﯾﺩﺍﺭ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ gabon_events.16.b: "!ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯾﺮﺜﮐﺍ ﺎﻫﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ-ﻮﮐﺭﺎﻧﺁ"
+ gabon_events.16.c: "!ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﻣﻮﮑﺣ ﺎﻫﺖﺴﯿﻟﺎﺗﻮﺗ"
+
+### Ideas ###
+ GAB_push_independence_idea: "ﻝﻼﻘﺘﺳﺍ ﺭﺎﺸﻓ"
+ GAB_push_independence_idea_desc: "ﻞﻘﺘﺴﻣ ﺖﺻﺮﻓ ﺩﺭﺍﺪﻧ ﺪﺼﻗ ﻭ ﺖﺳﺍ ﻩﺪﯿﺸﭼ ﺍﺭ ﯼﺩﺍﺯﺁ ﻢﻌﻃ ﻦﯿﻟﻭﺍ [ROOT.GetNameDefCap]\n!ﺪﻫﺪﺑ ﺖﺳﺩ ﺯﺍ ﯽﻧﺎﺳﺁ ﻦﯾﺍ ﻪﺑ ﺍﺭ ﻥﺪﺷ"
+
+ GAB_Dahomey_Coop_idea: "ﯽﻣﻮﻫﺍﺩ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+ GAB_Dahomey_Coop_idea_desc: "ﻊﻔﻧ ﻪﺑ ﯽﻣﻮﻫﺍﺩ ﻭ ﺎﻣ ﻦﯿﺑ ﯼﺭﺎﮑﻤﻫ .ﺖﺳﺎﻣ ﺖﺳﻭﺩ ،ﺎﻣ ﺖﺳﻭﺩ ﺖﺳﻭﺩ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺖﻠﻣ ﻭﺩ ﺮﻫ"
+
+ GAB_French_Advisors_idea: "ﯼﻮﺴﻧﺍﺮﻓ ﻥﺍﺭﻭﺎﺸﻣ"
+ GAB_French_Advisors_idea_desc: "ﺭﺩ ﺎﻣ ﻪﺑ ﮏﻤﮐ ﯼﺍﺮﺑ ﺍﺭ ﻪﺑﺮﺠﺗﺎﺑ ﺭﻭﺎﺸﻣ ﻦﯾﺪﻨﭼ ﻪﺴﻧﺍﺮﻓ ﻥﻮﻣﻮﮐ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻡﺍﺰﻋﺍ ﻥﺎﻤﻟﻼﻘﺘﺳﺍ ﺕﺍﺯﺭﺎﺒﻣ"
+
+ GAB_The_Gabonese_Constitution: "ﻥﻮﺑﺎﮔ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+ GAB_The_Gabonese_Constitution_desc: "ﻥﻮﺑﺎﮔ ﺖﯿﻤﮐﺎﺣ ﻪﺑ ﺍﺭ ﻡﺯﻻ ﺖﯿﻋﻭﺮﺸﻣ ،ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺐﯾﻮﺼﺗ\nﺮﮕﯾﺪﮑﯾ ﻪﺑ ﺍﺭ ﻥﺎﻣﺭﻮﺸﮐ ﯽﻠﺧﺍﺩ ﯼﺎﻫﺡﺎﻨﺟ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻭ ﻩﺪﯿﺸﺨﺑ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﮏﯾﺩﺰﻧ"
+
+### Tooltips ###

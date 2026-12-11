@@ -1,0 +1,30 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ AIRWING_REORG: "ﯽﯾﺍﻮﻫ ﯼﺎﻫﻥﺍﺭﺩﺎﮑﺳﺍ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ AIRWING_REORG_ONE: "ﯽﯾﺍﻮﻫ ﻥﺍﺭﺩﺎﮑﺳﺍ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ AIRWING_REORG_BASE: "ﯽﯾﺍﻮﻫ ﯼﺎﻫﻥﺍﺭﺩﺎﮑﺳﺍ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ AIRWING_REORG_ONE_BASE: "ﯽﯾﺍﻮﻫ ﻥﺍﺭﺩﺎﮑﺳﺍ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ AIRWING_MISSION_TRANSFER_CANCELED: "($PERC|%H$) ﻩﺎﮕﯾﺎﭘ ﻪﺑ ﺖﺸﮔﺯﺎﺑ ،ﺪﺷ ﻮﻐﻟ ﻝﺎﻘﺘﻧﺍ"
+ AIRWING_DEPLOYMENT_CANCELED: "($ETA|%H$ :ﯽﻟﺎﻤﺘﺣﺍ ﻥﺪﯿﺳﺭ ﻥﺎﻣﺯ ،$PERC|%H$) ﺮﯾﺎﺧﺫ ﻪﺑ ﺖﺸﮔﺯﺎﺑ ،ﺪﺷ ﻮﻐﻟ ﺭﺍﺮﻘﺘﺳﺍ"
+
+#fixed typo
+ AIR_DELETE_WINGS_DESC: "؟ﺪﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺮﯾﺎﺧﺫ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﺕﺍﺰﯿﻬﺠﺗ ﻡﺎﻤﺗ ﻭ ﻩﺩﺮﮐ ﻑﺬﺣ ﺍﺭ ﯽﯾﺍﻮﻫ ﻥﺍﺭﺩﺎﮑﺳﺍ $COUNT|H$ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ"
+
+#changed to British spelling + fixed missing "is"
+ AIRBASE_NON_OPERATIONAL_DMZ: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻣﺎﻈﻧﺮﯿﻏ ﻪﻘﻄﻨﻣ ﺭﺩ ﻩﺎﮔﺩﻭﺮﻓ ﻪﺑ ﯽﺳﺮﺘﺳﺩ ﺍﺮﯾﺯ ﺖﺳﺍ §Rﯽﺗﺎﯿﻠﻤﻋﺮﯿﻏ§! ﯽﯾﺍﻮﻫ ﻩﺎﮕﯾﺎﭘ ﻦﯾﺍ"
+
+#changed to British spelling
+ AIRWING_DEPLOYMENT_CANCELING: "§Hﻮﻐﻟ ﻝﺎﺣ ﺭﺩ§!"
+ AIR_VIEW_AIR_ATTACK_HIGHER: "ﺖﺳﺍ ﺎﻫﻥﺁ §Hﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ§! ﺯﺍ §Gﺮﺘﺸﯿﺑ§! ﺎﻣ §Hﯽﯾﺍﻮﻫ ﻪﻠﻤﺣ§! ﻦﯿﮕﻧﺎﯿﻣ"
+ AIR_VIEW_AIR_ATTACK_LOWER: "ﺖﺳﺍ ﺎﻫﻥﺁ §Hﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ§! ﺯﺍ §Rﺮﺘﻤﮐ§! ﺎﻣ §Hﯽﯾﺍﻮﻫ ﻪﻠﻤﺣ§! ﻦﯿﮕﻧﺎﯿﻣ"
+ AIR_VIEW_AIR_ATTACK_EQUAL: "ﺖﺳﺍ ﺎﻫﻥﺁ §Hﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ§! ﺎﺑ §Hﺮﺑﺍﺮﺑ§! ﺎﻣ §Hﯽﯾﺍﻮﻫ ﻪﻠﻤﺣ§! ﻦﯿﮕﻧﺎﯿﻣ"
+ AIR_VIEW_AIR_DEFENSE_HIGHER: "ﺖﺳﺍ ﺎﻫﻥﺁ §Hﯽﯾﺍﻮﻫ ﻪﻠﻤﺣ§! ﺯﺍ §Gﺮﺘﺸﯿﺑ§! ﺎﻣ §Hﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ§! ﻦﯿﮕﻧﺎﯿﻣ"
+ AIR_VIEW_AIR_DEFENSE_LOWER: "ﺖﺳﺍ ﺎﻫﻥﺁ §Hﯽﯾﺍﻮﻫ ﻪﻠﻤﺣ§! ﺯﺍ §Rﺮﺘﻤﮐ§! ﺎﻣ §Hﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ§! ﻦﯿﮕﻧﺎﯿﻣ"
+ AIR_VIEW_AIR_DEFENSE_EQUAL: "ﺖﺳﺍ ﺎﻫﻥﺁ §Hﯽﯾﺍﻮﻫ ﻪﻠﻤﺣ§! ﺎﺑ §Hﺮﺑﺍﺮﺑ§! ﺎﻣ §Hﯽﯾﺍﻮﻫ ﺪﻨﻓﺍﺪﭘ§! ﻦﯿﮕﻧﺎﯿﻣ"
+
+#fixed typo
+ AIR_MORE_GROUND_CREWS_CANCEL_DESC: "$NAME|H$ ﺭﺩ ﯼﺭﻭﻩﺮﻬﺑ ﺖﯾﻮﻘﺗ §Rﻮﻐﻟ§!"

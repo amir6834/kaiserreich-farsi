@@ -1,0 +1,11 @@
+﻿l_english:
+ is_controlled_by_ROOT_or_ally:0 "ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﯽﮑﯾ ﺎﯾ §H[Root.GetNameDef]§! ﻝﺮﺘﻨﮐ ﺖﺤﺗ\n.ﺖﺳﺍ ﻥﺁ"
+ is_not_controlled_by_ROOT_or_ally: "ﺯﺍ ﯽﮑﯾ ﺎﯾ §H[Root.GetNameDef]§Y ﻝﺮﺘﻨﮐ ﺖﺤﺗ §!ﺪﯾﺎﺒﻧ§!\n.ﺪﺷﺎﺑ ﻥﺁ ﻥﺍﺪﺤﺘﻣ"
+ is_league_of_nations_member_tt:0 "ﺖﺳﺍ ﻞﻠﻣ ﮥﻌﻣﺎﺟ ﻮﻀﻋ ﺭﻮﺸﮐ"
+ has_war_with_non_exiled_country_tt:0 "ﯼﺪﯿﻌﺒﺗﺮﯿﻏ ﯼﺭﻮﺸﮐ ﺎﺑ ﮓﻨﺟ ﻝﺎﺣ ﺭﺩ"
+ state_is_fully_controlled_by_ROOT_or_subject_tt:0 "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻞﻣﺎﮐ ﺭﻮﻃﻪﺑ\nِﻊﺑﺎﺗ ﺭﻮﺸﮐ ﺮﻫ ﺎﯾ §Y[ROOT.GetNameDef][ROOT.GetFlag]§!\nﺖﺳﺍ §Y[ROOT.GetAdjective]§!"
+ state_is_fully_controlled_by_ROOT_or_subject_tt_NOT: "ﻪﻧ: $state_is_fully_controlled_by_ROOT_or_subject_tt$"
+ is_at_peace_exiled_countries_excluded_tt:0 "ﯼﺎﻫﺭﻮﺸﮐ ﺎﺑ ﮓﻨﺟ ﯼﺎﻨﺜﺘﺳﺍﻪﺑ) ﺖﺳﺍ ﺢﻠﺻ ﺭﺩ\n(ﺪﯿﻌﺒﺗ ﺭﺩ"
+ is_alpine_TT:0 "ﺖﺳﺍ ﯽﭙﻟﺁ ﻥﺎﺘﺳﺍ"
+ state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻞﻣﺎﮐ ﺭﻮﻃﻪﺑ\nِﻊﺑﺎﺗ ﺭﻮﺸﮐ ﺮﻫ ،§Y[ROOT.GetNameDef][ROOT.GetFlag]§!\nﺖﺳﺍ §Yﻑﻼﺘﺋﺍ ﻮﻀﻋ§Y ﺎﯾ §![ROOT.GetAdjective]§!"
+ state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt_NOT: "ﻪﻧ: $state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt$"

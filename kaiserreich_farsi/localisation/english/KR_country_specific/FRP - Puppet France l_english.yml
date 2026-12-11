@@ -1,0 +1,79 @@
+﻿l_english:
+
+### Parties ###
+ FRP_totalist_party: "ﺎﻫﺭﻭﺮﯿﺗ-ﮏﻧﺍﺮﻓ"
+ FRP_totalist_party_long: "ﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ ﻭ ﺎﻫﺭﻭﺮﯿﺗ-ﮏﻧﺍﺮﻓ" #usually not translated into English
+ FRP_syndicalist_party: "ﺎﻫﺭﻭﺮﯿﺗ-ﮏﻧﺍﺮﻓ"
+ FRP_syndicalist_party_long: "ﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ ﻭ ﺎﻫﺭﻭﺮﯿﺗ-ﮏﻧﺍﺮﻓ"
+ FRP_radical_socialist_party: "ﺎﻫﺭﻭﺮﯿﺗ-ﮏﻧﺍﺮﻓ"
+ FRP_radical_socialist_party_long: "ﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ ﻭ ﺎﻫﺭﻭﺮﯿﺗ-ﮏﻧﺍﺮﻓ"
+ FRP_social_democrat_party: "PRdT"
+ FRP_social_democrat_party_long: "(Parti républicain des travailleurs) ﻥﺍﺮﮔﺭﺎﮐ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﺰﺣ"
+ FRP_social_liberal_party: "PRRSD"
+ FRP_social_liberal_party_long: "(Parti républicain, radical et social-démocrate) ﺕﺍﺮﮐﻮﻣﺩ-ﻝﺎﯿﺳﻮﺳ ﻭ ﻝﺎﮑﯾﺩﺍﺭ ،ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﺰﺣ"
+ FRP_market_liberal_party: "PdCR"
+ FRP_market_liberal_party_long: "(Parti du Centre Républicain) ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺰﮐﺮﻣ ﺏﺰﺣ"
+ FRP_social_conservative_party: "MRP"
+ FRP_social_conservative_party_long: "(Mouvement républicain populaire) ﯽﻣﺩﺮﻣ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺒﻨﺟ"
+ FRP_authoritarian_democrat_party: "FP"
+ FRP_authoritarian_democrat_party_long: "(Front paysan) ﯽﻧﺎﻘﻫﺩ ﻪﻬﺒﺟ"
+ FRP_authoritarian_democrat_party_parliamentary: "PAPF"
+ FRP_authoritarian_democrat_party_parliamentary_long: "(Parti agraire et paysan français) ﻪﺴﻧﺍﺮﻓ ﯽﻧﺎﻘﻫﺩ ﻭ ﯽﺿﺭﺍ ﺏﺰﺣ"
+ FRP_paternal_autocrat_party: "ﺲﯾﺮﮐ-ﺲﮑﯾﺍ"
+ FRP_paternal_autocrat_party_long: "ﺲﯾﺮﮐ-ﺲﮑﯾﺍ"
+ FRP_national_populist_party: "ﺖﻨﻄﻠﺳ ﯼﺍﻪﯿﺷﺎﺣ ﻥﺍﺭﺍﺪﻓﺮﻃ"
+ FRP_national_populist_party_long: "ﺖﻨﻄﻠﺳ ﯼﺍﻪﯿﺷﺎﺣ ﻥﺍﺭﺍﺪﻓﺮﻃ"
+
+ FRP_governorate_paternal_autocrat_party: "Militärregierung"
+ FRP_governorate_paternal_autocrat_party_long: "(Militärregierung) ﯽﻣﺎﻈﻧ ﺖﻣﻮﮑﺣ"
+
+### Country Names ###
+ FRP: "ﻪﺴﻧﺍﺮﻓ"
+ FRP_ADJ: "ﯼﻮﺴﻧﺍﺮﻓ"
+ FRP_DEF: "ﻪﺴﻧﺍﺮﻓ ﻡﺭﺎﻬﭼ ﯼﺭﻮﻬﻤﺟ"
+
+ FRP_spa_kingdom: "ﻪﺴﻧﺍﺮﻓ ﯽﻫﺎﺷﺩﺎﭘ"
+ FRP_spa_kingdom_ADJ: "ﯼﻮﺴﻧﺍﺮﻓ"
+ FRP_spa_kingdom_DEF: "ﻪﺴﻧﺍﺮﻓ ﯽﻫﺎﺷﺩﺎﭘ"
+
+ FRP_governorate_paternal_autocrat: "ﻪﺴﻧﺍﺮﻓ"
+ FRP_governorate_paternal_autocrat_democrat_ADJ: "ﯼﻮﺴﻧﺍﺮﻓ"
+ FRP_governorate_paternal_autocrat_DEF: "ﻪﺴﻧﺍﺮﻓ ﺭﺩ ﻥﺎﻤﻟﺁ ﯽﻣﺎﻈﻧ ﺖﯾﺮﯾﺪﻣ"
+
+### Fake Characters ###
+
+ FRP_henri_tanguy: "ﯽﮕﻧﺎﺗ ﯼﺮﻧﺁ"
+ FRP_henri_tanguy_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﺮﺘﺴﯿﻨﻓ ،ﻪﻟﺭﻮﻣ ﺭﺩ ،1908 ﻦﺋﻭﮊ 12§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_jules_moch: "ﮎﻮﻣ ﻝﻭﮊ"
+ FRP_jules_moch_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﻦﺳ ،ﺲﯾﺭﺎﭘ ﺭﺩ ،1893 ﺱﺭﺎﻣ 15§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_gaston_bergery: "ﯼﺭﮊﺮﺑ ﻥﻮﺘﺳﺎﮔ"
+ FRP_gaston_bergery_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﻦﺳ ،ﺲﯾﺭﺎﭘ ﺭﺩ ،1892 ﺮﺒﻣﺍﻮﻧ 22§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_rene_pleven: "ﻥﺍﻮﻠﭘ ﻪﻧﺭ"
+ FRP_rene_pleven_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﻦﻠﯾﻭ-ﻪﻠﯾﺍ ،ﻥﺭ ﺭﺩ ،1901 ﻞﯾﺭﻭﺁ 15§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_georges_bidault: "ﻭﺪﯿﺑ ﮊﺭﮊ"
+ FRP_georges_bidault_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﺮﯿﻟﺁ ،ﻦﻟﻮﻣ ﺭﺩ ،1899 ﺮﺒﺘﮐﺍ 5§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_pierre_mathe: "ﻪﺗﺎﻣ ﺮﯿﭘ"
+ FRP_pierre_mathe_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﺭﻮﯾﯽﻧ ،ﯼﺮﯾﮊ ﺭﺩ ،1882 ﺕﻭﺍ 1§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_henri_dorgeres: "ﺭﮊﺭﻭﺩ ﯼﺮﻧﺁ"
+ FRP_henri_dorgeres_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﺭﻮﻧ ،ﻝﺎﮑﺳﺍﻭ ﺭﺩ ،1897 ﻪﯾﺭﻮﻓ 6§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_jean_coutrot: "ﻭﺮﺗﻮﮐ ﻥﺍﮊ"
+ FRP_jean_coutrot_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﻦﺳ ،ﺲﯾﺭﺎﭘ ﺭﺩ ،1895 ﺱﺭﺎﻣ 27§! §Y:ﺪﻟﻮﺗ§!"
+ FRP_henri_de_orleans: "ﻥﺎﺌﻟﺭﻭﺍ ﺩ ﯼﺮﻧﺁ"
+ FRP_henri_de_orleans_leader_desc: "§Lﯼﺭﻮﻬﻤﺟ ،ﻥﺍ ،ﺵﺍﺮﯿﺗ-ﻥﺁ-ﻥﻮﯾﻭﻮﻧ ﻮﻟ ﺭﺩ ،1908 ﻪﯿﺋﻭﮊ 5§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ§!"
+ FRP_henri_de_borbon: "ﻢﺸﺷ ﯼﺮﻧﺁ"
+ FRP_henri_de_borbon_leader_desc: "§Lﻥﺎﺘﺳﺍ ،ﺎﯾﻭﻮﮕﺳ ،ﻮﺳ폰ﺪﯿﻠﯾﺍ ﻦﺳ ﺥﺎﮐ ﺭﺩ ،1908 ﻦﺋﻭﮊ 23§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﭙﺳﺍ ﯽﻫﺎﺷﺩﺎﭘ ،ﺎﯾﻭﻮﮕﺳ§!\n§L،ﻢﻫﺩﺰﯿﺳ ﻮﺴﻧﻮﻔﻟﺁ ﻩﺎﺷ ﺮﺴﭘ ﻦﯿﻣﻭﺩ ،ﻥﻮﺑﺭﻮﺑ ﺯﺍ ﻪﻤﯾﺎﺧ§! §Y:ﻪﻨﯿﺸﯿﭘ§!\n§Lﺖﺨﺗ ﻭ ﺝﺎﺗ ﯼﺎﻋﺩﺍ ﻪﻧﻮﮔﺮﻫ ﺯﺍ ﻻﺎﻤﺘﺣﺍ ﻪﮐ ﯽﻧﺎﻣﺯ ﻭ ﺍﻮﻨﺷﺎﻧ§!\n§Lﻢﻫ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺩﻮﺧ ﯼﺭﺍﺬﮔﺝﺎﺗ ﺎﺑ ،ﺪﻨﮐﯽﻣ ﺮﻈﻧﻑﺮﺻ§!\n§Lﻪﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﯾﺮﯾﺪﻣ ﺍﺭ ﯽﻨﮑﻤﻣﺮﯿﻏ ﺭﺎﮐ ﻪﺴﻧﺍﺮﻓ ﻢﻫ ﻭ ﺎﯿﻧﺎﭙﺳﺍ§!\n§L،ﺪﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ ﻝﻭﺍ ﻪﻤﯾﺎﺧ ﻥﺍﻮﻨﻋ ﻪﺑ ﻭﺍ ﺎﯿﻧﺎﭙﺳﺍ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ§!\n§Lﻪﺘﺧﺎﻨﺷ ﻢﺸﺷ ﯼﺮﻧﺁ ﯽﺘﻨﻄﻠﺳ ﻡﺎﻧ ﺎﺑ ﻭﺍ ﻪﺴﻧﺍﺮﻓ ﺭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ§!\n§Lﻪﺑ ﻭﺍ ﺯﺍ ﯽﮔﺩﺎﺳ ﻪﺑ ﯼﺭﺎﯿﺴﺑ ﻩﺮﻣﺯﻭﺭ ﺕﺎﻤﻟﺎﮑﻣ ﺭﺩ ﺎﻣﺍ ،ﺩﻮﺷﯽﻣ§!\n§L.ﺪﻨﻨﮐﯽﻣ ﺩﺎﯾ ﯼﺮﻧﺁ ﮎﺍﮊ ﻩﺎﺷ ﻥﺍﻮﻨﻋ§!"
+
+### Ideas ###
+
+ FRP_ashes_of_syndicalism: "ﻢﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﺮﺘﺴﮐﺎﺧ"
+ FRP_ashes_of_syndicalism_desc: "ﯼﺩﺎﺼﺘﻗﺍ ﻝﺪﻣ ﮏﯾ ﺎﻬﻨﺗ ﻪﻧ ﯼﺭﺍﺩﻪﯾﺎﻣﺮﺳ ﺯﻭﺮﻣﺍ ﻪﺴﻧﺍﺮﻓ ﯼﺍﺮﺑ\nﯼﺎﻫﺩﺎﻬﻧ ﻡﺎﻤﺗ ﻥﺪﺷ ﺮﺛﺍﯽﺑ .ﺖﺳﺍ ﺪﯾﺪﺟ ﯽﮔﺪﻧﺯ ﺵﻭﺭ ﮏﯾ ﻪﮑﻠﺑ ﺪﯾﺪﺟ\nﺩﺎﺠﯾﺍ ﺭﻮﺸﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﯼﺩﺎﺼﺘﻗﺍ ﮎﻮﺷ ﺯﺍ ﯽﯾﺎﻫﺝﻮﻣ ﻥﻮﻤﮐ ﻢﻬﻣ\n.ﺩﺮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﺯ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ .ﺪﻨﮐﯽﻣ"
+ FRP_bloc_of_rights: "ﺖﺳﺍﺭ ﮎﻮﻠﺑ"
+ FRP_bloc_of_rights_desc: "§cﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺒﻨﺟ§! ،§mﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺰﮐﺮﻣ ﺏﺰﺣ§! ﺯﺍ ﻞﮑﺸﺘﻣ ﺖﻟﻭﺩ\nﻪﺑ ﻞﯾﺎﻤﺗ ﺎﺑ ﻪﮐ ﺖﺳﺍ §aﻪﺴﻧﺍﺮﻓ ﯽﻧﺎﻘﻫﺩ ﻭ ﯽﺿﺭﺍ ﺏﺰﺣ§! ﻭ ،§cﯽﻣﺩﺮﻣ§!\nﻡﺍﺮﺘﺣﺍ ﻦﻤﺿ ﯽﺷﺭﻮﺷ ﺮﺻﺎﻨﻋ ﺮﺑﺍﺮﺑ ﺭﺩ ﺪﯾﺪﺟ ﻪﺴﻧﺍﺮﻓ ﺯﺍ ﺖﻈﻓﺎﺤﻣ\n.ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺪﻧﻭﺭ ﻪﺑ"
+ FRP_bloc_of_rights_authdem: "ﺖﺳﺍﺭ ﮎﻮﻠﺑ"
+ FRP_bloc_of_rights_authdem_desc: "§aﯽﻧﺎﻘﻫﺩ ﻭ ﯽﺿﺭﺍ ﺏﺰﺣ§! ﻭ §cﯽﻣﺩﺮﻣ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺒﻨﺟ§! ﺯﺍ ﻞﮑﺸﺘﻣ ﺖﻟﻭﺩ\nﺭﺩ ﺪﯾﺪﺟ ﻪﺴﻧﺍﺮﻓ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﻪﺑ ﻞﯾﺎﻤﺗ ﺎﺑ ﻪﮐ ﺖﺳﺍ §aﻪﺴﻧﺍﺮﻓ§!\nﺪﺤﺘﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺪﻧﻭﺭ ﻪﺑ ﻡﺍﺮﺘﺣﺍ ﻦﻤﺿ ﯽﺷﺭﻮﺷ ﺮﺻﺎﻨﻋ ﺮﺑﺍﺮﺑ\n.ﺪﻧﺍﻩﺪﺷ"
+ FRP_republican_front: "ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻪﻬﺒﺟ"
+ FRP_republican_front_desc: "§l،ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﺰﺣ§! ،§Sﻥﺍﺮﮔﺭﺎﮐ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﺰﺣ§! ﺯﺍ ﻞﮑﺸﺘﻣ ﺖﻟﻭﺩ\nﻪﮐ ﺖﺳﺍ §cﯽﻣﺩﺮﻣ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺒﻨﺟ§! ﻭ §lﺕﺍﺮﮐﻮﻣﺩ-ﻝﺎﯿﺳﻮﺳ ﻭ ﻝﺎﮑﯾﺩﺍﺭ§!\nﮏﯾ ﯽﺣﺍﺮﻃ ﻭ ﺪﯾﺪﺟ ﻪﺴﻧﺍﺮﻓ ﻥﺪﺷ ﯽﻧﺎﻤﻟﺭﺎﭘ ﻞﯿﻤﮑﺗ ﻪﺑ ﻞﯾﺎﻤﺗ ﺎﺑ\n.ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﺩﺎﺼﺘﻗﺍ ﯼﺍﺮﺑ ﺪﯾﺪﺟ ﻪﻧﻻﺩﺎﻋ ﻝﺪﻣ"
+ FRP_new_national_bloc: "ﺪﯾﺪﺟ ﯽﻠﻣ ﮎﻮﻠﺑ"
+ FRP_new_national_bloc_desc: "،§lﺕﺍﺮﮐﻮﻣﺩ-ﻝﺎﯿﺳﻮﺳ ﻭ ﻝﺎﮑﯾﺩﺍﺭ ،ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﺰﺣ§! ﺯﺍ ﻞﮑﺸﺘﻣ ﺖﻟﻭﺩ\nﺎﺑ ﻪﮐ ﺖﺳﺍ §cﯽﻣﺩﺮﻣ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺒﻨﺟ§! ﻭ §mﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺰﮐﺮﻣ ﺏﺰﺣ§!\nﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ ﻭ ﺪﯾﺪﺟ ﻪﺴﻧﺍﺮﻓ ﻥﺪﺷ ﯽﻧﺎﻤﻟﺭﺎﭘ ﻞﯿﻤﮑﺗ ﻪﺑ ﻞﯾﺎﻤﺗ\n.ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﻩﺪﺷﻝﺍﺮﺒﯿﻟ ﺩﺎﺼﺘﻗﺍ ﮏﯾ ﻪﺑ ﻥﺍﻭﺭ ﺭﺍﺬﮔ"
+ FRP_coalition_of_expertise: "ﺺﺼﺨﺗ ﻑﻼﺘﺋﺍ"
+ FRP_coalition_of_expertise_desc: "ﺪﺼﻗ ﻪﮐ ﺖﺳﺍ §Pﺲﯾﺮﮐ-ﺲﮑﯾﺍ ﻩﻭﺮﮔ§! ﻭ §aﯽﻧﺎﻘﻫﺩ ﻪﻬﺒﺟ§! ﺯﺍ ﻞﮑﺸﺘﻣ ﺖﻟﻭﺩ\nﻪﯾﺮﺠﻣ ﻩﻮﻗ ﮏﯾ ﻊﻔﻧ ﻪﺑ ﺍﺭ ﯽﺳﺍﺮﮐﻭﺮﺑ ﯽﺳﺍﺮﮐﻮﻣﺩ ﯼﺎﻫﻁﺍﺮﻓﺍ ﺪﻧﺭﺍﺩ\n،ﺪﻨﮐ ﻆﻔﺣ ﺍﺭ ﯼﻮﺴﻧﺍﺮﻓ ﻢﺴﯿﻟﺎﻧﻮﯿﺳﺎﻧ ﻂﻠﺴﺗ ﺪﻧﺍﻮﺘﺑ ﻪﮐ ﺪﻨﻤﺗﺭﺪﻗ\n.ﺪﻨﻨﮐ ﻑﺬﺣ"

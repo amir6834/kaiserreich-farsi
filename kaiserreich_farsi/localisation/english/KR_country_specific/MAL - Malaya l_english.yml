@@ -1,0 +1,207 @@
+﻿l_english:
+
+### Parties ###
+ MAL_totalist_party: "ﺭﺍﺪﯿﺑ ﻥﺎﻧﺍﻮﺟ ﻞﺴﻧ"
+ MAL_totalist_party_long: "(Angkatan Pemuda Insaf) ﺭﺍﺪﯿﺑ ﻥﺎﻧﺍﻮﺟ ﻞﺴﻧ"
+ MAL_radical_socialist_party: "ﯽﯾﻻﺎﻣ ﯼﺍﺮﮔﯽﻠﻣ ﺏﺰﺣ"
+ MAL_radical_socialist_party_long: "(Parti Kebangsaan Melayu Malaya) ﺎﯾﻻﺎﻣ ﯽﯾﻻﺎﻣ ﯼﺍﺮﮔﯽﻠﻣ ﺏﺰﺣ"
+ MAL_syndicalist_party: "PMGLU"
+ MAL_syndicalist_party_long: "ﺎﯾﻻﺎﻣ-ﻥﺎﭘ ﯽﻣﻮﻤﻋ ﯼﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ"
+ MAL_social_democrat_party: "ﯽﯾﻻﺎﻣ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ-ﻩﺮﮕﻨﮐ"
+ MAL_social_democrat_party_long: "(Kongres Melayu) ﯽﯾﻻﺎﻣ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ-ﻩﺮﮕﻨﮐ"
+ MAL_social_liberal_party: "ﯽﯾﻻﺎﻣ ﯼﺎﻫﻝﺍﺮﺒﯿﻟ-ﻩﺮﮕﻨﮐ"
+ MAL_social_liberal_party_long: "(Kongres Melayu) ﯽﯾﻻﺎﻣ ﯼﺎﻫﻝﺍﺮﺒﯿﻟ-ﻩﺮﮕﻨﮐ"
+ MAL_market_liberal_party: "ﺭﻮﭘﺎﮕﻨﺳ ﯽﯾﻻﺎﻣ ﻪﯾﺩﺎﺤﺗﺍ"
+ MAL_market_liberal_party_long: "(Kesatuan Melayu Singapura) ﺭﻮﭘﺎﮕﻨﺳ ﯽﯾﻻﺎﻣ ﻪﯾﺩﺎﺤﺗﺍ"
+ MAL_social_conservative_party: "ﯽﯾﻻﺎﻣ ﻥﺍﺭﺎﮐﻪﻈﻓﺎﺤﻣ-ﻩﺮﮕﻨﮐ"
+ MAL_social_conservative_party_long: "(Kongres Melayu) ﯽﯾﻻﺎﻣ ﻥﺍﺭﺎﮐﻪﻈﻓﺎﺤﻣ-ﻩﺮﮕﻨﮐ"
+ MAL_authoritarian_democrat_party: "ﺎﯾﻻﺎﻣ ﻥﺎﻤﻠﺴﻣ ﻡﺩﺮﻣ ﺏﺰﺣ"
+ MAL_authoritarian_democrat_party_long: "(Parti Hizbul Muslimin Malaya) ﺎﯾﻻﺎﻣ ﻥﺎﻤﻠﺴﻣ ﻡﺩﺮﻣ ﺏﺰﺣ"
+ MAL_paternal_autocrat_party: "ﺎﯾﻻﺎﻣ ﻞﮐ ﯼﺎﻤﻠﻋ ﻦﻤﺠﻧﺍ"
+ MAL_paternal_autocrat_party_long: "(Persatuan Ulama Se-Malaya) ﺎﯾﻻﺎﻣ ﻞﮐ ﯼﺎﻤﻠﻋ ﻦﻤﺠﻧﺍ"
+ MAL_national_populist_party: "ﻡﺩﺮﻣ ﻩﮋﯾﻭ ﺕﺭﺪﻗ"
+ MAL_national_populist_party_long: "(Kekuatan Rakyat Istimewa Semenanjung) ﻡﺩﺮﻣ ﻩﮋﯾﻭ ﺕﺭﺪﻗ"
+
+#Puppet Parties
+ MAL_CHI_CRS_puppet_party_name: "ﻩﺭﺎﺘﺳ ﻪﺳ ﺶﺗﺭﺍ"
+ MAL_CHI_CRS_puppet_party_name_long: "(Bintang Tiga) ﻩﺭﺎﺘﺳ ﻪﺳ ﺶﺗﺭﺍ"
+ MAL_CHI_PAC_puppet_party_name: "(ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ ﺮﺘﻓﺩ) PAC"
+ MAL_CHI_PAC_puppet_party_name_long: "(ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ ﺮﺘﻓﺩ) ﺖﻗﻮﻣ ﻡﺍﺪﻗﺍ ﻪﺘﯿﻤﮐ"
+ MAL_CHI_RCA_puppet_party_name: "ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ ﯼﺎﻫﯽﻨﯿﭼ ﻦﻤﺷﺩ ﺪﺿ ﯽﻠﻣ ﺕﺎﺠﻧ ﻦﻤﺠﻧﺍ"
+ MAL_CHI_RCA_puppet_party_name_long: "ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ ﯼﺎﻫﯽﻨﯿﭼ ﻦﻤﺷﺩ ﺪﺿ ﯽﻠﻣ ﺕﺎﺠﻧ ﻦﻤﺠﻧﺍ"
+ MAL_RKT_puppet_party_name: "ﺎﯾﻻﺎﻣ ﯼﺎﻫﯽﻨﯿﭼ ﻦﻤﺠﻧﺍ"
+ MAL_RKT_puppet_party_name_long: "(Malaiya Huaren Gonghui) ﺎﯾﻻﺎﻣ ﯼﺎﻫﯽﻨﯿﭼ ﻦﻤﺠﻧﺍ"
+
+### Country Names ###
+ MAL: "ﺎﯾﻻﺎﻣ"
+ MAL_ADJ: "ﯽﯾﻻﺎﻣ"
+ MAL_DEF: "ﺎﯾﻻﺎﻣ"
+
+ MAL_totalist: "ﺎﯾﻻﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_totalist_DEF: "ﺎﯾﻻﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_syndicalist: "ﺎﯾﻻﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_syndicalist_DEF: "ﺎﯾﻻﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_radical_socialist: "ﺎﯾﻻﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_radical_socialist_DEF: "ﺎﯾﻻﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+
+ MAL_malaysia: "ﯼﺰﻟﺎﻣ"
+ MAL_malaysia_ADJ: "ﯽﯾﺎﯾﺰﻟﺎﻣ"
+ MAL_malaysia_DEF: "ﯼﺰﻟﺎﻣ"
+
+ MAL_malaysia_totalist: "ﯼﺰﻟﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_malaysia_totalist_DEF: "ﯼﺰﻟﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_malaysia_syndicalist: "ﯼﺰﻟﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_malaysia_syndicalist_DEF: "ﯼﺰﻟﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_malaysia_radical_socialist: "ﯼﺰﻟﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ MAL_malaysia_radical_socialist_DEF: "ﯼﺰﻟﺎﻣ ﻖﻠﺧ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+
+### Characters ###
+
+#Main Country Leaders
+ MAL_burhanuddin_al_helmy: "ﯽﻤﻠﻬﻟﺍ ﻦﯾﺪﻟﺍﻥﺎﻫﺮﺑ"
+ MAL_burhanuddin_al_helmy_leader_desc: "§Lﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮎﺍﺮﭘ ،ﻭﺭﺎﻬﺑ ﺎﺗﻮﮐ ﺭﺩ ،1911 ﺕﻭﺍ 29§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﯽﯾﻻﺎﻣ§!"
+
+ MAL_zhuang_mingli: "ﯽﻠﮕﻨﯿﻣ ﮓﻧﺍﻭﮊ"
+ MAL_zhuang_mingli_leader_desc: "§Lﮒﺭﺰﺑ ﮓﻨﯿﭼ ،ﻥﺎﯿﺟﻮﻓ ﻥﺎﺘﺳﺍ ،ﻭﮋﻧﺍﻮﮐ ﺭﺩ ،1909 ﻪﯾﺭﻮﻓ§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺭﺩ ﻪﮐ ﺭﻮﻄﻧﺎﻤﻫ ﯽﻟ-ﮓﻨﯿﻣ ﮓﻧﺍﻮﭼ ﺎﯾ ،ﯽﻠﮕﻨﯿﻣ ﮓﻧﺍﻭﮊ§! §Y:ﻪﻨﯿﺸﯿﭘ§!\n§Lﻥﺎﻘﻫﺩ ﻩﺩﺍﻮﻧﺎﺧ ﮏﯾ ﺭﺩ ،ﺩﻮﺷﯽﻣ ﻪﺘﺧﺎﻨﺷ ﯽﯾﺎﯾﺰﻟﺎﻣ ﯽﻧﻮﺘﻧﺎﮐ§!\n§Lﻪﺑ ﺭﺎﮐ ﯼﺍﺮﺑ ﻩﺩﺍﻮﻧﺎﺧ ﻥﺍﺩﺮﻣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﺷ ﺪﻟﻮﺘﻣ ﻥﺎﯿﺟﻮﻓ§!\n§Lﺭﺩ ﻥﺍﺮﻘﯾﺎﻗ ﻥﺍﻮﻨﻋ ﻪﺑ ﺵﺭﺪﭘ ﻭ ﺪﻧﺩﻮﺑ ﻪﺘﻓﺭ ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ§!\n§Lﺩﺮﮐ ﺍﺪﯿﭘ ﺭﺎﮐ ﯽﯾﻻﺎﻣ ﻩﺮﯾﺰﺟﻪﺒﺷ ﺭﺩ ،ﮓﻧﺎﻨﭘ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ ﻭﺮﻤﻠﻗ§!\n§L.ﺖﺷﺬﮔﺭﺩ ﯼﺰﯿﮕﻧﺍﻢﻏ ﺯﺮﻃ ﻪﺑ 1926 ﻝﺎﺳ ﺭﺩ ﻭ§!\n\n§Lﺪﻨﻠﻫ ﯽﻗﺮﺷ ﺪﻨﻫ ﺭﺩ ﯼﺎﺠﻨﯿﺑ ﻪﺑ ﺲﭙﺳ ﻭ ﮓﻧﺎﻨﭘ ﻪﺑ ﺍﺪﺘﺑﺍ ﯽﻠﮕﻨﯿﻣ§!\n§Lﻩﺭﺍﺩﺍ ﺶﯾﺎﻫﻮﻤﻋ ﺯﺍ ﯽﮑﯾ ﻂﺳﻮﺗ ﻪﮐ ﯼﮊﺍﺭﺎﮔ ﺭﺩ ﻪﮐ ﯽﯾﺎﺟ ،ﺩﺮﮐ ﺮﻔﺳ§!\n§Lﯼﺎﻫﯽﻨﯿﭼ ﻪﻌﻣﺎﺟ ﻥﻻﺎﻌﻓ ﺎﺑ ﻭﺍ ﺎﺠﻧﺁ ﺭﺩ .ﺩﺮﮐ ﺍﺪﯿﭘ ﺭﺎﮐ ،ﺪﺷﯽﻣ§!\n§Lﻭ ﯽﯾﺎﭘﻭﺭﺍ ﺭﺎﻤﺜﺘﺳﺍ ﻪﯿﻠﻋ ﻭ ﺪﺷ ﺖﺳﺎﯿﺳ ﺮﯿﮔﺭﺩ ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ§!\n§Lﯼﺍﺮﺑ ﯼﺍﻪﯾﺮﯿﺧ ﻪﺑ ﻭﺍ .ﺩﺮﮐ ﺽﺍﺮﺘﻋﺍ ﺵﺍﯼﺭﺩﺎﻣ ﻦﯿﻣﺯﺮﺳ ﺯﺍ ﯽﻨﭘﺍﮊ§!\n§Lﮏﯾ ﺲﯿﺋﺭ ﺐﯾﺎﻧ ﻭ ﺖﺳﻮﯿﭘ ﻢﺸﯾ ﺩﺎﺑ ﻪﺛﺩﺎﺣ ﯽﻣﺎﻈﻧﺮﯿﻏ ﻥﺎﯿﻧﺎﺑﺮﻗ§!\n§Lﻦﯾﺍ .ﺩﺮﮐﯽﻣ ﻢﯾﺮﺤﺗ ﺍﺭ ﯽﺟﺭﺎﺧ ﯼﺎﻫﻻﺎﮐ ﻪﮐ ﺩﻮﺑ ﻥﺎﻧﺍﻮﺟ ﻩﻭﺮﮔ§!\n§L.ﺪﺷ ﺝﺍﺮﺧﺍ ﻦﯿﭼ ﻪﺑ ﻭﺍ ﻭ ﺩﺮﮐ ﺐﻠﺟ ﺍﺭ ﺎﻫﯼﺪﻨﻠﻫ ﻪﺟﻮﺗ ﺎﻫﺖﯿﻟﺎﻌﻓ§!\n\n§Lﯼﺩﻭﺯ ﻪﺑ ﺎﻣﺍ ﺩﻮﺑ ﻭﮋﻧﺍﻮﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺭﺩ ﺭﺎﮐ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭﺍ§!\n§Lﺯﺍ 1930 ﻝﺎﺳ ﺭﺩ ﺪﺷ ﺭﻮﺒﺠﻣ ﻭ ﺪﺷ ﻝﺎﮑﯾﺩﺍﺭ ﯽﯾﺍﺮﮔﻪﯾﺩﺎﺤﺗﺍ ﻪﺘﻔﯿﺷ§!\n§L.ﺪﻨﮐ ﺭﺍﺮﻓ ﮓﻧﺎﻨﭘ ﻪﺑ ،ﺩﻮﺷ ﻪﺘﺸﮐ ﺪﻧﺎﻤﺑ ﻦﯿﭼ ﺭﺩ ﺮﮔﺍ ﻪﮑﻨﯾﺍ ﺱﺮﺗ§!\n§Lﺪﻨﻧﺎﻣ ،ﺖﺳﻮﯿﭘ ﺪﯾﺪﺟ ﯽﺳﺎﯿﺳ ﯼﺎﻫﺩﺎﻬﻧ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻪﺑ ﯽﻠﮕﻨﯿﻣ§!\n§Lﺭﻮﭘﺎﮕﻨﺳ ﺭﺩ ﻪﮐ ﻥﺎﯿﺟﻮﻓ ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ ﯼﺎﻫﯽﻨﯿﭼ ﺕﺎﺠﻧ ﻩﺮﮕﻨﮐ§!\n§Lﻦﺳ-ﺕﺎﯾ ﻥﻮﺳ ﻂﺳﻮﺗ ﻪﮐ ﮓﻧﺎﻨﭘ ﮏﯿﺛﺎﻣﻮﻠﯿﻓ ﻪﯾﺩﺎﺤﺗﺍ ،ﺪﺷ ﺭﺍﺰﮔﺮﺑ§!\n§Lﯼﺮﮔﺭﺎﮐ ﯼﺎﻫﻪﯾﺩﺎﺤﺗﺍ ﻭ ﻑﺎﻨﺻﺍ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻦﯿﻨﭽﻤﻫ ﻭ ،ﺪﺷ ﺲﯿﺳﺄﺗ§!\n§L.ﯽﻠﺤﻣ§!\n\n§Lﺯﺍ ﯽﮑﯾ ﻪﺑ ﯽﻠﮕﻨﯿﻣ ،ﺩﻮﺑ ﺵﺍﯽﮔﺪﻧﺯ 20 ﻪﻫﺩ ﺭﺩ ﺎﻬﻨﺗ ﻪﭼﺮﮔﺍ§!\n§Lﻭ ﺪﺷ ﻞﯾﺪﺒﺗ ﺎﯾﻻﺎﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﻨﯿﭼ ﻥﺍﺭﺍﺪﻤﺘﺳﺎﯿﺳ ﻦﯾﺮﺗﻪﺘﺴﺟﺮﺑ§!\n§Lﺝﺭﺎﺧ ﯼﺎﻫﯽﻨﯿﭼ ﺕﺎﻋﻮﺒﻄﻣ ﺭﺩ ﺍﺭ ﯽﻨﯿﺸﺗﺁ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﻪﺘﺷﻮﻧ§!\n§Lﺭﻮﻃ ﻪﺑ ﻪﮐ ﺖﺷﻮﻧﯽﻣ \"ﺎﯿﺟﮓﻧﺍﻭﮊ\" ﺭﺎﻌﺘﺴﻣ ﻡﺎﻧ ﺎﺑ ﺭﻮﺸﮐ ﺯﺍ§!\n§Lﯼﺩﺭﺪﻤﻫ ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﯼﺎﻘﻓﺭ ﻦﻤﺠﻧﺍ ﺎﺑ ﻩﺩﺮﺘﺴﮔ§!\n§Lﯼﺍﺮﺑ ﺩﺍﺪﻣﺍ ﻪﺘﯿﻤﮐ\" ﺩﺎﺠﯾﺍ ﻭﺍ ﺩﺭﻭﺎﺘﺳﺩ ﻦﯾﺮﺗﻪﺘﺴﺟﺮﺑ .ﺩﺮﮐﯽﻣ§!\n§Lﻡﺎﯿﻗ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺍﺮﺑ \"ﺡﻭﺮﺠﻣ ﻥﺍﺯﺎﺑﺮﺳ ﻭ ﻥﺎﮔﻦﯿﻣ ﻥﺎﮔﺪﻨﻫﺎﻨﭘ§!\n§L.ﺩﻮﺑ 1936 ﻝﺎﺳ ﺭﺩ ﮓﻧﺎﺘﻨﯿﻣﻮﮐ§!\n\n§Lﻥﺎﻣﺮﻬﻗ ﻦﯿﻨﭽﻤﻫ ﻭ ﺮﺒﺘﻌﻣ ﯼﺍﺮﮔﻪﯾﺩﺎﺤﺗﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﯽﻠﮕﻨﯿﻣ§!\n§Lﮏﯾ ﯼﺍﺮﺑ ﯽﻌﯿﺒﻃ ﯼﺩﺰﻣﺎﻧ ﻪﺑ ،ﯽﺳﺍﺮﮐﻮﻣﺩ ﻭ ﯼﺩﺍﺯﺁ ﮏﯿﺗﺎﻣﺰﯾﺭﺎﮐ§!\n§Lﯼﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ ،ﯽﻣﻮﻤﻋ ﯼﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ ﺭﺩ ﯽﻟﺎﻋ ﻡﺎﻘﻣ§!\n§Lﺪﻨﺘﺷﺍﺩ ﺭﺎﻈﺘﻧﺍ ﯽﻤﮐ ﺩﺍﺪﻌﺗ ﺎﻣﺍ ،ﺪﺷ ﻞﯾﺪﺒﺗ ،ﺎﯾﻻﺎﻣ ﺭﺩ ﻪﺘﺴﺟﺮﺑ§!\n§L،ﺎﻫﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﻦﯿﺑ ﯽﺷﺯﺎﺳ ﻭﺍ .ﺩﻮﺷ ﻥﺁ ﺲﯿﺋﺭ ﻭﺍ ﻪﮐ§!\n§Lﻪﮐ ﻥﺍﻮﺟ ﯼﺩﺮﻣ ،ﺩﻮﺑ ﺮﺗﻭﺭﻪﻧﺎﯿﻣ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻭ ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ§!\n§Lﻝﺎﺣ ﺭﺩ ﯼﺎﻫﺡﺎﻨﺟ ﺪﻧﺍﻮﺘﺑ ﻪﮐ ﺖﺷﺍﺩ ﯼﺍﻪﺑﺮﺠﺗ ﻭ ﺩﺮﺧ ﺩﻮﺟﻭ ﻦﯾﺍ ﺎﺑ§!\n§L.ﺪﻨﮐ ﺪﺤﺘﻣ ﮎﺮﺘﺸﻣ ﯽﺑﻼﻘﻧﺍ ﻩﺯﺭﺎﺒﻣ ﮏﯾ ﺖﺸﭘ ﺍﺭ ﻉﺍﺰﻧ§!"
+
+ MAL_ibrahim_yaacob: "ﺏﻮﻘﻌﯾ ﻢﯿﻫﺍﺮﺑﺍ"
+ MAL_ibrahim_yaacob_leader_desc: "§Lﯽﯾﻻﺎﻣ ﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮓﻧﺎﻫﺎﭘ ،ﻩﻮﻠﻤﺗ ﺭﺩ ،1911§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+ MAL_mustapha_hussain: "ﻦﯿﺴﺣ ﯽﻔﻄﺼﻣ"
+ MAL_mustapha_hussain_leader_desc: "§Lﯽﯾﻻﺎﻣ ﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮎﺍﺮﭘ ،ﮓﻧﺎﺗﺎﻣ ﺭﺩ ،1910 ﺕﻭﺍ 21§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+ MAL_onn_jaafar: "ﺮﻔﻌﺟ ﻥﻭﺍ"
+ MAL_onn_jaafar_leader_desc: "§L،ﻭﺭﺎﻬﺑ ﺭﻮﻫﻮﺟ ،ﻮﺒﻣﺎﺟ ﺕﻮﮐﻮﺑ ﺭﺩ ،1895 ﻪﯾﺭﻮﻓ 12§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺭﻮﻫﻮﺟ§!"
+
+ MAL_haji_embok_suloh: "ﻮﻟﻮﺳ ﮎﻮﺒﻣﺍ ﯽﺟﺎﺣ"
+ MAL_haji_embok_suloh_leader_desc: "§Lﻪﮕﻨﺗ ﯼﺎﻫﮎﺮﻬﺷ ،ﺭﻮﭘﺎﮕﻨﺳ ﺭﺩ ،1891§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+ MAL_tunku_abdul_rahman: "ﻦﻤﺣﺮﻟﺍﺪﺒﻋ ﻮﮑﻧﻮﺗ"
+ # Alor Setar, Kedah Sultanate
+ MAL_tunku_abdul_rahman_leader_desc: "§Lﻥﻮﺘﻧﻮﻣ ،ﯼﺭﻮﺒﯿﺳ ﻦﯿﺸﻧﻥﺎﻄﻠﺳ ﺭﺩ ،1903 ﻪﯾﺭﻮﻓ 8§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻡﺎﯿﺳ ﯽﻫﺎﺷﺩﺎﭘ ،ﯼﺭﻮﺒﯿﺳ§!"
+
+ MAL_abu_bakar_al_baqir: "ﺮﻗﺎﺒﻟﺍ ﺮﮑﺑﻮﺑﺍ"
+ MAL_abu_bakar_al_baqir_leader_desc: "§Lﯽﯾﻻﺎﻣ ﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮎﺍﺮﭘ ،ﻝﻮﮕﻧﺎﻤﺳ ﮓﻧﻮﻧﻮﮔ ﺭﺩ ،1907§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+ MAL_ahmad_fuad_hassan: "ﻦﺴﺣ ﺩﺍﻮﻓ ﺪﻤﺣﺍ"
+ MAL_ahmad_fuad_hassan_leader_desc: "§Lﯽﯾﻻﺎﻣ ﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮎﺍﺮﭘ ،ﮓﻧﻮﻧﺎﻣ ﺭﺩ ،1910§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+ MAL_onan_haji_siraj: "ﺝﺍﺮﺳ ﯽﺟﺎﺣ ﻥﺎﻧﻭﺍ"
+ MAL_onan_haji_siraj_leader_desc: "§Lﯽﯾﻻﺎﻣ ﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮎﺍﺮﭘ ،ﻩﻮﭙﯾﺍ ﺭﺩ ،1912§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+#Alternative Leaders
+ MAL_ibrahim_i_of_johor: "ﺭﻮﻫﻮﺟ ﻝﻭﺍ ﻢﯿﻫﺍﺮﺑﺍ"
+ MAL_ibrahim_i_of_johor_leader_desc: "§L،ﺭﻮﭘﺎﮕﻨﺳ ،ﯼﺭﺍﺩﺍﺪﯿﺑ ﺎﻧﺎﺘﺴﯾﺍ ﺭﺩ ،1873 ﺮﺒﻣﺎﺘﭙﺳ 17§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻪﮕﻨﺗ ﯼﺎﻫﮎﺮﻬﺷ§!"
+ MAL_peng_zemin: "ﻦﯿﻣﺯ ﮓﻨﭘ"
+ MAL_peng_zemin_leader_desc: "§Lﮒﺭﺰﺑ ﮓﻨﯿﭼ ،ﮓﻧﻭﺪﮕﻧﺍﻮﮔ ﻥﺎﺘﺳﺍ ،ﯽﯾﻮﻬﯿﺳ ﺭﺩ ،1877§! §Y:ﺪﻟﻮﺘﻣ§!"
+ MAL_lai_teck: "ﮏﺗ ﯼﻻ"
+ MAL_lai_teck_leader_desc: "§L،ﻡﺎﻧﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﻦﯿﺗ ﻪﯿﮕﻧ ﻥﺎﺘﺳﺍ ﺭﺩ ،1901§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ§!"
+ MAL_abdul_hamid_halim: "ﻩﺎﺷ ﻢﯿﻠﺣ ﺪﯿﻤﺤﻟﺍﺪﺒﻋ"
+ MAL_abdul_hamid_halim_leader_desc: "§Lﻡﺎﯿﺳ ﯽﻫﺎﺷﺩﺎﭘ ،ﯼﺭﻮﺒﯿﺳ ،ﺭﺎﺘﺳ ﺭﻮﻟﺍ ﺭﺩ ،1864 ﻦﺋﻭﮊ 3§! §Y:ﺪﻟﻮﺘﻣ§!"
+ MAL_leong_yew_koh: "ﻩﻮﮐ ﻮﯾ ﮓﻧﻮﺌﻟ"
+ MAL_leong_yew_koh_leader_desc: "§Lﻝﺍﺭﺪﻓ ﺕﻻﺎﯾﺍ ،ﮎﺍﺮﭘ ،ﺭﺎﺴﮕﻧﺎﮐ ﻻﺍﻮﮐ ﺭﺩ ،1888 ﺕﻭﺍ 22§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﯽﯾﻻﺎﻣ§!"
+
+#Others
+ MAL_mokhtaruddin_lasso: "ﻮﺳﻻ ﻦﯾﺪﻟﺍﺭﺎﺘﺨﻣ" # AI-only, no need for DOBs
+ MAL_ishak_haji_muhammad: "ﺪﻤﺤﻣ ﯽﺟﺎﺣ ﻕﺎﺤﺳﺍ" # AI-only, no need for DOBs
+ MAL_henry_lee_hau_shik: "ﮏﯿﺷ ﻭﺎﻫ ﯽﻟ ﯼﺮﻨﻫ" # AI-only, no need for DOBs
+ MAL_lim_bo_seng: "ﮓﻨﺳ ﻮﺑ ﻢﯿﻟ" # AI-only, no need for DOBs
+ MAL_tan_chong_tee: "ﯽﺗ ﮓﻧﻮﭼ ﻥﺎﺗ" # AI-only, no need for DOBs
+ MAL_adnan_saidi: "ﯼﺪﯿﻌﺳ ﻥﺎﻧﺪﻋ" # AI-only, no need for DOBs
+
+ ### Focuses ###
+
+ malaya_focus: "ﺎﯾﻻﺎﻣ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ"
+ MAL_perjuangan_melayu: "ﯽﯾﻻﺎﻣ ﻩﺯﺭﺎﺒﻣ"
+ MAL_malay_economic_patronage: "ﯽﯾﻻﺎﻣ ﯼﺩﺎﺼﺘﻗﺍ ﺖﯾﺎﻤﺣ"
+ MAL_peoples_islamic_education_institutions: "ﯽﻣﺩﺮﻣ ﯽﻣﻼﺳﺍ ﯽﺷﺯﻮﻣﺁ ﺕﺎﺴﺳﻮﻣ"
+ MAL_political_research_slot: ".ﺖﺳﺍ ﻩﺩﺮﮑﻧ ﺖﻓﺎﯾﺭﺩ ﯽﺳﺎﯿﺳ ﺰﮐﺮﻤﺗ ﮏﯾ ﺯﺍ ﻖﯿﻘﺤﺗ ﺕﻼﺳﺍ ﮏﯾ ﺯﻮﻨﻫ"
+ MAL_enforcement_of_sharia_law: "ﺖﻌﯾﺮﺷ ﻥﻮﻧﺎﻗ ﯼﺍﺮﺟﺍ"
+ MAL_strengthen_islamic_malay_identity: "ﯽﯾﻻﺎﻣ ﯽﻣﻼﺳﺍ ﺖﯾﻮﻫ ﺖﯾﻮﻘﺗ"
+
+ MAL_bersekutu_bertambah_mutu: "ﺪﻫﺩﯽﻣ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﺖﯿﻔﯿﮐ ﻥﺪﺷ ﺪﺤﺘﻣ"
+ MAL_formation_of_the_legislative_council: "ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﯼﺍﺭﻮﺷ ﻞﯿﮑﺸﺗ"
+ MAL_the_malay_confederation: "ﯽﯾﻻﺎﻣ ﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ"
+ MAL_enforcing_ketuanan_melayu: "ﯽﯾﻻﺎﻣ ﯼﺮﺗﺮﺑ ﯼﺍﺮﺟﺍ"
+ MAL_federal_reformation: "ﻝﺍﺭﺪﻓ ﺕﺎﺣﻼﺻﺍ"
+ MAL_enshrinement_of_multiethnicism: "ﯽﺘﯿﻣﻮﻗ ﺪﻨﭼ ﯼﺪﻧﻭﺮﻬﺷ ﺖﯿﺒﺜﺗ"
+ MAL_dual_justice_system: "ﻪﻧﺎﮔﻭﺩ ﯽﯾﺎﻀﻗ ﻢﺘﺴﯿﺳ"
+ MAL_national_schooling: "ﯽﻠﻣ ﺵﺯﻮﻣﺁ"
+ MAL_ensure_constitutional_oversight: "ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺕﺭﺎﻈﻧ ﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ"
+
+ MAL_satu_untuk_semua_semua_untuk_satu: "[MAL_satu_untuk_semua_semua_untuk_satu]"
+ MAL_satu_untuk_semua_semua_untuk_satu_socialist: "!ﯽﮑﯾ ﯼﺍﺮﺑ ﻪﻤﻫ ،ﻪﻤﻫ ﯼﺍﺮﺑ ﯽﮑﯾ"
+ MAL_satu_untuk_semua_semua_untuk_satu_kmt: "ﺎﯾﻻﺎﻣ ﯽﻠﻣ ﺏﻼﻘﻧﺍ"
+ MAL_satu_negara: "ﺖﻠﻣ ﮏﯾ"
+ MAL_cooperative_economy: "ﯽﻧﻭﺎﻌﺗ ﺩﺎﺼﺘﻗﺍ"
+ MAL_towards_new_consciousness: "ﺪﯾﺪﺟ ﯽﻫﺎﮔﺁ ﯼﻮﺳ ﻪﺑ"
+ MAL_islamic_socialism: "ﯽﻣﻼﺳﺍ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ"
+ MAL_adopt_political_tutelage: "ﯽﺳﺎﯿﺳ ﺖﯿﻣﻮﻤﯿﻗ ﺫﺎﺨﺗﺍ"
+ MAL_national_self_reliance: "ﯽﻠﻣ ﯽﯾﺎﮑﺗﺍﺩﻮﺧ"
+ MAL_reject_racial_division: "ﯼﺩﺍﮋﻧ ﻢﯿﺴﻘﺗ ﺩﺭ"
+ MAL_encourage_cultural_unity: "ﯽﮕﻨﻫﺮﻓ ﺕﺪﺣﻭ ﻖﯾﻮﺸﺗ"
+ MAL_three_principles: "ﻊﻣﺎﺟ ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ"
+
+ MAL_salvaging_german_industry: "ﻥﺎﻤﻟﺁ ﺖﻌﻨﺻ ﺕﺎﺠﻧ"
+ MAL_union_with_sarawak: "ﯽﻗﺮﺷ ﯼﺎﯾﻻﺎﻣ ﺎﺑ ﺩﺎﺤﺗﺍ"
+ MAL_integration_of_singapore: "ﺭﻮﭘﺎﮕﻨﺳ ﻡﺎﻏﺩﺍ"
+ MAL_reclamation_of_north_malaya: "ﯽﻟﺎﻤﺷ ﯼﺎﯾﻻﺎﻣ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+
+ MAL_develop_kuala_lumpur: "ﺭﻮﭙﻣﻻﻻﺍﻮﮐ ﻪﻌﺳﻮﺗ"
+ MAL_malacca_dockyards: "ﺎﮐﻻﺎﻣ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+ MAL_johor_factories: "ﺭﻮﻫﻮﺟ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+ MAL_support_rubber_plantation_expansion: "ﻮﭼﻮﺋﺎﮐ ﻉﺭﺍﺰﻣ ﺵﺮﺘﺴﮔ ﺯﺍ ﺖﯾﺎﻤﺣ"
+ MAL_pahang_bauxite_mining: "ﮓﻧﺎﻫﺎﭘ ﺖﯿﺴﮐﻮﺑ ﯼﻭﺎﮐﻥﺪﻌﻣ"
+
+ MAL_reform_the_malay_regiments: "ﯽﯾﻻﺎﻣ ﮓﻨﻫ ﺡﻼﺻﺍ"
+ MAL_scavenge_abandoned_equipment: "ﻩﺪﺷ ﺎﻫﺭ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺭﻭﺁﻊﻤﺟ"
+ MAL_learning_from_our_liberators: "ﻥﺎﻤﻧﺎﮔﺪﻨﻨﮐﺩﺍﺯﺁ ﺯﺍ ﯼﺮﯿﮔﺩﺎﯾ"
+ MAL_establish_the_malay_army: "ﯽﯾﻻﺎﻣ ﺶﺗﺭﺍ ﺲﯿﺳﺄﺗ"
+
+ MAL_engineer_regiments: "ﯽﺳﺪﻨﻬﻣ ﯼﺎﻫﮓﻨﻫ"
+ MAL_malay_armoured_corp: "ﯽﯾﻻﺎﻣ ﯽﻫﺭﺯ ﻩﺎﭙﺳ"
+ MAL_native_rifle_development: "ﯽﻣﻮﺑ ﮓﻨﻔﺗ ﻪﻌﺳﻮﺗ"
+ MAL_expand_the_training_depot: "ﯽﺷﺯﻮﻣﺁ ﺭﺎﺒﻧﺍ ﺵﺮﺘﺴﮔ"
+ MAL_incorporate_the_rangers: "ﻥﺍﺭﻭﺎﮑﺗ ﻡﺎﻏﺩﺍ"
+ MAL_organised_command_structure: "ﻪﺘﻓﺎﯾﻥﺎﻣﺯﺎﺳ ﯽﻫﺪﻧﺎﻣﺮﻓ ﺭﺎﺘﺧﺎﺳ"
+ MAL_multiracial_recruitment: "ﯼﺩﺍﮋﻧ ﺪﻨﭼ ﯼﻭﺮﯿﻧ ﺏﺬﺟ"
+ MAL_territorial_army_regiment: "ﯽﻨﯿﻣﺯﺮﺳ ﺶﺗﺭﺍ ﮓﻨﻫ"
+
+ MAL_warriors_in_the_skies: "ﺎﻫﻥﺎﻤﺳﺁ ﺭﺩ ﻥﺎﯾﻮﺠﮕﻨﺟ"
+ MAL_importation_of_aircraft: "ﺎﻤﯿﭘﺍﻮﻫ ﺕﺍﺩﺭﺍﻭ"
+ MAL_simpang_airport: "ﮓﻧﺎﭙﻤﯿﺳ ﻩﺎﮔﺩﻭﺮﻓ"
+ MAL_on_the_great_ocean: "ﮒﺭﺰﺑ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ"
+ MAL_defending_the_straits: "ﺎﻫﻪﮕﻨﺗ ﺯﺍ ﻉﺎﻓﺩ"
+ MAL_disrupt_enemy_shipping: "ﻦﻤﺷﺩ ﯽﻧﺍﺮﯿﺘﺸﮐ ﺭﺩ ﻝﻼﺘﺧﺍ"
+
+ ### Ideas ###
+
+ MAL_rubber_plantation_idea: "ﻮﭼﻮﺋﺎﮐ ﻉﺭﺍﺰﻣ ﺵﺮﺘﺴﮔ"
+ MAL_rubber_plantation_idea_desc: "ﻥﺎﻬﺟ ﺭﺩ ﻮﭼﻮﺋﺎﮐ ﻩﺪﻨﻨﮐﺪﯿﻟﻮﺗ ﻦﯾﺮﺘﮔﺭﺰﺑ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ﺎﯾﻻﺎﻣ\nﺖﻌﻨﺻ ﺮﺑ ﯽﻣﻮﺑ ﺖﻟﻭﺩ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻝﺮﺘﻨﮐ ﻦﺘﺷﺍﺩ ﺎﺑ ﻭ ﺖﺳﺍ ﻩﺩﻮﺑ\nﺕﺪﺷ ﻪﺑ ﻥﺁ ﻪﻌﺳﻮﺗ ﺯﺍ ﺎﺗ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ،ﺭﻮﺸﮐ ﯼﻮﭼﻮﺋﺎﮐ\nﻪﮐ ﯼﺩﺎﺼﺘﻗﺍ ﯼﺎﯾﺍﺰﻣ ﺯﺍ ﯼﺪﻨﻣﻩﺮﻬﺑ ﺪﯿﻣﺍ ﻪﺑ ﺎﺗ ﺪﻨﮐ ﺖﯾﺎﻤﺣ\n.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻩﺍﺮﻤﻫ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ"
+
+ MAL_perjuangan_melayu_idea: "ﯽﯾﻻﺎﻣ ﻩﺯﺭﺎﺒﻣ"
+ MAL_perjuangan_melayu_idea_desc: "ﻥﺎﻤﯾﺍ ﺯﺍ ﺪﻧﺍﻮﺗﯽﻤﻧ ﻪﮐ ﺖﺳﺍ ﯽﺘﯾﻮﻫ ﯽﯾﻻﺎﻣ ﺖﯾﻮﻫ ،[MAL.GetAdjective] ﺖﻟﻭﺩ ﯼﺍﺮﺑ\nﯼﺍﺮﺑ .ﺩﻮﺷ ﺍﺪﺟ ،ﺪﻨﺘﺴﻫ ﺪﻨﺒﯾﺎﭘ ﻥﺁ ﻪﺑ ﺖﯿﻌﻤﺟ ﺖﯾﺮﺜﮐﺍ ﻪﮐ ﯽﻣﻼﺳﺍ\nﻭ ﺖﺳﺍ ﯽﯾﻻﺎﻣ ﻥﺎﻧﺎﻤﻠﺴﻣ ﻦﯾﺍ ﻪﺑ ﻖﻠﻌﺘﻣ ﺖﻠﻣ ﻦﯾﺍ ،ﺰﯿﻧ ﺖﻟﻭﺩ\nﻥﺎﯾﺩﺍ ﺎﯾ ﺎﻫﺖﯿﻣﻮﻗ ﺯﺍ ﻪﮐ ﯽﻧﺎﺴﮐ ﺎﺑ ﺎﺘﺣﺍﺮﺻ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﭼﺮﮔﺍ\nﺮﺘﺸﯿﺑ ﺎﻫﻥﺁ ﻪﮐ ﺪﻨﮐﯽﻣ ﻦﺷﻭﺭ ﺎﻣﺍ ،ﺪﺷﺎﺒﻧ ﻒﻟﺎﺨﻣ ﺪﻨﺘﺴﻫ ﺮﮕﯾﺩ\nﺯﺍ .ﺖﻠﻣ ﺯﺍ ﯽﻌﻗﺍﻭ ﯽﺸﺨﺑ ﺎﺗ ﺪﻨﺘﺴﻫ ﻩﺪﺷﻞﻤﺤﺗ ﻥﺎﻧﺎﻤﻬﻣ ﻪﯿﺒﺷ\nﻞﻤﻋ ﯽﻤﺘﺴﯿﺳ ﺭﺩ ﻪﮐ ﺪﻨﮐﯽﻣ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﺖﻟﻭﺩ ،ﺰﻨﻟ ﻦﯾﺍ ﻖﯾﺮﻃ\n،ﺪﻫﺩﯽﻣ ﺖﯾﻮﻟﻭﺍ ﻥﺍﺮﮕﯾﺩ ﻪﻤﻫ ﺮﺑ ﺍﺭ ﯽﯾﻻﺎﻣ ﻥﺎﻧﺎﻤﻠﺴﻣ ﻪﮐ ﺪﻨﮐﯽﻣ\nﻪﮐ ﯽﻣﻼﺳﺍ ﯽﻠﺻﺍ ﯼﺎﻫﺵﺯﺭﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﺑ ﺪﻨﮐﯽﻣ ﺵﻼﺗ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﺪﻨﺒﯾﺎﭘ ،ﺪﻨﻧﺍﺩﯽﻣ ﯽﺳﺎﺳﺍ ﯽﯾﻻﺎﻣ ﻪﻌﻣﺎﺟ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﺶﻧﺍﺮﺒﻫﺭ\n.ﺪﺷﺎﺑ"
+
+ MAL_malaya_merdeka_idea: "ﺩﺍﺯﺁ ﯼﺎﯾﻻﺎﻣ"
+ MAL_malaya_merdeka_idea_desc: "ﺩﺍﺯﺁ ﺍﺭ ﺩﻮﺧ ﯽﯾﻻﺎﻣ ﻩﺮﯾﺰﺟﻪﺒﺷ ،ﺎﻫﻥﺮﻗ ﺭﺩ ﺭﺎﺑ ﻦﯿﻟﻭﺍ ﯼﺍﺮﺑ\nﻪﺘﺒﻟﺍ ﻪﭼﺮﮔﺍ ،ﺪﻨﮐ ﻦﯿﯿﻌﺗ ﺍﺭ ﺩﻮﺧ ﻩﺪﻨﯾﺁ ﺎﺗﺪﻤﻋ ﺎﺗ ﺖﺳﺍ ﻪﺘﻓﺎﯾ\nﺖﯾﺎﻤﺣ ﺖﻤﺳ ﻦﯾﺍ ﻪﺑ ،ﺪﻧﺩﺮﮐ ﮏﻤﮐ ﻥﺁ ﯼﺩﺍﺯﺁ ﺭﺩ ﻪﮐ ﯽﻧﺎﺴﮐ ﻂﺳﻮﺗ\nﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ [MAL.GetAdjective] ﺖﻟﻭﺩ ،ﻪﺘﻓﺎﯾ ﻩﺯﺎﺗ ﯼﺩﺍﺯﺁ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺷﯽﻣ\nﻭ ﺖﻠﻣ ﻡﺩﺮﻣ ﻕﻮﻘﺣ ﻥﺁ ﺭﺩ ﻪﮐ ﺪﻨﮐ ﺩﺎﺠﯾﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺖﻟﻭﺩ ﮏﯾ\nﺩﺭﻮﻣ ﯼﻭﺎﺴﻣ ﺭﻮﻃ ﻪﺑ ،ﺪﻨﻫﺩﯽﻣ ﻞﯿﮑﺸﺗ ﺍﺭ ﺖﻠﻣ ﻪﮐ ﯽﯾﺎﻫﺖﻟﺎﯾﺍ\n.ﺩﺮﯿﮔ ﺭﺍﺮﻗ ﻡﺍﺮﺘﺣﺍ"
+
+ MAL_the_six_pillars_idea: "ﻥﻮﺘﺳ ﺶﺷ"
+ MAL_the_six_pillars_idea_desc: "ﺮﯿﺴﻣ ﺮﯿﺧﺍ ﯼﺎﻫﻪﻫﺩ ﺭﺩ ﻪﮐ ﻥﺎﻬﺟ ﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻑﻼﺧﺮﺑ\n،ﺪﻨﺘﺴﻫ [MAL.GetAdjective] ﺖﻟﻭﺩ ﺭﺩ ﻪﮐ ﯽﻧﺎﺴﮐ ،ﺪﻧﺍﻪﺘﻓﺮﮔ ﺶﯿﭘ ﺭﺩ ﺍﺭ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ\nﺍﺭ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺭﻭﺎﺑ ﻪﮐ ﯽﺘﻟﻭﺩ ﻪﮑﻨﯾﺍ ﺩﺭﻮﻣ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻩﺎﮔﺪﯾﺩ\nﻪﺑ ،ﺪﺷﺎﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻪﻧﻮﮕﭼ ،ﺪﻨﮐﯽﻣ ﻝﺩﺎﻌﺘﻣ ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﺮﮑﻔﺗ ﺎﺑ\nﻖﺘﺸﻣ ﺎﻫﻥﺁ ﺯﺍ ﺎﻫﻩﺎﮔﺪﯾﺩ ﻦﯾﺍ ﻪﮐ ﯽﯾﺎﻫﺵﺯﺭﺍ .ﺪﻧﺮﯿﮔﯽﻣ ﺭﺎﮐ\nﻪﺘﺧﺎﻨﺷ ﻥﻮﺘﺳ ﺶﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﺏﺰﺣ ﻂﺳﻮﺗ ﯽﻌﻤﺟ ﺭﻮﻃ ﻪﺑ ،ﺪﻧﺍﻩﺪﺷ\n،ﺖﻠﻣ ﻪﺑ 'ﯼﺭﺍﺩﺎﻓﻭ ﻥﺩﺍﺩ ﻥﺎﺸﻧ' ،ﻡﺩﺮﻣ 'ﻥﺩﺮﮐ ﺪﺤﺘﻣ' ،ﺪﻧﻮﺷﯽﻣ\nﻥﺎﺸﻧ ﻭ 'ﻡﺩﺮﻣ ﻪﺑ ﺖﻣﺪﺧ' ،'ﻥﺩﻮﺑ ﺩﺎﺷ' ،ﺖﻠﻣ ﻪﺑ 'ﻥﺩﺮﮐ ﺖﻣﺪﺧ'\n.ﻡﺩﺮﻣ ﻥﺍﺮﺒﻫﺭ ﻥﺍﻮﻨﻋ ﻪﺑ 'ﺏﺩﺍ' ﻥﺩﺍﺩ"
+
+ MAL_satu_untuk_semua_semua_untuk_satu_idea: "!ﯽﮑﯾ ﯼﺍﺮﺑ ﻪﻤﻫ ،ﻪﻤﻫ ﯼﺍﺮﺑ ﯽﮑﯾ"
+ MAL_satu_untuk_semua_semua_untuk_satu_idea_desc: "ﺭﺩ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﺖﺳﺍ ﯽﺗﺭﺎﺒﻋ 'ﯽﮑﯾ ﯼﺍﺮﺑ ﻪﻤﻫ ،ﻪﻤﻫ ﯼﺍﺮﺑ ﯽﮑﯾ'\nﯼﺍﺮﺑ ﻥﺁ ﻩﺎﮔﺪﯾﺩ ﻩﺪﻨﯾﺎﻤﻧ ﺎﺗ ﺪﻨﻨﮐﯽﻣ ﺏﺎﺨﺘﻧﺍ [MAL.GetNameDef] ﺖﻟﻭﺩ\nﺖﺳﺍ ﯽﻣﻮﻬﻔﻣ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ،ﺖﻟﻭﺩ ﯼﺍﺮﺑ .ﺪﺷﺎﺑ ﯽﯾﻻﺎﻣ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ\nﻪﮐ ﯽﯾﺎﺟ ،ﺩﻮﺷ ﺍﺮﺟﺍ ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﺰﻨﻟ ﮏﯾ ﻖﯾﺮﻃ ﺯﺍ ﺪﯾﺎﺑ ﻪﮐ\nﺯﺍ ﺮﺗﺍﺮﻓ ﺍﺭ ﺖﻠﻣ ﺎﺗ ﺪﻧﻮﺷ ﺪﺤﺘﻣ ﻢﻫ ﺎﺑ ﺪﯾﺎﺑ ﯽﯾﻻﺎﻣ ﻊﻣﺍﻮﺟ\nﻥﺁ ﺎﺑ ﻩﺍﺮﻤﻫ ﺍﺭ ﻥﺁ ﻡﺩﺮﻣ ﻪﻤﻫ ﻭ ﺪﻧﺮﺒﺑ ﻻﺎﺑ ﺵﺍﯼﺭﺎﻤﻌﺘﺳﺍ ﻪﺘﺷﺬﮔ\n.ﺪﻧﺮﺒﺑ ﻻﺎﺑ"
+
+ MAL_merdeka_dengan_darah_idea: "ﻥﻮﺧ ﺎﺑ ﯼﺩﺍﺯﺁ"
+ MAL_merdeka_dengan_darah_idea_desc: "ﺕﺎﯿﻬﻟﺍ ،ﯽﻨﯿﭼ ﺫﻮﻔﻧ ﺯﺍ ﯽﺒﯿﮐﺮﺗ ﺯﺍ ﺩﺎﯾﺯ ﻡﺎﻬﻟﺍ ﺎﺑ [MAL.GetAdjective] ﺖﻟﻭﺩ\nﺯﺍ ﯽﻫﺎﮔﺪﯾﺩ ،ﻥﺍﺭﺎﺘﻧﺎﺳﻮﻧ ﺮﺗﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﺖﺳﺎﯿﺳ ﻭ ﯽﻣﻼﺳﺍ\nﺭﺩ ﺕﺎﻣﺎﻬﻟﺍ ﻦﯾﺍ ﻪﻤﻫ ﻥﺁ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﻪﻌﺳﻮﺗ ﺍﺭ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ\nﻩﺎﮔﺪﯾﺩ ﻦﯾﺍ ﻖﯾﺮﻃ ﺯﺍ .ﺪﻧﺍﻩﺪﺷ ﻡﺎﻏﺩﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻩﺎﮔﺪﯾﺩ ﮏﯾ\nﻥﺁ ﺭﺩ ﻪﮐ ﺩﻮﺷﯽﻣ ﻩﺪﯾﺩ ﯼﺍﻩﺪﻨﯾﺁ ﻥﺍﻮﻨﻋ ﻪﺑ ﺖﻠﻣ ﻩﺪﻨﯾﺁ ﻪﮐ ﺖﺳﺍ\nﺯﺍ ﺮﻈﻧ ﻑﺮﺻ ،ﺪﻨﮕﻨﺠﺑ ﺩﻮﺧ ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﻥﺁ ﻡﺩﺮﻣ ﻪﻤﻫ\nﻪﻤﻫ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺍ ﻩﺯﺭﺎﺒﻣ ﻦﯾﺍ ﻖﯾﺮﻃ ﺯﺍ ﻭ ،ﻥﺎﺷﺩﺍﮋﻧ\nﺭﻮﺒﻋ ﻪﻗﺮﻔﺗ ﺎﯾ ﯼﺮﺑﺍﺮﺑﺎﻧ ﺯﺍ ﻭ ﺪﻧﻮﺷ ﺪﺤﺘﻣ ﺪﺣﺍﻭ ﻢﭼﺮﭘ ﮏﯾ ﺖﺤﺗ\n.ﺪﻨﻨﮐ"
+
+ MAL_political_tutelage_idea: "ﻡﺩﺮﻣ ﻞﺻﺍ ﻪﺳ"
+ MAL_political_tutelage_idea_desc: "ﺮﯿﺴﻣ ﺎﯾﻻﺎﻣ ﺪﯾﺪﺟ ﺖﻟﻭﺩ ،ﯽﻠﻣ ﯽﺑﻼﻘﻧﺍ ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﯼﺩﺍﺯﺁ ﺯﺍ ﺲﭘ\nﯽﺑﺰﺣﮏﺗ ﺖﻣﻮﮑﺣ ﻪﻠﺣﺮﻣ ﺩﺭﺍﻭ ﻭ ﻩﺩﺮﮐ ﻝﺎﺒﻧﺩ ﺍﺭ ﻦﯿﭼ ﯽﻠﻣ ﺏﻼﻘﻧﺍ\nﺮﯿﺴﻣ ﺪﯾﺪﺟ ﯼﺎﯾﻻﺎﻣ .ﺖﺳﺍ ﻩﺪﺷ ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﻞﺻﺍ ﻪﺳ ﯼﺍﺮﺟﺍ ﯼﺍﺮﺑ\nﮎﺮﺘﺸﻣ ﻩﺯﺭﺎﺒﻣ ﻪﯾﺎﭘ ﺮﺑ ﻪﮐ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﺎﺠﯾﺍ ﺍﺭ ﯼﺪﯾﺪﺟ\nﻪﺘﺧﺎﺳ ﯽﺘﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﯼﺎﻫﺕﺭﺪﻗ ﻪﯿﻠﻋ ﯽﻣﻮﻗ ﯼﺎﻫﯽﻨﯿﭼ ﻭ ﺎﻫﯽﯾﻻﺎﻣ\n!ﺪﻧﺍﻩﺩﺎﺘﺴﯾﺍ ﺎﯾﻻﺎﻣ ﻡﺩﺮﻣ .ﺖﺳﺍ ﻩﺪﺷ"
+
+ MAL_malay_confederation_idea: "ﯽﯾﻻﺎﻣ ﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ"
+ MAL_malay_confederation_idea_desc: "ﻕﻮﻘﺣ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ،ﯼﻮﻗ ﯼﺰﮐﺮﻣ ﻊﺟﺮﻣ ﮏﯾ ﺩﺭ ﺎﺑ [MAL.GetAdjective] ﺖﻟﻭﺩ\n.ﺪﻨﮐ ﺖﯾﻮﻘﺗ ﺕﺪﺷ ﻪﺑ ،ﺪﻨﻫﺩﯽﻣ ﻞﯿﮑﺸﺗ ﺍﺭ [MAL.GetName] ﻪﮐ ﯼﺩﺮﻓ ﯼﺎﻫﺖﻟﺎﯾﺍ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺮﺑ ﻢﯿﻘﺘﺴﻣ ﺭﺍﺪﺘﻗﺍ ﺎﺑ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﮏﯾ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﺖﺳﺩ ﺭﺩ ﺎﺗﺪﻤﻋ ﺕﺭﺪﻗ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻉﺎﻓﺩ ﻭ ﯽﻠﻣ ﻊﻓﺎﻨﻣ ﻞﺋﺎﺴﻣ\nﺭﺍﺮﻗ ﻥﺁ ﻮﻀﻋ ﯼﺎﻫﺖﻟﺎﯾﺍ ﯽﯾﻻﺎﻣ ﻪﻄﻠﺳ ﺖﺤﺗ ﺎﺗﺪﻤﻋ ﯽﻠﺤﻣ ﯼﺎﻫﺖﻟﻭﺩ\n.ﺖﺳﺍ ﻪﺘﻓﺮﮔ"
+
+ MAL_reformed_federation_idea: "ﻝﺍﺭﺪﻓ ﺕﺎﺣﻼﺻﺍ"
+ MAL_reformed_federation_idea_desc: "،ﻥﺎﻤﻟﺁ ﻢﻫ ﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﻄﻠﺳ ﺖﺤﺗ ﻢﻫ ،ﯼﺭﺎﻤﻌﺘﺳﺍ ﺖﯿﻤﮐﺎﺣ ﺖﺤﺗ\nﺪﺤﺘﻣ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﯽﯾﻻﺎﻣ ﻩﺮﯾﺰﺟﻪﺒﺷ ﺯﺍ ﯼﺩﺎﯾﺯ ﺶﺨﺑ\nﯼﺎﻫﺮﯿﺠﻧﺯ ﺯﺍ ﻪﮐ ﻥﻮﻨﮐﺍ .ﺪﺷﯽﻣ ﻩﺭﺍﺩﺍ ﯼﺰﮐﺮﻣ ﻊﺟﺮﻣ ﮏﯾ ﺖﺤﺗ\nﻪﺨﺴﻧ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ [MAL.GetAdjective] ﺖﻟﻭﺩ ،ﺖﺳﺍ ﻩﺪﺷ ﺩﺍﺯﺁ ﯼﺭﺎﻤﻌﺘﺳﺍ\nﺕﺭﺪﻗ ،ﺪﻫﺩ ﺵﺮﺘﺴﮔ ﺖﻠﻣ ﻞﮐ ﯼﺍﺮﺑ ﺍﺭ ﯽﻟﺪﻣ ﻦﯿﻨﭼ ﺯﺍ ﯼﺍﻩﺪﺷﺡﻼﺻﺍ\nﯽﯾﺍﺮﺟﺍ ﺭﺍﺪﺘﻗﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺪﻨﮐ ﺎﻄﻋﺍ ﺎﻫﺖﻟﺎﯾﺍ ﻪﺑ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ\n.ﺪﻨﮐﯽﻣ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺖﻠﻣ ﻪﻨﯿﺑﺎﮐ ﺭﺩ ﺍﺭ"
+
+ MAL_army_idea: "[MAL.GetAdjective] ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ"
+ MAL_army_idea_desc: "ﯽﺘﺣ ﻭ ﻥﺍﺯﺎﺑﺮﺳ ﯽﯾﻻﺎﻣ ﯼﺎﻫﺖﻟﺎﯾﺍ ﯽﺨﯾﺭﺎﺗ ﺮﻈﻧ ﺯﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻥﺍﺪﯿﻣ ﻪﺑ ﺩﻮﺧ ﯼﺭﺎﻤﻌﺘﺳﺍ ﻥﺎﺑﺎﺑﺭﺍ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﮓﻨﻫ\nﻪﺑ ﻥﺍﻮﺗﯽﻤﻧ ﻪﮐ ﺖﺳﺍ ﯼﺭﺎﺑ ﻥﻮﻨﮐﺍ ﯽﻠﻣ ﻉﺎﻓﺩ ﺭﺎﺑ ،ﺪﻧﺩﺎﺘﺳﺮﻓﯽﻣ\n[MAL.GetAdjective] ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ،ﻪﺠﯿﺘﻧ ﺭﺩ .ﺖﺧﺍﺪﻧﺍ ﻥﺍﺮﮕﯾﺩ ﻥﺩﺮﮔ ﻪﺑ ﯽﮔﺩﺎﺳ\nﺭﺩ ﯽﺘﺣ ﻪﮑﻠﺑ ،ﻦﯿﻣﺯ ﺭﺩ [MAL.GetName] ﯽﻠﻣ ﻉﺎﻓﺩ ﺎﻬﻨﺗ ﻪﻧ ﺎﺗ ﺪﻧﺍﻩﺪﺷ ﺲﯿﺳﺄﺗ\n.ﺪﻨﻨﮐ ﺖﯾﺮﯾﺪﻣ ﯽﺘﺳﺭﺩ ﻪﺑ ﺍﺭ ﻥﺎﻤﺳﺁ ﻭ ﺎﯾﺭﺩ"

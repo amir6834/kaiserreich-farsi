@@ -1,0 +1,65 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#added player warnings
+ FE_IRONMAN: "§Rﺩﻮﺷ ﯼﺯﺎﺑ ﯽﺑﺍﺮﺧ ﺚﻋﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ§! - ﻦﯿﻨﻫﺁ ﺩﺮﻣ ﺖﻟﺎﺣ"
+ FE_IRONMAN_TOOLTIP: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺘﺸﮔﺯﺎﺑ ﻩﺍﺭ ،ﺪﻧﻮﺷﯽﻣ ﺍﺮﺟﺍ ﺕﺎﻤﯿﻈﻨﺗ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﯽﯾﺎﻫﯼﺯﺎﺑ ﺭﺩ .ﺩﻮﺷﯽﻣ ﻩﺮﯿﺧﺫ ﺪﺣﺍﻭ ﻞﯾﺎﻓ ﮏﯾ ﺭﺩ ﺭﺎﮐﺩﻮﺧ ﻭ ﻢﻈﻨﻣ ﺭﻮﻃ ﻪﺑ ﯼﺯﺎﺑ ﻭ ﺪﻨﺘﺴﻫ ﻝﺎﻌﻓﺮﯿﻏ ﻝﻮﺴﻨﮐ ﯼﺎﻫﺐﻠﻘﺗ ،ﻦﯿﻨﻫﺁ ﺩﺮﻣ ﺖﻟﺎﺣ ﺭﺩ\n\n§Rﺭﺍﺪﺸﻫ§!\n§R.ﺪﻨﮐ ﺏﺍﺮﺧ ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺍﺭ ﯼﺯﺎﺑ ﺪﻧﻭﺭ ﻞﮐ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﻩﺩﺮﮐ ﻦﮑﻤﻣﺮﯿﻏ ﺍﺭ ﯽﻤﯾﺪﻗ ﯼﺎﻫﻩﺮﯿﺧﺫ ﻪﺑ ﺖﺸﮔﺯﺎﺑ ،ﺪﯾﺪﺷ ﯼﺎﻫﮒﺎﺑ ﺯﻭﺮﺑ ﺕﺭﻮﺻ ﺭﺩ ﻦﯿﻨﻫﺁ ﺩﺮﻣ ﺖﻟﺎﺣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ§!"
+ FE_HISTORICAL: "§Rﺩﻮﺷﯽﻤﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ§! - ﯽﺨﯾﺭﺎﺗ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ"
+ FE_HISTORICAL_TOOLTIP: "§R.ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﻝﺎﻌﻓﺮﯿﻏ ﻪﺸﯿﻤﻫ ﺍﺭ ﻥﺁ ،Kaiserreich ﻥﺩﺮﮐ ﯼﺯﺎﺑ ﻡﺎﮕﻨﻫ ﺎﻔﻄﻟ .ﺩﻮﺷ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﺭﺩ ﯽﺗﻼﮑﺸﻣ ﺯﻭﺮﺑ ﺚﻋﺎﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻥﺁ ﻥﺩﻮﺑ ﻝﺎﻌﻓ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻥﻭﺪﺑ ﻼﻣﺎﮐ KR ﺭﺩ ﯽﮔﮋﯾﻭ ﻦﯾﺍ§!"
+
+#added rollback instructions
+ OLD_SAVEGAME: "§R.ﺩﺮﮐ ﯼﺭﺍﺬﮔﺭﺎﺑ ﺍﺭ ﻥﺁ ﻥﺍﻮﺗﯽﻤﻧ ﻭ ﺖﺳﺍ ﯼﺯﺎﺑ ﺯﺍ ﯼﺮﮕﯾﺩ ﻪﺨﺴﻧ ﻪﺑ ﻁﻮﺑﺮﻣ ﻩﺮﯿﺧﺫ ﻦﯾﺍ§!\n$rollback_tt$"
+ OLD_SAVEGAME_POPUP: ".ﺩﺮﮐ ﯼﺭﺍﺬﮔﺭﺎﺑ ﺍﺭ ﻥﺁ ﻥﺍﻮﺗﯽﻤﻧ ﻭ ﺖﺳﺍ ﯼﺯﺎﺑ ﺯﺍ ﯼﺮﮕﯾﺩ ﻪﺨﺴﻧ ﻪﺑ ﻁﻮﺑﺮﻣ ﻩﺮﯿﺧﺫ ﻦﯾﺍ\n$rollback_tt$"
+ OLD_SAVEGAME_ALLOWED: "§R.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﻨﯿﺑﺶﯿﭘ ﻞﺑﺎﻗﺮﯿﻏ ﯼﺭﺎﺘﻓﺭ ﯼﺭﺍﺬﮔﺭﺎﺑ ﻡﺎﮕﻨﻫ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﺖﺳﺍ ﯼﺯﺎﺑ ﺯﺍ ﯼﺮﮕﯾﺩ ﻪﺨﺴﻧ ﻪﺑ ﻁﻮﺑﺮﻣ ﻩﺮﯿﺧﺫ ﻦﯾﺍ§!\n$rollback_tt$"
+ rollback_tt: ":ﺪﻨﺘﺴﻫ ﺱﺮﺘﺳﺩ ﺭﺩ ﺮﯾﺯ ﺱﺭﺩﺁ ﺭﺩ Kaiserreich ﯽﻠﺒﻗ ﯼﺎﻫﻪﺨﺴﻧ\n§4github.com/Kaiserreich/Kaiserreich-HOI4/tags§!"
+
+#changed links
+ MENU_BAR_GAME_WIKI: "ﻞﮑﺸﻣ ﮏﯾ ﺵﺭﺍﺰﮔ £GFX_flame_texticon"
+ MENU_DISCORD: "Kaiserreich ﺩﺭﻮﮑﺴﯾﺩ"
+ MENU_TWITTER: "Kaiserreich ﺮﺘﯿﯾﻮﺗ"
+ MENU_WIKIA: "Kaiserreich ﯽﮑﯾﻭ"
+
+#changed generic names
+ FLEET_NAME: "ﻥﺎﮔﻭﺎﻧ .$NUMBER$"
+ FLEET_NAME_USA: "$NUMBER$ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻩﻭﺮﮔ"
+ FLEET_NAME_GER: "(Kaiserliche Flotte) ﺮﺼﯿﻗ ﻥﺎﮔﻭﺎﻧ .$NUMBER$"
+ RESERVE_FLEET_NAME: "ﻩﺮﯿﺧﺫ ﻥﺎﮔﻭﺎﻧ .$NUMBER$"
+ TASK_FORCE_NAME: "ﺖﺑﺮﺿ ﻩﻭﺮﮔ .$NUMBER$"
+
+#changed to British spelling
+ NAVAL_COMBAT_SHIP_ORGANIZATION_FACTOR: "$ORG|%Y$ :ﯽﻫﺩﻥﺎﻣﺯﺎﺳ -"
+ UNITS_TOO_WEAK_TO_ATTACK: "§R.ﺖﺳﺍ ﻦﯿﯾﺎﭘ ﺭﺎﯿﺴﺑ ﯼﻭﺮﺸﯿﭘ ﯼﺍﺮﺑ ﺪﺣﺍﻭ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ§!\n.ﺪﯾﺮﯿﮕﺑ ﺮﻈﻧ ﺭﺩ ﺍﺭ ﺩﺮﺒﻧ ﯼﺎﻫﺡﺮﻃ ﯼﺍﺮﺟﺍ §Yﻥﺩﻮﺑ ﯽﻤﺟﺎﻬﺗ ﻥﺍﺰﯿﻣ§! ﺮﯿﯿﻐﺗ ﺎﯾ ،ﺪﻧﻮﺷ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﺎﺗ ﺪﯿﻧﺎﻤﺑ ﺮﻈﺘﻨﻣ ﺎﻔﻄﻟ"
+ UNITS_DMZ_MOVE_WARNING: "§Rﺪﺷ ﺪﻫﺍﻮﺨﻧ ﯽﻣﺎﻈﻧﺮﯿﻏ ﻪﻘﻄﻨﻣ ﺩﺭﺍﻭ ﺪﺣﺍﻭ§!"
+
+#changed generic names
+ COMMAND_GROUP_NAME_GENERIC: "ﺶﺗﺭﺍ .$N$"
+ ARMY_GROUP_NAME_GENERIC: "ﺶﺗﺭﺍ ﻩﻭﺮﮔ .$N$"
+
+#changed to British spelling
+ NO_ORG_GAIN_IN_COMBAT: ".ﺪﻫﺩﯽﻤﻧ ﺥﺭ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ﺭﺩ ﯽﺸﯾﺍﺰﻓﺍ ﭻﯿﻫ ،ﺩﺮﺒﻧ ﻦﯿﺣ ﺭﺩ"
+ NO_ORG_GAIN_IN_NAVAL_INVASION: ".ﺪﻫﺩﯽﻤﻧ ﺥﺭ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ﺭﺩ ﯽﺸﯾﺍﺰﻓﺍ ﭻﯿﻫ ،ﯽﯾﺎﯾﺭﺩ ﻢﺟﺎﻬﺗ ﻦﯿﺣ ﺭﺩ"
+ ORG_OVER_SUPPLY_SOFT_CAP: ".ﺪﺑﺎﯾﯽﻣ ﺶﻫﺎﮐ $LOSS|R$ ﺖﻋﺎﺳ ﺮﻫ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ،ﺖﺳﺍ ﻪﺘﻓﺭ ﺮﺗﺍﺮﻓ $CAP|Y$ ﯽﺗﺎﮐﺭﺍﺪﺗ ﻡﺮﻧ ﻒﻘﺳ ﺯﺍ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ UNIT_ORG: "$VALUE|H$ :ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ UNIT_AVERAGE_ORG: "$VALUE|%0H$ :ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ﻦﯿﮕﻧﺎﯿﻣ"
+ ARMY_UNIT_ORG: "$VALUE|%H$ :ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ MOVING_STRATEGIC_REDEPLOYMENT_ORG: ".ﺩﻮﺷﯽﻣ ﻢﯿﻈﻨﺗ $VALUE|H%$ ﯼﻭﺭ ﻪﺸﯿﻤﻫ ﻥﺁ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ،ﺖﮐﺮﺣ ﻦﯿﺣ ﺭﺩ .ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﺭﺍﺮﻘﺘﺳﺍﺯﺎﺑ ﺖﻟﺎﺣ ﺭﺩ ﺖﮐﺮﺣ ﻝﺎﺣ ﺭﺩ"
+ MOVING_NAVAL_TRANSFER_ORG: ".ﺩﻮﺷﯽﻣ ﻢﯿﻈﻨﺗ $VALUE|H%$ ﯼﻭﺭ ﻪﺸﯿﻤﻫ ﻥﺁ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ،ﺖﮐﺮﺣ ﻦﯿﺣ ﺭﺩ .ﯽﯾﺎﯾﺭﺩ ﻝﺎﻘﺘﻧﺍ ﺖﻟﺎﺣ ﺭﺩ ﺖﮐﺮﺣ ﻝﺎﺣ ﺭﺩ"
+ ZERO_ORG_MOVEMENT_MODIFIER: "$VALUE|+%$ :ﻦﯿﯾﺎﭘ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ TRAINING_ARMY_ORG: "ﺩﻮﺷﯽﻣ ﻢﯿﻈﻨﺗ $VALUE|H%$ ﯼﻭﺭ ﻪﺸﯿﻤﻫ ﻥﺁ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ،ﺭﻮﻧﺎﻣ ﻦﯿﺣ ﺭﺩ .ﺖﺳﺍ §Hﺶﺗﺭﺍ ﯼﺎﻫﺭﻮﻧﺎﻣ§! ﻡﺎﺠﻧﺍ ﻝﺎﺣ ﺭﺩ ﺮﮑﺸﻟ ﻦﯾﺍ"
+ TRAINING_NAVY_ORG: "ﺩﻮﺷﯽﻣ ﺩﻭﺪﺤﻣ $VALUE|H%$ ﻒﻘﺳ ﺎﺗ ﻥﺁ ﯽﻠﻌﻓ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ،ﺭﻮﻧﺎﻣ ﻦﯿﺣ ﺭﺩ .ﺖﺳﺍ §Hﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺭﻮﻧﺎﻣ§! ﻡﺎﺠﻧﺍ ﻝﺎﺣ ﺭﺩ ﺖﺑﺮﺿ ﻩﻭﺮﮔ ﻦﯾﺍ"
+
+#generified
+ CAN_USE_KAMIKAZE_PILOTS: "ﯼﺭﺎﺤﺘﻧﺍ ﻥﺎﻧﺎﺒﻠﺧ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻥﺎﮑﻣﺍ"
+
+#changed to British spelling
+ LOW_ORG_REGAIN: "$VAL|=+%2$ :ﻦﯿﯾﺎﭘ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ HIGH_ORG_REGAIN: "$VAL|=+%2$ :ﻻﺎﺑ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ ORG_DAMAGE_MULTIPLIER: "ﯽﺘﻓﺎﯾﺭﺩ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ ﺐﯿﺳﺁ"
+ ARMY_BADGE_ORG_STR_INDICATOR_TOOLTIP: "§Hﯽﻫﺩﻥﺎﻣﺯﺎﺳ§!\n§H$ORG_MEAN$%§! :ﻦﯿﮕﻧﺎﯿﻣ\n§H$ORG_MEDIAN$%§! :ﻪﻧﺎﯿﻣ\n\n§Hﯽﻣﺯﺭ ﺕﺭﺪﻗ§!\n§H$STR_MEAN$%§! :ﻦﯿﮕﻧﺎﯿﻣ\n§H$STR_MEDIAN$%§! :ﻪﻧﺎﯿﻣ"
+
+#changed wording
+ CHARACTER_ADVISOR_ON_REMOVE_TOOLTIP: "\n:ﯼﺭﺎﻨﮐﺮﺑ ﻡﺎﮕﻨﻫ"
+ CHARACTER_ADVISOR_CANT_BE_FIRED_ONCE_HIRED: "§Hﺖﺴﯿﻧ ﯼﺭﺎﻨﮐﺮﺑ ﻞﺑﺎﻗ ﻡﺍﺪﺨﺘﺳﺍ ﺯﺍ ﺲﭘ ﺭﻭﺎﺸﻣ§!"
+ CHARACTER_ADVISOR_CANT_BE_FIRED: "§Rﺖﺴﯿﻧ ﯼﺭﺎﻨﮐﺮﺑ ﻞﺑﺎﻗ ﺭﻭﺎﺸﻣ§!"

@@ -1,0 +1,27 @@
+﻿l_english:
+
+ #Reichspakt AI Faction Theatres
+ reichspakt_theatre_western_europe: "ﯽﺑﺮﻏ ﯼﺎﭘﻭﺭﺍ ﺖﮐﺎﭘﺦﯾﺍﺭ"
+ reichspakt_theatre_eastern_europe: "ﯽﻗﺮﺷ ﯼﺎﭘﻭﺭﺍ ﺖﮐﺎﭘﺦﯾﺍﺭ"
+ reichspakt_theatre_central_europe: "ﯼﺰﮐﺮﻣ ﯼﺎﭘﻭﺭﺍ ﺖﮐﺎﭘﺦﯾﺍﺭ"
+
+ #Internationale AI Faction Theatres
+ internationale_theatre_western_europe: "ﯽﺑﺮﻏ ﯼﺎﭘﻭﺭﺍ ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻨﯾﺍ"
+ internationale_theatre_western_mediterranean: "ﯽﺑﺮﻏ ﻪﻧﺍﺮﺘﯾﺪﻣ ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻨﯾﺍ"
+
+ #Moscow Accord AI Faction Theatres
+ moscow_accord_theatre_eastern_europe: "ﯽﻗﺮﺷ ﯼﺎﭘﻭﺭﺍ ﻮﮑﺴﻣ ﻖﻓﺍﻮﺗ"
+ moscow_accord_theatre_central_europe: "ﯼﺰﮐﺮﻣ ﯼﺎﭘﻭﺭﺍ ﻮﮑﺴﻣ ﻖﻓﺍﻮﺗ"
+
+ #Entente AI Faction Theatres
+ entente_theatre_western_europe: "ﯽﺑﺮﻏ ﯼﺎﭘﻭﺭﺍ ﺖﻧﺎﺘﻧﺁ"
+ entente_theatre_western_mediterranean: "ﯽﺑﺮﻏ ﻪﻧﺍﺮﺘﯾﺪﻣ ﺖﻧﺎﺘﻧﺁ"
+ entente_theatre_eastern_north_america: "ﯽﻟﺎﻤﺷ ﯼﺎﮑﯾﺮﻣﺁ ﻕﺮﺷ ﺖﻧﺎﺘﻧﺁ"
+
+ #Co-Prosperity Sphere AI Faction Theatres
+ co_prosperity_sphere_theatre_northern_china: "ﻦﯿﭼ ﻝﺎﻤﺷ ﮎﺮﺘﺸﻣ ﯽﯾﺎﻓﻮﮑﺷ ﻩﺯﻮﺣ"
+ co_prosperity_sphere_theatre_southern_china: "ﻦﯿﭼ ﺏﻮﻨﺟ ﮎﺮﺘﺸﻣ ﯽﯾﺎﻓﻮﮑﺷ ﻩﺯﻮﺣ"
+
+ #Chinese United Front AI Faction Theatres
+ chinese_united_front_theatre_northern_china: "ﻦﯿﭼ ﻝﺎﻤﺷ ﻦﯿﭼ ﺪﺤﺘﻣ ﻪﻬﺒﺟ"
+ chinese_united_front_theatre_southern_china: "ﻦﯿﭼ ﺏﻮﻨﺟ ﻦﯿﭼ ﺪﺤﺘﻣ ﻪﻬﺒﺟ"

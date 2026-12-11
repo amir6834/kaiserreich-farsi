@@ -1,0 +1,160 @@
+﻿l_english:
+
+#Reorganised painfully by Sbadskins and PPsyrius
+
+########################################
+### Country Specific Naval Equipment ###
+########################################
+
+#ATTENTION! THIS FILE IS SORTED BY TAG, NOT BY NAME
+
+# Fleet Names
+ #FLEET_NAME_USA: "USS Navy Group $NUMBER$" in vanilla_override
+ FLEET_NAME_APG: "$NUMBER$ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻩﻭﺮﮔ"
+ FLEET_NAME_ACC: "$NUMBER$ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻩﻭﺮﮔ"
+ FLEET_NAME_NEE: "$NUMBER$ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻩﻭﺮﮔ"
+ FLEET_NAME_WCA: "$NUMBER$ ﻪﻔﻠﺗﺆﻣ ﺕﻻﺎﯾﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻩﻭﺮﮔ"
+ #FLEET_NAME_GER: "$NUMBER$. Kaiserliche Flotte" in vanilla_override
+ FLEET_NAME_BAT: "$NUMBER$ ﮏﯿﺘﻟﺎﺑ ﯽﺘﻨﻄﻠﺳ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_GEA: "$NUMBER$ ﺎﯿﺳﺁ ﻕﺮﺷ ﯽﺘﻨﻄﻠﺳ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_MAF: "$NUMBER$ ﺎﻘﯾﺮﻓﺁ ﯽﺘﻨﻄﻠﺳ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_RUS: "$NUMBER$ ﯽﺳﻭﺭ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_FER: "$NUMBER$ ﯽﺳﻭﺭ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_RSA: "$NUMBER$ ﯽﺳﻭﺭ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_UKR: "$NUMBER$ ﯽﻨﯾﺍﺮﮐﻭﺍ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_FRA: "$NUMBER$ ﻝﺍﺭﺪﻓ ﻦﯿﺸﻧﺎﮔ"
+ FLEET_NAME_NFA: "ﻪﺴﻧﺍﺮﻓ $NUMBER$ ﻥﺎﮔﻭﺎﻧ"
+ FLEET_NAME_HOL: "$NUMBER$ ﻥﺎﮔﻭﺎﻧ"
+ FLEET_NAME_OTT: "$NUMBER$ ﻥﺎﮔﻭﺎﻧ ﯽﻫﺪﻧﺎﻣﺮﻓ"
+ FLEET_NAME_GRE: "$NUMBER$ ﯽﮕﻨﺟ ﻥﺎﮔﻭﺎﻧ"
+ FLEET_NAME_SIA: ".$NUMBER$ ﻩﺭﺎﻤﺷ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ"
+ FLEET_NAME_AUS: "$NUMBER$ ﻥﺎﮔﻭﺎﻧ"
+ FLEET_NAME_NOR: "$NUMBER$ ﯽﻠﺣﺎﺳ ﻉﺎﻓﺩ ﻪﻘﻄﻨﻣ"
+
+# Task Force Names ###These do not work? More testing needed.
+ TASK_FORCE_NAME_OTT: "$NUMBER$ ﺭﺬﮔﻭﺎﻧ"
+ TASK_FORCE_NAME_GRE: "$NUMBER$ ﯽﯾﺎﯾﺭﺩ ﯽﻫﺪﻧﺎﻣﺮﻓ"
+ TASK_FORCE_NAME_SIA: ".$NUMBER$ ﻩﺭﺎﻤﺷ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ"
+ TASK_FORCE_NAME_AUS: "$NUMBER$ ﻥﺍﺭﺩﺎﮑﺳﺍ"
+
+### German Empire (GER) ###
+# Module
+# German Empire used L/XX (barrel length) rather then Nazi German C/XX (introduction year)
+ GER_ship_light_battery_1: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 10.5"
+# 12.7 cm SK C/34
+ GER_ship_light_battery_2: "SK L/43 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7"
+ GER_ship_light_battery_3: "SK L/43 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7 ﺖﻔﺟ"
+# cruiser gun but mounted on a destroyer, along the lines of the Spahkreuzers
+ GER_ship_light_battery_4: "SK L/55 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15 ﺖﻔﺟ"
+
+ GER_dp_light_battery_1: "SK L/65 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 10.5 ﺖﻔﺟ"
+# 12.8 cm FlaK 40
+ GER_dp_light_battery_2: "SK L/61 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.8 ﺖﻔﺟ"
+# fictional upgrade of the 12.8 cm FlaK 40 with a longer barrel
+ GER_dp_light_battery_3: "SK L/65 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.8 ﺖﻔﺟ"
+# fictional cruiser gun but mounted on a destroyer, along the line of the Spahkreuzers
+ GER_dp_light_battery_4: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15 ﺖﻔﺟ"
+
+ GER_ship_secondaries_1: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15"
+ GER_ship_secondaries_2: "SK L/55 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15"
+# fictional
+ GER_ship_secondaries_3: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 17"
+# yes we're putting CA guns on BB
+ GER_ship_secondaries_4: "SK L/60 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20"
+
+ GER_ship_light_medium_battery_1: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15"
+ GER_ship_light_medium_battery_2: "SK L/55 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15"
+ GER_ship_light_medium_battery_3: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 17"
+ GER_ship_light_medium_battery_4: "SK L/60 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20"
+
+# fictional, similar to the USN 6"/47
+ GER_dp_ship_medium_1: "L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15 ﺖﻔﺟ"
+
+# fictional downgrade of 20.3 cm SK C/34
+ GER_ship_medium_battery_1: "SK L/50 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20.3 ﺖﻔﺟ"
+# 20.3 cm SK C/34
+ GER_ship_medium_battery_2: "SK L/60 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20.3 ﺖﻔﺟ"
+ GER_ship_medium_battery_3: "SK L/60 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20.3 ﯽﯾﺎﺗ ﻪﺳ"
+# fictional upgrade of 21 cm SK L/45, a WW1-era Armoured Cruiser gun
+ GER_ship_medium_battery_4: "SK L/55 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 21 ﯽﯾﺎﺗ ﻪﺳ"
+
+ GER_ship_heavy_battery_1: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 38"
+# fictional
+ GER_ship_heavy_battery_2: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 42"
+# fictional
+ GER_ship_heavy_battery_3: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 46"
+# fictional
+ GER_ship_heavy_battery_4: "SK L/50 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 46"
+
+# fictional
+ GER_ship_super_heavy_battery_1: "SK L/45 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 46"
+
+ GER_ship_torpedo_1: "ﯼﺮﺘﻣﯽﻠﯿﻣ 533 ﯽﯾﺎﺗ ﻪﺳ ﯼﺎﻫﺭﺩﮊﺍ"
+ GER_ship_torpedo_2: "ﯼﺮﺘﻣﯽﻠﯿﻣ 533 ﯽﯾﺎﺗﺭﺎﻬﭼ ﯼﺎﻫﺭﺩﮊﺍ"
+ GER_ship_torpedo_3: "ﯼﺮﺘﻣﯽﻠﯿﻣ 533 ﯽﯾﺎﺗﺞﻨﭘ ﯼﺎﻫﺭﺩﮊﺍ"
+ GER_ship_torpedo_4: "ﯼﺮﺘﻣﯽﻠﯿﻣ 610 ﯽﯾﺎﺗﺭﺎﻬﭼ ﯼﺎﻫﺭﺩﮊﺍ"
+
+ GER_ship_fire_control_system_1: "(1935 (C. 35 ﻝﺪﻣ"
+
+ GER_ship_anti_air_1: "Flakvierling ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 2 ﯽﯾﺎﺗﺭﺎﻬﭼ ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ"
+ GER_ship_anti_air_2: "(SK C/30) ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 3.7 ﺖﻔﺟ ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ"
+ GER_ship_anti_air_3: "(SK C/32) ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 8.8 ﺖﻔﺟ ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ"
+ GER_ship_anti_air_4: "Flak M43 ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 3.7 ﺖﻔﺟ ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ"
+ GER_ship_anti_air_5: "(SK C/33 na) ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 10.5 ﺖﻔﺟ ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ"
+
+ GER_ship_sub_snorkel_1: "ﺭﻭﺎﻨﺷ ﺮﯿﺷ ﻪﺑ ﺰﻬﺠﻣ ﺲﻔﻨﺗ ﻪﻟﻮﻟ"
+ GER_ship_sub_snorkel_2: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺲﻔﻨﺗ ﻪﻟﻮﻟ"
+
+ GER_ship_sonar_1: "GHG ﻪﮐﺭﻭ-ﺲﻠﻃﺍ"
+ GER_ship_sonar_2: "S ﻩﺎﮕﺘﺳﺩ"
+ GER_ship_radar_1: "FuMO 22 ﺭﺍﺩﺍﺭ"
+ GER_ship_radar_2: "FuMO 26 ﺭﺍﺩﺍﺭ"
+ GER_ship_radar_3: "FuMO 27 ﺭﺍﺩﺍﺭ"
+ GER_ship_radar_4: "FuMO 34 ﺭﺍﺩﺍﺭ"
+
+### Japan (JAP) ###
+# Module
+ JAP_ship_light_battery_1: "3 ﻝﺪﻣ 45/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12"
+ JAP_ship_light_battery_2: "3 ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7"
+ JAP_ship_light_battery_3: "3 ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7 ﺖﻔﺟ"
+ JAP_ship_light_battery_4: "ﯼﺎﮐ 3 ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7 ﺖﻔﺟ"
+
+ JAP_dp_light_battery_1: "ﻢﻫﺩ ﻝﺎﺳ ﻝﺪﻣ 40/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12"
+ JAP_dp_light_battery_2: "89 ﻝﺪﻣ 40/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7"
+ JAP_dp_light_battery_3: "98 ﻝﺪﻣ 65/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 10"
+ JAP_dp_light_battery_4: "D ﻉﻮﻧ ﮏﺟﺮﺑ ،3 ﻝﺪﻣ 40/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7"
+
+ JAP_ship_light_medium_battery_1: "ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 14"
+ JAP_ship_light_medium_battery_2: "ﻢﮑﯾ ﻭ ﻞﻬﭼ ﻝﺎﺳ ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15"
+ JAP_ship_light_medium_battery_3: "ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 60/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15.5"
+ JAP_ship_light_medium_battery_4: "ﯼﺎﮐ ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 60/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15.5"
+
+ JAP_ship_medium_battery_1: "1 ﯽﻫﺪﻧﺎﻣﺮﻓﺮﺳ ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20"
+ JAP_ship_medium_battery_2: "2 ﯽﻫﺪﻧﺎﻣﺮﻓﺮﺳ ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20"
+ # Fake design, an overall improved version of the 20cm/50 3rd Year Type:
+ JAP_ship_medium_battery_3: "98 ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 20"
+ # Design B-65's gun, but you can now put it on a cruiser:
+ JAP_ship_medium_battery_4: "0 ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 31"
+
+ # British gun, used on Japan's early Battlecruisers/Battleships:
+ JAP_ship_heavy_battery_1: "45/ﯽﭽﻨﯾﺍ 14 ﺯﺮﮑﯾﻭ"
+ JAP_ship_heavy_battery_2: "ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 45/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 41"
+ JAP_ship_heavy_battery_3: "ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 45/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 46"
+ # Really just the 46cm/45 Type 94, but the type designation changed :
+ JAP_ship_heavy_battery_4: "2 ﻝﺪﻣ 45/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 46"
+
+ JAP_ship_secondaries_1: "ﻢﮑﯾ ﻭ ﻞﻬﭼ ﻝﺎﺳ ﻝﺪﻣ 50/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 15"
+ JAP_ship_secondaries_2: "ﻡﻮﺳ ﻝﺎﺳ ﻝﺪﻣ 45/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 14"
+
+ JAP_dp_ship_secondaries_1: "ﻢﻫﺩ ﻝﺎﺳ ﻝﺪﻣ 40/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12"
+ JAP_dp_ship_secondaries_2: "89 ﻝﺪﻣ 40/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7"
+ JAP_dp_ship_secondaries_3: "98 ﻝﺪﻣ 65/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 10"
+ JAP_dp_ship_secondaries_4: "D ﻉﻮﻧ ﮏﺟﺮﺑ ،3 ﻝﺪﻣ 40/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 12.7"
+
+ # Yamato gun but it's invented a decade earlier:
+ JAP_ship_super_heavy_battery_1: "94 ﻝﺪﻣ 45/ﯼﺮﺘﻣﯽﺘﻧﺎﺳ 46"
+
+ JAP_ship_torpedo_1: "ﯼﺮﺘﻣﯽﻠﯿﻣ 533 ﺖﻔﺟ ﺭﺩﮊﺍ ﯼﺎﻫﻪﻟﻮﻟ"
+ JAP_ship_torpedo_2: "ﯼﺮﺘﻣﯽﻠﯿﻣ 610 ﯽﯾﺎﺗ ﻪﺳ ﺭﺩﮊﺍ ﯼﺎﻫﻪﻟﻮﻟ"
+ JAP_ship_torpedo_3: "ﯼﺮﺘﻣﯽﻠﯿﻣ 610 ﯽﯾﺎﺗﺭﺎﻬﭼ ﺭﺩﮊﺍ ﯼﺎﻫﻪﻟﻮﻟ"
+ JAP_ship_torpedo_4: "ﯼﺮﺘﻣﯽﻠﯿﻣ 610 ﯽﯾﺎﺗﺞﻨﭘ ﺭﺩﮊﺍ ﯼﺎﻫﻪﻟﻮﻟ"

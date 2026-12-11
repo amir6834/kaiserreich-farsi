@@ -1,0 +1,6 @@
+﻿l_english:
+ CHAT_USERJOINEDCHANNEL:0 ".ﺪﺷ ﺩﺭﺍﻭ $NAME$"
+ CHAT_USERDISCONNECTED:0 ".ﺪﺷ ﻊﻄﻗ ﺶﻟﺎﺼﺗﺍ $NAME$"
+ CHAT_USERWASBANNED:0 ".ﺪﺷ ﺩﻭﺪﺴﻣ $NAME$"
+ CHAT_USERLEFTCHANNEL:0 ".ﺩﺮﮐ ﮎﺮﺗ ﺍﺭ ﻝﺎﻧﺎﮐ $NAME$"
+ CHAT_CHANNEL_GENERAL:0 "ﯽﻣﻮﻤﻋ"

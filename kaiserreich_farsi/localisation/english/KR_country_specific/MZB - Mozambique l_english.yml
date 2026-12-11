@@ -1,0 +1,22 @@
+﻿l_english:
+
+### MZB: Mozambique
+ MZB: "ﮏﯿﺒﻣﺍﺯﻮﻣ"
+ MZB_ADJ: "ﯽﮑﯿﺒﻣﺍﺯﻮﻣ"
+ MZB_DEF: "ﮏﯿﺒﻣﺍﺯﻮﻣ"
+
+ ### Parties ###
+ MZB_totalist_party: "CNAdM"
+ MZB_totalist_party_long: "ﮏﯿﺒﻣﺍﺯﻮﻣ ﯽﯾﺎﻘﯾﺮﻓﺁ ﯽﻠﻣ ﻩﺮﮕﻨﮐ"
+
+ MZB_syndicalist_party: "CNAdM"
+ MZB_syndicalist_party_long: "ﮏﯿﺒﻣﺍﺯﻮﻣ ﯽﯾﺎﻘﯾﺮﻓﺁ ﯽﻠﻣ ﻩﺮﮕﻨﮐ"
+
+ MZB_radical_socialist_party: "CNAdM"
+ MZB_radical_socialist_party_long: "ﮏﯿﺒﻣﺍﺯﻮﻣ ﯽﯾﺎﻘﯾﺮﻓﺁ ﯽﻠﻣ ﻩﺮﮕﻨﮐ"
+
+ ### Characters ###
+ MZB_joao_tomas_chembene: "ﻪﻨﺒﻤﭼ ﺱﺎﻣﻮﺗ ﻮﺋﺍﻭﮊ"
+ MZB_joao_tomas_chembene_leader_desc: "§Lﻝﺎﻐﺗﺮﭘ ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ MZB_jose_augusto_da_costa_almeida: "ﺍﺪﯿﻤﻟﺁ ﺎﺘﺳﻮﮐ ﺍﺩ ﻮﺘﺳﻮﮔﺁ ﻩﺯﻮﺧ"
+ MZB_jose_augusto_da_costa_almeida_leader_desc: "§Lﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ،ﮏﯿﺒﻣﺍﺯﻮﻣ ﻥﺎﺘﺳﺍ ﺭﺩ ،1912 ﻦﺋﻭﮊ 14§! §Y:ﺪﻟﻮﺗ§!\n§Lﻝﺎﻐﺗﺮﭘ§!"

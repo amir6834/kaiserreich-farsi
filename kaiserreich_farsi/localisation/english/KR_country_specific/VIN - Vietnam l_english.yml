@@ -1,0 +1,70 @@
+﻿l_english:
+
+### Parties ###
+ VIN_totalist_party: "ﺖﯾﻭ ﻥﺎﺗ"
+ VIN_totalist_party_long: "(Tan Viet Cach mang Dang) ﺪﯾﺪﺟ ﻡﺎﻨﺘﯾﻭ ﯽﺑﻼﻘﻧﺍ ﺏﺰﺣ"
+ VIN_radical_socialist_party: "ﻭﺯﺭﺁ ﻦﻤﺠﻧﺍ"
+ VIN_radical_socialist_party_long: "(Hoi Kin Cao vong) ﻭﺯﺭﺁ ﻦﻤﺠﻧﺍ"
+ VIN_syndicalist_party: "ﻦﯿﭼﻭﺪﻨﻫ ﯽﺑﻼﻘﻧﺍ ﻪﯾﺩﺎﺤﺗﺍ"
+ VIN_syndicalist_party_long: "(Hoi Dong Duong Cach mang) ﻦﯿﭼﻭﺪﻨﻫ ﯽﺑﻼﻘﻧﺍ ﻪﯾﺩﺎﺤﺗﺍ"
+ VIN_social_democrat_party: "VNQDD"
+ VIN_social_democrat_party_long: "(Viet Nam Quoc dan Dang) ﻡﺎﻨﺘﯾﻭ ﯼﺍﺮﮔﯽﻠﻣ ﺏﺰﺣ"
+ VIN_social_liberal_party: "ﻡﺩﺮﻣ ﺖﯿﻤﮐﺎﺣ ﺏﺰﺣ"
+ VIN_social_liberal_party_long: "(Dai Viet Dan chinh Dang) ﺖﯾﻭ ﯼﺍﺩ ﻡﺩﺮﻣ ﺖﯿﻤﮐﺎﺣ ﺏﺰﺣ"
+ VIN_market_liberal_party: "ﻦﯿﭼﻭﺪﻨﻫ ﻩﺍﻮﺧﻪﻃﻭﺮﺸﻣ ﺏﺰﺣ"
+ VIN_market_liberal_party_long: "(Dang Lap hien Dong Duong) ﻦﯿﭼﻭﺪﻨﻫ ﻩﺍﻮﺧﻪﻃﻭﺮﺸﻣ ﺏﺰﺣ"
+ VIN_social_conservative_party: "ﯽﻗﺮﺘﻣ ﺏﺰﺣ"
+ VIN_social_conservative_party_long: "(Dang Tien Bo) ﻩﺍﻮﺧﯽﻗﺮﺗ ﺏﺰﺣ"
+ VIN_authoritarian_democrat_party: "ﯽﻠﻣ ﺩﺎﺤﺗﺍ ﮎﻮﻠﺑ"
+ VIN_authoritarian_democrat_party_long: "(Khoi Quoc Gia Lian Hiep) ﯽﻠﻣ ﺩﺎﺤﺗﺍ ﮎﻮﻠﺑ"
+ VIN_paternal_autocrat_party: "ﺐﻠﻃﺖﻨﻄﻠﺳ ﺏﺰﺣ"
+ VIN_paternal_autocrat_party_long: "(Dang Bao Hoang) ﺐﻠﻃﺖﻨﻄﻠﺳ ﺏﺰﺣ"
+ VIN_national_populist_party: "ﯼﺍﺩ ﻮﺋﺎﮐ"
+ VIN_national_populist_party_long: "(ﻭﺩ ﻮﻓ ﯽﮐ ﻡﺎﺗ ﻮﺋﺍﺩ ﯼﺍﺩ) ﯽﻧﺎﻬﺟ ﯼﺭﺎﮕﺘﺳﺭ ﻦﯿﻣﻮﺳ ﯼﺍﺮﺑ ﮒﺭﺰﺑ ﻦﯿﯾﺁ"
+
+### Country Names ###
+ VIN: "ﻡﺎﻨﺘﯾﻭ"
+ VIN_ADJ: "ﯽﻣﺎﻨﺘﯾﻭ"
+ VIN_DEF: "ﻡﺎﻨﺘﯾﻭ"
+
+ VIN_totalist: "ﻡﺎﻨﺘﯾﻭ ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ VIN_totalist_DEF: "ﻡﺎﻨﺘﯾﻭ ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ VIN_syndicalist: "ﻡﺎﻨﺘﯾﻭ ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ VIN_syndicalist_DEF: "ﻡﺎﻨﺘﯾﻭ ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ VIN_radical_socialist: "ﻡﺎﻨﺘﯾﻭ ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ VIN_radical_socialist_DEF: "ﻡﺎﻨﺘﯾﻭ ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+
+### Characters ###
+ VIN_le_duc_tho: "ﻮﺗ ﮎﻭﺩ ﻪﻟ"
+ VIN_le_duc_tho_leader_desc: "§L،ﻦﯾﺩ ﻡﺎﻧ ﻥﺎﺘﺳﺍ ،ﮎﻭﺮﺗ ﻡﺎﻧ ﺭﺩ ،1911 ﺮﺒﺘﮐﺍ 14§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﮑﻧﻮﺗ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ§!"
+ VIN_bao_dai: "ﯼﺍﺩ ﻮﺋﺎﺑ"
+ VIN_bao_dai_leader_desc: "§L،ﻪﺋﻮﻫ ،ﻦﯾﻭ-ﮓﻧﺍﺮﺗ-ﻥﺍﻭﺩ ﺥﺎﮐ ﺭﺩ ،1913 ﺮﺒﺘﮐﺍ 22§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻡﺎﻧﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﻦﯿﺗ ﺍﻮﺗ ﻥﺎﺘﺳﺍ§!"
+ VIN_ngo_din_diem: "ﻢﯾﺩ ﻦﯾﺩ ﻮﮕﻧ"
+ VIN_ngo_din_diem_leader_desc: "§L،ﻡﺎﻧ ﮓﻧﺍﻮﮐ ﻥﺎﺘﺳﺍ ،ﮎﻮﻟ ﮓﻧﻮﻓ ﯼﺍﺩ ﺭﺩ ،1901 ﻪﯾﻮﻧﺍﮊ 3§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻡﺎﻧﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ§!"
+ VIN_cuong_de: "ﻩﺩ ﮓﻧﻮﮐ"
+ VIN_cuong_de_leader_desc: "§L،ﻦﯿﺗ ﺍﻮﺗ ﻥﺎﺘﺳﺍ ،ﻪﺋﻮﻫ ﺭﺩ ،1882 ﻪﯾﻮﻧﺍﮊ 11§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻡﺎﻧﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ§!"
+ VIN_pham_cong_tac: "ﮎﺎﺗ ﮓﻧﻮﮐ ﻡﺎﻓ"
+ VIN_pham_cong_tac_leader_desc: "§Lﻩﺮﻤﻌﺘﺴﻣ ،ﻥﺁ ﻥﺎﺗ ﻥﺎﺘﺳﺍ ،ﭖﻻ ﻦﯿﺑ ﺭﺩ ،1890 ﻦﺋﻭﮊ 21§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ§!"
+ VIN_nguyen_van_hinh: "ﻦﯿﻫ ﻥﻭ ﻦﯾﻮﮕﻧ"
+ VIN_nguyen_van_hinh_commander_desc: "§L،ﺎﯾﺭ ﺎﺑ ﻥﺎﺘﺳﺍ ،ﻮﺋﺎﺗ ﮓﻧﻭﻭ ﺭﺩ ،1915 ﺮﺒﻣﺎﺘﭙﺳ 20§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ§!"
+ VIN_duong_van_minh: "ﻦﯿﻣ ﻥﻭ ﮓﻧﻭﺩ"
+ VIN_duong_van_minh_high_command_desc: "§L،ﻦﯿﭼﻦﯿﭼﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺗ ﯽﻣ ﻥﺎﺘﺳﺍ ﺭﺩ ،1916 ﻪﯾﺭﻮﻓ 16§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ§!"
+ VIN_le_van_ty: "ﯽﺗ ﻥﻭ ﻪﻟ"
+ VIN_le_van_ty_army_chief_desc: "§L،ﺎﯾﺭ ﺎﺑ ﻥﺎﺘﺳﺍ ،ﻮﺋﺎﺗ ﮓﻧﻭﻭ ،ﯽﻧ ﮓﻧﺎﺗ ﺭﺩ ،1904 ﻪﻣ 17§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ§!"
+ VIN_tran_quang_vinh: "ﻦﯾﻭ ﮓﻧﺍﻮﮐ ﻥﺍﺮﺗ"
+ VIN_tran_quang_vinh_commander_desc: "§L،ﻦﺌﯾﻮﺷ ﮓﻧﻮﻟ ﻥﺎﺘﺳﺍ ،ﻦﺌﯾﻮﺷ ﮓﻧﻮﻟ ﺭﺩ ،1897 ﺮﺒﻣﺎﺘﭙﺳ 8§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ§!"
+ VIN_le_quang_vinh: "ﻦﯾﻭ ﮓﻧﺍﻮﮐ ﻪﻟ"
+ VIN_le_quang_vinh_commander_desc: "§Lﻩﺮﻤﻌﺘﺴﻣ ،ﻦﺌﯾﻮﺷ ﮓﻧﻮﻟ ﻥﺎﺘﺳﺍ ،ﻦﺌﯾﻮﺷ ﮓﻧﻮﻟ ﺭﺩ ،1923§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ§!"
+ VIN_le_quang_my: "ﯽﻣ ﮓﻧﺍﻮﮐ ﻪﻟ"
+ VIN_le_quang_my_navy_chief_desc: "§Lﻦﯿﭼﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!" # Born February 27th, 1926 otl
+ VIN_tran_van_chon: "ﻥﻮﭼ ﻥﻭ ﻥﺍﺮﺗ"
+ VIN_tran_van_chon_admiral_desc: "§L،ﺎﯾﺭ ﺎﺑ ﻥﺎﺘﺳﺍ ،ﻮﺋﺎﺗ ﮓﻧﻭﻭ ﺭﺩ ،1920 ﺮﺒﻣﺎﺘﭙﺳ 24§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻦﯿﭼ ﻭ ﺪﻨﻫ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯿﭼﻦﯿﭼﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ§!"
+ VIN_nguyen_ton_hoan: "ﻥﺍﻮﻫ ﻥﻮﺗ ﻦﯾﻮﮕﻧ" # AI-only, no need for DOBs
+ VIN_tran_trong_kim: "ﻢﯿﮐ ﮓﻧﻭﺮﺗ ﻥﺍﺮﺗ" # AI-only, no need for DOBs
+ VIN_hoang_xuan_han: "ﻥﺎﻫ ﻥﺍﻮﺷ ﮓﻧﺍﻮﻫ" # AI-only, no need for DOBs
+ VIN_ngo_dinh_can: "ﻥﺎﮐ ﻦﯾﺩ ﻮﮕﻧ" # AI-only, no need for DOBs
+ VIN_ngo_dinh_thuc: "ﮎﻮﺗ ﻦﯾﺩ ﻮﮕﻧ" # AI-only, no need for DOBs
+ VIN_ha_thuc_ky: "ﯽﮐ ﮎﻮﺗ ﺎﻫ" # AI-only, no need for DOBs
+ VIN_nguyen_giac_ngo: "ﻮﮕﻧ ﮎﺎﯿﮔ ﻦﯾﻮﮕﻧ" # AI-only, no need for DOBs
+ VIN_le_van_vien: "ﻦﯾﻭ ﻥﻭ ﻪﻟ" # AI-only, no need for DOBs
+ VIN_vuong_thua_vu: "ﻭﻭ ﺍﻮﺗ ﮓﻧﺍﻭﻭ" # AI-only, no need for DOBs

@@ -1,0 +1,15 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ HOST_LOADING_SAVEGAME: ".$NAME|Y$ :ﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﻩﺪﺷﻩﺮﯿﺧﺫ ﯼﺯﺎﺑ ﯼﺭﺍﺬﮔﺭﺎﺑ ﻥﺎﺑﺰﯿﻣ"
+ START_FILE_TRANSFER: ".$NAME|H$ ﻪﺑ ﻩﺪﺷﻩﺮﯿﺧﺫ ﯼﺯﺎﺑ ﻝﺎﺳﺭﺍ"
+ OOS_TITLE: "ﺖﺴﯿﻧ ﻡﺎﮕﻤﻫ ﺮﮕﯾﺩ ﺎﻤﺷ ﯼﺯﺎﺑ"
+ OOS_25: "ﺎﻫﺮﺗﺎﺌﺗ ﺩﺍﺪﻌﺗ"
+ OOS_26: "ﺮﺗﺎﺌﺗ ﺭﺩ ﻥﺎﺘﺳﺍ ﻦﯾﺮﺘﻬﺑ"
+ OOS_43: "ﺎﻫﺮﺗﺎﺌﺗ ﺭﺩ ﺎﻫﻥﺎﺘﺳﺍ ﺩﺍﺪﻌﺗ"
+
+#fixed capitalisation
+ OOS_CHECKS: "§G.$CHECKS|Y$ :ﺪﻨﮐﯽﻣ ﻢﯿﻈﻨﺗ ﺍﺭ ﺮﯾﺯ OOS ﯼﺎﻫﯽﺳﺭﺮﺑ ﺭﻭﺮﺳ§!"

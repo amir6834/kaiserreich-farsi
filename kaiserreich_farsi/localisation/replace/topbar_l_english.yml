@@ -1,0 +1,7 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ GENERATE_WAR_GOAL_CANCEL_THREAT: "ﺪﺷ ﻮﻐﻟ $TARGET$ ﻪﯿﻠﻋ ﯽﮕﻨﺟ ﻑﺪﻫ ﻪﯿﺟﻮﺗ"

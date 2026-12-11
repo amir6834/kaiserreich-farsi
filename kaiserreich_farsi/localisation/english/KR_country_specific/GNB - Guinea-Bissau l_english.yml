@@ -1,0 +1,45 @@
+﻿l_english:
+
+### Country Names ###
+ GNB: "ﻮﺋﺎﺴﯿﺑ ﻪﻨﯿﮔ"
+ GNB_ADJ: "ﻮﺋﺎﺴﯿﺑ ﯼﺍﻪﻨﯿﮔ"
+ GNB_DEF: "ﻮﺋﺎﺴﯿﺑ ﻪﻨﯿﮔ"
+
+ GNB_colonial: "ﻝﺎﻐﺗﺮﭘ ﻪﻨﯿﮔ"
+ GNB_colonial_ADJ: "ﻝﺎﻐﺗﺮﭘ ﯼﺍﻪﻨﯿﮔ"
+ GNB_colonial_DEF: "ﻝﺎﻐﺗﺮﭘ ﻪﻨﯿﮔ"
+
+### Parties ###
+ GNB_totalist_party: "UAT"
+ GNB_totalist_party_long: "ﯽﯾﺎﻘﯾﺮﻓﺁ ﯼﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ"
+
+ GNB_syndicalist_party: "PSG"
+ GNB_syndicalist_party_long: "ﻪﻨﯿﮔ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ"
+
+ GNB_radical_socialist_party: "PSG"
+ GNB_radical_socialist_party_long: "ﻪﻨﯿﮔ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ"
+
+ GNB_social_democrat_party: "PNA"
+ GNB_social_democrat_party_long: "ﺎﻘﯾﺮﻓﺁ ﯽﻠﻣ ﺏﺰﺣ"
+
+ GNB_social_liberal_party: "LG"
+ GNB_social_liberal_party_long: "ﻪﻨﯿﮔ ﮓﯿﻟ"
+
+ GNB_market_liberal_party: "PRG"
+ GNB_market_liberal_party_long: "ﻪﻨﯿﮔ ﺐﻠﻃﺡﻼﺻﺍ ﺏﺰﺣ"
+
+ GNB_social_conservative_party: "GAG"
+ GNB_social_conservative_party_long: "ﻪﻨﯿﮔ ﯽﯾﺎﻘﯾﺮﻓﺁ ﻦﻤﺠﻧﺍ"
+
+ GNB_authoritarian_democrat_party: "JPD"
+ GNB_authoritarian_democrat_party_long: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺖﻗﻮﻣ ﯼﺍﺭﻮﺷ"
+
+ GNB_paternal_autocrat_party: "COGL"
+ GNB_paternal_autocrat_party_long: "ﺩﺍﺯﺁ ﻪﻨﯿﮔ ﻥﺍﺮﺴﻓﺍ ﻪﺘﯿﻤﮐ"
+
+ GNB_national_populist_party: "JNL"
+ GNB_national_populist_party_long: "ﺶﺨﺑﯼﺩﺍﺯﺁ ﯽﻠﻣ ﯼﺍﺭﻮﺷ"
+
+### Characters ###
+ GNB_inacio_pedro_gomes: "ﺰﻣﻮﮔ ﻭﺭﺪﭘ ﻮﯿﺳﺎﻨﯾﺍ"
+ GNB_inacio_pedro_gomes_leader_desc: "§Lﻝﺎﻐﺗﺮﭘ ﻪﻨﯿﮔ ﺭﺩ§! §Y:ﺪﻟﻮﺘﻣ§!"

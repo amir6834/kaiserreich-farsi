@@ -1,0 +1,92 @@
+﻿l_english:
+
+### Country Collections ###
+ collection_guarantors: "ﻦﻣﺎﺿ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_socialist_countries: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_non_socialist_countries: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳﺮﯿﻏ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_democratic_countries: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_non_democratic_countries: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩﺮﯿﻏ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_reactionary_countries: "ﯽﻋﺎﺠﺗﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_non_reactionary_countries: "ﯽﻋﺎﺠﺗﺭﺍﺮﯿﻏ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_european_countries: "ﯽﯾﺎﭘﻭﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_allied_european_countries: "ﺪﺤﺘﻣ ﯽﯾﺎﭘﻭﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_american_countries: "ﯽﯾﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_socialist_american_countries: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯽﯾﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_democratic_american_countries: "ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯽﯾﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_allied_american_countries: "ﺪﺤﺘﻣ ﯽﯾﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_non_american_countries: "ﯽﯾﺎﮑﯾﺮﻣﺍﺮﯿﻏ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_allied_non_american_countries: "ﺪﺤﺘﻣ ﯽﯾﺎﮑﯾﺮﻣﺍﺮﯿﻏ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_asian_and_pacific_countries: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﻭ ﺎﯿﺳﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_allied_asian_and_pacific_countries: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﻭ ﺎﯿﺳﺁ ﺪﺤﺘﻣ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_subject_asian_and_pacific_countries: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﻭ ﺎﯿﺳﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_allied_democratic_asian_and_pacific_countries: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﻭ ﺎﯿﺳﺁ ﺪﺤﺘﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+
+ collection_italian_countries: "ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﯼﺎﻫﺭﻮﺸﮐ"
+ collection_italian_unifiers: "ﺎﯿﻟﺎﺘﯾﺍ ﻥﺎﮔﺪﻨﻨﮐﺪﺤﺘﻣ"
+
+### State Collections ###
+ every_state_in_europe: "ﺎﭘﻭﺭﺍ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_north_america: "ﯽﻟﺎﻤﺷ ﯼﺎﮑﯾﺮﻣﺁ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_south_america: "ﯽﺑﻮﻨﺟ ﯼﺎﮑﯾﺮﻣﺁ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_australia: "ﺎﯿﻟﺍﺮﺘﺳﺍ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_africa: "ﺎﻘﯾﺮﻓﺁ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_asia: "ﺎﯿﺳﺁ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_middle_east: "ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_india: "ﺪﻨﻫ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ every_state_in_central_america: "ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﺭﺩ ﺎﻫﺖﻟﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_faction_owned_states: "ﺡﺎﻨﺟ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_entente_cores_and_claims: "ﺖﻧﺎﺘﻧﺍ ﯼﺎﻫﺎﻋﺩﺍ ﻭ ﺎﻫﻪﺘﺴﻫ ﯽﻣﺎﻤﺗ"
+ collection_all_owned_entente_cores_and_claims: "ﺖﻧﺎﺘﻧﺍ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﯼﺎﻫﺎﻋﺩﺍ ﻭ ﺎﻫﻪﺘﺴﻫ ﯽﻣﺎﻤﺗ"
+
+ collection_all_austrian_ambitions: "ﺶﯾﺮﺗﺍ ﺕﺎﺣﻮﻤﻃ ﯽﻣﺎﻤﺗ"
+ collection_all_owned_austrian_ambitions: "ﺶﯾﺮﺗﺍ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺕﺎﺣﻮﻤﻃ ﯽﻣﺎﻤﺗ"
+
+ collection_all_balkan_states: "ﺏﻮﻧﺍﺩ ﻭ ﻥﺎﮑﻟﺎﺑ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ collection_all_owned_balkan_states: "ﺏﻮﻧﺍﺩ ﻭ ﻥﺎﮑﻟﺎﺑ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_russian_ambitions: "ﻪﯿﺳﻭﺭ ﺕﺎﺣﻮﻤﻃ ﯽﻣﺎﻤﺗ"
+ collection_all_owned_russian_ambitions: "ﻪﯿﺳﻭﺭ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺕﺎﺣﻮﻤﻃ ﯽﻣﺎﻤﺗ"
+
+ collection_all_argentinian_states: "ﻦﯿﺘﻧﺍﮊﺭﺁ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ collection_all_controlled_argentinian_states: "ﻦﯿﺘﻧﺍﮊﺭﺁ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_indian_states: "ﺪﻨﻫ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ collection_all_controlled_indian_states: "ﺪﻨﻫ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_baltic_states: "ﮏﯿﺘﻟﺎﺑ ﻩﺯﻮﺣ ﯼﺎﻫﺭﻮﺸﮐ ﯽﻣﺎﻤﺗ"
+ collection_all_controlled_baltic_states: "ﮏﯿﺘﻟﺎﺑ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_chinese_states: "ﻦﯿﭼ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ collection_all_controlled_chinese_states: "ﻦﯿﭼ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_middle_east_states: "ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ collection_all_owned_middle_east_states: "ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+
+ collection_all_central_american_states: "ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﺕﻻﺎﯾﺍ ﯽﻣﺎﻤﺗ"
+ collection_all_controlled_central_american_states: "ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ collection_all_mainland_american_states: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺻﺍ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+ collection_all_controlled_mainland_american_states: "ﺎﮑﯾﺮﻣﺁ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯽﻠﺻﺍ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ collection_all_central_asian_states: "ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+ collection_all_controlled_central_asian_states: "ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ collection_all_central_asian_and_east_turkestani_states: "ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻭ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+ collection_all_owned_central_asian_and_east_turkestani_states: "ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻭ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﮏﻠﻤﺗ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ collection_all_asian_and_pacific_states: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﻭ ﺎﯿﺳﺁ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+ collection_all_owned_asian_and_pacific_states: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﻭ ﺎﯿﺳﺁ ﮏﻠﻤﺗ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ collection_all_sinosphere_states: "ﻦﯿﭼ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+ collection_all_owned_sinosphere_states: "ﻦﯿﭼ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﮏﻠﻤﺗ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ collection_russia_starting_states: "ﻪﯿﺳﻭﺭ ﻦﯾﺯﺎﻏﺁ ﯼﺎﻫﺖﻟﺎﯾﺍ"

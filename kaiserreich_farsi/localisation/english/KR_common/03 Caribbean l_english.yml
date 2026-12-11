@@ -1,0 +1,73 @@
+﻿l_english:
+
+ CUR: "ﻮﺋﺎﺳﺍﺭﻮﮐ"
+ CUR_ADJ: "ﯽﯾﻮﺋﺎﺳﺍﺭﻮﮐ"
+ CUR_DEF: "ﻞﯿﺘﻧﺁ ﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ"
+
+ CUR_maarten: "ﻦﯿﺗﺭﺎﻣ ﺖﻨﺳ"
+ CUR_maarten_ADJ: "ﯽﻨﺗﺭﺎﻣ ﺖﻨﺳ"
+ CUR_maarten_DEF: "ﻦﯿﺗﺭﺎﻣ ﺖﻨﺳ"
+
+ ANT: "ﻥﺎﯾﻮﮔ-ﻞﯿﺘﻧﺁ"
+ ANT_ADJ: "ﯽﻧﺎﯾﻮﮔ-ﯽﻠﯿﺘﻧﺁ"
+ ANT_DEF: "ﻥﺎﯾﻮﮔ-ﻞﯿﺘﻧﺁ"
+
+ GYA: "ﻥﺎﯾﻮﮔ"
+ GYA_ADJ: "ﯽﻧﺎﯾﻮﮔ"
+ GYA_DEF: "ﻥﺎﯾﻮﮔ"
+
+ JAM: "ﺎﮑﯿﺋﺎﻣﺎﺟ"
+ JAM_ADJ: "ﯽﯾﺎﮑﯿﺋﺎﻣﺎﺟ"
+ JAM_DEF: "ﺎﮑﯿﺋﺎﻣﺎﺟ"
+
+ SUR: "ﻡﺎﻨﯾﺭﻮﺳ"
+ SUR_ADJ: "ﯽﻣﺎﻨﯾﺭﻮﺳ"
+ SUR_DEF: "ﻡﺎﻨﯾﺭﻮﺳ"
+
+ TRI: "ﻮﮔﺎﺒﺗ ﻭ ﺩﺍﺪﯿﻨﯾﺮﺗ"
+ TRI_ADJ: "ﻮﮔﺎﺒﺗ ﻭ ﺩﺍﺪﯿﻨﯾﺮﺗ"
+ TRI_DEF: "ﻮﮔﺎﺒﺗ ﻭ ﺩﺍﺪﯿﻨﯾﺮﺗ"
+
+### Party Names ###
+
+ CUR_totalist_party: "ﻮﺋﺎﺳﺍﺭﻮﮐ ﮓﻧﻮﯾ"
+ CUR_totalist_party_long: "(ﻥﺍﻮﺟ ﯼﻮﺋﺎﺳﺍﺭﻮﮐ) ﻮﺋﺎﺳﺍﺭﻮﮐ ﮓﻧﻮﯾ"
+ CUR_syndicalist_party: "$CUR_totalist_party$"
+ CUR_syndicalist_party_long: "$CUR_totalist_party_long$"
+ CUR_radical_socialist_party: "$CUR_totalist_party$"
+ CUR_radical_socialist_party_long: "$CUR_totalist_party_long$"
+ CUR_social_democrat_party: ".ﭖ.ﻭ.ﺁ"
+ CUR_social_democrat_party_long: "(Antilliaanse Volkspartij) ﻞﯿﺘﻧﺁ ﻡﺩﺮﻣ ﺏﺰﺣ"
+ CUR_social_liberal_party: "ﺕﺍﺮﮐﻮﻣﺩ"
+ CUR_social_liberal_party_long: "(Partido Democraat/Democratische Partij) ﺕﺍﺮﮑﻣﺩ ﺏﺰﺣ"
+ CUR_market_liberal_party: "ﻝﺍﺮﺒﯿﻟ"
+ CUR_market_liberal_party_long: "ﻮﺋﺎﺳﺍﺭﻮﮐ ﻝﺍﺮﺒﯿﻟ ﺏﺰﺣ"
+ CUR_social_conservative_party: ".ﭖ.ﮎ.ﺭ.ﮎ"
+ CUR_social_conservative_party_long: "ﻮﺋﺎﺳﺍﺭﻮﮐ ﻡﻭﺭ ﮏﯿﻟﻮﺗﺎﮐ ﺏﺰﺣ"
+ CUR_authoritarian_democrat_party: ".ﻮﯾ.ﯽﭘ.ﯽﺳ"
+ CUR_authoritarian_democrat_party_long: "ﻮﺋﺎﺳﺍﺭﻮﮐ ﯽﺳﺎﯿﺳ ﻪﯾﺩﺎﺤﺗﺍ"
+ CUR_paternal_autocrat_party: ".ﺙ.ﺝ-ﻮﯾ.ﯽﭘ.ﯽﺳ"
+ CUR_paternal_autocrat_party_long: "ﻮﺋﺎﺳﺍﺭﻮﮐ ﻥﺎﻧﺍﻮﺟ - ﻮﺋﺎﺳﺍﺭﻮﮐ ﯽﺳﺎﯿﺳ ﻪﯾﺩﺎﺤﺗﺍ"
+ CUR_national_populist_party: ".ﺁ-ﻑ.ﻥ"
+ CUR_national_populist_party_long: "ﻞﯿﺘﻧﺁ ﺭﺩ ﯽﻠﻣ ﻪﻬﺒﺟ"
+
+### Characters ###
+
+ CUR_medardo_de_marchena: "ﺎﻨﭼﺭﺎﻣ ﺩ ﻭﺩﺭﺍﺪﻣ"
+ CUR_medardo_de_marchena_leader_desc: "§Lﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺋﺎﺳﺍﺭﻮﮐ ﺭﺩ ،1899 ﻦﺋﻭﮊ 29§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻥﺁ ﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ§!"
+ CUR_jan_hendrik_eman: "ﻥﺎﻣﺍ ﮏﯾﺭﺪﻨﻫ ﻥﺎﯾ"
+ CUR_jan_hendrik_eman_leader_desc: "§Lﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﺎﺑﻭﺭﺁ ﺭﺩ ،1887 ﺕﻭﺍ 7§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻥﺁ ﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ§!"
+ CUR_willem_de_regt: "ﺖﮔﺭ ﺩ ﻢﻠﯾﻭ"
+ CUR_willem_de_regt_leader_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﯽﺑﻮﻨﺟ ﺪﻨﻠﻫ ،ﻡﺍﺩﺮﺗﻭﺭ ﺭﺩ ،1906 ﻦﺋﻭﮊ 8§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺪﻨﻠﻫ§!"
+ CUR_haim_cohen_henriquez: "ﺰﮑﯾﺮﻧﺍ ﻦﻫﻮﮐ ﻢﯾﺎﻫ"
+ CUR_haim_cohen_henriquez_leader_desc: "§Lﻥﺁ ﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ ﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺋﺎﺳﺍﺭﻮﮐ ﺭﺩ§! §Y:ﺪﻟﻮﺘﻣ§!"
+ CUR_jacob_rudolf_arends: "ﺱﺪﻧﺭﺁ ﻒﻟﻭﺩﻭﺭ ﺏﻮﮐﺎﯾ"
+ CUR_jacob_rudolf_arends_leader_desc: "§Lﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﺎﺑﻭﺭﺁ ﺭﺩ ،1892 ﻦﺋﻭﮊ 14§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻥﺁ ﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ§!"
+ CUR_isaac_capriles: "ﺲﻠﯾﺮﭘﺎﮐ ﮎﺎﺴﯾﺍ"
+ CUR_isaac_capriles_leader_desc: "§Lﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ ﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺋﺎﺳﺍﺭﻮﮐ ﺭﺩ ،1873§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻥﺁ§!"
+ CUR_corneille_jonckheer: "ﺮﯿﻫﮓﻧﻮﯾ ﯽﻠﻧﺭﻮﮐ"
+ CUR_corneille_jonckheer_leader_desc: "§Lﻥﺁ ﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ ﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺋﺎﺳﺍﺭﻮﮐ ﺭﺩ§! §Y:ﺪﻟﻮﺘﻣ§!"
+ CUR_bastiaan_van_der_flier: "ﺮﯿﻠﻓ ﺭﺩ ﻥﺎﻓ ﻦﯿﺘﺳﺎﺑ"
+ CUR_bastiaan_van_der_flier_leader_desc: "§Lﻥﺁ ﯼﺎﻫﯽﮕﺘﺴﺑﺍﻭ ﻭ ﻮﺋﺎﺳﺍﺭﻮﮐ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺋﺎﺳﺍﺭﻮﮐ ﺭﺩ§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+### Tooltips ###

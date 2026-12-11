@@ -1,0 +1,63 @@
+﻿l_english:
+
+### Country Names ###
+ MDR: "ﺱﺍﺭﺩﺎﻣ"
+ MDR_ADJ: "ﯽﺳﺍﺭﺩﺎﻣ"
+ MDR_DEF: "ﺱﺍﺭﺩﺎﻣ"
+ MDR_totalist: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_totalist_ADJ: "ﻞﯿﻣﺎﺗ"
+ MDR_totalist_DEF: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_syndicalist: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_syndicalist_ADJ: "ﻞﯿﻣﺎﺗ"
+ MDR_syndicalist_DEF: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_radical_socialist: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_radical_socialist_ADJ: "ﻞﯿﻣﺎﺗ"
+ MDR_radical_socialist_DEF: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_social_democrat: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_social_democrat_ADJ: "ﻞﯿﻣﺎﺗ"
+ MDR_social_democrat_DEF: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_social_liberal: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_social_liberal_ADJ: "ﻞﯿﻣﺎﺗ"
+ MDR_social_liberal_DEF: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_national_populist: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+ MDR_national_populist_ADJ: "ﻞﯿﻣﺎﺗ"
+ MDR_national_populist_DEF: "ﻡﺎﮑﻠﯿﻣﺎﺗ"
+
+ MDR_DRAV: "ﻭﺩﺎﻧ ﺍﺪﯾﻭﺍﺭﺩ"
+ MDR_DRAV_ADJ: "ﯼﺪﯾﻭﺍﺭﺩ"
+ MDR_DRAV_DEF: "ﻭﺩﺎﻧ ﺍﺪﯾﻭﺍﺭﺩ"
+
+### Party Names ###
+
+ MDR_totalist_party_long: "ﻡﺎﮑﻠﯿﻣﺎﺗ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ"
+ MDR_totalist_party: "ﻥ.ﺕ.ﭖ.ﺱ"
+ MDR_syndicalist_party_long: "ﻡﺎﮑﻠﯿﻣﺎﺗ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ"
+ MDR_syndicalist_party: "ﻥ.ﺕ.ﭖ.ﺱ"
+ MDR_radical_socialist_party_long: "ﻡﺎﮑﻠﯿﻣﺎﺗ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ"
+ MDR_radical_socialist_party: "ﻥ.ﺕ.ﭖ.ﺱ"
+ MDR_social_democrat_party_long: "(ﯼﺭﻭﺎﺑﺩﻮﺧ ﺶﺒﻨﺟ) ﺪﻨﻫ ﺏﻮﻨﺟ ﻝﺍﺮﺒﯿﻟ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ MDR_social_democrat_party: "(ﯼﺭﻭﺎﺑﺩﻮﺧ) ﺖﻟﺍﺪﻋ"
+ MDR_social_liberal_party_long: "ﻞﻘﺘﺴﻣ ﯼﺍﺮﮔﯽﻠﻣ ﺏﺰﺣ"
+ MDR_social_liberal_party: "ﻞﻘﺘﺴﻣ ﯼﺍﺮﮔﯽﻠﻣ"
+ MDR_market_liberal_party_long: "ﺪﻨﻫ ﺏﻮﻨﺟ ﻝﺍﺮﺒﯿﻟ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ MDR_market_liberal_party: "ﺖﻟﺍﺪﻋ ﺏﺰﺣ"
+ MDR_social_conservative_party_long: "ﺪﻨﻫ ﺏﻮﻨﺟ ﻝﺍﺮﺒﯿﻟ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ MDR_social_conservative_party: "ﺖﻟﺍﺪﻋ ﺏﺰﺣ"
+ MDR_authoritarian_democrat_party_long: "ﺪﻨﻫ ﺏﻮﻨﺟ ﻝﺍﺮﺒﯿﻟ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ MDR_authoritarian_democrat_party: "ﺖﻟﺍﺪﻋ ﺏﺰﺣ"
+ MDR_paternal_autocrat_party_long: "ﺱﺭﺩﺎﻣ ﯽﯾﺍﺮﺟﺍ ﯼﺍﺭﻮﺷ"
+ MDR_paternal_autocrat_party: "ﯽﯾﺍﺮﺟﺍ ﯼﺍﺭﻮﺷ"
+ MDR_national_populist_party_long: "ﯼﺪﯾﻭﺍﺭﺩ ﻥﺎﯾﺍﺮﮔﻁﺍﺮﻓﺍ"
+ MDR_national_populist_party: "ﯼﺪﯾﻭﺍﺭﺩ ﻥﺎﯾﺍﺮﮔﻁﺍﺮﻓﺍ"
+
+### Characters ###
+ MDR_periyar_ramasamy: "ﯽﻣﺎﺳﺎﻣﺍﺭ ﺭﺎﯾﺮﭘ"
+ MDR_periyar_ramasamy_leader_desc: "§Lﺖﻨﺳ ﺕﺭﻮﻓ ﯼﺭﻮﻬﻤﺟ ﺖﺳﺎﯾﺭ ،ﺩﻭﺭﺍ ﺭﺩ ،1879 ﺮﺒﻣﺎﺘﭙﺳ 17§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺝﺭﻮﺟ§!"
+ MDR_paramasiva_subbarayan: "ﻥﺎﯾﺍﺭﺎﺑﻮﺳ ﺍﻮﯿﺳﺎﻣﺍﺭﺎﭘ"
+ MDR_paramasiva_subbarayan_leader_desc: "§Lﺕﺭﻮﻓ ﯼﺭﻮﻬﻤﺟ ﺖﺳﺎﯾﺭ ،ﺩﻮﮕﻨﺷﻭﺮﯿﺗ ﺭﺩ ،1889 ﺮﺒﻣﺎﺘﭙﺳ 11§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺝﺭﻮﺟ ﺖﻨﺳ§!"
+
+ MDR_ramakrishna_ranga_rao: "ﻮﺋﺍﺭ ﺎﮕﻧﺍﺭ ﺎﻨﺸﯾﺮﮐﺎﻣﺍﺭ"
+ MDR_ramakrishna_ranga_rao_leader_desc: "§Lﺖﻨﺳ ﺕﺭﻮﻓ ﯼﺭﻮﻬﻤﺟ ﺖﺳﺎﯾﺭ ،ﯽﻠﯿﺑﻮﺑ ﺭﺩ ،1901 ﻪﯾﺭﻮﻓ 20§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺝﺭﻮﺟ§!"
+
+ MDR_kannayiram_subramanian: "ﻥﺎﯿﻧﺎﻣﺍﺮﺑﻮﺳ ﻡﺍﺮﯿﯾﺎﻨﮐ" #First name disputed, using only claimed first name for now
+ MDR_kannayiram_subramanian_commander_desc: "§Lﺖﻨﺳ ﺕﺭﻮﻓ ﯼﺭﻮﻬﻤﺟ ﺖﺳﺎﯾﺭ ،ﺱﺭﺩﺎﻣ ﺭﺩ ،1912 ﺮﺒﻣﺎﺳﺩ 18§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺝﺭﻮﺟ§!"

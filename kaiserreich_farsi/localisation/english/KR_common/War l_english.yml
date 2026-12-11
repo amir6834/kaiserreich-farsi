@@ -1,0 +1,451 @@
+﻿l_english:
+
+### 2nd American Civil War ###
+ CIVIL_WAR_NAME_WCA_USA: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_USA_WCA: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_APG_USA: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_USA_APG: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_ACC_USA: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_USA_ACC: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_ACC_WCA: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_WCA_ACC: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_APG_WCA: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_WCA_APG: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_ACC_APG: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ CIVIL_WAR_NAME_APG_ACC: "ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+
+### Spanish Civil War ###
+ CIVIL_WAR_NAME_SPA_SPR: "ﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_SPR_SPA: "ﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_SPA_SWF: "ﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_SWF_SPA: "ﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_SPR_SWF: "ﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_SWF_SPR: "ﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+
+### Crisis on the Danube ###
+ WAR_NAME_AUS_HUN: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_AUS_CRO: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_AUS_CZE: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_AUS_GAL: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_HUN_AUS: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_HUN_CRO: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_HUN_CZE: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_HUN_GAL: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CRO_AUS: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CRO_HUN: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CRO_CZE: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CRO_GAL: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CZE_AUS: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CZE_HUN: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CZE_CRO: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_CZE_GAL: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_GAL_AUS: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_GAL_HUN: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_GAL_CRO: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_GAL_CZE: "ﺏﻮﻧﺍﺩ ﺭﺩ ﻥﺍﺮﺤﺑ"
+
+### Italian War of Unification ###
+ WAR_NAME_EMI_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_EMI_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_ITA_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_ITA_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_ITA_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_ITA_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_ITA_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_ITA_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_ITA_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_LOM_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_LOM_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_PAP_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_PAP_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_SIC_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SIC_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_SRD_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRD_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_SRI_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SRI_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_TUS_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_ITA: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_TUS_VNC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+ WAR_NAME_VNC_EMI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_VNC_LOM: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_VNC_PAP: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_VNC_SIC: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_VNC_SRD: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_VNC_SRI: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_VNC_TUS: "ﺎﯿﻟﺎﺘﯾﺍ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+### 2nd Mexican-American War ###
+ WAR_NAME_USA_MEX: "$ORDER$$SECOND$-$FIRST$ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_MEX_USA: "$ORDER$$FIRST$-$SECOND$ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_ACC_MEX: "$ORDER$$SECOND$-$FIRST$ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_MEX_ACC: "$ORDER$$FIRST$-$SECOND$ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_TAKE_CLAIM_MEX_USA: "$STATE$ ﻪﺑ $ORDER$$FIRST$ ﺯﻭﺎﺠﺗ"
+ WAR_TAKE_CORE_MEX_USA: "$ORDER$$FIRST$ ﻂﺳﻮﺗ $STATE$ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+
+### Entente-Internationale Wars ###
+ WAR_NAME_IMP_ENG: "ﯽﻠﺻﺍ ﺮﯾﺍﺰﺟ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+ WAR_NAME_ENG_IMP: "ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻧﺍ ﻭ ﺖﻧﺎﺘﻧﺁ ﮓﻨﺟ"
+ WAR_NAME_NFA_FRA: "$ORDER$$FIRST$-$SECOND$ ﮓﻨﺟ"
+ WAR_NAME_FRA_NFA: "$ORDER$$FIRST$-$SECOND$ ﮓﻨﺟ"
+
+### The Second Weltkrieg ###
+ WAR_NAME_GER_FRA: "ﮓﯾﺮﮐﺖﻟﻭ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_FRA_GER: "ﮓﯾﺮﮐﺖﻟﻭ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_GER_ENG: "ﮓﯾﺮﮐﺖﻟﻭ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_ENG_GER: "ﮓﯾﺮﮐﺖﻟﻭ ﻦﯿﻣﻭﺩ"
+
+### 2nd Russo-Japanese War ###
+ WAR_NAME_RUS_JAP: "$ORDER$$SECOND$ ﻭ ﻪﯿﺳﻭﺭ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_RUS: "$ORDER$$FIRST$ ﻭ ﻪﯿﺳﻭﺭ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+
+### Eastern Seas War ###
+ WAR_NAME_GER_JAP: "ﯽﻗﺮﺷ ﯼﺎﻫﺎﯾﺭﺩ ﮓﻨﺟ"
+ WAR_NAME_JAP_GER: "ﯽﻗﺮﺷ ﯼﺎﻫﺎﯾﺭﺩ ﮓﻨﺟ"
+ WAR_NAME_GEA_JAP: "ﯽﻗﺮﺷ ﯼﺎﻫﺎﯾﺭﺩ ﮓﻨﺟ"
+ WAR_NAME_JAP_GEA: "ﯽﻗﺮﺷ ﯼﺎﻫﺎﯾﺭﺩ ﮓﻨﺟ"
+
+### Winter War ###
+ WAR_NAME_RUS_FIN: "ﯽﻧﺎﺘﺴﻣﺯ ﮓﻨﺟ"
+ WAR_NAME_FIN_RUS: "ﯽﻧﺎﺘﺴﻣﺯ ﮓﻨﺟ"
+
+### Middle Eastern Wars ###
+ WAR_NAME_HEJ_JBS: "ﻥﺎﺘﺴﺑﺮﻋ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_HEJ_SAU: "ﻥﺎﺘﺴﺑﺮﻋ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_JBS_HEJ: "ﻥﺎﺘﺴﺑﺮﻋ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_JBS_SAU: "ﻥﺎﺘﺴﺑﺮﻋ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SAU_HEJ: "ﻥﺎﺘﺴﺑﺮﻋ ﺕﺪﺣﻭ ﮓﻨﺟ"
+ WAR_NAME_SAU_JBS: "ﻥﺎﺘﺴﺑﺮﻋ ﺕﺪﺣﻭ ﮓﻨﺟ"
+
+### The Reichspakt Revolts ###
+ WAR_NAME_GER_UKR: "$ORDER$$SECOND$ ﺵﺭﻮﺷ"
+ WAR_NAME_GER_BLR: "$ORDER$$SECOND$ ﺵﺭﻮﺷ"
+ WAR_NAME_GER_LIT: "$ORDER$$SECOND$ ﺵﺭﻮﺷ"
+ WAR_NAME_UKR_GER: "$ORDER$$FIRST$ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_BLR_GER: "$ORDER$$FIRST$ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_LIT_GER: "$ORDER$$FIRST$ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+
+### Indian Wars ###
+ WAR_NAME_RAJ_PRF: "ﺖﻧﺎﺘﻧﺁ ﻂﺳﻮﺗ ﺩﺎﺑﺁﺭﺪﯿﺣ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+ WAR_NAME_RAJ_HND: "ﺖﻧﺎﺘﻧﺁ ﻂﺳﻮﺗ ﻝﺎﮕﻨﺑ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+ WAR_NAME_HND_PRF: "ﻪﯿﺗﺭﺎﻬﺑ ﻂﺳﻮﺗ ﺩﺎﺑﺁﺭﺪﯿﺣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ WAR_NAME_HND_RAJ: "ﻪﯿﺗﺭﺎﻬﺑ ﻂﺳﻮﺗ ﺭﻮﻫﻻ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ WAR_NAME_PRF_HND: "ﻝﺎﮕﻨﺑ ﺭﺩ ﻥﺎﮔﺩﺍﺰﻫﺎﺷ ﻢﻈﻧ ﯼﺎﯿﺣﺍ"
+ WAR_NAME_PRF_RAJ: "ﺭﻮﻫﻻ ﺭﺩ ﻥﺎﮔﺩﺍﺰﻫﺎﺷ ﻢﻈﻧ ﯼﺎﯿﺣﺍ"
+
+### Fifth Anglo-Afghan War ###
+ WAR_NAME_AFG_RAJ: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ"
+ WAR_NAME_RAJ_AFG: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ"
+
+### 37th Siamese-Burma War ###
+ WAR_NAME_BRM_SIA: "ﻪﻣﺮﺑ ﻭ ﻡﺎﯿﺳ ﮓﻨﺟ ﻦﯿﻤﺘﻔﻫﻭﯽﺳ"
+ WAR_NAME_SIA_BRM: "ﻪﻣﺮﺑ ﻭ ﻡﺎﯿﺳ ﮓﻨﺟ ﻦﯿﻤﺘﻔﻫﻭﯽﺳ"
+
+### War in the Southern Cone ###
+ WAR_NAME_FOP_ARG: "ﯽﺑﻮﻨﺟ ﻁﻭﺮﺨﻣ ﺭﺩ ﮓﻨﺟ"
+ WAR_NAME_ARG_FOP: "ﯽﺑﻮﻨﺟ ﻁﻭﺮﺨﻣ ﺭﺩ ﮓﻨﺟ"
+
+### South American Syndicalist Civil War ###
+ WAR_NAME_FOP_CHL: "ﯽﺑﻮﻨﺟ ﯼﺎﮑﯾﺮﻣﺁ ﯽﯾﺎﮑﯾﺪﻨﺳ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_CHL_FOP: "ﯽﺑﻮﻨﺟ ﯼﺎﮑﯾﺮﻣﺁ ﯽﯾﺎﮑﯾﺪﻨﺳ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+
+### Alpine War over Campione ###
+ WAR_NAME_SWI_EMI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_EMI_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_ITA: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_ITA_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_LOM: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_LOM_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_PAP: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_PAP_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_SIC: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SIC_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_SRD: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SRD_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_SRI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SRI_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_TUS: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_TUS_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_SWI_VNC: "ﭗﻟﺁ ﮓﻨﺟ"
+ WAR_NAME_VNC_SWI: "ﭗﻟﺁ ﮓﻨﺟ"
+
+### Venetian Revolt ###
+ WAR_NAME_VNC_ITA: "ﺰﯿﻧﻭ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_ITA_VNC: "ﺰﯿﻧﻭ ﺵﺭﻮﺷ"
+
+### Indochina War ###
+ WAR_NAME_INC_GEA: "ﻦﯿﭼﻭﺪﻨﻫ ﯽﻧﺎﻤﻟﺁ ﺪﺿ ﺖﻣﻭﺎﻘﻣ ﮓﻨﺟ"
+ WAR_NAME_INC_VIN: "ﻡﺎﻨﺘﯾﻭ ﺩﺪﺠﻣ ﺩﺎﺤﺗﺍ ﮓﻨﺟ"
+ WAR_NAME_GEA_INC: "$ORDER$ ﻦﯿﭼﻭﺪﻨﻫ ﮓﻨﺟ"
+ WAR_NAME_VIN_INC: "ﻦﯿﻣ ﺖﯾﻭ ﺏﻮﮐﺮﺳ"
+
+### SIA-INC War ###
+ WAR_NAME_INC_SIA: "ﻦﯿﭼﻭﺪﻨﻫ ﻂﺳﻮﺗ ﮓﻧﻮﮑﻣ ﻖﻃﺎﻨﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ WAR_NAME_SIA_INC: "ﮓﻧﻮﮑﻣ ﮓﻨﺟ"
+
+### Peru-Ecuador War ###
+ WAR_NAME_PRU_ECU: "ﺍﺯﺎﺘﺳﺎﭘ ﮓﻨﺟ"
+ WAR_NAME_ECU_PRU: "ﺍﺯﺎﺘﺳﺎﭘ ﮓﻨﺟ"
+
+### Bolivia-Chile War ###
+ WAR_NAME_BOL_CHL: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_CHL_BOL: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+
+### Ethiopian Wars ###
+ WAR_NAME_ETH_ERI: "ﻩﺮﺘﯾﺭﺍ ﻡﺎﯿﻗ"
+ WAR_NAME_ERI_ETH: "ﻩﺮﺘﯾﺭﺍ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_ETH_SOM: "ﻥﺩﺎﮔﻭﺍ ﮓﻨﺟ"
+ WAR_NAME_SOM_ETH: "ﻥﺩﺎﮔﻭﺍ ﮓﻨﺟ"
+
+### Bush War ###
+ WAR_NAME_MAF_POR: "ﺶﯾﻮﺑ ﮓﻨﺟ"
+ WAR_NAME_POR_MAF: "ﺶﯾﻮﺑ ﮓﻨﺟ"
+
+### Korean Uprising ###
+ WAR_NAME_JAP_KOR: "ﻩﺮﮐ ﻡﺎﯿﻗ"
+ WAR_NAME_KOR_JAP: "ﻩﺮﮐ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+
+### Second Mahdist Revolt ###
+ WAR_NAME_EGY_SUD: "ﻥﻮﯾﺪﻬﻣ ﺵﺭﻮﺷ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_SUD_EGY: "ﻥﻮﯾﺪﻬﻣ ﺵﺭﻮﺷ ﻦﯿﻣﻭﺩ"
+
+### Ottoman Wars ###
+# Egypt
+ WAR_NAME_EGY_TUR: "ﻡﺎﺷ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_TUR_EGY: "ﻡﺎﺷ ﻥﺍﺮﺤﺑ"
+
+# Tripolitania
+ WAR_NAME_LBA_TUR: "ﺲﻠﺑﺍﺮﻃ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_TUR_LBA: "ﺲﻠﺑﺍﺮﻃ ﻪﺷﺭﻮﺷ"
+
+# Cyprus
+ WAR_NAME_CYP_TUR: "ﺱﺮﺒﻗ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_TUR_CYP: "ﺱﺮﺒﻗ ﺵﺭﻮﺷ"
+
+# Assyria
+ WAR_NAME_ASY_TUR: "ﺭﻮﺷﺁ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_TUR_ASY: "ﺭﻮﺷﺁ ﻡﺎﯿﻗ"
+
+# Anatolian Kurdistan
+ WAR_NAME_KDR_TUR: "ﻥﺎﺘﺳﺩﺮﮐ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_TUR_KDR: "ﻥﺎﺘﺳﺩﺮﮐ ﺵﺭﻮﺷ"
+
+# Kurdistan
+ WAR_NAME_KUR_TUR: "ﯽﺠﻧﺯﺮﺑ ﻡﺎﯿﻗ"
+ WAR_NAME_TUR_KUR: "ﯽﺠﻧﺯﺮﺑ ﻥﺎﯿﺷﺭﻮﺷ"
+
+# Yemen
+ WAR_NAME_YEM_TUR: "ﻦﻤﯾ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_TUR_YEM: "ﻦﻤﯾ ﺵﺭﻮﺷ"
+
+### Lebanese War of Independence ###
+ WAR_NAME_LEB_SYR: "ﻥﺎﻨﺒﻟ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_SYR_LEB: "ﻥﺎﻨﺒﻟ ﺵﺭﻮﺷ"
+
+### Ikhwan Revolt ###
+ WAR_NAME_IKH_SAU: "ﻥﺍﻮﺧﺍ ﺵﺭﻮﺷ"
+ WAR_NAME_SAU_IKH: "ﻥﺍﻮﺧﺍ ﺵﺭﻮﺷ"
+
+### Panamanian Crisis ###
+ WAR_NAME_PAN_IMP: "ﺎﻣﺎﻧﺎﭘ ﻥﺍﺮﺤﺑ"
+ WAR_NAME_IMP_PAN: "ﺎﻣﺎﻧﺎﭘ ﻥﺍﺮﺤﺑ"
+
+### Coto War ###
+ WAR_NAME_PAN_COS: "ﻮﺗﻮﮐ ﮓﻨﺟ"
+ WAR_NAME_COS_PAN: "ﻮﺗﻮﮐ ﮓﻨﺟ"
+
+### Brazilian Civil War ###
+ CIVIL_WAR_NAME_BRA_AMA: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BRA_BAH: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BRA_GOY: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BRA_GRP: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BRA_PIR: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BRA_SPO: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BRA_VCR: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BAH_AMA: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BAH_BRA: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BAH_GRP: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_BAH_VCR: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_GOY_BRA: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_PIR_BRA: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ CIVIL_WAR_NAME_SPO_BRA: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+
+### Chinese Wars ###
+ WAR_NAME_LEP_CHI: "ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﻡﺎﯿﻗ"
+
+# Initiator: QIE, Qing / Zhili
+ WAR_NAME_QIE_FNG: "ﻥﺎﯿﺘﮕﻨﻓ ﻭ $FIRST$ ﮓﻨﺟ"
+ WAR_NAME_QIE_LEP: "ﯽﻠﯾﮊ ﯽﺑﻮﻨﺟ-ﯽﻟﺎﻤﺷ ﮓﻨﺟ"
+ WAR_NAME_QIE_CGX: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_QIE_HNN: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_QIE_ANQ: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_QIE_CHI: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_QIE_YUN: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_QIE_SZC: "ﻥﺍﻮﭽﯿﺳ ﺭﺩ ﻦﮑﭘ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_QIE_SIK: "ﻦﮑﭘ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_QIE_MON: "ﻦﮑﭘ ﻂﺳﻮﺗ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﺢﺘﻓ"
+ WAR_NAME_QIE_TIB: "ﻦﮑﭘ ﻂﺳﻮﺗ ﺖﺒﺗ ﺩﺪﺠﻣ ﺢﺘﻓ"
+ WAR_NAME_QIE_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻦﮑﭘ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_QIE_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻦﮑﭘ ﺖﻟﺎﺧﺩ"
+
+# Initiator: FNG, Fengtian Government
+ WAR_NAME_FNG_QIE: "ﻥﺎﯿﺘﮕﻨﻓ$SECOND$- ﮓﻨﺟ"
+ WAR_NAME_FNG_GXC: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_FNG_HNN: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_FNG_ANQ: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_FNG_CHI: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_FNG_YUN: "ﯽﺑﻮﻨﺟ ﻦﯿﭼ ﺏﻮﮐﺮﺳ"
+ WAR_NAME_FNG_SZC: "ﻥﺍﻮﭽﯿﺳ ﺭﺩ ﻥﺎﯿﺘﮕﻨﻓ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_FNG_SIK: "ﻥﺎﯿﺘﮕﻨﻓ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_FNG_MON: "ﻥﺎﯿﺘﮕﻨﻓ ﻂﺳﻮﺗ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﺢﺘﻓ"
+ WAR_NAME_FNG_TIB: "ﻥﺎﯿﺘﮕﻨﻓ ﻂﺳﻮﺗ ﺖﺒﺗ ﺩﺪﺠﻣ ﺢﺘﻓ"
+ WAR_NAME_FNG_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻥﺎﯿﺘﮕﻨﻓ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_FNG_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻥﺎﯿﺘﮕﻨﻓ ﺖﻟﺎﺧﺩ"
+
+# Initiator: CHI, Left Kuomintang / Nationalist China
+ WAR_NAME_CHI_LEP: "ﻦﯿﭼ ﯽﻠﻣ ﺏﻼﻘﻧﺍ"
+ WAR_NAME_CHI_QIE: "ﯽﻟﺎﻤﺷ ﯽﺸﮐﺮﮑﺸﻟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_CHI_FNG: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_CHI_YUN: "ﯽﺑﺮﻏ ﯽﺸﮐﺮﮑﺸﻟ"
+ WAR_NAME_CHI_SZC: "ﯽﺑﺮﻏ ﯽﺸﮐﺮﮑﺸﻟ"
+ WAR_NAME_CHI_GXC: "ﯽﺑﻮﻨﺟ ﯽﺸﮐﺮﮑﺸﻟ"
+ WAR_NAME_CHI_HNN: "ﻪﺴﺗﮓﻧﺎﯾ ﯼﻻﺎﺑ ﯽﺸﮐﺮﮑﺸﻟ"
+ WAR_NAME_CHI_ANQ: "ﻪﺴﺗﮓﻧﺎﯾ ﻦﯿﯾﺎﭘ ﺕﺎﯿﻠﻤﻋ"
+ WAR_NAME_CHI_XSM: "ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﯽﺸﮐﺮﮑﺸﻟ"
+ WAR_NAME_CHI_LEC: "ﺯﺎﯿﺘﻣﺍ ﺪﺿ ﮓﻨﺟ"
+ WAR_NAME_CHI_SIK: "ﻦﯿﭼ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_CHI_MON: "ﻦﯿﭼ ﻪﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_CHI_TIB: "ﻦﯿﭼ ﻪﺑ ﺖﺒﺗ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_CHI_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_CHI_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+
+# Initiator: GXC, SZC, HNN, YUN- Federalist Tags
+ WAR_NAME_GXC_CHI: "ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﺪﺿ ﮓﻨﺟ"
+ WAR_NAME_SZC_CHI: "ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﺪﺿ ﮓﻨﺟ"
+ WAR_NAME_HNN_CHI: "ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﺪﺿ ﮓﻨﺟ"
+ WAR_NAME_YUN_CHI: "ﭗﭼ ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﻭ $ORDER$$FIRST$ ﮓﻨﺟ"
+ WAR_NAME_GXC_SIK: "$ORDER$$FIRST$ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_SZC_SIK: "$ORDER$$FIRST$ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_HNN_SIK: "$ORDER$$FIRST$ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_YUN_SIK: "$ORDER$$FIRST$ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_GXC_TIB: "$ORDER$$FIRST$ ﻪﺑ ﺖﺒﺗ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_SZC_TIB: "$ORDER$$FIRST$ ﻪﺑ ﺖﺒﺗ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_HNN_TIB: "$ORDER$$FIRST$ ﻪﺑ ﺖﺒﺗ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_YUN_TIB: "$ORDER$$FIRST$ ﻪﺑ ﺖﺒﺗ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_GXC_MON: "$ORDER$$FIRST$ ﻪﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_SZC_MON: "$ORDER$$FIRST$ ﻪﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_HNN_MON: "$ORDER$$FIRST$ ﻪﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_YUN_MON: "$ORDER$$FIRST$ ﻪﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ"
+ WAR_NAME_GXC_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_GXC_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_SZC_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_SZC_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_HNN_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_HNN_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_YUN_INC: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_YUN_VIN: "ﻡﺎﻧﺁ ﺭﺩ ﻦﯿﭼ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_GXC_QIE: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_GXC_FNG: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_SZC_QIE: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_SZC_FNG: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_HNN_QIE: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_HNN_FNG: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_YUN_QIE: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_NAME_YUN_FNG: "ﻦﯿﭼ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+
+# Northwestern Revolts
+ WAR_NAME_SIK_ETS: "ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻡﺎﯿﻗ"
+ WAR_NAME_ETS_SIK: "ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻡﺎﯿﻗ"
+ WAR_NAME_SIK_KUM: "ﻞﯿﻤﮐ ﺵﺭﻮﺷ"
+ WAR_NAME_KUM_SIK: "ﻞﯿﻤﮐ ﺵﺭﻮﺷ"
+
+# League of Eight / Five Provinces Collapse
+ WAR_NAME_LEP_ANQ: "ﻥﺎﺘﺳﺍ ﺞﻨﭘ ﮓﻨﺟ"
+ WAR_NAME_ANQ_LEP: "ﻥﺎﺘﺳﺍ ﺞﻨﭘ ﮓﻨﺟ"
+
+# Yunnan Wars
+ WAR_NAME_SHA_YUN: "ﻥﺎﺷ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_YUN_SHA: "ﻥﺎﺷ ﺵﺭﻮﺷ"
+ WAR_NAME_KAC_YUN: "ﻦﯿﭼﺎﮐ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ WAR_NAME_YUN_KAC: "ﻦﯿﭼﺎﮐ ﺵﺭﻮﺷ"
+
+# Sino-Japanese Wars
+ WAR_NAME_JAP_LEC: "ﻦﭘﺍﮊ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_JAP_FNG: "ﯼﺭﻮﭽﻨﻣ ﺖﻟﺎﺧﺩ"
+ WAR_NAME_JAP_CHI: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_QIE: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_SHX: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_SHD: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_XSM: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_LEP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_ANQ: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_SZC: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_GXC: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_HNN: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_JAP_YUN: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+
+ WAR_NAME_FNG_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_CHI_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_QIE_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_SHX_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_SHD_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_XSM_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_LEP_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_ANQ_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_SZC_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_GXC_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_YUN_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+ WAR_NAME_HNN_JAP: "ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ"
+
+### 3rd Boer War ###
+ WAR_NAME_SAF_NAT: "ﺮﺋﻮﺑ ﮓﻨﺟ ﻦﯿﻣﻮﺳ"
+ WAR_NAME_SAF_ENT: "ﺮﺋﻮﺑ ﮓﻨﺟ ﻦﯿﻣﻮﺳ"

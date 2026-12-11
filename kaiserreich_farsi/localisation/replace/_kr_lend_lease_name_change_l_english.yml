@@ -1,0 +1,98 @@
+﻿l_english:
+
+ lend_lease_string_caps: "ﯽﺗﺎﮐﺭﺍﺪﺗ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+ lend_lease_string: "ﯽﺗﺎﮐﺭﺍﺪﺗ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+
+ #autonomy_l_english
+ MONTHLY_REQUEST_LL_TO_MASTER: "§Rﺪﻫﺪﺑ ﯼﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺎﻫﻥﺁ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺯﺍ $lend_lease_string$ ﺖﺳﺍﻮﺧﺭﺩ§!"
+ MONTHLY_REQUEST_LL_TO_PUPPET: "§Rﺩﻮﺷ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﺚﻋﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﺏﺎﺑﺭﺍ ﺯﺍ $lend_lease_string$ ﺖﺳﺍﻮﺧﺭﺩ§!"
+
+ #core_l_english
+ FUEL_DAILY_GAIN_FROM_LEND_LEASE: "$lend_lease_string_caps$: $NUM|H$ ﺯﺍ"
+ FUEL_DAILY_REQUIRED_FROM_LEND_LEASE: "$lend_lease_string_caps$: $NUM|H$ ﺯﺍ"
+
+ #country_l_english
+ ARMY_EXPERIENCE_DESC: ".ﺪﯿﻨﮐ ﺐﺴﮐ ﺶﺗﺭﺍ ﻪﺑﺮﺠﺗ ﺪﯿﻧﺍﻮﺗﯽﻣ ،ﺪﯿﺷﺎﺑ ﻩﺩﺎﺘﺳﺮﻓ ﺩﻮﺧ ﻥﺍﺪﺤﺘﻣ ﯼﺎﻫﮓﻨﺟ ﻪﺑ §H$lend_lease_string_caps$§! ﺮﮔﺍ ﺎﯾ ﺪﻧﻮﺷﯽﻣ ﺩﺮﺒﻧ ﺮﯿﮔﺭﺩ ﺎﻤﺷ §Hﯼﺎﻫﺮﮑﺸﻟ§! ﯽﺘﻗﻭ ﻪﮐ ﺖﺳﺎﻨﻌﻣ ﻥﺍﺪﺑ ﻦﯾﺍ .ﺪﯿﻨﮐﯽﻣ ﺐﺴﮐ ﺶﺗﺭﺍ ﻪﺑﺮﺠﺗ ،ﺩﻮﺷﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ ﺩﺮﺒﻧ ﺭﺩ ﺎﻤﺷ ﺕﺍﺰﯿﻬﺠﺗ ﻪﮐ ﺭﻮﻄﻧﺎﻤﻫ\n.ﺪﻨﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﻩﺪﺷﺐﺴﮐ ﻪﺑﺮﺠﺗ ﺪﻨﻧﺍﻮﺗﯽﻣ §Hﺍﺭﺯﻭ§! ﯽﺧﺮﺑ .ﺪﯿﻨﮐﯽﻣ ﺐﺴﮐ ﻪﺑﺮﺠﺗ §Hﯽﻠﻣ ﯼﺎﻫﺰﮐﺮﻤﺗ§! ﯽﺧﺮﺑ ﺯﺍ ﻭ ﺪﻧﺭﺍﺩ $UNIT_TRAINING_LEVEL|Y$ ﺢﻄﺳ ﻞﻗﺍﺪﺣ ﻪﮐ ﯽﯾﺎﻫﻭﺮﯿﻧ ﺎﺑ §Hﺶﺗﺭﺍ ﺕﺎﻨﯾﺮﻤﺗ§! ﻡﺎﺠﻧﺍ ﺯﺍ ﻦﯿﻨﭽﻤﻫ ﺎﻤﺷ\n\n.ﺖﺳﺍ ﺯﺎﯿﻧ ﺩﺭﻮﻣ ﺎﻤﺷ §Hﺮﮑﺸﻟ ﯼﺎﻫﺐﻟﺎﻗ§! ﺡﻼﺻﺍ ﻭ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ ﺶﺗﺭﺍ ﻪﺑﺮﺠﺗ"
+ AIR_EXPERIENCE_DESC: ".ﺪﯿﻨﮐ ﺐﺴﮐ ﯽﯾﺍﻮﻫ ﻪﺑﺮﺠﺗ ﺪﯿﻧﺍﻮﺗﯽﻣ ،ﺪﯿﺷﺎﺑ ﻩﺩﺎﺘﺳﺮﻓ ﺩﻮﺧ ﻥﺍﺪﺤﺘﻣ ﯼﺎﻫﮓﻨﺟ ﻪﺑ §H$lend_lease_string_caps$§! ﺮﮔﺍ ﺎﯾ ﺪﻧﻮﺷﯽﻣ ﺩﺮﺒﻧ ﺮﯿﮔﺭﺩ ﺎﻤﺷ §Hﯽﯾﺍﻮﻫ ﯼﺎﻫﻥﺎﮕﯾ§! ﯽﺘﻗﻭ ﻪﮐ ﺖﺳﺎﻨﻌﻣ ﻥﺍﺪﺑ ﻦﯾﺍ .ﺪﯿﻨﮐﯽﻣ ﺐﺴﮐ ﯽﯾﺍﻮﻫ ﻪﺑﺮﺠﺗ ،ﺪﻨﻨﮐﯽﻣ ﻦﯾﺮﻤﺗ §Hﯽﻧﺎﺒﻠﺧ ﺕﺎﻨﯾﺮﻤﺗ§! ﺭﺩ ﺎﯾ ﺪﻧﻮﺷﯽﻣ ﺮﯿﮔﺭﺩ ﻦﻤﺷﺩ ﺎﺑ ﺎﻫﺖﯾﺭﻮﻣﺄﻣ ﺭﺩ ﺎﻤﺷ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\n.ﺪﻨﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﻩﺪﺷﺐﺴﮐ ﻪﺑﺮﺠﺗ ﺪﻨﻧﺍﻮﺗﯽﻣ §Hﺍﺭﺯﻭ§! ﯽﺧﺮﺑ ﻭ ﺪﻨﻫﺩﯽﻣ ﯽﻓﺎﺿﺍ ﻪﺑﺮﺠﺗ §Hﯽﻠﻣ ﯼﺎﻫﺰﮐﺮﻤﺗ§! ﯽﺧﺮﺑ\n\n.ﺩﻮﺷﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺟﻮﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺮﺘﻬﺑ ﯼﺎﻫﻪﺨﺴﻧ ﻪﻌﺳﻮﺗ ﯼﺍﺮﺑ ﯽﯾﺍﻮﻫ ﻪﺑﺮﺠﺗ"
+
+ #deployment_l_english
+ DEPLOYMENT_LEND_LEASE_COUNTRY: "$lend_lease_string_caps$: $COUNTRY$"
+
+ #designer_l_english
+ ALLOW_FOREIGN_EQUIPMENT_TT: ".ﺩﻮﺷ ﻉﻮﻨﻤﻣ ،ﺖﺳﺍ ﯽﺘﻤﯿﻨﻏ ﺕﺍﺰﯿﻬﺠﺗ ﻭ $lend_lease_string$ ﻞﻣﺎﺷ ﻪﮐ ﻩﺪﻨﯾﺁ ﻭ ﯽﻠﻌﻓ ﯽﺟﺭﺎﺧ ﺕﺍﺰﯿﻬﺠﺗ ﻡﺎﻤﺗ ﺎﺗ ﺪﯿﻨﮐ ﻝﺎﻌﻓﺮﯿﻏ"
+
+ #diplomacy_l_english
+ DIPLOMACY_MESSAGE_ACCEPTED_TITLE_DIPLOMACY_LEND_LEASE: "ﺪﺷ ﻪﺘﻓﺮﯾﺬﭘ $lend_lease_string_caps$"
+ DIPLOMACY_MESSAGE_ACCEPTED_MESSAGE_DIPLOMACY_LEND_LEASE: "\n.ﺍﺭ ﺎﻣ$lend_lease_string$ §Gﺖﺳﺍ ﻪﺘﻓﺮﯾﺬﭘ§! §Y$COUNTRY|U$§!\n\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﮏﻤﮐ ﺎﻫﻥﺁ ﯼﺎﻫﺵﻼﺗ ﻪﺑ ﺎﻣ ﮏﻤﮐ"
+ DIPLOMACY_MESSAGE_DECLINED_TITLE_DIPLOMACY_LEND_LEASE: "ﺪﺷ ﺩﺭ $lend_lease_string_caps$"
+ DIPLOMACY_MESSAGE_DECLINED_MESSAGE_DIPLOMACY_LEND_LEASE: "\n!ﺍﺭ ﺎﻣ$lend_lease_string$ §Rﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺭ§! §Y$COUNTRY|U$§!\n\n.ﺖﺷﺍﺩ ﺪﻨﻫﺍﻮﺨﻧ ﺍﺭ ﺎﻣ ﮏﻤﮐ ﺎﻫﻥﺁ"
+ DIPLOMACY_MESSAGE_ACCEPTED_TITLE_DIPLOMACY_LEND_LEASE_EXISTING: "ﺪﺷ ﻪﺘﻓﺮﯾﺬﭘ $lend_lease_string_caps$ ﻩﺪﺷﺡﻼﺻﺍ"
+ DIPLOMACY_MESSAGE_ACCEPTED_MESSAGE_DIPLOMACY_LEND_LEASE_EXISTING: "\n.ﺍﺭ ﺎﻣ ﻩﺪﺷﺡﻼﺻﺍ$lend_lease_string$ §Gﺖﺳﺍ ﻪﺘﻓﺮﯾﺬﭘ§! §Y$COUNTRY|U$§!\n\n.ﺪﻨﮐﯽﻣ ﮏﻤﮐ ﺎﻫﻥﺁ ﯼﺎﻫﺵﻼﺗ ﻪﺑ ﺎﻣ ﻡﻭﺍﺪﻣ ﮏﻤﮐ"
+ DIPLOMACY_MESSAGE_DECLINED_TITLE_DIPLOMACY_LEND_LEASE_EXISTING: "ﺪﺷ ﺩﺭ $lend_lease_string_caps$ ﻩﺪﺷﺡﻼﺻﺍ"
+ DIPLOMACY_MESSAGE_DECLINED_MESSAGE_DIPLOMACY_LEND_LEASE_EXISTING: "\n!ﺍﺭ ﺎﻣ ﻩﺪﺷﺡﻼﺻﺍ$lend_lease_string$ §Rﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺭ§! §Y$COUNTRY|U$§!\n\n.ﺖﺷﺍﺩ ﺪﻨﻫﺍﻮﺨﻧ ﺍﺭ ﺎﻣ ﮏﻤﮐ ﺮﮕﯾﺩ ﺎﻫﻥﺁ"
+ DIPLOMACY_MESSAGE_REPLYED_INCOMING_LEND_LEASE_TITLE: "ﺖﺳﺍﻮﺧﺭﺩ ﺦﺳﺎﭘ $lend_lease_string_caps$"
+ DIPLOMACY_MESSAGE_REPLYED_INCOMING_LEND_LEASE_DESC_HEADER: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﺦﺳﺎﭘ $lend_lease_string_caps$ ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ ﻪﺑ $COUNTRY|UH$"
+ DIPLOMACY_MESSAGE_REPLYED_INCOMING_LEND_LEASE_DESC_SOMETHING: ":ﺯﺍ ﺖﺳﺍ ﺕﺭﺎﺒﻋ ﻥﻮﻨﮐﺍ $lend_lease_string_caps$"
+ DIPLOMACY_LEND_LEASE_TITLE: "$lend_lease_string_caps$ ﻝﺎﺳﺭﺍ"
+ DIPLOMACY_LEND_LEASE_EXISTING_TITLE: "$lend_lease_string_caps$ ﺡﻼﺻﺍ"
+ DIPLOMACY_LEND_LEASE_CANCEL_TITLE: "$lend_lease_string_caps$ ﻮﻐﻟ"
+ DIPLOMACY_LEND_LEASE_DEAL_DECLINE_POSTFIX: "ﺪﻨﮐﯽﻣ ﻒﻗﻮﺘﻣ ﺍﺭ $ACTOR$ ﺯﺍ $lend_lease_string$ ﻪﻧﻮﮔﺮﻫ §Rﻥﺩﺮﮐ ﺩﺭ§!"
+ DIPLOMACY_LEND_LEASE_CONVOYS_REQUERD: ".ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﻥﺍﻭﺭﺎﮐ $VALUE|H$ ﻪﺑ $lend_lease_string$"
+ DIPLOMACY_LEND_LEASE_REASON_ENEMY: ".ﻢﯿﺘﺳﺮﻔﺑ ﻥﺎﻨﻤﺷﺩ ﯼﺍﺮﺑ ﺍﺭ $lend_lease_string$ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ"
+ DIPLOMACY_LEND_LEASE_REASON_TARGET_AT_WAR: ".ﺪﺷﺎﺑ ﮓﻨﺟ ﻝﺎﺣ ﺭﺩ ﺪﯾﺎﺑ $TAG$$WHO|H$@ ،$lend_lease_string$ ﻝﺎﺳﺭﺍ ﯼﺍﺮﺑ"
+ DIPLOMACY_LEND_LEASE_REASON_PUPPET: ".ﻢﯿﺘﺳﺮﻔﺑ ﺩﻮﺧ ﯼﺎﻫﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﯼﺍﺮﺑ ﺍﺭ $lend_lease_string$ ﺕﺍﺰﯿﻬﺠﺗ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﺸﯿﻤﻫ ﺎﻣ"
+ DIPLOMACY_LEND_LEASE_NO_EQUIPMENT_CATEGORY: "ﺖﺴﯿﻧ ﺩﻮﺟﻮﻣ ﯼﺪﻨﺑﻪﺘﺳﺩ ﻦﯾﺍ ﺭﺩ $lend_lease_string$ ﯼﺍﺮﺑ ﯽﺗﺍﺰﯿﻬﺠﺗ ﭻﯿﻫ"
+ LEND_LEASE_VEHICLES_BUTTON: "§Tﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﻝﺎﺳﺭﺍ§!"
+ LEND_LEASE_INFANTRY_BUTTON: "§Tﻪﻧﺎﺨﭘﻮﺗ ﻭ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ ﻝﺎﺳﺭﺍ§!"
+ LEND_LEASE_AIRCRAFT_BUTTON: "§Tﺎﻤﯿﭘﺍﻮﻫ ﻝﺎﺳﺭﺍ§!"
+ LEND_LEASE_NAVAL_BUTTON: "§Tﻥﺍﻭﺭﺎﮐ $lend_lease_string_caps$§!"
+ LEND_LEASE_CURRENT_HEADER: ":ﯽﻠﻌﻓ $lend_lease_string_caps$"
+ LEND_LEASE_CURRENT_NONE: "ﯽﻠﻌﻓ $lend_lease_string$ ﻥﻭﺪﺑ"
+ DIPLOMACY_INCOMING_LEND_LEASE_TITLE: "$lend_lease_string_caps$ ﺖﺳﺍﻮﺧﺭﺩ"
+ DIPLOMACY_INCOMING_LEND_LEASE_EXISTING_TITLE: "ﯼﺩﻭﺭﻭ $lend_lease_string_caps$ ﺡﻼﺻﺍ"
+ DIPLOMACY_INCOMING_LEND_LEASE_CANCEL_TITLE: "ﯼﺩﻭﺭﻭ $lend_lease_string_caps$ ﻮﻐﻟ"
+ DIPLOMACY_INCOMING_LEND_LEASE_REASON_ENEMY: ".ﻢﯿﻨﮐ ﺖﺳﺍﻮﺧﺭﺩ ﺩﻮﺧ ﻥﺎﻨﻤﺷﺩ ﺯﺍ ﺍﺭ $lend_lease_string$ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ"
+ DIPLOMACY_INCOMING_LEND_LEASE_REASON_TARGET_AT_WAR: ".ﻢﯿﺷﺎﺑ ﮓﻨﺟ ﻝﺎﺣ ﺭﺩ ﺪﯾﺎﺑ ﺎﻣ ،$lend_lease_string$ ﺖﺳﺍﻮﺧﺭﺩ ﯼﺍﺮﺑ"
+ DIPLOMACY_INCOMING_LEND_LEASE_REASON_PUPPET: ".ﻢﯿﻨﮐ ﺖﺳﺍﻮﺧﺭﺩ ﺩﻮﺧ ﺏﺎﺑﺭﺍ ﺯﺍ ﺍﺭ $lend_lease_string$ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻪﺸﯿﻤﻫ ﺎﻣ"
+ lend_lease_initiator_desc: "ﺖﺳﺍ ﺮﮕﯾﺩ ﯼﺎﻫﺭﻮﺸﮐ ﻪﺑ $lend_lease_string$ ﻝﺎﺳﺭﺍ ﻝﺎﺣ ﺭﺩ $COUNTRY|UY$"
+ lend_lease_initiator_extended_desc: "ﺖﺳﺍ $COUNTRY2|Y$ ﻪﺑ $lend_lease_string$ ﻝﺎﺳﺭﺍ ﻝﺎﺣ ﺭﺩ $COUNTRY1|UY$"
+ lend_lease_receiver_desc: "ﺖﺳﺍ ﺮﮕﯾﺩ ﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ $lend_lease_string$ ﺖﻓﺎﯾﺭﺩ ﻝﺎﺣ ﺭﺩ $COUNTRY|UY$"
+ lend_lease_receiver_extended_desc: "ﺖﺳﺍ $COUNTRY2|Y$ ﻪﺑ $lend_lease_string$ ﻝﺎﺳﺭﺍ ﻝﺎﺣ ﺭﺩ $COUNTRY1|UY$"
+
+ #game_rules_l_english
+ RULE_ALLOW_LEND_LEASE: "$lend_lease_string_caps$"
+ RULE_ALLOW_LEND_LEASE_FREE_DESC: ".ﺪﻨﺘﺳﺮﻔﺑ ﯽﺴﮐ ﺮﻫ ﯼﺍﺮﺑ ﯽﻧﺎﻬﺟ ﺶﻨﺗ ﺢﻄﺳ ﺮﻫ ﺭﺩ ﺍﺭ $lend_lease_string$ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﺭﻮﺸﮐ"
+ RULE_ALLOW_LEND_LEASE_LIMITED_DESC: ".ﺖﺳﺍ ﻩﺪﺷ ﺩﻭﺪﺤﻣ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﻦﯿﻧﺍﻮﻗ ﻭ ﯽﻧﺎﻬﺟ ﺶﻨﺗ ﻂﺳﻮﺗ $lend_lease_string_caps$"
+ RULE_ALLOW_LEND_LEASE_SAME_IDEOLOGY_DESC: ".ﺪﻨﺘﺳﺮﻔﺑ ﻢﮐﺎﺣ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﻥﺎﻤﻫ ﺎﺑ ﯽﯾﺎﻫﺭﻮﺸﮐ ﻪﺑ ﺍﺭ $lend_lease_string$ ﺖﺳﺍ ﻦﮑﻤﻣ ﻂﻘﻓ ﺎﻫﺭﻮﺸﮐ"
+ RULE_ALLOW_LEND_LEASE_SAME_FACTION_DESC: ".ﺪﻨﺘﺳﺮﻔﺑ ﺡﺎﻨﺟ ﻥﺎﻤﻫ ﺭﺩ ﯽﯾﺎﻫﺭﻮﺸﮐ ﻪﺑ ﺍﺭ $lend_lease_string$ ﺖﺳﺍ ﻦﮑﻤﻣ ﻂﻘﻓ ﺎﻫﺭﻮﺸﮐ"
+ RULE_ALLOW_LEND_LEASE_BLOCKED_DESC: ".ﺪﻨﺘﺳﺮﻔﺑ ﯼﺮﮕﯾﺩ ﺭﻮﺸﮐ ﭻﯿﻫ ﻪﺑ ﺍﺭ $lend_lease_string$ ﺖﺴﯿﻧ ﻦﮑﻤﻣ ﺰﮔﺮﻫ ﺎﻫﺭﻮﺸﮐ"
+
+ #logistics_l_english
+ LOGISTICS_NEED_LEND_LEASE_LOW_VALUE: "ﺪﺣﺍﻭ $lend_lease_string_caps$: $NEED|^1Y$"
+ LOGISTICS_NEED_LEND_LEASE_HIGH_VALUE: "ﺪﺣﺍﻭ $lend_lease_string_caps$: $NEED|^0Y$"
+ LOGISTICS_GAINED_LEND_LEASE: "ﺪﺣﺍﻭ $lend_lease_string_caps$: $GAINED|Y$ ﺯﺍ"
+ LOGISTICS_STORAGE_GAINED_LEND_LEASE: "§Tﺪﺣﺍﻭ $lend_lease_string_caps$: $AMOUNT|Y$ ﺯﺍ§!"
+
+ #modifiers_l_english
+ MODIFIER_LEND_LEASE_TENSION_LIMIT: "ﺶﻨﺗ ﺪﺣ $lend_lease_string_caps$"
+ MODIFIER_REQUEST_LEASE_TENSION_LIMIT: "ﺖﺳﺍﻮﺧﺭﺩ ﺶﻨﺗ ﺪﺣ $lend_lease_string_caps$"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_OVERLORD: "ﺏﺎﺑﺭﺍ ﯼﺍﺮﺑ $lend_lease_string$ ﺯﺍ ﯼﺩﺍﺯﺁ ﺐﺴﮐ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_OVERLORD_DESC: "ﺏﺎﺑﺭﺍ ﯼﺍﺮﺑ $lend_lease_string$ ﺯﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻂﺳﻮﺗ ﻪﺘﻓﺭ ﺖﺳﺩ ﺯﺍ ﺎﯾ ﻩﺪﺷﺐﺴﮐ ﯼﺩﺍﺯﺁ ﺮﺑ ﺮﯿﺛﺄﺗ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_SUBJECT: "ﺏﺎﺑﺭﺍ ﺯﺍ $lend_lease_string$ ﺯﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻂﺳﻮﺗ ﯼﺩﺍﺯﺁ ﺐﺴﮐ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_SUBJECT_DESC: "ﺏﺎﺑﺭﺍ ﺯﺍ $lend_lease_string$ ﺯﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻂﺳﻮﺗ ﻪﺘﻓﺭ ﺖﺳﺩ ﺯﺍ ﺎﯾ ﻩﺪﺷﺐﺴﮐ ﯼﺩﺍﺯﺁ ﺮﺑ ﺮﯿﺛﺄﺗ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_OVERLORD_FACTOR: "ﺏﺎﺑﺭﺍ ﯼﺍﺮﺑ $lend_lease_string$ ﺯﺍ ﯼﺩﺍﺯﺁ ﺐﺴﮐ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_OVERLORD_FACTOR_DESC: "ﺏﺎﺑﺭﺍ ﯼﺍﺮﺑ $lend_lease_string$ ﺯﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻂﺳﻮﺗ ﻪﺘﻓﺭ ﺖﺳﺩ ﺯﺍ ﺎﯾ ﻩﺪﺷﺐﺴﮐ ﯼﺩﺍﺯﺁ ﺮﺑ ﺮﯿﺛﺄﺗ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_SUBJECT_FACTOR: "ﺏﺎﺑﺭﺍ ﺯﺍ $lend_lease_string$ ﺯﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻂﺳﻮﺗ ﯼﺩﺍﺯﺁ ﺐﺴﮐ"
+ MODIFIER_AUTONOMY_GAIN_LL_TO_SUBJECT_FACTOR_DESC: "ﺏﺎﺑﺭﺍ ﺯﺍ $lend_lease_string$ ﺯﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻂﺳﻮﺗ ﻪﺘﻓﺭ ﺖﺳﺩ ﺯﺍ ﺎﯾ ﻩﺪﺷﺐﺴﮐ ﯼﺩﺍﺯﺁ ﺮﺑ ﺮﯿﺛﺄﺗ"
+
+ #topbar_l_english
+ LEND_LEASE_TENSION_DESC: ".ﺩﺭﺍﺩ $lend_lease_string$ ﮏﻤﮐ ﻝﺎﺳﺭﺍ ﯼﺍﺮﺑ ﺶﻨﺗ $VAL|%Y0$ ﻪﺑ ﺯﺎﯿﻧ\n"
+
+ #trade_l_english
+ CONVOYS_USAGE_DESC: "§T.ﻢﯾﺭﺍﺩ ﻥﺍﻭﺭﺎﮐ $TOT|H$ ﺎﻣ§!\n§T$USED|H$ :ﻩﺪﺷﻩﺩﺎﻔﺘﺳﺍ ﻉﻮﻤﺠﻣ§!\n§T:ﺯﺎﯿﻧ/ﻩﺩﺎﻔﺘﺳﺍ§!\n§T$INVASION_USE|H$/$INVASION_NEED|H$ :ﯽﯾﺎﯾﺭﺩ ﻢﺟﺎﻬﺗ ﺩﺮﺒﻧ ﯼﺎﻫﺡﺮﻃ ﯼﺍﺮﺑ - §!\n§T$TRANSFER_USE|H$/$TRANSFER_NEED|H$ :ﺎﻫﻭﺮﯿﻧ ﻝﺎﻘﺘﻧﺍ ﯼﺍﺮﺑ - §!\n§T$TRADE_USE|H$/$TRADE_NEED|H$ :ﺕﺭﺎﺠﺗ ﯼﺍﺮﺑ - §!\n§T$lend_lease_string$: $LENDLEASE_USE|H$/$LENDLEASE_NEED|H$ ﯼﺍﺮﺑ - §!\n§T$SUPPLY_USE|H$/$SUPPLY_NEED|H$ :ﺕﺎﮐﺭﺍﺪﺗ ﯼﺍﺮﺑ - §!\n§T$LEFT|H$ :ﻩﺪﺸﻧﻩﺩﺎﻔﺘﺳﺍ ﻩﺪﻧﺎﻣﯽﻗﺎﺑ$UNDERWAY_REPLENISHMENT_IF_UNLOCKED$§!"
+ TRADE_ROUTE_CONVOY_LEND_LEASE_IMPORT: "( $FR|H$ ( $CONVOYS|Y$ £convoy_texticon ﺯﺍ ﺕﺍﺩﺭﺍﻭ $lend_lease_string_caps$"
+ TRADE_ROUTE_CONVOY_LEND_LEASE_EXPORT: "( $TO|H$ ( $CONVOYS|Y$ £convoy_texticon ﻪﺑ ﺕﺍﺭﺩﺎﺻ $lend_lease_string_caps$"
+
+ #waroverview_l_english
+ WARSCORE_BREAKDOWN_LENDLEASE_GIVEN: "$AMOUNT|Y0$ :ﻩﺪﺷﻝﺎﺳﺭﺍ $lend_lease_string_caps$"
+ WARSCORE_BREAKDOWN_LENDLEASE_RECEIVED: "§R-$AMOUNT|0$§! :ﻩﺪﺷﺖﻓﺎﯾﺭﺩ $lend_lease_string_caps$"

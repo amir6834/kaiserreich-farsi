@@ -1,0 +1,43 @@
+﻿l_english:
+
+ 
+ ####### JAPAN #######
+ JAP_military_power_balance: "ﺎﻫﻭﺮﯿﻧﻥﺎﯿﻣ ﺖﺑﺎﻗﺭ"
+ JAP_imperial_army_side: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ"
+ JAP_imperial_navy_side: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ"
+
+ JAP_balance_range: "ﻝﺩﺎﻌﺗ"
+ JAP_imperial_army_low_control_range: "ﺶﺗﺭﺍ ﮤﺪﻨﯾﺍﺰﻓ ﺫﻮﻔﻧ"
+ JAP_imperial_army_medium_control_range: "ﺶﺗﺭﺍ ﺪﻨﻤﺗﺭﺪﻗ ﺫﻮﻔﻧ"
+ JAP_imperial_army_high_control_range: "ﺶﺗﺭﺍ ﻂﻠﺴﻣ ﺫﻮﻔﻧ"
+ JAP_imperial_army_total_control_range: "ﺶﺗﺭﺍ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ"
+ JAP_imperial_navy_low_control_range: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﮤﺪﻨﯾﺍﺰﻓ ﺫﻮﻔﻧ"
+ JAP_imperial_navy_medium_control_range: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺪﻨﻤﺗﺭﺪﻗ ﺫﻮﻔﻧ"
+ JAP_imperial_navy_high_control_range: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻂﻠﺴﻣ ﺫﻮﻔﻧ"
+ JAP_imperial_navy_total_control_range: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ"
+ 
+
+ ####### PEOPLE'S REPUBLIC OF CHINA ########
+ 
+ PRC_communist_power_struggle: "ﯼﺰﮐﺮﻣ ﮥﺘﯿﻤﮐ ﺭﺩ ﺕﺭﺪﻗ ﯼﺎﻫﺶﮑﻤﺸﮐ"
+ PRC_bop_left_side: "ﮓﻧﻮﺗﻪﺴﺗ ﻮﺋﺎﻣ"
+ PRC_bop_right_side: "ﮏﯾﻮﺸﻠﺑ ﻢﯿﻧ ﻭ ۲۸"
+ PRC_bop_right_side_guotao: "ﻮﺋﺎﺗﻮﮔ ﮓﻧﺍﮊ"
+
+
+ PRC_unstable_cooperation: "ﺭﺍﺪﯾﺎﭘﺎﻧ ﯼﺭﺎﮑﻤﻫ"
+ PRC_slight_mao_support_range: "ﻮﺋﺎﻣ ﺯﺍ ﮎﺪﻧﺍ ﺖﯾﺎﻤﺣ"
+ PRC_noteable_mao_support_range: "ﻮﺋﺎﻣ ﺯﺍ ﻪﺟﻮﺗﻞﺑﺎﻗ ﺖﯾﺎﻤﺣ"
+ PRC_strong_mao_support_range: "ﻮﺋﺎﻣ ﺯﺍ ﯼﻮﻗ ﺖﯾﺎﻤﺣ"
+ PRC_total_mao_support_range: "ﻮﺋﺎﻣ ﺯﺍ ﻞﻣﺎﮐ ﺖﯾﺎﻤﺣ"
+ PRC_slight_28_support_range: "ﮏﯾﻮﺸﻠﺑ ﻢﯿﻧ ﻭ ۲۸ ﺯﺍ ﮎﺪﻧﺍ ﺖﯾﺎﻤﺣ"
+ PRC_noteable_28_support_range: "ﮏﯾﻮﺸﻠﺑ ﻢﯿﻧ ﻭ ۲۸ ﺯﺍ ﻪﺟﻮﺗﻞﺑﺎﻗ ﺖﯾﺎﻤﺣ"
+ PRC_strong_28_support_range: "ﮏﯾﻮﺸﻠﺑ ﻢﯿﻧ ﻭ ۲۸ ﺯﺍ ﯼﻮﻗ ﺖﯾﺎﻤﺣ"
+ PRC_total_28_support_range: "ﮏﯾﻮﺸﻠﺑ ﻢﯿﻧ ﻭ ۲۸ ﺯﺍ ﻞﻣﺎﮐ ﺖﯾﺎﻤﺣ"
+
+ PRC_slight_guotao_support_range: "ﻮﺋﺎﺗﻮﮔ ﺯﺍ ﮎﺪﻧﺍ ﺖﯾﺎﻤﺣ"
+ PRC_noteable_guotao_support_range: "ﻮﺋﺎﺗﻮﮔ ﺯﺍ ﻪﺟﻮﺗﻞﺑﺎﻗ ﺖﯾﺎﻤﺣ"
+ PRC_strong_guotao_support_range: "ﻮﺋﺎﺗﻮﮔ ﺯﺍ ﯼﻮﻗ ﺖﯾﺎﻤﺣ"
+ PRC_total_guotao_support_range: "ﻮﺋﺎﺗﻮﮔ ﺯﺍ ﻞﻣﺎﮐ ﺖﯾﺎﻤﺣ"
+
+

@@ -1,0 +1,12 @@
+﻿l_english:
+
+## various interface tooltips
+ tooltip_effect_annex: ""
+ NO_COMMANDER_FOR_GROUP: ""
+ mines_desc: ""
+ CANCEL: ""
+ mobile: ""
+ support: ""
+ FE_INTERESTING_MAJORS_TOOLTIP: "ﮒﺭﺰﺑ ﯼﺎﻫﺭﻮﺸﮐ"
+ FE_INTERESTING_MINORS_TOOLTIP: "ﻩﺪﺷﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺍﺮﯿﺧﺍ ﮏﭼﻮﮐ ﯼﺎﻫﺭﻮﺸﮐ"
+ FE_OTHER_COUNTRIES_TOOLTIP: "ﺎﻫﺭﻮﺸﮐ ﺮﯾﺎﺳ"

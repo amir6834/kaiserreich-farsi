@@ -1,0 +1,319 @@
+﻿l_english:
+
+### Generic Faction Joining ###
+ generic_events.10.t: "؟[FROM.GetNonIdeologyNameDef] ﺎﺑ ﺩﺎﺤﺗﺍ"
+ generic_events.10.d: "ﻪﺑ ﺎﻫﯽﯾﻮﺳﻢﻫ ﻭ ﺎﻫﻖﻓﺍﻮﺗ ﻭ ﺪﻨﺘﺴﻫ ﻝﺎﯿﺳ ﺐﻠﻏﺍ ﻞﻠﻤﻟﺍﻦﯿﺑ ﻂﺑﺍﻭﺭ\nﻝﻮﻃ ﺭﺩ ﯽﺘﺣ ﯽﻫﺎﮔ .ﺪﻨﻨﮐﯽﻣ ﺮﯿﯿﻐﺗ ﺮﮕﯾﺩ ﻞﺴﻧ ﻪﺑ ﯽﻠﺴﻧ ﺯﺍ ﺖﻋﺮﺳ\nﺭﺎﻨﮐ ،ﻊﻓﺎﻨﻣ ﺮﯿﯿﻐﺗ ﺎﺑ ﺲﭙﺳ ﻭ ﺎﻀﻣﺍ ﯽﯾﺎﻫﻥﺎﻤﯿﭘ ،ﻞﺴﻧ ﮏﯾ\nﻭ «ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ» ﺯﺍ ﺲﭘ ﻩﺪﺷ ﺩﺎﺠﯾﺍ ﯽﺗﺎﺒﺛﯽﺑ .ﺪﻧﻮﺷﯽﻣ ﻪﺘﺷﺍﺬﮔ\nﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺱﺮﺗ ،ﻥﺎﻬﺟ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺳﺎﯿﺳ ﺕﻻﻮﺤﺗ ﺮﯾﺎﺳ\nﯼﺎﻫﺕﺭﺪﻗ ﯼﺮﯿﮔﺭﺩ ﺭﺩ ﺍﺩﺎﺒﻣ ﻪﮐ ﺖﺳﺍ ﻪﺘﺨﯿﮕﻧﺍﺮﺑ ﺍﺭ ﺮﺗﻒﯿﻌﺿ\n.ﺪﻧﻮﺷ ﮓﻨﺟ ﺶﺗﺁ ﺭﺎﺘﻓﺮﮔ ،ﮒﺭﺰﺑ\n\nﻪﮑﻨﯾﺍ ﺪﯿﻣﺍ ﻪﺑ ﺎﯾ ﯽﻠﺧﺍﺩ ﯼﺎﻫﺏﻮﺷﺁ ﻞﯿﻟﺩ ﻪﺑ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻪﺑ ،ﺩﺭﺍﺩ ﻪﮕﻧ ﻥﺎﻣﺍ ﺭﺩ ﺎﻫﺕﺭﺪﻗ ﺪﻧﺰﮔ ﺯﺍ ﺍﺭ ﺎﻫﻥﺁ ﯽﻓﺮﻃﯽﺑ\n.ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺶﯿﭘ ﺭﺩ ﯽﺗﻭﺎﻔﺘﻣ ﺩﺮﮑﯾﻭﺭ [FROM.GetNameDefCap] ،ﺪﻧﺍﻩﺩﺭﻭﺁ ﯼﻭﺭ ﺍﻭﺰﻧﺍ\nﻩﺎﮕﻧ ﻥﻭﺮﯿﺑ ﻪﺑ ﻥﻮﻨﮐﺍ [FROM.GetNameDefCap] ﻡﺩﺮﻣ ،ﯽﻠﺧﺍﺩ ﺕﻼﮑﺸﻣ ﻥﺪﺷ ﻞﺣ ﺎﺑ\n،ﺪﻨﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺎﻫﺩﺎﺤﺗﺍ ﻪﮐ ﺍﺭ ﯽﺘﯾﺎﻤﺣ ﺪﻧﺭﺍﻭﺪﯿﻣﺍ ﻭ ﺪﻨﻨﮐﯽﻣ\nﺕﺭﺪﻗ ،ﺮﺗﺮﺑ ﯽﯾﺎﯿﻓﺍﺮﻐﺟ ﻂﯾﺍﺮﺷ ﻞﯿﻟﺩ ﻪﺑ ﺪﯾﺎﺷ ،ﺎﻣ .ﺪﻨﺑﺎﯿﺑ\n.ﻢﯿﺘﺴﻫ ﺩﺎﺤﺗﺍ ﯼﺍﺮﺑ [ROOT.GetFactionName] ﺏﺎﺨﺘﻧﺍ ،ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﺕﺎﺒﺛ ﺎﯾ ﯽﻣﺎﻈﻧ\n\nﺪﺤﺘﻣ ﮏﯾ ؟ﻢﯾﺮﯾﺬﭘﯽﻣ ﺍﺭ ﺎﻫﻥﺁ ﺎﯾﺁ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺶﺳﺮﭘ ﻥﻮﻨﮐﺍ\nﯼﺎﻫﻭﺮﯿﻧ ﻪﺑ ﺮﺘﺸﯿﺑ ﻊﺑﺎﻨﻣ ﺹﺎﺼﺘﺧﺍ ﯼﺎﻨﻌﻣ ﻪﺑ ﺎﻣ ﻥﺎﻤﯿﭘ ﺭﺩ ﺮﮕﯾﺩ\nﺎﻣ ﺡﺎﻨﺟ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﻪﮐ ﯽﻓﺎﺿﺍ ﺮﻄﺧ ﺮﻫ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﻥﺎﻤﮐﺮﺘﺸﻣ\nﻢﯿﻫﺍﻮﺧ ﻭﺮﺑﻭﺭ ﻥﺁ ﺎﺑ ﮎﺮﺘﺸﻣ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﯼﺮﻄﺧ ،ﺪﻨﻨﮐ ﺩﺎﺠﯾﺍ\nﻦﯿﻨﭽﻤﻫ ،ﺩﻮﺷ ﻪﺘﻓﺮﮔ ﺮﻈﻧ ﺭﺩ ﺪﯾﺎﺑ ﺐﯿﻗﺭ ﯼﺎﻋﺩﺍ ﻪﻧﻮﮔﺮﻫ .ﺪﺷ\n.ﺪﻨﻨﮐ ﺩﺎﺠﯾﺍ ﺡﺎﻨﺟ ﯼﺎﻀﻋﺍ ﻥﺎﯿﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﮐ ﯽﻓﻼﺘﺧﺍ ﻪﻧﻮﮔﺮﻫ\n؟ﺪﺷﺎﺑ ﺪﯾﺎﺑ ﻪﭼ ﺎﻣ ﻢﯿﻤﺼﺗ"
+ generic_events.10.srd: ".ﺖﺳﺍ ﻩﺪﺷ ﺩﺎﻬﻨﺸﯿﭘ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﺳﺎﯿﺳ ﺮﺑ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﺫﻮﻔﻧ ﻭ ANI ﺭﺩ ﺪﺷﺭﺍ ﺖﯾﻮﻀﻋ ﺎﻣ ﺮﯾﺯﻭﺖﺴﺨﻧ ﻪﺑ ،ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ﺖﻟﻭﺩ ﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ [ITA_GetNatPopLeader] ﻪﭼﺮﮔﺍ .ﺪﻨﮐﯽﻣ ﻡﺎﻏﺩﺍ ﺍﺭ ﺎﻣ ﺭﻮﺸﮐ ﻭﺩ ﻼﻤﻋ ﻪﮐ ﺪﻨﻨﮐ ﺡﺮﻄﻣ ﺍﺭ ﺩﻮﺧ ﺖﻟﻭﺩ ﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ ﻮﺋﺩﺎﻣﺁ ﻩﺎﺷﺩﺎﭘ ﯼﺎﻘﺗﺭﺍ ﺩﺎﻬﻨﺸﯿﭘ ﺪﻧﺍﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﺎﻫﻥﺁ ،ﻦﻬﯿﻣ ﺖﯿﻌﺿﻭ ﺩﻮﺒﻬﺑ ﯼﺍﺮﺑ ﻥﺎﻤﮐﺮﺘﺸﻣ ﻑﺪﻫ ﻭ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﯿﻠﻋ ﺎﻣ ﯽﻠﻌﻓ ﮎﺮﺘﺸﻣ ﮓﻨﺟ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ :ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺎﻣ ﺖﺳﺩ ﻪﺑ [ITA.GetNonIdeologyNameDef] ﺯﺍ ﺐﻟﺎﺟ ﻭ ﺪﯾﺪﺟ ﻪﯿﻧﺎﯿﺑ ﮏﯾ"
+ generic_events.10.a: "!ﻢﯾﺮﺗﯼﻮﻗ ﻢﻫ ﺎﺑ"
+ generic_events.10.b: "!ﺪﯿﺘﺳﺮﻔﺑ [ROOT.FactionLeader.GetNonIdeologyNameDef] ﻪﺑ ﺍﺭ ﻥﺁ ،ﺖﺳﺍ ﯽﺑﻮﺧ ﺩﺎﻬﻨﺸﯿﭘ"
+ generic_events.10.c: "...ﺮﯿﺧ ،ﻞﻣﺄﺗ ﯽﻤﮐ ﺎﺑ"
+
+ generic_events.11.t: "!ﺖﻓﺮﯾﺬﭘ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.11.d: "ﺖﺳﺍﻮﺧﺭﺩ [FROM.GetNameDef] ،ﻥﺎﺷﺩﺎﺤﺗﺍ ﻪﺑ ﺩﻭﺭﻭ ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ ﻥﺪﯿﻨﺷ ﺯﺍ ﺲﭘ\nﻦﯾﺍ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ .ﻢﯾﻮﺷ [FROM.GetFactionName] ﻮﻀﻋ ﺖﺳﺍ ﺭﺍﺮﻗ ﻥﻮﻨﮐﺍ ﻭ ﺖﻓﺮﯾﺬﭘ ﺍﺭ ﺎﻣ\nﻪﮐ ﺍﺮﭼ ،ﺪﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺏﻮﺷﺁﺮﭘ ﻥﺍﺭﻭﺩ ﻦﯾﺍ ﺭﺩ ﺍﺭ ﺎﻣ ﺖﯿﻨﻣﺍ ﺮﻣﺍ\nﻭ ﯽﺟﺭﺎﺧ ﯼﺎﻫﺕﺭﺪﻗ ﺮﺑﺍﺮﺑ ﺭﺩ ﻥﺎﻤﻣﺩﺮﻣ ﺖﯿﻨﻣﺍ ﻦﯿﻤﻀﺗ ﯼﺍﺮﺑ ﺎﻣ\n.ﻢﯿﻨﮐﯽﻣ ﺵﻼﺗ ﻥﺎﮕﻧﺎﮕﯿﺑ ﺕﻼﺧﺍﺪﻣ\n\nﻪﻨﯾﺰﻫ ﻥﻭﺪﺑ ﻖﻓﺍﻮﺗ ﻦﯾﺍ ﻪﮐ ﺖﺴﯿﻧ ﺎﻨﻌﻣ ﻥﺍﺪﺑ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﺯﺍ ﮎﺮﺘﺸﻣ ﻉﺎﻓﺩ ﺭﺩ ﺖﮐﺭﺎﺸﻣ ﯼﺍﺮﺑ ﯽﺗﺍﺭﺎﻈﺘﻧﺍ ﻥﻮﻨﮐﺍ ﺎﻣ .ﺖﺳﺍ\nﻥﺎﻤﯿﭘ ﻦﯾﺍ ﻪﺑ ﻁﻮﺑﺮﻣ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ ﻪﺑ ﻻﺎﻤﺘﺣﺍ ﻭ ﻢﯾﺭﺍﺩ [FROM.GetFactionName] ﯼﺎﻫﺖﻠﻣ\nﻪﮐ ﺖﺳﺍ ﯽﯾﺎﻫﮓﻨﺟ ﻪﺑ ﺩﻭﺭﻭ ﻝﺎﻤﺘﺣﺍ ﻞﻣﺎﺷ ﻦﯾﺍ .ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﻩﺪﯿﺸﮐ\n.ﺩﻮﺷﯽﻣ ﺯﺎﻏﺁ ﻥﺎﻤﯿﭘ ﻦﯾﺍ ﯼﺎﻀﻋﺍ ﻂﺳﻮﺗ\n\nﻢﻫ ﻥﻮﻨﮐﺍ ﺎﻣ ﺖﺷﻮﻧﺮﺳ ،ﻢﯾﻭﺭﯽﻣ ﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ ﻢﻫ ﺎﺑ ﻥﻮﻨﮐﺍ ﺎﻣ\nﺮﮔﺍ .ﺖﺳﺍ ﻩﺩﺭﻮﺧ ﻩﺮﮔ ﻢﻫ ﻪﺑ ﺎﻫﺡﻼﺳ ﺕﺭﺪﻗ ﺎﺑ ﻢﻫ ﻭ ﺕﺎﻤﻠﮐ ﺎﺑ\nﻪﭽﻧﺁ ﺯﺍ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﻖﻓﺍﻮﺗ ﻦﯾﺍ ﺯﺍ ،ﺪﺷﺎﺑ ﺭﺎﯾ ﺎﻣ ﺎﺑ ﺲﻧﺎﺷ\n.ﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ ،ﻢﯾﺍﻩﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﻝﻼﻘﺘﺳﺍ ﺭﺩ"
+ generic_events.11.a: "!ﺖﺳﺍ ﯽﻟﺎﻋ"
+
+ generic_events.12.t: "ﺪﻫﺩﯽﻣ ﺍﺭ [potential_ally.GetNonIdeologyNameDef] ﺎﺑ ﺩﺎﺤﺗﺍ ﺩﺎﻬﻨﺸﯿﭘ [negotiator.GetNonIdeologyNameDefCap]"
+ generic_events.12.d: "ﺎﻣ ﺯﺍ [negotiator.GetNonIdeologyNameDef] :ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻪﺟﺭﺎﺧ ﺭﻮﻣﺍ ﺮﺘﻓﺩ ﺯﺍ ﯼﺭﻮﻓ ﻪﯿﻋﻼﻃﺍ ﮏﯾ\n.ﻢﯿﻨﮐ ﯽﺳﺭﺮﺑ ﺍﺭ ﻥﺎﻣﯽﻣﺎﻈﻧ ﺩﺎﺤﺗﺍ ﻪﺑ [potential_ally.GetNonIdeologyNameDef] ﻦﺘﺳﻮﯿﭘ ﻪﮐ ﺖﺳﺍ ﻪﺘﺳﺍﻮﺧ\nﺪﻘﺘﻌﻣ ﻭﺍ ﻭ ﻩﺩﺍﺩ ﺩﺎﻬﻨﺸﯿﭘ [negotiator.GetNonIdeologyNameDef] ﻪﺑ ﺍﺭ ﻩﺪﯾﺍ ﻦﯾﺍ ﺍﺪﺘﺑﺍ [potential_ally.GetNonIdeologyNameDef] ﺍﺮﻫﺎﻇ\n.ﺩﺭﺍﺩ ﺍﺭ ﺎﻣ ﻪﺑ ﻉﺎﺟﺭﺍ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﺵﺯﺭﺍ ﻩﺪﯾﺍ ﻦﯾﺍ ﻪﮐ ﻩﺩﻮﺑ\n\nﺮﺘﺸﯿﺑ ﯼﺎﻫﻭﺮﯿﻧ ﻦﺘﺷﺍﺩ ،ﯼﮋﺗﺍﺮﺘﺳﺍ ﺭﺩ .ﺖﺳﺍ ﺭﺎﮑﺷﺁ ﻼﻣﺎﮐ ﺎﯾﺍﺰﻣ\nﺖﺳﺍ ﻩﺩﺮﮐ ﺪﯿﯾﺄﺗ [potential_ally.GetNonIdeologyNameDef] ﻭ ﺖﺳﺍ ﯽﺑﻮﺧ ﺰﯿﭼ ﻪﺸﯿﻤﻫ ﺎﺒﯾﺮﻘﺗ ﺱﺮﺘﺳﺩ ﺭﺩ\nﻦﮑﻤﻣ ﻪﮐ ﯽﯾﺎﻫﯼﺮﯿﮔﺭﺩ ﻡﺎﻤﺗ ﺭﺩ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺭﻮﺒﺠﻣ ﻻﺎﻤﺘﺣﺍ ﻪﮐ\nﺎﺑ .ﺪﻨﮐ ﺖﮐﺮﺷ ،ﺎﻫﻥﺁ ﺄﺸﻨﻣ ﺯﺍ ﺮﻈﻧﻑﺮﺻ ،ﻢﯿﺷﺎﺑ ﻥﺁ ﺮﯿﮔﺭﺩ ﺖﺳﺍ\nﺭﺎﻈﺘﻧﺍ ﺰﯿﻧ ﺎﻣ ﺯﺍ — ﺖﺴﯿﻧ ﮏﺴﯾﺭ ﻥﻭﺪﺑ ﻩﺪﯾﺍ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ\nﺎﻫﻥﺁ ﺎﺑ ﺩﺎﺤﺗﺍ ﻪﺑ ﺩﻭﺭﻭ ﻭ ﻢﯿﻨﮐ ﺖﮐﺮﺷ [potential_ally.GetNonIdeologyNameDef] ﯼﺎﻫﮓﻨﺟ ﺭﺩ ﻪﮐ ﺩﻭﺭﯽﻣ\nﻦﯿﻨﭼ .ﺪﺷﺎﺑ ﺎﻣ ﯽﻠﻌﻓ ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﻑﺍﺪﻫﺍ ﻑﻼﺧﺮﺑ ﺖﺳﺍ ﻦﮑﻤﻣ\nﺮﻈﻧ ﺭﺩ ﺪﯾﺪﺟ ﺩﺎﺤﺗﺍ ﮏﯾ ﻥﺪﺷ ﺡﺮﻄﻣ ﻡﺎﮕﻨﻫ ﺪﯾﺎﺑ ﻪﺸﯿﻤﻫ ﯽﯾﺎﻫﺶﺳﺮﭘ\n.ﺪﻧﻮﺷ ﻪﺘﻓﺮﮔ\n\n؟ﺖﺴﯿﭼ ﺎﻣ ﻢﯿﻤﺼﺗ ،ﻑﺎﺻﻭﺍ ﻦﯾﺍ ﺎﺑ"
+ generic_events.12.a: ".ﺪﻧﺪﻧﻮﯿﭙﺑ ﺪﯾﺭﺍﺬﮕﺑ"
+ generic_events.12.b: ".ﻢﯿﻫﺍﻮﺧﯽﻤﻧ ﺍﺭ ﺎﻫﻥﺁ ﺎﻣ"
+
+ generic_events.13.t: "!ﺖﻓﺮﯾﺬﭘ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.13.d: "ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ [FROM.GetNonIdeologyNameDef] ،[negotiator.GetNonIdeologyNameDef] ﺩﺎﻬﻨﺸﯿﭘ ﯽﺳﺭﺮﺑ ﺯﺍ ﺲﭘ !ﺏﻮﺧ ﺮﺒﺧ\n،ﯽﻧﺎﺘﺳﻭﺩ ﻦﯿﻨﭼ ﺩﻮﺟﻭ ﺎﺑ .ﺖﻓﺮﯾﺬﭘ ﺍﺭ ﻥﺎﺷﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ\n.ﺪﯿﺑﺍﻮﺧ ﻢﯿﻫﺍﻮﺧ ﯼﺮﺘﺸﯿﺑ ﺶﻣﺍﺭﺁ ﺎﺑ ﺎﻌﻄﻗ"
+ generic_events.13.a: ".ﯽﻟﺎﻋ"
+
+ generic_events.14.t: "!ﺖﻓﺮﯾﺬﭘ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.14.d: "[potential_ally.GetNonIdeologyNameDef] ﻪﺑ ﻪﮐ ﺩﺮﮐ ﺖﻘﻓﺍﻮﻣ [FROM.GetNonIdeologyNameDef] ،ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ ﯽﺳﺭﺮﺑ ﺯﺍ ﺲﭘ !ﺏﻮﺧ ﺮﺒﺧ\nﻦﯾﺍ ﺯﺍ ﺎﻌﻄﻗ ﺎﻣ ﯼﻭﺩ ﺮﻫ .ﺪﻫﺪﺑ ﺍﺭ ﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﻩﺯﺎﺟﺍ\n.ﺩﺮﺑ ﻢﯿﻫﺍﻮﺧ ﺩﻮﺳ ﻖﻓﺍﻮﺗ"
+ generic_events.14.a: ".ﯽﻟﺎﻋ"
+
+ generic_events.15.t: "!ﺩﺮﮐ ﺩﺭ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.15.d: "ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ [FROM.GetNonIdeologyNameDef] ،[negotiator.GetNonIdeologyNameDef] ﺖﯾﺎﻤﺣ ﺩﻮﺟﻭ ﺎﺑ :ﺭﺍﻮﮔﺎﻧ ﺮﺒﺧ\nﻪﮐ ﺭﻮﻃﻥﺁ ﺎﻫﻥﺁ ﻑﺍﺪﻫﺍ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺩﺮﮐ ﺩﺭ ﺍﺭ ﻥﺎﺷﺩﺎﺤﺗﺍ ﻪﺑ\n.ﺖﺴﯿﻧ ﻮﺴﻤﻫ ﺪﺷﯽﻣ ﺭﻮﺼﺗ"
+ generic_events.15.a: ".ﺖﺳﺍ ﻥﺎﺷﺩﻮﺧ ﺭﺮﺿ"
+
+ generic_events.16.t: "!ﺩﺮﮐ ﺩﺭ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.16.d: "ﺯﺍ [FROM.GetNonIdeologyNameDef] ،ﺎﻫﻥﺁ ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺍﺮﺑ ﺎﻣ ﺵﻼﺗ ﺩﻮﺟﻭ ﺎﺑ :ﻩﺪﻨﻫﺩﻥﺎﮑﺗ ﺮﺒﺧ\nﺮﺘﻓﺩ .ﺩﺮﮐ ﯼﺭﺍﺩﺩﻮﺧ ﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ [potential_ally.GetNonIdeologyNameDef] ﻪﺑ ﻥﺩﺍﺩ ﻩﺯﺎﺟﺍ\nﺎﻫﻥﺁ — ﺖﺳﺍ ﻩﺪﺷ ﺮﯿﮕﻠﻓﺎﻏ ﻝﻮﺤﺗ ﻦﯾﺍ ﺯﺍ ﻼﻣﺎﮐ ﺎﻣ ﻪﺟﺭﺎﺧ ﺭﻮﻣﺍ\nﻥﺁ ﺯﺍ ﺮﺗﮏﯾﺩﺰﻧ ﺭﺎﯿﺴﺑ ﺎﻣ ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﺮﮑﻔﺗ ﻪﮐ ﺪﻧﺩﻮﺑ ﺪﻘﺘﻌﻣ\n.ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﯼﺰﯿﭼ"
+ generic_events.16.a: "؟ﯽﭼ"
+
+ generic_events.17.t: "!ﺩﺮﮐ ﺩﺭ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.17.d: "ﻪﮑﻨﯾﺍ ﺮﺑ ﯽﻨﺒﻣ ﺎﻣ ﻩﺪﻨﻨﮐﺪﻋﺎﻘﺘﻣ ﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ ﺩﻮﺟﻭ ﺎﺑ\n،ﻢﯿﺷﺎﺑ ﺎﻫﻥﺁ ﺩﺎﺤﺗﺍ ﺭﺩ ﯼﺮﺛﺆﻣ ﻮﻀﻋ ﻭ ﻩﺪﻨﻨﮐﺖﮐﺭﺎﺸﻣ ﻢﯿﻧﺍﻮﺗﯽﻣ\nﺯﺍ .ﺩﺮﮐ ﺩﺭ ﺍﺭ [FROM.GetFactionName] ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ [FROM.GetNameDef] ﻪﻧﺎﻔﺳﺄﺘﻣ\nﺯﺍ ﺮﭘ ﻭ ﻒﯾﺮﻇ ﺐﻠﻏﺍ ﺎﻫﺩﺎﺤﺗﺍ :ﺖﺳﺍ ﯽﻨﯿﺑﺶﯿﭘ ﻞﺑﺎﻗ ﻦﯾﺍ ،ﯽﺗﺎﻬﺟ\nﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﻁﺎﯿﺘﺣﺍ ﺪﯾﺎﺑ ﺎﻫﻥﺁ ﺩﺎﺠﯾﺍ ﻡﺎﮕﻨﻫ ﻭ ﺪﻨﺘﺴﻫ ﺮﻄﺧ\nﺎﻫﻥﺁ ﺎﯾ .ﺪﻫﺩﯽﻣ ﺭﺍﺮﻗ ﯼﺪﺑ ﺖﯿﻌﻗﻮﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻥﺪﺷ ﺩﺭ ﻦﯾﺍ ،ﻝﺎﺣ\nﺎﻣ ﻪﮑﻨﯾﺍ ﺮﺗﻪﻧﺎﻨﯿﺑﺪﺑ ﺎﯾ ﺪﻧﺭﺍﺪﻧ ﺎﻣ ﺯﺍ ﻉﺎﻓﺩ ﯼﺍﺮﺑ ﯼﺪﺼﻗ ﭻﯿﻫ\n.ﺪﻨﻨﯿﺑﯽﻣ ﺩﺮﺒﻧ ﻥﺍﺪﯿﻣ ﺭﺩ ﻩﺪﻨﯾﺁ ﻑﺪﻫ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ\n\nﻪﭼ .ﻢﯿﻨﮐ ﻪﻠﺠﻋ ﯽﻠﻣ ﺖﯿﻨﻣﺍ ﯼﺍﺮﺑ ﯽﻫﺍﺭ ﻦﺘﻓﺎﯾ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺲﭘ\nﺭﺩ ﺎﻣ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﯼﺍﺮﺑ ﯼﺮﮕﯾﺩ ﺩﺎﺤﺗﺍ ﻦﺘﻓﺎﯾ ﯼﺎﻨﻌﻣ ﻪﺑ ﻦﯾﺍ\nﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺡﺎﻨﺟ ﻦﯾﺪﻨﭼ ﺯﺍ ﺖﺳﺍﻮﺧﺭﺩ ﻪﭼ ،ﺪﺷﺎﺑ ﻢﺟﺎﻬﺗ ﺮﺑﺍﺮﺑ\nﻉﺎﻓﺩ ﻪﺑ ﻥﺩﺭﻭﺁ ﯼﻭﺭ ﯼﺎﻨﻌﻣ ﻪﺑ ﻪﭼ ﻭ ،ﻩﺍﻮﺧﺮﯿﺧ ﻑﺮﻃﯽﺑ ﯽﺠﻧﺎﯿﻣ\nﻦﮑﻤﻣ [FROM.GetFactionName] .ﻢﯿﻨﮐ ﻦﯿﻤﻀﺗ ﺍﺭ ﻥﺎﻤﻣﺩﺮﻣ ﺖﯿﻨﻣﺍ ﺪﯾﺎﺑ ،ﯽﻠﺧﺍﺩ ﻪﻧﺎﺤﻠﺴﻣ\nﻪﮐ ﺖﺳﺍ ﯼﺭﻭﺮﺿ ﺎﻣﺍ ،ﺩﻮﺸﻧ ﺎﯾ ﺩﻮﺷ ﻥﺎﻤﯿﺸﭘ ﺎﻣ ﻥﺩﺮﮐ ﺩﺭ ﺯﺍ ﺖﺳﺍ\n.ﻢﯾﻮﺸﻧ ﻥﺎﻤﯿﺸﭘ ﻪﺠﯿﺘﻧ ﻦﯾﺍ ﺯﺍ ﺎﻣ"
+ generic_events.17.a: ".ﺖﺳﺍ ﻥﺎﺷﺩﻮﺧ ﺭﺮﺿ"
+
+ generic_events.18.t: "؟[FROM.GetFactionName] ﺎﺑ ﺩﺎﺤﺗﺍ"
+ generic_events.18.d.generic: ".ﺪﻧﻮﺷ ﺭﺎﺘﻓﺮﮔ ﮒﺭﺰﺑ ﯼﺎﻫﺕﺭﺪﻗ ﯼﺮﯿﮔﺭﺩ ﻥﺎﯿﻣ ﺭﺩ ﺍﺩﺎﺒﻣ ﻪﮐ ﺖﺳﺍ ﻪﺘﺨﯿﮕﻧﺍﺮﺑ ﺍﺭ ﺮﺗﻒﯿﻌﺿ ﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺱﺮﺗ ،ﻥﺎﻬﺟ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺳﺎﯿﺳ ﺕﻻﻮﺤﺗ ﺮﯾﺎﺳ ﻭ «ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ» ﺯﺍ ﺲﭘ ﻩﺪﺷ ﺩﺎﺠﯾﺍ ﯽﺗﺎﺒﺛﯽﺑ .ﺪﻧﻮﺷﯽﻣ ﻪﺘﺷﺍﺬﮔ ﺭﺎﻨﮐ ﻊﻓﺎﻨﻣ ﺮﯿﯿﻐﺗ ﺎﺑ ﻭ ﺎﻀﻣﺍ ﯽﯾﺎﻫﻥﺎﻤﯿﭘ ،ﻞﺴﻧ ﮏﯾ ﻝﻮﻃ ﺭﺩ ﯽﺘﺣ ﯽﻫﺎﮔ .ﺪﻨﻨﮐﯽﻣ ﺮﯿﯿﻐﺗ ﺮﮕﯾﺩ ﻞﺴﻧ ﻪﺑ ﯽﻠﺴﻧ ﺯﺍ ﺖﻋﺮﺳ ﻪﺑ ﺎﻫﯽﯾﻮﺳﻢﻫ ﻭ ﺎﻫﻖﻓﺍﻮﺗ ﻭ ﺪﻨﺘﺴﻫ ﻝﺎﯿﺳ ﺐﻠﻏﺍ ﻞﻠﻤﻟﺍﻦﯿﺑ ﻂﺑﺍﻭﺭ\n\n.ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﺪﺤﺘﻣ ﻭ ﺮﺗﯼﻮﻗ ﮎﻮﻠﺑ ﮏﯾ ﺯﺍ ﯽﺸﺨﺑ ﺎﻣ ،ﯼﺩﺎﺼﺘﻗﺍ ﻭ ﯽﻣﺎﻈﻧ ﻂﺑﺍﻭﺭ ﻖﯿﻤﻌﺗ ﯼﺍﺯﺍ ﺭﺩ ﻭ ﺪﻧﺍﻩﺩﺍﺩ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻣ ﻪﺑ ﺍﺭ (ﻥﺎﺷﺩﻮﺧ ﺐﻧﺎﺟ ﺯﺍ ﻪﭼ ﻭ ﯽﺟﺭﺎﺧ ﺕﺍﺪﯾﺪﻬﺗ ﺮﺑﺍﺮﺑ ﺭﺩ ﻪﭼ) ﺮﺘﺸﯿﺑ ﺖﻇﺎﻔﺣ ﻞﯿﺴﻧﺎﺘﭘ ﻭ ﺪﻧﺍﻩﺪﺷ ﺎﻣ ﺖﯾﻮﻀﻋ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻫﻥﺁ .ﺪﻧﺍﻩﺪﻣﺁ ﻢﻫ ﺩﺮﮔ ﻊﻣﺎﺟ ﯽﻣﺎﻈﻧ ﺩﺎﺤﺗﺍ ﮏﯾ ﺭﺩ [FROM.GetFactionName] ،ﮎﺮﺘﺸﻣ ﻊﻓﺎﻨﻣ ﯼﺮﯿﮕﯿﭘ ﯼﺍﺮﺑ ﯽﺷﻼﺗ ﺭﺩ\n\n.ﻢﯿﺠﻨﺴﺑ ﺖﻗﺩ ﻪﺑ ﺍﺭ ﯽﻘﻓﺍﻮﺗ ﻦﯿﻨﭼ ﯼﺎﯾﺍﺰﻣ ﻭ ﺎﻫﻪﻨﯾﺰﻫ ،ﺖﻠﻣ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﯼﺭﻭﺮﺿ .ﻢﯾﺭﻭﺁﯽﻣ ﺖﺳﺩ ﻪﺑ ﺖﯾﻮﻀﻋ ﺯﺍ ﻪﮐ ﺪﺷﺎﺑ ﯽﯾﺎﯾﺍﺰﻣ ﺯﺍ ﺶﯿﺑ ﺎﻣ ﯼﺎﻫﺖﮐﺭﺎﺸﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﻩﺪﯿﺸﮐ ﺪﺷﺎﺑ ﺩﺎﺤﺗﺍ ﻦﯾﺍ ﻪﺑ ﻁﻮﺑﺮﻣ ﻪﮐ ﯼﺮﯿﮔﺭﺩ ﺮﻫ ﻪﺑ ﻻﺎﻤﺘﺣﺍ ﺎﻣ .ﺖﺴﯿﻧ ﮏﺴﯾﺭ ﻥﻭﺪﺑ ﻦﺘﺳﻮﯿﭘ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ"
+ generic_events.18.d.INT: "؟ﻢﯿﻫﺩ ﺦﺳﺎﭘ ﺎﻫﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ ﻪﺑ ﺪﯾﺎﺑ ﻪﻧﻮﮕﭼ .ﺪﻫﺩﯽﻣ ﺭﺍﺮﻗ ﺶﻧﺍﺪﺤﺘﻣ ﻭ ﺮﺼﯿﻗ ﺎﺑ ﯽﻌﻄﻗ ﻭ ﯽﯾﺎﻬﻧ ﯼﺮﯿﮔﺭﺩ ﺮﯿﺴﻣ ﺭﺩ ﺍﺭ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻩﺍﺮﻤﻫ ﯼﺭﻭﺁﻩﺮﻬﻟﺩ ﺪﯾﺎﺷ ﺕﺍﺪﻬﻌﺗ ﺎﺑ ﺩﺎﻬﻨﺸﯿﭘ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .«ﺮﺘﺴﻧﻻﺎﻓ» ﻪﻣﺎﻧﺮﺑ ﻖﯾﺮﻃ ﺯﺍ ﻥﺎﻣﺩﺎﺼﺘﻗﺍ ﯽﺘﺣ ﻭ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻪﻌﺳﻮﺗ ﺯﺍ ﺖﯾﺎﻤﺣ ،ﻢﻬﻣ ﻩﺯﺍﺪﻧﺍ ﻥﺎﻤﻫ ﻪﺑ ﻭ ،ﺯﺎﯿﻧ ﺕﺭﻮﺻ ﺭﺩ ﺖﻇﺎﻔﺣ ،ﻥﺎﻣﯽﻣﺎﻈﻧ ﻑﺍﺪﻫﺍ ﻖﻘﺤﺗ ﺖﻬﺟ ﺭﺩ ﻭ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﻪﯿﻠﻋ ﮏﻤﮐ :ﻢﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯼﺩﺎﯾﺯ ﺖﯾﺎﻤﺣ ﺭﺎﻈﺘﻧﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻌﻄﻗ ﺎﻣ ؛ﺩﺭﺍﺩ ﯼﺭﺎﮑﻧﺍ ﻞﺑﺎﻗﺮﯿﻏ ﯼﺎﯾﺍﺰﻣ ﺩﺎﻬﻨﺸﯿﭘ ﻦﯾﺍ .ﺪﻨﻧﺍﺩﯽﻣ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﯼﺎﯾﺭﺎﺘﻟﻭﺮﭘ ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ ﯽﻧﻻﻮﻃ ﻩﺯﺭﺎﺒﻣ ﺭﺩ ﻮﻠﺟ ﻪﺑ ﮒﺭﺰﺑ ﯽﻣﺎﮔ ﻭ ﻪﻤﻫ ﻊﻔﻧ ﻪﺑ ﺍﺭ ﺎﻣ ﺖﻠﻣ ﺎﺑ ﺩﺎﺤﺗﺍ ﺎﻫﻥﺁ .ﺖﺳﺍ ﻩﺪﺷ ﮏﯾﺩﺰﻧ ﺎﻣ ﻪﺑ ﻪﻧﺎﻃﺎﺘﺤﻣ ﺭﻮﻃ ﻪﺑ ﺩﻮﺧ ﻑﻮﻔﺻ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﯼﺩﺎﻬﻨﺸﯿﭘ ﺎﺑ ،ﻥﺎﻬﺟ ﻭﺮﺸﯿﭘ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺕﺭﺪﻗ ﯽﻣﺎﻈﻧ ﺩﺎﺤﺗﺍ ،«ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻨﯾﺍ»"
+ generic_events.18.a: "!ﻢﯾﺮﺗﯼﻮﻗ ﻢﻫ ﺎﺑ"
+ generic_events.18.b: "...ﺮﯿﺧ ،ﻞﻣﺄﺗ ﯽﻤﮐ ﺎﺑ"
+
+ generic_events.19.t: "!ﺖﻓﺮﯾﺬﭘ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.19.d.generic: ".ﺖﺳﺍ ﺶﯿﭘ ﺭﺩ ﯽﯾﺎﻫﯽﻧﺍﺮﮕﻧ ﺎﻣﺍ ،ﺩﺮﺒﺑ ﺶﯿﭘ ﺍﺭ [ROOT.GetFactionName] ﻞﺑﺎﻘﺘﻣ ﻊﻓﺎﻨﻣ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﻥﺯﻭ ﻭ ﻪﺟﺩﻮﺑ ،ﯽﻣﺎﻈﻧ ﯼﺎﻫﻭﺮﯿﻧ ﺭﺩ ﺎﻫﻥﺁ ﯼﺎﻫﺖﮐﺭﺎﺸﻣ .ﺪﻨﮐﯽﻣ ﻦﯿﻤﻀﺗ ﺍﺭ ﺎﻀﻋﺍ ﻥﺎﯿﻣ ﺢﻠﺻ ﻞﻗﺍﺪﺣ ﻭ ﺩﺭﻭﺁﯽﻣ ﻥﺎﻐﻣﺭﺍ ﻪﺑ ﺮﮕﯾﺪﮑﯾ ﯼﺍﺮﺑ ﯼﺮﺘﺸﯿﺑ ﺖﯿﻨﻣﺍ ﻭ ﺩﺮﯿﮔﯽﻣ ﺭﺍﺮﻗ ﻝﺎﺒﻘﺘﺳﺍ ﺩﺭﻮﻣ ﻻﻮﻤﻌﻣ ﺎﻣ ﺩﺎﺤﺗﺍ ﺪﯾﺪﺟ ﻮﻀﻋ .ﻢﯾﺩﻮﺑ ﺭﺍﻭﺪﯿﻣﺍ ﻪﻧﺎﻗﺎﺘﺸﻣ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ ،ﺖﻓﺮﯾﺬﭘ ﺍﺭ [ROOT.GetFactionName] ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺎﻣ ﺕﻮﻋﺩ [FROM.GetNameDefCap] ،ﻡﺯﻻ ﯼﺎﻫﯽﺳﺭﺮﺑ ﺯﺍ ﺲﭘ\n\n.ﺪﻨﻨﮐ ﺩﺎﺠﯾﺍ ﺡﺎﻨﺟ ﯼﺎﻀﻋﺍ ﻥﺎﯿﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﮐ ﯽﻓﻼﺘﺧﺍ ﻪﻧﻮﮔﺮﻫ ﻦﯿﻨﭽﻤﻫ ،ﺩﻮﺷ ﻪﺘﻓﺮﮔ ﺮﻈﻧ ﺭﺩ ﺪﯾﺎﺑ ﺐﯿﻗﺭ ﯼﺎﻋﺩﺍ ﻪﻧﻮﮔﺮﻫ .ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﻭﺮﺑﻭﺭ ﻥﺁ ﺎﺑ ﮎﺮﺘﺸﻣ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﯼﺮﻄﺧ ،ﺪﻨﻨﮐ ﺩﺎﺠﯾﺍ ﺎﻣ ﺡﺎﻨﺟ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﻪﮐ ﯽﻓﺎﺿﺍ ﺮﻄﺧ ﺮﻫ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﻥﺎﻤﮐﺮﺘﺸﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻪﺑ ﺮﺘﺸﯿﺑ ﻊﺑﺎﻨﻣ ﺹﺎﺼﺘﺧﺍ ﯼﺎﻨﻌﻣ ﻪﺑ ﺎﻣ ﻥﺎﻤﯿﭘ ﺭﺩ ﺮﮕﯾﺩ ﺪﺤﺘﻣ ﮏﯾ\n\n.ﺪﻨﮐ ﮓﻧﺭﻢﮐ ،ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻥﺎﻤﻣﺩﺮﻣ ﻪﻤﻫ ﯼﺍﺮﺑ ﺯﻭﺮﻣﺍ ﻪﮐ ﺍﺭ ﯽﮑﯿﺗﺎﻤﻠﭙﯾﺩ ﯼﺯﻭﺮﯿﭘ ﺪﯾﺎﺒﻧ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﺷﺎﺑ ﺪﻣﺁﺭﺎﮐ (ﻥﺎﻣﺩﻮﺧ ﯼﺍﺮﺑ ﻞﻗﺍﺪﺣ ﺎﯾ) ﻪﻤﻫ ﯼﺍﺮﺑ ﺩﺎﺤﺗﺍ ﻦﯾﺍ ﺎﺗ ﺪﻧﻮﺷﯽﻣ ﻑﺮﻃﺮﺑ ﻞﺋﺎﺴﻣ ﻦﯾﺍ ﻪﮐ ﻢﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﺎﺗ ﻢﯿﻨﮐ ﺵﻼﺗ ﺖﯾﺪﺟ ﺎﺑ ﺪﯾﺎﺑ ﺎﻣ"
+ generic_events.19.d.INT: "!«ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺮﺸﺑ ﺩﺍﮋﻧ ،ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻨﯾﺍ» :ﺖﺳﻮﯿﭘ ﺪﻨﻫﺍﻮﺧ ﺎﻫﻥﺁ ﻪﺑ ﺮﮕﯾﺩ ﯼﺭﺎﯿﺴﺑ ،ﯼﺩﻭﺯ ﻪﺑ .ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺩﻮﺧ ﺪﻨﻤﺗﺭﺪﻗ ﻥﺎﻨﻤﺷﺩ ﻪﯿﻠﻋ ﺪﻨﻤﺷﺯﺭﺍ ﺪﺤﺘﻣ ﮏﯾ ﺎﻣ ﻭ ﺪﻧﺍﻪﺘﻓﺎﯾ ﻥﺎﻨﯿﻤﻃﺍ ﺮﮔﺭﺎﮐ ﻪﻘﺒﻃ ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ ﯽﻧﺎﻬﺟ ﻩﺯﺭﺎﺒﻣ ﺭﺩ ﺪﺤﺘﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻣ ﻎﯾﺭﺩﯽﺑ ﺖﯾﺎﻤﺣ ﺯﺍ ﺎﻫﻥﺁ ،ﻢﯿﻤﺼﺗ ﻦﯾﺍ ﺎﺑ .ﻢﯾﺩﻮﺑ ﺭﺍﻭﺪﯿﻣﺍ ﻪﻧﺎﻗﺎﺘﺸﻣ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ ،ﺖﻓﺮﯾﺬﭘ ﺍﺭ ﻥﺎﻣﯽﻣﺎﻈﻧ ﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ [From.GetNameDefCap] !ﺖﺳﺍ ﯼﺩﺎﺷ ﻥﺎﻣﺯ"
+ generic_events.19.a: "!ﺖﺳﺍ ﯽﻟﺎﻋ"
+
+ generic_events.20.t: "!ﺩﺮﮐ ﺩﺭ [FROM.GetNonIdeologyNameDefCap]"
+ generic_events.20.d.generic: ".ﺪﺷﺎﺒﻧ ﻪﻧﺎﻤﺼﺧ ﯽﻠﮑﺷ ﻪﺑ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﺭﺎﮔﺯﺎﺳﺎﻧ ﺎﻣ ﻑﺍﺪﻫﺍ ﺎﺑ ﻪﮐ ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﯾﺎﻫﺡﺮﻃ ﺎﻫﻥﺁ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯿﻨﭽﻤﻫ .ﺪﻧﺪﻧﻮﯿﭙﺑ ﯼﺮﺗﺐﺳﺎﻨﻣ ﺩﺎﺤﺗﺍ ﻪﺑ ﺪﻨﻠﯾﺎﻣ ﺎﯾ ﺪﻨﻨﮐ ﺏﺎﻨﺘﺟﺍ ﻩﺪﻧﺯﺎﺑ ﯼﺮﯿﮔﺭﺩ ﮏﯾ ﻪﺑ ﻥﺪﺷ ﻩﺪﯿﺸﮐ ﺯﺍ ﺪﻧﺭﺍﻭﺪﯿﻣﺍ ﻭ ﺪﻨﺳﺮﺗﯽﻣ ﺪﻨﮐﯽﻣ ﺩﺎﺠﯾﺍ ﯽﻤﺳﺭ ﺪﻬﻌﺗ ﮏﯾ ﻪﮐ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﯼﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﺯﺍ ﺎﻫﺭﻮﺸﮐ ﯽﺧﺮﺑ .ﺖﺴﯿﻧ ﻝﻮﻤﻌﻣﺮﯿﻏ ﺎﻫﺩﺎﺤﺗﺍ ﺩﺎﺠﯾﺍ ﺭﺩ ﻕﺎﻔﺗﺍ ﻦﯾﺍ ﻪﻧﺎﻔﺳﺄﺘﻣ .ﺩﺮﮐ ﺩﺭ ﺍﺭ [ROOT.GetFactionName] ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺎﻣ ﺕﻮﻋﺩ [FROM.GetNameDef] ﻪﻧﺎﻔﺳﺄﺘﻣ ،ﻡﺯﻻ ﯼﺎﻫﯽﺳﺭﺮﺑ ﺯﺍ ﺲﭘ\n\n.ﺪﺷ ﺪﻫﺍﻮﺨﻧ ﻥﺎﻤﯿﺸﭘ ﯽﻠﯿﺧ ﺩﻮﺧ ﺪﺑ ﻢﯿﻤﺼﺗ ﺯﺍ [FROM.GetNameDef] ،ﺪﻨﺷﺎﺑ ﺲﻧﺎﺷﺵﻮﺧ ﺮﮔﺍ ﻭ ﺪﯿﺳﺭ ﻢﯿﻫﺍﻮﺧ ﺩﻮﺧ ﻑﺍﺪﻫﺍ ﻪﺑ ﯽﻘﯾﺮﻃ ﺮﻫ ﻪﺑ ﺎﻣ .ﺪﺷﺎﺑ ﺭﻮﻃﻦﯾﺍ ﺪﯾﺎﺑ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﻧﺯﻭ ﺖﺳﺍ ﺭﺍﺮﻗ ﺎﻣ ﺡﺎﻨﺟ ﺮﮔﺍ ﻞﻗﺍﺪﺣ ﺎﯾ .ﺪﺷﺎﭘﯽﻤﻧ ﻢﻫ ﺯﺍ ﺍﺭ ﺎﻣ ﺩﺎﺤﺗﺍ [FROM.GetNameDef] ،ﺕﺭﻮﺻ ﺮﻫ ﺭﺩ"
+ generic_events.20.d.INT: "!«ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺮﺸﺑ ﺩﺍﮋﻧ ،ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻨﯾﺍ» :ﺖﺳﻮﯿﭘ ﺪﻨﻫﺍﻮﺧ ﺎﻣ ﻪﺑ ﻩﺯﺭﺎﺒﻣ ﻦﯾﺍ ﺭﺩ ﺮﮕﯾﺩ ﯼﺭﺎﯿﺴﺑ ،ﺖﺳﺎﻣ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺵﻼﺗ ﺯﺍ ﯼﺭﺎﺑﻒﺳﺄﺗ ﻪﺠﯿﺘﻧ ﺎﻌﻄﻗ ﻦﯾﺍ ﻪﭼﺮﮔﺍ ،ﺕﺭﻮﺻ ﺮﻫ ﺭﺩ .ﺪﻨﺘﺴﯿﻧ ﺪﻬﻌﺘﻣ ﺎﯾﺭﺎﺘﻟﻭﺮﭘ ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ ﻩﺯﺭﺎﺒﻣ ﻪﺑ ﯽﮔﺩﺎﺳ ﻪﺑ ﺎﯾ ،ﺪﻧﺍﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺎﻣ ﻥﺎﻨﻤﺷﺩ ﺭﺎﮑﻧﺍ ﻞﺑﺎﻗﺮﯿﻏ ﺕﺭﺪﻗ ﺮﯿﺛﺄﺗ ﺖﺤﺗ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺪﯾﺎﺷ .ﺩﺮﮐ ﺩﺭ ﺍﺭ ﻥﺎﻣﯽﻣﺎﻈﻧ ﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ [From.GetNameDef] ،ﻪﻧﺎﻔﺳﺄﺘﻣ"
+ generic_events.20.a: ".ﺖﺳﺍ ﻥﺎﺷﺩﻮﺧ ﺭﺮﺿ"
+
+### Incoming War-ning ###
+ generic_events.30.t: "!ﺪﯾﻮﺷ ﻩﺩﺎﻣﺁ ﮓﻨﺟ ﯼﺍﺮﺑ"
+ generic_events.30.d: "ﻊﻤﺠﺗ ﻝﺎﺣ ﺭﺩ [From.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﯼﺩﺪﻌﺘﻣ ﯼﺎﻫﺵﺭﺍﺰﮔ\nﻡﺎﺠﻧﺍ ﻝﺎﺣ ﺭﺩ [Root.GetAdjective] ﺯﺮﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺍﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﯽﯾﺎﺳﺎﻨﺷ ﻭ ﺪﻨﺘﺴﻫ\nﻝﺎﺣ ﺭﺩ [From.GetNameDef] ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ﺪﻨﯾﻮﮔﯽﻣ ﯽﻣﺎﻈﻧ ﺕﺎﻣﺎﻘﻣ .ﺖﺳﺍ\nﺮﻫ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﯽﻤﺟﺎﻬﺗ ،ﺖﺳﺍ [Root.GetNameDef] ﻪﺑ ﻢﺟﺎﻬﺗ ﯼﺍﺮﺑ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ\n.ﺩﻮﺷ ﺯﺎﻏﺁ ﻩﺪﻨﯾﺁ ﻪﺘﻔﻫ ﺪﻨﭼ ﺭﺩ ﯽﻧﺎﻣﺯ"
+ generic_events.30.a: "!ﻢﯾﻮﺷ ﻩﺩﺎﻣﺁ ﺪﯾﺎﺑ"
+ generic_events.31.d: "[From.From.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ [From.GetNameDef] ﺯﺍ ﯼﺍﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ ﯼﺎﻫﺮﺒﺧ ﺎﻣ\n[From.GetAdjective] ﺯﺮﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺍﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﯽﯾﺎﺳﺎﻨﺷ ﻭ ﺪﻨﺘﺴﻫ ﻊﻤﺠﺗ ﻝﺎﺣ ﺭﺩ\nﺭﺩ [From.From.GetNameDef] ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ﺪﻨﯾﻮﮔﯽﻣ ﯽﻣﺎﻈﻧ ﺕﺎﻣﺎﻘﻣ .ﺖﺳﺍ ﻡﺎﺠﻧﺍ ﻝﺎﺣ ﺭﺩ\nﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﯽﻤﺟﺎﻬﺗ ،ﺖﺳﺍ [From.GetNameDef] ﻪﺑ ﻢﺟﺎﻬﺗ ﯼﺍﺮﺑ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﻝﺎﺣ\n.ﺩﻮﺷ ﺯﺎﻏﺁ ﻩﺪﻨﯾﺁ ﻪﺘﻔﻫ ﺪﻨﭼ ﺭﺩ ﯽﻧﺎﻣﺯ ﺮﻫ ﺭﺩ"
+ generic_events.32.d: "ﻝﺎﺣ ﺭﺩ ﻥﺎﺸﯾﺎﻫﻭﺮﯿﻧ ﻪﮐ ﻢﯾﺍﻩﺪﺷ ﺭﺍﺩﺮﺒﺧ [From.GetNameDef] ﺭﺩ ﻥﺎﻤﻧﺍﺪﺤﺘﻣ ﺯﺍ ﺎﻣ\nﻝﺎﺣ ﺭﺩ [attack_target.GetAdjective] ﺯﺮﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺍﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﯽﯾﺎﺳﺎﻨﺷ ﻭ ﺪﻨﺘﺴﻫ ﻊﻤﺠﺗ\n،ﺖﺳﺍ [attack_target.GetNameDef] ﻪﺑ ﻢﺟﺎﻬﺗ ﯼﺍﺮﺑ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﻝﺎﺣ ﺭﺩ [From.GetNameDefCap] .ﺖﺳﺍ ﻡﺎﺠﻧﺍ\nﺯﺎﻏﺁ ﻩﺪﻨﯾﺁ ﻪﺘﻔﻫ ﺪﻨﭼ ﺭﺩ ﯽﻧﺎﻣﺯ ﺮﻫ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﯽﻤﺟﺎﻬﺗ\n.ﺩﻮﺷ"
+
+### Returning Cores ###
+ return_cores_to_ally: "[From.GetAdjective] ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+ return_cores_to_ally_desc: "ﻪﮐ [From.GetAdjective] ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻩﺭﺎﺑﺭﺩ ﺚﺤﺑ ﻝﺎﺣ ﺭﺩ [Root.GetAdjective] ﺖﻟﻭﺩ\nﯼﺎﻋﺩﺍ ﭻﯿﻫ ﻪﮐ ﯽﻨﯿﻣﺯﺮﺳ - ﺪﻨﮐ ﻪﭼ ﻢﯾﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﻪﺑ ﺍﺭ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺪﯾﺎﺑ ﺎﯾﺁ .ﻢﯾﺭﺍﺪﻧ ﻥﺁ ﻪﺑ ﺖﺒﺴﻧ ﯽﻧﻮﻧﺎﻗ\n؟ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺩﻮﺧ [From.GetAdjective] ﻥﺍﺪﺤﺘﻣ"
+ return_cores_to_subject: "[From.GetAdjective] ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+ return_cores_to_subject_desc: "ﻪﮐ [From.GetAdjective] ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻩﺭﺎﺑﺭﺩ ﺚﺤﺑ ﻝﺎﺣ ﺭﺩ [Root.GetAdjective] ﺖﻟﻭﺩ\nﯽﻧﻮﻧﺎﻗ ﯼﺎﻋﺩﺍ ﭻﯿﻫ ﻪﮐ ﯽﻨﯿﻣﺯﺮﺳ - ﻢﯾﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﻉﺎﺒﺗﺍ ﻪﺑ ﺍﺭ ﻦﯿﻣﺯ ﺪﯾﺎﺑ ﺎﯾﺁ .ﻢﯿﻨﮐ ﻪﭼ - ﻢﯾﺭﺍﺪﻧ ﻥﺁ ﻪﺑ ﺖﺒﺴﻧ\n؟ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ [From.GetNameDef] ﺭﺩ ﺩﻮﺧ"
+
+ generic_events.75.t: "[From.From.GetAdjective] ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+ generic_events.75.d: "ﻪﮐ [return_to.GetAdjective] ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻩﺭﺎﺑﺭﺩ ﺚﺤﺑ ﻝﺎﺣ ﺭﺩ [Root.GetAdjective] ﺖﻟﻭﺩ\nﯽﻧﻮﻧﺎﻗ ﯼﺎﻋﺩﺍ ﭻﯿﻫ ﻪﮐ ﯽﻨﯿﻣﺯﺮﺳ - ﻢﯾﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﻪﺑ ﺍﺭ ﻦﯿﻣﺯ ﻦﯾﺍ ﺪﯾﺎﺑ ﺎﯾﺁ .ﻢﯿﻨﮐ ﻪﭼ - ﻢﯾﺭﺍﺪﻧ ﻥﺁ ﻪﺑ ﺖﺒﺴﻧ\n؟ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺎﻫﻥﺁ"
+ generic_events.75.a: "ﺪﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﺎﻫﻦﯿﻣﺯ ﻡﺎﻤﺗ ،ﻪﻠﺑ"
+ KR_will_return_all: ".ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻩﺪﻧﺍﺩﺮﮔﺯﺎﺑ §Y[return_to.GetNameDef]§! ﻪﺑ ،ﺪﻨﺘﺴﻫ [return_to.GetAdjective] ﯼﺎﻋﺩﺍ ﺎﯾ ﻪﺘﺴﻫ ﯼﺍﺭﺍﺩ ﻪﮐ ﮏﻠﻤﺗ ﺖﺤﺗ ﺭﺍﻮﺠﻤﻫ ﺎﯾ ﯽﻠﺣﺎﺳ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ\n\n.§Yﯼﺍﻪﺘﺴﻫ§! ﺎﯾ §Yﯽﯾﺎﻋﺩﺍ§! [Root.GetAdjective].§Rﺩﻮﺷﯽﻤﻧ§! ﺪﻨﺘﺴﻫ ﺎﻋﺩﺍ ﺎﯾ ﻪﺘﺴﻫ ﯼﺍﺭﺍﺩ ﻪﮐ ﯽﯾﺎﻫﺖﻟﺎﯾﺍ ﻞﻣﺎﺷ ﻦﯾﺍ ﻪﮐ ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻪﺟﻮﺗ"
+ generic_events.75.b: "ﺪﯿﻨﮐ ﻆﻔﺣ ﺍﺭ ﺎﻫﺖﻟﺎﯾﺍ ﻦﯾﺮﺗﯽﺗﺎﯿﺣ ﺎﻣﺍ ...ﺪﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﻦﯿﻣﺯ ،ﻪﻠﺑ"
+ KR_will_return_rest: ".§Y[return_to.GetNameDef]§! ﻪﺑ ،ﺪﻨﺘﺴﻫ ﺎﻋﺩﺍ ﺎﯾ ﻪﺘﺴﻫ [return_to.GetAdjective] ﻪﮐ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﻞﺼﺘﻣ ﺎﯾ ﯽﻠﺣﺎﺳ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ\n\n.ﺪﺷ ﺪﻫﺍﻮﺨﻧ ﺎﻫﻝﺎﻧﺎﮐ ﺪﻨﻧﺎﻣ §Yﯽﺗﺎﯿﺣ§! ﻞﻣﺎﺷ ﻦﯿﻨﭽﻤﻫ ﻭ ،ﺪﻨﺘﺴﻫ §Yﻪﺘﺴﻫ§! ﺎﯾ §Yﺎﻋﺩﺍ§! [Root.GetAdjective] ﯼﺍﺭﺍﺩ ﻪﮐ ﯽﯾﺎﻫﺖﻟﺎﯾﺍ §Rﺪﺷ ﺪﻫﺍﻮﺨﻧ§! ﻞﻣﺎﺷ ﻦﯾﺍ ﻪﮐ ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻪﺟﻮﺗ"
+ generic_events.75.c: "ﺪﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺍﺭ ﺎﻫﻥﺁ ﻪﺘﺴﻫ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻂﻘﻓ"
+ KR_will_return_cores: ".§Y[return_to.GetNameDef]§! ﻪﺑ ﺎﻫﻪﺘﺴﻫ [return_to.GetAdjective] ﻪﮐ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﻞﺼﺘﻣ ﺎﯾ ﯽﻠﺣﺎﺳ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ\n\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻆﻔﺣ ﺰﯿﻧ §Yﯽﯾﺎﻋﺩﺍ§! [return_to.GetAdjective] ﺮﻫ .ﺎﻫﻝﺎﻧﺎﮐ ﺪﻨﻧﺎﻣ ﯽﯾﺎﻫﺖﻟﺎﯾﺍ §Yﯽﺗﺎﯿﺣ§! ﻪﻧ ﻭ ،ﺕﻻﺎﯾﺍ §Yﻪﺘﺴﻫ§! ﺎﯾ §Yﺎﻋﺩﺍ§! [Root.GetAdjective] ﻞﻣﺎﺷ §Rﺪﺷ ﺪﻫﺍﻮﺨﻧ§! ﻞﻣﺎﺷ ﻦﯾﺍ ﻪﮐ ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻪﺟﻮﺗ"
+ generic_events.75.e: "!ﻢﯾﺭﺍﺩﯽﻣ ﻪﮕﻧ ﺍﺭ ﻥﺁ ﻪﻤﻫ ﺎﻣ"
+ KR_will_not_return: ".ﻢﯿﻫﺩ ﻡﺎﺠﻧﺍ ﯼﺭﺎﮐ ﻦﯿﻨﭼ ﻪﮐ ﺪﺷ ﺪﻫﺍﻮﺨﻧ ﻪﺘﺳﺍﻮﺧ ﺎﻣ ﺯﺍ ﺮﮕﯾﺩ ﻭ ﺪﻧﺍﺩﺮﮔ ﻢﯿﻫﺍﻮﺨﻧ ﺯﺎﺑ ﺍﺭ ﺎﻫﻥﺁ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ §Rﻡﺍﺪﮐﭻﯿﻫ§! ﺎﻣ"
+
+ generic_events.76.t: "[Root.GetAdjective] ﻦﯿﻣﺯﺮﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ [From.GetNameDefCap]"
+ generic_events.76.d: "ﺎﻣ ﻪﺑ ﺍﺭ ﺎﻣ ﯽﻠﺻﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﯽﺧﺮﺑ [From.GetNameDefCap] ﺭﺩ ﺎﻣ ﻥﺍﺪﺤﺘﻣ\n!ﺪﻧﺍﻩﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+ generic_events.76.a: "!ﺖﺳﺍ ﯽﻟﺎﻋ"
+
+### Ideology ###
+ government_is_loc: "ﺯﺍ ﺖﺳﺍ ﺕﺭﺎﺒﻋ ﯽﻠﻌﻓ ﻢﮐﺎﺣ ﺏﺰﺣ"
+ government_is_not_loc: "ﺯﺍ ﺖﺴﯿﻧ ﺕﺭﺎﺒﻋ ﯽﻠﻌﻓ ﻢﮐﺎﺣ ﺏﺰﺣ"
+
+### Party Popularity Tooltips ###
+ popularity_ideology_tooltip: "[GetPopularityTooltip]"
+ popularity_ideology_tooltip_default: ".ﺖﺳﺍ §H[?current_party_ideology_group.GetTokenLocalizedKey]§! ﺎﻤﺷ ﯽﻠﻌﻓ ﻢﮐﺎﺣ ﺏﺰﺣ"
+ popularity_ideology_tooltip_mapped: "$popularity_ideology_tooltip_default$\n.ﺖﺳﺍ ﻩﺩﺭﻮﺧ ﻩﺮﮔ §Hﺎﻫ[?global.ideology_groups^political_power_ideology.GetTokenLocalizedKey]§! ﯽﺑﺰﺣ ﺖﯿﺑﻮﺒﺤﻣ ﻪﺑ ﺎﻤﺷ ﺽﺮﻓﺶﯿﭘ $MODIFIER_POLITICAL_POWER_GAIN$"
+ popularity_ideology_desc: "§L[GetPopularityTooltipDesc]§!"
+ party_popularity_delayed_tooltip: ".ﺪﻨﻨﮐ ﺖﯿﺒﺜﺗ ﺍﺭ ﺭﻮﺸﮐ ﻭ ﺪﻧﺮﺒﺑ ﺶﯿﭘ ﺍﺭ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﺭﺎﮐ ﺭﻮﺘﺳﺩ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺮﺘﻬﺑ ﻻﺎﺑ ﺖﯿﺑﻮﺒﺤﻣ ﺎﺑ ﯽﺳﺎﯿﺳ ﺏﺍﺰﺣﺍ .ﺖﺳﺍ ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﺎﻫﻥﺁ ﺖﯾﺎﻤﺣ ﻭ ﺭﻮﺸﮐ ﺮﺑ ﺎﻤﺷ ﯽﻠﻌﻓ ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﻩﺪﻨﻫﺩﻥﺎﺸﻧ ﺏﺰﺣ ﺖﯿﺑﻮﺒﺤﻣ"
+
+ party_popularity_tooltip: "[GetPopularityPPGain]§Hﺏﺰﺣ ﺖﯿﺑﻮﺒﺤﻣ§!"
+ party_popularity_tooltip_long: "\n\n§H:ﺎﻣ ﺏﺰﺣ ﯽﻠﻌﻓ ﺖﯿﺑﻮﺒﺤﻣ ﺯﺍ ﯽﺷﺎﻧ ﺕﺍﺮﯿﺛﺄﺗ§!\n$MODIFIER_POLITICAL_POWER_GAIN$: [GetPopularityPPGainValue][GetHasCoalition][GetCoalitionPartyPop]"
+
+ party_popularity_dynamic_modifier: "ﺏﺰﺣ ﺖﯿﺑﻮﺒﺤﻣ"
+ party_popularity_dynamic_modifier_ideology_mapped: "ﺏﺰﺣ ﺖﯿﺑﻮﺒﺤﻣ"
+ party_popularity_dynamic_modifier_coalition: "ﺎﻫﻑﻼﺘﺋﺍ"
+
+ party_popularity_value_default: "[?party_popularity@ruling_party|%0]"
+ party_popularity_value_mapped: "[?party_popularity@var:temp|%0]"
+
+ party_popularity_gain_value_default: "[?party_popularity@ruling_party|2=+]"
+ party_popularity_gain_value_mapped: "[?party_popularity@var:temp|2=+]"
+ party_popularity_gain_value_disabled: "[?0|2=+]"
+
+ party_pop_coalition: "\n\n§H:ﻑﻼﺘﺋﺍ ﯼﺎﮐﺮﺷ ﺯﺍ ﯽﺷﺎﻧ ﺕﺍﺮﯿﺛﺄﺗ§!\n$MODIFIER_POLITICAL_POWER_GAIN$: [?coalition_pp_gain|+=2]\n"
+ party_pop_coalition_pp_gain: "[?coalition_pp|+2]"
+ party_pop_coalition_stability: "[?coalition_stab|Y0%]"
+
+ party_pop_coalition_ideology: "- [?global.ideology_groups^ideology_index_current.GetTokenLocalizedKey] ([GetCoalitionStability] - [GetCoalitionPPGain])\n[GetCoalitionPartyPop]"
+
+ add_to_coalition: ".ﺖﺳﻮﯿﭘ ﺪﻨﻫﺍﻮﺧ ﻑﻼﺘﺋﺍ ﻪﺑ §[ﺎﻫGetCoalitionTooltipColour][?coalition_partner_var.GetTokenLocalizedKey]§!"
+ remove_from_coalition: ".ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﮎﺮﺗ ﺍﺭ ﻑﻼﺘﺋﺍ §[ﺎﻫGetCoalitionTooltipColour][?coalition_partner_var.GetTokenLocalizedKey]§!"
+ end_coalition_tt: ".ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﻥﺎﯾﺎﭘ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ §Yﻑﻼﺘﺋﺍ§!"
+
+ is_in_coalition_with: ".ﺖﺳﺍ §Hﺎﻫ[?global.ideology_groups^$INDEX$.GetTokenLocalizedKey]§! ﺎﺑ ﻑﻼﺘﺋﺍ ﺭﺩ"
+ is_in_coalition_with_NOT: ".ﺖﺴﯿﻧ §Hﺎﻫ[?global.ideology_groups^$INDEX$.GetTokenLocalizedKey]§! ﺎﺑ ﻑﻼﺘﺋﺍ ﺭﺩ"
+
+ coalition_stability_tooltip: ".ﺪﻨﻫﺩﯽﻣ ﻪﺋﺍﺭﺍ ﯽﻓﺎﺿﺍ §H$MODIFIER_POLITICAL_POWER_GAIN$§! ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﺖﯿﺑﻮﺒﺤﻣ ﺯﺍ $RIGHT|G%0$ ﻥﻮﻨﮐﺍ ﻑﻼﺘﺋﺍ ﯼﺎﮐﺮﺷ"
+
+ coalition_stability_pp_change: "§$COLOUR$[?global.ideology_groups^$INDEX$.GetTokenLocalizedKey]§! coalition partners now contribute [?coalition_stability_var|Y0%] of their party popularity to our $MODIFIER_POLITICAL_POWER_GAIN$."
+
+### At War Notice ###
+ has_scripted_peace: "ﻢﯿﺘﺴﻫ ﮓﻨﺟ ﻝﺎﺣ ﺭﺩ ﺎﻣ"
+ has_scripted_peace_desc: "- ﺖﺳﺍ ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﯽﺑﺎﯿﺘﺳﺩ ﻪﺑ ﻢﻤﺼﻣ ﻭ ﺖﺳﺍ ﮓﻨﺟ ﻝﺎﺣ ﺭﺩ ﺭﻮﺸﮐ\nﻪﮐ ﺖﺳﺍ ﯼﺰﯿﭼ ﻥﺁ ﺯﺍ ﺮﺗﻩﺪﻨﻨﮑﺷ ﯽﻤﮐ ﺎﻣ ﺖﻣﻭﺎﻘﻣ ﻻﺎﻤﺘﺣﺍ ﻪﭼﺮﮔﺍ\nﮏﯾ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﯾﺎﻫﮓﻨﺟ ﯼﺍﺮﺑ ﻦﯾﺍ :ﻪﺟﻮﺗ) .ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ\nﻻﺎﻤﺘﺣﺍ ﻭ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺎﻫﻥﺁ ﯼﺍﺮﺑ ﻩﺪﺷﺖﭙﯾﺮﮑﺳﺍ ﺢﻠﺻ ﺩﺍﺪﯾﻭﺭ\nﻝﺎﻌﻓ ﻻﺎﺑ ﻢﯿﻠﺴﺗ ﺪﺣ ﻦﯾﺍ ﻪﺑ ﻥﺪﯿﺳﺭ ﺯﺍ ﻞﺒﻗ ﯽﻠﯿﺧ ﺩﺍﺪﯾﻭﺭ\n(.ﺎﻤﺷ ﻉﻼﻃﺍ ﺖﻬﺟ ﻂﻘﻓ ،ﺩﻮﺷﯽﻣ"
+
+### Demobilisation ###
+ mobilisation_penalty_modifier: "ﺎﻫﺮﮑﺸﻟ ﺯﺎﺠﻣ ﺪﺣ ﺯﺍ ﺶﯿﺑ"
+
+ unit_limit_title: "ﻩﺪﺷﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﺮﮑﺸﻟ ﺮﺜﮐﺍﺪﺣ"
+
+ unit_limit_count: "[unit_limit_count_loc]"
+ unit_limit_count_disabled: "ﺩﻭﺪﺤﻣﺎﻧ"
+ unit_limit_count_above: "[?num_actual_divisions|R0]/[?max_divisions|Y0]"
+ unit_limit_count_equal: "[?num_actual_divisions|Y0]/[?max_divisions|Y0]"
+ unit_limit_count_below: "[?num_actual_divisions|G0]/[?max_divisions|Y0]"
+
+ unit_limit_law_bonus: "ﺎﻫﺮﮑﺸﻟ ﺖﯾﺩﻭﺪﺤﻣ"
+
+ unit_limit_bonus: "ﺎﻫﺮﮑﺸﻟ ﺖﯾﺩﻭﺪﺤﻣ"
+ unit_limit_bonus_tooltip: "$unit_limit_bonus$: $RIGHT|+=0$"
+
+ unit_limit_factor: "ﺎﻫﺮﮑﺸﻟ ﺖﯾﺩﻭﺪﺤﻣ"
+ unit_limit_factor_tooltip: "$unit_limit_factor$: $RIGHT|+=0%$"
+
+ unit_limit_subject_bonus: "ﺏﺎﺑﺭﺍ ﯼﺍﺮﺑ ﺮﮑﺸﻟ ﺖﯾﺩﻭﺪﺤﻣ ﻢﻬﺳ"
+
+ unit_limit_breakdown: "[unit_limit_breakdown]"
+ unit_limit_breakdown_default: "§Hﻩﺪﺷﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﺮﮑﺸﻟ ﺮﺜﮐﺍﺪﺣ§!\n[?uncapped_max_divisions|H0][unit_limit_reached_floor] :ﯽﻠﻌﻓ ﺮﺜﮐﺍﺪﺣ\n[unit_limit_base_value][unit_limit_core_population][unit_limit_noncore_population][unit_limit_states][unit_limit_factories][unit_limit_subject_bonus][unit_limit_additional_multipliers][unit_limit_faction_leader][unit_limit_factor]\n\n[unit_limit_base][unit_limit_economy_law][unit_limit_bonus][unit_limit_above_limit]:ﯽﻓﺎﺿﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ"
+
+ unit_limit_list_item: "\n   - "
+ unit_limit_list_item_detailed: "\n      - "
+
+ unit_limit_reached_floor_desc: "\n([?constant:unit_limits.base|H0] ﻞﻗﺍﺪﺣ ﻪﺑ ﺩﻭﺪﺤﻣ)"
+ unit_limit_base_value_desc: "\n[?base_units|G2] :ﻪﯾﺎﭘ ﺭﺍﺪﻘﻣ"
+ unit_limit_core_population_desc: "[?core_base|G2=] :ﻪﺘﺴﻫ ﺖﯿﻌﻤﺟ$unit_limit_list_item$"
+ unit_limit_noncore_population_desc: "[?non_core_base|G2=] :ﻪﺘﺴﻫﺮﯿﻏ ﺖﯿﻌﻤﺟ$unit_limit_list_item$"
+ unit_limit_states_desc: "[?num_owned_states|G0=] :ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ$unit_limit_list_item$"
+ unit_limit_factories_low_desc: "[?base_factories|R2=] :ﺎﻫﻪﻧﺎﺧﺭﺎﮐ $unit_limit_list_item$[?factory_delta|R0]/[?factory_cutoff|R0]"
+ unit_limit_factories_high_desc: "[?base_factories|G2=] :ﺎﻫﻪﻧﺎﺧﺭﺎﮐ $unit_limit_list_item$[?factory_delta|G0]/[?factory_cutoff|G0]"
+ unit_limit_subject_bonus_desc: "[?base_subjects|G2=][unit_limit_subject_bonus_breakdown] :§Hﻉﺎﺒﺗﺍ§!$unit_limit_list_item$"
+ unit_limit_subject_bonus_breakdown_desc: "$unit_limit_list_item_detailed$[?scope.GetNameWithFlag]: [?scope:divisions_from_subject|G2=][unit_limit_subject_bonus_breakdown]"
+ unit_limit_additional_multipliers_desc: "\n\n:ﯽﻓﺎﺿﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺏﺮﺿ"
+ unit_limit_faction_leader_desc: "[?constant:unit_limits.faction_leader_bonus|+=%0] :ﺡﺎﻨﺟ ﺮﺒﻫﺭ$unit_limit_list_item$"
+ unit_limit_factor_desc: "[?modifier@unit_limit_factor|=+0%] :ﯽﻠﻣ ﺕﺎﯿﺣﻭﺭ $unit_limit_list_item$£pol_idea"
+ unit_limit_base_desc: "[?constant:unit_limits.base|=+0] :ﻪﯾﺎﭘ$unit_limit_list_item$"
+ unit_limit_economy_law_desc: "$unit_limit_list_item$£pol_idea §H[?law.GetTokenLocalizedKey]§!: [?modifier@unit_limit_law_bonus|+=0]"
+ unit_limit_bonus_desc: "[?modifier@unit_limit_bonus|=+0] :ﯽﻠﻣ ﺕﺎﯿﺣﻭﺭ $unit_limit_list_item$£pol_idea"
+
+ unit_limit_above_limit_desc: "\n--------------\n$unit_limit_above_limit_text$"
+ unit_limit_above_limit_text: "§R.ﺖﺳﺍ ﻥﺎﻤﯾﺎﻫﺮﮑﺸﻟ ﺯﺍ ﯽﺧﺮﺑ ﻥﺩﺮﮐ ﻞﺤﻨﻣ ،ﺭﻮﺸﮐ ﺮﺑ ﺭﺎﺸﻓ ﺶﻫﺎﮐ ﯼﺍﺮﺑ ﻩﺍﺭ ﺎﻬﻨﺗ ﻭ ﻢﯾﺍﻪﺘﻓﺭ ﺮﺗﺍﺮﻓ ﺩﻮﺧ ﺖﯿﻓﺮﻇ ﺯﺍ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ§!\n\n$MODIFIER_ARMY_ORG_FACTOR$: [?mobilisation_penalty_var|+=%1]\n$MODIFIER_CONSUMER_GOODS_FACTOR$: [?mobilisation_penalty_var_positive|=%H1]\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: [?mobilisation_penalty_var|+=%]\n$MODIFIER_TRAINING_TIME_ARMY_FACTOR$: [?mobilisation_penalty_var_positive|-=%]\n$MODIFIER_LAND_REINFORCE_RATE$: [?mobilisation_penalty_var|+=%1]"
+
+ unit_limit_breakdown_desc: "[unit_limit_breakdown_desc]"
+ unit_limit_breakdown_desc_enabled: ".ﺩﻮﺷ ﻞﮑﺸﻣ ﺭﺎﭼﺩ ﺎﻫﻥﺁ ﻆﻔﺣ ﯼﺍﺮﺑ ﺶﯾﺎﻫﺖﺧﺎﺳﺮﯾﺯ ﻭ ﺩﺎﺼﺘﻗﺍ ﻪﮑﻧﺁ ﺯﺍ ﺶﯿﭘ ،ﺩﺭﺍﺩ ﺍﺭ ﯽﻣﺎﻈﻧ ﺮﮑﺸﻟ ﯽﺼﺨﺸﻣ ﺩﺍﺪﻌﺗ ﺯﺍ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯽﯾﺎﻧﺍﻮﺗ ﺎﻬﻨﺗ ﺭﻮﺸﮐ ﺮﻫ\n\n.ﺩﻮﺷﯽﻣ ﻪﺒﺳﺎﺤﻣ ﯽﻠﺒﻗ ﺩﺭﻮﻣ ﻭﺩ ﻪﺑ ﺖﺒﺴﻧ §Yﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺩﺍﺪﻌﺗ§! ﻭ §Yﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﺩﺍﺪﻌﺗ§! ،ﺭﻮﺸﮐ §Yﺖﯿﻌﻤﺟ§! ﺱﺎﺳﺍ ﺮﺑ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺖﺤﺗ ﯼﺎﻫﺪﺣﺍﻭ ﺩﺍﺪﻌﺗ ﺮﺜﮐﺍﺪﺣ\n\n.ﺩﻮﺷﯽﻣ ﻪﺒﺳﺎﺤﻣ ﻥﺎﮔﺪﻨﻨﮐﺖﮐﺮﺷ ﻪﻤﻫ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﻉﻮﻤﺠﻣ ﺯﺍ ﻪﯾﺎﭘ ﺮﯾﺩﺎﻘﻣ ،§Hﯽﻠﺧﺍﺩ ﯼﺎﻫﮓﻨﺟ§! ﺭﺩ"
+ unit_limit_breakdown_desc_disabled: ".ﺖﺳﺍ ﻩﺪﺷ ﻝﺎﻌﻓﺮﯿﻏ ﯼﺯﺎﺑ ﻦﯿﻧﺍﻮﻗ ﻂﺳﻮﺗ §Hﯽﻧﺎﺒﯿﺘﺸﭘ ﺖﺤﺗ ﯼﺎﻫﺮﮑﺸﻟ ﺮﺜﮐﺍﺪﺣ§!"
+
+### Tooltips ###
+ KR_party_pop_less_than: "[ROOT.GetRulingParty] ﯼﺍﺮﺑ ﺖﯾﺎﻤﺣ $RIGHT|%0Y$ ﺯﺍ ﺮﺘﻤﮐ"
+ KR_party_pop_more_than: "[ROOT.GetRulingParty] ﯼﺍﺮﺑ ﺖﯾﺎﻤﺣ $RIGHT|%0Y$ ﺯﺍ ﺮﺘﺸﯿﺑ"
+ is_ally_of_ROOT: "ﺖﺳﺍ [ROOT.GetNameDef] ﺪﺤﺘﻣ"
+ has_coalition_with: "ﺖﺳﺍ §H[?coalition_partner_to_check.GetTokenLocalizedKey]§! ﺎﺑ ﻑﻼﺘﺋﺍ ﺭﺩ"
+
+ KR_getting_faction_invite: ".ﻢﯾﺍﻩﺪﺷ ﺕﻮﻋﺩ ﺡﺎﻨﺟ ﮏﯾ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ"
+ KR_getting_faction_invite_NOT: ".§Rﻢﯾﺍﻩﺪﺸﻧ§! ﺕﻮﻋﺩ ﺡﺎﻨﺟ ﮏﯾ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ"
+
+### Decisions ###
+ generic_raise_stability: "[generic_raise_stability_text]"
+ generic_raise_stability_desc: "[generic_raise_stability_desc_text]"
+
+ generic_raise_stability_socialist: "ﻥﺍﺮﮔﺭﺎﮐ ﻂﯾﺍﺮﺷ ﺩﻮﺒﻬﺑ"
+ generic_raise_stability_socialist_desc: "ﺩﻮﺒﻬﺑ .ﺖﺳﺍ ﻥﻮﮔﺎﻧﻮﮔ ﺕﺍﺮﻄﺧ ﺯﺍ ﺮﭘ ﻭ ﺖﺨﺳ ﻪﻧﺎﺧﺭﺎﮐ ﺭﺩ ﺭﺎﮐ\nﺶﻫﺎﮐ ﺕﺪﻣﻩﺎﺗﻮﮐ ﺭﺩ ﺍﺭ ﯽﺟﻭﺮﺧ ،ﻪﻧﺎﺧﺭﺎﮐ ﻥﺍﺮﮔﺭﺎﮐ ﯼﺍﺮﺑ ﻂﯾﺍﺮﺷ\n.ﺩﺭﺍﺩ ﺍﺭ ﺶﺷﺯﺭﺍ ﻥﺁ ﺕﺪﻣﺪﻨﻠﺑ ﯼﺎﯾﺍﺰﻣ ﺎﻣﺍ ،ﺪﻫﺩﯽﻣ"
+
+ generic_raise_stability_liberal: "ﺎﻫﯼﺩﺍﺯﺁ ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ"
+ generic_raise_stability_liberal_desc: "ﯼﺰﯿﭼ ﻥﺁ ﻥﺩﺍﺩ ،ﺭﻮﺸﮐ ﺕﺎﺒﺛ ﺩﻮﺒﻬﺑ ﯼﺍﺮﺑ ﻩﺍﺭ ﻦﯾﺮﺗﻩﺩﺎﺳ ﺪﯾﺎﺷ\nﯼﺎﻫﻪﺤﻟﺎﺼﻣ ﯽﺧﺮﺑ ﻞﻣﺎﺷ ﺭﺎﮐ ﻦﯾﺍ .ﺪﻨﻫﺍﻮﺧﯽﻣ ﻡﺩﺮﻣ ﻪﮐ ﺪﺷﺎﺑ\nﺕﺎﻣﺍﺪﻗﺍ ﻦﯾﺍ ،ﻝﺁﻩﺪﯾﺍ ﺖﻟﺎﺣ ﺭﺩ ﺎﻣﺍ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺪﻨﯾﺎﺷﻮﺧﺎﻧ\nﯼﺭﺍﺮﻗﺮﺑ ﻥﺎﻣﺯ ﺎﺗ ﻡﺩﺮﻣ ﻥﺩﺮﮐ ﻡﺍﺭﺁ ﯼﺍﺮﺑ ﻭ ﺪﻨﺘﺴﻫ ﯽﺘﻗﻮﻣ ﺎﻬﻨﺗ\n.ﺪﻧﺍﻩﺪﺷ ﯽﺣﺍﺮﻃ ﻞﻣﺎﮐ ﻢﻈﻧ"
+
+ generic_raise_stability_conservative: "ﯽﺴﯿﻠﭘ ﺏﻮﮐﺮﺳ"
+ generic_raise_stability_conservative_desc: "ﺲﯿﻠﭘ ﯼﺎﻫﻭﺮﯿﻧ ﯼﺎﻫﺖﯾﺩﻭﺪﺤﻣ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﻩﺪﺷ ﺮﯿﮔﺍﺮﻓ ﯽﻤﻈﻧﯽﺑ\nﺩﻮﺧ ﻪﻔﯿﻇﻭ ﺎﺗ ﻢﯿﻫﺪﺑ ﻞﻤﻋ ﯼﺩﺍﺯﺁ ﺎﻫﻥﺁ ﻪﺑ ﻭ ﻢﯿﻫﺩ ﺶﻫﺎﮐ ﺍﺭ ﺩﻮﺧ\n.ﺪﻨﻫﺩ ﻡﺎﺠﻧﺍ ﻥﺎﻣﺮﺠﻣ ﻦﯾﺮﺗﺪﺑ ﯼﺮﯿﮕﺘﺳﺩ ﺭﺩ ﺍﺭ"
+
+ generic_raise_stability_authoritarian: "ﺶﺗﺭﺍ ﻡﺍﺰﻋﺍ"
+ generic_raise_stability_authoritarian_desc: "ﻞﻣﺎﮐ ﺏﻮﮐﺮﺳ ﻭ ﺶﺗﺭﺍ ﻡﺍﺰﻋﺍ ،ﺭﻮﺸﮐ ﺭﺩ ﯽﻤﻈﻧﯽﺑ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﻩﺍﺭ\n،ﺩﻮﺑ ﺪﻨﻫﺍﻮﺨﻧ ﻝﺎﺤﺷﻮﺧ ﺖﺑﺎﺑ ﻦﯾﺍ ﺯﺍ ﻪﻤﻫ ﻪﮐ ﺖﺳﺍ ﺖﺳﺭﺩ .ﺖﺳﺍ ﻥﺁ\n.ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺰﮕﯾﺎﺟ ﺎﻬﻨﺗ ﯽﻣﺎﻈﻧ ﺖﻣﻮﮑﺣ ﺕﺎﻗﻭﺍ ﯽﻫﺎﮔ ﺎﻣﺍ"
+
+ generic_raise_support: "[generic_raise_support_text]"
+ generic_raise_support_desc: "[generic_raise_support_desc_text]"
+
+ rally_public_support: "ﯽﻣﻮﻤﻋ ﺖﯾﺎﻤﺣ ﺐﻠﺟ"
+ rally_public_support_desc: "ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﻥﺎﯿﻣﺎﺣ ،ﯽﺘﻌﻨﺻ ﺖﯾﺎﻤﺣ ﻭ ﯽﺳﺎﯿﺳ ﺕﺭﺪﻗ ﯼﺭﺍﺪﻘﻣ ﺎﺑ\nﻊﺑﺎﻨﻣ ﻭ ﻥﺎﻣﺯ ﺭﺎﮐ ﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﺞﯿﺴﺑ ﻥﺎﻤﻧﺎﻣﺭﺁ\n.ﺪﺸﺨﺑﯽﻣ ﺩﻮﺒﻬﺑ ﺍﺭ ﺎﻣ ﯽﺳﺎﯿﺳ ﻩﺎﮕﯾﺎﺟ ﺕﺪﻣﺯﺍﺭﺩ ﺭﺩ ﺎﻣﺍ ،ﺩﺮﺑﯽﻣ"
+
+ solidify_control: "ﻝﺮﺘﻨﮐ ﻢﯿﮑﺤﺗ"
+ solidify_control_desc: "ﺭﺩ ﻊﺑﺎﻨﻣ ﻭ ﺎﺠﻨﯾﺍ ﺭﺩ ﯽﺳﺎﯿﺳ ﺕﺭﺪﻗ ﺯﺍ ﻪﻧﺍﺪﻨﻤﺷﻮﻫ ﻩﺩﺎﻔﺘﺳﺍ ﺎﺑ\nﺪﯾﺎﺷ ؛ﻢﯾﺭﺍﺩﯽﻣﺮﺑ ﻥﺎﯿﻣ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﯽﺳﺎﯿﺳ ﻊﻧﺍﻮﻣ ،ﺎﺠﻧﺁ\nﺎﻫﻥﺁ ﺯﺍ ﯽﺧﺮﺑ ﻑﺬﺣ ﯽﺘﺣ ﺎﻣﺍ ،ﻢﯿﻨﮐ ﻑﺬﺣ ﺍﺭ ﺎﻫﻥﺁ ﻪﻤﻫ ﻢﯿﻧﺍﻮﺘﻧ\nﺕﺪﻣﺯﺍﺭﺩ ﺭﺩ ﺍﺭ ﺎﻣ ﯽﺳﺎﯿﺳ ﺕﺭﺪﻗ ﻭ ﻩﺩﺮﮐ ﺭﺍﻮﻤﻫ ﺍﺭ ﺎﻣ ﺮﯿﺴﻣ\n.ﺪﺸﺨﺑﯽﻣ ﺩﻮﺒﻬﺑ"
+
+ restructure_supply_system: "ﻦﻫﺁﻩﺍﺭ ﻢﺘﺴﯿﺳ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ restructure_supply_system_desc: "ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻦﻫﺁﻩﺍﺭ ﻥﺍﺮﮔﺭﺎﮐ ﻭ ﯽﻧﺎﻤﺘﺧﺎﺳ ﺢﻟﺎﺼﻣ ﺮﯿﺴﻣ ﺮﯿﯿﻐﺗ ﺎﺑ\nﺯﺍ ﯽﺧﺮﺑ ﺩﺍﺪﺘﻣﺍ ﺭﺩ ﺖﻗﻮﻣ ﯽﺗﺎﮐﺭﺍﺪﺗ ﺭﺎﺒﻧﺍ ﯽﻤﮐ ﺩﺍﺪﻌﺗ ﺖﻋﺮﺳ ﻪﺑ\nﺭﺍﺪﯾﺎﭘ ﺭﺎﮐ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺩﻮﺧ ﻦﻫﺁﻩﺍﺭ ﻁﻮﻄﺧ\n.ﺖﺴﯿﻧ\n\n§Rﺰﮐﺮﻣ 3 ﺯﺍ ﺶﯿﺑ ﺮﮔﺍ .ﺖﺳﺍ ﺫﺎﺨﺗﺍ ﻞﺑﺎﻗ ﺭﺎﺑ ﮏﯾ ﺎﻬﻨﺗ ﻢﯿﻤﺼﺗ ﻦﯾﺍ§!\n§R.ﺖﻓﺭ ﺪﻫﺍﻮﺧ ﻦﯿﺑ ﺯﺍ ﺵﺍﺩﺎﭘ ﻦﯾﺍ ،ﺪﯾﺯﺎﺴﺑ ﯽﻓﺎﺿﺍ ﯽﺗﺎﮐﺭﺍﺪﺗ§!"
+
+ debug_decisions: "ﮒﺎﺒﯾﺩ ﺕﺎﻤﯿﻤﺼﺗ"
+ turn_off_plpc_debug: "ﻦﮑﯾﺯﺎﺑ ﺖﯾﺍﺪﻫ ﺖﺤﺗ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﻥﺩﺮﮐ ﺵﻮﻣﺎﺧ"
+ turn_off_plpc_debug_desc: "ﻦﮑﯾﺯﺎﺑ ﺖﯾﺍﺪﻫ ﺖﺤﺗ ﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﺖﻗﻮﻣ ﺭﻮﻃ ﻪﺑ ﻪﻨﯾﺰﮔ ﻦﯾﺍ\nﻪﺑ ﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﻪﮐ ﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ -- ﺪﻨﮐﯽﻣ ﻝﺎﻌﻓﺮﯿﻏ ﺍﺭ\nﯼﺎﻫﺭﻮﺸﮐ ،ﺪﺷﺎﺑ ﺮﯿﮔﺭﺩ ﯽﻨﮑﯾﺯﺎﺑ ﺮﮔﺍ ﻭ ﺪﻧﻭﺭﯽﻣ ﺶﯿﭘ ﯼﺩﺎﻋ ﻝﺍﻭﺭ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺨﻧ ﺝﺭﺎﺧ ﺲﻧﺍﺮﻔﻨﮐ ﺯﺍ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ"
+ turn_on_plpc_debug: "ﻦﮑﯾﺯﺎﺑ ﺖﯾﺍﺪﻫ ﺖﺤﺗ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﻥﺩﺮﮐ ﻦﺷﻭﺭ"
+ turn_on_plpc_debug_desc: "ﻦﮑﯾﺯﺎﺑ ﺖﯾﺍﺪﻫ ﺖﺤﺗ ﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﯼﺩﺎﻋ ﺩﺮﮑﻠﻤﻋ ﻪﻨﯾﺰﮔ ﻦﯾﺍ\n،ﺪﺷﺎﺑ ﺮﯿﮔﺭﺩ ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﯽﻨﮑﯾﺯﺎﺑ ﺮﮔﺍ .ﺪﻨﮐﯽﻣ ﯽﺑﺎﯾﺯﺎﺑ ﺍﺭ\nﺪﻨﻫﺍﻮﺧ ﺝﺭﺎﺧ ﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﺯﺍ ﻪﺸﯿﻤﻫ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﯼﺎﻫﺭﻮﺸﮐ\n.ﺪﺷ"
+ KR_player_leads_conferences: "§Gﻦﺷﻭﺭ§! ﻭ ﻝﺎﻌﻓ ﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﯼﺍﺮﺑ §Yﻦﮑﯾﺯﺎﺑ ﺖﯾﻮﻟﻭﺍ§! ﯼﺯﺎﺑ ﻥﻮﻧﺎﻗ\nﺖﺳﺍ "
+ KR_plpc_disable_tt: "§Rﺵﻮﻣﺎﺧ§! ﺖﻗﻮﻣ ﺭﻮﻃ ﻪﺑ §Yﻦﮑﯾﺯﺎﺑ ﺖﯾﻮﻟﻭﺍ§! ﯼﺯﺎﺑ ﻥﻮﻧﺎﻗ\nﺪﺷ ﺪﻫﺍﻮﺧ "
+ KR_plpc_enable_tt: "§Gﻦﺷﻭﺭ§! ﻩﺭﺎﺑﻭﺩ §Yﻦﮑﯾﺯﺎﺑ ﺖﯾﻮﻟﻭﺍ§! ﯼﺯﺎﺑ ﻥﻮﻧﺎﻗ\nﺪﺷ ﺪﻫﺍﻮﺧ "
+ KR_plpc_turned_off: "§Rﺵﻮﻣﺎﺧ§! ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣﺍ ﺖﺳﺍ ﻝﺎﻌﻓ ﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﯼﺍﺮﺑ §Yﻦﮑﯾﺯﺎﺑ ﺖﯾﻮﻟﻭﺍ§! ﯼﺯﺎﺑ ﻥﻮﻧﺎﻗ\nﺪﺷﺎﺑﯽﻣ "
+ stt_highlight_states: "ﻩﺪﺷ ﯼﺭﺍﺬﮔﺖﻣﻼﻋ ﯼﺎﻫﺖﻟﺎﯾﺍ"
+ AI_dont_spend_PP: "ﺪﻨﮐﯽﻤﻧ ﺝﺮﺧ (PP) ﯽﺳﺎﯿﺳ ﺕﺭﺪﻗ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ"
+
+### Modifiers ###
+ generic_development_efforts_modifier: "ﻪﻌﺳﻮﺗ ﯼﺎﻫﺵﻼﺗ"
+ generic_development_efforts_modifier_desc: "ﯼﺎﻫﺵﻼﺗ ﺯﺍ [ROOT.GetAdjective] ﺖﻟﻭﺩ ،ﯽﻠﻣ ﯽﺘﺧﺎﺳﺮﯾﺯ ﺡﺮﻃ ﮏﯾ ﺯﺍ ﯽﺸﺨﺑ ﻥﺍﻮﻨﻋ ﻪﺑ\nﻪﮐ ﻑﺪﻫ ﻦﯾﺍ ﺎﺑ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﺭﺩ ﻩﺪﻤﻋ ﯼﺍﻪﻌﺳﻮﺗ\n.ﺪﻨﮐ ﺮﺗﮏﯾﺩﺰﻧ ﯽﺘﻌﻨﺻ ﯼﺍﻩﺪﻨﯾﺁ ﻪﺑ ﺍﺭ ﺭﻮﺸﮐ"
+
+##################
+### Ideologies ###
+##################
+
+### Names ###
+ totalist: "ﺖﺴﯿﻟﺎﺗﻮﺗ"
+ syndicalist: "ﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ"
+ radical_socialist: "ﻝﺎﮑﯾﺩﺍﺭ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ social_democrat: "ﺕﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ"
+ social_liberal: "ﻝﺍﺮﺒﯿﻟ ﻝﺎﯿﺳﻮﺳ"
+ market_liberal: "ﺭﺍﺯﺎﺑ ﻝﺍﺮﺒﯿﻟ"
+ social_conservative: "ﯽﻋﺎﻤﺘﺟﺍ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+ authoritarian_democrat: "ﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﺕﺍﺮﮐﻮﻣﺩ"
+ paternal_autocrat: "ﯼﺭﺪﭘ ﻪﻣﺎﮐﺩﻮﺧ"
+ national_populist: "ﯽﻠﻣ ﺖﺴﯿﻟﻮﭘﻮﭘ"
+
+### Names Coloured ###
+ totalist_coloured: "§oﺖﺴﯿﻟﺎﺗﻮﺗ§!"
+ syndicalist_coloured: "§rﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ§!"
+ radical_socialist_coloured: "§Rﻝﺎﮑﯾﺩﺍﺭ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ§!"
+ social_democrat_coloured: "§Sﺕﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ§!"
+ social_liberal_coloured: "§lﯽﻋﺎﻤﺘﺟﺍ ﻝﺍﺮﺒﯿﻟ§!"
+ market_liberal_coloured: "§mﺭﺍﺯﺎﺑ ﻝﺍﺮﺒﯿﻟ§!"
+ social_conservative_coloured: "§cﯽﻋﺎﻤﺘﺟﺍ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ§!"
+ authoritarian_democrat_coloured: "§aﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﺕﺍﺮﮐﻮﻣﺩ§!"
+ paternal_autocrat_coloured: "§Pﺭﻻﺎﺳﺭﺪﭘ ﻪﻣﺎﮐﺩﻮﺧ§!"
+ national_populist_coloured: "§nﯽﻠﻣ ﺖﺴﯿﻟﻮﭘﻮﭘ§!"
+
+### Nouns ###
+ totalist_noun: "ﻢﺴﯿﻟﺎﺗﻮﺗ"
+ syndicalist_noun: "ﻢﺴﯿﻟﺎﮑﯾﺪﻨﺳ"
+ radical_socialist_noun: "ﻝﺎﮑﯾﺩﺍﺭ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ"
+ social_democrat_noun: "ﯽﺳﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ"
+ social_liberal_noun: "ﯽﻋﺎﻤﺘﺟﺍ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ"
+ market_liberal_noun: "ﺭﺍﺯﺎﺑ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ"
+ social_conservative_noun: "ﯽﻋﺎﻤﺘﺟﺍ ﯼﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+ authoritarian_democrat_noun: "ﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﯽﺳﺍﺮﮐﻮﻣﺩ"
+ paternal_autocrat_noun: "ﺭﻻﺎﺳﺭﺪﭘ ﯽﮕﻣﺎﮐﺩﻮﺧ"
+ national_populist_noun: "ﯽﻠﻣ ﻢﺴﯿﻟﻮﭘﻮﭘ"
+
+### Ideology Grouping ###
+ kr_government_grouping: "ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﻩﻭﺮﮔ"
+ totalist_desc: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ syndicalist_desc: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ radical_socialist_desc: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ social_democrat_desc: "ﻝﺍﺮﺒﯿﻟ"
+ social_liberal_desc: "ﻝﺍﺮﺒﯿﻟ"
+ market_liberal_desc: "ﻝﺍﺮﺒﯿﻟ"
+ social_conservative_desc: "ﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+ authoritarian_democrat_desc: "ﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+ paternal_autocrat_desc: "ﺍﺮﮔﺶﻨﮐﺍﻭ"
+ national_populist_desc: "ﺍﺮﮔﺶﻨﮐﺍﻭ"
+
+### Subtype Descriptions ###
+ totalist_subtype_desc: "ﻒﻠﺘﺨﻣ ﯼﺎﻫﻪﺧﺎﺷ ﺯﺍ ﻪﮐ ﺖﺳﺍ ﯽﯾﺎﻫﺖﻟﻭﺩ ﯼﺍﺮﺑ ﯽﺣﻼﻄﺻﺍ ﻢﺴﯿﻟﺎﺗﻮﺗ\nﻡﺎﻬﻟﺍ ﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﺕﺪﺷﻪﺑ ﺎﯾ ﻭﺮﺸﯿﭘ ،ﻩﺍﻮﺧﺖﯿﻣﺎﻤﺗ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ\nﻩﺪﺷ ﻪﺘﻓﺮﮔ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺍﺮﮔﯽﻠﻣ ﺏﺍﺰﺣﺍ ﺯﺍ ﻡﺎﻧ ﻦﯾﺍ .ﺪﻧﺍﻪﺘﻓﺮﮔ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ ؛ﺪﻧﺪﻣﺁ ﻢﻫ ﺩﺮﮔ ﺖﺴﯿﻟﺎﺗﻮﺗ ﺭﻮﺸﻨﻣ ﯼﺎﻀﻣﺍ ﯼﺍﺮﺑ ﻪﮐ\nﺎﺑ ﺰﯿﻧ ﻥﺎﻬﺟ ﺮﺳﺍﺮﺳ ﺭﺩ ﺮﮕﯾﺩ ﯼﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺶﺒﻨﺟ\nﺰﯿﻧ ﻥﺎﺷﺩﻮﺧ ﯽﺘﯾﺎﺿﺭﺎﻧ ﺚﻋﺎﺑ ﯽﻫﺎﮔ ﻪﮐ ،ﺪﻧﺍﻩﺪﺷ ﻂﺒﺗﺮﻣ ﺎﻫﻥﺁ\n.ﺖﺳﺍ ﻩﺩﻮﺑ"
+ syndicalist_subtype_desc: "ﯽﻠﻣﺎﮑﺗ ؛ﺖﺳﺍ ﻥﺎﻬﺟ ﺭﺩ ﻭﺮﺸﯿﭘ ﯽﺑﻼﻘﻧﺍ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﻢﺴﯿﻟﺎﮑﯾﺪﻨﺳ\nﺰﮐﺮﻤﺗ ﺎﻫﻪﯾﺩﺎﺤﺗﺍ ﺮﺑ ﻪﮐ ﯽﻤﯾﺪﻗ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﻥﺎﯾﺮﺟ ﺯﺍ\nﯽﺘﻣﻮﮑﺣ ﻢﺘﺴﯿﺳ ﮏﯾ ﻪﺑ ﻢﯿﻘﺘﺴﻣ ﺶﻨﮐ ﯽﺷﺭﻮﺷ ﻞﮑﺷ ﮏﯾ ﺯﺍ ﻭ ﺪﻨﺘﺷﺍﺩ\nﺐﻠﻏﺍ ﻪﮐ ﻥﺭﺪﻣ ﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﻧﺪﺷ ﻞﯾﺪﺒﺗ\nﺯﺍ ،ﺪﻨﺘﺴﻫ ﻪﻧﺎﻫﺍﻮﺧﯼﺩﺍﺯﺁ ﻭ ﯽﺘﻌﻨﺻ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ﺯﺍ ﯽﺒﯿﮐﺮﺗ\n،ﺪﻧﺮﯿﮔﯽﻣ ﻡﺎﻬﻟﺍ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻭ ﻪﺴﻧﺍﺮﻓ ﺭﺩ ﻡﺎﮕﺸﯿﭘ ﯼﺎﻫﻢﺘﺴﯿﺳ\nﻪﺑ ﺰﯿﻧ ﺍﺭ ﺩﻮﺧ ﯽﻣﻮﺑ ﺎﯾ ﺪﯾﺪﺟ ﯼﺎﻫﻩﺪﯾﺍ ﺎﻫﻥﺁ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﭼﺮﮔﺍ\n.ﺪﻧﺮﯿﮔﯽﻣ ﺭﺎﮐ"
+ radical_socialist_subtype_desc: "ﯽﺑﻼﻘﻧﺍ ﯼﺍﺮﮔﭗﭼ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯼﺍﻩﺩﺮﺘﺴﮔ ﻒﯿﻃ ﻝﺎﮑﯾﺩﺍﺭ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ\nﯼﺎﻫﺭﺎﺘﺧﺎﺳ ﺭﺩ ﯽﺳﺎﯿﺳ ﯽﺒﻠﻃﺡﻼﺻﺍ ﺎﻫﺡﺎﻨﺟ ﻦﯾﺍ .ﺩﺮﯿﮔﯽﻣ ﺮﺑ ﺭﺩ ﺍﺭ\nﺩﺭ ﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﺮﯿﯿﻐﺗ ﯽﯾﺎﻬﻧ ﺭﺍﺰﺑﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺍﺮﮔﺶﻨﮐﺍﻭ\nﺭﺩ ﺖﺳﺍ ﻦﮑﻤﻣ ﻝﺎﮑﯾﺩﺍﺭ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ﻉﻮﻨﺘﻣ ﯼﺎﻫﺶﯾﺍﺮﮔ .ﺪﻨﻨﮐﯽﻣ\nﻞﯾﺎﻤﺗ ﺭﺩ ﯽﮕﻤﻫ ﺎﻣﺍ ،ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯼﺮﯿﮕﻤﺸﭼ ﯼﺎﻫﺕﻭﺎﻔﺗ ﺎﻫﺭﻭﺎﺑ\nﻦﻬﮐ ﻢﻈﻧ ﻪﭽﻧﺁ ﺯﺍ ﺕﻭﺎﻔﺘﻣ ﻼﻣﺎﮐ ﯼﺍﻩﺪﻨﯾﺁ ﻥﺪﯾﺩ ﯼﺍﺮﺑ ﮎﺮﺘﺸﻣ\n.ﺪﻧﺭﺍﺩ ﮎﺍﺮﺘﺷﺍ ،ﺩﺍﺩﯽﻣ ﻪﺋﺍﺭﺍ"
+ social_democrat_subtype_desc: "ﻂﺳﻮﺗ ﻪﮐ ﺖﺳﺍ ﯽﻔﻠﺘﺨﻣ ﯼﺎﻫﺖﻟﻭﺩ ﻩﺪﻨﯾﺎﻤﻧ ﯽﺳﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ\nﻪﺑ ﯽﺗﺍﺫ ﺯﺎﯿﻧ ﺎﻫﻥﺁ .ﺪﻧﻮﺷﯽﻣ ﯼﺮﺒﻫﺭ ﺐﻠﻃﺡﻼﺻﺍ ﯼﺍﺮﮔﭗﭼ ﯼﺎﻫﻩﻭﺮﮔ\nﺩﺭ ﺍﺭ ﺩﻮﺧ ﻑﺍﺪﻫﺍ ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ ﺰﯿﻣﺁﺖﻧﻮﺸﺧ ﯽﺗﺎﻘﺒﻃ ﻩﺯﺭﺎﺒﻣ\nﺩﻮﺧ ﺮﺗﻝﺎﮑﯾﺩﺍﺭ ﻥﺎﯾﺎﺘﻤﻫ ﺎﺑ ﺮﯿﺴﻣ ﻦﯾﺍ ﺭﺩ ﯽﻫﺎﮔ ﻭ ﺪﻨﻨﮐﯽﻣ\nﺮﯿﯿﻐﺗ ﺭﺎﺘﺳﺍﻮﺧ ،ﻥﺁ ﯼﺎﺟ ﻪﺑ ﺎﻫﻥﺁ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﻧﻮﺷﯽﻣ ﺮﯿﮔﺭﺩ\n،ﻡﻭﺰﻟ ﺕﺭﻮﺻ ﺭﺩ ﻪﭼﺮﮔﺍ ،ﺪﻨﺘﺴﻫ ﯼﺃﺭ ﯼﺎﻫﻕﻭﺪﻨﺻ ﻖﯾﺮﻃ ﺯﺍ\n.ﺪﻨﺘﺴﯿﻧ ﻝﻮﻤﻌﻣﺮﯿﻏ ﺰﯿﻧ ﻒﯿﻃ ﻦﯾﺍ ﻥﻮﯿﺑﻼﻘﻧﺍ"
+ social_liberal_subtype_desc: "ﯽﺘﻣﻮﮑﺣ ﯼﺎﻫﮏﺒﺳ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻩﺪﻨﻫﺩﺏﺎﺗﺯﺎﺑ ﯽﻋﺎﻤﺘﺟﺍ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ\nﺩﺍﺩﺭﺍﺮﻗ ﺭﺩ ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ ﺐﻠﻏﺍ ﻪﮐ ﺖﺳﺍ ﻭﺮﺸﯿﭘ ﻝﺍﺮﺒﯿﻟ ﺖﻨﺳ\nﺵﻼﺗ ﻡﺩﺮﻣ ﻩﺪﻨﯾﺍﺰﻓ ﺕﺎﺒﻟﺎﻄﻣ ﻪﺑ ﯽﯾﻮﮕﺨﺳﺎﭘ ﺖﻬﺟ ﯽﻋﺎﻤﺘﺟﺍ\nﻭ ﯽﺳﺎﯿﺳ ﺕﺎﺣﻼﺻﺍ ﻖﯾﺮﻃ ﺯﺍ ﺪﻧﺭﺍﺩ ﻞﯾﺎﻤﺗ ﺎﻫﺖﻟﻭﺩ ﻦﯾﺍ .ﺪﻨﻨﮐﯽﻣ\n،ﺪﻨﻨﮐ ﺰﮐﺮﻤﺗ ﯽﻧﺪﻣ ﯼﺎﻫﯼﺩﺍﺯﺁ ﺯﺍ ﺖﻇﺎﻔﺣ ﺎﯾ ﺵﺮﺘﺴﮔ ﺮﺑ ﯼﺩﺎﺼﺘﻗﺍ\n.ﺖﺳﺍ ﺕﻭﺎﻔﺘﻣ ﺮﮕﯾﺩ ﺭﻮﺸﮐ ﻪﺑ ﯼﺭﻮﺸﮐ ﺯﺍ ﺎﻫﻥﺁ ﻑﺍﺪﻫﺍ ﺪﻨﭼﺮﻫ"
+ market_liberal_subtype_desc: "ﻭ ﺪﻧﺍﻩﺪﺷ ﻖﺘﺸﻣ ﮏﯿﺳﻼﮐ ﻢﺴﯿﻟﺍﺮﺒﯿﻟ ﺯﺍ ﺭﺍﺯﺎﺑ ﻝﺍﺮﺒﯿﻟ ﯼﺎﻫﺖﻟﻭﺩ\nﺎﺑ ﻪﺘﺳﺩ ﻦﯾﺍ .ﺪﻧﺭﺍﺩ ﯼﺮﮕﻨﺷﻭﺭ ﺮﺼﻋ ﻒﻠﺘﺨﻣ ﯼﺎﻫﻪﻔﺴﻠﻓ ﺭﺩ ﻪﺸﯾﺭ\nﯽﺑﺎﺨﺘﻧﺍ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﻻﻮﻤﻌﻣ ﻭ ﯼﺩﺮﻓ ﯼﺩﺍﺯﺁ ﺱﺪﻘﺗ ﺞﯾﻭﺮﺗ\nﯼﺎﻫﻝﺍﺮﺒﯿﻟ ﻪﻠﻤﺟ ﺯﺍ ﺎﻫﻩﻭﺮﮔ ﺯﺍ ﯼﺍﻩﺩﺮﺘﺴﮔ ﻒﯿﻃ ،ﺩﺍﺯﺁ ﺕﺭﺎﺠﺗ ﻭ\nﺭﺩ ﺍﺭ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯼﺎﻫﻝﺍﺮﺒﯿﻟ ﻭ ﯽﻠﻣ ﯼﺎﻫﻝﺍﺮﺒﯿﻟ ،ﺩﺍﺯﺁ ﺭﺍﺯﺎﺑ\n.ﺩﺮﯿﮔﯽﻣ ﺮﺑ"
+ social_conservative_subtype_desc: "ﺭﺩ ﺍﺭ ﯽﮑﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﯽﻋﺎﻤﺘﺟﺍ ﯼﺭﺎﮐﻪﻈﻓﺎﺤﻣ\nﯽﺘﻨﺳ ﯼﺎﻫﺵﺯﺭﺍ ﺖﯾﻮﻘﺗ ﺎﯾ ﺖﯾﺎﻤﺣ ،ﻆﻔﺣ ﻝﺎﺒﻧﺩ ﻪﺑ ﻪﮐ ﺩﺮﯿﮔﯽﻣ ﺮﺑ\nﻪﺑ ﻥﺁ ﻥﺍﻭﺮﯿﭘ .ﺪﻨﺘﺴﻫ ﺮﯿﻐﺘﻣ ﻂﯾﺍﺮﺷ ﺎﺑ ﻪﻬﺟﺍﻮﻣ ﺭﺩ ﺩﻮﺧ ﻡﺩﺮﻣ\nﯽﺳﺍﺮﮐﻮﻣﺩ ﻭ ﻥﻮﻧﺎﻗ ﺖﯿﻤﮐﺎﺣ ﺯﺍ ﺎﻣﻮﻤﻋ ﻭ ﺪﻨﺘﺴﯿﻧ ﺍﺮﮔﺶﻨﮐﺍﻭ ﺕﺪﺷ\nﺎﺑ ﻪﮐ ﺍﺭ ﯽﺠﯾﺭﺪﺗ ﻭ ﻩﺪﯿﺠﻨﺳ ﺕﺍﺮﯿﯿﻐﺗ ﺪﻨﻠﯾﺎﻣ ﻭ ﺪﻨﻨﮐﯽﻣ ﺖﯾﺎﻤﺣ\n.ﺪﻨﻨﮐ ﻝﺎﺒﻧﺩ ،ﺖﺳﺍ ﻮﺴﻤﻫ ﻥﺎﺷﯽﺳﺎﯿﺳ ﯼﺎﻫﻢﺘﺴﯿﺳ ﺭﺩ ﺎﻫﻥﺁ ﺕﺎﯿﻗﻼﺧﺍ"
+ authoritarian_democrat_subtype_desc: "ﯼﺎﻫﻢﺘﺴﯿﺳ ﺯﺍ ﯼﺍﻩﺩﺮﺘﺴﮔ ﻒﯿﻃ ﻩﺪﻨﻨﮐﻒﯿﺻﻮﺗ ﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﯽﺳﺍﺮﮐﻮﻣﺩ\nﯼﺎﻫﻩﻭﺮﮔ ﻭ ﺪﻨﻤﺗﺭﺪﻗ ﯼﺎﻫﻩﺮﻬﭼ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﯽﺑﺎﺨﺘﻧﺍﻪﻤﯿﻧ ﯽﺘﻣﻮﮑﺣ\nﺩﺍﺯﺁ ﻪﻨﻨﻘﻣ ﻩﻮﻗ ﮏﯾ ﺮﻫﺎﻇ ﻖﯾﺮﻃ ﺯﺍ ﻪﮐ ﺩﻮﺷﯽﻣ ﺺﺨﺸﻣ ﯽﻌﻔﻧﯼﺫ\nﺩﺎﻘﺘﻋﺍ ﻪﺠﯿﺘﻧ ﻦﯾﺍ ﯽﻫﺎﮔ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ\nﻦﯾﺍ ﺮﮕﯾﺩ ﻊﻗﺍﻮﻣ ﺭﺩ ،ﺖﺳﺍ ﯽﯾﺍﺮﮔﻞﻤﻋ ﺎﻓﺮﺻ ﺎﯾ ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ\nﯽﻟﺎﻘﺘﻧﺍ ﺎﯾ ﻒﯿﻌﺿ ﯽﺗﺎﺑﺎﺨﺘﻧﺍ ﯼﺎﻫﺩﺎﻬﻧ ﻞﯿﻟﺩ ﻪﺑ ﯽﺳﺎﯿﺳ ﺭﺎﺘﺧﺎﺳ\n.ﺖﺳﺍ ﻩﺪﻣﺁ ﺪﯾﺪﭘ"
+ paternal_autocrat_subtype_desc: "ﮏﯾ ،ﺪﺷﺎﺑ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﮏﯾ ﻪﮑﻧﺁ ﺯﺍ ﺶﯿﺑ ﺐﻠﻏﺍ ﺭﻻﺎﺳﺭﺪﭘ ﯽﮕﻣﺎﮐﺩﻮﺧ\nﺎﺘﺣﺍﺮﺻ ﯽﻫﺎﮔ ﺭﻻﺎﺳﺭﺪﭘ ﻪﻣﺎﮐﺩﻮﺧ ﯼﺎﻫﺖﻟﻭﺩ ﻭ ﺖﺳﺍ ﺮﮑﻓ ﺯﺮﻃ\nﺐﻠﻏﺍ ﻪﮐ ﻢﺘﺴﯿﺳ ﻦﯾﺍ .ﺪﻨﻨﮐﯽﻣ ﻡﻮﮑﺤﻣ ﺍﺭ ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﯽﯾﺍﺮﮔﺏﺰﺣ\nﺎﯾ ﻝﺍﺮﻧﮊ ،ﻩﺎﺷﺩﺎﭘ ﺪﻨﻧﺎﻣ ﺪﻨﻣﺩﺮﺧ ﻭ ﯼﻮﻗ ﺮﺒﻫﺭ ﮏﯾ ﺭﺎﺘﺳﺍﻮﺧ\nﻪﻧﺎﯾﻮﺟﻪﻄﻠﺳ ﺖﯿﻫﺎﻣ ،ﺖﺳﺍ ﻡﺩﺮﻣ ﺖﯾﺍﺪﻫ ﻭ ﺖﻈﻓﺎﺤﻣ ﯼﺍﺮﺑ ﯽﻧﺎﺣﻭﺭ\nﻪﺘﺷﺍﺩ ﺫﻮﻔﻧ ﺎﻫﻩﺩﻮﺗ ﺮﺑ ﺖﺳﺍ ﻪﺘﺴﻧﺍﻮﺗ ﻭ ﻩﺩﺮﮐ ﻆﻔﺣ ﺍﺭ ﺩﻮﺧ\n.ﺪﺷﺎﺑ"
+ national_populist_subtype_desc: "ﯼﺍﺮﮔﺖﺳﺍﺭ ﯼﺎﻫﺶﺒﻨﺟ ﯽﻗﻼﺗ ﻝﻮﺼﺤﻣ ﯽﻠﻣ ﻢﺴﯿﻟﻮﭘﻮﭘ\nﺮﯿﯿﻐﺗ ﻝﺎﺣ ﺭﺩ ﯼﺎﯿﻧﺩ ﺭﺩ (ﺍﺮﮔﯽﻠﻣ ﻕﻮﻓ) ﺖﺴﯿﻟﺎﻧﻮﯿﺳﺎﻧﺍﺮﺘﻟﻭﺍ\nﺯﺍ ﯼﺮﯿﮔﻩﺮﻬﺑ ﻝﺎﺒﻧﺩ ﻪﺑ ﻪﮐ ﺪﻨﮐﯽﻣ ﻒﯿﺻﻮﺗ ﺍﺭ ﯽﯾﺎﻫﺖﻟﻭﺩ ﻭ ﺖﺳﺍ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﻨﺘﺴﻫ ﻝﺎﮑﯾﺩﺍﺭ ﺐﻠﻏﺍ ﻑﺍﺪﻫﺍ ﯼﺍﺮﺑ ﻡﺩﺮﻣ ﯼﮊﺮﻧﺍ\nﺯﺍ ﻭ ﺪﻨﺘﺴﻫ ﺎﻨﺘﻋﺍﯽﺑ ﯽﺘﻨﺳ ﯽﺳﺍﺮﮐﻮﻣﺩ ﻪﺑ ﺖﺒﺴﻧ ﺐﻠﻏﺍ ﻪﮐ ﺎﻫﻥﺁ\nﻞﺣ ﯼﺍﺮﺑ ،ﺪﻧﺮﺑﯽﻣ ﻩﺮﻬﺑ ﻢﮐﺎﺣ ﺕﻼﯿﮑﺸﺗ ﻪﺑ ﺖﺒﺴﻧ ﯽﻣﻮﻤﻋ ﯽﺘﯾﺎﺿﺭﺎﻧ\n.ﺪﻧﺭﻭﺁﯽﻣ ﯼﻭﺭ ﯽﻃﺎﻘﺘﻟﺍ ﺕﺎﻣﺎﻬﻟﺍ ﻪﺑ ﯽﻠﺻﺍ ﻞﺋﺎﺴﻣ"
+
+### Drift ###
+ totalist_drift: "ﺖﺴﯿﻟﺎﺗﻮﺗ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ syndicalist_drift: "ﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ radical_socialist_drift: "ﻝﺎﮑﯾﺩﺍﺭ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ social_democrat_drift: "ﺕﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ social_liberal_drift: "ﯽﻋﺎﻤﺘﺟﺍ ﻝﺍﺮﺒﯿﻟ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ market_liberal_drift: "ﺭﺍﺯﺎﺑ ﻝﺍﺮﺒﯿﻟ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ social_conservative_drift: "ﯽﻋﺎﻤﺘﺟﺍ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ authoritarian_democrat_drift: "ﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﺕﺍﺮﮐﻮﻣﺩ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ paternal_autocrat_drift: "ﺭﻻﺎﺳﺭﺪﭘ ﻪﻣﺎﮐﺩﻮﺧ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+ national_populist_drift: "ﯽﻠﻣ ﺖﺴﯿﻟﻮﭘﻮﭘ ﻪﻧﺍﺯﻭﺭ ﺖﯾﺎﻤﺣ"
+
+ totalist_acceptance: "ﺖﺴﯿﻟﺎﺗﻮﺗ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ syndicalist_acceptance: "ﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ radical_socialist_acceptance: "ﻝﺎﮑﯾﺩﺍﺭ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ social_democrat_acceptance: "ﺕﺍﺮﮐﻮﻣﺩ ﻝﺎﯿﺳﻮﺳ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ social_liberal_acceptance: "ﯽﻋﺎﻤﺘﺟﺍ ﻝﺍﺮﺒﯿﻟ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ market_liberal_acceptance: "ﺭﺍﺯﺎﺑ ﻝﺍﺮﺒﯿﻟ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ social_conservative_acceptance: "ﯽﻋﺎﻤﺘﺟﺍ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ authoritarian_democrat_acceptance: "ﺍﺮﮔﺭﺍﺪﺘﻗﺍ ﺕﺍﺮﮐﻮﻣﺩ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ paternal_autocrat_acceptance: "ﺭﻻﺎﺳﺭﺪﭘ ﻪﻣﺎﮐﺩﻮﺧ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"
+ national_populist_acceptance: "ﯽﻠﻣ ﺖﺴﯿﻟﻮﭘﻮﭘ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺵﺮﯾﺬﭘ"

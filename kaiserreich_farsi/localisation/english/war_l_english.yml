@@ -1,0 +1,12 @@
+﻿l_english:
+ ST:0 "ﻡﺍ"
+ ND:0 "ﻡﺍ"
+ RD:0 "ﻡﺍ"
+ TH:0 "ﻡﺍ"
+ WAR_NAME:0 "$SECOND$-$FIRST$$ORDER$ ﮓﻨﺟ"
+ CIVIL_WAR_NAME:0 "$SECOND$$ORDER$ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ WAR_TAKE_CORE_NAME:0 "$STATE$ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ ﯼﺍﺮﺑ $FIRST$$ORDER$ ﮓﻨﺟ"
+ WAR_TAKE_CLAIM_NAME:0 "$STATE$ ﻪﺑ $FIRST$$ORDER$ ﺯﻭﺎﺠﺗ"
+ WAR_NAME_ITA_ETH:0 "ﯽﭘﻮﯿﺗﺍ ﻪﯿﻠﻋ ﺎﯿﻟﺎﺘﯾﺍ ﮓﻨﺟ"
+ INDEPENDENCE_WAR_NAME:0 "$FIRST$$ORDER$ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ create_puppet_wargoal_usa:0 "ﻂﺳﻮﺗ §H(ﺰﮐﺮﻤﺗ) ﯼﺯﺎﺳﻩﺪﻧﺎﺸﻧﺖﺳﺩ§! ِﯽﮕﻨﺟ ﻑﺪﻫ\nﺪﺷ ﺐﺴﮐ §Y[ROOT.GetNameDef]§!"

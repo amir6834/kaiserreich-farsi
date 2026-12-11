@@ -1,0 +1,30 @@
+﻿l_english:
+
+#created by RUS_third_europe and FER_great_power_again focuses
+ faction_moscow_accord: "ﻮﮑﺴﻣ ﻖﻓﺍﻮﺗ"
+
+#created by RUS_restart_war_against_germany decision
+ faction_second_moscow_accord: "ﻮﮑﺴﻣ ﻖﻓﺍﻮﺗ ﻦﯿﻣﻭﺩ"
+
+#renamed by RUS_heiress_of_genghis focus
+ faction_eurasian_treaty_organisation: "ﺎﯿﺳﺍﺭﻭﺍ ﻥﺎﻤﯿﭘ ﻥﺎﻣﺯﺎﺳ"
+
+#created by FER_great_power_again focus and renamed by RUS_shepherd_of_nations focus
+ faction_holy_league: "ﺱﺪﻘﻣ ﮓﯿﻟ"
+
+#renamed by russia_socialist_events.460 event
+ faction_petrograd_accords: "ﺩﺍﺮﮔﻭﺮﺘﭘ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_kharkiv_accords: "ﻒﮐﺭﺎﺧ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_minsk_accords: "ﮏﺴﻨﯿﻣ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_riga_accords: "ﺎﮕﯾﺭ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_vistula_accords: "ﻻﻮﺘﺴﯾﻭ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_warsaw_accords: "ﻮﺷﺭﻭ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_prague_accords: "ﮒﺍﺮﭘ ﺕﺎﻘﻓﺍﻮﺗ"
+ faction_belgrade_accords: "ﺩﺍﺮﮕﻠﺑ ﺕﺎﻘﻓﺍﻮﺗ"
+
+#renamed by russia_foreign_policy_events.65 event
+ faction_RUS_entente: "ﺪﯾﺪﺟ ﺖﻧﺎﺘﻧﺁ"
+
+# Manifest
+ faction_manifest_masters_of_eurasia_name: "ﺎﯿﺳﺍﺭﻭﺍ ﻥﺎﺑﺎﺑﺭﺍ"
+ faction_manifest_masters_of_eurasia_desc: "،ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ،ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ،ﯽﻗﺮﺷ ﯼﺎﭘﻭﺭﺍ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﮏﻟﺎﻣ\n.ﺪﯿﺷﺎﺑ ﯼﺭﻮﭽﻨﻣ ﻭ ﻥﺎﺘﺴﻟﻮﻐﻣ ،ﮓﻧﺎﯿﮐﻦﯿﺳ"

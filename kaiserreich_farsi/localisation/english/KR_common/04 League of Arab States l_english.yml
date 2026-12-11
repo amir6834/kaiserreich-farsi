@@ -1,0 +1,18 @@
+﻿l_english:
+
+### Decisions ###
+ LOAS_Arab_League: "$league_of_arab_states$"
+ LOAS_Arab_League_desc: "ﺍﺭ ﯼﺰﯾﺎﻤﺘﻣ ﻩﻭﺮﮔ ﻩﺭﺍﻮﻤﻫ ،ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﻥﺎﺑﺯ ﺎﺑ ﻪﮐ ﺏﺮﻋ ﻡﺩﺮﻣ\nﺎﺑ .ﺪﻧﺍﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ،ﺪﻧﺩﻮﺑ ﻦﮐﺎﺳ ﻥﺁ ﺭﺩ ﻪﮐ ﯽﯾﺎﻫﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺭﺩ\nﻭ ﺖﺴﯿﻧ ﯽﻓﺎﮐ ﺪﻧﻮﯿﭘ ﻦﯾﺍ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺱﺎﺴﺣﺍ ﯽﺧﺮﺑ ،ﻝﺎﺣ ﻦﯾﺍ\nﮒﺭﺰﺑ ﯼﺎﻫﺖﻓﻼﺧ ﻥﺍﺭﻭﺩ ﺪﻨﻧﺎﻤﻫ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺏﺮﻋ ﻥﺎﻬﺟ ﺖﺷﻮﻧﺮﺳ\nﻦﯿﻨﭼ ﺩﺎﺠﯾﺍ ﻖﯾﺮﻃ ﺯﺍ ﻪﮐ ﺪﻧﺪﻘﺘﻌﻣ ﺎﻫﻥﺁ .ﺩﻮﺷ ﺪﺤﺘﻣ ﻩﺭﺎﺑﻭﺩ\nﺍﺭ ﺩﻮﺧ ﯽﻌﻗﺍﻭ ﺲﻧﺎﺴﻧﺭ ﻡﺎﺠﻧﺍﺮﺳ ﻪﻘﻄﻨﻣ ﻞﮐ ،ﯼﺪﺤﺘﻣ ﻥﺎﺘﺴﺑﺮﻋ\nﯽﻧﺎﻬﺟ ﺖﺳﺎﯿﺳ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻪﺘﺴﯾﺎﺷ ﻩﺎﮕﯾﺎﺟ ﻭ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻪﺑﺮﺠﺗ\n.ﺖﻓﺮﮔ ﺪﻫﺍﻮﺧ ﺲﭘﺯﺎﺑ\n\nﻭ ﻩﺪﺷ ﺩﺎﺠﯾﺍ (§Y$league_of_arab_states$§!) ﯽﻠﻣﺍﺮﻓ ﻥﺎﻣﺯﺎﺳ ﮏﯾ ،ﺩﺎﺤﺗﺍ ﻦﯾﺍ ﻊﯾﺮﺴﺗ ﯼﺍﺮﺑ\nﺮﮔﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻩﺪﺷ ﺎﻄﻋﺍ ﻥﺁ ﻪﺑ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﺕﺭﺪﻗ\nﯽﺑﺮﻋ ﯼﺎﻫﺭﻮﺸﮐ ﺮﯾﺎﺳ ﺪﯾﺎﺑ ،ﺩﻮﺷ ﻖﻘﺤﻣ ﺏﺮﻋﻥﺎﭘ ﺖﻟﻭﺩ ﮏﯾ ﯼﺎﯾﻭﺭ\nﺯﺍ ﯽﺸﺨﺑ ﻭ ﺪﻨﻨﮐ ﺖﮐﺮﺷ ﺭﺎﮑﺘﺑﺍ ﻦﯾﺍ ﺭﺩ ﻪﮐ ﻢﯿﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ\n.ﺪﻨﯾﺎﻤﻧ ﺭﺍﺬﮔﺍﻭ ﺍﺭ ﺩﻮﺧ ﺖﯿﻤﮐﺎﺣ"
+
+ LOAS_Invite_Country: "ﺏﺮﻋ ﻪﯾﺩﺎﺤﺗﺍ ﻪﺑ [FROM.GetNameDef] ﺯﺍ ﺕﻮﻋﺩ"
+
+### Tooltips ###
+ LOA_invite_countries_IRQ: "\n\n.§Y$league_of_arab_states$§! ﻪﺑ §C[YEM.GetNameWithFlag]§! ﻭ §C[SAU.GetNameWithFlag] ،[SYR.GetNameWithFlag] ،[HEJ.GetNameWithFlag] ،[JBS.GetNameWithFlag]§! ﺯﺍ ﺕﻮﻋﺩ ﯼﺍﺮﺑ $unlocks_decisions$"
+ LOA_invite_countries_SYR: "\n\n.§Y$league_of_arab_states$§! ﻪﺑ §C[YEM.GetNameWithFlag]§! ﻭ §C[SAU.GetNameWithFlag] ،[IRQ.GetNameWithFlag] ،[HEJ.GetNameWithFlag] ،[JBS.GetNameWithFlag]§! ﺯﺍ ﺕﻮﻋﺩ ﯼﺍﺮﺑ $unlocks_decisions$"
+ LOA_invite_oman: ".ﺪﻨﮐﯽﻣ ﺯﺎﺑ §Y$league_of_arab_states$§! ﻪﺑ §C[OMA.GetNameWithFlag]§! ﺯﺍ ﺕﻮﻋﺩ ﯼﺍﺮﺑ §Yﻢﯿﻤﺼﺗ§! £decision_icon_small ﮏﯾ"
+
+ LOA_every_member_state: "§Y$league_of_arab_states$§! ﻮﻀﻋ ﺮﻫ"
+ LOA_three_random_states: "ﯽﻓﺩﺎﺼﺗ ﺮﺒﺘﻌﻣ ﺖﻟﺎﯾﺍ ﻪﺳ"
+
+### Flags ###
+ refused_loa: ".§Y$league_of_arab_states$§! ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ §Rﺩﺮﮐ ﻉﺎﻨﺘﻣﺍ§!"

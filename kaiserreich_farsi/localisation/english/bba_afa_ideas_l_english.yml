@@ -1,0 +1,18 @@
+﻿l_english:
+ 
+ bba_AFA_skilled_desert_warriors:0 "ﯽﻧﺎﺑﺎﯿﺑ ﺩﺮﺒﻧ ﺭﺩ ﻩﺩﻮﻣﺯﺁﺭﺎﮐ ﻥﺎﯾﻮﺠﮕﻨﺟ"
+ bba_AFA_skilled_desert_warriors_desc:0 "ﺩﻮﺧ ﯼﻪﻧﺎﺘﺨﺳﺮﺳ ﺕﺭﺎﻬﻣ ﻪﺑ ﻩﺭﺍﻮﻤﻫ ﺭﺎﻔَﻋ ﻥﺎﯾﻮﺠﮕﻨﺟ\nﻦﯿﻤﻫ ﻒﻄﻟ ﻪﺑ ﻭ ،ﺪﻧﺍﻩﺩﻮﺑ ﻩﺮﻬﺷ ﯽﻧﺎﺑﺎﯿﺑ ﺩﺮﺒﻧ ﺭﺩ\nﻞﯿﮐﺎﻧﺍﺩ ﻥﺎﺑﺎﯿﺑ ﻦﺸﺧ ﯽﻌﯿﺒﻃ ﺽﺭﺍﻮﻋ ﻦﯿﻨﭽﻤﻫ ﻭ ﯽﮔﮋﯾﻭ\nﻪﻤﯿﻤﺿ ﺯﺍ ﯽﻧﻻﻮﻃ ﯽﺗﺪﻣ ﯼﺍﺮﺑ ﻪﺘﺴﻧﺍﻮﺗ ﺎﺳﻭﺁ ﻪﮐ ﺖﺳﺍ\n.ﺩﺰﯾﺮﮕﺑ ﯽﭘﻮﯿﺗﺍ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﮎﺎﺧ ﻪﺑ ﻥﺪﺷ"
+ HOA_state_bank_idea:0 "[ROOT.GetNameDef] ﯽﺘﻟﻭﺩ ﮏﻧﺎﺑ"
+ HOA_state_funded_projects_idea:0 "ﯽﺘﻟﻭﺩ ﯼﻪﺟﺩﻮﺑ ﺎﺑ ﯼﺎﻫﺡﺮﻃ"
+ HOA_improved_irregulars_idea:0 "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ"
+ HOA_every_man_a_warrior_idea:0 "ﻮﺠﮕﻨﺟ ﮏﯾ ،ﺩﺮﻣ ﺮﻫ"
+ HOA_our_finest_idea:0 "ﺎﻣ ﯼﺎﻫﻦﯾﺮﺗﺮﺑ"
+ HOA_our_strength_idea:0 "[ROOT.GetAdjective] ﻡﺩﺮﻣ ﯼﺎﻫﯼﺪﻨﻤﻧﺍﻮﺗ"
+ HOA_education_idea:0 "ﺵﺯﻮﻣﺁ ﯼﺎﻘﺗﺭﺍ"
+ HOA_volunteers_idea:0 "[ROOT.GetAdjective] ﺐﻠﻃﻭﺍﺩ ﯼﻭﺮﯿﻧ"
+ HOA_jagged_alliance_idea:0 "ﺎﻫﺩﺎﺤﺗﺍ ﺭﺩ ﺖﯿﻨﻣﺍ"
+ HOA_rallying_the_people_idea:0 "ﻡﺩﺮﻣ ﺞﯿﺴﺑ"
+ HOA_rightfully_ours_idea:0 "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+
+
+

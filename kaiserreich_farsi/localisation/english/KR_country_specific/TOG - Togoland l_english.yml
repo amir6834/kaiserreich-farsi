@@ -1,0 +1,29 @@
+﻿l_english:
+
+### Parties ###
+ TOG_social_democrat_party: "ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ"
+ TOG_social_democrat_party_long: "ﻮﮔﻮﺗ ﻥﺎﻧﺍﻮﺟ ﺶﺒﻨﺟ"
+ TOG_social_conservative_party: "UHVN"
+ TOG_social_conservative_party_long: "ﻝﺎﻤﺷ ﻥﺎﻣﺩﺮﻣ ﻭ ﻥﺎﮔﺩﺮﮐﺮﺳ ﻪﯾﺩﺎﺤﺗﺍ"
+ TOG_authoritarian_democrat_party: "TH"
+ TOG_authoritarian_democrat_party_long: "ﻮﮔﻮﺗ ﻥﺎﮔﺩﺮﮐﺮﺳ ﮓﯿﻟ"
+ TOG_paternal_autocrat_party: "ﺖﻗﻮﻣ ﺖﻟﻭﺩ"
+ TOG_paternal_autocrat_party_long: "ﺖﻗﻮﻣ ﺖﻟﻭﺩ"
+ TOG_national_populist_party: "(AL) ﻝﺍ"
+ TOG_national_populist_party_long: "ﮏﯿﻟﻮﺗﺎﮐ ﺪﺿ ﮓﯿﻟ"
+ TOG_social_liberal_party: "DUTB"
+ TOG_social_liberal_party_long: "ﻮﮔﻮﺗ ﻡﺩﺮﻣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻪﯾﺩﺎﺤﺗﺍ"
+ TOG_market_liberal_party: "TF"
+ TOG_market_liberal_party_long: "ﻮﮔﻮﺗ ﺖﻓﺮﺸﯿﭘ ﺏﺰﺣ"
+ TOG_radical_socialist_party: "TA"
+ TOG_radical_socialist_party_long: "ﻮﮔﻮﺗ ﻥﺍﺮﮔﺭﺎﮐ ﻪﯾﺩﺎﺤﺗﺍ"
+ TOG_syndicalist_party: "TS"
+ TOG_syndicalist_party_long: "ﻮﮔﻮﺗ ﯽﯾﺎﮑﯾﺪﻨﺳ ﺶﺒﻨﺟ"
+ TOG_totalist_party: "ﺏﻼﻘﻧﺍ ﻪﺘﯿﻤﮐ"
+ TOG_totalist_party_long: "ﻮﮔﻮﺗ ﺏﻼﻘﻧﺍ ﻪﺘﯿﻤﮐ"
+
+### Characters ###
+ TOG_Sylvanus_Olympio: "ﻮﯿﭙﻤﻟﺍ ﺱﻮﻧﺍﻮﻠﯿﺳ"
+ TOG_sylvanus_olympio_leader_desc: "§Lﺪﻨﻠﮔﻮﺗ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﻭﺪﻧﺎﭙﮐ ﺭﺩ 1902 ﺮﺒﻣﺎﺘﭙﺳ 6§! §Y:ﺪﻟﻮﺗ§!"
+ TOG_Alhaji_Grunshi: "ﯽﺸﻧﻭﺮﮔ ﯽﺟﺎﻬﻟﺍ"
+ TOG_alhaji_grunshi_leader_desc: "§Lﻼﻃ ﻞﺣﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"

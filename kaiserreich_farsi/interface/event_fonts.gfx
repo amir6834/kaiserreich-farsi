@@ -1,0 +1,54 @@
+bitmapfonts = {
+
+	bitmapfont = {
+		name = "hoi_event_desc_mitra"
+		fontfiles = {
+			"gfx/fonts/hoi_event_desc_mitra"
+			"gfx/fonts/hoi_16tooltip3"
+		}
+		color = 0xff1c1c1c
+
+		textcolors = {
+			G = { 86 172 91 }
+			R = { 238 0 0 }
+			Y = { 238 201 35 }
+			H = { 238 201 35 }
+			T = { 255 255 255 }
+		}
+	}
+
+	bitmapfont = {
+		name = "hoi_event_title_mitra"
+		fontfiles = {
+			"gfx/fonts/hoi_event_title_mitra"
+			"gfx/fonts/hoi_16tooltip3"
+		}
+		color = 0xff1c1c1c
+
+		textcolors = {
+			G = { 86 172 91 }
+			R = { 238 0 0 }
+			Y = { 238 201 35 }
+			H = { 238 201 35 }
+			T = { 255 255 255 }
+		}
+	}
+
+	bitmapfont = {
+		name = "hoi_event_option_mitra"
+		fontfiles = {
+			"gfx/fonts/hoi_event_option_mitra"
+			"gfx/fonts/hoi_16tooltip3"
+		}
+		color = 0xffffffff
+
+		textcolors = {
+			G = { 86 172 91 }
+			R = { 238 0 0 }
+			Y = { 238 201 35 }
+			H = { 238 201 35 }
+			T = { 255 255 255 }
+		}
+	}
+
+}

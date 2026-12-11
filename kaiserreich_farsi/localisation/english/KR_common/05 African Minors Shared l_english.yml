@@ -1,0 +1,110 @@
+﻿l_english:
+
+### Focus Tree ###
+ african_minors_focus: "ﺎﻘﯾﺮﻓﺁ ﯽﻋﺮﻓ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ"
+
+ AFR_Independence_Conflict: "ﺩﻮﺧ ﺖﯿﻤﮐﺎﺣ ﺯﺍ ﺖﻇﺎﻔﺣ"
+ AFR_Independence_Conflict_desc: "ﻪﺑ ﺍﺭ ﺩﻮﺧ ﺎﺗ ﺖﺳﺍ ﻩﺩﺍﺩ ﯽﺘﺻﺮﻓ [ROOT.GetNameDef] ﻪﺑ ﺎﻘﯾﺮﻓﺁﻞﺘﯿﻣ ﯽﺷﺎﭘﻭﺮﻓ\nﺭﺪﻫ ﺍﺭ ﺖﺻﺮﻓ ﻦﯾﺍ ﺪﯿﯾﺎﯿﺑ ؛ﺪﻨﮐ ﯽﻓﺮﻌﻣ ﻞﻘﺘﺴﻣ ﺖﻟﻭﺩ ﮏﯾ ﻥﺍﻮﻨﻋ\n.ﻢﯿﻫﺪﻧ\n\n!ﺖﻟﺍﺪﻋ ،ﺭﺎﮐ ،ﺩﺎﺤﺗﺍ"
+
+ AFR_the_German_Remnants: "[AFR_FormerOverlord_ADJ] ﻥﺎﮔﺪﻧﺎﻣﺯﺎﺑ"
+ AFR_the_German_Remnants_desc: "ﺎﺟ ﻪﺑ ﺍﺭ ﯼﺩﺎﯾﺯ ﻥﺍﺯﺎﺑﺮﺳ ﯼﺭﺎﻤﻌﺘﺳﺍ ﺖﻣﻮﮑﺣ ﻩﺩﺯﺏﺎﺘﺷ ﻥﺎﯾﺎﭘ\nﯼﺎﻫﺭﺎﺒﻧﺍ ﺯﺍ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ ﺭﺍﺪﻘﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻪﺘﺷﺍﺬﮔ\nﻪﺑ ﻥﺎﻣﺭﻮﺸﮐ ﻥﻭﺭﺩ ﯼﺪﯿﻠﮐ ﯼﺎﻫﻥﺎﮑﻣ ﺭﺩ ﺰﯿﻧ ﺍﺭ ﯽﻣﺎﻈﻧ ﺕﺍﺰﯿﻬﺠﺗ\n.ﺖﺳﺍ ﻪﺘﺷﺍﺬﮔ ﺎﺟ"
+
+ AFR_Analyse_their_Equipment: "ﺎﻫﻥﺁ ﺕﺍﺰﯿﻬﺠﺗ ﻞﯿﻠﺤﺗ"
+ AFR_Analyse_their_Equipment_desc: "ﺯﺍ ﻪﻧﻮﮕﭼ ﻪﮐ ﺪﻧﺩﻮﺑ ﻩﺪﯾﺪﻧ ﺵﺯﻮﻣﺁ ﺎﻣ ﻥﺍﺩﺮﻣ ،[AFR_FormerOverlord_ADJ] ﺖﻟﻭﺩ ﺖﺤﺗ\n[ROOT.GetAdjective] ﺖﻠﻣ ﺏﻮﮐﺮﺳ ﯼﺍﺮﺑ ﻥﺎﺷﯼﺭﺎﻤﻌﺘﺳﺍ ﻥﺎﺑﺎﺑﺭﺍ ﻪﮐ ﯽﻧﺭﺪﻣ ﺕﺍﺰﯿﻬﺠﺗ\nﻦﯾﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﭼﺮﮔﺍ .ﺪﻧﺮﺒﺑ ﻩﺮﻬﺑ ،ﺪﻧﺩﺮﮐﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ\nﯼﺮﯿﮔﺭﺎﮐﻪﺑ ﺯﺍ ﺶﯿﭘ ﺪﯾﺎﺑ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﺎﻣ ﺖﺳﺩ ﻪﺑ ﺕﺍﺰﯿﻬﺠﺗ\n.ﻢﯾﺯﻮﻣﺎﯿﺑ ﺍﺭ ﺎﻫﻥﺁ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻩﻮﺤﻧ ،ﺩﺮﺒﻧ ﻥﺍﺪﯿﻣ ﺭﺩ ﺎﻫﻥﺁ"
+
+ AFR_Petition_French_Republic: "ﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ﺯﺍ ﺖﺳﺍﻮﺧﺭﺩ"
+ AFR_Petition_French_Republic_desc: "ﻪﺑ ﻥﺍﻮﺗﯽﻣ ﻪﮐ ﺖﺳﺍ ﯽﯾﺎﺟ ﻦﯾﺮﺗﺢﺿﺍﻭ ﻦﯾﺍ ﻭ ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺡﻼﺳ ﻪﺑ [ROOT.GetNameDefCap]\n.ﺩﺭﻭﺁ ﯼﻭﺭ ﻥﺁ"
+
+ AFR_Petition_French_Commune: "ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ﺯﺍ ﺖﺳﺍﻮﺧﺭﺩ"
+ AFR_Petition_French_Commune_desc: ".ﺪﺷﺎﺑ ﻝﺪﻤﻫ ﺎﻣ ﯼﺎﻫﺯﺎﯿﻧ ﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﻥﻮﻤﮐ"
+
+ AFR_Open_Recruitment_Program: "ﺩﺍﺯﺁ ﻡﺍﺪﺨﺘﺳﺍ ﻪﻣﺎﻧﺮﺑ"
+ AFR_Open_Recruitment_Program_desc: "ﺪﻨﮐ ﺖﻓﺎﯾﺭﺩ ﺪﻧﺍﻮﺘﺑ ﻪﮐ ﯽﮑﻤﮐ ﺮﻫ ﻪﺑ ﻡﺪﻘﻣ ﻁﻮﻄﺧ ﺭﺩ [ROOT.GetNameDef] ،ﻥﻮﻨﮐﺍﻢﻫ\n!ﺩﺭﺍﺩ ﺯﺎﯿﻧ"
+
+ AFR_independence_push: "ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﺭﺎﺸﻓ"
+ AFR_independence_push_desc: "ﺖﺳﺩ ﻝﻼﻘﺘﺳﺍ ﺖﺻﺮﻓ ﺯﺍ ﯽﺘﺣﺍﺭ ﻦﯿﻤﻫ ﻪﺑ ﻭ ﻩﺪﯿﺸﭼ ﺍﺭ ﯼﺩﺍﺯﺁ ﻢﻌﻃ [ROOT.GetNameDefCap]\n!ﺪﯿﺸﮐ ﺪﻫﺍﻮﺨﻧ"
+
+ AFR_modern_african_army: "ﯽﯾﺎﻘﯾﺮﻓﺁ ﻥﺭﺪﻣ ﺶﺗﺭﺍ ﮏﯾ"
+ AFR_modern_african_army_desc: "ﺕﺍﺰﯿﻬﺠﺗ ﺎﻣ .ﺖﺳﺍ ﺮﻄﺧ ﺭﺩ ﯼﺰﯿﭼ ﻪﭼ ﺪﻧﺍﻩﺪﺷ ﻪﺟﻮﺘﻣ ﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ\nﻩﻮﺤﻧ ﻭ ﻩﺩﺭﻭﺁ ﺩﺮﮔ ﻢﯿﻨﮐ ﺍﺪﯿﭘ ﻢﯿﺘﺴﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺍﺭ ﯼﺍﻩﺪﻨﮐﺍﺮﭘ\nﻪﭼﺮﮔﺍ .ﻢﯾﺍﻪﺘﺧﻮﻣﺁ ﺍﺭ ﺪﯾﺪﺟ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ ﻭ ﺎﻫﺡﻼﺳ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\nﮏﯾ ﺩﺎﺠﯾﺍ ﺮﯿﺴﻣ ﺭﺩ ﺎﻣ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﯼﺩﺎﯾﺯ ﯼﺎﻫﺭﺎﮐ\nﺮﻫ ﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﯼﺍﺮﺑ ﻩﺩﺎﻣﺁ ،ﺪﻨﻤﺗﺭﺪﻗ ﻭ ﻪﭼﺭﺎﭙﮑﯾ ﺶﺗﺭﺍ\n!ﻢﯾﺭﺍﺩ ﺭﺍﺮﻗ ،ﺩﺮﯿﮔ ﺭﺍﺮﻗ ﻥﺎﻤﻫﺍﺭ ﺮﺳ ﻪﮐ ﯼﺭﻻﺎﺳﮓﻨﺟ"
+
+ AFR_a_Homegrown_Industry: "ﯽﻣﻮﺑ ﺖﻌﻨﺻ ﮏﯾ"
+ AFR_a_Homegrown_Industry_desc: "ﺎﺑ ﺩﺮﺒﻧ ﺭﺩ ﺎﻣ ﺖﻠﻣ ،ﻪﺟﻮﺗﻞﺑﺎﻗ ﯽﺘﻌﻨﺻ ﺪﯿﻟﻮﺗ ﻪﻧﻮﮔﺮﻫ ﺩﻮﺒﻧ ﺎﺑ\n.ﺪﯿﺷﺎﭘ ﺪﻫﺍﻮﺧ ﻭﺮﻓ ﺪﻧﺮﺗﻪﺘﻓﺮﺸﯿﭘ ﯼﺩﺎﺼﺘﻗﺍ ﺮﻈﻧ ﺯﺍ ﻪﮐ ﯽﻧﺍﺮﮕﯾﺩ\nﯼﻮﺳ ﻪﺑ ﺎﻣ ﺖﮐﺮﺣ ؛ﺪﺘﻔﯿﺑ ﻕﺎﻔﺗﺍ ﻦﯾﺍ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺪﯾﺎﺒﻧ\n.ﺖﻋﺮﺳ ﻪﺑ ﻢﻫ ﻥﺁ ﻭ ،ﺩﻮﺷ ﺯﺎﻏﺁ ﺪﯾﺎﺑ ﯼﺯﺎﺳﯽﺘﻌﻨﺻ"
+ AFR_a_Homegrown_Industry_2: "ﺖﺧﺎﺳﺮﯾﺯ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ ﺵﻼﺗ"
+ AFR_a_Homegrown_Industry_2_desc: "ﺭﺍﺮﻗ ﯽﻬﺟﻮﺗﯽﺑ ﺩﺭﻮﻣ ﺎﻫﺖﺧﺎﺳﺮﯾﺯ ،ﺎﻣ [AFR_FormerOverlord_ADJ] ﻥﺎﯾﺍﻭﺮﻧﺎﻣﺮﻓ ﺖﺤﺗ\nﺭﺩ ﺪﯾﺎﺑ ،ﻢﯿﻨﮐﯽﻣ ﺵﻼﺗ ﯼﺯﺎﺳﯽﺘﻌﻨﺻ ﯼﺍﺮﺑ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ .ﺪﻨﺘﻓﺮﮔ\nﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺎﻫﻩﺩﺎﺟ ﻭ ﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﺪﻨﻧﺎﻣ ﯽﺳﺎﺳﺍ ﺕﺎﺴﯿﺳﺄﺗ\nﻪﮑﻠﺑ ،ﻥﺎﻤﻧﺍﺪﻧﻭﺮﻬﺷ ﯼﺍﺮﺑ ﻩﺎﻓﺭ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ ﺎﻬﻨﺗ ﻪﻧ ،ﻢﯿﻨﮐ\n.ﻡﺪﻘﻣ ﻁﻮﻄﺧ ﺭﺩ ﻥﺎﻤﻧﺍﺯﺎﺑﺮﺳ ﺯﺍ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺍﺮﺑ"
+ AFR_a_Homegrown_Industry_3: "ﯽﺘﻌﻨﺻ ﺕﻻﺁﻦﯿﺷﺎﻣ"
+ AFR_a_Homegrown_Industry_3_desc: "ﻪﺑ ﺍﺭ ﻥﺎﻣﺭﻮﺸﮐ ،ﺎﻣ ﯽﺘﻌﻨﺻ ﻭ ﯼﺯﺭﻭﺎﺸﮐ ﯼﺎﻫﺭﺍﺰﺑﺍ ﺭﺩ ﺖﻓﺮﺸﯿﭘ\nﺶﯿﭘ ﺭﺩ ﯼﺩﺎﯾﺯ ﺭﺎﮐ ﻪﭼﺮﮔﺍ .ﺖﺳﺍ ﻩﺪﻧﺍﺭ ﻮﻠﺟ ﻪﺑ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ ﺭﻮﻃ\nﻭ ﻥﺭﺪﻣ ﺩﺎﺼﺘﻗﺍ ﮏﯾ ﯼﻮﺳ ﻪﺑ ﺍﺭ ﺎﻫﻡﺎﮔ ﻦﯿﺘﺴﺨﻧ ﺎﻣﺍ ،ﻢﯾﺭﺍﺩ\n.ﻢﯾﺍﻪﺘﺷﺍﺩﺮﺑ ﺪﻣﺁﺭﺎﮐ"
+ AFR_a_Homegrown_Industry_4: "ﺎﭘﻮﻧ ﻦﯿﮕﻨﺳ ﯽﺘﻌﻨﺻ ﻪﯾﺎﭘ ﮏﯾ"
+ AFR_a_Homegrown_Industry_4_desc: "ﺶﺷﺯﺭﺍ ﺎﻣﺍ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ ﻦﯿﮕﻨﺳ ﺖﻌﻨﺻ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ\nﺎﻣ ﯼﺯﺎﺳﯽﺘﻌﻨﺻ ﻭ ﯼﺩﺎﺼﺘﻗﺍ ﻪﻌﺳﻮﺗ ﻪﺑ ﯽﻧﺎﯾﺎﺷ ﮏﻤﮐ ﻭ ﺩﺭﺍﺩ ﺍﺭ\nﺍﺭ ﯽﻣﺎﻈﻧ ﺕﺍﺰﯿﻬﺠﺗ ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﺩﺎﻗ ﺵﻭﺭ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ\n.ﻢﯿﻨﮐ ﺪﯿﻟﻮﺗ ﯼﺮﺘﺸﯿﺑ ﺖﻋﺮﺳ ﺎﺑ"
+ AFR_a_Homegrown_Industry_5: "[ROOT.GetAdjective] ﺕﺎﺤﯿﻠﺴﺗ"
+ AFR_a_Homegrown_Industry_5_desc: "ﯼﺎﺟ ﺮﺑ ﯽﻣﺎﻈﻧ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺩﺎﯾﺯ ﺭﺍﺪﻘﻣ [ROOT.GetNameDef] ﺭﺩ [AFR_FormerOverlord_ADJ] ﺖﻟﻭﺩ ﯽﺷﺎﭘﻭﺮﻓ\nﺖﯿﻨﻣﺍ ﻭ ﻩﺎﻓﺭ ﺮﺑ ﺖﺳﺍ ﺭﺍﺮﻗ ﺮﮔﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻪﺘﺷﺍﺬﮔ\nﻪﺤﻠﺳﺍ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﻪﻧﻼﻗﺎﻋ ،ﻢﯿﻨﮐ ﺰﮐﺮﻤﺗ [ROOT.GetNameDef] ﺕﺪﻣﺪﻨﻠﺑ\n.ﻢﯾﻮﺸﻧ ﻪﺘﺴﺑﺍﻭ ﯽﺟﺭﺎﺧ ﺕﺍﺰﯿﻬﺠﺗ ﻪﺑ ﺎﺗ ﻢﯿﻨﮐ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﯼﺯﺎﺳ"
+
+ AFR_international_waters: "ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﯼﺎﻫﺏﺁ"
+ AFR_international_waters_desc: "،ﺖﺳﺍ ﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﯾﻻﺍﻭ ﮋﺘﯿﻤﻫﺍ ﺯﺍ ﺎﯾﺭﺩ ﻪﺑ ﯽﺳﺮﺘﺳﺩ ﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ\nﻪﺑ ﯽﺳﺮﺘﺳﺩ ﺎﺑ .ﻥﻮﻨﮐﺍ ﺪﻨﻧﺎﻣ ﯽﻧﺍﺮﺤﺑ ﯼﺎﻫﻥﺎﻣﺯ ﺭﺩ ﻩﮋﯾﻭ ﻪﺑ\nﻪﺑ ﺕﺪﺷ ﻪﺑ ﻪﮐ ﺍﺭ ﯽﮑﻤﮐ ﻭ ﻪﯿﻟﻭﺍ ﺩﺍﻮﻣ ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﺩﺎﻗ ،ﺎﯾﺭﺩ\n.ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻢﯾﺭﺍﺩ ﺯﺎﯿﻧ ﻥﺁ"
+ AFR_join_international_community: "ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﻪﻌﻣﺎﺟ ﻪﺑ ﻦﺘﺳﻮﯿﭘ"
+ AFR_join_international_community_desc: "ﻡﻼﻋﺍ ﻞﻘﺘﺴﻣ ﻭ ﺩﺍﺯﺁ ﯼﺭﻮﺸﮐ ﺍﺭ ﺩﻮﺧ ،ﻥﺎﻣﺖﻟﻭﺩ ﻩﺎﮕﯾﺎﺟ ﺖﯿﺒﺜﺗ ﺎﺑ\nﺍﺪﺘﺑﺍ .ﻢﯾﺪﻧﻮﯿﭙﺑ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﻪﻌﻣﺎﺟ ﻪﺑ ﻢﯾﺍﻩﺩﺎﻣﺁ ﻭ ﻢﯾﺍﻩﺩﺮﮐ\nﻪﺑ ﺖﯾﺎﻤﺣ ﻪﺋﺍﺭﺍ ﻪﺑ ﻞﯾﺎﻣ ﻪﮐ ﻢﯿﺷﺎﺑ ﯽﯾﺎﻫﺭﻮﺸﮐ ﻝﺎﺒﻧﺩ ﻪﺑ ﺪﯾﺎﺑ\nﻪﭼ ﻭ ﺪﻨﺷﺎﺑ ﺎﻣ ﻝﻼﻘﺘﺳﺍ ﺯﺍ ﺖﯾﺎﻤﺣ ﻪﺑ ﺪﻨﻣ ﻪﻗﻼﻋ ﻪﭼ ؛ﺪﻨﺘﺴﻫ ﺎﻣ\nﺩﻮﺧ ﻝﺰﻟﺰﺘﻣ ﺖﯿﻌﺿﻭ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ ،ﺪﯾﺪﺟ ﯼﺎﻫﺖﺻﺮﻓ ﻝﺎﺒﻧﺩ ﻪﺑ ﺎﻓﺮﺻ\n.ﻢﯿﻨﮐ ﻦﯿﭼﺖﺳﺩ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ"
+
+ AFR_materiel_from_benefactor: "[?AFR_benefactor_tag.GetNameDef] ﺯﺍ ﯽﻣﺎﻈﻧ ﺕﺍﺰﯿﻬﺠﺗ"
+ AFR_materiel_from_benefactor_desc: "ﺭﻮﺸﮐ ﻞﺧﺍﺩ ﺭﺩ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺍﺭ ﻢﯾﺭﺍﺩ ﺯﺎﯿﻧ ﻪﮐ ﯽﺗﺎﻤﻬﻣ ﻡﺎﻤﺗ\nﻦﯿﻣﺯ ﯼﻭﺭ ﯽﯾﺎﺟ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﻢﻫ ﺍﺭ ﺎﻫﻥﺁ ﻪﻤﻫ ﻭ ،ﻢﯿﻨﮐ ﺪﯿﻟﻮﺗ\nﺎﻣ ﻪﺑ ﯼﺩﺎﯾﺯ ﮏﻤﮐ ﻥﺎﻣﯽﻣﺎﺣ ﺯﺍ ﮓﻨﻔﺗ ﺖﺳﺍﻮﺧﺭﺩ .ﻢﯿﻨﮐ ﺍﺪﯿﭘ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ"
+
+ AFR_military_advisors_from_benefactor: "[?AFR_benefactor_tag.GetAdjective] ﺕﺭﺎﻈﻧ"
+ AFR_military_advisors_from_benefactor_desc: "ﯼﮊﺮﻧﺍﺮﭘ ﻭ ﻉﺎﺠﺷ ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﻩﺯﺭﺎﺒﻣ ﺭﺩ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻣ ﻥﺍﺮﺴﻓﺍ\nﺎﺑ .ﺪﻨﺘﺴﻫ ﻪﺑﺮﺠﺗﯽﺑ ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺦﻠﺗ ﺖﯿﻌﻗﺍﻭ ﺎﻣﺍ ،ﺪﻨﺷﺎﺑ\nﯽﻧﺭﺪﻣ ﺶﺗﺭﺍ ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﺩﺎﻗ ،ﻥﺎﻣﯽﻣﺎﻈﻧ ﺭﻮﻣﺍ ﺮﺑ [?AFR_benefactor_tag.GetNameDef] ﺕﺭﺎﻈﻧ\n.ﻢﯾﺯﻮﻣﺎﯿﺑ ﯼﺪﯾﺪﺟ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ ﻭ ﻢﯾﺯﺎﺴﺑ"
+
+ AFR_economic_aid_from_benefactor: "[?AFR_benefactor_tag.GetNameDef] ﺯﺍ ﯼﺩﺎﺼﺘﻗﺍ ﮏﻤﮐ"
+ AFR_economic_aid_from_benefactor_desc: "ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﺩﺎﻗ ،[?AFR_benefactor_tag.GetNameDef] ﺯﺍ ﯽﺟﺭﺎﺧ ﺕﺎﻣﺪﺧ ﻭ ﺎﻫﻻﺎﮐ ﺩﻭﺭﻭ ﺎﺑ\n.ﻢﯿﻫﺩ ﻪﻌﺳﻮﺗ ﺮﺗﺪﻣﺁﺭﺎﮐ ﺭﺎﯿﺴﺑ ﺍﺭ ﺩﻮﺧ ﺩﺎﺼﺘﻗﺍ"
+
+ AFR_investments_from_benefactor: "[?AFR_benefactor_tag.GetAdjective] ﻩﺰﺠﻌﻣ"
+ AFR_investments_from_benefactor_desc: "ﺲﮐﭻﯿﻫ ،ﺎﻣ ﻪﻌﺳﻮﺗ ﻪﺑ ﮏﻤﮐ ﺭﺩ ﻥﺎﻣﯽﻣﺎﺣ ﺕﺎﯿﻧ ﺯﺍ ﺮﻈﻧﻑﺮﺻ\nﺎﺗ ﺖﺳﺍ ﻩﺩﺍﺩ ﻩﺯﺎﺟﺍ [ROOT.GetNameDef] ﻪﺑ ﺎﻫﻥﺁ ﮏﻤﮐ ﻪﮐ ﺪﻨﮐ ﺭﺎﮑﻧﺍ ﺪﻧﺍﻮﺗﯽﻤﻧ\n.ﻢﯾﺭﺍﺩ ﺭﺍﺮﻗ ﯼﺩﺎﺼﺘﻗﺍ ﻩﺰﺠﻌﻣ ﮏﯾ ﺮﯿﺴﻣ ﺭﺩ ﺎﻣ .ﺩﻮﺷ ﺎﻓﻮﮑﺷ"
+
+ AFR_join_iedc: "IEDC ﻪﺑ ﻦﺘﺳﻮﯿﭘ"
+ AFR_join_iedc_desc: "ﺎﻓﻮﮑﺷ ﻪﮐ ﻩﺯﺍﺪﻧﺍ ﻦﯾﺍ ﻪﺑ ﻻﺎﻤﺘﺣﺍ ﺎﻣ ﺭﻮﺸﮐ ،ﺎﻣ [?AFR_benefactor_tag.GetAdjective] ﻥﺎﺘﺳﻭﺩ ﻥﻭﺪﺑ\nﺖﺳﺍ ﺪﯿﻌﺑ ،ﯽﺘﻌﻨﺻ ﺖﯿﻓﺮﻇ ﺩﻮﺒﻤﮐ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ .ﺩﺮﮐﯽﻤﻧ ﺪﺷﺭ ،ﻩﺪﺷ\nﺲﭘ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﯽﻫﺪﺑ ﺎﻫﯼﺩﻭﺯ ﻦﯾﺍ ﻪﺑ ﻢﯿﻧﺍﻮﺘﺑ ﻪﮐ\nﻪﺑ ﺩﻮﺧ ﺩﻭﺭﻭ ﻥﺩﺮﮐ ﯽﻤﺳﺭ ﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻫﺪﺑ\n،ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺩﺎﺼﺘﻗﺍ ﻪﻌﺳﻮﺗ ﯼﺍﺭﻮﺷ ﯽﻨﻌﯾ ،ﺎﻫﻥﺁ ﯼﺩﺎﺼﺘﻗﺍ ﮎﻮﻠﺑ\n.ﻢﯿﻨﮐ ﻥﺍﺮﺒﺟ"
+
+ AFR_join_cairo_pact: "ﻩﺮﻫﺎﻗ ﻥﺎﻤﯿﭘ ﻪﺑ ﻦﺘﺳﻮﯿﭘ"
+ AFR_join_cairo_pact_desc: "ﯼﺎﻘﺑ ﯼﺍﺮﺑ ،ﯽﻣﺎﻈﻧ ﻢﻫ ﻭ ﯼﺩﺎﺼﺘﻗﺍ ﺮﻈﻧ ﺯﺍ ﻢﻫ ،[?AFR_benefactor_tag.GetAdjective] ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ\nﺡﺎﻨﺟ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﺎﺑ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﻩﺪﺷ ﺖﺑﺎﺛ ﯽﺗﺎﯿﺣ ﺎﻣ ﺖﻠﻣ\n.ﻢﯿﻨﮐ ﻥﺍﺮﺒﺟ ﺍﺭ ﺎﻫﻥﺁ ﯽﻧﺎﺑﺮﻬﻣ ،ﻩﺮﻫﺎﻗ ﻥﺎﻤﯿﭘ ﯽﻨﻌﯾ ،ﺎﻫﻥﺁ"
+
+ AFR_join_phalanstere: "ﺮﺘﺴﻧﻻﺎﻓ ﻪﺑ ﻦﺘﺳﻮﯿﭘ"
+ AFR_join_phalanstere_desc: "ﺎﻓﻮﮑﺷ ﻪﮐ ﻩﺯﺍﺪﻧﺍ ﻦﯾﺍ ﻪﺑ ﻻﺎﻤﺘﺣﺍ ﺎﻣ ﺭﻮﺸﮐ ،ﺎﻣ [?AFR_benefactor_tag.GetAdjective] ﻥﺎﺘﺳﻭﺩ ﻥﻭﺪﺑ\nﺖﺳﺍ ﺪﯿﻌﺑ ،ﯽﺘﻌﻨﺻ ﺖﯿﻓﺮﻇ ﺩﻮﺒﻤﮐ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ .ﺩﺮﮐﯽﻤﻧ ﺪﺷﺭ ،ﻩﺪﺷ\nﺲﭘ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﯽﻫﺪﺑ ﺎﻫﯼﺩﻭﺯ ﻦﯾﺍ ﻪﺑ ﻢﯿﻧﺍﻮﺘﺑ ﻪﮐ\nﻪﺑ ﺩﻮﺧ ﺩﻭﺭﻭ ﻥﺩﺮﮐ ﯽﻤﺳﺭ ﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻫﺪﺑ\n.ﻢﯿﻨﮐ ﻥﺍﺮﺒﺟ ،ﺮﺘﺴﻧﻻﺎﻓ ﯽﻨﻌﯾ ،ﺎﻫﻥﺁ ﯼﺩﺎﺼﺘﻗﺍ ﮎﻮﻠﺑ"
+
+ AFR_join_mitteleuropa: "ﺎﭘﻭﺭﻭﻭﺍﻞﺘﯿﻣ ﻪﺑ ﻦﺘﺳﻮﯿﭘ"
+ AFR_join_mitteleuropa_desc: "ﺎﻓﻮﮑﺷ ﻪﮐ ﻩﺯﺍﺪﻧﺍ ﻦﯾﺍ ﻪﺑ ﻻﺎﻤﺘﺣﺍ ﺎﻣ ﺭﻮﺸﮐ ،ﺎﻣ [?AFR_benefactor_tag.GetAdjective] ﻥﺎﺘﺳﻭﺩ ﻥﻭﺪﺑ\nﺖﺳﺍ ﺪﯿﻌﺑ ،ﯽﺘﻌﻨﺻ ﺖﯿﻓﺮﻇ ﺩﻮﺒﻤﮐ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ .ﺩﺮﮐﯽﻤﻧ ﺪﺷﺭ ،ﻩﺪﺷ\nﺲﭘ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﯽﻫﺪﺑ ﺎﻫﯼﺩﻭﺯ ﻦﯾﺍ ﻪﺑ ﻢﯿﻧﺍﻮﺘﺑ ﻪﮐ\nﻪﺑ ﺩﻮﺧ ﺩﻭﺭﻭ ﻥﺩﺮﮐ ﯽﻤﺳﺭ ﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻫﺪﺑ\n.ﻢﯿﻨﮐ ﻥﺍﺮﺒﺟ ،ﺎﭘﻭﺭﻭﻭﺍﻞﺘﯿﻣ ﯽﻨﻌﯾ ،ﺎﻫﻥﺁ ﯼﺩﺎﺼﺘﻗﺍ ﮎﻮﻠﺑ"
+
+### Ideas ###
+ AFR_military_advisors_from_BEL: "[BEL.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_CAN: "[CAN.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_EGY: "[EGY.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_ENG: "[ENG.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_FRA: "[FRA.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_GER: "[GER.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_NFA: "[NFA.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_POR: "[POR.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_RAJ: "[RAJ.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+ AFR_military_advisors_from_SAF: "[SAF.GetAdjective] ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ"
+
+ AFR_economic_boost: "ﯼﺩﺎﺼﺘﻗﺍ ﻪﯾﺎﻣﺮﺳ ﻊﯾﺮﺳ ﺩﻭﺭﻭ"
+
+### Events ###
+ africa_events.1.t: "ﺝﺭﺎﺧ ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.d: "ﺎﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﯼﺭﺎﻤﻌﺘﺳﺍ ﺖﻣﻮﮑﺣ ؛ﺖﺳﺍ ﻩﺪﻨﻨﮑﺷ ﺎﻣ ﺪﯾﺪﺟ ﺖﯿﻌﺿﻭ\nﻪﻨﺤﺻ ﺭﺩ ﯼﺍﯽﻣﺎﺣ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﻩﺩﺮﮑﻧ ﻩﺩﺎﻣﺁ ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﺍﺭ\n.ﻢﯿﻨﮐ ﺍﺪﯿﭘ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ"
+ africa_events.1.BEL: ".[BEL.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.CAN: ".[CAN.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.EGY: ".[EGY.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.ENG: ".[ENG.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.FRA: ".[FRA.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.GER: ".[GER.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.NFA: ".[NFA.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.POR: ".[POR.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.RAJ: ".[RAJ.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.SAF: ".[SAF.GetNameDef] ﺯﺍ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ africa_events.1.alone: ".ﻢﯿﯾﺁﯽﻣﺮﺑ ﺎﻫﺭﺎﮐ ﻩﺪﻬﻋ ﺯﺍ ﯽﺑﻮﺧ ﻪﺑ ﯽﯾﺎﻬﻨﺗ ﻪﺑ ﺎﻣ"
+
+ africa_events.2.t: "ﺪﻨﮐﯽﻣ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ [FROM.GetNameDefCap]"
+ africa_events.2.d: "ﺱﺎﻤﺗ ﺎﻣ ﺎﺑ ﻩﻮﻘﻟﺎﺑ ﺖﮐﺭﺎﺸﻣ ﮏﯾ ﺩﺭﻮﻣ ﺭﺩ [FROM.GetNameDef] ﯽﯾﺎﻘﯾﺮﻓﺁ ﺭﻮﺸﮐ\nﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﺍﺭ ﺎﻫﻥﺁ ﻥﺎﻤﻟﺁ ﯼﺭﺎﻤﻌﺘﺳﺍ ﺖﻣﻮﮑﺣ .ﺖﺳﺍ ﻪﺘﻓﺮﮔ\nﻪﯾﺎﻣﺮﺳ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻝﺎﺒﻧﺩ ﻪﺑ ﺎﻫﻥﺁ ﻭ ﺖﺳﺍ ﻪﺘﺷﺍﺬﮔ ﻩﺩﺎﻣﺁﺎﻧ\n.ﺪﻨﺘﺴﻫ ﺩﻮﺧ ﺩﺎﺼﺘﻗﺍ ﯼﺯﺍﺪﻧﺍﻩﺍﺭ ﯼﺍﺮﺑ ﻡﺯﻻ"
+ africa_events.2.a: ".ﺩﺎﺘﺳﺮﻓ ﻢﯿﻫﺍﻮﺧ ﺍﺭ ﺪﻧﺭﺍﺩ ﺯﺎﯿﻧ ﻪﭽﻧﺁ"
+ africa_events.2.b: ".ﺪﻧﺍﻩﺪﺷ ﺎﻫﺭ ﺩﻮﺧ ﻝﺎﺣ ﻪﺑ ﺎﻫﻥﺁ"
+
+ africa_events.3.t: "ﺪﻨﮐﯽﻣ ﺖﻘﻓﺍﻮﻣ ﻞﺑﺎﻘﺘﻣ ﮏﻤﮐ ﺎﺑ [FROM.GetNameDefCap]"
+ africa_events.3.d: ".ﺩﻮﺷ ﺖﮐﺭﺎﺸﻣ ﺩﺭﺍﻭ ﺎﻣ ﺭﻮﺸﮐ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﻘﻓﺍﻮﻣ [FROM.GetNameDefCap]"
+ africa_events.3.a: ".ﺖﺳﺍ ﯽﻟﺎﻋ"
+
+ africa_events.4.t: "ﺪﻨﮐﯽﻣ ﺩﺭ ﺍﺭ ﻞﺑﺎﻘﺘﻣ ﮏﻤﮐ [FROM.GetNameDefCap]"
+ africa_events.4.d: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﯼﺭﺍﺩﺩﻮﺧ ﺎﻣ ﺭﻮﺸﮐ ﺎﺑ ﺖﮐﺭﺎﺸﻣ ﻪﺑ ﺩﻭﺭﻭ ﺯﺍ [FROM.GetNameDefCap]"
+ africa_events.4.a: "!ﻢﯿﯾﺁﯽﻣﺮﺑ ﺎﻫﺭﺎﮐ ﻩﺪﻬﻋ ﺯﺍ ﯽﺑﻮﺧ ﻪﺑ ﯽﯾﺎﻬﻨﺗ ﻪﺑ ﺎﻣ"

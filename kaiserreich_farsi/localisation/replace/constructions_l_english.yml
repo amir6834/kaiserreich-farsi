@@ -1,0 +1,12 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ CONSTRUCTION_MINIMIZE: "ﻥﺪﻧﺎﺳﺭ ﻞﻗﺍﺪﺣ ﻪﺑ"
+ CONSTRUCTION_MAXIMIZE: "§Hﻥﺪﻧﺎﺳﺭ ﺮﺜﮐﺍﺪﺣ ﻪﺑ§! §Gﯼﺍﺮﺑ ﮏﯿﻠﮐShift+§!"
+ CONSTRUCTION_MAPMODE_DEMILITARIZED_BLOCKED_TOOLTIP: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻣﺎﻈﻧﺮﯿﻏ ﻪﻘﻄﻨﻣ ﺭﺩ $BUILDING|H$ ﺖﺧﺎﺳ ﻥﺎﮑﻣﺍ"
+
+#not defined in vanilla
+ rail_way_plural: "ﺎﻫﻦﻫﺁﻩﺍﺭ"

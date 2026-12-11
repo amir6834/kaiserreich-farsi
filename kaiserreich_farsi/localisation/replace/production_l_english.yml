@@ -1,0 +1,17 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ PRODUCTION_MATERIALS_ALUMINIUM: "ﻡﻮﯿﻨﯿﻣﻮﻟﺁ"
+ PRODUCTION_VEHICLES_BUTTON: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﺖﺧﺎﺳ"
+ PRODUCTION_VEHICLES_BUTTON_DISABLED: "!§Rﺪﻧﺍﻩﺪﺸﻧ ﻉﺍﺮﺘﺧﺍ§! ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ"
+ PRODUCTION_ARMOR_FILTER: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ"
+ LICENSED_EQUIPMENT_PRODUCTION_SPEED_TOTAL_SIMPLE: "$VALUE|+%$ :§Hﺯﻮﺠﻣ ﺖﺤﺗ ﺪﯿﻟﻮﺗ§!"
+ LICENSED_EQUIPMENT_PRODUCTION_SPEED_TOTAL: "§Hﺯﻮﺠﻣ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﻪﻧﺎﺧﺭﺎﮐ ﯽﺟﻭﺮﺧ§!\n$VALUE|+%$ :ﻉﻮﻤﺠﻣ\n:ﮏﯿﮑﻔﺗ"
+ LICENSED_EQUIPMENT_TECH_SPEED_REDUCTION: ":§Yﺯﻮﺠﻣ ﯼﮊﻮﻟﻮﻨﮑﺗ ﺕﻭﺎﻔﺗ§!\n$BASE|+%$ :ﻪﯾﺎﭘ \n$TOTAL|+%$ :ﻩﺪﺷﺡﻼﺻﺍ ﻉﻮﻤﺠﻣ "
+ LICENSED_EQUIPMENT_PRODUCTION_SPEED_MODIFIER: ":§Yﺯﻮﺠﻣ ﻩﺪﻨﻨﮐﺡﻼﺻﺍ§!\n$BASE|+%$ :ﻪﯾﺎﭘ \n$TOTAL|+%$ :ﻩﺪﺷﺡﻼﺻﺍ ﻉﻮﻤﺠﻣ "
+ LICENSED_EQUIPMENT_PRODUCTION_SPEED_NOT_FACTION: "$VALUE|+%$ :§Yﺯﻮﺠﻣ ﻩﺪﻨﻨﮐﺭﺩﺎﺻ ﺎﺑ ﺡﺎﻨﺟ ﺭﺩ ﺭﻮﻀﺣ ﻡﺪﻋ§!"
+ LICENSED_EQUIPMENT_PRODUCTION_SPEED_NO_LICENSE: "$VALUE|+%$ :§Yﻝﺎﻌﻓ ﺯﻮﺠﻣ ﻥﻭﺪﺑ§!"
+ LICENSED_PURCHASE_CIC_COST: "£civ_factory $AMOUNT|Y$ :§Yﺯﻮﺠﻣ ﻦﯾﺍ ﻪﻨﯾﺰﻫ§!"

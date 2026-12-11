@@ -1,0 +1,17 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#added colon
+ POLITICS_NEXT_ELECTION: "$DATE|H$ :ﯼﺪﻌﺑ ﺕﺎﺑﺎﺨﺘﻧﺍ"
+
+#changed to "country"
+ POLITICS_LEADER: "§T$LEADER|H$ :ﺭﻮﺸﮐ ﺮﺒﻫﺭ§!"
+
+#changed to British spelling
+ POLITICS_IDEA_CANCEL_DESC: ":ﺪﺷ ﺪﻫﺍﻮﺧ ﻮﻐﻟ ﺮﯾﺯ ﺕﺭﻮﺻ ﺭﺩ"
+
+#added player warning
+ RELEASE_NATION_TITLE: "ﺭﺍﺪﺸﻫ"
+ RELEASE_NATION_DESC: "؟ﺪﯿﻨﮐ ﺩﺍﺯﺁ $LIST|H$ ﺭﺩ ﺍﺭ $COUNTRY|H$ ﺪﯿﻫﺍﻮﺧﯽﻣ ﺎﯾﺁ\n\n§R!ﺪﯿﻫﺩ ﻡﺎﺠﻧﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ ﺎﺑ ،ﺩﻮﺷﯽﻣ ﮒﺎﺑ ﺯﻭﺮﺑ ﺚﻋﺎﺑ ﻭ ﺩﻮﺷﯽﻤﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺶﯾﺍﺭﺭﺰﯾﺎﮐ ﺭﺩ ﻦﯾﺍ§!"

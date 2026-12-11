@@ -1,0 +1,18 @@
+﻿l_english:
+
+ faction_generic: "ﯼﺍﻪﻘﻄﻨﻣ ﻥﻮﻣﮋﻫ"
+
+ faction_manifest_generic_regional_dominance_name: "ﯼﺍﻪﻘﻄﻨﻣ ﯽﻧﻮﻣﮋﻫ"
+ faction_manifest_generic_regional_dominance_desc: ".ﻢﯿﻨﮐ ﺍﺪﯿﭘ ﺏﺎﺘﻓﺁ ﺮﯾﺯ ﺍﺭ ﺩﻮﺧ ﻩﺎﮕﯾﺎﺟ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺁ ﻥﺎﻣﺯ\n.ﺪﺷﺎﺑ ﺖﻟﺎﯾﺍ 150 ﮏﻟﺎﻣ ﺪﯾﺎﺑ ﺎﻤﺷ ﺡﺎﻨﺟ"
+
+ faction_defender_of_democracy: "ﯽﺳﺍﺮﮐﻮﻣﺩ ﻊﻓﺍﺪﻣ"
+
+ faction_manifest_generic_democratic_bastion_name: "ﯽﺳﺍﺮﮐﻮﻣﺩ ﮊﺩ"
+ faction_manifest_generic_democratic_bastion_desc: "ﺯﺍ ﯽﮑﯾ ﯼﺍﺭﺍﺩ ﻥﺎﻬﺟ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ\n:ﺪﻨﺷﺎﺑ ﺮﯾﺯ ﯼﺎﻫﯼﮊﻮﻟﻮﺋﺪﯾﺍ\n$social_democrat_coloured$\n$social_liberal_coloured$\n$market_liberal_coloured$\n$social_conservative_coloured$"
+
+ faction_harbinger_of_a_new_order: "ﻮﻧ ﯽﻤﻈﻧ ﻝﻭﺍﺮﻗﺶﯿﭘ"
+
+ faction_manifest_generic_a_new_world_order_name: "ﯽﻧﺎﻬﺟ ﻦﯾﻮﻧ ﻢﻈﻧ"
+ faction_manifest_generic_a_new_world_order_desc: "ﺯﺍ ﯽﮑﯾ ﯼﺍﺭﺍﺩ ﻥﺎﻬﺟ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ\n:ﺪﻨﺷﺎﺑ ﺮﯾﺯ ﯼﺎﻫﯼﮊﻮﻟﻮﺋﺪﯾﺍ\n$authoritarian_democrat_coloured$\n$paternal_autocrat_coloured$\n$national_populist_coloured$"
+
+ faction_internationale_successor: "ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻨﯾﺍ ﻦﯿﺸﻧﺎﺟ"

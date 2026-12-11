@@ -1,0 +1,22 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to notify players this is crucial for sound events
+ SM_EVENT_SOUNDS_DESC: ".ﺪﻧﻮﺷ ﺶﺨﭘ ﺶﯾﺍﺭﺭﺰﯾﺎﮐ ﺭﺩ §Yﯽﺗﻮﺻ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ§! ﺎﺗ ﺪﺷﺎﺑ ﻝﺎﻌﻓ ﺪﯾﺎﺑ ﻪﻨﯾﺰﮔ ﻦﯾﺍ .ﺖﭙﯾﺮﮑﺳﺍ ﻖﯾﺮﻃ ﺯﺍ ﻩﺪﺷﻝﺎﻌﻓ ﯼﺎﻫﯽﻘﯿﺳﻮﻣ ﻭ ﺎﻫﺍﺪﺻ ﺶﺨﭘ ﻩﺯﺎﺟﺍ"
+
+#changed to British spelling
+ FE_COOP_LABEL: "ﯽﻧﻭﺎﻌﺗ"
+ FE_DIFFICULTY_HARD_TOOLTIP: "§L"'.ﺩﺮﮐﯽﻣ ﻭﺭﺎﭘ ﻪﮔ ﺎﻧﺎﯾﺰﯿﺋﻮﻟ ﺭﺩ ﺖﮔﺭﺰﺑﺭﺪﭘ ،ﺐﺧ' ،ﯽﯾﻮﮕﺑ ﻭ ﯽﻨﮐ ﻪﻓﺮﺳ ﺖﺴﯿﻧ ﻡﺯﻻ '؟ﯼﺩﺮﮐ ﺭﺎﮐ ﻪﭼ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ' ،ﺪﺳﺮﭘﯽﻣ ﻭ ﺖﺳﺍ ﺖﯾﻮﻧﺍﺯ ﯼﻭﺭ ﺕﺍﻩﻮﻧ ﻭ ﯼﺍﻪﺘﺴﺸﻧ ﻪﻨﯿﻣﻮﺷ ﺭﺎﻨﮐ ﯽﺘﻗﻭ ﺮﮕﯾﺩ ﻝﺎﺳ ﯽﺳ"§!"
+
+#removed "major"
+ CUSTOM_DIFFICULTY_GROUP_NAME: "ﯽﻠﻣ ﯼﺎﻫﻑﺎﺑ"
+
+#changed country names to match KR
+ custom_diff_strong_ger: "ﻥﺎﻤﻟﺁ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺖﯾﻮﻘﺗ £KR_game_rule_flag_GER"
+ custom_diff_strong_ita: "ﺎﯿﻟﺎﺘﯾﺍ ﯼﺭﻮﻬﻤﺟ ﺖﯾﻮﻘﺗ £KR_game_rule_flag_ITA"
+ custom_diff_strong_fra: "ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ﺖﯾﻮﻘﺗ £KR_game_rule_flag_FRA"
+ custom_diff_strong_eng: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ ﺖﯾﻮﻘﺗ £KR_game_rule_flag_ENG"
+ custom_diff_strong_usa: "ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﺖﯾﻮﻘﺗ £KR_game_rule_flag_USA"
+ custom_diff_strong_jap: "ﻦﭘﺍﮊ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺖﯾﻮﻘﺗ £KR_game_rule_flag_JAP"

@@ -1,0 +1,11 @@
+﻿l_english:
+ SOCIAL_DSTATUS_IN_MAIN_MENU:0 "ﯽﻠﺻﺍ ﯼﻮﻨﻣ ﺭﺩ"
+ SOCIAL_DSTATUS_IN_SP_LOBBY:0 "ﻩﺮﻔﻧﮏﺗ ﯽﺑﻻ ﺭﺩ"
+ SOCIAL_DSTATUS_IN_MP_LOBBY:0 "ﻩﺮﻔﻧﺪﻨﭼ ﯽﺑﻻ ﺭﺩ"
+ SOCIAL_DSTATUS_PLAYING:0 "ﯼﺯﺎﺑ ﻝﺎﺣ ﺭﺩ"
+ SOCIAL_DSTATUS_PLAYING_AS:0 "$YEAR$ ﺭﺩ $COUNTRY$ ﺶﻘﻧ ﺭﺩ ﯼﺯﺎﺑ ﻝﺎﺣ ﺭﺩ"
+ SOCIAL_DSTATUS_PLAYING_GAME:0 "$GAME$ ﯼﺯﺎﺑ ﻝﺎﺣ ﺭﺩ"
+ SOCIAL_DSTATUS_PLAYING_SOME_GAME:0 "ﺮﮕﯾﺩ ﯼﺯﺎﺑ ﮏﯾ ﻡﺎﺠﻧﺍ ﻝﺎﺣ ﺭﺩ"
+ SOCIAL_DSTATUS_OBSERVING:0 "ﺎﺷﺎﻤﺗ ﻝﺎﺣ ﺭﺩ"
+ SOCIAL_DSTATUS_OBSERVING_AS:1 "$YEAR$ ﺭﺩ $COUNTRY$ ﺶﻘﻧ ﺭﺩ ﺎﺷﺎﻤﺗ ﻝﺎﺣ ﺭﺩ"
+ SOCIAL_DSTATUS_BLOCKED_STATUS:0 " "

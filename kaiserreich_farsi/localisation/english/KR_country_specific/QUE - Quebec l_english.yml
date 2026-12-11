@@ -1,0 +1,60 @@
+﻿l_english:
+
+### Country Names ###
+ QUE: "ﮏﺒﮐ"
+ QUE_ADJ: "ﯽﮑﺒﮐ"
+ QUE_DEF: "ﮏﺒﮐ"
+
+### Parties ###
+
+ QUE_totalist_party: "JQ"
+ QUE_totalist_party_long: "(ﻥﺍﻮﺟ ﮏﺒﮐ) ﮏﺒﮐ-ﻥﻭﮊ"
+
+ QUE_syndicalist_party: "POR"
+ QUE_syndicalist_party_long: "ﮏﺒﮐ ﯽﺑﻼﻘﻧﺍ ﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+
+ QUE_radical_socialist_party: "POR"
+ QUE_radical_socialist_party_long: "ﮏﺒﮐ ﯽﺑﻼﻘﻧﺍ ﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+
+ QUE_social_democrat_party: "PO"
+ QUE_social_democrat_party_long: "ﮏﺒﮐ ﺮﮔﺭﺎﮐ ﺏﺰﺣ"
+
+ QUE_social_liberal_party: "ALN"
+ QUE_social_liberal_party_long: "ﯽﻠﻣ ﻝﺍﺮﺒﯿﻟ ﻡﺍﺪﻗﺍ"
+
+ QUE_market_liberal_party: "PLQ"
+ QUE_market_liberal_party_long: "ﮏﺒﮐ ﻝﺍﺮﺒﯿﻟ ﺏﺰﺣ"
+
+ QUE_social_conservative_party: "PCQ"
+ QUE_social_conservative_party_long: "ﮏﺒﮐ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﺏﺰﺣ"
+
+ QUE_authoritarian_democrat_party: "UN"
+ QUE_authoritarian_democrat_party_long: "ﯽﻠﻣ ﻪﯾﺩﺎﺤﺗﺍ"
+
+ QUE_paternal_autocrat_party: "PUN"
+ QUE_paternal_autocrat_party_long: "ﯽﻠﻣ ﺕﺪﺣﻭ ﺏﺰﺣ"
+
+ QUE_national_populist_party: "UE"
+ QUE_national_populist_party_long: "ﻥﺎﮔﺪﻨﻨﮐﺏﺎﺨﺘﻧﺍ ﻪﯾﺩﺎﺤﺗﺍ"
+
+### Characters ###
+ QUE_andre_laurendeau: "ﻭﺪﻧﺭﻮﻟ ﻩﺭﺪﻧﺁ"
+ QUE_andre_laurendeau_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﻝﺍﺮﺘﻧﻮﻣ ﺭﺩ ،1912 ﺱﺭﺎﻣ 21§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_lea_roback: "ﮎﺎﺑﻭﺭ ﺎﯿﻟ"
+ QUE_lea_roback_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﻝﺍﺮﺘﻧﻮﻣ ﺭﺩ ،1903 ﺮﺒﻣﺍﻮﻧ 3§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_fred_rose: "ﺯﺭ ﺩﺮﻓ"
+ QUE_fred_rose_leader_desc: "§L،ﻦﯿﻠﺑﻮﻟ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ،ﻦﯿﻠﺑﻮﻟ ﺭﺩ ،1907 ﺮﺒﻣﺎﺳﺩ 7§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻪﯿﺳﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻥﺎﺘﺴﻬﻟ ﯽﻫﺎﺷﺩﺎﭘ§!"
+ QUE_pierre_bertrand: "ﺪﻧﺍﺮﺗﺮﺑ ﺮﯿﭘ"
+ QUE_pierre_bertrand_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﮏﺒﮐ ﺮﻬﺷ ﺭﺩ ،1875 ﺮﺒﻣﺎﺳﺩ 24§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_paul_gouin: "ﻦﯿﺋﻮﮔ ﻞﭘ"
+ QUE_paul_gouin_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﻝﺍﺮﺘﻧﻮﻣ ﺭﺩ ،1898 ﻪﻣ 20§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_adelard_godbout: "ﺕﻮﺑﺩﻮﮔ ﺩﺭﻻﺩﺁ"
+ QUE_adelard_godbout_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﺁﻮﻟﺍ-ﺖﻨﺳ ﺭﺩ ،1892 ﺮﺒﻣﺎﺘﭙﺳ 24§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_camillien_houde: "ﺩﻮﻫ ﻥﺎﯿﻠﯿﻣﺎﮐ"
+ QUE_camillien_houde_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﻝﺍﺮﺘﻧﻮﻣ ﺭﺩ ،1889 ﺕﻭﺍ 13§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_maurice_duplessis: "ﺲﯿﺴﻠﭘﻭﺩ ﺲﯾﺭﻮﻣ"
+ QUE_maurice_duplessis_leader_desc: "§Lﻥﻮﯿﻨﯿﻣﻭﺩ ،ﮏﺒﮐ ،ﺮﯾﻮﯾﺭ-ﺍﻭﺮﺗ ﺭﺩ ،1890 ﻞﯾﺭﻭﺁ 20§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺍﺩﺎﻧﺎﮐ§!"
+ QUE_adrien_arcand: "ﺪﻧﺎﮐﺭﺁ ﻦﯾﺭﺩﺁ"
+ QUE_adrien_arcand_leader_desc: "§Lﺍﺩﺎﻧﺎﮐ ﻭﺮﻤﻠﻗ ،ﮏﺒﮐ ،ﻝﺍﺮﺘﻧﻮﻣ ﺭﺩ ،1899 ﺮﺒﺘﮐﺍ 3§! §Y:ﺪﻟﻮﺘﻣ§!"
+ QUE_louis_even: "ﻥﻭﻭﺍ ﯽﺋﻮﻟ"
+ QUE_louis_even_leader_desc: "§L،ﻦﻠﯾﻭ-ﺍ-ﻞﯾﺍ ،ﻮﻣ-ﺭﻮﺳ-ﺭﻮﻔﻧﻮﻣ ﺭﺩ ،1885 ﺱﺭﺎﻣ 23§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ§!"

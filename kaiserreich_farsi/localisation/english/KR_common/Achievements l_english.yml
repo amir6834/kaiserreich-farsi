@@ -1,0 +1,542 @@
+﻿l_english:
+
+ kr_achievements: "ﺶﯾﺍﺭﺭﺰﯾﺎﮐ"
+
+### Titles and Conditions
+
+ 000_legacy_of_the_weltkrieg_achievement_NAME: "ﻝﻭﺍ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺙﺍﺮﯿﻣ"
+ 000_legacy_of_the_weltkrieg_achievement_DESC: ".ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺍ ﻥﺩﺮﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ"
+
+ GER_believe_in_the_heart_of_the_cards_achievement_NAME: "ﺵﺎﺑ ﻪﺘﺷﺍﺩ ﻥﺎﻤﯾﺍ ﺎﻫﺕﺭﺎﮐ ﺐﻠﻗ ﻪﺑ"
+ GER_believe_in_the_heart_of_the_cards_achievement_DESC: ".ﺪﯾﺮﺒﺑ ﺖﺑﻮﻧ ﮏﯾ ﯽﺘﺣ ﻥﺩﺮﮐ ﻒﻗﻮﺘﻣ ﺎﯾ ﺖﺧﺎﺑ ﻥﻭﺪﺑ ﺍﺭ ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ ﯽﺗﺭﺎﮐ ﯼﺯﺎﺑ ،ﻥﺎﻤﻟﺁ ﺶﻘﻧ ﺭﺩ"
+
+ GER_name_of_the_game_achievement_NAME: "ﯼﺯﺎﺑ ﻡﺎﻧ"
+ GER_name_of_the_game_achievement_DESC: ".ﺪﯾﺮﺒﺑ ﺍﺭ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ،ﻡﻮﺳ ﻞﻠﻤﻟﺍﻦﯿﺑ ﻭ ﻪﯿﺳﻭﺭ ﻥﺩﺍﺩ ﺖﺴﮑﺷ ﺎﺑ ،ﻥﺎﻤﻟﺁ ﺶﻘﻧ ﺭﺩ"
+
+ GER_only_mostly_dead_achievement_NAME: "ﻩﺩﺮﻣ ﯼﺩﻭﺪﺣ ﺎﺗ ﻂﻘﻓ"
+ GER_only_mostly_dead_achievement_DESC: ".ﺪﯾﺮﺒﺑ ﺍﺭ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ،ﻥﺩﻮﺑ ﺖﺴﮑﺷ ﻪﻧﺎﺘﺳﺁ ﺭﺩ ﻪﺠﯿﺘﻧ ﺭﺩ ﺖﻣﻮﮑﺣ ﺮﯿﯿﻐﺗ ﻪﺑﺮﺠﺗ ﺯﺍ ﺲﭘ ،ﻥﺎﻤﻟﺁ ﺶﻘﻧ ﺭﺩ"
+
+ FRA_syndicalist_bias_achievement_NAME: "ﯽﯾﺎﮑﯾﺪﻨﺳ ﯼﺭﺍﺪﺒﻧﺎﺟ"
+ FRA_syndicalist_bias_achievement_DESC: ".ﺪﯾﻮﺷ ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ ﮏﻟﺎﻣ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻩﺮﯾﺰﺠﻟﺍ ﺖﻟﻭﺩ ﻭ ﻥﺎﻤﻟﺁ ،ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ﺶﻘﻧ ﺭﺩ"
+
+ ENG_the_peoples_flag_achievement_NAME: "ﺖﺳﺍ ﺥﺮﺳ ﻦﯾﺮﺗﻖﯿﻤﻋ ﻖﻠﺧ ﻢﭼﺮﭘ"
+ ENG_the_peoples_flag_achievement_DESC: ".ﺪﯿﻨﮐ ﻞﺤﻨﻣ ﺍﺭ ﺖﻧﺎﺘﻧﺁ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻥﺎﻤﻟﺁ ،ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ ﺶﻘﻧ ﺭﺩ"
+
+ RUS_see_nick_that_wasnt_so_hard_achievement_achievement_NAME: "ﺩﻮﺒﻧ ﺖﺨﺳ ﻢﻫ ﺎﻫﺭﺪﻗﻥﺁ ،ﮏﯿﻧ ﻦﯿﺒﺑ"
+ RUS_see_nick_that_wasnt_so_hard_achievement_achievement_DESC: ".ﺪﯾﺭﻭﺁﺭﺩ ﺩﻮﺧ ﺡﺎﻨﺟ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺍﺭ (ﺪﻧﻼﻨﻓ ﺰﺟ ﻪﺑ) ﺕﺎﺘﺷﺍﺖﺳﻭﺍ ﻪﯿﻟﻭﺍ ﯼﺎﻫﻭﺮﻤﻠﻗ ﻡﺎﻤﺗ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻥﺎﻤﻟﺁ ،ﻪﯿﺳﻭﺭ ﺶﻘﻧ ﺭﺩ"
+
+ RUS_and_hades_followed_achievement_NAME: "ﺪﻣﺁ ﻭﺍ ﻝﺎﺒﻧﺩ ﻪﺑ ﺱﺩﺎﻫ ﻭ..."
+ RUS_and_hades_followed_achievement_DESC: ".ﺪﯿﻨﮐ ﺩﻮﺑﺎﻧ ﺍﺭ ﻥﺎﻬﺟ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺖﻣﻮﮑﺣ ﻡﺎﻤﺗ ﻭ ﺪﯿﻫﺩ ﻥﺎﯾﺎﭘ ﻥﺎﻤﻟﺁ ﯽﻧﻮﻣﮋﻫ ﻪﺑ ،ﻪﯿﺳﻭﺭ ﺖﻟﻭﺩ ﺶﻘﻧ ﺭﺩ"
+
+ RUS_take_notes_kerensky_achievement_NAME: "ﯽﮑﺴﻧﺮﮐ ،ﺭﺍﺩﺮﺑ ﺖﺷﺍﺩﺩﺎﯾ"
+ RUS_take_notes_kerensky_achievement_DESC: ".ﺪﯿﻧﺎﺳﺮﺑ ﻡﺎﻤﺗﺍ ﻪﺑ ﺍﺭ ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﮏﯾ ﯼﺎﻫﺭﺎﮐﺭﻮﺘﺳﺩ ﻡﺎﻤﺗ ،ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻪﯿﺳﻭﺭ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ RUS_two_emperors_walk_into_a_tsar_achievement_NAME: "ﺪﻧﻮﺷﯽﻣ ﺭﺍﺰﺗ ﮏﯾ ﺩﺭﺍﻭ ﺭﻮﺗﺍﺮﭙﻣﺍ ﻭﺩ"
+ RUS_two_emperors_walk_into_a_tsar_achievement_DESC: ".ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺩﻮﺧ ﺡﺎﻨﺟ ﺭﺩ ﺍﺭ ﻦﭘﺍﮊ ﺎﯾ ﯽﻧﺎﻤﺜﻋ ،ﺶﯾﺮﺗﺍ ،ﻥﺎﻤﻟﺁ ﯼﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﺯﺍ ﺩﺭﻮﻣ ﻭﺩ ﻞﻗﺍﺪﺣ ﻭ ﺪﯾﺮﺒﺑ ﺍﺭ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ،ﻩﺍﻮﺧﯽﻫﺎﺷﺩﺎﭘ ﻪﯿﺳﻭﺭ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ RUS_whatever_happened_to_the_popular_front_achievement_NAME: "؟ﺪﻣﺁ ﻖﻠﺧ ﻪﻬﺒﺟ ﺮﺳ ﺮﺑ ﻪﭼ"
+ RUS_whatever_happened_to_the_popular_front_achievement_DESC: ".ﺪﯿﻨﮐ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺍﺭ ﺎﭘﻭﺭﺍ ﻡﺎﻤﺗ ﻭ ﺪﯿﻨﮐ ﻦﺗ ﺮﺑ ﺍﺭ ﺏﻼﻘﻧﺍ ﯼﺍﺩﺭ ،ﻥﺁ ﻝﻼﺤﻧﺍ ﺎﯾ ﻞﻠﻤﻟﺍﻦﯿﺑ ﯼﺮﺒﻫﺭ ﻦﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺯﺍ ﺲﭘ ،ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﯿﺳﻭﺭ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ RUS_you_and_what_army_achievement_NAME: "؟ﯽﺸﺗﺭﺍ ﻪﭼ ﺎﺑ ،ﻮﺗ"
+ RUS_you_and_what_army_achievement_DESC: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﯼﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﻭ ﻩﺩﺮﮐ ﺩﺍﺯﺁ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﻪﯿﺳﻭﺭ ،ﻪﯿﺳﻭﺭ ﺩﺍﺯﺁ ﺶﺗﺭﺍ ﺶﻘﻧ ﺭﺩ"
+
+ RUS_from_siberia_with_love_achievement_NAME: "ﻖﺸﻋ ﺎﺑ ﯼﺮﺒﯿﺳ ﺯﺍ"
+ RUS_from_siberia_with_love_achievement_DESC: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﯽﺳﻭﺭ ﺪﯾﺪﺟ ﺖﻟﻭﺩ ﮏﯾ ﻭ ﺪﯾﺮﺒﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ ﻪﯿﺳﻭﺭ ﺖﻟﻭﺩ ﻪﯿﻠﻋ ﺩﻮﺧ ﺵﺭﻮﺷ ﺯﺍ ،ﺭﻭﺩ ﺭﻭﺎﺧ ﺶﺗﺭﺍ ﺶﻘﻧ ﺭﺩ"
+
+ GBR_just_a_very_long_holiday_achievement_NAME: "ﯽﻧﻻﻮﻃ ﺭﺎﯿﺴﺑ ﺕﻼﯿﻄﻌﺗ ﮏﯾ ﻂﻘﻓ"
+ GBR_just_a_very_long_holiday_achievement_DESC: ".ﺪﯿﺘﺴﻫ ﻥﺁ ﯽﻠﺻﺍ ﻭﺮﻤﻠﻗ ﻡﺎﻤﺗ ﮏﻟﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻩﺪﺤﺘﻣ ﯽﻫﺎﺷﺩﺎﭘ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ ،ﺍﺩﺎﻧﺎﮐ ﺶﻘﻧ ﺭﺩ"
+
+ NFA_macmahons_third_law_achievement_NAME: "ﻥﻮﻫﺎﻣﮏﻣ ﻡﻮﺳ ﻥﻮﻧﺎﻗ"
+ NFA_macmahons_third_law_achievement_DESC: ".ﺪﯿﺷﺎﺑ ﻪﺴﻧﺍﺮﻓ ﮒﺭﺰﺑ ﺮﻬﺷ ﮏﯾ ﻞﻗﺍﺪﺣ ﮏﻟﺎﻣ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ،ﯼﻮﺴﻧﺍﺮﻓ ﻥﺎﯾﺪﯿﻌﺒﺗ ﺶﻘﻧ ﺭﺩ"
+
+ IRE_youll_never_beat_the_irish_achievement_NAME: "ﯽﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﺎﻫﯼﺪﻨﻟﺮﯾﺍ ﯽﻧﺍﻮﺗﯽﻤﻧ ﺰﮔﺮﻫ"
+ IRE_youll_never_beat_the_irish_achievement_DESC: ".ﺪﯾﺮﺒﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺍ ،ﺪﻨﻟﺮﯾﺍ ﺶﻘﻧ ﺭﺩ"
+
+ IRE_auld_love_triangle_achievement_NAME: "ﻪﻨﻬﮐ ﯽﺜﻠﺜﻣ ﻖﺸﻋ"
+ IRE_auld_love_triangle_achievement_DESC: ".ﺪﯿﻨﮐ ﺝﺍﺮﺨﺘﺳﺍ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻭ ﻥﺎﻤﻟﺁ ﺯﺍ ﺍﺭ ﻦﮑﻤﻣ ﯼﺎﯾﺍﺰﻣ ﻦﯾﺮﺘﺸﯿﺑ ﻝﺎﺣ ﻦﯿﻋ ﺭﺩ ﻭ ﺪﯿﻧﺎﻤﺑ ﻞﻘﺘﺴﻣ ،ﺲﻄﻧﻼﻗﺍ ﻩﺯﺍﻭﺭﺩ ﮏﯿﻧﺎﮑﻣ ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ ،ﺪﻨﻟﺮﯾﺍ ﺶﻘﻧ ﺭﺩ"
+
+ IRE_long_way_from_tipperary_achievement_NAME: "ﺖﺳﺍ ﯼﺭﺩﺮﭙﯿﺗ ﺯﺍ ﯼﺯﺍﺭﺩ ﻩﺍﺭ"
+ IRE_long_way_from_tipperary_achievement_DESC: ".ﺖﺴﯿﻧ ﺖﻧﺎﺘﻧﺁ ﺎﯾ ﻡﻮﺳ ﻞﻠﻤﻟﺍﻦﯿﺑ ،ﺖﮐﺎﭘﺶﯾﺍﺭ ﻪﮐ ﺪﯿﺷﺎﺑ ﯽﺣﺎﻨﺟ ﻞﻘﺘﺴﻣ ﻮﻀﻋ ،ﺪﻨﻟﺮﯾﺍ ﺶﻘﻧ ﺭﺩ"
+
+ IRE_fighting_irish_achievement_NAME: "ﻮﺠﮕﻨﺟ ﯼﺎﻫﯼﺪﻨﻟﺮﯾﺍ"
+ IRE_fighting_irish_achievement_DESC: ".ﺩﻮﺷ ﺯﻭﺮﯿﭘ ﻪﻃﻮﺑﺮﻣ ﯼﺮﯿﮔﺭﺩ ﺭﺩ ﺪﯾﺩﺮﮐ ﺖﯾﺎﻤﺣ ﻥﺁ ﺯﺍ ﻪﮐ ﯽﻓﺮﻃ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﯿﻨﮐ ﻡﺍﺰﻋﺍ ﺎﯿﻟﺎﺘﯾﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻭ ﻡﺎﺷ ﻥﺍﺮﺤﺑ ،ﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ ،ﺏﻮﻨﺟ ﻁﻭﺮﺨﻣ ﺭﺩ ﮓﻨﺟ ،ﺪﻨﻫ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ،ﻥﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ،ﻥﺎﮑﻟﺎﺑ ﮓﻨﺟ ﻦﯿﻣﺭﺎﻬﭼ ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ ،ﺪﻨﻟﺮﯾﺍ ﺶﻘﻧ ﺭﺩ"
+
+ ITA_bandiera_rossa_achievement_NAME: "ﺥﺮﺳ ﻢﭼﺮﭘ"
+ ITA_bandiera_rossa_achievement_DESC: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺒﯿﻗﺭ ﺖﻟﻭﺩ ﭻﯿﻫ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﻭ ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ،ﺎﯿﻟﺎﺘﯾﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ ﺶﻘﻧ ﺭﺩ"
+
+ ITA_thought_and_action_achievement_NAME: "ﻞﻤﻋ ﻭ ﻪﺸﯾﺪﻧﺍ"
+ ITA_thought_and_action_achievement_DESC: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺒﯿﻗﺭ ﺖﻟﻭﺩ ﭻﯿﻫ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﻭ ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ،ﺎﯿﻟﺎﺘﯾﺍ ﯼﺭﻮﻬﻤﺟ ﺶﻘﻧ ﺭﺩ"
+
+ ITA_going_into_business_achievement_NAME: "ﻥﺎﺗﺩﻮﺧ ﯼﺍﺮﺑ ﺭﺎﮐ ﻉﻭﺮﺷ"
+ ITA_going_into_business_achievement_DESC: ".ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﺘﺴﯾﺮﺗ ﻭ ﺖﻧﺮﺗ ﺖﯿﮑﻟﺎﻣ ﻭ ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺒﯿﻗﺭ ﺖﻟﻭﺩ ﭻﯿﻫ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ،ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ،ﺎﯿﻟﺎﺘﯾﺍ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ITA_reversimento_achievement_NAME: "ﯼﺯﺎﺳﺱﻮﮑﻌﻣ"
+ ITA_reversimento_achievement_DESC: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺒﯿﻗﺭ ﺖﻟﻭﺩ ﭻﯿﻫ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﻭ ﻩﺩﺮﮐ ﺪﺤﺘﻣ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ،ﺎﯿﻟﺎﺘﯾﺍ ﻥﻮﯿﺳﺍﺭﺪﻓ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ITA_outside_bet_achievement_NAME: "ﯽﻧﻭﺮﯿﺑ ﯼﺪﻨﺑﻪﺘﺴﺑ"
+ ITA_outside_bet_achievement_DESC: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺒﯿﻗﺭ ﺖﻟﻭﺩ ﭻﯿﻫ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﻭ ﻩﺩﺮﮐ ﺪﺤﺘﻣ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ،ﺎﯿﻨﯾﺩﺭﺎﺳ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ITA_risposta_meridionale_achievement_NAME: "ﯽﺑﻮﻨﺟ ﺦﺳﺎﭘ"
+ ITA_risposta_meridionale_achievement_DESC: ".ﺩﺭﺍﺪﻧ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ﻖﺣﺮﺑ ﺖﻣﻮﮑﺣ ﯼﺎﻋﺩﺍ ﯼﺮﮕﯾﺩ ﺕﺭﺪﻗ ﭻﯿﻫ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ،ﻞﯿﺴﯿﺳ ﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ POL_still_not_lost_achievement_NAME: "ﻩﺪﺸﻧ ﻢﮔ ﺯﻮﻨﻫ"
+ POL_still_not_lost_achievement_DESC: ".ﺪﯿﺳﺮﺑ 1945 ﻝﺎﺳ ﻪﺑ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﻥﻭﺪﺑ ﺎﯾ ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﻥﺎﺘﺴﻬﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ POL_cant_believe_its_not_zapadoslavia_achievement_NAME: "!ﺖﺴﯿﻧ ﺎﯾﻭﻼﺳﻭﺩﺎﭘﺍﺯ ﻦﯾﺍ ﻪﮐ ﺩﻮﺷﯽﻤﻧ ﻡﺭﻭﺎﺑ"
+ POL_cant_believe_its_not_zapadoslavia_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﺰﮐﺮﻣ ﯼﺎﭘﻭﺭﺍ ﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ ،ﻥﺎﺘﺴﻬﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ POL_wait_this_isnt_europa_universalis_achievement_NAME: "ﺖﺴﯿﻧ 4ﻮﯾﯼﺍ ﺎﺠﻨﯾﺍ ،ﺪﯿﻨﮐ ﺮﺒﺻ"
+ POL_wait_this_isnt_europa_universalis_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻊﻓﺎﻨﻤﻟﺍﮎﺮﺘﺸﻣ ،ﻥﺎﺘﺴﻬﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ POL_west_by_northwest_achievement_NAME: "ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﺖﻤﺳ ﺭﺩ ﺏﺮﻏ"
+ POL_west_by_northwest_achievement_DESC: ".ﺪﯿﻨﮐ ﻖﻘﺤﻣ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ ﺍﺭ ﻭﻼﺳﺍ ﻪﯾﺩﺎﺤﺗﺍ ،ﻩﺪﻨﻨﮐﺎﻀﻣﺍ ﯼﺎﻀﻋﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﯽﮐﺍﻮﻠﺳﺍ ﻭ ﮏﭼ ،ﻦﯾﺍﺮﮐﻭﺍ ،ﺱﻭﺭﻼﺑ ،ﯽﻧﺍﻮﺘﯿﻟ ﻦﺘﺷﺍﺩ ﺎﺑ ،ﻥﺎﺘﺴﻬﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ MIT_illusion_of_free_choice_achievement_NAME: "ﺩﺍﺯﺁ ﺏﺎﺨﺘﻧﺍ ﻢﻫﻮﺗ"
+ MIT_illusion_of_free_choice_achievement_DESC: ".ﺪﯾﺪﻧﻮﯿﭙﺑ ﻥﺁ ﻪﺑ ﻩﺭﺎﺑﻭﺩ ﺲﭙﺳ ﻭ (ﺪﯿﻨﮐ ﻥﺁ ﮎﺮﺗ ﻪﺑ ﺪﯾﺪﻬﺗ ﺎﯾ) ﺪﯿﻨﮐ ﮎﺮﺗ ﺍﺭ ﺖﮐﺎﭘﺶﯾﺍﺭ ،ﻦﯾﺍﺮﮐﻭﺍ ﺎﯾ ﻥﺎﺘﺴﻬﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ UKR_hot_heart_of_the_ukrainian_people_achievement_NAME: "ﻦﯾﺍﺮﮐﻭﺍ ﻡﺩﺮﻣ ﻥﺍﺯﻮﺳ ﺐﻠﻗ"
+ UKR_hot_heart_of_the_ukrainian_people_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﻦﯾﺍﺮﮐﻭﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ LIT_red_flood_achievement_NAME: "ﺥﺮﺳ ﻞﯿﺳ"
+ LIT_red_flood_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﯽﻧﺍﻮﺘﯿﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BLR_get_out_of_my_marsh_achievement_NAME: "!ﻥﻭﺮﯿﺑ ﻮﺸﻤﮔ ﻦﻣ ﺏﺍﺩﺮﻣ ﺯﺍ"
+ BLR_get_out_of_my_marsh_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،(ﺪﯿﻔﺳ ﺱﻭﺭ) ﺱﻭﺭﻼﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BAT_baltic_knight_rises_achievement_NAME: "ﺩﺰﯿﺧﯽﻣﺮﺑ ﮏﯿﺘﻟﺎﺑ ﻪﯿﻟﺍﻮﺷ"
+ BAT_baltic_knight_rises_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﮏﯿﺘﻟﺎﺑ ﺪﺤﺘﻣ ﻦﯿﺸﻧﮎﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BAT_one_city_challenge_achievement_NAME: "ﯼﺮﻬﺷﮏﺗ ﺶﻟﺎﭼ"
+ BAT_one_city_challenge_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﮏﯿﺘﻟﺎﺑ ﻥﻮﯿﺳﺍﺭﺪﻓ ،ﺎﮕﯾﺭ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ EST_trees_speak_finno_ugric_achievement_NAME: "ﺪﻨﻨﮐﯽﻣ ﺖﺒﺤﺻ ﯼﺮﮔﻭﺍﻦﯿﻓ ﻥﺎﺑﺯ ﻪﺑ ﻥﺎﺘﺧﺭﺩ"
+ EST_trees_speak_finno_ugric_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ﻭ ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻝﻼﻘﺘﺳﺍ ،ﯽﻧﻮﺘﺳﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ LAT_triumph_of_the_partisan_republic_achievement_NAME: "ﯽﻧﺍﺰﯿﺗﺭﺎﭘ ﯼﺭﻮﻬﻤﺟ ﯼﺯﻭﺮﯿﭘ"
+ LAT_triumph_of_the_partisan_republic_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﺪﯿﺘﺴﻫ ﺎﮕﯾﺭ ﮏﻟﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﯽﻧﻮﺘﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ AUS_indivisibiliter_ac_inseparabiliter_achievement_NAME: "ﺮﯾﺬﭘﺎﻧﮏﯿﮑﻔﺗ ﻭ ﺮﯾﺬﭘﺎﻧﻢﯿﺴﻘﺗ"
+ AUS_indivisibiliter_ac_inseparabiliter_achievement_DESC: ".ﺪﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﺖﺳﺭﺎﺨﺑ ﻭ ﺩﺍﺮﮕﻠﺑ ﺎﻤﺷ ﺡﺎﻨﺟ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﻝﺎﺣ ﻦﯿﻋ ﺭﺩ ﻭ ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﺶﯾﺮﺗﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ AUS_renovatio_imperii_achievement_NAME: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺯﺎﺳﻮﻧ"
+ AUS_renovatio_imperii_achievement_DESC: ".ﺪﯿﻨﮐ ﻡﺎﻏﺩﺍ ﺍﺭ ﺩﻮﺧ ﻉﺎﺒﺗﺍ and ﻩﺩﺮﮐ ﻩﺰﯿﻟﺍﺭﺪﻓ ﺍﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ،ﺶﯾﺮﺗﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ AUS_held_together_by_super_glue_and_love_achievement_NAME: "ﻖﺸﻋ ﻭ ﯼﺍﻩﺮﻄﻗ ﺐﺴﭼ ﺎﺑ ﻩﺪﺷ ﻪﺘﺷﺍﺩﻪﮕﻧ"
+ AUS_held_together_by_super_glue_and_love_achievement_DESC: ".ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺖﻟﻭﺩ ﺭﺩ ﺩﻮﺧ ﻉﺎﺒﺗﺍ ﻡﺎﻏﺩﺍ ﯼﺍﺮﺑ ﯽﻣﺎﻈﻧ ﯼﻭﺮﯿﻧ ﺯﺍ ،ﺶﯾﺮﺗﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ROM_fourth_rome_achievement_NAME: "ﻡﺭﺎﻬﭼ ﻡﺭ"
+ ROM_fourth_rome_achievement_DESC: ".ﺪﯿﻨﮐ ﻖﻘﺤﻣ ﺍﺭ ﮒﺭﺰﺑ ﻪﯾﺩﺎﺤﺗﺍ ،ﺍﺮﺘﺴﯿﻠﯿﺳ ﻭ ﺎﺟﻭﺮﺑﻭﺩ ،ﯽﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﻡﺎﻏﺩﺍ ﻭ ﺢﺘﻓ ﺎﺑ ،ﯽﻧﺎﻣﻭﺭ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ SER_hej_sloveni_achievement_NAME: "!ﺎﻫﻭﻼﺳﺍ ،ﯽﻫ"
+ SER_hej_sloveni_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﻭﻼﺴﮔﻮﯾ ،ﻥﺎﺘﺴﺑﺮﺻ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BUL_art_of_sore_losing_achievement_NAME: "ﻩﻮﮑﺷﺎﺑ ﻥﺩﺭﻮﺧ ﺖﺴﮑﺷ ﺮﻨﻫ"
+ BUL_art_of_sore_losing_achievement_DESC: ".ﺪﯾﺮﯿﮔ ﺲﭘﺯﺎﺑ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﻪﯿﻟﻭﺍ ﻭﺮﻤﻠﻗ ﻭ ﺪﯾﻮﺷ ﻞﯾﺪﺒﺗ ﺖﺴﯿﻟﻮﭘﻮﭘ ﯼﺍﺮﮔﯽﻠﻣ ﻪﺑ ﻥﺎﮑﻟﺎﺑ ﻡﺭﺎﻬﭼ ﮓﻨﺟ ﺭﺩ ﺖﺴﮑﺷ ﺎﺑ ،ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BUL_enemies_to_lovers_achievement_NAME: "ﻖﺸﻋ ﺎﺗ ﯽﻨﻤﺷﺩ ﺯﺍ"
+ BUL_enemies_to_lovers_achievement_DESC: ".ﺪﯿﻨﮐ ﮏﻤﮐ ﺶﯾﺮﺗﺍ ﻥﺩﺍﺩ ﺖﺴﮑﺷ ﺭﺩ ﺎﻬﻧﺁ ﻪﺑ ﻭ ﺪﯾﺪﻧﻮﯿﭙﺑ ﺩﺍﺮﮕﻠﺑ ﻥﺎﻤﯿﭘ ﻪﺑ ﺲﭙﺳ ،ﺪﯾﺭﻮﺨﺑ ﺖﺴﮑﺷ ﻥﺎﮑﻟﺎﺑ ﻡﺭﺎﻬﭼ ﮓﻨﺟ ﺭﺩ ،ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ GRE_greeks_shall_inherit_the_earth_achievement_NAME: "ﺩﺮﺑ ﺪﻨﻫﺍﻮﺧ ﺙﺭﺍ ﻪﺑ ﺍﺭ ﻥﺎﻬﺟ ﻥﺎﯿﻧﺎﻧﻮﯾ"
+ GRE_greeks_shall_inherit_the_earth_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ﻭ ﺪﯾﺮﯿﮔ ﺲﭘﺯﺎﺑ ﺍﺭ ﻥﺎﻧﻮﯾ ﻪﯿﻧﻭﺪﻘﻣ ،ﻥﺎﻧﻮﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ GRE_greater_annexations_achievement_NAME: "ﺮﺗﮒﺭﺰﺑ ﻢﯾﺎﻤﺿ"
+ GRE_greater_annexations_achievement_DESC: ".ﺪﯾﺮﺒﺑ ﺶﯿﭘ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﺁ ﻪﯾﺍ ﯽﻟﺎﮕﻣ ﯼﺎﻫﺎﻋﺩﺍ ﻡﺎﻤﺗ ،ﻥﺎﻧﻮﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ TUR_immunised_man_of_europe_achievement_NAME: "ﺎﭘﻭﺭﺍ ﻪﺘﻓﺎﯾﻥﻮﺼﻣ ﺩﺮﻣ"
+ TUR_immunised_man_of_europe_achievement_DESC: ".ﺪﯿﻨﮐ ﺰﮐﺮﻤﺘﻣ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻦﮑﻤﻣ ﯽﻠﺻﺍ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻩﺮﻫﺎﻗ ﻥﺎﻤﯿﭘ ،ﺍﺮﮔﺰﮐﺮﻣ ﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ TUR_assembly_of_all_the_talents_achievement_NAME: "ﺎﻫﺩﺍﺪﻌﺘﺳﺍ ﻡﺎﻤﺗ ﺯﺍ ﯽﻌﻤﺠﻣ"
+ TUR_assembly_of_all_the_talents_achievement_DESC: ".ﺪﯿﻨﮐ ﺡﺎﺘﺘﻓﺍ ﺍﺭ ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﮒﺭﺰﺑ ﻊﻤﺠﻣ ﮏﯾ ،ﻩﺮﻫﺎﻗ ﻥﺎﻤﯿﭘ ﻥﺩﺍﺩ ﺖﺴﮑﺷ ﺯﺍ ﺲﭘ ،ﺍﺮﮔﺰﮐﺮﻣﺮﯿﻏ ﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ EGY_rights_above_power_achievement_NAME: "ﺕﺭﺪﻗ ﺯﺍ ﺮﺗﺍﺮﻓ ﻕﻮﻘﺣ"
+ EGY_rights_above_power_achievement_DESC: ".ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﺮﺼﻣ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ PER_sweet_fruits_of_bitter_patience_achievement_NAME: "ﺦﻠﺗ ﺮﺒﺻ ﻦﯾﺮﯿﺷ ﯼﺎﻫﻩﻮﯿﻣ"
+ PER_sweet_fruits_of_bitter_patience_achievement_DESC: ".ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻥﺍﺮﯾﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ SYR_arab_awakening_achievement_NAME: "ﯽﺑﺮﻋ ﯼﺭﺍﺪﯿﺑ"
+ SYR_arab_awakening_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﻕﺍﺮﻋ ﺎﯾ ﻪﯾﺭﻮﺳ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﯽﺑﺮﻋ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+
+ USA_rally_once_again_achievement_NAME: "ﻩﺭﺎﺑﻭﺩ ﺞﯿﺴﺑ"
+ USA_rally_once_again_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﻝﺍﺮﺒﯿﻟ ﻝﺍﺭﺪﻓ ﺖﻟﻭﺩ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_kings_ransom_achievement_NAME: "ﻩﺎﺷﺩﺎﭘ ﺝﺎﺑ"
+ USA_kings_ransom_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﮓﻧﻻ ﺎﺑ ﺵﺯﺎﺳ ﻪﺑ ﻥﺪﯿﺳﺭ ﺯﺍ ﺲﭘ ،ﻝﺍﺭﺪﻓ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_worlds_least_radical_country_achievement_NAME: "ﻥﺎﻬﺟ ﺭﻮﺸﮐ ﻦﯾﺮﺗﻝﺎﮑﯾﺩﺍﺭﻢﮐ"
+ USA_worlds_least_radical_country_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﺕﺍﺮﮐﺍﺬﻣ ﻥﺎﯾﺮﺟ ﺭﺩ ﻝﺎﮑﯾﺩﺍﺭ ﺡﺎﻨﺟ ﻭﺩ ﺮﻫ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﻒﯿﻌﻀﺗ ﺯﺍ ﺲﭘ ،ﻥﻭﺪﻧﻻ ﻒﻟﺁ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_crossing_the_potomac_achievement_NAME: "ﮎﺎﻣﻮﺗﻮﭘ ﺯﺍ ﺭﻮﺒﻋ"
+ USA_crossing_the_potomac_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﺭﻮﺗﺭﺁﮏﻣ ﺱﻼﮔﺍﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_permanent_american_revolution_achievement_NAME: "ﺎﮑﯾﺮﻣﺁ ﯽﻤﺋﺍﺩ ﺏﻼﻘﻧﺍ"
+ USA_permanent_american_revolution_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﻥﺍﺮﮔﺭﺎﮐ ﻩﺮﮕﻨﮐ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_crowned_republic_achievement_NAME: "ﺭﺍﺩﺝﺎﺗ ﯼﺭﻮﻬﻤﺟ"
+ USA_crowned_republic_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﯽﻣﺩﺮﻣ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_from_sea_to_shining_sea_achievement_NAME: "ﻥﺎﺸﺧﺭﺩ ﯼﺎﯾﺭﺩ ﺎﺗ ﺎﯾﺭﺩ ﺯﺍ"
+ USA_from_sea_to_shining_sea_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻑﻼﺘﺋﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_sons_of_liberty_achievement_NAME: "ﯼﺩﺍﺯﺁ ﻥﺍﺪﻧﺯﺮﻓ"
+ USA_sons_of_liberty_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ،ﺪﻨﻠﮕﻧﺍﻮﯿﻧ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ARG_reconquest_of_the_desert_achievement_NAME: "ﺍﺮﺤﺻ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ"
+ ARG_reconquest_of_the_desert_achievement_DESC: ".ﺪﯿﻨﮐ ﺭﺎﻨﮐﺮﺑ ﺍﺭ ﯽﻠﯿﺷ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺖﻟﻭﺩ ﻭ ﺪﯾﺮﯿﮕﺑ ﺲﭘ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﺎﯿﻧﻮﮔﺎﺗﺎﭘ ،ﻦﯿﺘﻧﺍﮊﺭﺁ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ FOP_sons_of_the_hills_achievement_NAME: "ﺎﻫﻪﭙﺗ ﻥﺍﺪﻧﺯﺮﻓ"
+ FOP_sons_of_the_hills_achievement_DESC: ".ﺪﯿﻨﮐ ﻑﺮﺼﺗ ﺍﺭ ﺱﺮﯾﺁ ﺱﻮﻨﺋﻮﺑ ﻭ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻦﯿﺘﻧﺍﮊﺭﺁ ﺖﻟﻭﺩ ،ﺎﯿﻧﻮﮔﺎﺗﺎﭘ ﯼﺮﮔﺭﺎﮐ ﻪﻬﺒﺟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_QIE_to_govern_a_nation_by_morality_achievement_NAME: "ﻕﻼﺧﺍ ﺎﺑ ﺖﻠﻣ ﮏﯾ ﺮﺑ ﯽﻧﺍﺮﻤﮑﺣ"
+ CHINA_QIE_to_govern_a_nation_by_morality_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﯽﻠﯾﮊ ﺪﻧﺎﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_QIE_raise_your_banners_achievement_NAME: "ﺪﯾﺭﺍﺮﻓﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻢﭼﺮﭘ"
+ CHINA_QIE_raise_your_banners_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ and ﻩﺩﺮﮐ ﺭﺎﻨﮐﺮﺑ ﺍﺭ ﯽﻠﯾﮊ ﺪﻧﺎﺑ ،ﮓﻨﯿﭼ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_FNG_new_tricks_for_old_marshals_achievement_NAME: "ﯽﻤﯾﺪﻗ ﻥﺎﻫﺪﻧﺎﻣﺮﻓ ﯼﺍﺮﺑ ﺪﯾﺪﺟ ﯼﺎﻫﺪﻨﻓﺮﺗ"
+ CHINA_FNG_new_tricks_for_old_marshals_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﻦﭘﺍﮊ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﻥﻭﺪﺑ ،ﻥﺎﯿﺘﮕﻨﻓ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_LKMT_march_of_the_volunteers_achievement_NAME: "ﻥﺎﺒﻠﻃﻭﺍﺩ ﻩﮊﺭ"
+ CHINA_LKMT_march_of_the_volunteers_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﭗﭼ ﺡﺎﻨﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_RKMT_forget_not_what_happened_in_ju_achievement_NAME: "ﺪﯿﻨﮑﻧ ﺵﻮﻣﺍﺮﻓ ﺩﺍﺩ ﺥﺭ ﻭﮊ ﺭﺩ ﺍﺭ ﻪﭽﻧﺁ"
+ CHINA_RKMT_forget_not_what_happened_in_ju_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﺖﺳﺍﺭ ﺡﺎﻨﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_FED_begonia_with_many_leaves_achievement_NAME: "ﺭﺎﯿﺴﺑ ﯼﺎﻫﮒﺮﺑ ﺎﺑ ﺎﯿﻧﻮﮕﺑ ﮏﯾ"
+ CHINA_FED_begonia_with_many_leaves_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﺎﻫﺖﺴﯿﻟﺍﺭﺪﻓ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_SHX_model_of_the_model_governor_achievement_NAME: "ﻪﻧﻮﻤﻧ ﺭﺍﺪﻧﺎﻣﺮﻓ ﯼﻮﮕﻟﺍ"
+ CHINA_SHX_model_of_the_model_governor_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﻥﺎﺷﯽﺷ ﻥﺎﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_SHX_honouring_the_wuyuan_oath_achievement_NAME: "ﻥﺍﻮﯾﻭﻭ ﺪﻨﮔﻮﺳ ﺖﺷﺍﺪﺳﺎﭘ"
+ CHINA_SHX_honouring_the_wuyuan_oath_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﮓﻧﺎﯿﺴﮐﻮﯾ ﮓﻨﻓ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_SZC_in_liu_of_legitimacy_achievement_NAME: "ﺖﯿﻋﻭﺮﺸﻣ ﯼﺎﺟ ﻪﺑ"
+ CHINA_SZC_in_liu_of_legitimacy_achievement_DESC: ".ﺪﯿﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ،ﮓﻧﺎﯿﺷ ﻮﯿﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_XSM_master_of_the_northwest_achievement_NAME: "ﺏﺮﻏ ﻝﺎﻤﺷ ﺏﺎﺑﺭﺍ"
+ CHINA_XSM_master_of_the_northwest_achievement_DESC: ".ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﮓﻨﺟ ﺭﺩ ﺍﺭ ﺖﺒﺗ ﻭ ﻥﺎﺘﺴﻟﻮﻐﻣ ،ﺎﻣ ﺪﻧﺎﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ TIB_on_top_of_the_world_achievement_NAME: "ﻥﺎﻬﺟ ﯼﻻﺎﺑ ﺭﺩ"
+ TIB_on_top_of_the_world_achievement_DESC: ".ﺪﯿﻨﮐ ﺢﺘﻓ ﺎﻣ ﺪﻧﺎﺑ ﺯﺍ ﺍﺭ ﯼﺎﻬﮕﻨﯿﭼ ﻭ ﻮﺷﻮﯾ ،ﺖﺒﺗ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ MON_horsing_around_achievement_NAME: "ﯽﺷﻮﮕﯾﺯﺎﺑ ﻭ ﯼﺭﺍﻮﺳﺐﺳﺍ"
+ MON_horsing_around_achievement_DESC: ".ﺪﯿﻨﮐ ﺢﺘﻓ ﺍﺭ ﺎﻣ ﺪﻧﺎﺑ ﯽﻠﺧﺍﺩ ﻥﺎﺘﺴﻟﻮﻐﻣ ﯼﺎﻫﻭﺮﻤﻠﻗ ،ﻥﺎﺘﺴﻟﻮﻐﻣ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_SIK_watching_the_western_wall_achievement_NAME: "ﯽﺑﺮﻏ ﺭﺍﻮﯾﺩ ﻪﺑ ﻩﺎﮕﻧ"
+ CHINA_SIK_watching_the_western_wall_achievement_DESC: ".ﺪﯿﻨﮐ ﺏﻮﮐﺮﺳ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﻭ ﺮﻐﺷﺎﮐ ﯼﺎﻫﺵﺭﻮﺷ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﺪﻧﺎﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ KUM_wrath_of_the_khan_achievement_NAME: "ﻥﺎﺧ ﻢﺸﺧ"
+ KUM_wrath_of_the_khan_achievement_DESC: ".ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻥﺎﺘﺳﺍ ﻝﺮﺘﻨﮐ ﺎﺗ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺪﻧﺎﺑ ﻭ ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ،ﻝﻮﻣﻮﮐ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ETS_yarkando_achievement_NAME: "ﺪﻨﮐﺭﺎﯾ"
+ ETS_yarkando_achievement_DESC: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﯽﮐﺮﺗ ﻞﻘﺘﺴﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﺎﺗ ﺪﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﻝﻮﻣﻮﮐ ﻭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺪﻧﺎﺑ ،ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_walking_on_sunshine_achievement_NAME: "ﺏﺎﺘﻓﺁ ﺭﺩ ﻥﺩﺯ ﻡﺪﻗ"
+ CHINA_walking_on_sunshine_achievement_DESC: ".ﺪﯿﻨﮐ ﮏﻤﮐ ﻦﭘﺍﮊ ﺖﺴﮑﺷ ﻪﺑ and ﻩﺩﺮﮐ ﺖﮐﺮﺷ ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﻡﻭﺩ ﮓﻨﺟ ﺭﺩ ،ﯽﻨﯿﭼ ﺡﺎﻨﺟ ﺮﻫ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ JAP_longest_day_achievement_NAME: "ﺯﻭﺭ ﻦﯾﺮﺗﯽﻧﻻﻮﻃ"
+ JAP_longest_day_achievement_DESC: ".ﺪﯿﻨﮐ ﻡﻼﻋﺍ ﺍﺭ ﯽﺑﺮﻏ ﻢﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﺮﺑ ﯼﺯﻭﺮﯿﭘ ،ﻦﭘﺍﮊ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BAT_please_go_outside_achievement_NAME: "ﺪﯾﻭﺮﺑ ﻪﻧﺎﺧ ﺯﺍ ﻥﻭﺮﯿﺑ ﻪﺑ ﺎﻔﻄﻟ"
+ BAT_please_go_outside_achievement_DESC: ".ﮏﯿﺘﻟﺎﺑ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ ...ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺖﺴﯿﻟﻮﭘﻮﭘ ﯼﺍﺮﮔﯽﻠﻣ ﻥﺎﻤﻟﺁ ﮏﯾ"
+
+ RUS_what_a_childish_fantasy_achievement_NAME: "!ﯼﺍﻪﻧﺎﮕﭽﺑ ﯼﺰﺘﻧﺎﻓ ﻪﭼ"
+ RUS_what_a_childish_fantasy_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﻭﺭﻮﺷ ﺮﯿﻫﺎﻤﺟ ﺩﺎﺤﺗﺍ"
+
+ NFA_arent_you_a_little_short_achievement_NAME: "؟ﯽﺘﺴﯿﻧ ﻩﺎﺗﻮﮐ ﯽﻤﮐ ﻥﺩﻮﺑ ﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺍﺮﺑ"
+ NFA_arent_you_a_little_short_achievement_DESC: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻦﯿﻣﻮﺳ"
+
+ AUS_bismarcks_nightmare_achievement_NAME: "ﮎﺭﺎﻤﺴﯿﺑ ﺱﻮﺑﺎﮐ"
+ AUS_bismarcks_nightmare_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻥﺎﻤﻟﺁ ،ﺶﯾﺮﺗﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ POL_how_its_made_achievement_NAME: "ﻥﺁ ﻥﺪﺷ ﻪﺘﺧﺎﺳ ﻩﻮﺤﻧ"
+ POL_how_its_made_achievement_DESC: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻩﺪﺷﻢﯿﻠﺴﺗ ﻥﺎﻤﻟﺁ ﮏﯾ ،ﻥﺎﺘﺴﻬﻟ ﯽﻫﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ UKR_one_and_a_half_hetmen_achievement_NAME: "ﻥﺎﻤﺘﻫ ﻢﯿﻧ ﻭ ﮏﯾ"
+ UKR_one_and_a_half_hetmen_achievement_DESC: ".ﺪﯿﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﮏﯾ ﺯﺍ ،ﻦﯾﺍﺮﮐﻭﺍ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ LIT_put_up_your_grand_dukes_achievement_NAME: "ﺪﯾﺭﻭﺎﯿﺑ ﻥﺍﺪﯿﻣ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻢﻈﻋﺍ ﯼﺎﻫﮎﻭﺩ"
+ LIT_put_up_your_grand_dukes_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﺱﻭﺭﻼﺑ-ﯽﻧﺍﻮﺘﯿﻟ"
+
+ SCA_a_scan_do_attitude_achievement_NAME: "ﯽﯾﺎﯾﻭﺎﻨﯾﺪﻧﺎﮑﺳﺍ ﺵﺮﮕﻧ"
+ SCA_a_scan_do_attitude_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﮎﺭﺎﻤﻧﺍﺩ ﺎﯾ ﮊﻭﺮﻧ ،ﺪﺋﻮﺳ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﯼﻭﺎﻨﯾﺪﻧﺎﮑﺳﺍ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+
+ SWE_scandinavian_twins_achievement_NAME: "ﯼﻭﺎﻨﯾﺪﻧﺎﮑﺳﺍ ﯼﺎﻫﻮﻠﻗﻭﺩ"
+ SWE_scandinavian_twins_achievement_DESC: ".ﺪﯿﻨﮐ ﺩﺎﺠﯾﺍ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﮊﻭﺮﻧ ﺎﺑ ﻪﯾﺩﺎﺤﺗﺍ ،ﺪﺋﻮﺳ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ SER_consequences_of_my_own_actions_achievement_NAME: "ﺖﺴﯿﻧ ﻡﺩﻮﺧ ﻝﺎﻤﻋﺍ ﺐﻗﺍﻮﻋ ﻦﯾﺍ ﺮﮔﺍ ،ﺐﺠﻋ ،ﺐﺠﻋ ،ﺐﺠﻋ"
+ SER_consequences_of_my_own_actions_achievement_DESC: ".ﺪﺘﻓﺍﯽﻣ ﯽﻗﺎﻔﺗﺍ ﻪﭼ ﺪﯿﻨﮐﯽﻣ ﻪﯿﮑﺗ «ﺎﯿﺴﺗﺍﺮﯿﭙﺴﻧﻮﮐ» ﻪﺑ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﯽﺘﻗﻭ ﺪﯿﻤﻬﻔﺑ ،ﻥﺎﺘﺴﺑﺮﺻ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ SER_coming_of_age_story_achievement_NAME: "ﻍﻮﻠﺑ ﻥﺎﺘﺳﺍﺩ"
+ SER_coming_of_age_story_achievement_DESC: ".ﺪﯿﻨﮐ ﺭﺍﺮﻗﺮﺑ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﻪﻃﻭﺮﺸﻣ ﺖﻨﻄﻠﺳ ﮏﯾ ،ﻥﺎﺘﺴﺑﺮﺻ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BUL_tsars_new_clothes_achievement_NAME: "ﺭﺍﺰﺗ ﺪﯾﺪﺟ ﯼﺎﻫﺱﺎﺒﻟ"
+ BUL_tsars_new_clothes_achievement_DESC: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻦﯿﻣﻮﺳ"
+
+ BUL_things_that_happen_when_you_talk_achievement_NAME: "ﺪﻨﺘﻓﺍﯽﻣ ﻕﺎﻔﺗﺍ ﺪﯿﻨﮐﯽﻣ ﺖﺒﺤﺻ ﻡﺩﺮﻣ ﺎﺑ ﯽﺘﻗﻭ ﻪﮐ ﯽﯾﺎﻫﺰﯿﭼ"
+ BUL_things_that_happen_when_you_talk_achievement_DESC: ".ﺪﯿﻨﮐ ﺩﺎﺠﯾﺍ ﻥﺎﮑﻟﺎﺑ ﺭﺩ ﺍﺭ ﯼﺭﺍﺪﯾﺎﭘ (ﻢﯾﺭﺍﻭﺪﯿﻣﺍ) ﺢﻠﺻ ،ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BUL_circular_reasoning_achievement_NAME: "ﺯﺍﺭﺩ ﻭ ﺭﻭﺩ ﻝﻻﺪﺘﺳﺍ"
+ BUL_circular_reasoning_achievement_DESC: ".ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻥﺍﻮﻨﻋ ﻪﺑ ...ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﻭﻼﺴﮔﻮﯾ"
+
+ USA_barracks_socialism_achievement_NAME: "ﯽﻧﺎﮔﺩﺎﭘ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ"
+ USA_barracks_socialism_achievement_DESC: ".ﺪﯿﻨﮐ ﻪﺑﺮﺠﺗ ﺍﺭ ﯽﻣﺎﻈﻧ ﯼﺎﺗﺩﻮﮐ ،ﺎﮑﯾﺮﻣﺁ ﻥﺍﺮﮔﺭﺎﮐ ﻩﺮﮕﻨﮐ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ LBA_1001_libyan_nights_achievement_NAME: "ﯽﯾﺎﯿﺒﯿﻟ ﺐﺷ ﮏﯾ ﻭ ﺭﺍﺰﻫ"
+ LBA_1001_libyan_nights_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻪﯿﻘﯾﺮﻓﺍ ،ﺎﮑﯿﺋﺎﻧﺮﯿﺳ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BHU_lightning_in_a_bottle_achievement_NAME: "ﯼﺮﻄﺑ ﺭﺩ ﻕﺮﺑ ﻭ ﺪﻋﺭ"
+ BHU_lightning_in_a_bottle_achievement_DESC: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﮎﻭﺭﺩ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+
+ FOP_in_the_hall_of_the_mountain_chairman_achievement_NAME: "ﻥﺎﺘﺴﻫﻮﮐ ﺲﯿﺋﺭ ﺭﻻﺎﺗ ﺭﺩ"
+ FOP_in_the_hall_of_the_mountain_chairman_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﺎﯾﺯﺪﻧﺁ ،ﺎﯿﻧﻮﮔﺎﺗﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_LEC_another_century_of_humiliation_achievement_NAME: "ﺮﮕﯾﺩ ﺮﯿﻘﺤﺗ ﻥﺮﻗ ﮏﯾ"
+ CHINA_LEC_another_century_of_humiliation_achievement_DESC: ".ﺪﯿﻨﮐ ﺭﺍﺮﻗﺮﺑ ﻦﯿﭼ ﻡﺎﻤﺗ ﺮﺑ ﺖﯿﻣﻮﻤﯿﻗ ﮏﯾ ،(ﺰﯿﺘﯿﺳ ﻦﺸﯿﮕﻟ) ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﯼﺎﻫﺮﻬﺷ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ 00_home_by_christmas_achievement_NAME: "ﻪﻧﺎﺧ ﺭﺩ ﺲﻤﺴﯾﺮﮐ ﺎﺗ"
+ 00_home_by_christmas_achievement_DESC: ".ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﻥﺁ ﺯﺎﻏﺁ ﺯﺍ ﻝﺎﺳ ﮏﯾ ﻑﺮﻇ ﺍﺭ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ،ﻮﮑﺴﻣ ﻖﻓﺍﻮﺗ ﺎﯾ ﻡﻮﺳ ﻞﻠﻤﻟﺍﻦﯿﺑ ،ﺖﮐﺎﭘﺶﯾﺍﺭ ﺯﺍ ﯼﻮﻀﻋ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ 00_no_worker_has_ever_heard_of_syndicalism_achievement_NAME: "ﺖﺳﺍ ﻩﺪﯿﻨﺸﻧ ﻢﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﻩﺭﺎﺑﺭﺩ ﻝﺎﺣ ﻪﺑ ﺎﺗ ﯼﺮﮔﺭﺎﮐ ﭻﯿﻫ"
+ 00_no_worker_has_ever_heard_of_syndicalism_achievement_DESC: ".ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ٪90 ﯼﻻﺎﺑ ﺖﯿﺑﻮﺒﺤﻣ ﺎﺑ ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﺖﻟﻭﺩ ﮏﯾ"
+
+ 00_fantastic_day_for_capitalism_achievement_NAME: "ﯼﺭﺍﺩﻪﯾﺎﻣﺮﺳ ﯼﺍﺮﺑ ﻩﺩﺎﻌﻟﺍﻕﻮﻓ ﯼﺯﻭﺭ"
+ 00_fantastic_day_for_capitalism_achievement_DESC: ".ﺪﯾﻮﺷ ﻮﻀﻋ ﺰﺋﻮﺳ ﯼﺍﺭﻮﺷ ﺎﯾ ﻦﺸﯿﮕﻟ ﯼﺍﺭﻮﺷ ﺭﺩ ،ﺩﺭﺍﺪﻧ ﺭﻮﻀﺣ ﮏﯾﭻﯿﻫ ﺭﺩ ﺍﺪﺘﺑﺍ ﺭﺩ ﻪﮐ ﯼﺭﻮﺸﮐ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ GER_another_place_in_the_sun_achievement_NAME: "ﺏﺎﺘﻓﺁ ﺮﯾﺯ ﺭﺩ ﺮﮕﯾﺩ ﯽﯾﺎﺟ"
+ GER_another_place_in_the_sun_achievement_DESC: ".ﺪﯾﺭﻭﺁﺭﺩ ﺩﻮﺧ ﺡﺎﻨﺟ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺍﺭ ﺐﯿﺋﺍﺭﺎﮐ ﺮﯾﺍﺰﺟ ﻡﺎﻤﺗ ،ﻥﺎﻤﻟﺁ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ NFA_liberte_egalite_fratricide_achievement_NAME: "ﯽﺸﮐﺭﺩﺍﺮﺑ ،ﯼﺮﺑﺍﺮﺑ ،ﯼﺩﺍﺯﺁ"
+ NFA_liberte_egalite_fratricide_achievement_DESC: ".ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﻪﺴﻧﺍﺮﻓ ﺐﯿﻗﺭ ﻥﻮﻤﮐ ﻪﺑ ﺕﺎﻔﻠﺗ ﻥﻮﯿﻠﯿﻣ ﮏﯾ ،ﯼﻮﺴﻧﺍﺮﻓ ﻥﺎﯾﺪﯿﻌﺒﺗ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ NFA_third_times_the_charm_achievement_NAME: "ﺩﻮﺸﻧ ﺯﺎﺑ ﯼﺯﺎﺑ ﺩﻮﺸﻧ ﻪﺳ ﺎﺗ"
+ NFA_third_times_the_charm_achievement_DESC: ".ﺪﯾﺮﯿﮕﺑ ﺖﺳﺩ ﺭﺩ ﺍﺭ ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ ﻪﻠﻤﺟ ﺯﺍ ،(ﻞﭘﻭﺮﺘﻣ) ﯽﻠﺻﺍ ﻖﻃﺎﻨﻣ ﻡﺎﻤﺗ ﻝﺮﺘﻨﮐ ﻭ ﺖﯿﮑﻟﺎﻣ ،ﯼﻮﺴﻧﺍﺮﻓ ﻥﺎﯾﺪﯿﻌﺒﺗ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ NFA_its_bloody_flag_has_been_raised_achievement_NAME: "ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺷﺍﺮﻓﺍﺮﺑ ﻥﺁ ﻦﯿﻧﻮﺧ ﻢﭼﺮﭘ"
+ NFA_its_bloody_flag_has_been_raised_achievement_DESC: ".ﺪﯿﻨﮐ ﻝﺮﺘﻨﮐ ﻭ ﮏﻟﺎﻣ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﺲﯾﺭﺎﭘ ،ﻦﮑﻤﻣ ﯼﺯﺎﺴﮐﺎﭘ ﻦﯾﺮﺗﺪﯾﺪﺷ ﻥﺪﻧﺍﺭﺬﮔ ﺯﺍ ﺲﭘ ،ﻪﺴﻧﺍﺮﻓ ﯽﻫﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ ITA_road_to_redemption_achievement_NAME: "ﯼﺭﺎﮕﺘﺳﺭ ﻩﺍﺭ"
+ ITA_road_to_redemption_achievement_DESC: ".ﺪﯿﺷﺎﺑ ﻩﺪﺸﻧﺩﺍﺯﺁ ﯼﺎﻫﻦﯿﻣﺯ ﻡﺎﻤﺗ ﮏﻟﺎﻣ ،ﺎﯿﻟﺎﺘﯾﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ MIT_bear_trap_achievement_NAME: "ﺱﺮﺧ ﻪﻠﺗ"
+ MIT_bear_trap_achievement_DESC: ".ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﻪﯿﺳﻭﺭ ﻪﺑ ﺕﺎﻔﻠﺗ ﻥﻮﯿﻠﯿﻣ ﮏﯾ ،(ﯽﻗﺮﺷ ﺖﻟﻭﺩ) ﺕﺎﺘﺷﺍﺖﺳﻭﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ POL_selling_out_achievement_NAME: "ﺶﯾﻮﺧ ﺵﻭﺮﻓ"
+ POL_selling_out_achievement_DESC: ".ﺪﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ ﯽﺟﺭﺎﺧ ﯼﺎﻫﺕﺭﺪﻗ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﺩﺎﺼﺘﻗﺍ ٪90 ﺯﺍ ﺶﯿﺑ ﻝﺮﺘﻨﮐ ،ﻥﺎﺘﺴﻬﻟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ UKR_war_against_the_world_achievement_NAME: "ﻥﺎﻬﺟ ﻪﯿﻠﻋ ﯽﮕﻨﺟ"
+ UKR_war_against_the_world_achievement_DESC: ".ﺪﯿﻧﺎﻤﺑ ﻩﺪﻧﺯ ﻪﯿﺳﻭﺭ ﻭ ﻥﺎﻤﻟﺁ ﻪﯿﻠﻋ ﻥﺎﻣﺰﻤﻫ ﯽﮕﻨﺟ ﺭﺩ ،ﯽﺘﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﻦﯾﺍﺮﮐﻭﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ UKR_paint_it_black_achievement_NAME: "ﻦﮐ ﻩﺎﯿﺳ ﺍﺭ ﻥﺁ"
+ UKR_paint_it_black_achievement_DESC: ".ﺩﻮﺷ ﻑﺪﻫ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ ﻞﻣﺎﺷ ﺎﺗ ﺪﯿﻫﺩ ﻪﻌﺳﻮﺗ ﺍﺭ ﻥﺁ and ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻩﺎﯿﺳ ﯼﺎﯾﺭﺩ ﻪﯾﺩﺎﺤﺗﺍ ،ﻦﯾﺍﺮﮐﻭﺍ ﯽﻠﻣ ﯼﺭﻮﻬﻤﺟ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ UKR_hetmanaged_economy_achievement_NAME: "ﻩﺪﺷﺖﯾﺮﯾﺪﻣﻥﺎﻤﺘﻫ ﺩﺎﺼﺘﻗﺍ ﮏﯾ"
+ UKR_hetmanaged_economy_achievement_DESC: ".(ﺎﺗﺩﻮﮐ ﺩﺎﺠﯾﺍ ﻥﻭﺪﺑ ﻭ) ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﻭﺩ ﺮﻫ ﺭﺩ ﻦﮑﻤﻣ ﻪﺠﯿﺘﻧ ﻦﯾﺮﺘﻬﺑ ﺎﺑ ﺍﺭ ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻭ ﯼﺯﺎﺳﯽﺘﻌﻨﺻ ﯼﺎﻫﻩﮊﻭﺮﭘ ،ﻦﯾﺍﺮﮐﻭﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ BLR_landscaping_achievement_NAME: "ﯼﺯﺎﺳﻪﻃﻮﺤﻣ"
+ BLR_landscaping_achievement_DESC: ".ﺪﯿﻨﮐ ﺐﺴﮐ ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻩﮊﻭﺮﭘ ﺯﺍ ﺍﺭ ﻦﮑﻤﻣ ﻪﺠﯿﺘﻧ ﻦﯾﺮﺘﻬﺑ ،(ﺪﯿﻔﺳ ﺱﻭﺭ) ﺱﻭﺭﻼﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_not_so_divided_states_achievement_NAME: "ﻖﻔﺘﻣ ﻥﺍﺪﻨﭼ ﻪﻧ ﯼﺎﻫﺖﻟﺎﯾﺍ"
+ USA_not_so_divided_states_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ 1938 ﯼﻻﻮﺟ 4 ﺯﺍ ﺶﯿﭘ ،ﯽﯾﺎﮑﯾﺮﻣﺁ ﺡﺎﻨﺟ ﺮﻫ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_LKMT_revolutionary_export_economy_achievement_NAME: "ﯽﺑﻼﻘﻧﺍ ﺭﻮﺤﻣ ﺕﺍﺭﺩﺎﺻ ﺩﺎﺼﺘﻗﺍ"
+ CHINA_LKMT_revolutionary_export_economy_achievement_DESC: ".ﺪﯿﻨﮐ ﻖﻘﺤﻣ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﺎﯿﺳﺁ ﯼﺩﺍﺯﺁ ،ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ JAP_invisible_hand_achievement_NAME: "ﻦﭘﺍﮊ ﺭﺍﺯﺎﺑ ﯽﺋﺮﻣﺎﻧ ﺖﺳﺩ"
+ JAP_invisible_hand_achievement_DESC: ".ﺪﯿﻧﺎﺳﺮﺑ ٪50 ﻪﺑ ﺍﺭ ﻥﺎﯿﺘﮕﻨﻓ ﺭﺩ ﻦﭘﺍﮊ ﺫﻮﻔﻧ ،ﻦﭘﺍﮊ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ SER_four_of_a_kind_achievement_NAME: "ﯽﯾﺎﺗﺭﺎﻬﭼ"
+ SER_four_of_a_kind_achievement_DESC: ".ﺪﯿﻨﮐ ﺕﺎﺒﺛﺎﺑ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺍﺭ ﯼﻭﻼﺴﮔﻮﯾ ،ﻩﮊﻭﺮﭘ ﻡﺎﻤﺗﺍ ﺯﺍ ﻞﺒﻗ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻕﺎﺤﻟﺍ ﺯﺍ ﺲﭘ ،ﻥﺎﺘﺴﺑﺮﺻ ﻥﺍﻮﻨﻋ ﻪﺑ ﻉﻭﺮﺷ ﺎﺑ"
+
+ BUL_tsarist_rumble_achievement_NAME: "ﯼﺭﺍﺰﺗ ﺵﺮﻏ"
+ BUL_tsarist_rumble_achievement_DESC: ".ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﻥﺎﮑﻟﺎﺑ ﻡﺭﺎﻬﭼ ﮓﻨﺟ ﺭﺩ ،ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_guns_of_the_patriots_achievement_NAME: "ﻥﺎﺘﺳﺮﭘﻦﻬﯿﻣ ﻪﺤﻠﺳﺍ"
+ USA_guns_of_the_patriots_achievement_DESC: ".ﺪﯿﻨﮐ ﻞﯿﻤﮑﺗ ﺍﺭ ﯽﻨﯿﻣﺯﺮﯾﺯ ﻦﻫﺁ ﻩﺍﺭ ﻪﻌﺳﻮﺗ ﻪﺑ ﻁﻮﺑﺮﻣ ﺕﺎﻤﯿﻤﺼﺗ ﻡﺎﻤﺗ ﻭ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﯽﻨﮑﻤﻣ ﻩﺎﮔﯽﻔﺨﻣ ﺮﻫ ﻥﺩﻮﺑ ﺯﺎﺑ ﺯﺍ ،ﺪﻨﻠﮕﻧﺍﻮﯿﻧ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_little_trouble_in_big_china_achievement_NAME: "ﮒﺭﺰﺑ ﻦﯿﭼ ﺭﺩ ﮏﭼﻮﮐ ﺮﺳﺩﺭﺩ"
+ CHINA_little_trouble_in_big_china_achievement_DESC: ".ﺪﯾﺮﯿﮕﺑ ﺲﭘ ﺍﺭ — ﻥﺍﻮﯾﺎﺗ ﻭ ﮓﻧﺎﯿﮐﻦﯿﺳ ،ﻥﺎﺘﺴﻟﻮﻐﻣ ،ﺖﺒﺗ ﻪﻠﻤﺟ ﺯﺍ — ﻦﯿﭼ ﯼﺎﻋﺩﺍ ﺩﺭﻮﻣ ﯼﺎﻫﻭﺮﻤﻠﻗ ﻡﺎﻤﺗ ،ﯽﻨﯿﭼ ﺡﺎﻨﺟ ﺮﻫ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ 00_gatekeeper_achievement_NAME: "ﻥﺎﺑﻩﺯﺍﻭﺭﺩ"
+ 00_gatekeeper_achievement_DESC: ".ﺪﯿﺷﺎﺑ ﺭﻮﭘﺎﮕﻨﺳ ﻭ ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ ﮏﻟﺎﻣ ﻥﺎﻣﺰﻤﻫ ﺭﻮﻃ ﻪﺑ"
+
+ LBA_caravan_simulator_achievement_NAME: "1936 ﻥﺍﻭﺭﺎﮐ ﺯﺎﺳﻪﯿﺒﺷ"
+ LBA_caravan_simulator_achievement_DESC: ".ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺢﻄﺳ ﻦﯾﺮﺗﻻﺎﺑ ﻪﺑ ﺍﺭ ﺩﻮﺧ (ﯼﺎﻫﻩﺎﻘﻧﺎﺧ) ﯼﺎﯾﺍﻭﺯ ﻭ ﯽﻧﺍﻭﺭﺎﮐ ﯼﺎﻫﺮﯿﺴﻣ ﻡﺎﻤﺗ ،ﺎﮑﯿﺋﺎﻧﺮﯿﺳ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CHINA_source_of_the_nation_achievement_NAME: "ﺖﻠﻣ ﻪﻤﺸﭼﺮﺳ"
+ CHINA_source_of_the_nation_achievement_DESC: ".ﺪﯿﻨﮐ ﻡﻼﻋﺍ ﻥﺁﯽﺷ ﯽﺘﺨﺘﯾﺎﭘ ﺎﺑ ﯽﻠﻣ ﺖﻟﻭﺩ ﮏﯾ ،ﯽﻨﯿﭼ ﺡﺎﻨﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ CA_dont_steppe_achievement_NAME: "ﺭﺍﺬﮕﻧ ﺎﭘ ﻦﻣ ﭗﺘﺳﺍ ﯼﻭﺭ"
+ CA_dont_steppe_achievement_DESC: ".ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﺪﺣﺍﻭ ﺖﻟﻭﺩ ﮏﯾ ،ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﺭﻮﺸﮐ ﺮﻫ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ INDIA_truth_alone_endures_achievement_NAME: "ﺖﺳﺍ ﺭﺍﺪﯾﺎﭘ ﺖﻘﯿﻘﺣ ﺎﻬﻨﺗ"
+ INDIA_truth_alone_endures_achievement_DESC: ".ﺪﻨﮐ ﻝﺮﺘﻨﮐ ﺍﺭ ﻥﺁ ﺪﺤﺘﻣ ﮏﯾ ﺪﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﯾ ﺪﯿﻨﮐ ﻝﺮﺘﻨﮐ ﺍﺭ ﺪﻨﻫ ﯽﻠﺻﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻡﺎﻤﺗ ،ﺪﻨﻫ ﺖﻟﻭﺩ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ PHI_mabuhay_achievement_NAME: "!ﯼﺎﻫﻮﺑﺎﻣ"
+ PHI_mabuhay_achievement_DESC: ".ﺪﯿﻨﮐ ﻞﻣﺎﮐ ﺍﺭ ﯽﺳﺎﯿﺳ ﺡﺎﻨﺟ ﮏﯾ ﯽﯾﺎﻬﻧ ﺰﮐﺮﻤﺗ ،ﻦﯿﭙﯿﻠﯿﻓ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ USA_we_have_returned_achievement_NAME: "!ﻢﯾﺍﻪﺘﺸﮔﺯﺎﺑ ﺎﻣ"
+ USA_we_have_returned_achievement_DESC: ".ﺪﯾﺯﺎﺳ ﺩﻮﺧ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺍﺭ ﻦﯿﭙﯿﻠﯿﻓ ﺎﯾ ﻭ ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ ﻦﯿﭙﯿﻠﯿﻓ ﯼﺍﺮﺑ ﺩﺮﺒﻧ ﺭﺩ ﺎﯾ ،ﯽﯾﺎﮑﯾﺮﻣﺁ ﺡﺎﻨﺟ ﺮﻫ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ TUR_hand_that_rocks_achievement_NAME: "ﺪﻫﺩﯽﻣ ﻥﺎﮑﺗ ﺍﺭ ﻩﺭﺍﻮﻬﮔ ﻪﮐ ﯽﺘﺳﺩ"
+ TUR_hand_that_rocks_achievement_DESC: ".ﺪﯿﻨﮐ ﯼﺭﻭﺁﻊﻤﺟ ﺩﻮﺧ ﯼﺮﺼﻣ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﺯﺍ ﺍﺭ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ ﻡﺎﻤﺗ ،ﺪﯾﺭﺍﺩ ﺍﺭ ﯽﻣﺍﺭﺁﺎﻧ ﻥﺍﺰﯿﻣ ﻦﯾﺮﺘﻤﮐ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+### Tooltips (organised by the order in which they appear in the achievements file)
+
+ legacy_achievement_tt: "§R.ﺖﺴﯿﻧ ﺐﺴﮐ ﻞﺑﺎﻗ ﯼﺩﺎﻋ ﺕﺭﻮﺻ ﻪﺑ ﺮﮕﯾﺩ ﻭ ﺖﺳﺍ ﻩﺪﺷ ﻆﻔﺣ ﺪﻣ ﯽﻠﺒﻗ ﻪﺨﺴﻧ ﺯﺍ ﺩﺭﻭﺎﺘﺳﺩ ﻦﯾﺍ§!"
+
+ achievements_disabled: "§R.ﺪﻨﺘﺴﻫ ﻝﺎﻌﻓﺮﯿﻏ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﯽﺷﺭﺎﻔﺳ ﺎﻫﺩﺭﻭﺎﺘﺳﺩ§!\n§Y.ﺪﯿﻨﮐ ﮏﯿﻠﮐ ﺎﻫﻪﻨﯾﺰﮔ ﯼﻮﻨﻣ ﺭﺩ ﻦﻣﺎﺿ ﺪﯿﻠﮐ ﯼﻭﺭ ،ﺖﻟﺎﺣ ﻦﯾﺍ ﻮﻐﻟ ﯼﺍﺮﺑ§!"
+
+ achievements_disabled_observer: "§R.ﺪﻨﺘﺴﻫ ﻝﺎﻌﻓﺮﯿﻏ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﯽﺷﺭﺎﻔﺳ ﯼﺎﻫﺩﺭﻭﺎﺘﺳﺩ§!\n§Y.ﺩﺮﮐ ﺐﺴﮐ ﺩﺭﻭﺎﺘﺳﺩ ﻥﺍﻮﺗﯽﻤﻧ (ﺮﻇﺎﻧ ﺖﻟﺎﺣ) ﯼﺯﺎﺑ ﯼﺎﺷﺎﻤﺗ ﻡﺎﮕﻨﻫ§!"
+
+ achievement_available_as_any_tag_tooltip: ".ﺩﺮﮐ ﺐﺴﮐ ﯼﺭﻮﺸﮐ ﺮﻫ ﺎﺑ ﻥﺩﺮﮐ ﯼﺯﺎﺑ ﺎﺑ ﻥﺍﻮﺗﯽﻣ ﺍﺭ ﺩﺭﻭﺎﺘﺳﺩ ﻦﯾﺍ"
+
+ second_weltkrieg_is_over_in_europe_tooltip: "ﺖﺴﯿﻧ ﮓﻨﺟ ﺭﺩ §Yﺎﭘﻭﺭﺍ§! ﺭﺩ ﺮﻘﺘﺴﻣ ﯽﺣﺎﻨﺟ ﺎﺑ"
+
+ achievement_bear_trap_tooltip: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺭﺍﻭ ﻪﯿﺳﻭﺭ ﻪﺑ ﺕﺎﻔﻠﺗ ﻥﻮﯿﻠﯿﻣ ﮏﯾ ﻞﻗﺍﺪﺣ"
+
+ fantastic_day_for_capitalism_disallowed_condition: ".ﺖﺴﯿﻧ ﺱﺪﻘﻤﻟﺍﺖﯿﺑ ﻑﺮﺼﺗ ﻉﻮﺒﺘﻣ ﺕﺭﺪﻗ ﺎﯾ ﺕﺍﺯﺎﯿﺘﻣﺍ ﯼﺍﺭﻮﺷ ﻪﯿﻟﻭﺍ ﻮﻀﻋ"
+
+ fantastic_day_for_capitalism_achievement_tooltip: ".ﺩﺭﺍﺩ ﺭﻮﻀﺣ ﺰﺋﻮﺳ ﯼﺍﺭﻮﺷ ﺎﯾ ﺕﺍﺯﺎﯿﺘﻣﺍ ﯼﺍﺭﻮﺷ ﺭﺩ"
+
+ achievement_gatekeeper_tooltip: ".ﺩﺭﺍﺩ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺍﺭ ﺭﻮﭘﺎﮕﻨﺳ ﻭ ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ"
+
+ achievement_home_by_christmas_tooltip: ".ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﻏﺁ ﺶﯿﭘ ﻝﺎﺳ ﮏﯾ ﺯﺍ ﺮﺘﻤﮐ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ"
+
+ illusion_of_free_choice_achievement_tooltip: ".ﺖﺳﻮﯿﭘ ﻥﺁ ﻪﺑ ﻩﺭﺎﺑﻭﺩ ،ﺎﺘﮐﺎﭘﺶﯾﺍﺭ ﮎﺮﺗ ﺯﺍ ﺲﭘ"
+
+ arable_land_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯽﺑﺮﻋ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+
+ indivisibiliter_ac_inseparabiliter_achievement_tooltip: ".ﺪﻨﺘﺴﻫ ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ ﺶﯾﺮﺗﺍ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺖﺳﺭﺎﺨﺑ ﻭ ﺩﺍﺮﮕﻠﺑ"
+
+ bismarcks_nightmare_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻥﺎﻤﻟﺁ"
+
+ held_together_by_super_glue_achievement_tooltip: ".ﺩﺭﺍﺩ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺍﺭ ﺏﻮﻧﺍﺩ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻡﺎﻤﺗ"
+
+ please_go_outside_achievement_tooltip: ".ﺪﯿﺸﮑﺑ ﯽﯾﻮﺋﺪﯾﻭ ﯼﺎﻫﯼﺯﺎﺑ ﺯﺍ ﺖﺳﺩ ﺪﯾﺎﺑ ﻻﺎﻤﺘﺣﺍ"
+
+ one_city_challenge_achievement_tooltip: ".ﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﮏﯿﺘﻟﺎﺑ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+
+ lightning_in_a_bottle_achievement_tooltip: ".ﺩﺮﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﻞﮐﻭﺭﺩ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+
+ circular_reasoning_achievement_tooltip: ".ﺩﺍﺩ ﻞﯿﮑﺸﺗ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﯼﺮﺒﻫﺭ ﻪﺑ ﯼﻭﻼﺴﮔﻮﯾ ﮏﯾ"
+
+ enemies_to_lovers_achievement_serbia_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﻭﻼﺴﮔﻮﯾ ﻥﺎﺘﺴﺑﺮﺻ"
+
+ enemies_to_lovers_achievement_romania_tooltip: ".ﺩﺭﺍﺩ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺍﺭ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﻪﻘﻄﻨﻣ ﻡﺎﻤﺗ ﯽﻧﺎﻣﻭﺭ"
+
+ things_that_happen_when_you_talk_achievement_tooltip: ".ﺩﺮﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﻥﺎﮑﻟﺎﺑ ﻪﯾﺩﺎﺤﺗﺍ"
+
+ owns_western_thrace_achievement: ".ﺩﺮﮐ ﻆﻔﺣ ﺍﺭ ﯽﻟﺎﺟﺭﺎﮐ ﻭ ﯽﺑﺮﻏ ﻪﯿﮐﺍﺮﺗ ﻝﺮﺘﻨﮐ"
+
+ tsars_new_clothes_achievement_tooltip: ".ﺩﺮﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻦﯿﻣﻮﺳ"
+
+ just_a_very_long_holiday_achievement_tooltip: ".ﺖﺳﺍ ﺮﯿﺒﮐ ﯼﺎﯿﻧﺎﺘﯾﺮﺑ ﺭﺩ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ ﮏﻟﺎﻣ ﻭ ﺩﺮﮐ ﺎﯿﺣﺍ ﺍﺭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﯽﻫﺎﺷﺩﺎﭘ"
+
+ little_trouble_in_big_china_achievement_tooltip: ".ﺪﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ §Y[1111.GetName]§! ﻭ §Y[1042.GetName]§! ،§Yﻥﺍﻮﯾﺎﺗ§! ،§Yﺍﻭﻮﺗ§! ،§Yﻥﺎﺘﺴﻟﻮﻐﻣ§! ،§Yﺖﺒﺗ§! ،§Yﮓﻧﺎﯿﮐﻦﯿﺳ§! ﻪﻠﻤﺟ ﺯﺍ ،ﻦﯿﭼ ﯽﯾﺎﻋﺩﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻡﺎﻤﺗ ﻪﮐ ﺖﺳﺍ ﻊﺑﺎﺗ ﯽﺘﻟﻭﺩ ﯼﺍﺭﺍﺩ ﺎﯾ ﮏﻟﺎﻣ"
+
+ walking_on_the_sun_achievement_tooltip: ".ﺪﺷ ﺯﻭﺮﯿﭘ ﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﻣﻭﺩ ﺭﺩ"
+
+ formed_upc_tooltip: ".ﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻦﯿﭼ ﺪﺤﺘﻣ ﯼﺎﻫﻥﺎﺘﺳﺍ"
+
+ formed_roc_tooltip: ".ﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+
+ another_century_of_humiliation_achievement_tooltip: ".ﺩﺮﮐ ﺭﺍﺮﻗﺮﺑ §Y[1111.GetName]§! ﻭ §Y[1042.GetName]§! ،§Yﻥﺍﻮﯾﺎﺗ§! ،§Yﺍﻭﻮﺗ§! ،§Yﻥﺎﺘﺴﻟﻮﻐﻣ§! ،§Yﺖﺒﺗ§! ،§Yﮓﻧﺎﯿﮐﻦﯿﺳ§! ﻪﻠﻤﺟ ﺯﺍ ،ﻦﯿﭼ ﺮﺑ ﺖﻣﻮﻤﯿﻗ ﮏﯾ"
+
+ formed_qing_tooltip: ".ﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﮒﺭﺰﺑ ﻦﯿﭼ"
+
+ united_china_tooltip: ".ﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ ﺎﯾ ﻦﯿﭼ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+
+ source_of_the_nation_achievement_tooltip: ".ﺖﺳﺍ ﺖﺨﺘﯾﺎﭘ ﯼﺯﻭﺮﯿﭘ ﻪﻄﻘﻧ ﻥﺁﯽﺷ"
+
+ xinjiang_rebellion_has_begun: ".ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﻏﺁ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺵﺭﻮﺷ"
+
+ the_peoples_flag_achievement_tooltip: ".ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺖﻧﺎﺘﻧﺁ"
+
+ in_the_hall_of_the_mountain_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﺎﯿﺳﺪﻧﺁ"
+
+ liberte_egalite_fratricide_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺭﺍﻭ ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ﻪﺑ ﺕﺎﻔﻠﺗ ﻥﻮﯿﻠﯿﻣ ﮏﯾ"
+
+ syndicalist_bias_achievement_tooltip: ".ﺩﺭﺍﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻭ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺍﺭ ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ"
+
+ believe_in_the_heart_of_the_cards_achievement_tooltip: ".ﺖﺳﺍ ﻩﺪﺷ ﻩﺪﻧﺮﺑ ﺖﺑﻮﻧ ﮏﯾ ﯽﺘﺣ ﻥﺩﺮﮐ ﻒﻗﻮﺘﻣ ﺎﯾ ﺖﺧﺎﺑ ﻥﻭﺪﺑ ﺍﺭ ﻩﺎﯿﺳ ﻪﺒﻨﺷﻭﺩ ﯽﺗﺭﺎﮐ ﯼﺯﺎﺑ"
+
+ another_place_in_the_sun_achievement_tooltip: ".ﺪﻨﺘﺴﻫ ﻥﺎﻤﻟﺁ ﺡﺎﻨﺟ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺐﯿﺋﺍﺭﺎﮐ ﺮﯾﺍﺰﺟ ﻡﺎﻤﺗ"
+
+ only_mostly_dead_achievement_tooltip: ".ﺪﺷ ﺯﻭﺮﯿﭘ ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ،ﯽﻧﺎﯾﺎﭘ ﻖﯾﺎﻗﺩ ﺭﺩ ﺎﺗﺩﻮﮐ ﮏﯾ ﻪﺑﺮﺠﺗ ﺯﺍ ﺲﭘ"
+
+ fighting_irish_achievement_SCW_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﺎﯿﻧﺎﭙﺳﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+ fighting_irish_achievement_4BW_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﻥﺎﮑﻟﺎﺑ ﮓﻨﺟ ﻦﯿﻣﺭﺎﻬﭼ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+ fighting_irish_achievement_india_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﺪﻨﻫ ﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+ fighting_irish_achievement_ACW_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﺎﮑﯾﺮﻣﺁ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻦﯿﻣﻭﺩ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+ fighting_irish_achievement_ICW_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﺎﯿﻟﺎﺘﯾﺍ ﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+ fighting_irish_achievement_SC_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﯽﺑﻮﻨﺟ ﻁﻭﺮﺨﻣ ﺭﺩ ﮓﻨﺟ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+ fighting_irish_achievement_WITD_tooltip: ".ﺯﻭﺮﯿﭘ ﺖﻤﺳ ﺭﺩ ﻂﻘﻓ ،ﺩﺮﮐ ﻡﺍﺰﻋﺍ §Yﻡﺎﺷ ﻥﺍﺮﺤﺑ§! ﻪﺑ ﺍﺭ ﯽﻧﺎﺒﻠﻃﻭﺍﺩ"
+
+ road_to_redemption_achievement_tooltip: "ﻩﺪﺸﻧﻪﺘﻓﺮﮔﺲﭘﺯﺎﺑ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+
+ 1001_libyan_nights_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻪﯿﻘﯾﺮﻓﺍ"
+
+ caravan_simulator_zawiya_tooltip: ".ﺩﺍﺩ ﺎﻘﺗﺭﺍ ﺢﻄﺳ ﻦﯾﺮﺗﻻﺎﺑ ﻪﺑ ﺍﺭ ﺎﻫﺎﯾﺍﻭﺯ ﻡﺎﻤﺗ"
+ caravan_simulator_caravan_tooltip: ".ﺩﺍﺩ ﺎﻘﺗﺭﺍ ﺢﻄﺳ ﻦﯾﺮﺗﻻﺎﺑ ﻪﺑ ﺍﺭ §Yﻪﭼﻪﺑﺍ§! ﻭ §Yﺎﻤﻠﯿﺑ§! ،§Yﻥﺍﺰﻓ§! ،§Yﻩﺮﻔﮐ§! ﯼﺎﻫﺮﯿﺴﻣ"
+
+ put_up_your_grand_dukes_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﺱﻭﺭﻼﺑ-ﯽﻧﺍﻮﺘﯿﻟ"
+
+ arent_you_a_little_short_achievement_tooltip: ".ﺩﺮﮐ ﺲﯿﺳﺄﺗ ﺍﺭ ﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻦﯿﻣﻮﺳ"
+
+ its_bloody_flag_has_been_raised_achievement_tooltip: ".ﺩﺭﺍﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻭ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﺍﺭ ﺲﻧﺍﺮﻓ-ﻭﺩ-ﻞﯾﺍ"
+
+ third_times_the_charm_achievement_tooltip: ".ﺖﺳﺍ (ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ ﻪﻠﻤﺟ ﺯﺍ) ﻪﺴﻧﺍﺮﻓ ﯼﺮﻬﺷﻥﻼﮐ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ ﮏﻟﺎﻣ"
+
+ immunised_man_of_europe_achievement_tooltip: ".ﺪﻧﺍﻩﺪﺷ ﺰﮐﺮﻤﺘﻣ ،ﺪﻧﻮﺷ ﺰﮐﺮﻤﺘﻣ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ ﺪﻨﺘﺴﻧﺍﻮﺗﯽﻣ ﻪﮐ ﯽﻠﺻﺍ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ"
+
+ cant_believe_its_not_zapadoslavia_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﺰﮐﺮﻣ ﯼﺎﭘﻭﺭﺍ ﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ"
+
+ how_its_made_achievement_tooltip: ".ﺩﺮﮐ ﺩﺍﺯﺁ ﺍﺭ ﻩﺪﺷﻢﯿﻠﺴﺗ ﻥﺎﻤﻟﺁ ﮏﯾ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﻆﻔﺣ ﺍﺭ ﻥﺎﺘﺴﻬﻟ ﺖﻨﻄﻠﺳ ﻥﺎﻨﭽﻤﻫ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ"
+
+ wait_this_isnt_eu4_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﻊﻓﺎﻨﻤﻟﺍﮎﺮﺘﺸﻣ"
+
+ still_not_lost_achievement_tooltip: ".ﺖﺳﺍ ﻩﺪﯿﺳﺭ 1945 ﻝﺎﺳ ﻪﺑ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﻥﻭﺪﺑ"
+
+ west_by_northwest_achievement_tooltip: ".ﺖﺳﺍ ﻩﺪﺷ ﻞﯿﮑﺸﺗ ﯽﮐﺍﻮﻠﺴﮑﭼ"
+
+ and_hades_followed_achievement_tooltip: ".ﺩﺭﺍﺪﻧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺖﻟﻭﺩ ﯼﺭﻮﺸﮐ ﭻﯿﻫ"
+
+ see_nick_achievement_tooltip: ".ﺪﻨﺘﺴﻫ ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ ﻪﯿﺳﻭﺭ ﺖﯿﮑﻟﺎﻣ ﺭﺩ ﻥﺎﺠﯾﺎﺑﺭﺫﺁ ﻭ ﻥﺎﺘﺴﺟﺮﮔ ،ﻥﺎﺘﺴﻬﻟ ،ﯽﻧﻮﺘﻟ ،ﯽﻧﻮﺘﺳﺍ ،ﯽﻧﺍﻮﺘﯿﻟ ،ﺱﻭﺭﻼﺑ ،ﻦﯾﺍﺮﮐﻭﺍ ﻪﯿﻟﻭﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻡﺎﻤﺗ"
+
+ two_emperors_walk_into_a_tsar_achievement_tooltip: ".ﺖﺳﺍ ﺡﺎﻨﺟ ﮏﯾ ﺭﺩ ﻪﯿﺳﻭﺭ ﺎﺑ ﻥﺎﻤﻟﺁ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+
+ whatever_happened_achievement_tooltip: ".ﺪﻧﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺖﻟﻭﺩ ﮏﯾ ﻂﺳﻮﺗ ﺎﭘﻭﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+
+ RUS_achievement_2_tt: ".ﺖﺳﺍ ﻩﺪﻧﺎﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﺍﺭ ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﮏﯾ ﺭﺎﮐﺭﻮﺘﺳﺩ 3 ﺮﻫ"
+
+ what_a_childish_fantasy_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﻭﺭﻮﺷ ﺮﯿﻫﺎﻤﺟ ﺩﺎﺤﺗﺍ"
+
+ consequences_of_my_own_actions_achievement_tooltip: "§R؟ﯽﻨﮐﯽﻣ ﺭﺎﮐ ﻪﭼ ﯼﺭﺍﺩ ﯽﻧﺍﺩﯽﻣ ﯽﻨﺌﻤﻄﻣ ﺎﯾﺁ§!"
+
+ four_of_a_kind_achievement_tooltip: ".ﺩﺮﮐ ﻡﺎﻏﺩﺍ ﺍﺭ ﺭﺎﻐﻠﺑ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ،ﺩﺎﺤﺗﺍ ﻭ ﯼﺭﺩﺍﺮﺑ ﺰﮐﺮﻤﺗ ﻡﺎﻤﺗﺍ §Rﺯﺍ ﺶﯿﭘ§!"
+
+ scandinavian_twins_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﺡﻼﺻﺍ ﺍﺭ ﮊﻭﺮﻧ-ﺪﺋﻮﺳ"
+
+ hetmanaged_economy_achievement_tooltip: ".ﺖﺳﺍ ﻪﺘﻓﺎﯾ ﺖﺳﺩ ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻭ ﯼﺯﺎﺳﯽﺘﻌﻨﺻ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ ﺯﺍ ﻦﮑﻤﻣ ﯽﻠﻣ ﻪﯿﺣﻭﺭ ﻦﯾﺮﺘﻬﺑ ﻪﺑ"
+
+ one_and_a_half_hetmen_achievement_tooltip: ".ﺩﺮﮐ ﯼﺮﯿﮔﻮﻠﺟ ﻥﺎﻤﺘﻫ ﺪﺿ ﺵﺭﻮﺷ ﺯﺍ"
+
+ russia_not_socialist_tooltip: ".ﺖﺳﺍ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ،ﺩﺭﺍﺩ ﺮﮔﺍ ﺎﯾ ،ﺩﺭﺍﺪﻧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺖﻟﻭﺩ ﻪﯿﺳﻭﺭ"
+
+ won_ACW_tooltip: ".ﺪﺷ ﺯﻭﺮﯿﭘ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ"
+
+ barracks_socialism_achievement_tooltip: ".ﺖﺳﺍ ﻩﺪﺷ ﯽﻣﺎﻈﻧ ﯼﺎﺗﺩﻮﮐ ﺭﺎﭼﺩ"
+
+ high_stakes_union_negotiations_achievement_tooltip: ".ﺪﯿﺳﺭ ﺵﺯﺎﺳ ﻪﺑ (SPA) ﺎﮑﯾﺮﻣﺁ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ ﻭ ﺪﯾﺭ ﺎﺑ"
+
+ kings_ransom_achievement_tooltip: ".ﺪﯿﺳﺭ ﺵﺯﺎﺳ ﻪﺑ ﺵﺍﯽﺑﻮﻨﺟ ﻥﺍﺪﺤﺘﻣ ﻭ ﮓﻧﻻ ﺎﺑ"
+
+ worlds_least_radical_country_achievement_tooltip: ".ﺪﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﺭﻮﺗﺭﺁﮏﻣ ﯼﺎﺗﺩﻮﮐ ﺯﺍ ﻭ ﺪﻨﮐ ﻒﯿﻌﻀﺗ ﻥﻭﺪﻧﻻ ﺲﻧﺍﺮﻔﻨﮐ ﺭﺩ ﺍﺭ ﮓﻧﻻ ﻢﻫ ﻭ ﺎﮑﯾﺮﻣﺁ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﺏﺰﺣ ﻢﻫ ﺪﺷ ﻖﻓﻮﻣ"
+
+ guns_of_the_patriots_achievement_tooltip: ".ﺪﻧﺍﻩﺪﺷ ﺫﺎﺨﺗﺍ «ﻦﯾﺰﮕﯾﺎﺟ ﺮﯿﺴﻣ ﯽﯾﺎﺳﺎﻨﺷ» ﺎﯾ «ﺖﯿﻨﻣﺍ ﺪﯾﺪﺸﺗ» ﺕﺎﻤﯿﻤﺼﺗ ﻡﺎﻤﺗ ﻭ ﺪﻨﺘﺴﻫ ﺯﺎﺑ ﯽﻨﯿﻣﺯﺮﯾﺯ ﻦﻫﺁ ﻩﺍﺭ ﺭﺩ ﻦﻣﺍ ﯼﺎﻫﻪﻧﺎﺧ ﻡﺎﻤﺗ"
+
+ sons_of_liberty_achievement_tooltip: ".ﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ ﺍﺩﺪﺠﻣ ﺍﺭ ﺎﮑﯾﺮﻣﺁ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ"
+
+ india_truth_alone_endures_achievement_tooltip: ".ﺪﻧﻮﺷﯽﻣ ﻝﺮﺘﻨﮐ ﺪﺤﺘﻣ ﮏﯾ ﻂﺳﻮﺗ ﺎﯾ ﺎﻤﯿﻘﺘﺴﻣ ﺪﻨﻫ ﯽﻠﺻﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻡﺎﻤﺗ"

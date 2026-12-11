@@ -1,0 +1,63 @@
+﻿l_english:
+
+### Country Names
+ MLW: "ﺪﻨﻟﺎﺳﺎﯿﻧ"
+ MLW_ADJ: "ﺪﻨﻟﺎﺳﺎﯿﻧ"
+ MLW_DEF: "ﺪﻨﻟﺎﺳﺎﯿﻧ"
+
+ MLW_totalist: "ﯼﻭﻻﺎﻣ"
+ MLW_totalist_ADJ: "ﯽﯾﺎﯾﻭﻻﺎﻣ"
+ MLW_totalist_DEF: "ﯼﻭﻻﺎﻣ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ MLW_syndicalist: "ﯼﻭﻻﺎﻣ"
+ MLW_syndicalist_ADJ: "ﯽﯾﺎﯾﻭﻻﺎﻣ"
+ MLW_syndicalist_DEF: "ﯼﻭﻻﺎﻣ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ MLW_radical_socialist: "ﯼﻭﻻﺎﻣ"
+ MLW_radical_socialist_ADJ: "ﯽﯾﺎﯾﻭﻻﺎﻣ"
+ MLW_radical_socialist_DEF: "ﯼﻭﻻﺎﻣ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+
+### Political Parties ###
+ MLW_totalist_party: "ﻮﻟﻮﺒﻣﻮﭙﻣﺍ ﻪﯾﺩﺎﺤﺗﺍ"
+ MLW_syndicalist_party: "ﻮﻟﻮﺒﻣﻮﭙﻣﺍ ﻪﯾﺩﺎﺤﺗﺍ"
+ MLW_radical_socialist_party: "ﺍﺪﻧﻮﻠﻣ ﺶﺒﻨﺟ"
+ MLW_social_democrat_party: "ﯽﻧﺎﺑ ﻩﺪﯾﺩ ﺝﺮﺑ ﻦﻤﺠﻧﺍ"
+
+ MLW_social_liberal_party: "(ﭗﭼ ﺡﺎﻨﺟ) NNA"
+ MLW_social_liberal_party_long: "(ﭗﭼ ﺡﺎﻨﺟ) ﺪﻨﻟﺎﺳﺎﯿﻧ ﯽﻣﻮﺑ ﯼﺎﻫﻦﻤﺠﻧﺍ"
+
+ MLW_market_liberal_party: "(ﺎﻫﻭﺭ ﻪﻧﺎﯿﻣ) NNA"
+ MLW_market_liberal_party_long: "(ﺎﻫﻭﺭ ﻪﻧﺎﯿﻣ) ﺪﻨﻟﺎﺳﺎﯿﻧ ﯽﻣﻮﺑ ﯼﺎﻫﻦﻤﺠﻧﺍ"
+
+ MLW_social_conservative_party: "(ﺖﺳﺍﺭ ﺡﺎﻨﺟ) NNA"
+ MLW_social_conservative_party_long: "(ﺖﺳﺍﺭ ﺡﺎﻨﺟ) ﺪﻨﻟﺎﺳﺎﯿﻧ ﯽﻣﻮﺑ ﯼﺎﻫﻦﻤﺠﻧﺍ"
+
+ MLW_authoritarian_democrat_party: "(ﯽﻣﻮﺑ ﯼﺎﺳﻭﺭ) LegCo"
+ MLW_authoritarian_democrat_party_long: "(ﯽﻣﻮﺑ ﯼﺎﺳﻭﺭ) ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﯼﺍﺭﻮﺷ"
+
+ MLW_paternal_autocrat_party: "(ﯼﺮﮕﺴﻋ) LegCo"
+ MLW_paternal_autocrat_party_long: "(ﯼﺮﮕﺴﻋ) ﯼﺭﺍﺬﮔﻥﻮﻧﺎﻗ ﯼﺍﺭﻮﺷ"
+
+ MLW_national_populist_party: "ﺍﺮﮔﻩﺭﺍﺰﻫ ﻥﻮﯿﻃﺍﺮﻓﺍ"
+
+### Characters ###
+ MLW_Flax_Katoba_Musopole: "ﻪﻟﻮﭘﻮﺳﻮﻣ ﺎﺑﻮﺗﺎﮐ ﺲﮑﻠﻓ"
+ MLW_flax_katoba_musopole_leader_desc: "§Lﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﺎﭙﯿﺘﯿﭼ ﻪﯿﺣﺎﻧ ،ﻭﺭﻮﺴﯿﻣ ﯼﺎﻫﻪﭙﺗ ﺭﺩ 1918§! §Y:ﺪﻟﻮﺗ§!\n§Lﺪﻨﻟﺎﺳﺎﯿﻧ§!"
+ MLW_Elliot_Kenan_Kamwana: "ﺎﻧﺍﻮﻣﺎﮐ ﻥﺎﻨﮐ ﺕﻮﯿﻟﺍ"
+ MLW_elliot_kenan_kamwana_leader_desc: "§Lﯼﻭﺍﺭﺎﻣ ﯽﻫﺎﺷﺩﺎﭘ ،ﯽﻨﻣﻮﭘﻮﭙﻣ ﺭﺩ 1872§! §Y:ﺪﻟﻮﺗ§!"
+ MLW_Charles_Domingo: "ﻮﮕﻨﯿﻣﻭﺩ ﺰﻟﺭﺎﭼ"
+ MLW_charles_domingo_leader_desc: "§Lﻝﺎﻐﺗﺮﭘ ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ،ﮏﯿﺒﻣﺍﺯﻮﻣ ﻥﺎﺘﺳﺍ ﺭﺩ 1875§! §Y:ﺪﻟﻮﺗ§!"
+
+ MLW_Levi_Zililo_Mumba: "ﺎﺒﻣﻮﻣ ﻞﯿﻠﯾﺯ ﯼﻮﻟ"
+ MLW_levi_zililo_mumba_leader_desc: "§Lﯼﻭﺍﺭﺎﻣ ﯽﻫﺎﺷﺩﺎﭘ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ MLW_Charles_Matinga: "ﺎﮕﻨﯿﺗﺎﻣ ﺰﻟﺭﺎﭼ"
+ MLW_charles_matinga_leader_desc: "§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺰﮐﺮﻣ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ MLW_Hastings_Banda: "ﺍﺪﻧﺎﺑ ﺰﮕﻨﯿﺘﺳﺎﻫ"
+ MLW_hastings_banda_leader_desc: "§Lﯼﺰﮐﺮﻣ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﻮﮕﻧﻮﺳﺎﮐ ﺭﺩ 1898§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ§!"
+ MLW_James_Frederick_Sangala: "ﻻﺎﮕﻧﺎﺳ ﮏﯾﺭﺩﺮﻓ ﺰﻤﯿﺟ"
+ MLW_james_frederick_sangala_leader_desc: "§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺰﮐﺮﻣ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﯽﺴﯾﺎﻧ ﺭﺩ 1900§! §Y:ﺪﻟﻮﺗ§!"
+
+ MLW_Ziwange_Chikulamayembe: "ﻪﺒﻤﯾﺎﻣﻻﻮﮑﯿﭼ ﻪﮕﻧﺍﻮﯾﺯ"
+ MLW_ziwange_chikulamayembe_leader_desc: "§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺰﮐﺮﻣ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺭﺩ 1902§! §Y:ﺪﻟﻮﺗ§!"
+ MLW_Kawinga_IV: "ﻡﺭﺎﻬﭼ ﺎﮕﻨﯾﻭﺎﮐ"
+ MLW_kawinga_iv_leader_desc: "§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺰﮐﺮﻣ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ MLW_George_Simeon_Mwase: "ﺯﺍﻮﻣ ﻥﻮﺌﻤﯿﺳ ﺝﺭﻮﺟ"
+ MLW_george_simeon_mwase_leader_desc: "§Lﯼﻭﺍﺭﺎﻣ ﯽﻫﺎﺷﺩﺎﭘ ،ﺎﺗﺎﮑﻧ ﺭﺩ 1880§! §Y:ﺪﻟﻮﺗ§!"

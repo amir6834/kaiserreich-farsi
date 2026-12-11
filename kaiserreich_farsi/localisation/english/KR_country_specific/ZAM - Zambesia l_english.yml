@@ -1,0 +1,16 @@
+﻿l_english:
+
+### ZAM: Zambesia
+ ZAM: "ﺎﯾﺰﺒﻣﺍﺯ"
+ ZAM_ADJ: "ﯽﯾﺎﯾﺰﺒﻣﺍﺯ"
+ ZAM_DEF: "ﺎﯾﺰﺒﻣﺍﺯ"
+
+ ZAM_bemba: "ﺪﻨﻟﺎﺒﻤﺑ"
+ ZAM_bemba_ADJ: "ﺎﺒﻤﺑ"
+ ZAM_bemba_DEF: "ﺪﻨﻟﺎﺒﻤﺑ"
+
+ ### Characters ###
+ ZAM_Kanyanta: "ﺎﺘﻧﺎﯿﻧﺎﮐ ﺎﺒﻣﻮﮐﺎﻣ"
+ ZAM_kanyanta_leader_desc: "§Lﯼﺯﺎﮐﺍﻮﺘﻣ ﺭﺩ§! §Y:ﺪﻟﻮﺘﻣ§!"
+ ZAM_Ronald_Storrs: "ﺯﺭﻮﺘﺳﺍ ﺪﻟﺎﻧﻭﺭ"
+ ZAM_ronald_storrs_leader_desc: "§L،ﮏﻓﺎﺳ ،ﺯﺪﻧﻮﻣﺩﺍ ﺖﻨﺳ ﯼﺮﺑ ﺭﺩ ،1881 ﺮﺒﻣﺍﻮﻧ 19§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﻥﺎﺘﺴﻠﮕﻧﺍ§!"

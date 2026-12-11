@@ -1,0 +1,63 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#vanilla tooltips that indicate potential factions to join, removed in KR due to not being applicable
+ DW_VERY_LIKELY_JOIN_FACTION: ""
+ POSSIBLE_FACTION_INVITES: ""
+
+#removed the second sentence, since KR puppets can refuse them
+ DIPLOMACY_REQUEST_EXP_FORCE_ACTION_DESC: ".ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﺯﺍ ﺎﻫﺮﮑﺸﻟ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻝﺮﺘﻨﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+
+#amended to account for KR's recall volunteers diplo action
+ SEND_VOLUNTEERS_INFO: "\n.ﺪﻧﺩﺮﮔﯽﻣ ﺯﺎﺑ ﺭﺎﮐﺩﻮﺧ ﺭﻮﻃ ﻪﺑ ﺎﻫﺮﮑﺸﻟ ،ﺩﺮﯿﮔ ﺭﺍﺮﻗ ﺢﻠﺻ ﺭﺩ ﺪﺼﻘﻣ ﺭﻮﺸﮐ ﺎﯾ ﺪﯾﻮﺷ ﮓﻨﺟ ﺩﺭﺍﻭ ﺮﮔﺍ .ﺪﻧﺩﺮﮔﯽﻣ ﺯﺎﺑ ﻪﺸﻘﻧ ﻪﺑ ﺪﺼﻘﻣ ﺭﻮﺸﮐ ﺭﺩ ﻝﺎﻘﺘﻧﺍ ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ ﻭ ﻩﺪﺷ ﻑﺬﺣ ﻪﺸﻘﻧ ﯼﻭﺭ ﺯﺍ ﻝﺎﻘﺘﻧﺍ ﻦﯿﺣ ﺭﺩ ﯽﻣﺍﺰﻋﺍ ﯼﺎﻫﺮﮑﺸﻟ"
+
+#renamed to match KR's ideological groups
+ DR_US_DEMOCRATIC: ":ﺖﺳﺍ ﻝﺍﺮﺒﯿﻟ §Y$US|U$§!"
+ DR_US_NEUTRAL: ":ﺖﺳﺍ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ §Y$US|U$§!"
+ DR_US_COMMUNIST: ":ﺖﺳﺍ ﺖﺴﯿﻟﺎﯿﺳﻮﺳ §Y$US|U$§!"
+ DR_US_FASCIST: ":ﺖﺳﺍ ﻊﺠﺗﺮﻣ §Y$US|U$§!"
+
+#changed to British spelling
+ DIPLOMACY_MESSAGE_CANCELED_TITLE: "ﺪﺷ ﻮﻐﻟ $RELATION$"
+ DIPLOMACY_MESSAGE_CANCELED_MESSAGE: "$REASON$ §Rﺪﺷ ﻮﻐﻟ§! $COUNTRY$ ﺎﺑ $RELATION$"
+ LEND_LEASE_VEHICLES_BUTTON_DISABLED: "§Tﻢﯾﺭﺍﺪﻧ ﺮﯾﺎﺧﺫ ﺭﺩ ﯼﺩﺭﻮﻣ ﭻﯿﻫ ﻭ ﻢﯿﻨﮐﯽﻤﻧ ﺪﯿﻟﻮﺗ ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﺕﺍﺰﯿﻬﺠﺗ ﺎﻣ§!"
+ INCOMING_LEND_LEASE_VEHICLES_BUTTON_DISABLED: "§Tﻢﯾﺭﺍﺪﻧ ﻉﻼﻃﺍ ﺕﺍﺭﺩﺎﺻ ﯼﺍﺮﺑ ﺩﻮﺟﻮﻣ ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﺕﺍﺰﯿﻬﺠﺗ ﭻﯿﻫ ﺯﺍ ﺎﻣ§!"
+ DIPLOMACY_REQUEST_LICENSED_PRODUCTION_TITLE: "ﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﺖﺳﺍﻮﺧﺭﺩ"
+ DIPLOMACY_MANAGE_LICENSED_PRODUCTION_EXISTING_TITLE: "ﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﺖﯾﺮﯾﺪﻣ"
+ DIPLOMACY_MESSAGE_DECLINED_MESSAGE_DIPLOMACY_REQUEST_LICENSED_PRODUCTION: ".§Y$COUNTRY$§! ﻂﺳﻮﺗ §Rﺪﺷ ﺩﺭ§! ﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ"
+ DIPLOMACY_MESSAGE_ACCEPTED_MESSAGE_DIPLOMACY_REQUEST_LICENSED_PRODUCTION: ".§Y$COUNTRY$§! ﻂﺳﻮﺗ §Gﺪﺷ ﻪﺘﻓﺮﯾﺬﭘ§! ﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ"
+ DIPLOMACY_REQUEST_LICENSED_PRODUCTION_ACTION_DESC: ".ﻥﺎﺗﺩﻮﺧ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺍﺮﺑ ﯽﺟﺭﺎﺧ ﺕﺍﺰﯿﻬﺠﺗ ﺪﯿﻟﻮﺗ ﯼﺍﺮﺑ ﺲﻧﺎﺴﯿﻟ ﺖﺳﺍﻮﺧﺭﺩ"
+ DIPLOMACY_MANAGE_LICENSED_PRODUCTION_EXISTING_ACTION_DESC: ".ﯽﻠﻌﻓ ﻝﺎﻌﻓ ﯼﺎﻫﺲﻧﺎﺴﯿﻟ ﻪﺑ ﻥﺩﺍﺩ ﻥﺎﯾﺎﭘ ﺎﯾ ،ﺪﯾﺪﺟ ﯼﺎﻫﺲﻧﺎﺴﯿﻟ ﺖﺳﺍﻮﺧﺭﺩ"
+ DIPLOMACY_REQUEST_LICENSED_PRODUCTION_REQUEST_DESC: "$LIST|Y$ :ﯼﺍﺮﺑ ﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﺖﺳﺍﻮﺧﺭﺩ $COUNTRY|UY$\n.ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﺧﺍﺩﺮﭘ $COST|Y$ £civ_factory ﺲﻧﺎﺴﯿﻟ ﻥﺩﻮﺑ ﻝﺎﻌﻓ ﻦﯿﺣ ﺭﺩ ﺎﻫﻥﺁ"
+ DIPLOMACY_SHOW_ACTIVE_LICENSES: "§Hﻝﺎﻌﻓ ﯼﺎﻫﺲﻧﺎﺴﯿﻟ§! ﺶﯾﺎﻤﻧ"
+ DIPLOMACY_SHOW_AVAILABLE_LICENSES: "§Hﺩﻮﺟﻮﻣ ﯼﺎﻫﺲﻧﺎﺴﯿﻟ§! ﺶﯾﺎﻤﻧ"
+ DIPLOMACY_CANCEL_LICENSED_PRODUCTION_TITLE: "ﺪﯿﻟﻮﺗ ﯼﺎﻫﺲﻧﺎﺴﯿﻟ ﻮﻐﻟ"
+ DIPLOMACY_CANCEL_LICENSED_PRODUCTION_ACTION_DESC: "ﺪﻨﺘﺴﻫ ﻮﻐﻟ ﻞﺑﺎﻗ ﻪﮐ ﯼﺪﯿﻟﻮﺗ ﯼﺎﻫﺲﻧﺎﺴﯿﻟ ﻡﺎﻤﺗ ﻮﻐﻟ"
+ CAN_DEACTIVATE_AFTER: "ﺖﺴﯿﻧ ﻮﻐﻟ ﻞﺑﺎﻗ $DATE|H$ ﺦﯾﺭﺎﺗ ﺎﺗ"
+ CAN_CANCEL_ALL_AFTER: "ﺖﺴﯿﻧ ﻮﻐﻟ ﻞﺑﺎﻗ $DATE|H$ ﺦﯾﺭﺎﺗ ﺎﺗ ﯽﺴﻧﺎﺴﯿﻟ ﭻﯿﻫ"
+ DR_LICENSE_ACCEPTANCE: ":ﺩﺮﯾﺬﭙﺑ §Y$US$§! ﺯﺍ ﺍﺭ §Yﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺪﯿﻟﻮﺗ ﯼﺎﻫﺖﺳﺍﻮﺧﺭﺩ§! ﻪﮐ ﺩﺭﺍﺩ ﯼﺮﺘﺸﯿﺑ ﻝﺎﻤﺘﺣﺍ §Y$THEM|U$§!"
+ DR_HAS_CORE_ON_ANY_STATE: ":ﺩﺭﺍﺩ (Core) ﯽﻠﺻﺍ ﺖﻟﺎﯾﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻑﺪﻫ ﯼﺎﻫﺖﻟﺎﯾﺍ ﺯﺍ ﯽﮑﯾ ﻞﻗﺍﺪﺣ $COUNTRY|UY$"
+ BORDER_WAR_POWER_RATIO: "$VAL|2%H$ :ﺎﻣ ﻊﻔﻧ ﻪﺑ ﯽﻣﺎﻈﻧ ﺕﺭﺪﻗ ﺖﺒﺴﻧ"
+ SEND_VOL_CONTROL_OF_HOME: ".ﺪﻨﮐ ﻝﺮﺘﻨﮐ ﺍﺭ ﺩﻮﺧ ﯽﻠﺧﺍﺩ ﯽﺗﺎﯿﻠﻤﻋ ﺮﺗﺎﺌﺗ ﺪﯾﺎﺑ $TAG$$WHO|UH$@"
+ alert_expeditionary_force_delayed: ".ﺪﯾﺭﺍﺩ ﺮﺗﺎﺌﺗ ﻦﯾﺍ ﺭﺩ ﯽﻣﺍﺰﻋﺍ ﯼﺎﻫﻭﺮﯿﻧ ﺎﻤﺷ"
+ DIPLOMACY_WAR_NO_WAR_WARGOAL_NO_NEIGBOR_WARS: ".ﻢﯿﻨﮐ ﻡﻼﻋﺍ ،ﺪﻨﺘﺴﻫ ﻪﯾﺎﺴﻤﻫ ﺎﻫﻥﺁ ﺎﺑ ﻭ ﺪﻨﺘﺴﻫ ﮓﻨﺟ ﺭﺩ ﺎﻣ ﺡﺎﻨﺟ ﯼﺎﻀﻋﺍ ﺎﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻪﮐ ﯽﯾﺎﻫﺭﻮﺸﮐ ﻭ ﻥﺎﻤﻧﺎﮕﯾﺎﺴﻤﻫ ﻪﯿﻠﻋ ﺍﺭ ﻪﺟﻮﻣﺮﯿﻏ ﯼﺎﻫﮓﻨﺟ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻂﻘﻓ ﺎﻣ"
+ DIPLOMACY_PEACE_PROPOSAL_NOT_WARSCORE_ENOUGH: "ﺖﺳﺍ $WARSCORE|%0Y$ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ،ﺪﺷﺎﺑ $LIMIT|%0Y$ ﻞﻗﺍﺪﺣ ﺪﯾﺎﺑ ﻞﺑﺎﻘﻣ ﻑﺮﻃ ﻊﻔﻧ ﻪﺑ ﮓﻨﺟ ﺯﺎﯿﺘﻣﺍ"
+ DR_COMMUNIST_NOT_NEIGHBOUR: ":ﺖﺴﯿﻧ ﻪﯾﺎﺴﻤﻫ ﺡﺎﻨﺟ ﻦﯾﺍ ﺎﺑ $THEM|UY$"
+ free_license: "ﻥﺎﮕﯾﺍﺭ ﺲﻧﺎﺴﯿﻟ"
+
+#missing in vanilla
+ DIPLOMACY_INTERNATIONAL_MARKET_ACCESS_RIGHTS: "ﺭﺍﺯﺎﺑ ﻪﺑ ﯽﺳﺮﺘﺳﺩ"
+
+#removed colon character at the end
+ puppet_opinion: "ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+
+#capitalised 'opinion'
+ small_decrease: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺶﻫﺎﮐ"
+ medium_decrease: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺶﻫﺎﮐ"
+ large_decrease: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺶﻫﺎﮐ"
+ small_increase: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺶﯾﺍﺰﻓﺍ"
+ medium_increase: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺶﯾﺍﺰﻓﺍ"
+ large_increase: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺶﯾﺍﺰﻓﺍ"
+ huge_increase: "ﺭﺎﮑﻓﺍ/ﺮﻈﻧ ﺭﺩ ﺪﯾﺪﺷ ﺶﯾﺍﺰﻓﺍ"

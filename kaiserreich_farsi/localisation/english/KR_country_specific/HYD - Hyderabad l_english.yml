@@ -1,0 +1,59 @@
+﻿l_english:
+
+### Names ###
+ HYD: "ﺩﺎﺑﺁﺭﺪﯿﺣ"
+ HYD_ADJ: "ﯼﺩﺎﺑﺁﺭﺪﯿﺣ"
+ HYD_DEF: "ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﻟﺎﯾﺍ"
+
+### Parties ###
+ HYD_totalist_party: "ﺎﻘﻓﺭ ﻦﻤﺠﻧﺍ"
+
+ HYD_syndicalist_party: "TCP"
+ HYD_syndicalist_party_long: "ﺎﻧﺎﮕﻧﻼﺗ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+
+ HYD_radical_socialist_party: "ﺩﺎﺑﺁﺭﺪﯿﺣ ﻩﺮﮕﻨﮐ"
+ HYD_radical_socialist_party_long: "ﺩﺎﺑﺁﺭﺪﯿﺣ ﯽﺘﻟﺎﯾﺍ ﻩﺮﮕﻨﮐ"
+
+ HYD_social_democrat_party: "ﺎﻬﺑﺎﺳﺎﻫﺎﻣ ﺍﺭﺪﻧﺁ"
+ HYD_social_democrat_party_long: "(ﺍﺭﺪﻧﺁ ﮒﺭﺰﺑ ﻊﻤﺠﻣ) ﺎﻬﺑﺎﺳﺎﻫﺎﻣ ﺍﺭﺪﻧﺁ"
+
+ HYD_social_liberal_party: "ﺎﻬﺑﺎﺳﺎﻫﺎﻣ ﺍﺭﺪﻧﺁ"
+ HYD_social_liberal_party_long: "(ﺍﺭﺪﻧﺁ ﮒﺭﺰﺑ ﻊﻤﺠﻣ) ﺎﻬﺑﺎﺳﺎﻫﺎﻣ ﺍﺭﺪﻧﺁ"
+
+ HYD_market_liberal_party: "ADLA"
+ HYD_market_liberal_party_long: "ﺎﺳﺩ ﺍﺭﺪﻧﺁ ﻪﻧﺎﺨﺑﺎﺘﮐ ﻦﻤﺠﻧﺍ"
+
+ HYD_social_conservative_party: "MIM"
+ HYD_social_conservative_party_long: "(ﻥﺎﻧﺎﻤﻠﺴﻣ ﺩﺎﺤﺗﺍ ﯼﺍﺭﻮﺷ) ﻦﯿﻤﻠﺴﻤﻟﺍ ﺩﺎﺤﺗﺍ ﺲﻠﺠﻣ"
+
+ HYD_authoritarian_democrat_party: "MIM"
+ HYD_authoritarian_democrat_party_long: "(ﻥﺎﻧﺎﻤﻠﺴﻣ ﺩﺎﺤﺗﺍ ﯼﺍﺭﻮﺷ) ﻦﯿﻤﻠﺴﻤﻟﺍ ﺩﺎﺤﺗﺍ ﺲﻠﺠﻣ"
+
+ HYD_paternal_autocrat_party: "ﯽﯾﺍﺮﺟﺍ ﯼﺍﺭﻮﺷ"
+ HYD_paternal_autocrat_party_long: "ﺩﺎﺑﺁﺭﺪﯿﺣ ﯽﯾﺍﺮﺟﺍ ﯼﺍﺭﻮﺷ"
+
+ HYD_national_populist_party: "(ﺎﻫﺭﺎﮐﺍﺯﺭ) MIM"
+ HYD_national_populist_party_long: "ﺎﻫﺭﺎﮐﺍﺯﺭ - (ﻥﺎﻧﺎﻤﻠﺴﻣ ﺩﺎﺤﺗﺍ ﯼﺍﺭﻮﺷ) ﻦﯿﻤﻠﺴﻤﻟﺍ ﺩﺎﺤﺗﺍ ﺲﻠﺠﻣ"
+
+### Characters ###
+ HYD_makhdoom_mohiuddin: "ﻦﯾﺪﻟﺍﯽﺤﻣ ﻡﻭﺪﺨﻣ"
+ HYD_makhdoom_mohiuddin_leader_desc: "§Lﺪﻨﻫ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﻟﺎﯾﺍ ،ﻪﻟﻭﺪﻧﺁ ﺭﺩ ،1908 ﻪﯾﺭﻮﻓ 4§! §Y:ﺪﻟﻮﺘﻣ§!"
+ HYD_chandra_rajeswara_rao: "ﻮﺋﺍﺭ ﺍﺭﺁﻮﺸﺟﺍﺭ ﺍﺭﺪﻧﺎﭼ"
+ HYD_chandra_rajeswara_rao_leader_desc: "§Lﺖﻨﺳ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﻡﺍﺭﻮﭘﻻﺎﮕﻧﺎﻣ ﺭﺩ ،1914 ﻦﺋﻭﮊ 6§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺝﺭﻮﺟ§!"
+ HYD_ramanand_tirtha: "ﺎﻬﺗﺮﯿﺗ ﺪﻧﺎﻧﺎﻣﺍﺭ"
+ HYD_ramanand_tirtha_leader_desc: "§Lﺪﻨﻫ ،ﯽﺌﺒﻤﺑ ﺖﺳﺎﯾﺭ ،ﯽﮔﺍﺪﻨﯿﺳ ﺭﺩ ،1903 ﺮﺒﺘﮐﺍ 3§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ§!"
+ HYD_madapati_hanumantha_rao: "ﻮﺋﺍﺭ ﺎﺘﻧﺎﻣﻮﻧﺎﻫ ﯽﺗﺎﭘﺍﺩﺎﻣ"
+ HYD_madapati_hanumantha_rao_sic_desc: "§Lﺪﻨﻫ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﻟﺎﯾﺍ ،ﻭﺭﻮﻧﻮﮐﻮﭘ ﺭﺩ ،1885 ﻪﯾﻮﻧﺍﮊ 22§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺵﺯﻮﻣﺁ ﻩﺭﺍﺩﺍ ﻪﺑ ﻪﮐ ﯽﻧﺎﻣﺯ ،1904 ﻝﺎﺳ ﺭﺩ ﻮﺋﺍﺭ§! §Y:ﻪﻨﯿﺸﯿﭘ§!\n§Lﻪﮐ ﻭﺍ .ﺖﺷﺍﺬﮔ ﺶﯾﺎﻫﻮﻤﻋ ﻭ ﺭﺪﭘ ﯼﺎﭘ ﯼﺎﺟ ﺎﭘ ،ﺖﺳﻮﯿﭘ ﺩﺎﺑﺁﺭﺪﯿﺣ§!\n§Lﻭ ﺩﺍﺩ ﺮﯿﯿﻐﺗ ﺍﺭ ﺩﻮﺧ ﺮﯿﺴﻣ ﻝﺎﺳ 8 ﺯﺍ ﺲﭘ ،ﺩﻮﺑ ﺎﺷﻮﮐ ﯼﺪﻨﻣﺭﺎﮐ§!\n§Lﻭ ﺩﺮﮐ ﺖﯿﺒﺜﺗ ﺍﺭ ﺩﻮﺧ ﻩﺎﮕﯾﺎﺟ ﻭﺍ ﻪﮐ ﺩﻮﺑ ﺎﺠﻨﯾﺍ ﺭﺩ .ﺪﺷ ﻞﯿﮐﻭ§!\n§Lﺩﺍﺪﺒﺘﺳﺍ ﺮﯾﺯ ﺭﺩ ﻩﮋﯾﻭ ﻪﺑ ،ﯽﻋﺎﻤﺘﺟﺍ ﻩﺪﻨﻫﺩﻥﺎﻣﺯﺎﺳ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ§!\n§Lﺯﺍ ﯽﮑﯾ .ﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯽﻣﺮﺘﺤﻣ ﺭﺎﯿﺴﺑ ﺕﺮﻬﺷ ،ﻡﺎﻈﻧ ﻦﯿﻨﻫﺁ§!\n§Lﻥﻮﻣﺍﺮﯿﭘ ﻝﺎﺠﻨﺟ ،ﺩﺍﺩ ﻕﻮﺳ ﻡﺪﻘﻣ ﻂﺧ ﻪﺑ ﺍﺭ ﻭﺍ ﻪﮐ ﯽﯾﺎﻫﺩﺍﺪﯾﻭﺭ§!\n§L.ﺩﻮﺑ 1921 ﻝﺎﺳ ﺭﺩ «ﻡﺎﻈﻧ ﯼﺎﻫﺖﻟﺎﯾﺍ ﯽﻋﺎﻤﺘﺟﺍ ﺕﺎﺣﻼﺻﺍ ﺲﻧﺍﺮﻔﻨﮐ»§!\n§Lﺭﺍﺰﮔﺮﺑ ﻭﺩﺭﺍ ﻭ ﯽﺗﺍﺮﻣ ،ﯽﺴﯿﻠﮕﻧﺍ ﯼﺎﻫﻥﺎﺑﺯ ﻪﺑ ﻪﮐ ﺲﻧﺍﺮﻔﻨﮐ ﻦﯾﺍ§!\n§Lﮏﯾ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺩﻮﺑ ﺰﯿﮕﻧﺍﺮﺑﺚﺤﺑ ﻥﺁ ﺭﺩ ﻮﮔﻮﻠﺗ ﻥﺎﺑﺯ ﺖﺒﯿﻏ ،ﺪﺷ§!\n§Lﻭ ﻮﺋﺍﺭ ،ﺪﺷ ﻊﻨﻣ ﻮﮔﻮﻠﺗ ﻥﺎﺑﺯ ﻪﺑ ﺩﺎﻬﻨﺸﯿﭘ ﻪﺋﺍﺭﺍ ﺯﺍ ﻩﺪﻨﻨﮐﺖﮐﺮﺷ§!\n§Lﺍﺭ «ﮓﻧﺎﺳ ﺎﻧﺎﺟ ﺍﺭﺪﻧﺁ» ﻭ ﺪﻧﺩﺮﺑ ﻩﺮﻬﺑ ﻢﺸﺧ ﻦﯾﺍ ﺯﺍ ﻥﺍﺮﮕﯾﺩ§!\n§Lﻥﺎﯿﻣ ﺭﺩ ﺍﺭ ﯽﺳﺎﯿﺳ-ﯽﻋﺎﻤﺘﺟﺍ ﯽﻫﺎﮔﺁ ﻪﮐ ﯽﻧﺎﻣﺯﺎﺳ ،ﺪﻧﺩﺍﺩ ﻞﯿﮑﺸﺗ§!\n§Lﻪﺑ ﺍﺪﻌﺑ ﻥﺎﻣﺯﺎﺳ ﻦﯿﻤﻫ .ﺩﺍﺩ ﻪﻌﺳﻮﺗ ﺕﺪﺷ ﻪﺑ ﻥﺎﺑﺯﻮﮔﻮﻠﺗ ﻡﺩﺮﻣ§!\n§L.ﺪﺷ ﻞﯾﺪﺒﺗ «ﺎﻬﺑﺎﺳﺎﻫﺎﻣ ﺍﺭﺪﻧﺁ»§!\n\n§L،ﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﺵﺭﻮﺸﮐ ﻡﺎﻘﻣ ﻦﯾﺮﺗﻻﺎﺑ ﻪﮐ ﯼﺩﺮﻣ ﻥﺍﻮﻨﻋ ﻪﺑ§!\n§Lﺖﺷﺯ ﻪﺘﺷﺬﮔ ﺯﺍ ﺵﺭﻮﺸﮐ ﻩﺪﻨﯾﺁ ﻪﮐ ﺖﺷﺍﺩ ﻥﺎﻨﯿﻤﻃﺍ ﻥﺍﻮﺗﯽﻣ§!\n§Lﻭﺍ ﻪﺟﻮﺗ ﻞﺑﺎﻗ ﺖﯿﺑﻮﺒﺤﻣ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺭﻮﺒﻋ ﯽﻋﺎﻤﺘﺟﺍ ﯼﺮﺑﺍﺮﺑﺎﻧ§!\n§Lﺯﺍ ﺍﺭ ﺶﻧﺎﻨﻤﺷﺩ ﻭ ﺩﺭﺍﺩﯽﻣ ﻪﮕﻧ ﻦﻣﺍ ﺍﺭ ﺶﺘﯿﻌﻗﻮﻣ ،ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ§!\n§L.ﺩﺭﺍﺩﯽﻣ ﺯﺎﺑ ﺮﺛﺆﻣ ﻥﻮﯿﺴﯾﺯﻮﭘﺍ ﮏﯾ ﺩﺎﺠﯾﺍ§!"
+ HYD_gadicherla_harisarvottama_rao: "ﻮﺋﺍﺭ ﺎﻣﺎﺗﻭﻭﺭﺎﺴﯾﺭﺎﻫ ﻻﺮﭽﯾﺩﺎﮔ"
+ HYD_gadicherla_harisarvottama_rao_leader_desc: "§L،ﺝﺭﻮﺟ ﺖﻨﺳ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﻝﻮﻧﺭﻮﮐ ﺭﺩ ،1883 ﺮﺒﻣﺎﺘﭙﺳ 14§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ§!"
+ HYD_bahadur_yar_jung: "ﮓﻨﺟ ﺭﺎﯾ ﺭﺩﺎﻬﺑ"
+ HYD_bahadur_yar_jung_leader_desc: "§Lﺪﻨﻫ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﻟﺎﯾﺍ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺭﺩ ،1905 ﻪﯾﺭﻮﻓ 3§! §Y:ﺪﻟﻮﺘﻣ§!"
+ HYD_osman_ali_khan: "ﻥﺎﺧ ﯽﻠﻋ ﻥﺎﻤﺜﻋ"
+ HYD_osman_ali_khan_leader_desc: "§Lﺖﻟﺎﯾﺍ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ،ﯽﻟﻭﺎﻫ ﯽﻧﺍﺭﻮﭘ ﺭﺩ ،1886 ﻞﯾﺭﻭﺁ 6§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺪﻨﻫ ،ﺩﺎﺑﺁﺭﺪﯿﺣ§!"
+
+ HYD_syed_ahmed_el_edroos: "ﺯﻭﺭﺩﺍ-ﻝﺍ ﺪﻤﺣﺍ ﺪﯿﺳ"
+ HYD_syed_ahmed_el_edroos_army_chief_desc: "§Lﺪﻨﻫ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﻟﺎﯾﺍ ،ﯼﺩﺭﺎﮕﻧﺎﺳ ﺭﺩ ،1899 ﺱﺭﺎﻣ 3§! §Y:ﺪﻟﻮﺘﻣ§!"
+ HYD_azam_jah: "ﻩﺎﺟ ﻢﻈﻋﺍ"
+ HYD_azam_jah_high_command_desc: "§Lﺪﻨﻫ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﻟﺎﯾﺍ ،ﺩﺎﺑﺁﺭﺪﯿﺣ ﺭﺩ ،1907 ﻪﯾﺭﻮﻓ 22§! §Y:ﺪﻟﻮﺘﻣ§!"
+ HYD_qasim_razvi: "ﯼﻮﺿﺭ ﻢﺳﺎﻗ"
+ HYD_qasim_razvi_sic_desc: "§Lﻭ ﺍﺮﮔﺁ ﺪﺤﺘﻣ ﯼﺎﻫﻥﺎﺘﺳﺍ ،ﻮﻨﻬﮑﻟ ﺭﺩ ،1902 ﻪﯿﺋﻭﮊ 17§! §Y:ﺪﻟﻮﺘﻣ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﺩﻭﺍ§!"

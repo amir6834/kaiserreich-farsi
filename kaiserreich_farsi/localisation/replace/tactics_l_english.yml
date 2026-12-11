@@ -1,0 +1,10 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ tactic_cc_defend: "ﮏﯾﺩﺰﻧ ﯼﺎﻫﺩﺮﺒﻧ ﺭﺩ ﻉﺎﻓﺩ"
+ tactic_elastic_defense: "ﯽﻋﺎﺠﺗﺭﺍ ﻉﺎﻓﺩ"
+ tactic_urban_defense: "ﯼﺮﻬﺷ ﻉﺎﻓﺩ"
+ tactic_sf_fortify: "ﻢﮑﺤﺘﺴﻣ ﻉﺎﻓﺩ"

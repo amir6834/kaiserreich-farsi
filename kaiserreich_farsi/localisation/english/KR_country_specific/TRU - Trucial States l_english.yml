@@ -1,0 +1,21 @@
+﻿l_english:
+
+### Country Names ###
+ TRU: "ﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ"
+ TRU_ADJ: "ﻪﺤﻟﺎﺼﺘﻣ"
+ TRU_DEF: "ﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ"
+
+ TRU_totalist: "ﺞﯿﻠﺧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ TRU_totalist_DEF: "ﺞﯿﻠﺧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ TRU_syndicalist: "ﻥﺎﺘﺴﺑﺮﻋ ﺪﺤﺘﻣ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺎﮑﯾﺪﻨﺳ"
+ TRU_syndicalist_DEF: "ﻥﺎﺘﺴﺑﺮﻋ ﺪﺤﺘﻣ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺎﮑﯾﺪﻨﺳ"
+ TRU_radical_socialist: "ﺞﯿﻠﺧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ TRU_radical_socialist_DEF: "ﺞﯿﻠﺧ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+
+### Characters ###
+ TRU_hamad_bin_isa_al_khalifa: "ﻪﻔﯿﻠﺧ ﻝﺁ ﯽﺴﯿﻋ ﻦﺑ ﺪﻤﺣ"
+ TRU_hamad_bin_isa_al_khalifa_leader_desc: "§Lﻦﯾﺮﺤﺑ ،ﻕﺮﺤﻣ ﺭﺩ ،1872 ﻪﯾﺭﻮﻓ 6§! §Y:ﺪﻟﻮﺘﻣ§!"
+ TRU_shakhbut_bin_sultan_al_nahyan: "ﻥﺎﯿﻬﻧ ﻝﺁ ﻥﺎﻄﻠﺳ ﻦﺑ ﻁﻮﺒﺨﺷ"
+ TRU_shakhbut_bin_sultan_al_nahyan_leader_desc: "§Lﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ ،ﯽﺒﻇﻮﺑﺍ ﺭﺩ ،1905 ﻦﺋﻭﮊ 1§! §Y:ﺪﻟﻮﺘﻣ§!"
+ TRU_zayed_bin_sultan_al_nahyan: "ﻥﺎﯿﻬﻧ ﻝﺁ ﻥﺎﻄﻠﺳ ﻦﺑ ﺪﯾﺍﺯ"
+ TRU_zayed_bin_sultan_al_nahyan_leader_desc: "§Lﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ ،ﯽﺒﻇﻮﺑﺍ ،ﻦﺼﺤﻟﺍ ﺮﺼﻗ ﺭﺩ ،1918 ﻪﻣ 6§! §Y:ﺪﻟﻮﺘﻣ§!"

@@ -1,0 +1,151 @@
+﻿l_english:
+
+ BOP_TOOLTIP:1 "ﻥﺍﺰﯿﻣ ﻪﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ §Y[root.GetPowerBalanceName]§!\nﺩﺭﺍﺩ ﺶﯾﺍﺮﮔ §Y[root.GetActiveSideName]§! ﺖﻤﺳ ﻪﺑ [?.root.power_balance_value|0%H]"
+ BOP_TOOLTIP_TREND:0 "ِﻑﺮﻃ ﺖﻤﺳ ﻪﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ\nﻥﺍﺰﯿﻣ ﻪﺑ §Y[root.GetTrendingSideName]§!\n[root.GetBopTrendTextIcon][root.GetChangeRateDesc].\n.ﺩﺭﺍﺩ ﺶﯾﺍﺮﮔ [root.GetPowerBalanceModDesc]"
+ BOP_TOOLTIP_STABLE:1 ".ﺖﺳﺍ ﺭﺍﺪﯾﺎﭘ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ"
+ BOP_LEFT_SIDE_TOOLTIP:0 "[root.GetLeftSideName]"
+ BOP_RIGHT_SIDE_TOOLTIP:0 "[root.GetRightSideName]"
+ BOP_ACTIVE_RANGE_DESC:0 "[root.GetActiveRangeName]"
+ BOP_ACTIVE_RANGE_TOOLTIP:0 "[root.GetActiveRangeModDesc][root.GetActiveRangeRuleDesc]"
+
+ BOP_CHANGE_RATE_DAILY:2 "ﺯﻭﺭ ﺭﺩ $VALUE|2%H$"
+ BOP_CHANGE_RATE_WEEKLY:2 "ﻪﺘﻔﻫ ﺭﺩ $VALUE|2%H$"
+ 
+ BOP_PERCENTAGE:0 "$VALUE|0%$"
+ BOP_LEVELS:0 "$UNLOCKED$/$TOTAL$"
+ 
+ BOP_STATIC_MODIFIER:0 "$NAME|H$"
+ 
+ ETH_centralization_balance:0 "ﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ"
+ ETH_mesafint_total_control_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺖﻨﯿﻓﺎﺴﻣ ﻝﺮﺘﻨﮐ"
+ ETH_mesafint_dominant_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺖﻨﯿﻓﺎﺴﻣ ﻂﻠﺴﺗ"
+ ETH_mesafint_power_range:0 "ﺕﺭﺪﻗ ﺭﺩ ﺖﻨﯿﻓﺎﺴﻣ"
+ ETH_mesafint_influence_range:0 "ﺖﺳﺎﯿﺳ ﺭﺩ ﺖﻨﯿﻓﺎﺴﻣ ﺫﻮﻔﻧ"
+ ETH_balance_range:0 "ﯽﺳﺎﯿﺳ ﻝﺩﺎﻌﺗ"
+ ETH_mekwanint_influence_range:0 "ﺖﺳﺎﯿﺳ ﺭﺩ ﺖﻨﯿﻧﺍﻮﮑﻣ ﺫﻮﻔﻧ"
+ ETH_mekwanint_power_range:0 "ﺕﺭﺪﻗ ﺭﺩ ﺖﻨﯿﻧﺍﻮﮑﻣ"
+ ETH_mekwanint_dominant_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺖﻨﯿﻧﺍﻮﮑﻣ ﻂﻠﺴﺗ"
+ ETH_mekwanint_total_control_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺖﻨﯿﻧﺍﻮﮑﻣ ﻝﺮﺘﻨﮐ"
+ 
+ ETH_decentralization_anarchist:0 "ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ"
+ ETH_total_anarchist_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ ﻝﺮﺘﻨﮐ"
+ ETH_anarchist_dominant_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ ﻂﻠﺴﺗ"
+ ETH_anarchist_power_range:0 "ﺕﺭﺪﻗ ﺭﺩ ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ"
+ ETH_anarchist_influence_range:0 "ﺖﺳﺎﯿﺳ ﺭﺩ ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ ﺫﻮﻔﻧ"
+
+ ETH_communist_side:0 "ﺎﻫﺖﺴﯿﻧﻮﻤﮐ"
+ ETH_communist_total_control_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﻝﺮﺘﻨﮐ"
+ ETH_communist_influence_range:0 "ﺖﺳﺎﯿﺳ ﺭﺩ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﺫﻮﻔﻧ"
+ ETH_communist_power_range:0 "ﺕﺭﺪﻗ ﺭﺩ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ"
+ ETH_communist_dominant_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﻂﻠﺴﺗ"
+
+ ETH_bop_is_mesafint_influence_or_higher_tt:0 ":ﺖﻨﯿﻓﺎﺴﻣ ﺫﻮﻔﻧ\n§Y$ETH_mesafint_influence_range$§! ﻞﻗﺍﺪﺣ "
+ ETH_bop_is_mesafint_power_or_higher_tt:0 ":ﺖﻨﯿﻓﺎﺴﻣ ﺫﻮﻔﻧ\n§Y$ETH_mesafint_power_range$§! ﻞﻗﺍﺪﺣ "
+ ETH_bop_is_mekwanint_influence_or_higher_tt:0 ":ﺖﻨﯿﻧﺍﻮﮑﻣ ﺫﻮﻔﻧ\n§Y$ETH_mekwanint_influence_range$§! ﻞﻗﺍﺪﺣ "
+ ETH_bop_is_mekwanint_power_or_higher_tt:0 ":ﺖﻨﯿﻧﺍﻮﮑﻣ ﺫﻮﻔﻧ\n§Y$ETH_mekwanint_power_range$§! ﻞﻗﺍﺪﺣ "
+ # Ethiopia Static Modifiers 
+ ETH_withdraw_priviliges_power_balance:0 "ﺖﻨﯿﻓﺎﺴﻣ ﺕﺍﺯﺎﯿﺘﻣﺍ ﺶﻫﺎﮐ"
+ ETH_increase_priviliges_power_balance:0 "ﺖﻨﯿﻓﺎﺴﻣ ﺕﺍﺯﺎﯿﺘﻣﺍ ﺶﯾﺍﺰﻓﺍ"
+ ETH_increase_communist_power_balance:0 "ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﺯﺍ ﺖﯾﺎﻤﺣ ﺶﯾﺍﺰﻓﺍ"
+ ETH_increase_anarchist_power_balance:0 "ﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ ﺯﺍ ﺖﯾﺎﻤﺣ ﺶﯾﺍﺰﻓﺍ"
+ ETH_bop_anarchist_communist_changed:0 "ﯽﺘﯾﺎﻤﺣ ﺭﺍﺯﺭﺎﮐ ﺯﺎﻏﺁ ﺯﺍ ﻝﺎﺳ ﮏﯾ ﺯﺍ ﺮﺘﻤﮐ\n.ﺖﺳﺍ ﻪﺘﺷﺬﮔ"
+ ETH_bop_anarchist_privileges_changed:0 "ﯽﺘﯾﺎﻤﺣ ﺭﺍﺯﺭﺎﮐ ﺯﺎﻏﺁ ﺯﺍ ﻝﺎﺳ ﮏﯾ ﺯﺍ ﺮﺘﻤﮐ\n.ﺖﺳﺍ ﻪﺘﺷﺬﮔ"
+ ETH_mesafint_side:0 "§Yﺖﻨﯿﻓﺎﺴﻣ§! ﺡﺎﻨﺟ"
+ ETH_mekwanint_side:0 "§Yﺖﻨﯿﻧﺍﻮﮑﻣ ﺡﺎﻨﺟ§!"
+
+ ETH_mesafint_total_control_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-25%§!\n$modifier_production_speed_infrastructure_factor$: §R-20%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-20%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+20%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+20%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-25%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ ETH_mesafint_dominant_range_state_modifiers_tt:0 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-20%§!\n$modifier_production_speed_infrastructure_factor$: §R-15%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-15%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+15%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+15%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-20%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ ETH_mesafint_power_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-15%§!\n$modifier_production_speed_infrastructure_factor$: §R-10%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-10%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+10%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+10%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-15%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ ETH_mesafint_influence_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-10%§!\n$modifier_production_speed_infrastructure_factor$: §R-5%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-5%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+5%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+5%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-10%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ 
+ ETH_balance_range_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §Y0%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §Y0%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §Y0%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §Y0%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §Y0%§!"
+ 
+ ETH_mekwanint_influence_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-5%§!\n$modifier_production_speed_infrastructure_factor$: §G+5%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+5%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-5%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+0%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+5%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ ETH_mekwanint_power_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+0%§!\n$modifier_production_speed_infrastructure_factor$: §G+10%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+10%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-10%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §R-5%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+10%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ ETH_mekwanint_dominant_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+0%§!\n$modifier_production_speed_infrastructure_factor$: §G+15%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+15%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-15%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §R-5%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+15%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ ETH_mekwanint_total_control_range_state_modifiers_tt:1 "\nﺖﻟﺎﯾﺍ ﯼﺎﻫﻩﺪﻨﻨﮐﺡﻼﺻﺍ§Y: §!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+0%§!\n$modifier_production_speed_infrastructure_factor$: §G+20%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+20%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-20%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §R-10%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+20%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ 
+ 
+ ETH_risk_of_rebellion_tt:0 "ﺵﺭﻮﺷ ﺮﻄﺧ\nﺖﯿﺑﻮﺒﺤﻣ ﺎﯾ ﺪﺷﺎﺑ §Y15%§! ﺯﺍ ﺮﺘﻤﮐ ﺕﺎﺒﺛ ﻪﮐ ﯽﺗﺭﻮﺻ ﺭﺩ \nﺥﺭ ﺵﺭﻮﺷ ﮏﯾ ،ﺪﺷﺎﺑ §Y40%§! ﺯﺍ ﺮﺘﻤﮐ ﻢﮐﺎﺣ ﺏﺰﺣ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ"
+ ETH_risk_of_disintegration_tt:0 "[ROOT.GetName] ﯽﺷﺎﭘﻭﺮﻓ §Rﺮﻄﺧ§!\nﻢﮐﺎﺣ ﺏﺰﺣ ﺖﯿﺑﻮﺒﺤﻣ ﺎﯾ §Y15%§! ﺯﺍ ﺮﺘﻤﮐ ﺕﺎﺒﺛ ﺮﮔﺍ \n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻪﯾﺰﺠﺗ ﺭﻮﺸﮐ ،ﺪﺷﺎﺑ §Y40%§! ﺯﺍ ﺮﺘﻤﮐ"
+ ETH_risk_of_demoralized_ras_tt:0 "ﺎﯾ 50% ﺎﻬﻨﺗ ﻝﺮﺘﻨﮐ ﺕﺭﻮﺻ ﺭﺩ ﺱﺍﺭ ﻪﯿﺣﻭﺭ ﻒﯿﻌﻀﺗ §Rﺮﻄﺧ§!\n.ﯽﻠﺻﺍ ﻭﺮﻤﻠﻗ ﺯﺍ ﺮﺘﻤﮐ\nﺍﺭ ﺭﻮﺸﮐ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ ﯼﺍﺮﺑ §Yﺖﯾﺭﻮﻣﺄﻣ§! ﮏﯾ ﺮﻣﺍ ﻦﯾﺍ \n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻝﺎﻌﻓ"
+ ETH_BoP_spanish_exiles_modifier:0 "ﺎﯿﻧﺎﭙﺳﺍ ﯼﺪﯿﻌﺒﺗ ﯼﺎﻫﺖﺴﯿﺷﺭﺎﻧﺁ ﯼﺍﺮﺑ ﯽﻫﺎﮕﻫﺎﻨﭘ"
+
+ ####### SWITZERLAND BoP Modifiers #######
+
+ SWI_centralization_bop:1 "ﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ"
+ SWI_centralization_bop_canton:0 "ﺎﻫﻥﻮﺘﻧﺎﮐ"
+ SWI_centralization_bop_council:0 "ﻝﺍﺭﺪﻓ ﯼﺍﺭﻮﺷ"
+ SWI_centralization_bop_fully_cantons:0 "ﺎﻫﻥﻮﺘﻧﺎﮐ ﻞﻣﺎﮐ ﺕﺭﺪﻗ"
+ SWI_centralization_bop_very_cantons:0 "ﺎﻫﻥﻮﺘﻧﺎﮐ ﯼﻻﺎﺑ ﺕﺭﺪﻗ"
+ SWI_centralization_bop_balanced:0 "ﺎﻫﻥﻮﺘﻧﺎﮐ ﻭ ﺍﺭﻮﺷ ﻥﺎﯿﻣ ﻥﺯﺍﻮﺗ"
+ SWI_centralization_bop_very_council:0 "ﺍﺭﻮﺷ ﯼﻮﻗ ﻝﺮﺘﻨﮐ"
+ SWI_centralization_bop_fully_council:0 "ﺍﺭﻮﺷ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ"
+
+
+ SWI_guiding_principles_cantons:0 "ﺲﯿﺋﻮﺳ ﯼﺎﻤﻨﻫﺍﺭ ﻝﻮﺻﺍ"
+ SWI_guiding_principles_council:0 "ﺲﯿﺋﻮﺳ ﯼﺎﻤﻨﻫﺍﺭ ﻝﻮﺻﺍ"
+ SWI_guisan_power_balance:0 "ﻥﺍﺰﯿﮔ ﯼﺮﻧﺁ"
+ SWI_aktion_nationaler_widerstand_mod:0 "ﯽﻠﻣ ﺖﻣﻭﺎﻘﻣ ﻥﻮﯿﺴﮐﺁ"
+
+
+
+
+ ####### ITALY #######
+ ITA_power_balance:0 "ﯽﻠﻣ ﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ"
+ ITA_grand_council_side:1 "[GetGrandCouncilName]"
+ ITA_mussolini_side:0 "$ITA_benito_mussolini$"
+ ITA_balbo_side:0 "$ITA_italo_balbo$"
+ ITA_grandi_side:0 "$ITA_dino_grandi$"
+ ITA_king_side:1 "$ITA_vittorio_emanuele_iii$"
+ ITA_king_umberto_side:0 "$ITA_prince_umberto_king$"
+ ITA_communism_side:0 "ﺖﺴﯿﻧﻮﻤﮐ ﻑﻼﺘﺋﺍ"
+ ITA_democratic_side:0 "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻑﻼﺘﺋﺍ"
+ ITA_pope_side:0 "ﭖﺎﭘ ﺕﺮﻀﺣ"
+
+ ITA_balance_range:0 "ﯽﺳﺎﯿﺳ ﻝﺩﺎﻌﺗ"
+ ITA_grand_council_low_control_range:0 "ﺍﺭﻮﺷ ﮎﺪﻧﺍ ﺫﻮﻔﻧ"
+ ITA_grand_council_medium_control_range:0 "ﺍﺭﻮﺷ ﺐﻟﺎﻏ ﺫﻮﻔﻧ"
+ ITA_grand_council_high_control_range:0 "ﻪﭼﻭﺩ ﻪﺑ ﺩﺎﻤﺘﻋﺍ ﻡﺪﻋ ﺡﺮﻃ"
+ ITA_grand_council_total_control_range:0 "ﯽﻟﺎﻋ ﯼﺍﺭﻮﺷ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ"
+ ITA_mussolini_low_control_range:0 "ﻪﭼﻭﺩ ﮎﺪﻧﺍ ﺭﺍﺪﺘﻗﺍ"
+ ITA_mussolini_medium_control_range:0 "ﻪﭼﻭﺩ ﯼﻩﺪﺷﺖﯿﺒﺜﺗ ﺕﺭﺪﻗ"
+ ITA_mussolini_high_control_range:0 "ﻪﭼﻭﺩ ﯼﺭﻮﺗﺎﺘﮑﯾﺩ ﺭﺍﺪﺘﻗﺍ"
+ ITA_mussolini_total_control_range:0 "ﻪﭼﻭﺩ ﻞﻣﺎﮐ ﯼﻪﻄﻠﺳ"
+ ITA_balbo_low_control_range:0 "$ITA_mussolini_low_control_range$"
+ ITA_balbo_medium_control_range:0 "$ITA_mussolini_medium_control_range$"
+ ITA_balbo_high_control_range:0 "$ITA_mussolini_high_control_range$"
+ ITA_balbo_total_control_range:0 "$ITA_mussolini_total_control_range$"
+ ITA_grandi_low_control_range:0 "$ITA_mussolini_low_control_range$"
+ ITA_grandi_medium_control_range:0 "$ITA_mussolini_medium_control_range$"
+ ITA_grandi_high_control_range:0 "$ITA_mussolini_high_control_range$"
+ ITA_grandi_total_control_range:0 "$ITA_mussolini_total_control_range$"
+ ITA_king_low_control_range:0 "ﯼﻭﻭﺎﺳ ﻥﺍﺪﻧﺎﺧ ﻒﯿﻌﺿ ﺫﻮﻔﻧ"
+ ITA_king_medium_control_range:0 "ﺫﻮﻔﻧﺎﺑ ﯼﻭﻭﺎﺳ ﻥﺍﺪﻧﺎﺧ"
+ ITA_king_high_control_range:0 "ﻩﺪﺷﺖﯿﺒﺜﺗ ﯼﻭﻭﺎﺳ ﻥﺍﺪﻧﺎﺧ"
+ ITA_king_total_control_range:0 "ﻂﻠﺴﻣ ﯼﻭﻭﺎﺳ ﻥﺍﺪﻧﺎﺧ"
+ ITA_king_umberto_low_control_range:0 "$ITA_king_low_control_range$"
+ ITA_king_umberto_medium_control_range:0 "$ITA_king_medium_control_range$"
+ ITA_king_umberto_high_control_range:0 "$ITA_king_high_control_range$"
+ ITA_king_umberto_total_control_range:0 "$ITA_king_total_control_range$"
+ ITA_communism_low_control_range:0 "ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﮎﺪﻧﺍ ﺫﻮﻔﻧ"
+ ITA_communism_medium_control_range:0 "ﺖﺳﺎﯿﺳ ﺭﺩ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﯼﺮﺗﺮﺑ"
+ ITA_communism_high_control_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﯼﻪﻄﻠﺳ"
+ ITA_communism_total_control_range:0 "ﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﻖﻠﻄﻣ ﺖﯿﻤﮐﺎﺣ"
+ ITA_democratic_low_control_range:0 "ﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﮎﺪﻧﺍ ﺫﻮﻔﻧ"
+ ITA_democratic_medium_control_range:0 "ﺖﺳﺎﯿﺳ ﺭﺩ ﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺮﺗﺮﺑ"
+ ITA_democratic_high_control_range:0 "ﺖﺳﺎﯿﺳ ﺮﺑ ﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﻪﻄﻠﺳ"
+ ITA_democratic_total_control_range:0 "ﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻖﻠﻄﻣ ﺖﯿﻤﮐﺎﺣ"
+ ITA_pope_low_control_range:0 "ﭖﺎﭘ ﮎﺪﻧﺍ ﺫﻮﻔﻧ"
+ ITA_pope_medium_control_range:0 "ﭖﺎﭘ ﯼﻩﺪﺷﺖﯿﺒﺜﺗ ﺫﻮﻔﻧ"
+ ITA_pope_high_control_range:0 "ﭖﺎﭘ ﯼﻪﻄﻠﺳ"
+ ITA_pope_total_control_range:0 "ﭖﺎﭘ ﻖﻠﻄﻣ ﺭﺍﺪﺘﻗﺍ"
+ ITA_bop_cap_for_colonies_impact_tt:0 "ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ،ﯽﻠﺻﺍ ﺮﯿﻏ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ\nﺮﮕﯾﺩ ،ﺪﺷﺎﺑ §Y$ITA_grand_council_side$§Y ﺖﻤﺳ ﻪﺑ §!30%§! ﺯﺍ ﺶﯿﺑ ﻥﺁ ﺭﺍﺪﻘﻣ\n.ﺖﺷﺍﺬﮔ ﺪﻫﺍﻮﺨﻧ ﯼﺮﯿﺛﺄﺗ ﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ ﺮﺑ"
+
+ ITA_power_balance_lost_core_1:0 "ﻪﺘﻓﺭﺖﺳﺩ ﺯﺍ ﯽﻠﺻﺍ ﯼﺎﻫﺖﻟﺎﯾﺍ"
+ ITA_power_balance_lost_core_2:0 "$ITA_power_balance_lost_core_1$"
+ ITA_power_balance_lost_core_3:0 "$ITA_power_balance_lost_core_1$"
+ ITA_power_balance_lost_core_4:0 "$ITA_power_balance_lost_core_1$"
+ ITA_power_balance_lost_core_5:0 "$ITA_power_balance_lost_core_1$"
+
+ 

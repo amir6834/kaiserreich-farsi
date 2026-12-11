@@ -1,0 +1,46 @@
+﻿l_english:
+
+### Country Names ###
+ BOS: "ﯽﻨﺳﻮﺑ"
+ BOS_ADJ: "ﯽﯾﺎﯿﻨﺳﻮﺑ"
+ BOS_DEF: "ﯽﻨﺳﻮﺑ"
+
+ BOS_totalist: "ﯽﻨﺳﻮﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BOS_totalist_DEF: "ﯽﻨﺳﻮﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BOS_syndicalist: "ﯽﻨﺳﻮﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BOS_syndicalist_DEF: "ﯽﻨﺳﻮﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BOS_radical_socialist: "ﯽﻨﺳﻮﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+ BOS_radical_socialist_DEF: "ﯽﻨﺳﻮﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺭﻮﻬﻤﺟ"
+
+### Characters ###
+ BOS_dzafer_kulenovic: "ﭻﯾﻭﻮﻨﻟﻮﮐ ﺮﻓﺎﺟ"
+ BOS_dzafer_kulenovic_leader_desc: "§L،ﭺﺎﻫﯽﺑ ﻪﯿﺣﺎﻧ ،ﻑﻮﮐﺍﻭ ﻦﻟﻮﮐ ﺭﺩ ،1891 ﻪﯾﺭﻮﻓ 17§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ§!"
+ BOS_mehmed_spaho: "ﻮﻫﺎﭙﺳﺍ ﺪﻤﺤﻣ"
+ BOS_mehmed_spaho_leader_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﻭﻮﯾﺍﺭﺎﺳ ﻪﯿﺣﺎﻧ ،ﻭﻮﯾﺍﺭﺎﺳ ﺭﺩ ،1883 ﺱﺭﺎﻣ 13§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+ BOS_dervis_korkut: "ﺕﻮﮐﺭﻮﮐ ﺶﯾﻭﺭﺩ"
+ BOS_dervis_korkut_leader_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﮏﯿﻧﻭﺍﺮﺗ ﻪﯿﺣﺎﻧ ،ﮏﯿﻧﻭﺍﺮﺗ ﺭﺩ ،1888 ﻪﻣ 5§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+ BOS_bogdan_krekic: "ﭻﯿﮐﺮﮐ ﻥﺍﺪﮔﻮﺑ"
+ BOS_bogdan_krekic_leader_desc: "§L،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ ﺭﺩ ،1893§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ§!"
+ BOS_avdo_humo: "ﻮﻣﻮﻫ ﻭﺩﻭﺍ"
+ BOS_avdo_humo_leader_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﺭﺎﺘﺳﻮﻣ ﻪﯿﺣﺎﻧ ،ﺭﺎﺘﺳﻮﻣ ﺭﺩ ،1914 ﻪﯾﺭﻮﻓ 1§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+
+ BOS_nurija_pozderac: "ﭺﺍﺭﺩﺯﻮﭘ ﺎﯾﺭﻮﻧ"
+ BOS_nurija_pozderac_advisor_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﭺﺎﻫﯽﺑ ﻪﯿﺣﺎﻧ ،ﻦﯾﮊﺎﮐ ﺭﺩ ،1892 ﻪﯾﻮﻧﺍﮊ 15§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+ BOS_osman_kulenovic: "ﭻﯾﻭﻮﻨﻟﻮﮐ ﻥﺎﻤﺜﻋ"
+ BOS_osman_kulenovic_advisor_desc: "§L،ﭺﺎﻫﯽﺑ ﻪﯿﺣﺎﻧ ،ﻑﻮﮐﺍﻭ ﻦﻟﻮﮐ ﺭﺩ ،1889 ﺮﺒﻣﺎﺳﺩ 15§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ§!"
+ BOS_skender_kulenovic: "ﭻﯾﻭﻮﻨﻟﻮﮐ ﺭﺪﻨﮑﺳﺍ"
+ BOS_skender_kulenovic_advisor_desc: "§Lﻪﯿﺣﺎﻧ ،ﺲﺗﺍﻭﻭﺮﺘﭘ ﯽﮑﺴﻧﺎﺳﻮﺑ ﺭﺩ ،1910 ﺮﺒﻣﺎﺘﭙﺳ 2§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ ،ﭺﺎﻫﯽﺑ§!"
+ BOS_vladimir_corovic: "ﭻﯾﻭﻭﺭﻮﭼ ﺮﯿﻤﯾﺩﻻﻭ"
+ BOS_vladimir_corovic_advisor_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﺭﺎﺘﺳﻮﻣ ﻪﯿﺣﺎﻧ ،ﺭﺎﺘﺳﻮﻣ ﺭﺩ ،1885 ﺮﺒﺘﮐﺍ 27§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+
+ BOS_gojkomir_glogovac: "ﺲﺗﺍﻭﻮﮔﻮﻠﮔ ﺮﯿﻣﻮﮑﯾﻮﮔ"
+ BOS_gojkomir_glogovac_army_chief_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﺭﺎﺘﺳﻮﻣ ﻪﯿﺣﺎﻧ ،ﺎﭼﻪﻠﯿﺑ ﺭﺩ ،1883 ﺮﺒﻣﺍﻮﻧ 25§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+ BOS_muhamed_hadziefendic: "ﭻﯾﺪﻨﻓﺍﯽﺟﺎﻫ ﺪﻤﺤﻣ"
+ BOS_muhamed_hadziefendic_army_chief_desc: "§Lﮎﺮﺘﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ ،ﻻﺯﻮﺗ ﻪﯿﺣﺎﻧ ،ﻻﺯﻮﺗ ﺭﺩ ،1898 ﻪﯾﻮﻧﺍﮊ§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ§!"
+ BOS_zvonimir_vuckovic: "ﭻﯾﻭﻮﮑﭼﻭﻭ ﺮﯿﻤﯿﻧﻭﺯ"
+ BOS_zvonimir_vuckovic_high_command_desc: "§Lﯽﻫﺎﺷﺩﺎﭘ ،ﻻﺯﻮﺗ ﻪﯿﺣﺎﻧ ،ﺎﻨﯿﯿﻟﻪﯿﺑ ﺭﺩ ،1916 ﻪﯿﺋﻭﮊ 6§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ ﮎﺮﺘﺸﻣ§!"
+ BOS_petar_bacovic: "ﭻﯾﻭﻮﭼﺎﺑ ﺭﺎﺘﭘ"
+ BOS_petar_bacovic_high_command_desc: "§Lﮎﺮﺘﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ ،ﻭﻮﯾﺍﺭﺎﺳ ﻪﯿﺣﺎﻧ ،ﮏﯾﻭﻮﻨﯿﻟﺎﮐ ﺭﺩ ،1898§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ ،ﻦﯾﻮﮔﺯﺮﻫ ﻭ ﯽﻨﺳﻮﺑ§!"
+
+ BOS_army_reform_group: "ﺶﺗﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻩﻭﺮﮔ"
+ BOS_army_reform_group_theorist_desc: "§Lﯽﻨﺳﻮﺑ ،ﻭﻮﯾﺍﺭﺎﺳ ﺭﺩ§! §Y:ﺲﯿﺳﺄﺗ§!"

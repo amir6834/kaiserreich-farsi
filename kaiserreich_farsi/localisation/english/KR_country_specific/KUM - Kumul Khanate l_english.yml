@@ -1,0 +1,1054 @@
+﻿l_english:
+
+ Kumul_start: "ﻝﻮﻣﻮﮐ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ"
+
+### Country Names ###
+ KUM: "ﻝﻮﻣﻮﮐ"
+ KUM_ADJ: "ﮏﯿﻠﯿﻟﻮﻣﻮﮐ"
+ KUM_DEF: "ﻝﻮﻣﻮﮐ"
+
+ KUM_totalist: "ﻝﻮﻣﻮﮐ ﻥﻮﻤﮐ"
+ KUM_totalist_DEF: "ﻝﻮﻣﻮﮐ ﻥﻮﻤﮐ"
+ KUM_syndicalist: "ﻝﻮﻣﻮﮐ ﻥﻮﻤﮐ"
+ KUM_syndicalist_DEF: "ﻝﻮﻣﻮﮐ ﻥﻮﻤﮐ"
+ KUM_radical_socialist: "ﻝﻮﻣﻮﮐ ﻥﻮﻤﮐ"
+ KUM_radical_socialist_DEF: "ﻝﻮﻣﻮﮐ ﻥﻮﻤﮐ"
+ KUM_social_democrat: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_social_democrat_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_social_democrat_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_social_liberal: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_social_liberal_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_social_liberal_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_market_liberal: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_market_liberal_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_market_liberal_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_social_conservative: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_social_conservative_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_social_conservative_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_authoritarian_democrat: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_authoritarian_democrat_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_authoritarian_democrat_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_paternal_autocrat: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_paternal_autocrat_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_paternal_autocrat_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_national_populist: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_national_populist_ADJ: "ﻝﻮﻣﻮﮐ"
+ KUM_national_populist_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+
+ KUM_associated_governorate: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_associated_governorate_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_autonomous_governorate: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_autonomous_governorate_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_governorate: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_governorate_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_integrated_governorate: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+ KUM_integrated_governorate_DEF: "ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ"
+
+ KUM_hami: "ﯽﻣﺎﺣ"
+ KUM_hami_ADJ: "ﯽﻣﺎﺣ"
+ KUM_hami_DEF: "ﯽﻣﺎﺣ"
+
+ KUM_hami_totalist: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_totalist_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_syndicalist: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_syndicalist_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_radical_socialist: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_radical_socialist_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_social_democrat: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_social_democrat_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_social_liberal: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_social_liberal_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_market_liberal: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_market_liberal_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_social_conservative: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_social_conservative_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_authoritarian_democrat: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_authoritarian_democrat_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_paternal_autocrat: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_paternal_autocrat_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_national_populist: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+ KUM_hami_national_populist_DEF: "ﯽﻣﺎﻫ ﯼﺭﺍﺪﻧﺎﺘﺳﺍ"
+
+ KUM_hami_associated_governorate: "ﯽﻣﺎﺣ"
+ KUM_hami_associated_governorate_DEF: "ﯽﻣﺎﺣ"
+ KUM_hami_autonomous_governorate: "ﯽﻣﺎﺣ"
+ KUM_hami_autonomous_governorate_DEF: "ﯽﻣﺎﺣ"
+ KUM_hami_governorate: "ﯽﻣﺎﺣ"
+ KUM_hami_governorate_DEF: "ﯽﻣﺎﺣ"
+ KUM_hami_integrated_governorate: "ﯽﻣﺎﺣ"
+ KUM_hami_integrated_governorate_DEF: "ﯽﻣﺎﺣ"
+
+ KUM_uyghur: "ﻥﺎﺘﺳﺭﻮﻐﯾﻭﺍ"
+ KUM_uyghur_ADJ: "ﺭﻮﻐﯾﻭﺍ"
+ KUM_uyghur_DEF: "ﻥﺎﺘﺳﺭﻮﻐﯾﻭﺍ"
+
+ KUM_uyghur_totalist: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_totalist_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_syndicalist: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_syndicalist_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_radical_socialist: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_radical_socialist_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_social_democrat: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_social_democrat_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_social_liberal: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_social_liberal_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_market_liberal: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_market_liberal_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_social_conservative: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_social_conservative_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_authoritarian_democrat: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_authoritarian_democrat_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_paternal_autocrat: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_paternal_autocrat_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_national_populist: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+ KUM_uyghur_national_populist_DEF: "ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ"
+
+ KUM_xinjiang: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+ KUM_xinjiang_totalist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_totalist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_syndicalist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_syndicalist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_radical_socialist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_radical_socialist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_social_democrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_social_democrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_social_liberal: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_social_liberal_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_market_liberal: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_market_liberal_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_social_conservative: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_social_conservative_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_authoritarian_democrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_authoritarian_democrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_paternal_autocrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_paternal_autocrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_national_populist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_xinjiang_national_populist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+
+ KUM_xinjiang_associated_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_associated_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_associated_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_autonomous_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_autonomous_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_autonomous_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_integrated_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_integrated_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_integrated_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_chinese_suzerainty: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_chinese_suzerainty_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_xinjiang_chinese_suzerainty_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+ KUM_zhongying: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+ KUM_zhongying_totalist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_totalist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_syndicalist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_syndicalist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_radical_socialist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_radical_socialist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_social_democrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_social_democrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_social_liberal: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_social_liberal_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_market_liberal: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_market_liberal_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_social_conservative: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_social_conservative_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_authoritarian_democrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_authoritarian_democrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_paternal_autocrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_paternal_autocrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_national_populist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_zhongying_national_populist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+
+ KUM_zhongying_associated_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_associated_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_associated_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_autonomous_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_autonomous_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_autonomous_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_integrated_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_integrated_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_zhongying_integrated_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+ KUM_KMT: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+ KUM_KMT_totalist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_totalist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_syndicalist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_syndicalist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_radical_socialist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_radical_socialist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_social_democrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_social_democrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_social_liberal: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_social_liberal_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_market_liberal: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_market_liberal_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_social_conservative: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_social_conservative_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_authoritarian_democrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_authoritarian_democrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_paternal_autocrat: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_paternal_autocrat_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_national_populist: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+ KUM_KMT_national_populist_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﮏﯿﻠﮐ"
+
+ KUM_KMT_associated_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_associated_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_associated_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_autonomous_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_autonomous_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_autonomous_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_integrated_governorate: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_integrated_governorate_ADJ: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ KUM_KMT_integrated_governorate_DEF: "ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+ KUM_government_zhongying_totalist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_totalist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_totalist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_syndicalist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_syndicalist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_syndicalist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_radical_socialist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_radical_socialist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_radical_socialist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_social_democrat: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_social_democrat_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_social_democrat_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_social_liberal: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_social_liberal_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_social_liberal_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_market_liberal: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_market_liberal_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_market_liberal_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_social_conservative: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_social_conservative_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_social_conservative_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_authoritarian_democrat: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_authoritarian_democrat_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_authoritarian_democrat_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_paternal_autocrat: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_paternal_autocrat_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_paternal_autocrat_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_national_populist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_zhongying_national_populist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_zhongying_national_populist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+
+ KUM_government_yaonan_totalist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_totalist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_totalist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_syndicalist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_syndicalist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_syndicalist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_radical_socialist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_radical_socialist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_radical_socialist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_social_democrat: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_social_democrat_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_social_democrat_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_social_liberal: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_social_liberal_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_social_liberal_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_market_liberal: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_market_liberal_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_market_liberal_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_social_conservative: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_social_conservative_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_social_conservative_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_authoritarian_democrat: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_authoritarian_democrat_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_authoritarian_democrat_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_paternal_autocrat: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_paternal_autocrat_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_paternal_autocrat_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_national_populist: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+ KUM_government_yaonan_national_populist_ADJ: "ﺍﻮﻬﯾﺩ"
+ KUM_government_yaonan_national_populist_DEF: "ﺍﻮﻬﯾﺩ ﺖﻟﻭﺩ"
+
+ united_china_zhongying: "ﻦﯿﭼ"
+ united_china_zhongying_ADJ: "ﯽﻨﯿﭼ"
+ united_china_zhongying_DEF: "ﻦﯿﭼ"
+
+ united_china_zhongying_totalist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_totalist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_syndicalist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_syndicalist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_radical_socialist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_radical_socialist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_social_democrat: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_social_democrat_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_social_liberal: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_social_liberal_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_market_liberal: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_market_liberal_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_social_conservative: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_social_conservative_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_authoritarian_democrat: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_authoritarian_democrat_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_paternal_autocrat: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_paternal_autocrat_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_national_populist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_zhongying_national_populist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+
+ united_china_yaonan: "ﻦﯿﭼ"
+ united_china_yaonan_ADJ: "ﯽﻨﯿﭼ"
+ united_china_yaonan_DEF: "ﻦﯿﭼ"
+
+ united_china_yaonan_totalist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_totalist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_syndicalist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_syndicalist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_radical_socialist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_radical_socialist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_social_democrat: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_social_democrat_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_social_liberal: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_social_liberal_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_market_liberal: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_market_liberal_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_social_conservative: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_social_conservative_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_authoritarian_democrat: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_authoritarian_democrat_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_paternal_autocrat: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_paternal_autocrat_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_national_populist: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+ united_china_yaonan_national_populist_DEF: "ﻦﯿﭼ ﯼﺭﻮﻬﻤﺟ"
+
+### Parties ###
+ KUM_totalist_party: "ﻝﻮﻣﻮﮐ ﻥﺎﮔﺪﻨﻨﮐﺎﻐﻟﺍ"
+ KUM_syndicalist_party: "ﻝﻮﻣﻮﮐ ﻥﺎﮔﺪﻨﻨﮐﺎﻐﻟﺍ"
+ KUM_radical_socialist_party: "ﻝﻮﻣﻮﮐ ﻥﺎﮔﺪﻨﻨﮐﺎﻐﻟﺍ"
+ KUM_social_democrat_party: "ﻝﻮﻣﻮﮐ ﻥﺎﮔﺪﻨﻨﮐﺎﻐﻟﺍ"
+ KUM_social_liberal_party: "ﻝﻮﻣﻮﮐ ﻥﺎﮔﺪﻨﻨﮐﺎﻐﻟﺍ"
+ KUM_market_liberal_party: "ﻝﻮﻣﻮﮐ ﻥﺎﮔﺪﻨﻨﮐﺎﻐﻟﺍ"
+ KUM_social_conservative_party: "ﺎﻫﮓﺑ"
+ KUM_authoritarian_democrat_party: "ﯼﺍﻩﺭﻭﺎﺸﻣ"
+ KUM_paternal_autocrat_party: "ﺮﯿﺼﻧ ﮏﯿﻠﮐ"
+ KUM_national_populist_party: "ﺭﻮﻐﯾﻭﺍ ﻥﺎﯾﺍﺮﮔﯽﻠﻣ"
+
+ KUM_xinjiang_party_long: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﻩﺭﺍﺩﺍ"
+ KUM_xinjiang_party: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﻩﺭﺍﺩﺍ"
+
+ KUM_hoja_party_long: "ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﮏﯿﻠﮐ"
+ KUM_hoja_party: "ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﮏﯿﻠﮐ"
+
+ KUM_fan_party_long: "ﻥﺎﻓ ﮏﯿﻠﮐ"
+ KUM_fan_party: "ﻥﺎﻓ ﮏﯿﻠﮐ"
+
+ KUM_ma_party_long: "ﮓﻨﯿﯾﮓﻧﻭﮊ ﮏﯿﻠﮐ"
+ KUM_ma_party: "ﮓﻨﯿﯾﮓﻧﻭﮊ ﮏﯿﻠﮐ"
+
+ KUM_bashir_pataut_party: "ﺮﯿﺸﺑ ﮏﯿﻠﮐ"
+ KUM_bashir_pataut_party_long: "ﺮﯿﺸﺑ ﮏﯿﻠﮐ"
+
+### Ideas ###
+ KUM_legacy_masqud: "ﺩﻮﺼﻘﻣ ﺙﺍﺮﯿﻣ"
+ KUM_legacy_masqud_desc: "ﻦﯾﺮﺗﺪﺒﺘﺴﻣ ﺯﺍ ﯽﮑﯾ ،ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﯽﻠﺒﻗ ﻢﮐﺎﺣ ،ﻩﺎﺷ ﺩﻮﺼﻘﻣ\nﺮﻤﺨﻟﺍﻢﺋﺍﺩ ﻞﯿﻟﺩ ﻪﺑ ﻭﺍ .ﺩﻮﺑ ﺯﻭﺮﻣﺍ ﻪﺑ ﺎﺗ ﺎﻣ ﺦﯾﺭﺎﺗ ﻥﺍﺮﺒﻫﺭ\n،ﯼﺭﻭﺎﻨﻓ ﺯﺍ ﻞﻣﺎﮐ ﺕﺮﻔﻧ ﻭ ،ﯼﺭﺎﮕﯿﺑ ﻭ ﺕﺎﯿﻟﺎﻣ ﺶﯾﺍﺰﻓﺍ ،ﻥﺩﻮﺑ\n07 ﯼﺎﻫﻝﺎﺳ ﯼﺎﻫﻡﺎﯿﻗ ﻪﺑ ﺮﺠﻨﻣ ﺮﻣﺍ ﻦﯾﺍ .ﺩﻮﺑ ﺰﯿﮕﻧﺍﺮﺑﺚﺤﺑ ﺭﺎﯿﺴﺑ\nﺮﯿﺼﻧ .ﺪﻨﺘﺷﺍﺩ ﺕﺎﻧﺎﺧ ﺩﻮﺧ ﻭ ﻭﺍ ﯽﻧﻮﮕﻧﺮﺳ ﺭﺩ ﯽﻌﺳ ﻪﮐ ﺪﺷ 12 ﻭ\nﺎﺗ ﺪﻨﮐ ﺡﻼﺻﺍ ﺍﺭ ﺵﺭﺪﭘ ﺕﺎﻫﺎﺒﺘﺷﺍ ﺎﺗ ﺖﺳﺍ ﺵﻼﺗ ﺭﺩ ﻥﻮﻨﮐﺍ ﻩﺎﺷ\nﺪﻨﻣﺯﺎﯿﻧ ﺭﺎﮐ ﻦﯾﺍ ﺎﻣﺍ ،ﺪﻨﻨﮐ ﺪﯿﯾﺄﺗ ﺍﺭ ﻭﺍ ﺖﻣﻮﮑﺣ ﺶﯾﺎﻫﻩﮊﻮﺳ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻩﺪﻨﯾﺁ ﺭﺩ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﺵﻼﺗ"
+
+ KUM_reordered_tax: "ﻩﺪﺷ ﯼﺮﮕﻧﺯﺎﺑ ﯽﺗﺎﯿﻟﺎﻣ ﻥﻮﻧﺎﻗ"
+ KUM_chinese_immigration: "ﻥﺎﻫ ﺕﺮﺟﺎﻬﻣ"
+ KUM_rebuild_xinjiang_idea: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺯﺎﺳﺯﺎﺑ"
+ KUM_crossroad_of_empires_idea: "ﺎﻫﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺍﺭﺭﺎﻬﭼ"
+ KUM_kumul_consitutionalism_idea: "ﻝﻮﻣﻮﮐ ﯽﻫﺍﻮﺧﻪﻃﻭﺮﺸﻣ"
+ KUM_kumul_loyalty_idea: "ﻝﻮﻣﻮﮐ ﯼﺭﺍﺩﺎﻓﻭ"
+ KUM_kumul_loyalty_idea2: "ﻝﻮﻣﻮﮐ ﯼﺭﺍﺩﺎﻓﻭ"
+ KUM_exploit_nationalism_idea: "ﻢﺴﯿﻟﺎﻧﻮﯿﺳﺎﻧ ﺯﺍ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ"
+ KUM_hojas_republic_idea: "ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﯼﺭﻮﻬﻤﺟ"
+ KUM_beijing_administrators_idea: "ﻦﮑﭘ ﻥﺍﺮﯾﺪﻣ"
+ KUM_open_the_gates_idea: "ﺪﯿﻨﮐ ﺯﺎﺑ ﺍﺭ ﺎﻫﻩﺯﺍﻭﺭﺩ"
+ KUM_open_the_gates_idea3: "ﺖﺳﺍ ﻩﺎﻓﺭ ﯼﺎﻨﻌﻣ ﻪﺑ ﺕﺎﺒﺛ"
+ KUM_punish_dissent_idea: "ﻥﺎﻔﻟﺎﺨﻣ ﺕﺍﺯﺎﺠﻣ"
+ KUM_punish_dissent_idea2: "ﻪﺘﺧﻮﺳ ﻦﯿﻣﺯ ﺖﺳﺎﯿﺳ"
+ KUM_punish_dissent_idea3: "ﺖﻟﻭﺩ ﮏﯾ ﺎﺑ ﺶﺗﺭﺍ ﮏﯾ"
+ KUM_fight_for_xinjiang_idea: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺍﺮﺑ ﻩﺯﺭﺎﺒﻣ"
+ KUM_small_but_strong_idea: "ﯼﻮﻗ ﺎﻣﺍ ﮏﭼﻮﮐ"
+
+ KUM_keeping_peace: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺢﻠﺻ ﻆﻓﺎﺣ"
+ KUM_keeping_peace_desc: "ﺶﯿﺑ ﻪﮐ ﺖﺳﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﯽﻠﻌﻓ ﺕﺎﺒﺛ ﺪﯿﻠﮐ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﺭﻮﻀﺣ\nﻪﺑ ﺍﺭ ﺎﻣ ،ﺎﻣ ﻡﺩﺮﻣ .ﺖﺳﺍ ﻩﺩﺍﺩ ﺖﮐﺮﺑ ﺍﺭ ﺎﻣ ﻝﺎﺳ ﺖﺴﯿﺑ ﺯﺍ\n،ﺪﻨﻨﯿﺑﯽﻣ ﻩﺪﻨﯾﺁ ﻪﺑ ﺪﯿﻣﺍ ﻭ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺯﺍ ﯼﺩﺎﻤﻧ ﻥﺍﻮﻨﻋ\nﯼﺭﺍﺪﻧﺎﺘﺳﺍ ﮒﺭﺰﺑ ﺡﺮﻃ ﺭﺩ ﺎﻣ ﮎﺪﻧﺍ ﯽﺳﺎﯿﺳ ﺖﯿﻤﻫﺍ ﻢﻏﺭﯽﻠﻋ\n.ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+### Tooltips/Flags ###
+ KUM_new_situation_check_out: "§R.ﻢﯿﻨﮐ ﯽﺳﺭﺮﺑ ﺖﻗﺩ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﯽﻠﻌﻓ ﺖﯿﻌﺿﻭ ﺩﻮﺷﯽﻣ ﻪﯿﺻﻮﺗ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺮﯿﯿﻐﺗ ﺕﺪﺷ ﻪﺑ ﻝﻮﻣﻮﮐ ﺭﺩ ﺖﯿﻌﺿﻭ§!"
+ KUM_sik_kumul_annexed: "§G.ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻡﺎﻏﺩﺍ ﺩﻮﺧ ﻩﺭﺍﺩﺍ ﺭﺩ ﺮﺘﻬﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﺎﻣ§!"
+ KUM_nasir_escape: ".ﺖﺸﮔ ﺪﻫﺍﻮﺧﺯﺎﺑ ﻝﻮﻣﻮﮐ ﻪﺑ ﯼﺩﻭﺯ ﻪﺑ ﻩﺎﺷ ﺮﯿﺼﻧ"
+ KUM_add_chinese_control_tooltip: ".ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺶﯾﺍﺰﻓﺍ §Lﻥﺎﻫ ﺫﻮﻔﻧ§!"
+ KUM_add_turkic_control_tooltip: ".ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺶﯾﺍﺰﻓﺍ §Cﺭﻮﻐﯾﻭﺍ ﺫﻮﻔﻧ§!"
+ KUM_add_zhongying_control_tooltip: ".ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺶﯾﺍﺰﻓﺍ §Rﮓﻨﯿﯾﮓﻧﻭﮊ ﺎﻣ ﺫﻮﻔﻧ§!"
+ KUM_constit_monarchy_flag: "ﺖﺳﺍ ﻪﻃﻭﺮﺸﻣ ﺖﻨﻄﻠﺳ ﮏﯾ ﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﻝﺎﺣ ﺭﺩ ﻝﻮﻣﻮﮐ"
+ KUM_autocracy_monarchy_flag: "ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﺩﺍﺪﺒﺘﺳﺍ ﮏﯾ ﻝﻮﻣﻮﮐ"
+ KUM_zhongying_arrival: "§R!ﺪﻧﺪﺷ ﺩﺭﺍﻭ ﻝﺍﺮﻧﮊ ﻥﺍﻮﻨﻋ ﻪﺑ ﻥﺎﺷﻮﻫ ﺎﻣ ﻭ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ§!"
+ KUM_khanate_safe_focus_tree_tooltip: "§Yﺪﺷ ﺪﻫﺍﻮﺧ ﺯﺎﺑ ﺕﺎﻧﺎﺧ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ§!"
+ KUM_hoja_focus_tree_tooltip: "§Yﺪﺷ ﺪﻫﺍﻮﺧ ﺯﺎﺑ ﺽﺎﯿﻧﻪﺟﻮﺧ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ§!"
+ KUM_fan_focus_tree_tooltip: "§Yﺪﺷ ﺪﻫﺍﻮﺧ ﺯﺎﺑ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ§!"
+ KUM_ma_focus_tree_tooltip: "§Yﺪﺷ ﺪﻫﺍﻮﺧ ﺯﺎﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ§!"
+ KUM_is_chinese_tag: ".ﺩﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﻥﺎﻫ ﺮﺒﻫﺭ ﮏﯾ ﻂﺳﻮﺗ ﻝﻮﻣﻮﮐ"
+
+### Trees ###
+ Kumul_xinjiang: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﻕﺎﺤﻟﺍ ﺖﺧﺭﺩ"
+ Kumul_khanate: "ﺯﻭﺮﯿﭘ ﺕﺎﻧﺎﺧ ﺖﺧﺭﺩ"
+ Kumul_non_khanate: "ﺕﺎﻧﺎﺧ ﻥﺎﯾﺎﭘ ﺖﺧﺭﺩ"
+
+### Opinion Modifiers ###
+ KUM_gifted_melon: "ﻩﺪﺷﺶﮑﺸﯿﭘ ﻩﺰﺑﺮﺧ"
+
+###Decisions###
+ KUM_influence_category: "ﺕﺎﻧﺎﺧ ﺭﺩ ﺎﻫﺕﺭﺪﻗ"
+ KUM_influence_category_desc: "ﺖﯾﺮﯾﺪﻣ ؛ﺪﻨﺘﺴﻫ ﺕﺭﺪﻗ ﻪﻨﺸﺗ ﺎﻣ ﻦﯿﻣﺯﺮﺳ ﺭﺩ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﻩﻭﺮﮔ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺎﻣ ﺖﻣﻮﮑﺣ ﻡﻭﺍﺪﺗ ﻦﯿﻤﻀﺗ ﺪﯿﻠﮐ ﺎﻫﻥﺁ\n\n[?KUM_chinese_influence|L0] §Y:ﺎﺑ ﺖﺳﺍ ﺮﺑﺍﺮﺑ ﻥﺎﻫ ﯽﻠﻌﻓ ﺫﻮﻔﻧ§!\n\n[?KUM_turkic_influence|C0] §Y:ﺎﺑ ﺖﺳﺍ ﺮﺑﺍﺮﺑ ﺎﻫﺭﻮﻐﯾﻭﺍ ﯽﻠﻌﻓ ﺫﻮﻔﻧ§!\n\n[?KUM_military_influence|R0] §Y:ﺎﺑ ﺖﺳﺍ ﺮﺑﺍﺮﺑ ﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ ﯽﻠﻌﻓ ﺫﻮﻔﻧ§!"
+ KUM_a_gathering_in_kumul_mission: "...ﻝﻮﻣﻮﮐ ﺭﺩ ﯽﺘﺴﺸﻧ"
+ KUM_a_gathering_in_kumul_mission_desc: "ﯼﺍﻪﻌﺟﺎﻓ ﯼﺎﻨﻌﻣ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﺱﺫﻮﻔﻧ ﺩﺍﺮﻓﺍ ﺖﺴﺸﻧ\n...ﺪﺷﺎﺑ ﺎﻣ ﻢﯾﮊﺭ ﯼﺍﺮﺑ"
+ KUM_grant_han_concessions: "ﺎﻫﻥﺎﻫ ﻪﺑ ﺕﺍﺯﺎﯿﺘﻣﺍ ﯼﺎﻄﻋﺍ"
+ KUM_continue_secularization: "ﻥﻮﯿﺳﺍﺰﯾﺭﻻﻮﮑﺳ ﺪﻧﻭﺭ ﻪﻣﺍﺩﺍ"
+ KUM_anti_han_rhetoric: "ﻥﺎﻫ ﺪﺿ ﯼﺎﻫﯽﻇﺎﻔﻟ"
+ KUM_appoint_military_advisor: "ﯽﻣﺎﻈﻧ ﺭﻭﺎﺸﻣ ﮏﯾ ﺏﺎﺼﺘﻧﺍ"
+ KUM_request_support_equipment: "ﯽﻧﺎﺒﯿﺘﺸﭘ ﺕﺍﺰﯿﻬﺠﺗ [QIE.GetAdjective] ﺪﯾﺮﺧ"
+ KUM_request_infantry_equipment: "ﻡﺮﮔ ﺡﻼﺳ [QIE.GetAdjective] ﺪﯾﺮﺧ"
+ KUM_pull_strings_with_industrialists: "ﻥﺍﺮﮔﺖﻌﻨﺻ ﺎﺑ ﯽﻧﺰﯾﺍﺭ"
+ KUM_internal_category: "ﺕﺎﻧﺎﺧ ﺭﺩ ﮏﻤﮐ"
+ KUM_internal_category_desc: "ﻦﮑﭘ ﺭﺩ ﻢﮐﺎﺣ ﯼﺎﻫﺕﺭﺪﻗ ﺎﺑ ﯽﻤﮐ ﺭﺎﯿﺴﺑ ﺕﺎﻃﺎﺒﺗﺭﺍ ﯽﻠﺒﻗ ﻥﺎﺧ\nﺮﻬﺷ ﻥﺁ ﺭﺩ ﺯﻭﺮﻣﺍ ﻪﺑ ﺎﺗ ﻪﮐ ﯽﺗﺎﻃﺎﺒﺗﺭﺍ ،ﺩﻮﺑ ﻩﺩﺮﮐ ﺭﺍﺮﻗﺮﺑ\nﻞﺋﺎﻗ ﺵﺯﺭﺍ ﺎﻣ ﯼﺭﺍﺩﺎﻓﻭ ﯼﺍﺮﺑ ﻦﮑﭘ ﺖﻟﻭﺩ ﺮﮔﺍ .ﺪﻧﺍﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ\nﻥﺩﺍﺩ ﺖﺴﮑﺷ ﺖﻬﺟ ﺡﻼﺳ ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ ﺍﺭ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ ،ﺖﺳﺍ\nﺪﻫﺍﻮﺧ ،ﺪﻧﺍﻩﺩﺮﮐ ﻩﺩﻮﻟﺁ ﺍﺭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﮐ ﯽﻌﺠﺗﺮﻣ ﯼﺎﻫﻭﺮﯿﻧ\n.ﺖﻓﺮﯾﺬﭘ"
+ KUM_war_decision_category: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﮓﻨﺟ"
+ KUM_war_decision_category_desc: "ﺩﻮﺧ ﺵﻼﺗ ﻡﺎﻤﺗ ﺪﯾﺎﺑ ﺎﻣ ﻭ ﺖﺳﺍ ﻩﺪﺷ ﺭﻭﻪﻠﻌﺷ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﮓﻨﺟ\nﺯﻭﺮﯿﭘ ﺪﺳﺎﻓ ﯼﺎﻫﻝﺍﺮﻧﮊ ﺮﺑ ﻢﻫ ﻭ ﻥﺎﯿﺷﺭﻮﺷ ﺮﺑ ﻢﻫ ﺎﺗ ﻢﯿﻨﮑﺑ ﺍﺭ\n.ﻢﯾﻮﺷ"
+ KUM_assassinate_sabit_damulla_decision: "ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﺭﻭﺮﺗ"
+ KUM_assassinate_sabit_damulla_decision_desc: "ﯽﺷﺭﻮﺷ ﻥﺍﺮﺒﻫﺭ ﺯﺍ ﯽﻓﻼﺘﺋﺍ ﯼﺮﺒﻫﺭ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻼﻣﺍﺩ ﺖﺑﺎﺛ\nﺖﺴﮑﺷ ﺎﺑ .ﺩﺭﺍﺩ ﻩﺪﻬﻋ ﺮﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯽﺑﺮﻏ ﺏﻮﻨﺟ ﺯﺍ ﺍﺭ ﺭﻮﻐﯾﻭﺍ\nﻭ ﺮﻐﺷﺎﮐ ﻪﺑ ﯽﻫﺎﮕﻧ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ،ﺍﻮﻬﯾﺩ ﺭﺩ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﻥﺩﺍﺩ\n.ﻢﯾﺯﺍﺪﻨﯿﺑ ﻦﺗﻮﻫ"
+ KUM_foreign_category: "ﯽﺟﺭﺎﺧ ﺖﺳﺎﯿﺳ"
+ KUM_zhongying_war_on_xsm_decision: "ﻦﺋﺎﺧ ﺪﻧﻭﺎﺸﯾﻮﺧ"
+ KUM_zhongying_war_on_xsm_decision_desc: "ﺎﻣ ﻩﺩﺍﻮﻧﺎﺧ ﻪﮐ ﺖﺳﺍ ﯽﯾﺎﻫﺎﻋﺩﺍ ،ﯽﻣﺎﻫ ﯼﺍﺮﺑ ﺪﯾﺪﻬﺗ ﻦﯾﺮﺗﮒﺭﺰﺑ\nﻪﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺯﺍ ﺎﻫﻥﺁ ﻩﺮﻃﺎﺧ .ﺪﻨﻨﮐﯽﻣ ﺡﺮﻄﻣ ﻥﺁ ﻪﺑ ﺖﺒﺴﻧ\nﻪﺑ ﺖﺳﺩ ﺎﻫﻥﺁ ﻪﯿﻠﻋ ﺮﮔﺍ ﺪﺷ ﺪﻫﺍﻮﺧ ﺮﺠﻨﻣ ﺎﻣ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﯼﺍﻭﺰﻧﺍ\n.ﻢﯿﻧﺰﻧ ﻡﺍﺪﻗﺍ"
+ KUM_zhongying_war_on_mon_decision: "ﺎﻫﻝﻮﻐﻣ ﯼﺭﺍﺩﺮﺒﻧﺎﻣﺮﻓ ﻦﯿﻤﻀﺗ"
+ KUM_zhongying_war_on_mon_decision_desc: "ﻪﺑ ﻥﺎﻣﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻥﺎﯾﺮﺟ ﺭﺩ ﻪﮐ ﺍﺭ ﯽﯾﺎﻫﻝﻮﻐﻣ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ\nﺭﻮﻀﺣ ﻝﻮﺌﺴﻣ ﻝﻮﻐﻣ ﺖﻟﻭﺩ .ﻢﯿﻨﮐ ﺵﻮﻣﺍﺮﻓ ،ﺪﻧﺩﺮﺑ ﺵﺭﻮﯾ ﺎﯾﺭﺎﻐﻧﻮﺟ\n.ﺩﺯﺍﺩﺮﭙﺑ ﺍﺭ ﻥﺎﺸﺗﺎﯾﺎﻨﺟ ﺖﻣﺍﺮﻏ ﺪﯾﺎﺑ ﻭ ﺖﺳﺎﻫﻥﺁ"
+ KUM_zhongying_war_on_tib_decision: "ﺖﺒﺗ ﻪﯿﺒﻨﺗ"
+ KUM_zhongying_war_on_tib_decision_desc: "ﺎﻫﻥﺁ ﯽﯾﺍﺩﻮﺑ ﯼﺍﻮﻘﺗ .ﺪﻨﺘﺴﻫ ﯽﻣﺎﻫ ﺕﻼﮑﺸﻣ ﯽﻠﺻﺍ ﻪﺸﯾﺭ ﺎﻫﯽﺘﺒﺗ\nﺯﺍ ﺎﻫﻥﺁ ﻩﺮﻃﺎﺧ ﻭ ﺪﻨﮐﯽﻣ ﺭﺍﺩﻪﮑﻟ ﺎﻫﯼﺪﻨﻫ ﺩﺰﻧ ﺍﺭ ﺎﻣ ﯼﻭﺮﺑﺁ\nﻪﺑ ﯼﺯﻭﺭ ﺎﻌﻄﻗ ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺎﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻩﺩﺍﻮﻧﺎﺧ\n.ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ ﻡﺎﻘﺘﻧﺍ ﻝﺎﺒﻧﺩ"
+
+### Bookmark ###
+ KUM_KR_gathering_storm_desc: "ﺭﺍﺪﺘﻗﺍ ﺖﺸﮔﺯﺎﺑ ﻭ ﯼﺭﻮﻬﻤﺟ ﻥﺍﺭﻭﺩ ،ﮓﻨﯿﭼ ﺖﻣﻮﮑﺣ ﺯﺍ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ\nﺩﻮﺧ ﻩﺎﮕﯾﺎﺟ ﺕﺪﻣ ﻦﯾﺍ ﻡﺎﻤﺗ ﺭﺩ ﻭ ﻩﺩﺮﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ ﮓﻨﯿﭼ\nﻩﺩﺮﮐ ﻆﻔﺣ ﯽﻠﺻﺍ ﻦﯿﭼ ﻭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻦﯿﺑ ﯽﻠﺻﺍ ﻩﺩﺎﺟ ﺩﺍﺪﺘﻣﺍ ﺭﺩ ﺍﺭ\nﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺯﻮﻨﻫ ﻼﺻﺍ ﺕﺎﻧﺎﺧ ﻦﯾﺍ ﻪﮑﻨﯾﺍ .ﺖﺳﺍ\nﯽﻧﺎﻣﺯ ﺎﺗ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺎﻫﺭﻮﻐﯾﻭﺍ :ﺖﺳﺍ ﻩﺩﺎﺳ ﻪﺒﺳﺎﺤﻣ ﮏﯾ ﻥﻮﯾﺪﻣ\nﻞﻤﺤﺗ ﺍﺭ ﻦﯿﭼ ﺖﻣﻮﮑﺣ ،ﺪﺷﺎﺑ ﻪﺘﺴﺸﻧ ﻝﻮﻣﻮﮐ ﺭﺩ ﻥﺎﺷﺩﻮﺧ ﻥﺎﺧ ﻪﮐ\nﺎﺗ ﺪﻧﺍﻪﺘﺷﺍﺩ ﯽﻓﺎﮐ ﻞﯾﻻﺩ ﺰﯿﻧ ﯽﻧﻮﻣﺍﺮﯿﭘ ﯼﺎﻫﺕﺭﺪﻗ ﻭ ﺪﻧﺍﻩﺩﺮﮐ\nﺖﺨﺗ ﻭ ﺝﺎﺗ ﻩﺎﺷ ﺮﯿﺼﻧ .ﺪﻧﺭﺍﺬﮕﺑ ﯽﻗﺎﺑ ﻩﺩﺭﻮﺨﻧﺖﺳﺩ ﺍﺭ ﺖﯿﻌﺿﻭ ﻦﯾﺍ\nﺵﺍﯼﺭﺎﺒﺟﺍ ﺭﺎﮐ ﻭ ﻦﯿﮕﻨﺳ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ ﻪﮐ ﺩﺮﺑ ﺙﺭﺍ ﻪﺑ ﯼﺭﺪﭘ ﺯﺍ ﺍﺭ\nﺎﺑ ﺎﺗ ﺖﺳﺍ ﺵﻼﺗ ﺭﺩ ﻥﻮﻨﮐﺍ ﻭﺍ ﻭ ،ﺖﺧﺍﺪﻧﺍ ﻩﺍﺭ ﻪﺑ ﺍﺭ ﺵﺭﻮﺷ ﻭﺩ\n.ﺪﻨﮐ ﯼﺯﺎﺳﺯﺎﺑ ﺍﺭ ﻪﺘﻓﺭﺖﺳﺩ ﺯﺍ ﺖﯿﻧ ﻦﺴﺣ ،ﻪﻧﺎﻃﺎﺘﺤﻣ ﯽﺗﺎﺣﻼﺻﺍ\nﺎﯾ ﺩﺭﺍﺩ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﻡﺎﺠﻧﺍ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﻥﺎﻣﺯ ﻭﺍ ﺎﯾﺁ ﻪﮑﻨﯾﺍ\n.ﺖﺳﺍ ﯼﺮﮕﯾﺩ ﺶﺳﺮﭘ ،ﺮﯿﺧ"
+
+### Intro Screen ###
+ KUM_country_intro_background: "GFX_KUM_intro"
+ KUM_country_intro_header: "§Pﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ§!"
+ KUM_country_intro_content: ".ﺩﻮﺧ §Pﮓﻧﺎﯿﮐﻦﯿﺳ ﺖﻟﻭﺩ§! ﺎﺑ ﻩﺍﺮﻤﻫ §cﺩﺯﺍﺩﺮﭘﯽﻣ ﺝﺎﺑ ﻦﮑﭘ§! ﺭﺩ §cﺭﻮﺗﺍﺮﭙﻣﺍ§! ﻭﺩ ﺮﻫ ﻪﺑ ﺭﺍﺩﺎﻓﻭ §Pﺭﻮﻐﯾﻭﺍ ﯼﺎﻫﻥﺎﺧ§! ﻪﻋﻮﻤﺠﻣ .ﺪﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺮ§lﻨﯿﭼ§! ﻪﯿﻘﺑ ﻭ §Pﮓﻧﺎﯿﮐﻦﯿﺳ§! ﻦﯿﺑ ﯽﻠﺻﺍ ﻩﺩﺎﺟ §Pﻝﻮﻤﻗ§! ,§cﮒﺭﺰﺑ ﻦﯿﭼ§! ﯽﻤﺳﺭ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻝﻮﻤﻗ .ﺩﺩﺮﮔﺯﺎﺑ §cﮓﻨﯿﭼ§! ﻪﺑ ﺮﮕﯾﺩ ﺭﺎﺑ ﻭ ﺩﺭﻭﺎﯿﺑ ﻡﺍﻭﺪ§lﯾﺭﻮﻬﻤﺟ ﻥﺍﺭﻭﺩ§! ﺎﺘ§cﮕﻨﯿﭼ ﻪﻠﺴﻠﺳ§! ﻩﺭﻭﺩ ﻝﻮﻃ ﺭﺩ ﺖﺳﺍ ﻪﺘﺴﻧﺍﻮﺗ ،ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺕﺄﺸﻨ§Pﯾﺎﺘﻐﺟ ﺕﺎﻧﺎﺧ§! ﺯﺍ ﺎﻤﯿﻘﺘﺴﻣ ﻪﮑ§Pﻟﻮﻤﻗ ﺕﺎﻧﺎﺧ§!\n\n.§Pﺯﺎﯿﻧ ﻪﺟﺍﻮﺧ§! ،ﻝﻮﻣﻮﻗ ﺪﺿ ﻖﺑﺎﺳ ﯽﺑﻼﻘﻧﺍ ﻭ §Pﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ§! §aﻝﻮﻣﻮﻗ ﻥﺍﺭﺍﺩﺎﻓﻭ§! ﯽﻨﻌﯾ ،ﺩﻮﺧ ﻥﺍﺭﻭﺎﺸﻣ ﻪﺑ ﺎﯾ ﺪﻨﮐ ﻪﯿﮑﺗ §cﺎﻫﮓﯿﺑ§! ﻪﺑ ﻑﻭﺮﻌﻣ §cﺭﻮﻐﯾﻭﺍ ﯼﺎﺒﺠﻧ§! ﻪﺑ ﺎﯾ ﺩﺭﺍﺩ ﻢﯿﻤﺼﺗ ﻥﺎﻨﭽﻤﻫ ﻭﺍ ﺍﺮﯾﺯ ،ﺖﺴﯿﻧ ﺺﺨﺸﻣ ﺯﻮﻨﻫ ﺮﯿﺧ ﺎﯾ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻖﻓﻮﻣ ﺭﺎﮐ ﻦﯾﺍ ﺎﯾﺁ ﻪﮑﻨﯾﺍ .ﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺩﻮﺧ ﻡﺩﺮﻣ ﯽﺳﺎﻨﺷﺭﺪﻗ ،ﯼﺭﺎﮕﯿﺑ ﻭ ﺭﻭﺁﻡﺎﺳﺮﺳ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ ﯼﺍﺯﺍ ﺭﺩ ﺎﺗ ﺪﻫﺩ ﻡﺎﺠﻧﺍ §Pﺕﺎﻧﺎﺧ§! ﺭﺩ ﺍﺭ ﯽﮑﭼﻮﮐ ﺕﺎﺣﻼﺻﺍ ﻞﻗﺍﺪﺣ ﺩﺭﺍﺩ ﻭﺯﺭﺁ ﻪﮐ ﯽﺴﮐ ؛ﺪﺷ ﻞﻘﺘﻨﻣ ،§Pﻩﺎﺷ ﺮﯿﺼﻧ§! ،ﺎﻣ ﺪﯾﺪﺟ ﻢﮐﺎﺣ ﻪﺑ §Pﻥﺎﺧ§! ﺯﺍ ﺕﺮﻔﻧ ﻦﯾﺍ .ﺪﺷ 1912 ﻭ 1907 ﯼﺎﻫﻝﺎﺳ ﺭﺩ ﻭﺍ ﻪﯿﻠﻋ ﺵﺭﻮﺷ ﻭﺩ ﻪﺑ ﺮﺠﻨﻣ ﺮﻣﺍ ﻦﯿﻤﻫ ﻪﮐ ﺪﺷﯽﻣ ﻪﺘﺧﺎﻨﺷ ﺯﻭﺮﻣﺍ ﻪﺑ ﺎﺗ §Pﺕﺎﻧﺎﺧ§! ﺦﯾﺭﺎﺗ ﺭﺩ ﺖﻣﻮﮑﺣ ﻦﯾﺮﺗﯼﺩﺍﺪﺒﺘﺳﺍ ﻦﺘﺷﺍﺩ ﻪﺑ §Pﻩﺎﺷ ﺩﻮﻌﺴﻣ§! ,§Pﻝﻮﻣﻮﻗ§! ﻦﯿﺸﯿﭘ ﻥﺎﺧ\n\n.ﺩﻮﺷﯽﻣ ﺯﺍﺪﻧﺍﻦﯿﻨﻃ ،ﺪﻨﻨﮐﯽﻣ ﯼﺮﯿﮔﻮﻠﺟ ﯼﺍﻩﺩﻮﺗ ﺵﺭﻮﺷ ﺯﺍ ﻪﮐ ﻢﯿﻘﺘﺴﻣﺮﯿﻏ ﺢﻠﺻ ﻥﺎﻈﻓﺎﺣ ﻥﺍﻮﻨﻋ ﻪﺑ §Pﮓﻧﺎﯿﮐﻦﯿﺳ§! ﻪﯿﻘﺑ ﺭﺩ ﯼﺍﻩﺩﺮﺘﺴﮔ ﺭﻮﻃ ﻪﺑ ﺎﻣ ﺩﻮﺟﻭ ﺕﺍﺮﺛﺍ ،ﻥﺎﻤﮑﭼﻮﮐ ﺖﻌﺳﻭ ﺩﻮﺟﻭ ﺎﺑ ﯽﺘﺤ§Pﮕﻧﺎﯿﮐﻦﯿﺳ§! .ﺪﻫﺩﯽﻣ ﻥﺎﺸﻧ §nﺭﻮﻐﯾﻭﺍ ﻥﺎﻨﮐﺎﺳ§! ﺮﯾﺎﺳ ﯼﺍﺮﺑ ﻩﺪﻨﯾﺁ ﺭﺩ ﺍﺭ ﯽﻟﺎﻤﺘﺣﺍ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﯼﺎﯾﻭﺭ ﺮﻣﺍ ﻦﯾﺍ ،§Pﺮﯿﺼﻧ§! ﻒﻠﺘﺨﻣ ﻥﺎﻔﻟﺎﺨﻣ ﺩﻮﺟﻭ ﺎﺑ ﯽﺘﺣ ﺍﺮﯾﺯ ،ﺩﻮﺷﯽﻣ ﻪﺘﻓﺮﮔ ﺮﻈﻧ ﺭﺪ§Pﮕﻧﺎﯿﮐﻦﯿﺳ§! ﺭﺩ ﯽﯾﺎﻓﻮﮑﺷ ﻭ ﺢﻠﺻ ﻆﻔﺣ ﻞﻣﺎﻋ ﻦﯾﺮﺧﺁ ﻥﺍﻮﻨﻋ ﻪﺑ §Pﻝﻮﻤﻗ§!"
+
+ KUM_country_intro_header_1: "$CHN_country_intro_header_1$"
+ KUM_country_intro_content_1: "$CHN_country_intro_content_1$"
+
+ KUM_country_intro_header_2: "$CHN_country_intro_header_2$"
+ KUM_country_intro_content_2: "$CHN_country_intro_content_2$"
+
+ KUM_guide: "($paternal_autocrat_coloured$) §Mﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﺡﺎﻨﺟ§! / ($national_populist_coloured$) §Mﮓﻨﯾﮓﻧﻭﮊ ﺡﺎﻨﺟ§! / ($paternal_autocrat_coloured$) §Mﺮﯿﺼﻧ ﺡﺎﻨﺟ§! / ($paternal_autocrat_coloured$) §Mﺮﯿﺸﺑ ﺡﺎﻨﺟ§! / ($social_conservative_coloured$) §Mﺎﻫﮓﺑ§! / ($social_democrat_coloured$) §Mﻦﻓ ﺡﺎﻨﺟ§!\n.ﺪﻫﺩ ﺶﯾﺍﺰﻓﺍ ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﺡﺎﻨﺟ ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ ﺍﺭ ﺎﻫﺭﻮﻐﯾﻭﺍ ﺫﻮﻔﻧ ﺎﯾ ،ﮓﻨﯾﮓﻧﻭﮊ ﺡﺎﻨﺟ ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ ﺍﺭ ﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ ﺫﻮﻔﻧ ،ﻦﻓ ﺡﺎﻨﺟ ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ ﺍﺭ ﻥﺎﻫ ﺫﻮﻔﻧ ﻪﮐ ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﯽﯾﺎﻫﻪﻨﯾﺰﮔ ،ﺫﻮﻔﻧ ﯼﺍﺮﺑ ﻩﺯﺭﺎﺒﻣ ﻢﯿﮔﯽﻨﯿﻣ ﺭﺩ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﮓﻨﺟ ﺭﺩ ﯼﺯﻭﺮﯿﭘ ﺯﺍ ﺲﭘ £white_dot\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﺯﻭﺮﯿﭘ ﺯﻭﺭ 150 ﺯﺍ ﺲﭘ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻦﯾﺮﯾﺎﺳ ﺯﺍ ﺮﺘﺸﯿﺑ ﺫﻮﻔﻧ ﺪﺣﺍﻭ 20 ﺯﺍ ﺶﯿﺑ ﻪﮐ ﯽﺣﺎﻨﺟ £white_dot\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺮﯿﯿﻐﺗ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺡﺎﻨﺟ ﻪﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﻡﺎﻧ §Sﻥﺎﻧﻮﺋﺎﯾ ﻦﻓ§! £white_dot\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺮﯿﯿﻐﺗ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺡﺎﻨﺟ ﻪﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﻡﺎﻧ §nﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ§! £white_dot\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺮﯿﯿﻐﺗ ﺭﻮﻐﯾﻭﺍ ﯼﺭﻮﻬﻤﺟ ﻪﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﻡﺎﻧ §Pﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ§! £white_dot\n.ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﺕﺎﻧﺎﺧ ،(ﺪﺷﺎﺑ ﻪﺘﺷﺍﺪﻧ ﻥﺍﺮﮕﯾﺩ ﺯﺍ ﺮﺘﺸﯿﺑ ﺫﻮﻔﻧ ﺪﺣﺍﻭ 20 ﺯﺍ ﺶﯿﺑ ﯽﺣﺎﻨﺟ ﭻﯿﻫ) ﺪﻨﺷﺎﺑ ﻝﺩﺎﻌﺘﻣ ﺎﻫﺡﺎﻨﺟ ﻡﺎﻤﺗ ﺮﮔﺍ £white_dot\n.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﺩﺍﺪﺒﺘﺳﺍ ﻪﻨﯾﺰﮔ §Pﺮﯿﺸﺑ ﺡﺎﻨﺟ§! ﺎﯾ §Pﺮﯿﺼﻧ ﺡﺎﻨﺟ§! ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ ﻭ ﻪﻃﻭﺮﺸﻣ ﺖﻨﻄﻠﺳ ﻪﻨﯾﺰﮔ §cﺎﻫﮓﺑ§! ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ ،«ﻥﺎﺧ ﺮﯿﺸﺑ ﻢﯿﻤﺼﺗ» ﺩﺍﺪﯾﻭﺭ ﺭﺩ £white_dot\n.ﺪﻨﮐﯽﻣ ﻞﻤﻋ ﻥﺎﺧ ﺮﯿﺸﺑ ﻪﺑﺎﺸﻣ ﯼﺩﺮﮑﻠﻤﻋ ﺮﻈﻧ ﺯﺍ ﻭﺍ .ﺩﻮﺷ ﻥﺎﺧ ﻩﺭﺎﺑﻭﺩ ،ﮓﻨﺟ ﺭﺩ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﯿﻠﻋ ﺎﻤﺷ ﻪﺑ ﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ ﻦﺘﺳﻮﯿﭘ ﺯﺍ ﺲﭘ ﻭ ﺪﻨﮐ ﺭﺍﺮﻓ ﻥﺎﺧ ﺮﯿﺼﻧ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﻓﺩﺎﺼﺗ ﻝﺎﻤﺘﺣﺍ ﮏﯾ :ﻪﺟﻮﺗ £white_dot\n.ﺪﻨﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﻦﯿﭼ ﯽﺘﺣ ﺎﯾ ﺪﻧﻮﺷ ﻞﯾﺪﺒﺗ ﯽﻠﻣ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ ﻭ ﺪﻨﻨﮐﯽﻣ ﻞﻤﻋ ﯽﻨﯿﭼ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﺮﯾﺎﺳ ﺪﻨﻧﺎﻣ ﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ ﻭ ﻥﺎﻧﻮﺋﺎﯾ ﻦﻓ £white_dot"
+
+### Events ###
+ kumul_khanate_events.1.t: "ﺮﯿﺼﻧ ﻪﯿﻠﻋ ﻩﺪﻨﯾﺍﺰﻓ ﯼﺎﻫﯽﻣﺍﺭﺁﺎﻧ"
+ kumul_khanate_events.1.d: "ﺭﺩ ﺎﻫﯽﻣﺍﺭﺁﺎﻧ ،ﺮﯿﺼﻧ ﻩﺪﺷﻩﺩﺍﺩﻩﺪﻋﻭ ﺕﺎﺣﻼﺻﺍ ﺪﻨﮐ ﯼﻭﺮﺸﯿﭘ ﺎﺑ\n،ﺶﯿﭘ ﺯﻭﺭ ﺪﻨﭼ ﻦﯿﻤﻫ .ﺖﺳﺍ ﺵﺮﺘﺴﮔ ﻪﺑ ﻭﺭ ﺎﻣ ﻭﺮﻤﻠﻗ ﺮﺳﺍﺮﺳ\nﺯﺍ ﺶﯿﭘ ﻪﮐ ﺪﺷ ﺯﺎﻏﺁ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﻪﻣﻮﺣ ﺭﺩ ﯼﺰﯿﻣﺁﺖﻧﻮﺸﺧ ﺕﺎﺿﺍﺮﺘﻋﺍ\nﻂﺳﻮﺗ ﺖﻋﺮﺳ ﻪﺑ ،ﺪﺳﺮﺑ 12 ﻭ 07 ﯼﺎﻫﺵﺭﻮﺷ ﺩﺎﻌﺑﺍ ﻪﺑ ﺪﻧﺍﻮﺘﺑ ﻪﮑﻧﺁ\nﺭﺩ ﻉﺎﺿﻭﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﺷ ﺏﻮﮐﺮﺳ ،ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ،ﺎﻣ ﺭﻭﺎﺸﻣ\nﻭ ﻩﺩﺮﮐ ﻞﻤﻋ ﺖﻋﺮﺳ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺍ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺮﺿﺎﺣ ﻝﺎﺣ\nﺕﺎﺣﻼﺻﺍ ﻪﺑ ﺖﺳﺩ ﯽﻧﺎﻣﺯ ﻪﭼ ﻭ ﻪﻧﻮﮕﭼ ﺎﻘﯿﻗﺩ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ\nﺎﺗ ﺪﻧﺮﻈﺘﻨﻣ ﻩﺮﻬﻟﺩ ﺎﺑ ﯽﮕﻤﻫ ،ﺍﺭﻮﺷ ﻭ ﺎﻫﮓﯿﺑ ،ﻡﺩﺮﻣ .ﻢﯿﻧﺰﺑ\n.ﺪﻧﺰﺑ ﻢﻗﺭ ﺍﺭ ﺎﻣ ﻩﺪﻨﯾﺁ ﻭ ﺩﺭﺍﺩﺮﺑ ﺍﺭ ﯼﺪﻌﺑ ﻡﺪﻗ ﺮﯿﺼﻧ"
+ kumul_khanate_events.1.a: "!ﺪﻨﺘﺴﻫ ﺶﮐﺮﺳ ﯽﻠﯿﺧ ﻡﺩﺮﻣ ﻦﯾﺍ"
+
+ kumul_khanate_events.2.t: "ﺍﺭﻮﺷ ﯼﻮﺳ ﺯﺍ ﯽﻣﺍﺭﺁﺎﻧ ﺕﺎﻌﯾﺎﺷ"
+ kumul_khanate_events.2.d: "ﯽﻔﻠﺘﺨﻣ ﯼﺎﻫﮓﯿﺑ ﺖﻤﺳ ﻪﺑ ﺎﻣ ﯼﺎﻫﺖﺳﺎﯿﺳ ﯽﺠﯾﺭﺪﺗ ﻞﯾﺎﻤﺗ ﺯﺎﻏﺁ ﺎﺑ\nﻭ ﺱﺭﺎﺒﻟﻮﯾ ﻢﻫ ،ﺪﻨﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﺖﻟﻭﺩ ﻪﺑ ﺕﺎﯿﻟﺎﻣ ﻥﺎﯾﺮﺟ ﻪﮐ\nﮏﯾ ﺱﺭﺎﺒﻟﻮﯾ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺪﺷ ﯽﺿﺍﺭﺎﻧ ﺮﯿﺼﻧ ﺯﺍ ﺽﺎﯿﻧ ﻢﻫ\n،ﺩﺭﺍﺩﯽﻤﻧﺮﺑ ﺵﺭﻮﺷ ﻪﺑ ﺮﺳ ﺎﻌﻗﺍﻭ ﺰﮔﺮﻫ ﻭ ﺖﺳﺍ ﺖﺨﺳﺮﺳ ﺭﺍﺩﺎﻓﻭ\n07 ﯼﺎﻫﻡﺎﯿﻗ ﺭﺩ ﻭﺍ ﺖﮐﺭﺎﺸﻣ .ﺖﺳﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ﺮﺗﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ ﺩﺭﻮﻣ\n،ﺎﻣ ﺖﻣﻮﮑﺣ ﻪﯿﻠﻋ ﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﺵﺭﻮﺷ ﺩﺪﺠﻣ ﻉﻮﻗﻭ ﺕﺭﻮﺻ ﺭﺩ ،12 ﻭ\nﻢﯿﻫﺍﻮﺧﯽﻣ ﺮﮔﺍ .ﺩﺯﺎﺳﯽﻣ ﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ ﺕﺪﺷ ﻪﺑ ﺍﺭ ﺖﻧﺎﯿﺧ ﻝﺎﻤﺘﺣﺍ\nﺎﻣ ﺭﺎﻨﮐ ﺭﺩ ﻥﺎﻣﻪﻌﺒﺗ ﻭ ﺎﻣ ﻦﯿﺑ ﻩﺪﻨﯾﺁ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ ﺭﺩ ﺎﻫﻥﺁ\nﻪﮕﻧ ﯽﺿﺍﺭ ﺍﺭ ﺱﺭﺎﺒﻟﻮﯾ ﻭ ﻭﺍ ﻪﮐ ﻢﯾﻮﺷ ﻦﺌﻤﻄﻣ ﺪﯾﺎﺑ ،ﺪﻨﻧﺎﻤﺑ\n.ﻢﯾﺭﺍﺩﯽﻣ"
+ kumul_khanate_events.2.a: "؟ﺖﺳﺍ ﻩﺪﯿﭽﯿﭘ ﺭﺪﻗﻦﯾﺍ ﯼﺭﺍﺩﺭﻮﺸﮐ ﺍﺮﭼ"
+
+ kumul_khanate_events.3.t: "ﺎﻫﮓﯿﺑ ﻥﺎﯿﻣ ﺭﺩ ﯽﻣﺍﺭﺁﺎﻧ"
+ kumul_khanate_events.3.d: "ﺪﻨﺘﺴﻫ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻁﺎﻘﻧ ﺮﯾﺎﺳ ﻭ ﻝﻮﻣﻮﮐ ﺭﺩ ﺭﻮﻐﯾﻭﺍ ﻑﺍﺮﺷﺍ ﺎﻫﮓﯿﺑ\nﻥﺪﯿﺳﺭ ﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ ﻭ ﻖﻃﺎﻨﻣ ﺭﺩ ﺕﺎﯿﻟﺎﻣ ﻥﺎﯾﺮﺟ ﻝﺮﺘﻨﮐ ﻪﻔﯿﻇﻭ ﻪﮐ\nﺖﻤﺳ ﻪﺑ ﺎﻣ ﯽﻠﻌﻓ ﺶﯾﺍﺮﮔ .ﺪﻧﺭﺍﺩ ﻩﺪﻬﻋ ﺮﺑ ﺍﺭ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﻪﺑ ﻥﺁ\nﻩﺩﺮﮐ ﯽﺿﺍﺭﺎﻧ ﺍﺭ ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺍ ﺺﺨﺸﻣ ﻼﻣﺎﮐ ،ﺎﻫﻥﺁ ﯼﺎﺟ ﻪﺑ ﺍﺭﻮﺷ\nﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻢﯾﺭﺍﺩ ﺯﺎﯿﻧ ﻥﺁ ﻪﺑ ﻪﮐ ﯼﺰﯿﭼ ﻦﯾﺮﺧﺁ ﻭ ؛ﺖﺳﺍ\nﯽﺘﺣ ﺎﯾ ﺪﻨﻨﮐ ﻕﺎﭼﺎﻗ ﺎﻣ ﻥﺎﺧ ﺯﺍ ﺍﺭ ﻝﻮﭘ ﺎﻣ ﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ\nﺭﺩ .ﺪﻧﻮﺷ ﺪﻬﻋﻢﻫ ﻡﺩﺮﻣ ﺎﺑ ،ﺵﺭﻮﺷ ﺯﻭﺮﺑ ﺕﺭﻮﺻ ﺭﺩ ،ﻥﺁ ﺯﺍ ﺮﺗﺪﺑ\nﺭﺩ ﺪﯾﺎﺑ ،ﺪﻧﺍﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﺭﺍﺩﺎﻓﻭ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻫﻥﺁ ﻪﮐ ﯽﻟﺎﺣ\nﻮﯾﺭﺎﻨﺳ ﻦﯾﺮﺗﺪﺑ ﻉﻮﻗﻭ ﺯﺍ ﺎﺗ ﻢﯾﺭﺍﺩﺮﺑ ﻡﺎﮔ ﻁﺎﯿﺘﺣﺍ ﺎﺑ ﻩﺪﻨﯾﺁ\n.ﻢﯿﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ"
+ kumul_khanate_events.3.a: ".ﺖﺴﻫ ﯼﺍﻪﺳﺎﮐﻢﯿﻧ ﻥﺎﺷﻪﺳﺎﮐ ﻮﺗ ﻪﺸﯿﻤﻫ ﺎﻫﮓﯿﺑ ﻥﺁ"
+
+ kumul_khanate_events.4.t: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﺑ ﺝﺍﺮﺧ ﺖﺧﺍﺩﺮﭘ"
+ kumul_khanate_events.4.d: "ﯽﮕﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺖﯿﻌﺿﻭ ﺯﺍ ﯽﺸﺨﺑ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺎﻣ ﻪﻔﯿﻇﻭ\nﺭﺎﮐ ﻦﯾﺍ .ﻢﯾﺯﺍﺩﺮﭙﺑ ﺝﺍﺮﺧ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺖﻟﻭﺩ ﻪﺑ ﻪﻧﻻﺎﺳ ،ﺩﻮﺧ\nﯼﺎﻫﺪﻧﻮﯿﭘ ﻥﺩﺍﺩ ﻥﺎﺸﻧ ﯼﺍﺮﺑ ﻦﯾﺩﺎﻤﻧ ﺖﺳﮊ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﺗﺪﻤﻋ\nﺝﺍﺮﺧ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻓﺮﮔ ﺮﻈﻧ ﺭﺩ ﺭﻮﻐﯾﻭﺍ ﻭ ﮓﻨﯿﭼ ﻡﺩﺮﻣ ﻦﯿﺑ\nﺭﺍﺪﻧﺎﻣﺮﻓ ﻪﺑ ﻝﻮﻣﻮﮐ ﻩﺰﺑﺮﺧ ﮏﯾ ﻥﺩﺍﺩ ﻪﯾﺪﻫ ﯽﮔﺩﺎﺳ ﻪﺑ ﺎﻣ\nﯽﻧﺎﺑﺮﻬﻣ ﺎﺑ ﻪﮐ ﺖﺳﺍ [SIK.GetLeader] ﺺﺨﺷ ﻦﯾﺍ ،ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ .ﺖﺳﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ\nﻪﮐ ﻢﻫ ﺭﺪﻘﭼﺮﻫ ،ﺩﺭﺍﺩ ﺖﯿﻤﻫﺍ ﺖﻨﺳ .ﺖﺳﺍ ﻪﺘﻓﺮﯾﺬﭘ ﺍﺭ ﺎﻣ ﺝﺍﺮﺧ\nﻦﯿﺑ ﯼﺎﻫﺪﻧﻮﯿﭘ ﺍﺮﯾﺯ ،ﺪﺳﺮﺑ ﺮﻈﻧ ﻪﺑ ﮏﺤﻀﻣ ﯽﺟﺭﺎﺧ ﺩﺍﺮﻓﺍ ﯼﺍﺮﺑ\n.ﺩﻮﺷ ﻆﻔﺣ ﺎﻣ ﻪﻧﺎﺧ ﺭﺩ ﻩﺪﻨﯾﺁ ﺢﻠﺻ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﻥﺎﻫ ﻭ ﺭﻮﻐﯾﻭﺍ"
+ kumul_khanate_events.4.a: ".ﻩﺰﺑﺮﺧ ﮏﯾ ﻪﻄﺳﺍﻭ ﻪﺑ ﺎﻫﺖﻠﻣ ﻥﺎﯿﻣ ﺢﻠﺻ"
+
+ kumul_khanate_events.5.t: "ﯽﺘﯾﺎﻔﮐﯽﺑ"
+ kumul_khanate_events.5.d: "ﺖﺴﻧﺍﻮﺗﯽﻣ ﯽﺴﮐ ﺮﻫ ﻪﭽﻧﺁ ﺯﺍ ...ﯽﻣﺎﻫ ﺮﺑ ﻢﮐﺎﺣ ﺪﯾﺪﺟ ﻪﻨﯿﺑﺎﮐ\nﻥﺭﻮﺷ ﻦﯿﺟ ﯽﻤﯿﻤﺻ ﻥﺎﺘﺳﻭﺩ ﻦﯾﺍ .ﺖﺳﺍ ﺮﺗﺪﺑ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺭﺎﻈﺘﻧﺍ\nﻭ ﻩﺩﺎﻔﺘﺳﺍﺀﻮﺳ ﻭ ﻝﻮﭘ ﻡﻭﺍﺪﻣ ﻕﺎﭼﺎﻗ ﺯﺍ ؛ﺪﻧﺩﺎﺴﻓ ﺭﺩ ﻕﺮﻏ\nﺯﺍ ﺮﯿﻏ ﻪﮐ ﯽﺴﮐﺮﻫ ﻪﺑ ﺖﺒﺴﻧ ﺍﺭﺍﺪﻣ ﻡﺪﻋ ﺎﺗ ﻪﺘﻓﺮﮔ ﻡﺩﺮﻣ ﺭﺎﻤﺜﺘﺳﺍ\nﺎﻨﺌﻤﻄﻣ ،ﻦﯿﻟﻪﯿﺷ ﮓﻧﻮﻟ ،ﯽﻣﺎﻫ ﯽﻠﻌﻓ ﻢﻈﻋﺍ ﺮﯾﺯﻭ .ﺪﺷﺎﺑ ﻥﺎﺷﺩﻮﺧ\nﺭﺩ ﻦﯿﺟ ﺎﺑ ﯼﺍﻪﺑﺎﺸﻣ ﯼﮋﺗﺍﺮﺘﺳﺍ ﻭ ﺖﺴﯿﻧ ﯽﻨﺜﺘﺴﻣ ﻩﺪﻋﺎﻗ ﻦﯾﺍ ﺯﺍ\n.ﺩﺭﺍﺩ ﺶﺗﻭﺮﺛ ﯽﺼﺨﺷ ﯼﻼﻃ ﻥﺪﻌﻣ ﺖﻤﺳ ﻪﺑ ﺕﺎﯿﻟﺎﻣ ﻝﻮﭘ ﻕﺎﭼﺎﻗ ﻪﻨﯿﻣﺯ\nﻪﺘﺷﺍﺩ ﻪﮕﻧ ﯽﻔﺨﻣ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﻥﻮﻨﮐﺎﺗ ﻪﻠﺌﺴﻣ ﻦﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻥﺎﺸﺗﺭﺪﻗ ﺮﺑ ﺯﻭﺭ ﻪﺑ ﺯﻭﺭ ﻪﮐ ﯼﺪﺳﺎﻓ ﺕﺪﺷﻪﺑ ﺕﺎﻣﺎﻘﻣ ،ﺖﺳﺍ ﻩﺪﺷ\nﺎﻣ ﺭﺮﺿ ﻪﺑ ﺪﯾﺪﺟ ﻥﺎﺘﺳﺍ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﺭﺩ ﻻﺎﻤﺘﺣﺍ ،ﺩﻮﺷﯽﻣ ﻩﺩﻭﺰﻓﺍ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻡﺎﻤﺗ"
+ kumul_khanate_events.5.a: ".ﺖﺳﺍ ﻩﺪﺷ ﻢﺴﻠﻃ ﺎﻌﻗﺍﻭ ﯽﻣﺎﻫ"
+
+ kumul_khanate_events.6.t: "ﺕﺮﺟﺎﻬﻣ ﺶﯾﺎﺸﮔ"
+ kumul_khanate_events.6.d: "ﺯﺍ ﺕﺮﺟﺎﻬﻣ ،ﻦﯿﻟﻪﯿﺷ ﮓﻧﻮﻟ ﯽﻫﺍﺮﻤﻫ ﻭ ﻥﺭﻮﺷ ﻦﯿﺟ ﺺﺨﺷ ﺪﯿﯾﺄﺗ ﺎﺑ\nﻝﺎﺼﺗﺍ ﯽﻠﺻﺍ ﻩﺩﺎﺟ ﯽﻣﺎﻫ .ﺖﺳﺍ ﻩﺪﺷ ﺩﺍﺯﺁ ﯽﻣﺎﻫ ﻪﺑ ﻮﺴﻧﺎﮔ\nﺖﯿﻋﻮﻨﻤﻣ ﺎﻣﺍ ،ﺩﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﺍﺭ ﻦﯿﭼ ﻪﯿﻘﺑ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ\nﺩﻮﺑ ﻩﺪﺷ ﻥﺁ ﺯﺍ ﻊﻧﺎﻣ ﺎﻫﺭﻮﻐﯾﺍﺮﯿﻏ ﺕﺮﺟﺎﻬﻣ ﻪﻨﯿﻣﺯ ﺭﺩ ﯽﻠﺒﻗ ﺖﻟﻭﺩ\nﺍﺪﯿﭘ ﯽﺳﺮﺘﺳﺩ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻪﺑ ﺪﻨﻧﺍﻮﺘﺑ ﺎﻫﯽﻨﯿﭼ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ\n،ﺖﺷﺍﺩ ﺪﻫﺍﻮﺨﻧ ﻪﻣﺍﺩﺍ ﺮﮕﯾﺩ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ\nﺯﺍ ﺍﺭ ﻥﺎﻫ ﻭ ﯽﯾﻮﻫ ﻥﺍﺮﺟﺎﻬﻣ ﺯﺍ ﻪﺘﺳﺩ ﻦﯿﻟﻭﺍ ﻼﺒﻗ ﻦﯿﺟ ﺍﺮﯾﺯ\nﺮﻘﺘﺴﻣ ﺪﯾﺪﺟ ﺯﺮﻣ ﻦﯾﺍ ﺭﺩ ﺎﺗ ﺖﺳﺍ ﻩﺩﺎﺘﺳﺮﻓ ﺶﻫﺎﮔﺩﺍﺯ ﻥﺎﺘﺳﺍ\nﯼﺍﻩﺪﻨﯾﺁ ﻪﺑ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻂﻘﻓ ﺎﻣ .ﺪﻧﻮﺷ\nﯼﺎﯿﺳﺁ ﻁﺎﻘﻧ ﻦﯾﺮﺗﺩﺎﺘﻓﺍﺭﻭﺩ ﺎﺗ ﺎﻣ ﺰﯿﮕﻧﺍﺖﻔﮕﺷ ﻡﺩﺮﻣ ﯼﺍﺮﺑ ﺎﻓﻮﮑﺷ\nﺪﻫﺍﻮﺧ ﯽﻬﺟﻮﺗ ﻞﺑﺎﻗ ﻥﺎﻣﺯ ﺎﻤﻠﺴﻣ ﻪﮐ ﺪﻨﭼﺮﻫ ،ﺩﻮﺷ ﺮﺠﻨﻣ ﯼﺰﮐﺮﻣ\n.ﺩﺮﺑ"
+ kumul_khanate_events.6.a: "!ﺰﯿﮕﻧﺍﺖﻔﮕﺷ ﯼﺍﻩﺪﻨﯾﺁ ﯼﻮﺳ ﻪﺑ"
+
+ kumul_khanate_events.7.t: "ﺕﺮﺟﺎﻬﻣ ﺕﻼﮑﺸﻣ"
+ kumul_khanate_events.7.d: "ﯼﺎﻫﺖﻓﺮﺸﯿﭘ ﮏﺷ ﻥﻭﺪﺑ ﯽﻣﺎﻫ ﻪﺑ ﺕﺮﺟﺎﻬﻣ ﺶﯾﺎﺸﮔ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻪﺑ ﻦﯿﺸﻧﻥﺎﻤﻠﺴﻣ ﮓﻨﻫﺮﻓﯽﺑ ﺮﺗﺶﯿﭘ ﺮﻬﺷ ﻦﯾﺍ ﯼﺍﺮﺑ ﺍﺭ ﯼﺮﯿﮕﻤﺸﭼ\n.ﺖﺳﺍ ﻩﺩﻮﺒﻧ ﺶﻨﺗﯽﺑ ﻼﻣﺎﮐ ﺩﺍﺪﯾﻭﺭ ﻦﯾﺍ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﻥﺎﻐﻣﺭﺍ\nﺎﻣ ﯽﺿﺭﺍ ﺕﺎﺣﻼﺻﺍ ﻪﻧﺍﺪﻨﻤﺗﻭﺎﺨﺳ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ ﺯﺍ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﺍﺮﻫﺎﻇ\nﺮﯾﺎﺑ ﻦﯿﻣﺯ ﺕﺎﻌﻄﻗ ﻪﮑﻨﯾﺍ ﺩﻮﺟﻭ ﺎﺑ ﯽﺘﺣ ،ﺪﻧﺍﻩﺪﻣﺁ ﻢﺸﺧ ﻪﺑ\nﺮﺗﻢﻬﻣ ﻥﺍﺮﺟﺎﻬﻣ ﯼﺍﺮﺑ ﺎﺗ ﺩﻮﺑ ﻩﺪﺷ ﻩﺩﺍﺩ ﺎﻫﻥﺁ ﻪﺑ ﻖﺣ ﻪﺑ ﺮﺗﮏﭼﻮﮐ\n،ﺖﺳﺍ ﻩﺪﺷ ﺵﺭﺍﺰﮔ ﻥﺎﻫ ﻥﺍﺮﺟﺎﻬﻣ ﻞﺘﻗ ﺩﺭﻮﻣ ﻦﯾﺪﻨﭼ .ﺩﻮﺷ ﺯﺎﺑ ﺎﻀﻓ\nﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﻧﺍﻩﺪﺷ ﺩﻭﺪﺤﻣ ﻪﻟﻭﺰﯾﺍ ﺩﺭﺍﻮﻣ ﻪﺑ ﻥﻮﻨﮐﺎﺗ ﺎﻣﺍ\n.ﺪﻨﺘﺴﻫ ﻝﺮﺘﻨﮐ ﻞﺑﺎﻗ ﺖﯾﺎﻬﻧ ﺭﺩ ﻝﻮﻣﻮﮐ ﻡﺩﺮﻣ"
+ kumul_khanate_events.7.a: ".ﺱﺎﻨﺸﻧﺭﺪﻗ ﯼﺎﻫﻪﺟﻮﺟ"
+
+ kumul_khanate_events.8.t: "ﺐﯿﺠﻋ ﺩﺎﻬﻨﺸﯿﭘ ﮏﯾ"
+ kumul_khanate_events.8.d: "،ﻮﻫﻮﮔ ﮓﻧﺍﮊ ،ﻥﺭﻮﺷ ﻦﯿﺟ ﻂﺳﻮﺗ ﻩﺪﺷ ﺏﻮﺼﻨﻣ ﺪﯾﺪﺟ ﯽﺗﺎﯿﻟﺎﻣ ﺭﻮﻣﺄﻣ\nﺵﺭﺪﭘ ﺯﺍ ﻭ ﻩﺪﺷ ﺮﻬﺷ ﺭﺩ ﻥﺎﻤﻠﺴﻣ ﻥﺍﻮﺟ ﺮﺘﺧﺩ ﮏﯾ ﻪﺘﻔﯿﺷ ﺍﺮﻫﺎﻇ\nﻞﺑﺎﻗ ﯼﺍﻪﻠﺌﺴﻣ ﻦﯿﻨﭼ ﻻﻮﻤﻌﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ ﻩﺩﺮﮐ ﯼﺭﺎﮕﺘﺳﺍﻮﺧ\nﯽﻠﺤﻣ ﯼﺎﻤﻠﻋ ،ﺖﺴﯿﻧ ﻥﺎﻤﻠﺴﻣ ﮓﻧﺍﮊ ﻪﮐ ﺎﺠﻧﺁ ﺯﺍ ،ﺖﺴﯿﻧ ﻪﺟﻮﺗ\nﻦﯾﺍ ﺎﺑ .ﺪﻧﺍﻩﺩﺮﮐ ﺯﺍﺮﺑﺍ ﺝﺍﻭﺩﺯﺍ ﻦﯾﺍ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﻖﯿﻤﻋ ﺖﻔﻟﺎﺨﻣ\nﺖﻘﻓﺍﻮﻣ ﺪﻧﻮﯿﭘ ﻦﯾﺍ ﺎﺑ ﺮﺘﺧﺩ ﺭﺪﭘ ،ﯽﻣﻮﻠﻌﻣﺎﻧ ﻞﯾﻻﺩ ﻪﺑ ،ﻝﺎﺣ\n.ﺖﺳﺍ ﻩﺪﺷ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﻩﺪﻨﯾﺁ ﻪﺘﻔﻫ ﺪﻨﭼ ﯼﺍﺮﺑ ﯽﻤﺳﺍﺮﻣ ﻭ ﻩﺩﺮﮐ\n\nﻦﯾﺍ ﻭ ﺖﺳﺍ ﻩﺩﻮﺑ ﻻﺎﺑ ﺕﺪﺷ ﻪﺑ ﻕﺎﺤﻟﺍ ﻥﺎﻣﺯ ﺯﺍ ﻝﻮﻣﻮﮐ ﺭﺩ ﺎﻫﺶﻨﺗ\nﺭﻭﻪﻠﻌﺷ ﺪﻫﺍﻮﺧ ﺮﺘﺸﯿﺑ ﺍﺭ ﻡﺩﺮﻣ ﻢﺸﺧ ﻻﺎﻤﺘﺣﺍ ﻪﻧﺎﺤﯿﻗﻭ ﻡﺍﺪﻗﺍ\nﻦﯾﺍ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﺖﯾﺎﻤﺣ ﻥﺭﻮﺷ ﻦﯿﺟ ﺍﺮﻫﺎﻇ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ\nﻥﻮﻨﮐﺍ ﺖﺳﺍ ﺪﯿﻌﺑ ﻦﯾﺍﺮﺑﺎﻨﺑ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﻡﻼﻋﺍ ﮓﻧﺍﮊ ﻪﺑ ﺝﺍﻭﺩﺯﺍ\n.ﺩﻮﺷ ﻒﻗﻮﺘﻣ"
+ kumul_khanate_events.8.a: ".ﺖﺴﯿﻧ ﯼﺯﺮﻣ ﺍﺭ ﻖﺸﻋ"
+
+ kumul_khanate_events.9.t: "ﺦﻠﺗ ﻝﺎﺒﻘﺘﺳﺍ ﮏﯾ"
+ kumul_khanate_events.9.d: "ﺖﺴﻧﺍﻮﺗﯽﻣ ﯽﺴﮐ ﺮﻫ ﻪﭽﻧﺁ ﺯﺍ ﺶﯿﺑ ﯽﻣﺎﻫ ﺭﺩ ﺎﻫﺶﻨﺗ ﺍﺮﻫﺎﻇ !ﻪﻌﺟﺎﻓ\nﻪﺘﺳﺩ ﻭ ﻮﻫﻮﮔ ﮓﻧﺍﮊ ﺐﺸﯾﺩ ﺍﺮﯾﺯ ،ﺩﻮﺑ ﻻﺎﺑ ﺪﻨﮐ ﯽﻨﯿﺑﺶﯿﭘ\nﺭﺩ ﺍﺮﻫﺎﻇ ﻭﺍ .ﺪﻧﺪﺷ ﻡﺎﻋﻞﺘﻗ ﯽﻟﻮﻣﻮﮐ ﯼﺎﻫﻭﺭﺪﻨﺗ ﻂﺳﻮﺗ ﺶﻧﺍﺯﺎﺑﺮﺳ\nﻩﻭﺮﮔ ﻪﮐ ﺩﻮﺑ ﻭﺭ ﺶﯿﭘ ﻦﺸﺟ ﯼﺍﺮﺑ ﻡﺎﺷ ﯽﻧﺎﻤﻬﻣ ﮏﯾ ﺭﺩ ﺖﮐﺮﺷ ﻝﺎﺣ\nﺖﺴﻣ ﺮﮔﺍ .ﺪﻧﺩﺮﮐ ﺮﯿﮕﻠﻓﺎﻏ ﺍﺭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﻭ ﻭﺍ ﻥﺍﺩﺮﻣ ﺯﺍ ﯽﮔﺭﺰﺑ\nﺭﺎﮐ ﺯﺍ ﺭﺎﮐ ﺮﮕﯾﺩ ﺎﻣﺍ ،ﺪﻨﺘﺷﺍﺩ ﺖﻣﻭﺎﻘﻣ ﺲﻧﺎﺷ ﺪﯾﺎﺷ ،ﺪﻧﺩﻮﺒﻧ\n.ﺖﺳﺍ ﻪﺘﺷﺬﮔ\n\nﻪﮐ ﻥﺎﯿﺷﺭﻮﺷ ﺍﺮﯾﺯ ،ﺖﺳﺎﻣ ﻞﮑﺸﻣ ﻦﯾﺮﺗﮏﭼﻮﮐ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﻑﺮﺼﺗ ﻪﺑ ﺍﺭ ﺮﻬﺷ ﻞﮐ ،ﻩﺪﺷ ﺮﺑﺍﺮﺑ ﻩﺩ ﻥﺎﺷﺩﺍﺪﻌﺗ ﻥﻮﻨﮐﺍ\n،ﺪﻧﺪﺷ ﻡﺎﻋﻞﺘﻗ ﺎﻣ ﻥﺎﻫ ﻥﺍﺮﺟﺎﻬﻣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﯾﺩﺮﮔ ﻦﻓﺩ ﮎﺎﺧ ﺭﺩ ﻭ ﺪﺷ ﺍﺪﺟ ﻦﺗ ﺯﺍ ﻥﺎﺸﯾﺎﻫﺮﺳ\nﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﻥﺍﺮﯾﺪﻣ ﻭ ﻥﺍﺪﻧﻭﺮﻬﺷ ،ﻩﺪﻣﺁﺭﺩ ﻑﺮﺼﺗ ﻪﺑ ﺮﻬﺷ ﻪﻣﻮﺣ\nﺯﺍ ﮏﻤﮐ ﺮﻈﺘﻨﻣ ﻭ ﻪﺘﻓﺮﮔ ﺮﮕﻨﺳ ﻪﻨﻬﮐ ﺮﻬﺷ ﯼﺎﻫﺭﺍﻮﯾﺩ ﻞﺧﺍﺩ ﺭﺩ ﻥﺎﻫ\n.ﺪﺷﺎﺑ ﻩﺍﺭ ﺭﺩ ﯽﮑﻤﮐ ﺮﮔﺍ ﻪﺘﺒﻟﺍ ،ﺪﻨﺘﺴﻫ ﻥﺭﻮﺷ ﻦﯿﺟ ﯼﺎﻫﻭﺮﯿﻧ ﯼﻮﺳ"
+ kumul_khanate_events.9.a: "...ﺩﻮﺒﻧ ﺖﻤﺴﻗ ﺪﯾﺎﺷ"
+
+ kumul_khanate_events.10.t: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺮﺑ ﻥﻮﺧ ﺕﺎﯿﻟﺎﻣ"
+ kumul_khanate_events.10.d: "ﺎﺗ ﺪﻧﺪﯿﺳﺭ ﻥﺭﻮﺷ ﻦﯿﺟ ﺕﺭﺎﻤﻋ ﻪﺑ ﻮﻫﻮﮔ ﮓﻧﺍﮊ ﻥﺎﮔﺩﺎﭘ ﻥﺎﮔﺪﻧﺎﻣﺯﺎﺑ\n.ﺪﻨﻫﺪﺑ ﺍﺭ ﯽﻣﺎﻫ ﺭﺩ ﻥﺎﻫ ﻡﺩﺮﻣ ﺯﺍ ﻪﻘﺑﺎﺳﯽﺑ ﻡﺎﻋﻞﺘﻗ ﮏﯾ ﺵﺭﺍﺰﮔ\nﮓﻧﺍﮊ ﯼﺎﻫﺵﺭﺍﺰﮔ ﻪﭽﻧﺁ ﺯﺍ ﺮﺘﻤﮐ ﺎﻫﯽﻟﻮﻣﻮﮐ ﻪﮐ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ\nﺶﯿﭘ ﺐﺷ ﺪﻨﭼ ﻭﺍ ﻥﺎﮔﺩﺎﭘ ﻭ ﺪﻧﺍﻩﺩﻮﺑ ﯽﺿﺍﺭ ﺩﺍﺩﯽﻣ ﻥﺎﺸﻧ ﻮﻫﻮﮔ\nﻥﺎﮔﺪﻧﺎﻣﺯﺎﺑ .ﺖﺳﺍ ﻩﺪﺷ ﺮﯿﮕﻠﻓﺎﻏ ﻥﺎﻤﻠﺴﻣ ﻥﺎﮐﺮﺤﻣ ﺯﺍ ﯽﻫﻭﺮﮔ ﻂﺳﻮﺗ\nﺯﺍ ﯽﮑﯾ ﺮﺘﺧﺩ ﻭ ﻮﻫﻮﮔ ﮓﻧﺍﮊ ﻦﯿﺑ ﻪﺘﻓﺎﯾﺐﯿﺗﺮﺗ ﺝﺍﻭﺩﺯﺍ ﮏﯾ ﺯﺍ\nﻝﻮﻗ ﻮﻫﻮﮔ ﮓﻧﺍﮊ ﻪﮐ ﺪﻨﯾﻮﮔﯽﻣ ﯼﺍﯽﺗﺎﯿﻟﺎﻣ ﺖﻣﻭﺎﻘﻣ ﻦﯿﻨﭽﻤﻫ ﻭ ﺎﻤﻠﻋ\nﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﺰﮔﺮﻫ ﺎﻣﺍ ﺪﻫﺩ ﺵﺭﺍﺰﮔ ﻥﺭﻮﺷ ﻦﯿﺟ ﻪﺑ ﺩﻮﺑ ﻩﺩﺍﺩ\nﺖﺳﺩ ﺯﺍ ﻦﯿﺟ ﯼﺎﻫﻭﺮﯿﻧ ﯼﺍﺮﺑ ﯽﻣﺎﻫ ﻪﮐ ﺖﺳﺍ ﯽﻬﯾﺪﺑ ﻥﻮﻨﮐﺍ .ﺩﺮﮑﻧ\nﻥﺎﻫ ﻥﺍﺮﺟﺎﻬﻣ ﻥﺎﺟ ،ﺩﺭﻮﺨﺑ ﺖﺴﮑﺷ ﯽﻓﻼﺗ ﺭﺩ ﻦﯿﺟ ﺮﮔﺍ ﻭ ﺖﺳﺍ ﻪﺘﻓﺭ\n.ﺩﺎﺘﻓﺍ ﺪﻫﺍﻮﺧ ﺮﻄﺧ ﺭﺩ"
+ kumul_khanate_events.10.a: ".ﺪﯿﭽﯿﭘ ﺪﻫﺍﻮﺧ ﺞﻧﺭ ﻭ ﺩﺭﺩ ﺭﺩ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺮﮕﯾﺩ ﺭﺎﺑ"
+
+ kumul_khanate_events.11.t: "ﺭﺎﺸﻓ ﺖﺤﺗ ﻭ ﻩﺮﺻﺎﺤﻣ ﺭﺩ"
+ kumul_khanate_events.11.d: "ﺖﺴﺑﻦﺑ ﻪﺑ ،ﻥﺎﻫ ﻥﺍﺮﮕﻟﺎﻐﺷﺍ ﻪﯿﻠﻋ ﺎﻣ ﻡﻭﺍﺪﻣ ﺩﺎﻬﺟ ﻥﺪﺷ ﻒﻗﻮﺘﻣ ﺎﺑ\nﻥﺩﺍﺩ ﺖﺴﮑﺷ ﯼﺍﺮﺑ ﯽﺗﺎﺤﯿﻠﺴﺗ ﻪﻧ ﻭ ﯽﻓﺎﮐ ﯼﻭﺮﯿﻧ ﻪﻧ .ﻢﯾﺍﻩﺪﯿﺳﺭ\nﻪﻧ ﻭ ﺕﺭﺪﻗ ﻪﻧ ﺰﯿﻧ ﺎﻫﻥﺁ ﺎﻣﺍ ،ﻢﯾﺭﺍﺩ ﻪﻨﻬﮐ ﺮﻬﺷ ﻞﺧﺍﺩ ﯼﺎﻫﻭﺮﯿﻧ\n،ﺎﻣ ﻝﺍﺮﻧﮊ ﻦﯾﺮﺘﻬﺑ .ﺪﻧﺭﺍﺩ ﺍﺭ ﻞﺜﻣ ﻪﺑ ﻪﻠﺑﺎﻘﻣ ﯼﺍﺮﺑ ﻡﺯﻻ ﻩﺩﺍﺭﺍ\nﺮﺒﺧ ﯽﯾﺎﻧﺍﻮﺗ ﺶﺗﺭﺍ ﻡﺍﺪﺨﺘﺳﺍ ﯼﺍﺮﺑ ﺩﻮﺧ ﺖﻤﯾﺰﻋ ﺯﺍ ،ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ\n،ﺪﻨﮐﯽﻣ ﺖﻔﻟﺎﺨﻣ ﺎﻣ ﺎﺑ ﻪﮐ ﺍﺭ ﺲﮐ ﺮﻫ ﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ\nﻦﺘﻓﺎﯾ ﯼﺍﺮﺑ ﻭﺍ ﯽﯾﺎﻧﺍﻮﺗ ﺭﺩ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﺯﺎﺳ ﺩﻮﺑﺎﻧ\nﯽﻨﺒﻣ ﺪﺳﺭﯽﻣ ﺵﻮﮔ ﻪﺑ ﯽﯾﺎﻫﻪﻣﺰﻣﺯ ،ﺪﻧﺭﺍﺩ ﺪﯾﺩﺮﺗ ﯼﺍﻩﺰﺠﻌﻣ ﻦﯿﻨﭼ\n،ﺎﻣ ﯽﮕﻨﺟ ﻥﺍﺭﻻﺎﺳ ﻦﯾﺮﺗﯽﺸﺣﻭ ﺯﺍ ﯽﮑﯾ ﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭﺍ ﻪﮑﻨﯾﺍ ﺮﺑ\nﺪﻫﺍﻮﺧ ﻪﻘﺑﺎﺳﯽﺑ ﯽﻣﺍﺪﻗﺍ ﻦﯿﻨﭼ .ﺪﻨﮐ ﻪﺌﻃﻮﺗ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﯽﻨﻌﯾ\nﺲﻧﺎﺷ ﻝﺎﺣ ﻦﯿﻋ ﺭﺩ ﺎﻣﺍ ،ﺩﺰﯿﮕﻧﺍﯽﻣﺮﺑ ﺍﺭ ﯼﺩﺎﯾﺯ ﻢﺸﺧ ﻭ ﺩﻮﺑ\n.ﺪﻫﺩﯽﻣ ﺎﻣ ﻪﺑ ﻢﯾﺪﻨﻣﺯﺎﯿﻧ ﻥﺁ ﻪﺑ ﺭﺎﯿﺴﺑ ﻪﮐ ﺍﺭ ﯼﺍﻩﺯﺭﺎﺒﻣ"
+ kumul_khanate_events.11.a: ".ﺪﻨﮐ ﺍﺪﯿﭘ ﻢﯾﺭﺍﺩ ﺯﺎﯿﻧ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ ﺩﺮﻣﺮﯿﭘ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ"
+
+ kumul_khanate_events.12.t: "ﻊﻗﻮﻣ ﻪﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﮏﯾ"
+ kumul_khanate_events.12.d: "ﮏﺷ ﻥﻭﺪﺑ ﻪﮐ ،ﺪﺷ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺭﺩﺎﭼ ﺩﺭﺍﻭ ﺱﺭﺎﺒﻟﻮﯾ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﺍﺮﻓ ﺍﺭ ﻭﺍ ﮎﺎﯾﺮﺗ ﺪﻨﺗ ﯼﻮﺑ ،ﺩﻮﺑ ﯽﮕﻨﺟ ﻩﺎﮔﻭﺩﺭﺍ ﺭﺩﺎﭼ ﻦﯾﺮﺗﮒﺭﺰﺑ\nﺪﻧﺍﻮﺗﯽﻤﻧ ﻭﺍ ﺎﻣﺍ ،ﺩﺍﺩ ﯼﺭﺍﺮﻓ ﺍﺭ ﻭﺍ ﺎﺒﯾﺮﻘﺗ ﺮﻣﺍ ﻦﯾﺍ .ﺖﻓﺮﮔ\nﺎﺑ ﻭﺍ .ﺩﻮﺷ ﻑﺮﺤﻨﻣ ﻪﺘﺷﺍﺬﮔ ﺵﺍﻩﺪﻬﻋ ﺮﺑ ﺶﯾﺍﺪﺧ ﻪﮐ ﯼﺍﻪﻔﯿﻇﻭ ﺯﺍ\nﮏﯾﺩﺰﻧ ﺭﺩﺎﭼ ﺰﮐﺮﻣ ﺭﺩ ﮓﻨﯿﮕﻧﻭﮊ ﺮﯿﮕﻤﺸﭼ ﺖﻣﺎﻗ ﻪﺑ ،ﺪﻨﺗ ﯼﻮﺑ ﻞﻤﺤﺗ\n.ﺪﺷ\n\nﺎﺗ ﻩﺪﻣﺁ ﻝﻮﻣﻮﮐ ﺮﺒﺑ ﻩﺩﺍﺰﻫﺎﺷ» :ﺖﻔﮔ ﻩﺪﻨﺧ ﺎﺑ ﺎﻣ ﯽﮕﻨﺟ ﺭﻻﺎﺳ\n«؟ﺪﻨﮐ ﺩﻮﺧ ﺭﺎﮑﺷ ﺍﺮﻣ\n\n«.ﺖﺳﺍ ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ ﺕﺭﺪﻗ ﯼﺎﯾﻮﺟ ﻪﮐ ﻢﺘﺴﯿﻧ ﺶﯿﺑ ﯼﺩﺮﻣﺮﯿﭘ ﻦﻣ»\n\nﻩﺎﮔﺁ ﯼﺮﮕﯾﺩ ﺖﯿﻧ ﺯﺍ ﻡﺍﺪﮐ ﺮﻫ ﺍﺮﯾﺯ ،ﺩﻮﺑ ﻩﺎﺗﻮﮐ ﺕﺎﻔﯾﺮﺸﺗ\nﻪﮐ ﺩﻮﺑ ﻩﺪﺷ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﯼﺭﻮﻃ ﺪﯾﺩﺯﺎﺑ ﻦﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺩﻮﺑ\nﻪﺘﺷﺬﮔ ﯼﺎﻫﻪﺘﻔﻫ ﺭﺩ ،ﺪﺳﺮﺑ ﺮﻈﻧ ﻪﺑ ﯼﺮﯿﮕﻠﻓﺎﻏ ﮏﯾ ﻪﺑ ﻪﯿﺒﺷ\nﻥﻭﺪﺑ ﯽﺸﺗﺭﺍ ﮓﻨﯿﮕﻧﻭﮊ .ﺩﻮﺑ ﻩﺪﺷ ﻝﺪﺑ ﻭ ﺩﺭ ﯼﺩﺎﯾﺯ ﯼﺎﻫﯼﺭﺎﮕﻧﻪﻣﺎﻧ\nﻪﻤﻫ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺶﺗﺭﺍ ﻥﻭﺪﺑ ﯽﺘﻟﻭﺩ ﺱﺭﺎﺒﻟﻮﯾ ﻭ ﺖﺷﺍﺩ ﺖﻟﻭﺩ\nﺩﺎﺘﻓﺍ ﻩﺍﺭ ﻪﺑ ﺵﺩﺍﺮﻓﺍ ﺎﺑ ﺖﻋﺮﺳ ﻪﺑ ﮓﻨﯿﮕﻧﻭﮊ ،ﺪﺷ ﻞﺻﺎﺣ ﺕﺎﻘﻓﺍﻮﺗ\nﻪﻧﻮﮕﭼ ﻭﺍ ،ﻩﺮﺧﻻﺎﺑ .ﺖﻓﺭ ﻭﺍ ﻝﺎﺒﻧﺩ ﻪﺑ ﺰﯿﻧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ\n؟ﺪﻫﺪﺑ ﺖﺳﺩ ﺯﺍ ﺍﺭ ﮒﺮﻣ ﯼﺮﻫﺎﻇ ﮏﯿﭘ ﻦﯾﺍ ﯼﺎﺷﺎﻤﺗ ﺖﺴﻧﺍﻮﺗﯽﻣ"
+ kumul_khanate_events.12.a: "...ﺎﻫﻑﻼﺘﺋﺍ ﻦﯾﺮﺗﺱﺪﻘﻣﺎﻧ"
+
+ kumul_khanate_events.13.t: "ﮒﺮﻣ ﮏﯿﭘ"
+ kumul_khanate_events.13.d: "ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺎﺑ ﺱﺭﺎﺒﻟﻮﯾ ،ﺪﻧﺍﻪﺘﺷﺍﺩ ﺖﺤﺻ ﺕﺎﻌﯾﺎﺷ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ\nﯼﺭﺎﯿﺴﺑ ﯼﺍﺮﺑ ﻭﺍ ﺾﺤﻣ ﺭﻮﻀﺣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ ﻪﺘﺸﮔﺯﺎﺑ ﻑﻭﺮﻌﻣ\nﻪﺑ ﺱﺮﺗ ﺮﮕﯾﺩ ﺯﺎﺑﺮﺳ ﻥﺍﺭﺍﺰﻫ ﯽﻧﺎﻬﮔﺎﻧ ﺭﻮﻀﺣ ،ﺖﺳﺍ ﮎﺎﻨﺘﺸﺣﻭ ﯼﺮﮑﻓ\n.ﺖﺧﺍﺪﻧﺍ ﻪﻨﻬﮐ ﺮﻬﺷ ﻩﺮﺻﺎﺤﻣ ﺭﺩ ﻥﺎﮔﺩﺎﭘ ﻝﺩ\n\nﺭﺎﮐﺭﺍﻮﺳ ﺎﻫﺪﺻ .ﺪﺷ ﺭﺎﮐ ﻪﺑ ﺖﺳﺩ ﮓﻨﯿﮕﻧﻭﮊ ،ﺐﺷ ﻥﺪﯿﺳﺭ ﺍﺮﻓ ﺎﺑ\nﺭﺩ ﺎﻣﺍ ،ﺪﻧﺩﺮﺑ ﺵﺭﻮﯾ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﻪﺑ ﻦﯿﺸﺗﺁ ﯼﺍﻪﯿﺣﻭﺭ ﺎﺑ ﯽﻟﻮﻣﻮﮐ\nﻪﺘﺴﺑ ﺭﺎﺒﮔﺭ ﻪﺑ ﻦﯿﮕﻨﺳ ﯼﺎﻫﻢﺗﺎﺴﻣ ﻂﺳﻮﺗ ﻥﺩﺯ ﻢﻫ ﻪﺑ ﻢﺸﭼ ﮏﯾ\nﺭﺩ .ﺩﺮﮑﻧ ﻒﻗﻮﺘﻣ ﺍﺭ ﯽﮕﻨﺟ ﺭﻻﺎﺳ ﺮﻣﺍ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺪﺷ\nﻪﺑ ﻭ ﺩﺮﮐ ﻪﻠﻤﺣ ﻥﺎﮔﺩﺎﭘ ﻪﺑ ﺝﻮﻣ ﯽﭘ ﺭﺩ ﺝﻮﻣ ،ﺐﺷ ﮏﯾﺭﺎﺗ ﺕﺎﻋﺎﺳ\nﺎﺑ .ﻥﺎﻌﻓﺍﺪﻣ ﯼﺍﺮﺑ ﻦﯿﮕﻨﺳ ﺕﺎﻔﻠﺗ ﺎﺑ ﻪﺘﺒﻟﺍ ﺎﻣﺍ ،ﺪﺷ ﻊﻓﺩ ﺞﯾﺭﺪﺗ\nﻪﺑ ﺩﻮﺧ ﯼﺎﻫﮓﻨﻔﺗ ﻥﺩﺮﮐ ﺎﻫﺭ ﻪﺑ ﻉﻭﺮﺷ ﻥﺍﺩﺮﻣ ،ﺕﺎﻤﻬﻣ ﻥﺪﺷ ﻡﺎﻤﺗ\n.ﺪﻧﺪﯿﮕﻨﺟ ﯼﻭﺪﺑ ﻭ ﻪﺑﺎﺸﻣ ﯽﺗﺪﺷ ﺎﺑ ﻭ ﺪﻧﺩﺮﮐ ﻩﺰﯿﻧ ﻭ ﺮﯿﺸﻤﺷ ﻊﻔﻧ\n\nﺭﺩ .ﺖﺳﺍ ﺭﺎﯾ ﻥﺍﺮﯿﻟﺩ ﺎﺑ ﺖﺨﺑ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﻪﺑﺮﺿ ﻡﺎﺠﻧﺍﺮﺳ ﮓﻨﯿﮕﻧﻭﮊ ﻩﺪﺷﻪﺘﺴﺧ ﯼﺎﻫﻭﺮﯿﻧ ،ﺢﺒﺻ ﻪﯿﻟﻭﺍ ﺕﺎﻋﺎﺳ\nﻥﺍﻮﻨﻋ ﻪﺑ ﻪﻨﻬﮐ ﺮﻬﺷ .ﺪﻧﺩﺮﮐ ﺩﺭﺍﻭ ﻥﺎﮔﺩﺎﭘ ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﻪﺑ ﯽﻌﻃﺎﻗ\nﯽﺷﺯﺭﺍﺎﺑ ﺰﯿﭼ ﺮﻫ ﻭ ﺪﺷ ﻥﺎﺴﮑﯾ ﮎﺎﺧ ﺎﺑ ﺶﻧﺍﺯﺎﺑﺮﺳ ﻪﺑ ﯽﺷﺍﺩﺎﭘ\nﺩﺮﺒﻧ ﻦﯿﻨﭼ ﺯﺍ ﺲﭘ ﯽﺘﺣ .ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﻭﺍ ﺩﺍﺮﻓﺍ ﺖﺳﺩ ﻪﺑ ﻥﻮﻨﮐﺍ\nﺍﺭ ﺩﻮﺧ ﻩﺯﺭﺎﺒﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﻝﻮﻗ [?Root.GetLeader] ﻪﺑ ﮓﻨﯿﮕﻧﻭﮊ ،ﯼﺍﻪﻧﺎﯿﺸﺣﻭ\n،ﺪﻧﻮﺷ ﻪﻟ ﻢﺴﺗﻮﺑ ﺮﯾﺯ ﻥﺭﻮﺷ ﻦﯿﺟ ﯼﺎﻫﻭﺮﯿﻧ ﻦﯾﺮﺧﺁ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ\n.ﺪﻫﺩ ﻪﻣﺍﺩﺍ"
+ kumul_khanate_events.13.a: ".ﮎﺎﻨﺳﺮﺗ ﯼﻭﺮﯿﻧ ﮏﯾ"
+
+ kumul_khanate_events.15.t: "ﮒﺭﺰﺑ ﺭﺍﺮﻓ"
+ kumul_khanate_events.15.d: "ﻩﺩﺎﻣﺁ ﻪﺘﺷﺬﮔ ﻪﺘﻔﻫ ﺪﻨﭼ ﯽﻃ ﻪﮐ ﯼﺍﻪﺸﻘﻧ ،ﺢﺒﺻ ﻪﯿﻟﻭﺍ ﺕﺎﻋﺎﺳ ﺭﺩ\nﻂﺳﻮﺗ ﺕﺭﺎﺳﺍ ﻥﺎﻣﺯ ﺯﺍ ﻪﮐ ﻩﺎﺷ ﺮﯿﺼﻧ .ﺪﻣﺁﺭﺩ ﺍﺮﺟﺍ ﻪﺑ ،ﺩﻮﺑ ﻩﺪﺷ\nﺖﻣﻼﻋ ﺮﻈﺘﻨﻣ ﺩﻮﺧ ﻝﻮﻠﺳ ﺭﺩ ،ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﻥﺍﺪﻧﺯ ﺭﺩ ﻥﺭﻮﺷ ﻦﯿﺟ\nﻪﻬﭽﻬﭼ ﯼﺍﺪﺻ ،ﻥﺎﺒﻬﮕﻧ ﻦﯾﺮﺧﺁ ﺖﺸﭘ ﺭﺩ ﻥﺪﺷ ﻪﺘﺴﺑ ﺎﺑ .ﺪﻧﺎﻣ\nﺖﻣﻼﻋ ﻥﺎﻤﻫ ﻦﯾﺍ .ﺪﺷ ﺯﺍﺪﻧﺍﻦﯿﻨﻃ ﻝﺎﭽﻫﺎﯿﺳ ﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺍﻩﺪﻧﺮﭘ\nﻪﮐ ﺍﺭ ﺩﻮﺧ ﻝﻮﻠﺳ ﺭﺍﻮﯾﺩ ﯼﺎﻫﺮﺟﺁ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﺮﯿﺼﻧ ،ﻥﺁ ﺎﺑ .ﺩﻮﺑ\nﯽﻠﻧﻮﺗ ﻥﺁ ﺖﺸﭘ .ﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ ،ﺪﻧﺩﻮﺑ ﻩﺪﺷ ﻞﺷ ﺭﺎﮐ ﺎﻫﻪﺘﻔﻫ ﯽﻃ\n،ﻥﺁ ﻥﺎﯿﻣ ﺯﺍ ﻥﺪﯾﺰﺧ ﺯﺍ ﺲﭘ .ﺪﺷﯽﻣ ﯽﻬﺘﻨﻣ ﯼﺩﺍﺯﺁ ﯼﻮﺳ ﻪﺑ ﻪﮐ ﺩﻮﺑ\nﺎﻫﻥﺁ ﺯﺍ ﯽﮑﯾ .ﺪﺷ ﻭﺮﺑﻭﺭ ﺮﺳ ﺮﺑ ﯼﺎﻫﻞﻨﺷ ﺎﺑ ﮎﻮﮑﺸﻣ ﺩﺮﻣ ﻭﺩ ﺎﺑ\nﺍﺭ ﯽﺷﻮﭘﻝﺪﺒﻣ ﻪﻠﺠﻋ ﺎﺑ ﻭﺍ ﻭ ﺩﺮﮐ ﺕﺮﭘ ﺮﯿﺼﻧ ﻪﺑ ﺍﺭ ﯼﺮﮕﯾﺩ ﻞﻨﺷ\n[SIK.GetLeader] ﯽﻨﯿﺑ ﺮﯾﺯ ﺯﺍ ﺖﺳﺭﺩ ﺖﺴﻧﺍﻮﺗ ﺮﯿﺼﻧ ،ﺭﺎﮐ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﻦﺗ ﻪﺑ\n.ﺩﻮﺷ ﺝﺭﺎﺧ ﺍﻮﻬﯾﺩ ﺯﺍ\n\nﺩﻮﺟﻭ ﺎﺑ ﯽﺘﺣ ،ﺩﻮﺑ ﻩﺪﯿﺳﺭ ﻝﻮﻣﻮﮐ ﻪﺑ ﻞﺒﻗ ﺯﺍ ﺮﯿﺼﻧ ﺭﺍﺮﻓ ﺮﺒﺧ\nﻪﻠﺻﺎﻓ ﺎﺠﻧﺁ ﻪﺑ ﻥﺪﯿﺳﺭ ﺎﺗ ﺮﮕﯾﺩ ﺯﻭﺭ ﺪﻨﭼ ﺯﻮﻨﻫ ﺮﯿﺼﻧ ﻪﮑﻨﯾﺍ\nﺖﯾﻮﻘﺗ ﺍﺭ ﻪﯿﺣﻭﺭ ﻞﺒﻗ ﺯﺍ ﻭﺍ ﻪﻧﺎﻋﺎﺠﺷ ﺭﺍﺮﻓ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺷﺍﺩ\n.ﺩﻮﺑ ﻩﺩﺮﮐ"
+ kumul_khanate_events.15.a: ".ﯽﻟﺎﻋ"
+
+ kumul_khanate_events.16.t: "ﻩﺎﺷ ﺮﯿﺼﻧ ﺖﺸﮔﺯﺎﺑ"
+ kumul_khanate_events.16.d: "ﻪﺑ ﺪﻧﺩﻮﺑ ﺶﻓﺮﻃ ﻭﺩ ﺭﺩ ﻥﺎﺒﻬﮕﻧ ﻭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺮﯿﺼﻧ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\n.ﺪﻨﺘﺷﺍﺩ ﺭﻮﻀﺣ ﻡﺩﺮﻣ ﺯﺍ ﯽﻫﻮﺒﻧﺍ ﺖﯿﻌﻤﺟ ،ﺖﺸﮔﺯﺎﺑ ﻝﻮﻣﻮﮐ ﺮﻬﺷ\nﺮﻬﺷ ﺮﺳﺍﺮﺳ ﺭﺩ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ﯼﺩﺎﺷ ﯼﺎﻫﺩﺎﯾﺮﻓ ،ﻭﺍ ﺭﻮﺒﻋ ﻡﺎﮕﻨﻫ\n.ﺕﺎﺒﺛﯽﺑ ﺭﺎﮔﺯﻭﺭ ﻦﯾﺍ ﺭﺩ ﺕﺎﺒﺛ ﺯﺍ ﯼﺩﺎﻤﻧ ؛ﺪﺷ ﺯﺍﺪﻧﺍﻦﯿﻨﻃ\nﯽﻠﺒﻗ ﻦﺸﺟ ﺯﺍ ﻪﮐ ﯽﻨﺸﺟ ،ﺪﺷ ﺎﭘﺮﺑ ﯽﻨﺸﺟ ،ﺖﺸﮔﺯﺎﺑ ﻭﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﺯﺍ ،ﺩﺮﮐ ﻮﮕﺘﻔﮔ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﺎﺑ ﺮﯿﺼﻧ .ﺩﻮﺑ ﺮﺗﺮﻄﺧﻢﮐ ﺮﯿﺼﻧ\nﮓﻨﺟ ﺮﯿﺧﺍ ﺕﺎﻗﺎﻔﺗﺍ ﻡﺎﻤﺗ ﻥﺎﯾﺮﺟ ﺭﺩ ﻭ ﺩﻮﻤﻧ ﺮﮑﺸﺗ ﻭﺍ ﺕﺎﻣﺪﺧ\nﺮﮑﺸﺗ ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ،ﺩﺮﮐ ﯽﻧﺍﺮﻨﺨﺳ ﻭﺍ ،ﻥﺁ ﺯﺍ ﺲﭘ .ﺖﻓﺮﮔ ﺭﺍﺮﻗ\nﺍﻮﻬﯾﺩ ﻥﺎﻤﻟﺎﻇ ﻪﯿﻠﻋ ﻩﺯﺭﺎﺒﻣ ﻪﺑ ﻪﮐ ﺩﺮﮐ ﺐﯿﻏﺮﺗ ﺍﺭ ﻪﻤﻫ ﻭ ﺩﻮﻤﻧ\n.ﺪﻨﻫﺩ ﻪﻣﺍﺩﺍ"
+ kumul_khanate_events.16.a: ".ﺪﯾﺪﻣﺁ ﺵﻮﺧ"
+
+ kumul_khanate_events.17.t: "!ﺖﺳﺍ ﻩﺩﺮﻣ ﺮﯿﺼﻧ"
+ kumul_khanate_events.17.d: "ﻩﺩﺎﻣﺁ ﻪﺘﺷﺬﮔ ﻪﺘﻔﻫ ﺪﻨﭼ ﯽﻃ ﻪﮐ ﯼﺍﻪﺸﻘﻧ ،ﺢﺒﺻ ﻪﯿﻟﻭﺍ ﺕﺎﻋﺎﺳ ﺭﺩ\nﻂﺳﻮﺗ ﺕﺭﺎﺳﺍ ﻥﺎﻣﺯ ﺯﺍ ﻪﮐ ﻩﺎﺷ ﺮﯿﺼﻧ .ﺪﻣﺁﺭﺩ ﺍﺮﺟﺍ ﻪﺑ ،ﺩﻮﺑ ﻩﺪﺷ\nﺖﻣﻼﻋ ﺮﻈﺘﻨﻣ ﺩﻮﺧ ﻝﻮﻠﺳ ﺭﺩ ،ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﻥﺍﺪﻧﺯ ﺭﺩ ﻥﺭﻮﺷ ﻦﯿﺟ\nﻪﻬﭽﻬﭼ ﯼﺍﺪﺻ ،ﻥﺎﺒﻬﮕﻧ ﻦﯾﺮﺧﺁ ﺖﺸﭘ ﺭﺩ ﻥﺪﺷ ﻪﺘﺴﺑ ﺎﺑ .ﺪﻧﺎﻣ\nﺖﻣﻼﻋ ﻥﺎﻤﻫ ﻦﯾﺍ .ﺪﺷ ﺯﺍﺪﻧﺍﻦﯿﻨﻃ ﻝﺎﭽﻫﺎﯿﺳ ﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺍﻩﺪﻧﺮﭘ\nﻪﮐ ﺍﺭ ﺩﻮﺧ ﻝﻮﻠﺳ ﺭﺍﻮﯾﺩ ﯼﺎﻫﺮﺟﺁ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﺮﯿﺼﻧ ،ﻥﺁ ﺎﺑ .ﺩﻮﺑ\nﯽﻠﻧﻮﺗ ﻥﺁ ﺖﺸﭘ .ﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ ،ﺪﻧﺩﻮﺑ ﻩﺪﺷ ﻞﺷ ﺭﺎﮐ ﺎﻫﻪﺘﻔﻫ ﯽﻃ\n،ﻥﺁ ﻥﺎﯿﻣ ﺯﺍ ﻥﺪﯾﺰﺧ ﺯﺍ ﺲﭘ .ﺪﺷﯽﻣ ﯽﻬﺘﻨﻣ ﯼﺩﺍﺯﺁ ﯼﻮﺳ ﻪﺑ ﻪﮐ ﺩﻮﺑ\nﺪﯿﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﺷ ﻭﺮﺑﻭﺭ ﺮﺳ ﺮﺑ ﯼﺎﻫﻞﻨﺷ ﺎﺑ ﮎﻮﮑﺸﻣ ﺩﺮﻣ ﻭﺩ ﺎﺑ\nﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻩﺮﻬﭼ ﺎﻫﻥﺁ ﻪﮑﻨﯾﺍ ﺎﺗ ﺩﻭﺭﯽﻣ ﺶﯿﭘ ﻪﺸﻘﻧ ﻖﺒﻃ ﺰﯿﭼ ﻪﻤﻫ\nﻪﺑ ﮏﻤﮐ ﯼﺍﺮﺑ ﻪﮐ ﺪﻧﺩﻮﺒﻧ ﺮﯿﺼﻧ ﻥﺍﺭﻮﻣﺄﻣ ﺎﻫﻦﯾﺍ .ﺪﻧﺩﺍﺩ ﻥﺎﺸﻧ\nﺯﺍ ﯽﮑﯾ ،ﻊﯾﺮﺳ ﺖﮐﺮﺣ ﮏﯾ ﺎﺑ .ﺪﻨﺷﺎﺑ ﻩﺪﺷ ﻩﺩﺎﺘﺳﺮﻓ ﻭﺍ ﺭﺍﺮﻓ\nﺮﯿﺼﻧ ﺮﺳ ﻪﺑ ﻭ ﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ ﺩﻮﺧ ﺖﮐ ﺮﯾﺯ ﺯﺍ ﺍﺭ ﯼﺍﻪﭽﻧﺎﭙﺗ ﻥﺍﺩﺮﻣ\n.ﺖﺸﮐ ﺍﺭ ﻭﺍ ﻭ ﺩﺮﮐ ﮏﯿﻠﺷ ﻩﺎﺷ\n\nﻥﺍﺭﻮﻣﺄﻣ ﺯﺍ ﯽﮑﯾ ﻪﮑﻧﺁ ﺯﺍ ﺲﭘ ،ﺪﯿﺳﺭ ﺎﻣ ﻪﺑ ﺢﺒﺻ ﺯﻭﺮﻣﺍ ﺮﺒﺧ ﻦﯾﺍ\nﺯﺍ ﻦﺘﻓﺭ ﻮﻟ ﺯﺍ ﺲﭘ ،ﺪﻨﮐ ﮏﻤﮐ ﻭﺍ ﺭﺍﺮﻓ ﻪﺑ ﺖﺷﺍﺩ ﯽﻌﺳ ﻪﮐ ﺮﯿﺼﻧ\n.ﺖﺨﯾﺮﮔ ﺍﻮﻬﯾﺩ"
+ kumul_khanate_events.17.a: "!ﺎﻫﻥﺁ ﻪﺑ ﺖﻨﻌﻟ"
+
+ kumul_khanate_events.18.t: "ﺖﺳﺍ ﻩﺩﺮﻣ ﺮﯿﺼﻧ"
+ kumul_khanate_events.18.d: "ﻩﺩﺎﻣﺁ ﻪﺘﺷﺬﮔ ﻪﺘﻔﻫ ﺪﻨﭼ ﯽﻃ ﻪﮐ ﯼﺍﻪﺸﻘﻧ ،ﺢﺒﺻ ﻪﯿﻟﻭﺍ ﺕﺎﻋﺎﺳ ﺭﺩ\nﺭﺩ ﺎﻣ ﺕﺭﺎﺳﺍ ﻥﺎﻣﺯ ﺯﺍ ﻪﮐ ﻩﺎﺷ ﺮﯿﺼﻧ .ﺪﻣﺁﺭﺩ ﺍﺮﺟﺍ ﻪﺑ ،ﺩﻮﺑ ﻩﺪﺷ\nﻪﺘﺴﺑ ﺎﺑ .ﺪﻧﺎﻣ ﺖﻣﻼﻋ ﺮﻈﺘﻨﻣ ﺩﻮﺧ ﻝﻮﻠﺳ ﺭﺩ ،ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﻥﺍﺪﻧﺯ\nﺮﺳﺍﺮﺳ ﺭﺩ ﯼﺍﻩﺪﻧﺮﭘ ﻪﻬﭽﻬﭼ ﯼﺍﺪﺻ ،ﻥﺎﺒﻬﮕﻧ ﻦﯾﺮﺧﺁ ﺖﺸﭘ ﺭﺩ ﻥﺪﺷ\nﺮﯿﺼﻧ ،ﻥﺁ ﺎﺑ .ﺩﻮﺑ ﺖﻣﻼﻋ ﻥﺎﻤﻫ ﻦﯾﺍ .ﺪﺷ ﺯﺍﺪﻧﺍﻦﯿﻨﻃ ﻝﺎﭽﻫﺎﯿﺳ\nﻞﺷ ﺭﺎﮐ ﺎﻫﻪﺘﻔﻫ ﯽﻃ ﻪﮐ ﺍﺭ ﺩﻮﺧ ﻝﻮﻠﺳ ﺭﺍﻮﯾﺩ ﯼﺎﻫﺮﺟﺁ ﺯﺍ ﯼﺩﺍﺪﻌﺗ\nﯼﺩﺍﺯﺁ ﯼﻮﺳ ﻪﺑ ﻪﮐ ﺩﻮﺑ ﯽﻠﻧﻮﺗ ﻥﺁ ﺖﺸﭘ .ﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ ،ﺪﻧﺩﻮﺑ ﻩﺪﺷ\nﺎﺑ ﮎﻮﮑﺸﻣ ﺩﺮﻣ ﻭﺩ ﺎﺑ ،ﻥﺁ ﻥﺎﯿﻣ ﺯﺍ ﻥﺪﯾﺰﺧ ﺯﺍ ﺲﭘ .ﺪﺷﯽﻣ ﯽﻬﺘﻨﻣ\nﺵﺩﻮﺧ ﻥﺍﺭﻮﻣﺄﻣ ﺖﺷﺍﺩ ﺭﺎﻈﺘﻧﺍ ﺮﯿﺼﻧ ﻪﮐ ﺪﺷ ﻭﺮﺑﻭﺭ ﺮﺳ ﺮﺑ ﯼﺎﻫﻞﻨﺷ\nﺯﺍ ﺶﯿﭘ ﺯﻭﺭ ﺪﻨﭼ ﻪﺸﻘﻧ ﺯﺍ ﻢﯿﺘﺴﻧﺍﻮﺗ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﺷﺎﺑ\nﺭﺩ ﺍﺭ ﺩﻮﺧ ﻥﺍﺭﻮﻣﺄﻣ ﺖﺴﻧﺍﻮﺗ [SIK.GetLeader] ﻦﯾﺍﺮﺑﺎﻨﺑ ،ﻢﯾﻮﺷ ﻊﻠﻄﻣ ﺍﺮﺟﺍ\nﻖﺒﻃ .ﺪﻧﻭﺮﺑ ﺮﯿﺼﻧ ﻝﺎﺒﻘﺘﺳﺍ ﻪﺑ ﺭﺍﺮﻓ ﻡﺎﮕﻨﻫ ﺎﺗ ﺪﻨﮐ ﺮﻘﺘﺴﻣ ﺎﺠﻧﺁ\nﻪﺑ ﻭ ﺩﺮﮐ ﮏﯿﻠﺷ ﺮﯿﺼﻧ ﺮﺳ ﻪﺑ ﻥﺍﺭﻮﻣﺄﻣ ﺯﺍ ﯽﮑﯾ ،ﺭﻮﺘﺳﺩ\n.ﺩﺍﺩ ﻥﺎﯾﺎﭘ ﺶﯾﺎﻫﺮﺳﺩﺭﺩ"
+ kumul_khanate_events.18.a: ".ﻢﯾﺪﺷ ﺹﻼﺧ / ﺪﺷ ﻢﮐ ﺵﺮﺷ"
+
+ kumul_khanate_events.19.t: "ﻝﻮﻣﻮﮐ ﺪﯾﺪﺟ ﺮﺒﻫﺭ"
+ kumul_khanate_events.19.d: "ﻪﻠﺴﻠﺳ ﻪﮐ ﺖﺳﺍ ﻥﺁ ﺖﻗﻭ ،ﺍﻮﻬﯾﺩ ﺭﺩ ﻩﺎﺷ ﺮﯿﺼﻧ ﮏﯾﮊﺍﺮﺗ ﮒﺮﻣ ﺯﺍ ﺲﭘ\n،ﻩﺎﺷ ﺮﯿﺸﺑ ،ﺮﯿﺼﻧ ﺮﺴﭘ ﻪﭼﺮﮔﺍ .ﺪﺑﺎﯾ ﻪﻣﺍﺩﺍ ﯽﻨﯿﺸﻧﺎﺟ ﺐﺗﺍﺮﻣ\nﻝﻮﻣﻮﮐ ﻥﺎﺧ ﻡﺎﻘﻣ ﻪﺑ ﺖﺳﺍ ﺭﺍﺮﻗ ﺎﻣﺍ ،ﺖﺳﺍ ﻥﺍﻮﺟ ﺭﺎﯿﺴﺑ ﺯﻮﻨﻫ\nﺎﺗ ﺱﺭﺎﺒﻟﻮﯾ ،ﻭﺍ ﻢﮐ ﻦﺳ ﻞﯿﻟﺩ ﻪﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﺑﺎﯾ ﺎﻘﺗﺭﺍ\nﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﺳﺮﺑ ﯽﻧﻮﻧﺎﻗ ﻦﺳ ﻪﺑ ﺮﯿﺸﺑ ﻪﮐ ﯽﻧﺎﻣﺯ\nﺵﺭﺪﭘ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﻢﻏ ﺭﺩ ﺯﻮﻨﻫ ﺮﯿﺸﺑ ﻪﭼﺮﮔﺍ .ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ\nﺍﺮﯾﺯ ،ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﻥﺩﺮﮐ ﻒﻠﺗ ﯼﺍﺮﺑ ﯽﺘﻗﻭ ﺎﻣﺍ ،ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ\n.ﺩﻮﺷﯽﻣ ﻍﺍﺩ ﺶﯿﭘ ﺯﺍ ﺶﯿﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﮓﻨﺟ"
+ kumul_khanate_events.19.a: "!ﺪﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ ﻝﻮﻣﻮﮐ ﺮﺑ ﻩﺎﺷ ﺮﯿﺸﺑ"
+
+ kumul_khanate_events.20.t: "؟ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻩﺎﺷ ﺮﯿﺼﻧ ﺎﺑ"
+ kumul_khanate_events.20.d: "ﺭﺩ ﯽﺸﺳﺮﭘ ،ﺎﻣ ﻪﺑ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﮓﻨﺟ ﻡﻼﻋﺍ ﺯﺍ ﺲﭘ ﻪﺘﻔﻫ ﺪﻨﭼ\nﺭﺩ ﯽﻟﻮﻠﺳ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﺡﺮﻄﻣ ﻩﺎﺷ ﺮﯿﺼﻧ ﺩﺭﻮﻣ\nﺩﻮﺧ ﻝﺎﭽﻫﺎﯿﺳ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻭﺍ ﻪﭼﺮﮔﺍ .ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﺍﻮﻬﯾﺩ\nﺵﻼﺗ ﺯﺍ ﻪﮐ ﻩﺪﯿﭽﯿﭘ ﺍﻮﻬﯾﺩ ﺭﺩ ﯽﺗﺎﻌﯾﺎﺷ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ\nﺮﯿﺼﻧ ﺖﺸﮔﺯﺎﺑ .ﺩﺭﺍﺩ ﺖﯾﺎﮑﺣ ﺭﺍﺮﻓ ﯼﺍﺮﺑ ﻩﺎﺷ ﺮﯿﺼﻧ ﻉﻮﻗﻮﻟﺍﺐﯾﺮﻗ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻨﮐﯽﻣ ﺖﯾﻮﻘﺗ ﺕﺪﺷ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﻪﯿﺣﻭﺭ ﻝﻮﻣﻮﮐ ﻪﺑ\n،ﻦﯿﻨﭽﻤﻫ .ﺪﻨﮐ ﺪﯿﻣﺍﺎﻧ ﺍﺭ ﺎﻫﻥﺁ ﺪﻧﺍﻮﺗﯽﻣ ﺎﻬﻨﺗ ﺶﮔﺮﻣ ﺮﺒﺧ ﻥﺪﯿﻨﺷ\nﯼﺍﺮﺑ ﻩﺩﺎﻣﺁﺎﻧ ﯽﻧﺍﻮﺟﻮﻧ ﻪﮐ ﺍﺭ ﻩﺎﺷ ﺮﯿﺸﺑ ﺵﺮﺴﭘ ،ﺮﯿﺼﻧ ﮒﺮﻣ\nﺮﺳ ﻪﺑ ﻪﻟﻮﻠﮔ ﮏﯾ ﮏﯿﻠﺷ .ﺪﻧﺎﺸﻧﯽﻣ ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﺮﺑ ،ﺖﺳﺍ ﺖﻣﻮﮑﺣ\n.ﺪﻨﮐ ﯽﻧﺎﯾﺎﺷ ﮏﻤﮐ ﮓﻨﺟ ﻦﯾﺍ ﺭﺩ ﺎﻣ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﺮﯿﺼﻧ"
+ kumul_khanate_events.20.a: ".ﺪﯿﺸﮑﺑ ﺍﺭ ﻭﺍ ﻥﻻﺍ ﻦﯿﻤﻫ .ﺪﯿﺸﮑﺑ ﺍﺭ ﻭﺍ"
+ kumul_khanate_events.20.b: ".ﺪﻧﺎﻤﺑ ﺶﻟﻮﻠﺳ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﻭﺍ"
+
+ kumul_khanate_events.21.t: "ﺪﻨﮐﯽﻣ ﮎﺮﺗ ﺍﺭ ﻮﺴﻧﺎﮔ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ"
+ kumul_khanate_events.21.d: "ﻥﺎﺘﺳﺍ ،ﻥﺎﺷﻮﻓ ﺎﻣ ﺵﺭﺎﮑﻤﻫ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ\nﺕﺎﻌﯾﺎﺷ ﯽﺧﺮﺑ .ﺪﻧﺍﻩﺩﺮﮐ ﮎﺮﺗ ﻥﺎﺸﯾﺎﻫﺶﺗﺭﺍ ﻩﺍﺮﻤﻫ ﻪﺑ ﺍﺭ ﻮﺴﻧﺎﮔ\nﻭﺍ ﺎﺑ ،ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ،ﯽﻟﻮﻣﻮﮐ ﻝﺍﺮﻧﮊ ﻪﮐ ﺖﺳﺍ ﻥﺁ ﺯﺍ ﯽﮐﺎﺣ\nﺪﻫﺍﻮﺧ ﺥﺭ ﯼﺩﻭﺯ ﻪﺑ ﻪﮐ ﻝﻮﻣﻮﮐ ﺵﺭﻮﺷ ﻪﺑ ﻭﺍ ﺪﯾﺎﺷ ﻭ ﻩﺩﺮﮐ ﺭﺍﺪﯾﺩ\n،ﻝﻮﻣﻮﮐ ﺵﺭﻮﺷ ﺯﺎﻏﺁ ﺎﺑ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ﻥﻮﻨﮐﺍ .ﺩﺪﻧﻮﯿﭙﺑ ،ﺩﺍﺩ\nﻭﺮﻤﻠﻗ ﺭﺩ ﮓﻨﯿﮕﻧﻭﮊ ﯼﺎﻫﻭﺮﯿﻧ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺪﺷ ﻖﻘﺤﻣ ﺮﻣﺍ ﻦﯾﺍ\n.ﺪﻧﺍﻩﺪﺷ ﻩﺪﯾﺩ ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ kumul_khanate_events.21.a: "!ﺪﻨﻨﮐﯽﻣ ﯽﻧﺎﻣﺩﺎﺷ ﻮﺴﻧﺎﮔ ﻡﺩﺮﻣ"
+
+ kumul_khanate_events.22.t: "ﻩﺎﺷ ﺮﯿﺼﻧ ﻡﺍﺪﻋﺍ"
+ kumul_khanate_events.22.d: "ﯽﮑﯾﺩﺰﻧ ﺭﺩ ﯽﺘﯿﻌﻤﺟ ،ﺍﻮﻬﯾﺩ ﺯﺍﺮﻓ ﺮﺑ ﻡﺩﻩﺪﯿﭙﺳ ﻥﺪﯿﻣﺩ ﺎﺑ\n،ﺶﻧﺍﺭﺍﺩﺎﻓﻭ ﺯﺍ ﯽﺧﺮﺑ ﻭ ﻦﯿﺟ .ﺪﻧﺪﻣﺁ ﺩﺮﮔ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ﻥﺎﻤﺘﺧﺎﺳ\nﺎﻫﻪﻠﭘ ﯼﻻﺎﺑ ﺮﺑ ،ﻦﯿﻟﻪﯿﺷ ﮓﻧﻮﻟ ،ﯽﻣﺎﻫ ﻖﺑﺎﺳ ﻢﻈﻋﺍ ﺮﯾﺯﻭ ﻪﻠﻤﺟ ﺯﺍ\nﻩﺎﺷ ﺮﯿﺼﻧ ﻥﺪﺷ ﻩﺪﯿﺸﮐ ﺎﺑ ،ﻪﻘﯿﻗﺩ ﺪﻨﭼ ﺯﺍ ﺲﭘ .ﺪﻧﺩﻮﺑ ﻩﺩﺎﺘﺴﯾﺍ\nﻭ ﺖﯿﻌﻤﺟ ﻥﺎﯿﻣ ﺯﺍ ﺖﺷﺍﺩ ﻦﺗ ﻪﺑ ﻥﺍﺪﻧﺯ ﺱﺎﺒﻟ ﺯﻮﻨﻫ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻭ ﺩﺎﯾﺮﻓ ﻪﺑ ﻉﻭﺮﺷ ﺖﯿﻌﻤﺟ ،ﻦﯿﺟ ﯼﻮﺳ ﻪﺑ ﺎﻫﻪﻠﭘ ﺯﺍ ﻭﺍ ﻥﺩﺮﺑ ﻻﺎﺑ\nﺯﺍ ﺖﺳﺩ ﺎﺑ ﻦﯿﺟ ﻭ ﺪﺷ ﻩﺩﺭﻭﺁﺭﺩ ﻮﻧﺍﺯ ﻪﺑ ﺮﯿﺼﻧ .ﺪﻧﺩﺮﮐ ﻥﺪﯿﺸﮐ ﻮﻫ\n.ﺪﻨﻨﮐ ﺕﻮﮑﺳ ﺖﺳﺍﻮﺧ ﺖﯿﻌﻤﺟ\n\nﻡﺮﺟ ﻪﺑ ﺍﺭ ﻮﺗ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺍﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﻩﺎﺷ ﺮﯿﺼﻧ\"\nﺎﯾﺁ .ﺖﺳﺍ ﮒﺮﻣ ﻡﺮﺟ ﻦﯾﺍ ﺕﺍﺯﺎﺠﻣ .ﻢﻧﺍﺩﯽﻣ ﺮﺼﻘﻣ ﺵﺭﻮﺷ ﻭ ﺖﻧﺎﯿﺧ\n\"؟ﯼﺭﺍﺩ ﯼﺮﺧﺁ ﻑﺮﺣ\n\n\".ﺪﺳﺭﯽﻣ ﻥﺎﯾﺎﭘ ﻪﺑ ﻮﺗ ﺖﻣﻮﮑﺣ ،ﻦﯿﺟ ،ﻪﻟﻮﻠﮔ ﻦﯾﺍ ﺎﺑ\"\n\nﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ ﺩﻮﺧ ﻞﻨﺷ ﺮﯾﺯ ﺯﺍ ﺍﺭ ﯼﺍﻪﭽﻧﺎﭙﺗ ﻦﯿﺟ ،ﺭﺎﺘﻔﮔ ﻦﯾﺍ ﺎﺑ\nﺮﺑ ﺮﯿﺼﻧ ﻥﺎﺟﯽﺑ ﺮﮑﯿﭘ ﻥﺩﺎﺘﻓﺍ ﺎﺑ .ﺩﺮﮐ ﮏﯿﻠﺷ ﺮﯿﺼﻧ ﺮﺳ ﺖﺸﭘ ﻪﺑ ﻭ\n.ﺪﻧﺪﯿﺸﮐ ﺍﺭﻮﻫ ﺖﯿﻌﻤﺟ ،ﯽﮕﻨﺳ ﻒﮐ ﯼﻭﺭ"
+ kumul_khanate_events.22.a: ".ﻦﺋﺎﺧ ﮏﯾ ﮒﺮﻣ"
+
+ kumul_khanate_events.23.t: "ﻩﺎﺷ ﺮﯿﺼﻧ ﻡﺍﺪﻋﺍ"
+ kumul_khanate_events.23.d: "ﯽﮑﯾﺩﺰﻧ ﺭﺩ ﯽﺘﯿﻌﻤﺟ ،ﺍﻮﻬﯾﺩ ﺯﺍﺮﻓ ﺮﺑ ﻡﺩﻩﺪﯿﭙﺳ ﻥﺪﯿﻣﺩ ﺎﺑ\n،ﺶﻧﺍﺭﺍﺩﺎﻓﻭ ﺯﺍ ﯽﺧﺮﺑ ﻭ ﻦﯿﺟ .ﺪﻧﺪﻣﺁ ﺩﺮﮔ ﯼﺭﺍﺪﻧﺎﻣﺮﻓ ﻥﺎﻤﺘﺧﺎﺳ\nﺎﻫﻪﻠﭘ ﯼﻻﺎﺑ ﺮﺑ ،ﻦﯿﻟﻪﯿﺷ ﮓﻧﻮﻟ ،ﯽﻣﺎﻫ ﻖﺑﺎﺳ ﻢﻈﻋﺍ ﺮﯾﺯﻭ ﻪﻠﻤﺟ ﺯﺍ\nﻩﺎﺷ ﺮﯿﺼﻧ ﻥﺪﺷ ﻩﺪﯿﺸﮐ ﺎﺑ ،ﻪﻘﯿﻗﺩ ﺪﻨﭼ ﺯﺍ ﺲﭘ .ﺪﻧﺩﻮﺑ ﻩﺩﺎﺘﺴﯾﺍ\nﻭ ﺖﯿﻌﻤﺟ ﻥﺎﯿﻣ ﺯﺍ ﺖﺷﺍﺩ ﻦﺗ ﻪﺑ ﻥﺍﺪﻧﺯ ﺱﺎﺒﻟ ﺯﻮﻨﻫ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻭ ﺩﺎﯾﺮﻓ ﻪﺑ ﻉﻭﺮﺷ ﺖﯿﻌﻤﺟ ،ﻦﯿﺟ ﯼﻮﺳ ﻪﺑ ﺎﻫﻪﻠﭘ ﺯﺍ ﻭﺍ ﻥﺩﺮﺑ ﻻﺎﺑ\nﺯﺍ ﺖﺳﺩ ﺎﺑ ﻦﯿﺟ ﻭ ﺪﺷ ﻩﺩﺭﻭﺁﺭﺩ ﻮﻧﺍﺯ ﻪﺑ ﺮﯿﺼﻧ .ﺪﻧﺩﺮﮐ ﻥﺪﯿﺸﮐ ﻮﻫ\n.ﺪﻨﻨﮐ ﺕﻮﮑﺳ ﺖﺳﺍﻮﺧ ﺖﯿﻌﻤﺟ\n\nﻡﺮﺟ ﻪﺑ ﺍﺭ ﻮﺗ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺍﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ ﻪﺑ ،ﻩﺎﺷ ﺮﯿﺼﻧ\"\nﺎﯾﺁ .ﺖﺳﺍ ﮒﺮﻣ ﻡﺮﺟ ﻦﯾﺍ ﺕﺍﺯﺎﺠﻣ .ﻢﻧﺍﺩﯽﻣ ﺮﺼﻘﻣ ﺵﺭﻮﺷ ﻭ ﺖﻧﺎﯿﺧ\n\"؟ﯼﺭﺍﺩ ﯼﺮﺧﺁ ﻑﺮﺣ\n\n\".ﺪﺳﺭﯽﻣ ﻥﺎﯾﺎﭘ ﻪﺑ ﻮﺗ ﺖﻣﻮﮑﺣ ،ﻦﯿﺟ ،ﻪﻟﻮﻠﮔ ﻦﯾﺍ ﺎﺑ\"\n\nﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ ﺩﻮﺧ ﻞﻨﺷ ﺮﯾﺯ ﺯﺍ ﺍﺭ ﯼﺍﻪﭽﻧﺎﭙﺗ ﻦﯿﺟ ،ﺭﺎﺘﻔﮔ ﻦﯾﺍ ﺎﺑ\nﺮﺑ ﺮﯿﺼﻧ ﻥﺎﺟﯽﺑ ﺮﮑﯿﭘ ﻥﺩﺎﺘﻓﺍ ﺎﺑ .ﺩﺮﮐ ﮏﯿﻠﺷ ﺮﯿﺼﻧ ﺮﺳ ﺖﺸﭘ ﻪﺑ ﻭ\nﺍﻮﻬﯾﺩ ﺭﺩ ﺎﻣ ﺭﻮﻣﺄﻣ ﯽﺘﻗﻭ .ﺪﻧﺪﯿﺸﮐ ﺍﺭﻮﻫ ﺖﯿﻌﻤﺟ ،ﯽﮕﻨﺳ ﻒﮐ ﯼﻭﺭ\nﺭﻮﺸﮐ ﻩﻭﺪﻧﺍ ﻭ ﻢﻏ ﻭ ﺪﺷ ﺶﺨﭘ ﺖﻋﺮﺳ ﻪﺑ ،ﺩﺍﺩ ﺎﻣ ﻪﺑ ﺍﺭ ﺮﺒﺧ ﻦﯾﺍ\n.ﺖﻓﺮﮔ ﺍﺮﻓ ﺍﺭ"
+ kumul_khanate_events.23.a: ".ﻪﻌﺟﺎﻓ ﮏﯾ"
+
+ kumul_khanate_events.26.t: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﯼﺯﻭﺮﯿﭘ"
+ kumul_khanate_events.26.d: "ﻢﻫ ﻭ ﺭﻭﺮﺷ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ ﺎﺑ ﻢﻫ ﻥﺪﯿﮕﻨﺟ ﺎﻫﻩﺎﻣ ﺯﺍ ﺲﭘ ،ﻡﺎﺠﻧﺍﺮﺳ\nﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﺑ ﺍﺭ ﻢﻈﻧ ﻢﯿﺘﺴﻧﺍﻮﺗ ،ﯽﺷﺭﻮﺷ ﯼﺎﻫﺭﻮﻐﯾﻭﺍ ﺎﺑ\nﻪﺑ ﺍﺭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻝﺮﺘﻨﮐ ﻪﮐ ﻥﻮﻨﮐﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ\nﮏﯾ ﺯﺍ ﺎﻣ .ﻢﯿﻨﮐ ﻆﻔﺣ ﺍﺭ ﻥﺁ ﺎﺗ ﻢﯿﻨﮐ ﺵﻼﺗ ﺪﯾﺎﺑ ،ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ\nﻭ ﻊﯿﺳﻭ ﯼﺍﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ،ﺮﻬﺷ ﮏﯾ ﺎﻬﻨﺗ ﺭﺩ ﮏﭼﻮﮐ ﻩﺭﺍﺩﺍ\n،ﻦﯾﺍ ﺎﻬﻨﺗ ﻪﻧ .ﻢﯾﺍﻩﺪﯿﺳﺭ ﻝﻮﻣﻮﮐ ﺩﻮﺧ ﺯﺍ ﺮﺗﺖﯿﻌﻤﺟﺮﭘ ﺭﺎﯿﺴﺑ\n.ﺪﻨﻨﮐ ﮏﻤﮐ ﺎﻣ ﻪﺑ ﺪﻨﻫﺍﻮﺧﯽﻣ ﻪﮐ ﻢﯿﺷﺎﺑ ﯽﻧﺎﺴﮐ ﺐﻗﺍﺮﻣ ﺪﯾﺎﺑ ﻪﮑﻠﺑ\nﺏﺎﺼﻗ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻢﻫ ﻭ ،ﺭﻮﻐﯾﻭﺍ ﯽﻣﺎﻈﻧ ﺮﺒﻫﺭ ،ﺽﺎﯿﻧﻪﺟﻮﺧ ﻢﻫ\nﻪﮐ ﺖﺴﯿﻧ ﺺﺨﺸﻣ ﺪﻨﭼﺮﻫ ،ﺪﻧﺍﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺍﺭ ﺩﻮﺧ ﮏﻤﮐ ،ﻮﺴﻧﺎﮔ\nﻊﻓﺎﻨﻣ ﯼﺍﺮﺑ ﺎﻓﺮﺻ ﺎﯾ ﺪﻨﻨﮐﯽﻣ ﮏﻤﮐ ﻡﺩﺮﻣ ﺮﯿﺧ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﺎﯾﺁ\nﺪﻨﻫﺍﻮﺧ ﺎﻣ ﺖﻟﻭﺩ ﺭﺩ ﯼﺩﺎﯾﺯ ﺫﻮﻔﻧ ﺰﯿﻧ ﻥﺎﻫ ﯼﺎﻫﯽﻨﯿﭼ .ﺩﻮﺧ ﯽﺼﺨﺷ\nﺕﺍﺮﮐﻭﺭﻮﺑ ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﻪﮑﻨﯾﺍ ﺮﺑ ﯽﻨﺒﻣ ﯽﯾﺎﻫﻪﻣﺰﻣﺯ ﺎﺑ ،ﺖﺷﺍﺩ\nﻩﺩﺮﻣ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺡﺎﻨﺟ ﺭﺩ ﺶﺗﺎﻣﺍﺪﻗﺍ ﺯﺍ ﺲﭘ ﺪﺷﯽﻣ ﺭﻮﺼﺗ ﻪﮐ ﯽﻧﺎﻫ\nﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﻩﻭﺮﮔ ﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺪﺷﺎﺑ ﻩﺪﻧﺯ ﺯﻮﻨﻫ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﺖﺳﺍ\nﺪﺣ ﺯﺍ ﺶﯿﺑ ﺫﻮﻔﻧ ﻩﺯﺎﺟﺍ ﻪﮐ ﻢﯾﻮﺷ ﻦﺌﻤﻄﻣ ﺪﯾﺎﺑ ﺎﻣﺍ ،ﺪﻨﻨﮐ ﮏﻤﮐ\nﺮﻤﻋ ﻪﺑ ﺪﻨﻨﮐ ﺵﻼﺗ ﯽﺘﺣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﻧﺮﮔﻭ ،ﻢﯿﻫﺩﯽﻤﻧ ﺎﻫﻥﺁ ﻪﺑ\n.ﺪﻨﻫﺩ ﻥﺎﯾﺎﭘ ﺕﺎﻧﺎﺧ"
+ kumul_khanate_events.26.a: ".ﯽﻟﺎﻋ"
+
+ kumul_khanate_events.27.t: "[KUM.GetLeader] ﻢﯿﻤﺼﺗ"
+ kumul_khanate_events.27.d: "ﺪﺼﻗ ﻪﮐ ﯽﻧﺎﺴﮐ ﺕﺍﺪﯾﺪﻬﺗ ﺮﺑﺍﺮﺑ ﺭﺩ ﺕﺎﻧﺎﺧ ﺭﺩ ﺕﺭﺪﻗ ﺖﯿﺒﺜﺗ ﺎﺑ\nﻪﺑ .ﻢﯿﻨﮐ ﻩﺎﮕﻧ ﻩﺪﻨﯾﺁ ﻪﺑ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ،ﺪﻨﺘﺷﺍﺩ ﺍﺭ ﻥﺁ ﯽﻧﻮﮕﻧﺮﺳ\nﯽﺗﺎﺣﻼﺻﺍ ،ﺮﯿﺼﻧ ﺯﺍ ﺶﯿﭘ ﻩﺎﺷ ﺩﻮﻌﺴﻣ ﯼﺩﺍﺪﺒﺘﺳﺍ ﺖﻣﻮﮑﺣ ﻝﺎﺒﻧﺩ\nﺯﺎﻏﺁ ﻥﺭﺪﻣ ﻥﺍﺭﻭﺩ ﯼﻮﺳ ﻪﺑ ﻝﻮﻣﻮﮐ ﺮﺘﺸﯿﺑ ﻪﭼﺮﻫ ﻥﺩﺍﺩ ﻕﻮﺳ ﯼﺍﺮﺑ\nﻦﯿﺟ ﺰﯿﻣﺁﺖﻧﺎﯿﺧ ﻡﺍﺪﻗﺍ ﺎﺑ ﺕﺎﺣﻼﺻﺍ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺑ ﻩﺪﺷ\nﺖﯾﺍﺪﻫ :ﺖﺳﻭﺮﺑﻭﺭ ﻢﻬﻣ ﯽﻤﯿﻤﺼﺗ ﺎﺑ [KUM.GetLeader] ،ﻥﻮﻨﮐﺍ .ﺪﺷ ﻒﻗﻮﺘﻣ ﻥﺭﻮﺷ\nﺎﯾ ،ﺎﻫﮓﯿﺑ ﻖﯾﺮﻃ ﺯﺍ ﺮﺗﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯽﺘﻣﻮﮑﺣ ﯼﻮﺳ ﻪﺑ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ\n.ﻪﻘﻠﻄﻣ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻤﺋﺍﺩ ﻆﻔﺣ"
+ kumul_khanate_events.27.a: "!ﺎﻫﮓﯿﺑ ﻪﺑ ﺕﺭﺪﻗ ؛ﻪﻃﻭﺮﺸﻣ ﯽﻫﺎﺷﺩﺎﭘ"
+ kumul_khanate_events.27.b: "![KUM.GetLeader] ﻪﺑ ﺕﺭﺪﻗ ؛ﯼﺩﺍﺪﺒﺘﺳﺍ ﺖﻣﻮﮑﺣ"
+
+ kumul_khanate_events.28.t: "ﺪﻨﮐﯽﻣ ﻥﺍﺮﯾﺪﻣ ﺖﺳﺍﻮﺧﺭﺩ ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ kumul_khanate_events.28.d: "ﺍﺭ ﺎﻣ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ،ﻦﮑﭘ ﯽﻠﻌﻓ ﻥﺎﺒﺣﺎﺻ ﻥﺍﻮﻨﻋ ﻪﺑ\nﺭﺩ ﻭﺍ .ﺖﺳﺍ ﻪﺘﺧﺎﻨﺷ ﺖﯿﻤﺳﺭ ﻪﺑ ﻦﯿﭼ ﻖﺣﺮﺑ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ\nﻪﺑ ﻪﮐ ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﺭﺎﻬﻇﺍ ،ﺖﺳﺍ ﻪﺘﺳﺮﻓ ﺎﻣ ﯼﺍﺮﺑ ﻪﮐ ﯼﺍﻪﻣﺎﻧ\nﻭﺍ ﺖﻟﻭﺩ ﻪﺑ ﻢﯿﻧﺍﻮﺘﺑ ﺪﯾﺎﺑ ﺎﻤﻠﺴﻣ ﺎﻣ ،ﻦﯿﭼ ﻖﺣﺮﺑ ﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ\n،ﺭﻮﺸﮐ ﺮﺳﺎﺗﺮﺳ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﯽﻋﺪﻣ ﻦﻓ .ﻢﯿﻨﮐ ﮏﻤﮐ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ\nﺍﺭ ﺩﺎﺴﻓ ﻥﻭﺪﺑ ﺖﻟﻭﺩ ﮏﯾ ﻩﺭﺍﺩﺍ ﯽﯾﺎﻧﺍﻮﺗ ﻪﮐ ﯽﻧﺎﻫ ﺐﺳﺎﻨﻣ ﻥﺍﺮﯾﺪﻣ\nﺖﺳﺍ ﻩﺩﺮﮐ ﺱﺎﻤﺘﻟﺍ ﺎﻣ ﺯﺍ ﻭﺍ ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺩﺭﺍﺪﻧ ،ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ\nﺶﯾﺍﺮﺑ ،ﺪﻧﺪﻠﺑ ﺍﺭ ﺩﻮﺧ ﺭﺎﮐ ﻪﮐ ﺐﺳﺎﻨﻣ ﺕﺍﺮﮐﻭﺭﻮﺑ ﺪﻨﭼ ﻪﮐ\nﺖﺻﺮﻓ ﻦﯾﺍ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﺘﺳﺮﻔﺑ\nﯽﻤﮐ ﻭ ﺪﻣﺁﺭﺎﮐ ﺮﺘﻤﮐ ﻥﺍﺮﯾﺪﻣ ﺯﺍ ﯽﺧﺮﺑ ﺮﺷ ﺯﺍ ﻥﺪﺷ ﺹﻼﺧ ﯼﺍﺮﺑ\n.ﻢﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺪﺳﺎﻓ"
+ kumul_khanate_events.28.a: ".ﯽﻤﺳﺭ ﻥﺍﺮﯾﺪﻣ ﻡﺍﺰﻋﺍ"
+ kumul_khanate_events.28.b: ".ﺪﺳﺎﻓ ﻥﺍﺮﯾﺪﻣ ﻡﺍﺰﻋﺍ"
+ kumul_khanate_events.28.c: ".ﻢﯾﺭﺍﺪﻧ ﻦﻓ ﯼﺍﺮﺑ ﯽﺘﻗﻭ ﺎﻣ"
+
+ kumul_khanate_events.29.t: "ﺪﻨﮐﯽﻣ ﻡﺍﺰﻋﺍ ﯽﻤﺳﺭ ﻥﺍﺮﯾﺪﻣ ﻦﮑﭘ"
+ kumul_khanate_events.29.d: ".ﻢﯾﺍﻩﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﻦﮑﭘ ﺯﺍ ﯽﺨﺳﺎﭘ ﺩﻮﺧ ﺖﺳﺍﻮﺧﺭﺩ ﺹﻮﺼﺧ ﺭﺩ ﺎﻣ\nﻡﺍﺰﻋﺍ ﺍﺭ ﻥﺎﻫ ﺮﯾﺪﻣ ﻭ ﺕﺍﺮﮐﻭﺭﻮﺑ ﻦﯾﺪﻨﭼ ﺪﻧﺍﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﺎﻫﻥﺁ\nﺪﻨﻫﺍﻮﺧ ﮏﻤﮐ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺎﺴﻓ ﻥﻭﺪﺑ ﻭ ﺪﻣﺁﺭﺎﮐ ﻩﺭﺍﺩﺍ ﻪﺑ ﻪﮐ ﺪﻨﻨﮐ\n.ﺩﺮﮐ"
+ kumul_khanate_events.29.a: ".ﯽﻟﺎﻋ"
+
+ kumul_khanate_events.30.t: "ﺪﻨﮐﯽﻣ ﻡﺍﺰﻋﺍ ﺪﺳﺎﻓ ﻥﺍﺮﯾﺪﻣ ﻦﮑﭘ"
+ kumul_khanate_events.30.d: ".ﻢﯾﺍﻩﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﻦﮑﭘ ﺯﺍ ﯽﺨﺳﺎﭘ ﺩﻮﺧ ﺖﺳﺍﻮﺧﺭﺩ ﺹﻮﺼﺧ ﺭﺩ ﺎﻣ\nﻪﺑ ﻪﮐ ﺪﻨﻨﮐ ﻡﺍﺰﻋﺍ ﺍﺭ ﻥﺎﻫ ﺮﯾﺪﻣ ﻦﯾﺪﻨﭼ ﺪﻧﺍﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﺎﻫﻥﺁ\nﻦﯾﺪﻨﭼ ﻡﺎﻧ ﻦﻓ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﮏﻤﮐ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻩﺭﺍﺩﺍ\nﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﻦﯾﺮﺗﺪﺳﺎﻓ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﯽﻣﺍﺰﻋﺍ ﺩﺍﺮﻓﺍ ﺯﺍ ﺮﻔﻧ\nﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ ﺯﺍ ﺎﻫﻥﺁ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﺳﺎﻨﺷﯽﻣ ﻦﮑﭘ\nﺎﻫﻥﺁ ﻞﯾﺪﺒﺗ ﻭ ﺩﻮﺧ ﺪﺳﺎﻓ ﻥﺍﺮﯾﺪﻣ ﺮﺷ ﺯﺍ ﻥﺪﺷ ﺹﻼﺧ ﯼﺍﺮﺑ ﯼﺍﻪﻧﺎﻬﺑ\n.ﺪﻧﺍﻩﺩﺮﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺎﻣ ﻞﮑﺸﻣ ﻪﺑ"
+ kumul_khanate_events.30.a: ".ﺪﻨﻨﮐﯽﻣ ﺖﯾﺎﻔﮐ ﺎﻫﻦﯿﻤﻫ"
+
+ kumul_khanate_events.31.t: "ﻪﺸﻘﻧ"
+ kumul_khanate_events.31.d: ":ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﻩﺮﻬﭼ ﮏﯾ ﻂﺳﻮﺗ ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻩﺪﻨﮐﺍﺮﭘ ﻥﺎﯿﺷﺭﻮﺷ\n،ﮓﯿﺑ ﺭﻮﻤﯿﺗ ،ﺐﯿﺠﻧ ﺮﺟﺎﺗ ﻭ ﻦﺗﻮﻫ ﺯﺍ ﺍﺮﻐﺑ ﻥﺍﺭﺩﺍﺮﺑ .ﻼﻣﺍﺩ ﺖﺑﺎﺛ\n،ﺪﯿﻨﮐ ﻑﺬﺣ ﺍﺭ ﺖﺑﺎﺛ ﺮﮔﺍ .ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﻂﺳﻮﺗ ﺎﻬﻨﺗ\nﺪﻫﺍﻮﺧ ﻭﺮﻓ ﻻﺎﻤﺘﺣﺍ ﻥﺎﺸﻓﻼﺘﺋﺍ ﻭ ﺪﯾﺍﻩﺩﺮﺑ ﻦﯿﺑ ﺯﺍ ﺍﺭ ﺎﻫﻥﺁ ﺕﺪﺣﻭ\nﻼﻣﺍﺩ ﺖﺑﺎﺛ ﯼﺎﻔﺘﺧﺍ ﻞﺤﻣ ﺯﺍ ﻉﻼﻃﺍ ﺯﺍ ﺲﭘ ﺎﻣ ﯽﻣﺎﻈﻧ ﺩﺎﺘﺳ .ﺪﯿﺷﺎﭘ\n.ﺖﺳﺍ ﻞﻤﻋ ﻥﺎﻣﺯ ﻥﻮﻨﮐﺍ ﻪﮐ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ،ﯽﯾﻮﺟﺯﺎﺑ ﻖﯾﺮﻃ ﺯﺍ\nﺩﻮﻤﺤﻣ ،ﺎﻣ ﻝﺍﺮﻧﮊ ،ﺖﯾﺭﻮﻣﺎﻣ ﻦﯾﺍ ﯼﺍﺮﺟﺍ ﯼﺍﺮﺑ ﺩﺮﻓ ﻦﯾﺮﺗﺐﺳﺎﻨﻣ\nﮎﺮﺗ ﻪﻧﺎﺒﻠﻃﻝﻼﻘﺘﺳﺍ ﯼﺎﻫﺶﺒﻨﺟ ﺎﺑ ﻪﺘﺷﺬﮔ ﺭﺩ ﻭﺍ .ﺖﺳﺍ ،ﯽﺘﯿﺤﻣ\nﺖﺑﺎﺛ ﺍﺭ ﺩﻮﺧ ﯼﺭﺍﺩﺎﻓﻭ ﺎﻣ ﻪﺑ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ ﺎﻣﺍ ،ﻪﺘﺷﺍﺩ ﻁﺎﺒﺗﺭﺍ\nﯼﺎﻫﻭﺮﯿﻧ ﺯﺍ ﯽﮑﭼﻮﮐ ﻩﻭﺮﮔ ﺎﺑ ﺍﺭ ﻭﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ .ﺖﺳﺍ ﻩﺩﺮﮐ\nﺏﺍﻮﺧ ﻼﻣﺍﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﻭ ﻢﯿﺘﺳﺮﻔﺑ ﻥﺎﯿﺷﺭﻮﺷ ﻦﯿﻣﺯﺮﺳ ﻪﺑ ﯼﺍﻪﻓﺮﺣ\n.ﺩﻮﺷ ﻖﻓﻮﻣ ﯽﺘﯿﺤﻣ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ .ﻢﯿﻨﮐ ﻪﻠﻤﺣ ﺵﺍﻪﻧﺎﺧ ﻪﺑ ،ﺖﺳﺍ"
+ kumul_khanate_events.31.a: ".ﻢﯿﻨﮐﯽﻣ ﺖﯿﻘﻓﻮﻣ ﯼﻭﺯﺭﺁ ﯽﺘﯿﺤﻣ ﯼﺍﺮﺑ"
+
+ kumul_khanate_events.32.t: "!ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﻥﺎﺟ ﻪﺑ ﺪﺼﻗﺀﻮﺳ"
+ kumul_khanate_events.32.d: "ﺭﺩ ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﺍﺩ ﺥﺭ ﯽﮑﯾﮊﺍﺮﺗ ﻪﻌﻗﺍﻭ ﺯﻭﺮﻣﺍ\nﺮﻈﺘﻨﻣ ﻥﻭﺮﯿﺑ ﺭﺩ ﯽﻠﺒﻨﺗ ﺎﺑ ﺶﻧﺎﻧﺎﺒﻬﮕﻧ ،ﺩﻮﺑ ﻩﺪﯿﺑﺍﻮﺧ ﺵﺍﻪﻧﺎﺧ\nﺯﺍ ﯽﮑﯾ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺪﻨﺘﺷﺍﺪﻧ ﻑﺍﺮﻃﺍ ﯼﺎﻫﻩﻮﮐ ﻪﺑ ﯽﻬﺟﻮﺗ ﻭ ﺪﻧﺩﻮﺑ\nﺵﺍﻪﻤﺠﻤﺟ ،ﺪﻨﮐ ﻩﺩﺎﯿﭘ ﺍﺭ ﺶﮕﻨﻔﺗ ﺎﺗ ﺖﺴﺸﻧ ﯼﺍﻪﻠﭘ ﯼﻭﺭ ﻥﺎﻧﺎﺒﻬﮕﻧ\nﺯﺍﺪﻧﺍﻦﯿﻨﻃ ﻩﺭﺩ ﺭﺩ ﻪﻟﻮﻠﮔ ﮏﯿﻠﺷ ﯼﺍﺪﺻ .ﺪﺷ ﺏﺮﺳ ﺯﺍ ﺮﭘ ﻥﺎﻬﮔﺎﻧ\nﺖﻓﺮﮔﺭﺩ ﯼﺪﯾﺪﺷ ﯼﺮﯿﮔﺭﺩ .ﺪﻧﺪﺷ ﺭﺎﮐ ﻪﺑ ﺖﺳﺩ ﻥﺎﻧﺎﺒﻬﮕﻧ ﻪﯿﻘﺑ ﻭ ﺪﺷ\nﯼﺮﺒﻫﺭ ﻪﺑ ،ﺮﻔﻧ 18 ﺩﻭﺪﺣ ﺯﺍ ﻞﮑﺸﺘﻣ ،ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﯼﺍﻪﺘﺳﺩ ﺍﺮﯾﺯ\nﻦﯿﯾﺎﭘ ﻪﺑ ﺭﻭﺎﺠﻣ ﻪﭙﺗ ﻪﻠﻗ ﺯﺍ ،ﯽﺘﯿﺤﻣ ﺩﻮﻤﺤﻣ ،ﯽﻟﻮﻣﻮﮐ ﻝﺍﺮﻧﮊ\nﺪﺸﮑﺑ ﺍﺭ ﻪﻧﺎﺧ ﻥﻭﺮﯿﺑ ﻥﺎﺒﻬﮕﻧ 7 ﺖﺴﻧﺍﻮﺗ ﻩﻭﺮﮔ ﻦﯾﺍ .ﺪﻧﺩﺮﺑ ﺵﺭﻮﯾ\n2 ،ﻪﻧﺎﺧ ﻪﺑ ﻥﺪﺷ ﮏﯾﺩﺰﻧ ﺎﺑ .ﺪﻧﺪﺷ ﻪﺘﺸﮐ ﻥﺎﺷﺩﻮﺧ ﺯﺍ ﺮﻔﻧ 3 ﺎﻣﺍ\nﺖﺳﺩ ﺯﺍ ﻩﺮﺠﻨﭘ ﺯﺍ ﻥﺎﻧﺎﺒﻬﮕﻧ ﯼﺯﺍﺪﻧﺍﺮﯿﺗ ﻞﯿﻟﺩ ﻪﺑ ﺍﺭ ﺮﮕﯾﺩ ﺮﻔﻧ\nﺮﺳ ﻪﺑ ﻪﭽﻧﺎﭙﺗ ﺎﺑ ﻭ ﺖﺴﮑﺷ ﺍﺭ ﻪﻧﺎﺧ ﺭﺩ ﯽﺘﯿﺤﻣ ﺩﻮﺧ .ﺪﻧﺩﺍﺩ\n3 ﻭ ﺩﺮﮐ ﯼﻭﺮﺸﯿﭘ ﻪﻧﺎﺧ ﺭﺩ ﻩﻭﺮﮔ ﻦﯾﺍ .ﺩﺮﮐ ﮏﯿﻠﺷ ﯼﺮﮕﯾﺩ ﻥﺎﺒﻬﮕﻧ\n،ﻥﻮﻨﮐﺍ .ﺪﻨﻫﺪﺑ ﯽﺗﺎﻔﻠﺗ ﻪﮑﻨﯾﺍ ﻥﻭﺪﺑ ،ﺖﺸﮐ ﺍﺭ ﺮﮕﯾﺩ ﻥﺎﺒﻬﮕﻧ\nﻥﺪﺷ ﮏﯾﺩﺰﻧ ﺎﺑ .ﺩﻮﺑ ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﺩﻮﺑ ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﻪﮐ ﯽﺴﮐ ﺎﻬﻨﺗ\nﺮﻃﺎﺧ ﻪﺑ ﻭ ﺩﺮﮐ ﺮﭘ ﺍﺭ ﺵﺍﻪﭽﻧﺎﭙﺗ ﯽﺘﯿﺤﻣ ،ﺖﺑﺎﺛ ﺏﺍﻮﺧ ﻕﺎﺗﺍ ﻪﺑ\n،ﺖﺴﮑﺷ ﺍﺭ ﺭﺩ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺯ ﺪﻨﺨﺒﻟ ﺶﺘﯿﻘﻓﻮﻣ\nﺯﺎﺑ ﻩﺮﺠﻨﭘ ﮏﯾ ﻭ ﯽﻟﺎﺧ ﯽﻠﺨﺘﺨﺗ ﮏﯾ ﺩﺮﮐ ﺍﺪﯿﭘ ﻪﮐ ﯼﺰﯿﭼ ﺎﻬﻨﺗ\nﺭﺩ ﺮﺘﺸﯿﺑ ﻥﺍﺯﺎﺑﺮﺳ ﻦﺘﺷﺍﺬﮕﻧ ﺭﺩ ﺩﻮﺧ ﻩﺎﺒﺘﺷﺍ ﻪﺟﻮﺘﻣ ﯽﺘﯿﺤﻣ .ﺩﻮﺑ\nﺶﮕﻨﭼ ﺯﺍ ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﺍﺮﯾﺯ ،ﺪﺷ ﻩﺩﻭﺪﺤﻣ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﯼﺍﺮﺑ ﻥﻭﺮﯿﺑ\nﻪﻧﺎﺧ ﻪﺑ ﺖﺑﺎﺛ ﯼﺎﻫﻭﺮﯿﻧ ﺯﺍ ﺮﻔﻧ ﺎﻫﺪﺻ ،ﺖﻋﺎﺳ ﮏﯾ ﻑﺮﻇ .ﺖﺨﯾﺮﮔ\n.ﺪﻧﺩﻮﺑ ﻪﺘﻓﺭ ﺵﺩﺍﺮﻓﺍ ﻭ ﯽﺘﯿﺤﻣ ﻥﺎﻣﺯ ﻥﺁ ﺎﺗ ﺎﻣﺍ ،ﺪﻧﺪﯿﺳﺭ\n\nﯽﭘ ﺭﺩ ﯽﻤﯿﺧﻭ ﺐﻗﺍﻮﻋ ﺎﻣﺍ ،ﺪﺷ ﻪﺟﺍﻮﻣ ﺖﺴﮑﺷ ﺎﺑ ﺭﻭﺮﺗ ﻦﯾﺍ ﻪﭼﺮﮔﺍ\nﯽﻔﺨﻣ ،ﺖﺳﺍ ﮎﺎﻨﻤﯿﺑ ﺩﻮﺧ ﻥﺎﺟ ﺯﺍ ﻪﮐ ﻼﻣﺍﺩ ﺖﺑﺎﺛ .ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﺍﻮﺷﺩ ﺭﺎﯿﺴﺑ ﺍﺭ ﻭﺍ ﺎﺑ ﻁﺎﺒﺗﺭﺍ ﯼﺭﺍﺮﻗﺮﺑ ﻭ ﻩﺪﺷ\n.ﺪﻨﮕﻨﺟﯽﻣ ﺮﮕﯾﺪﮑﯾ ﻪﯿﻠﻋ ﯽﻫﺎﮔ ﯽﺘﺣ ﻭ ﺪﻧﺍﻩﺪﻧﺎﻣ ﻪﺘﻔﺷﺁ ﺎﻫﺮﮑﺸﻟ"
+ kumul_khanate_events.32.a: "!ﺎﻫﻥﺁ ﻪﺑ ﺖﻨﻌﻟ"
+
+ kumul_khanate_events.33.t: "ﺪﺷ ﻪﺟﺍﻮﻣ ﺖﺴﮑﺷ ﺎﺑ ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﻥﺎﺟ ﻪﺑ ﺪﺼﻗﺀﻮﺳ"
+ kumul_khanate_events.33.d: "ﻭﺍ .ﺖﺳﺍ ﻪﺘﺸﮔﺯﺎﺑ ﺩﻮﺧ ﺖﯾﺭﻮﻣﺄﻣ ﺭﺩ ﺖﺴﮑﺷ ﺯﺍ ﺲﭘ ﯽﺘﯿﺤﻣ ﺩﻮﻤﺤﻣ\nﺖﻤﺳ ﻪﺑ ﻪﭙﺗ ﺯﺍ ﺵﺩﺍﺮﻓﺍ ﻪﻧﻮﮕﭼ ﻪﮐ ﺪﻨﮐﯽﻣ ﺖﯾﺍﻭﺭ ﺍﺭ ﯽﻧﺎﺘﺳﺍﺩ\nﺮﯿﺴﻣ ﺭﺩ ﺍﺭ ﻥﺎﺒﻬﮕﻧ ﻦﯾﺪﻨﭼ ﻭ ﺪﻧﺩﺮﺑ ﺵﺭﻮﯾ ﻼﻣﺍﺩ ﺖﺑﺎﺛ ﻪﻧﺎﺧ\nﺖﺴﮑﺷ ﺍﺭ ﯼﺩﻭﺭﻭ ﺭﺩ ﺵﺩﻮﺧ ﻪﻧﻮﮕﭼ ﻪﮐ ﺪﯾﻮﮔﯽﻣ ﻦﯾﺍ ﺯﺍ ﻭﺍ .ﺪﻨﺘﺸﮐ\nﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺸﮐ ﺍﺭ ﻥﺎﺒﻬﮕﻧ ﺪﻨﭼ ﻪﭽﻧﺎﭙﺗ ﺎﺑ ﻭ\n.ﺩﻮﺑ ﻩﺩﺮﮐ ﺭﺍﺮﻓ ﻭﺍ ،ﺪﯿﺳﺭ ﺖﺑﺎﺛ ﺏﺍﻮﺧ ﻕﺎﺗﺍ ﻪﺑ\n\nﺖﺴﮑﺷ ﮏﯾ ﻦﯾﺍ ﺎﻣﺍ ،ﺩﺭﻮﺧ ﺖﺴﮑﺷ ﺩﻮﺧ ﺖﯾﺭﻮﻣﺄﻣ ﺭﺩ ﯽﺘﯿﺤﻣ ﻪﭼﺮﮔﺍ\nﻪﮐ ﺪﻧﺍﻪﺘﻔﮔ ﺎﻣ ﻪﺑ ﺮﻐﺷﺎﮐ ﻭ ﻦﺗﻮﻫ ﺭﺩ ﺎﻣ ﻥﺎﺳﻮﺳﺎﺟ .ﺖﺴﯿﻧ ﻞﻣﺎﮐ\nﻪﻟﻭﺰﯾﺍ ﻡﺩﺮﻣ ﺮﺘﺸﯿﺑ ﺯﺍ ﻼﻣﺎﮐ ﺍﺭ ﺩﻮﺧ ﻭ ﻩﺪﺷ ﯽﻔﺨﻣ ﻼﻣﺍﺩ ﺖﺑﺎﺛ\nﻥﺎﺘﺴﮐﺮﺗ ﯼﺎﻫﻭﺮﯿﻧ ﺭﺩ ﻞﻣﺎﮐ ﯽﻤﻈﻧﯽﺑ ﻪﺑ ﺮﻣﺍ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺩﺮﮐ\n.ﺖﺳﺍ ﻩﺪﺷ ﺮﺠﻨﻣ ﯽﻗﺮﺷ"
+ kumul_khanate_events.33.a: ".ﺖﺴﯿﻧ ﻞﻣﺎﮐ ﺖﺴﮑﺷ"
+
+ kumul_khanate_events.50.t: "ﺖﺳﺍ ﺪﻣﺁﺭﺎﮐﺎﻧ ﻭ ﻩﺩﺮﺘﺴﮔ ﺭﺎﯿﺴﺑ ﺎﻣ ﺕﻼﯿﮑﺸﺗ"
+ kumul_khanate_events.50.d: "ﻪﺑ ﺭﺩﺎﻗ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﺕﻼﯿﮑﺸﺗ ،ﺖﻓﺭﯽﻣ ﺭﺎﻈﺘﻧﺍ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ\nﻞﯾﻻﺩ ﻪﺑ ﮏﭼﻮﮐ ﺱﺎﯿﻘﻣ ﺭﺩ ﺵﺭﻮﺷ ﻦﯾﺪﻨﭼ .ﺖﺴﯿﻧ ﻥﺎﺘﺳﺍ ﻩﺭﺍﺩﺍ\nﻪﺑ ﺯﻮﻨﻫ ﯽﺧﺮﺑ :ﺖﺳﺍ ﻩﺩﺭﻭﺁ ﺮﺑ ﺮﺳ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺮﺳﺍﺮﺳ ﺭﺩ ﻒﻠﺘﺨﻣ\nﺭﺩ ﯽﻠﺒﻗ ﺖﻟﻭﺩ ﻞﻣﺎﮐ ﯽﺷﺎﭘﻭﺮﻓ ﺯﺍ ﺲﭘ ﯽﺧﺮﺑ ،ﺪﻧﺭﺍﺩﺎﻓﻭ ﻦﯿﺟ\nﺯﺍ ﺎﻓﺮﺻ ﺎﻫﻥﺁ ﺮﺘﺸﯿﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻧﺍﻩﺩﺮﮐ ﯽﮔﺪﻧﺯ ﺝﺮﻣﻭﺝﺮﻫ\nﺭﺩ [KUM.GetLeader] .ﺪﻨﺘﺴﻫ ﻦﯿﮕﻤﺸﺧ ﻪﻗﻭﺫﺁ ﻊﯾﺯﻮﺗ ﻭ ﯽﯾﺍﺬﻏ ﺩﺍﻮﻣ ﺩﻮﺒﻤﮐ\nﺩﻮﺑ ﺎﻫﺵﺭﻮﺷ ﻦﯾﺍ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﯼﺍﺮﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻡﺍﺰﻋﺍ ﻪﻧﺎﺘﺳﺁ\nﻩﺪﻧﺯ ﺯﻮﻨﻫ ﻥﺎﺋﻭﺎﯾ ﻦﻓ :ﺪﯿﺳﺭ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﻪﺑ ﯽﻧﺎﻬﮔﺎﻧ ﺮﺒﺧ ﻪﮐ\nﮏﯾ ﺭﺩ ،ﯽﻠﺒﻗ ﺖﻟﻭﺩ ﻂﺳﻮﺗ ﻥﺪﺷ ﺩﺮﻃ ﺯﺍ ﺲﭘ ،ﻥﺎﻫ ﺕﺍﺮﮐﻭﺭﻮﺑ .ﺖﺳﺍ\nﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺩﻮﺑ ﻩﺪﺷ ﯽﻔﺨﻣ ﺍﻮﻬﯾﺩ ﻝﺎﻤﺷ ﺭﺩ ﯽﻧﺎﺘﺴﻫﻮﮐ ﯼﺎﺘﺳﻭﺭ\n[KUM.GetLeader] ﺎﺑ ﺎﺗ ﺩﺮﮐ ﺮﻔﺳ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﻪﺑ ﻭﺍ ،ﺪﺷ ﻥﻮﮕﻧﺮﺳ ﯽﻠﺒﻗ ﺖﻟﻭﺩ\nﻭﺍ .ﺪﻫﺩ ﺩﺎﻬﻨﺸﯿﭘ ﺖﻟﻭﺩ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﮏﻤﮐ ﻭ ﺪﻨﮐ ﺖﻌﯿﺑ\nﺭﺩ ﯽﻟﻮﺒﻘﻣ ﺭﺎﯿﺴﺑ ﻩﺮﻬﭼ ﻭ ﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺖﻟﻭﺩ ﻝﺎﺒﻘﺘﺳﺍ ﺩﺭﻮﻣ ﻼﺒﻗ\nﺎﯾﺁ ﻪﮑﻨﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﻫ ﯼﺎﻫﯽﻨﯿﭼ ﻪﻌﻣﺎﺟ\nﯼﺎﺟ ،ﺩﺮﭙﺳ ﻭﺍ ﻪﺑ ﯼﺩﻭﺯ ﻦﯾﺍ ﻪﺑ ﺍﺭ ﯽﮔﺭﺰﺑ ﻪﻔﯿﻇﻭ ﻦﯿﻨﭼ ﺪﯾﺎﺑ\n.ﺩﺭﺍﺩ ﺚﺤﺑ"
+ kumul_khanate_events.50.a: ".ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻢﻈﻧ ﯼﺭﺍﺮﻗﺮﺑ ﯼﺍﺮﺑ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﯼﺭﺍﺩﺍ ﯼﺎﻫﺕﺭﺎﻬﻣ ﺯﺍ"
+ kumul_khanate_events.50.b: ".ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻢﻈﻧ ﯼﺭﺍﺮﻗﺮﺑ ﯼﺍﺮﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﯽﻣﺎﻈﻧ ﯼﻭﺮﯿﻧ ﺯﺍ"
+ kumul_khanate_events.50.c: ".ﺖﺴﯿﻧ ﻪﻠﺧﺍﺪﻣ ﻪﺑ ﯼﺯﺎﯿﻧ ،ﺪﺷ ﺪﻫﺍﻮﺧ ﺡﻼﺻﺍ ﺩﻮﺧ ﻪﺑ ﺩﻮﺧ ﺎﻣ ﺕﻼﯿﮑﺸﺗ"
+
+ kumul_khanate_events.51.t: "ﺪﻨﮐﯽﻣ ﺯﺎﻏﺁ ﺍﺭ ﺭﻮﻐﯾﻭﺍ ﻥﺍﺮﺒﻫﺭ ﯼﺭﻭﺁﻊﻤﺟ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+ kumul_khanate_events.51.d: "ﺍﺭ ﻥﺎﺘﺳﺍ ﺮﺳﺍﺮﺳ ﺭﺩ ﺮﻔﺳ ،ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﮏﻤﮐ ﺯﺍ ﺲﭘ ﺽﺎﯿﻧﻪﺟﻮﺧ\nﺎﺗﺪﻤﻋ ﻪﮐ ﺭﻮﻐﯾﻭﺍ ﯼﺍﻪﻠﯿﺒﻗ ﻥﺍﺮﺒﻫﺭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺎﺑ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ\nﯼﺯﺎﺳﻦﻤﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻨﮐﯽﻣ ﻮﮕﺘﻔﮔ ،ﺪﻨﻨﮐﯽﻣ ﯽﮔﺪﻧﺯ ﺏﻮﻨﺟ ﺭﺩ\nﻪﮐ ﺪﻨﻧﺍﺮﮕﻧ ﯽﺧﺮﺑ ،ﺖﺳﺍ ﺏﻮﺧ ﻊﻗﺍﻭ ﺭﺩ ﺎﻣ ﺖﻟﻭﺩ ﯼﺍﺮﺑ ﻖﻃﺎﻨﻣ ﻦﯾﺍ\nﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﺽﺎﯿﻧﻪﺟﻮﺧ ﯼﻮﺳ ﺯﺍ ﯽﺷﻼﺗ ﺎﻓﺮﺻ ﺮﻣﺍ ﻦﯾﺍ\nﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻡﻭﺰﻟ ﺕﺭﻮﺻ ﺭﺩ .ﺪﺷﺎﺑ ﺵﺩﻮﺧ ﯼﺍﺮﺑ ﺫﻮﻔﻧ\nﻢﯿﻨﮐ ﯽﻌﺳ ﻭ ﻢﯿﻫﺩ ﻥﺎﺸﻧ ﺍﺭ ﺩﻮﺧ ﺕﺭﺪﻗ ﺎﺗ ﻢﯿﺘﺳﺮﻔﺑ ﻭﺍ ﺩﺰﻧ ﺍﺭ\n.ﻢﯿﻨﮐ ﺭﺎﻬﻣ ﺍﺭ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+ kumul_khanate_events.51.a: ".ﺪﻨﮐ ﻞﻤﻋ ﺪﻫﺍﻮﺧﯽﻣ ﺶﻟﺩ ﻪﮐ ﺭﻮﻃ ﺮﻫ ﺪﯾﺭﺍﺬﮕﺑ"
+ kumul_khanate_events.51.b: ".ﺪﻨﮐ ﻒﻗﻮﺗ ﻪﺑ ﺭﻮﺒﺠﻣ ﺍﺭ ﻭﺍ ﺎﺗ ﺪﯿﺘﺳﺮﻔﺑ ﺍﺭ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ"
+
+ kumul_khanate_events.52.t: "ﺪﻨﮐﯽﻣ ﻮﮕﺘﻔﮔ ﺪﻨﻤﺗﺭﺪﻗ ﯼﺭﺎﺠﺗ ﻥﺍﺮﺒﻫﺭ ﺎﺑ ﻦﻓ"
+ kumul_khanate_events.52.d: ".ﺖﺳﺍ ﻩﺪﻧﺎﻣﺐﻘﻋ ﻭ ﺖﯿﻌﻤﺟﻢﮐ ،ﯽﻧﺎﺘﺴﻫﻮﮐ ﺭﺎﯿﺴﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﻘﻄﻨﻣ\nﻥﺎﮑﻣ ﺍﺭ ﻥﺁ ﺯﻮﻨﻫ ﯽﻨﯿﭼ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ ﺯﺍ ﯽﺧﺮﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﻪﮐ ﻢﯾﺍﻩﺪﯿﻨﺷ ﺍﺮﯿﺧﺍ .ﺪﻨﻧﺍﺩﯽﻣ ﺕﺭﺎﺠﺗ ﯼﺯﺍﺪﻧﺍﻩﺍﺭ ﯼﺍﺮﺑ ﯽﺒﺳﺎﻨﻣ\nﻭ ﮒﺭﺰﺑ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ ﺯﺍ ﯽﺧﺮﺑ ﺎﺑ ﯼﺩﺪﻌﺘﻣ ﺕﺎﺴﻠﺟ ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﺵﺭﺍﺰﮔ ﯽﺘﺣ ﻭﺍ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﺍﺰﮔﺮﺑ ﻪﻘﻄﻨﻣ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻥﺎﺒﺣﺎﺻ\nﻩﺩﺮﮐ ﺵﻼﺗ ﻭ ﻩﺩﺮﮐ ﺖﺒﺤﺻ ﻦﮑﭘ ﮏﯾﺩﺰﻧ ﺯﺍ ﯽﻧﺎﻧﺎﮔﺭﺯﺎﺑ ﺎﺑ ﻪﮐ ﻩﺪﺷ\nﻪﺑ ﻪﻧﺎﺧﺭﺎﮐ ﯼﺯﺍﺪﻧﺍﻩﺍﺭ ﯼﺍﺮﺑ ﻪﮐ ﺪﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ﺎﻫﻥﺁ ﺖﺳﺍ\n.ﺪﻨﯾﺎﯿﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ"
+ kumul_khanate_events.52.a: "...ﺩﺭﺍﺩ ﺮﺳ ﺭﺩ ﻪﭼ ﻭﺍ"
+
+ kumul_khanate_events.53.t: "ﺩﺭﺍﺩ ﺯﺎﺗﻭﺖﺧﺎﺗ ﺪﺼﻗ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ"
+ kumul_khanate_events.53.d: "ﯼﺍﻪﺸﻘﻧ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ ﻪﮐ ﻢﯾﺍﻩﺩﺮﮐ ﻒﺸﮐ ﺍﺮﯿﺧﺍ\nﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺸﮐ ﺍﻮﻬﯾﺩ ﯽﮑﯾﺩﺰﻧ ﺭﺩ ﺎﺘﺳﻭﺭ ﻦﯾﺪﻨﭼ ﻪﺑ ﺵﺭﻮﯾ ﯼﺍﺮﺑ\n.ﺖﺳﺎﻫﻥﺁ ﮎﺎﯾﺮﺗ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻭ ﻞﯾﺎﺳﻭ ﺕﺭﺎﻏ ﯼﺍﺮﺑ ﻻﺎﻤﺘﺣﺍ\nﺎﻣ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ ﻥﺩﺮﮐ ﻒﻗﻮﺘﻣ ﯼﺍﺮﺑ ﺍﺭ ﯼﺍﻪﺸﻘﻧ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ\nﺭﺩ ﺮﺘﺸﯿﺑ ﺕﺭﺪﻗ ﯼﺎﻄﻋﺍ ﺎﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ .ﺖﺳﺍ ﻩﺩﺍﺩ ﺩﺎﻬﻨﺸﯿﭘ\nﻪﮐ ﻢﯿﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ﻭﺍ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﺑ ﺮﺗﻻﺎﺑ ﻕﻮﻘﺣ ﻭ ﺖﻟﻭﺩ\nﺖﺳﺍ ﻪﺘﺷﺍﺩ ﺭﺎﻬﻇﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﮑﻧ ﮎﺮﺗ ﺍﺭ ﺮﻬﺷ\nﺕﺭﺪﻗ ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻭ ﺖﺳﺍ ﺡﺎﻀﺘﻓﺍ ﻩﺪﯾﺍ ﮏﯾ ﻦﯾﺍ ﻪﮐ\n.ﺖﺳﺍ ﮎﺎﻧﺮﻄﺧ ﺭﺎﯿﺴﺑ ﺮﺘﺸﯿﺑ"
+ kumul_khanate_events.53.a: ".ﺪﯿﻫﺪﺑ ﻭﺍ ﻪﺑ ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ"
+ kumul_khanate_events.53.b: ".ﺪﻨﮐ ﺕﺭﺎﻏ ﺪﯾﺎﺑ ﻥﺰﻫﺍﺭ"
+
+ kumul_khanate_events.54.t: "ﺪﻨﮐﯽﻣ ﻮﮕﺘﻔﮔ ﻦﮑﭘ ﺎﺑ ﻦﻓ"
+ kumul_khanate_events.54.d: "ﺍﻮﻬﯾﺩ ﻡﺩﺮﻣ ﻪﺑ ﺏﺎﻄﺧ ﯼﺍﻪﯿﻧﺎﯿﺑ ﺍﺮﯿﺧﺍ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﺕﺍﺮﮐﻭﺭﻮﺑ\nﻭ ﻦﮑﭘ ﻡﺩﺮﻣ ﺎﺑ ﻁﺎﺒﺗﺭﺍ ﯼﺭﺍﺮﻗﺮﺑ ﺯﺍ ﻥﺁ ﺭﺩ ﻭ ﻩﺩﺮﮐ ﺭﺩﺎﺻ\nﺖﻟﻭﺩ ﻪﺑ ﺮﻣﺍ ﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺖﺳﺍ ﻪﺘﻔﮔ ﻦﺨﺳ ﺎﻫﻥﺁ ﺎﺑ ﺩﺍﺯﺁ ﻁﺎﺒﺗﺭﺍ\nﺯﺍ ﺮﺗﺪﻨﻤﺗﺭﺪﻗ ﺭﺎﯿﺴﺑ ﺍﺭ ﻦﻓ ﺎﻣﺍ ،ﺪﺸﺨﺑﯽﻣ ﯼﺮﺘﺸﯿﺑ ﺖﯿﻋﻭﺮﺸﻣ ﺎﻣ\nﻦﯾﺍ ﻪﺑ ﻉﻭﺮﺷ ﻡﺩﺮﻣ ﺯﺍ ﯽﺧﺮﺑ .ﺪﻫﺩﯽﻣ ﻥﺎﺸﻧ ﺖﺴﻫ ﺎﻌﻗﺍﻭ ﻪﭽﻧﺁ\nﻩﺯﺍﺪﻧﺍ ﻪﺑ ﻪﮐ ﺖﺳﺎﻣ ﺖﻟﻭﺩ ﺭﺩ ﺩﺮﻣ ﺎﻬﻨﺗ ﻦﻓ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺭﻭﺎﺑ\n.ﺩﺭﺍﺩ ﺖﯿﻋﻭﺮﺸﻣ ﺖﻣﻮﮑﺣ ﯼﺍﺮﺑ ﯽﻓﺎﮐ"
+ kumul_khanate_events.54.a: ".ﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ"
+
+ kumul_khanate_events.55.t: "ﻩﺪﻨﯾﺍﺰﻓ ﯽﺗﺎﺒﺛﯽﺑ"
+ kumul_khanate_events.55.d: "ﻆﻔﺣ ﯽﻠﺻﺍ ﻞﮑﺸﻣ ،ﺍﻮﻬﯾﺩ ﺭﺩ ﻝﺮﺘﻨﮐ ﻦﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﻥﺎﻣﺯ ﺯﺍ\nﻩﺭﺍﺩﺍ ﻦﯾﺰﮕﯾﺎﺟ ﺪﺷ ﺭﻮﺒﺠﻣ ﺎﻣ ﮏﭼﻮﮐ ﺕﻼﯿﮑﺸﺗ .ﺖﺳﺍ ﻩﺩﻮﺑ ﻝﺮﺘﻨﮐ\nﯽﺗﺎﺒﺛﯽﺑ ،ﺭﺎﮐ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺷ ﻊﯿﺳﻭ ﯼﺍﻪﻘﻄﻨﻣ ﯽﻨﻌﯾ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻞﮐ\nﯽﻧﺍﺮﺤﺑ ﻪﻄﻘﻧ ﻪﺑ ﻭ ﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ ﻥﺎﺘﺳﺍ ﺮﺳﺍﺮﺳ ﺭﺩ ﺯﻭﺭ ﻪﺑ ﺯﻭﺭ\nﺩﺎﻬﻨﺸﯿﭘ .ﺶﺗﺭﺍ :ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﻠﺣ ﻩﺍﺭ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﺳﺭﯽﻣ ﺩﻮﺧ\nﺎﻫﻥﺁ ،ﺶﺗﺭﺍ ﻪﺑ ﺮﺘﺸﯿﺑ ﺭﺎﯿﺴﺑ ﺕﺭﺪﻗ ﯼﺎﻄﻋﺍ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﻆﻔﺣ ﻪﻘﻄﻨﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﻢﻈﻧ ﺪﻨﻧﺍﻮﺗﯽﻣ\n.ﺪﺷﺎﺑ ﮎﺎﻧﺮﻄﺧ ﯽﺳﺎﯿﺳ ﺮﻈﻨﻣ ﺯﺍ ﺖﺳﺍ ﻦﮑﻤﻣ ﺭﺎﮐ ﻦﯾﺍ"
+ kumul_khanate_events.55.a: ".ﺪﯿﻫﺪﺑ ﺶﺗﺭﺍ ﻪﺑ ﯼﺮﺘﺸﯿﺑ ﺕﺭﺪﻗ"
+ kumul_khanate_events.55.b: ".ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﯽﻃ ﺍﺭ ﺩﻮﺧ ﯽﻌﯿﺒﻃ ﺮﯿﺳ ﯽﺗﺎﺒﺛﯽﺑ"
+
+ kumul_khanate_events.56.t: "ﺪﻨﺘﺴﻫ ﺵﺭﻮﺷ ﻝﺎﺣ ﺭﺩ ﺏﻮﻨﺟ ﺭﺩ ﺎﻫﺭﻮﻐﯾﻭﺍ"
+ kumul_khanate_events.56.d: "ﻦﺗﻮﻫ ﯽﮑﯾﺩﺰﻧ ﺭﺩ ﻪﮐ ﯽﯾﺎﻫﻥﺁ ﻩﮋﯾﻭ ﻪﺑ ،ﺏﻮﻨﺟ ﺭﺩ ﺭﻮﻐﯾﻭﺍ ﻞﯾﺎﺒﻗ\nﺝﺮﻣﻭﺝﺮﻫ ﺭﺩ ،ﻥﺭﻮﺷ ﻦﯿﺟ ﺕﻼﯿﮑﺸﺗ ﯽﺷﺎﭘﻭﺮﻓ ﻥﺎﻣﺯ ﺯﺍ ،ﺪﻨﺘﺴﻫ\n،ﺭﻮﻐﯾﻭﺍ ﯽﺷﺭﻮﺷ ﻥﺍﺮﺒﻫﺭ ﻂﺳﻮﺗ ﺢﯿﻠﺴﺗ ﺯﺍ ﺲﭘ .ﺪﻧﺍﻩﺩﺮﮐ ﯽﮔﺪﻧﺯ\nﯼﺎﻫﺎﺘﺳﻭﺭ ﻭ ﻩﺩﺮﮐ ﺮﻔﺳ ﻪﻘﻄﻨﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﻞﯾﺎﺒﻗ ﺯﺍ ﯼﺭﺎﯿﺴﺑ\nﺪﻧﻭﺭ ﻦﯾﺍ ﻪﺘﺒﻟﺍ .ﺪﻧﺍﻩﺩﺮﮐ ﺯﻭﺎﺠﺗ ﻥﺎﻧﺯ ﻪﺑ ﻭ ﺕﺭﺎﻏ ﺍﺭ ﻪﻘﻄﻨﻣ\nﻖﺣ ﻥﺁ ﻞﺣ ﯽﮕﻧﻮﮕﭼ ﺩﺭﻮﻣ ﺭﺩ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺷ ﻒﻗﻮﺘﻣ ﺪﯾﺎﺑ\nﺎﻫﻩﻭﺮﮔ ﺎﺗ ﻢﯿﺘﺳﺮﻔﺑ ﺍﺭ ﺽﺎﯿﻧﻪﺟﻮﺧ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ .ﻢﯾﺭﺍﺩ ﺏﺎﺨﺘﻧﺍ\nﻡﺍﺪﺨﺘﺳﺍ ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ ﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﺪﯾﺎﺷ ﯽﺘﺣ ﻭ ،ﺪﻨﮐ ﻡﺍﺭﺁ ﺍﺭ\nﺮﺒﻫﺭ ﮏﯾ ﻭ ﺖﺳﺍ ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ،ﺖﺳﺍ ﺕﺎﻤﻠﭙﯾﺩ ﮏﯾ ﺽﺎﯿﻧﻪﺟﻮﺧ .ﺪﻨﮐ\nﺎﻫﺭﻮﻐﯾﻭﺍ ﻥﺎﯿﻣ ﺭﺩ ﻭﺍ ﺖﯿﺑﻮﺒﺤﻣ .ﺩﻭﺭﯽﻣ ﺭﺎﻤﺷ ﻪﺑ ﺭﻮﻐﯾﻭﺍ ﮒﺭﺰﺑ\nﺎﺑ ﻩﺮﮐﺍﺬﻣ ﯼﺎﺟ ﻪﺑ ﺪﯾﺎﺷ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﺮﯿﻈﻧﯽﺑ ﺎﺒﯾﺮﻘﺗ\nﻥﺍﺯﺎﺑﺮﺳ ﻭ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ .ﺩﺮﮐ ﺏﻮﮐﺮﺳ ﺍﺭ ﺎﻫﻥﺁ ﺪﯾﺎﺑ ،ﻞﯾﺎﺒﻗ\nﻖﺒﻃ ﺎﺗ ﺪﻧﺍﻩﺩﺎﻣﺁ ﻭ ﻪﺘﺷﺍﺬﮔ ﺖﺳﺩ ﻭﺭ ﺖﺳﺩ ﺶﮐﺎﯾﺮﺗ ﻪﺑ ﺩﺎﺘﻌﻣ\nﻪﺑ ﻥﺎﯿﺷﺭﻮﺷ ﻦﯾﺍ ﺎﺑ ﺩﺭﻮﺧﺮﺑ ﯼﺍﺮﺑ ﺪﯾﺎﺷ .ﺪﻨﻨﮐ ﻞﻤﻋ ﺎﻣ ﺭﻮﺘﺳﺩ\n.ﺪﺷﺎﺑ ﺯﺎﯿﻧ ﻦﯿﻨﻫﺁ ﺖﺸﻣ"
+ kumul_khanate_events.56.a: ".ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻡﺍﺭﺁ ﺍﺭ ﻉﺎﺿﻭﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+ kumul_khanate_events.56.b: ".ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻥﺎﯾﺎﭘ ﻉﺎﺿﻭﺍ ﻪﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ"
+
+ kumul_khanate_events.57.t: "ﺕﺮﺟﺎﻬﻣ ﺶﯾﺍﺰﻓﺍ"
+ kumul_khanate_events.57.d: "ﺭﺎﺑ ﺎﻫﯽﻨﯿﭼ ﺕﺮﺟﺎﻬﻣ ،ﯽﻠﺒﻗ ﺕﻼﯿﮑﺸﺗ ﺎﺑ ﮓﻨﺟ ﻥﺎﯾﺎﭘ ﻥﺎﻣﺯ ﺯﺍ\nﺯﺍ ﺮﭘ ﻝﻮﻣﻮﮐ ﻩﺩﺎﺟ .ﺖﺳﺍ ﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ ﺯﻭﺭ ﻪﺑ ﺯﻭﺭ ﺮﮕﯾﺩ\nﻥﺎﮑﻣ ﻞﻘﻧ ﻪﻘﻄﻨﻣ ﻪﺑ ﺪﯾﺪﺟ ﯽﮔﺪﻧﺯ ﻉﻭﺮﺷ ﯼﺍﺮﺑ ﻪﮐ ﺖﺳﺍ ﯽﻣﺩﺮﻣ\nﺎﯾﺁ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺡﺮﻄﻣ ﺍﺭ ﺶﺳﺮﭘ ﻦﯾﺍ ﯽﺧﺮﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐﯽﻣ\n.ﺪﻨﮐ ﺍﺪﯿﭘ ﻪﻣﺍﺩﺍ ﺪﻧﻭﺭ ﻦﯾﺍ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺪﯾﺎﺑ"
+ kumul_khanate_events.57.a: ".ﺪﻨﮐ ﺍﺪﯿﭘ ﻪﻣﺍﺩﺍ ﺪﯿﻫﺩ ﻩﺯﺎﺟﺍ"
+ kumul_khanate_events.57.b: ".ﺪﯾﺪﻨﺑ ﺐﺑ ﺍﺭ ﺯﺮﻣ"
+
+ kumul_khanate_events.58.t: "ﺭﻮﻐﯾﻭﺍ ﯼﺎﻫﺵﺭﻮﯾ ﺮﺑﺍﺮﺑ ﺭﺩ ﻥﺎﻈﻓﺎﺤﻣ"
+ kumul_khanate_events.58.d: "ﺭﺍﻮﮔﺎﻧ ﻪﺑﺮﺠﺗ ﻪﮐ ﯽﺴﮐ ﺮﻫ ﻝﺩ ﺭﺩ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ\nﺭﺩ .ﺩﺯﺍﺪﻧﺍﯽﻣ ﺱﺮﺗ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺍﺭ ﺶﺸﺗﺭﺍ ﻭ ﻭﺍ ﺎﺑ ﺭﺍﺪﯾﺩ\nﺽﺎﯿﻧﻪﺟﻮﺧ ،ﻪﻘﻄﻨﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﻭﺍ ﯼﺎﻫﺵﺭﻮﯾ ﺶﯾﺍﺰﻓﺍ ﻪﺑ ﺶﻨﮐﺍﻭ\nﺖﺳﺍ ﻩﺩﺍﺩ ﻞﯿﮑﺸﺗ «ﺭﻮﻐﯾﻭﺍ ﺯﺍ ﺖﻇﺎﻔﺣ ﻪﺧﻮﺟ» ﻡﺎﻧ ﻪﺑ ﯼﺪﯾﺪﺟ ﻩﻭﺮﮔ\nﯼﺎﻫﺵﺭﻮﯾ ﺮﺑﺍﺮﺑ ﺭﺩ ﺎﻫﺭﻮﻐﯾﻭﺍ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﺮﺑ ﺰﮐﺮﻤﺘﻣ ﯽﻫﻭﺮﮔ ﻪﮐ\nﻪﮕﻧ ﺖﯿﻨﻣﺍ ﺭﺩ ﺍﺭ ﻡﺩﺮﻣ ﻩﻭﺮﮔ ﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺖﺳﺍ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ\nﺽﺎﯿﻧﻪﺟﻮﺧ ﻪﺑ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺕﺭﺪﻗ ﺎﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻣﺍ ،ﺩﺭﺍﺩﯽﻣ\nﻦﮑﻤﻣ ،ﻩﻭﺮﮔ ﻝﻼﺤﻧﺍ ﻪﺑ ﻭﺍ ﻥﺩﺮﮐ ﺭﺍﺩﺍﻭ ﺎﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﻫﺪﺑ\n.ﻢﯿﻫﺪﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﺑ ﯼﺯﺎﺑ ﺖﺳﺩ ﺖﺳﺍ"
+ kumul_khanate_events.58.a: ".ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻞﺤﻨﻣ ﺍﺭ ﺩﻮﺧ ﻩﻭﺮﮔ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+ kumul_khanate_events.58.b: ".ﺪﻨﮐ ﺖﻈﻓﺎﺤﻣ ﻡﺩﺮﻣ ﺯﺍ ﺪﻧﺍﻮﺗﯽﻣ ﺪﻫﺍﻮﺨﺑ ﺮﮔﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+
+ kumul_khanate_events.59.t: "ﻪﺟﺩﻮﺑ ﻪﺑ ﺯﺎﯿﻧ"
+ kumul_khanate_events.59.d: "ﺯﺎﯿﻧ ﯼﺮﺘﺸﯿﺑ ﻪﺟﺩﻮﺑ ﻪﺑ ﺎﻌﻗﺍﻭ ﺎﻣ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﻢﻈﻧ ﻆﻔﺣ ﯼﺍﺮﺑ\nﺭﺩ ﺢﻠﺻ ﻆﻔﺣ ﯼﺍﺮﺑ ﺵﻼﺗ ﻭ ﺩﻮﺧ ﺕﻼﯿﮑﺸﺗ ﺵﺮﺘﺴﮔ ﺎﺑ ﺎﻣ .ﻢﯾﺭﺍﺩ\n.ﻢﯾﺍﻩﺩﺮﮐ ﯽﻟﺎﺧ ﺍﺭ ﺩﻮﺧ ﺮﯾﺎﺧﺫ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ،ﻥﺎﺘﺳﺍ ﺮﺳﺍﺮﺳ\nﺭﺎﯿﺘﺧﺍ ﺭﺩ ﺍﺭ ﺎﻣ ﺯﺎﯿﻧ ﺩﺭﻮﻣ ﻪﺟﺩﻮﺑ ﻪﮐ ﯼﺩﺍﺮﻓﺍ ﻦﯾﺮﺗﯽﻠﺻﺍ\n:ﺪﻨﺘﺴﻫ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺭﻮﺸﮐ ﺭﺩ ﺫﻮﻔﻧ ﺎﺑ ﺩﺮﻓ ﻪﺳ ،ﺪﻧﺭﺍﺩ\nﺯﺍ ﯽﮑﯾ ﺯﺍ ﺪﯾﺎﺑ ﺎﻣ .ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻭ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ،ﺽﺎﯿﻧﻪﺟﻮﺧ\n.ﺪﻫﺪﺑ ﺎﻣ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻪﺟﺩﻮﺑ ﺯﺍ ﯼﺭﺍﺪﻘﻣ ﻪﮐ ﻢﯿﻫﺍﻮﺨﺑ ﺎﻫﻥﺁ"
+ kumul_khanate_events.59.a: ".ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻦﻓ ﻪﺟﺩﻮﺑ ﺯﺍ"
+ kumul_khanate_events.59.b: ".ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ﻪﺟﺩﻮﺑ ﺯﺍ"
+ kumul_khanate_events.59.c: ".ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﺟﺩﻮﺑ ﺯﺍ"
+
+ kumul_khanate_events.70.t: "ﻒﯿﻌﺿ ﯽﺗﺎﯿﻟﺎﻣ ﺪﻣﺁﺭﺩ"
+ kumul_khanate_events.70.d: "،ﻢﯾﺩﻮﺑ ﺭﺍﺩﺎﻓﻭ ﺍﻮﻬﯾﺩ ﻢﯾﮊﺭ ﻪﺑ ﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺎﻫﻥﺮﻗ ﯼﺍﺮﺑ\nﺖﺳﺩ ﻪﺑ ﺎﻫﻥﺁ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﺪﻣﺁﺭﺩ ﻕﺎﻔﺗﺍ ﻪﺑ ﺐﯾﺮﻗ ﺖﯾﺮﺜﮐﺍ\nﻦﯾﺍﺮﺑﺎﻨﺑ ،ﺖﺳﺍ ﮏﭼﻮﮐ ﺭﺎﯿﺴﺑ ﻝﻮﻣﻮﮐ ﯽﻌﻗﺍﻭ ﻪﻘﻄﻨﻣ .ﻢﯾﺩﺭﻭﺁﯽﻣ\nﺎﻣ ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺩﻮﺑ ﯽﻓﺎﮐﺎﻧ ﻥﺁ ﺯﺍ ﻩﺪﻣﺁ ﺖﺳﺩ ﻪﺑ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ\nﻡﺩﺮﻣ .ﻢﯾﺩﺭﻭﺁﯽﻣ ﺖﺳﺩ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﻮﺧ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﻝﻮﭘ ﺮﺘﺸﯿﺑ\nﺯﺍ ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺪﻧﺩﺮﮐﯽﻣ ﺖﺧﺍﺩﺮﭘ ﻡﺍﺩ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﺽﺭﺍﻮﻋ ﻝﻮﻣﻮﮐ\n،ﯽﻧﺎﺘﺳﺕﺎﯿﻟﺎﻣ ﻞﺼﻓ ﻥﺪﯿﺳﺭ ﺍﺮﻓ ﺎﺑ ،ﺍﻮﻬﯾﺩ ﻢﯿﻘﺘﺴﻣ ﻝﺮﺘﻨﮐ ﻥﺎﻣﺯ\nﺐﺳﺎﻨﻣ ﯽﺗﺎﯿﻟﺎﻣ ﺖﺧﺎﺳﺮﯾﺯ ﺪﻗﺎﻓ ﺎﻣ :ﻢﯾﺍﻩﺩﺭﻮﺧﺮﺑ ﻞﮑﺸﻣ ﻪﺑ\nﻪﮐ ﯼﺩﺍﺮﻓﺍ ﻪﻧ ﻭ ﻢﯾﺭﺍﺩ ﯽﻓﺎﮐ ﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻪﻧ .ﻢﯿﺘﺴﻫ\n،ﺭﻮﺸﮐ ﻖﻃﺎﻨﻣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺭﺩ .ﺪﻨﻨﮐ ﻝﻮﺻﻭ ﺍﺭ ﺎﻫﺕﺎﯿﻟﺎﻣ ﺎﻌﻗﺍﻭ\nﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ،ﺖﺳﺍ ﻒﯿﻌﺿ ﻩﮋﯾﻭ ﻪﺑ ﺎﻫﺖﺧﺎﺳﺮﯾﺯ ﻪﮐ ﯽﯾﺎﺟ\nﺎﻣﺍ ﺪﻨﺘﺴﻫ ﺕﺎﯿﻟﺎﻣ ﯼﺭﻭﺁﻊﻤﺟ ﻝﺎﺣ ﺭﺩ ﻥﺎﻨﭽﻤﻫ ﯽﻠﺒﻗ ﺖﻟﻭﺩ ﺶﮐﺮﺳ\nﯼﺍﺮﺑ ﺵﻼﺗ ﻝﺎﺣ ﺭﺩ ﻥﻮﻨﮐﺍ ﺎﻣ .ﺪﻨﻨﮐﯽﻣ ﻪﺘﺷﺎﺒﻧﺍ ﺩﻮﺧ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ\nﺱﺭﺎﺒﻟﻮﯾ ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻡﺍﺰﻋﺍ\n.ﻢﯿﺘﺴﻫ ﺎﻫﺕﺎﯿﻟﺎﻣ ﻝﻮﺻﻭ ﯼﺍﺮﺑ ﻥﺎﺧ"
+ kumul_khanate_events.70.a: "!ﺖﻨﻌﻟ"
+
+ kumul_khanate_events.71.t: "ﺪﻨﮐﯽﻣ ﯽﻨﯿﺸﻧﺐﻘﻋ ﺎﻫﻪﭙﺗ ﻪﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ"
+ kumul_khanate_events.71.d: "ﺎﻣ ،ﻢﯾﺩﺮﮐ ﺖﯿﺒﺜﺗ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺮﺑ ﺍﺭ ﺩﻮﺧ ﺖﻣﻮﮑﺣ ﻪﮐ ﯽﻧﺎﻣﺯ ﺯﺍ\n.ﺖﺳﺍ ﻩﺪﺷ ﻩﺩﺰﻟﺩ ﻭ ﻪﺘﺴﺧ ﺎﻫﯼﺯﺎﺑﺖﺳﺎﯿﺳ ﻦﯾﺍ ﻡﺎﻤﺗ ﺯﺍ ﮓﻨﯿﮕﻧﻭﮊ\nﻥﻮﻨﮐﺍ ﻭ ﺪﻣﺁ ﻝﻮﻣﻮﮐ ﻪﺑ ﺕﺭﺪﻗ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﺍﺪﺘﺑﺍ ﺭﺩ ﻭﺍ\nﺪﻨﮐ ﯽﻨﯿﺸﻧﺐﻘﻋ ﺎﻫﻪﭙﺗ ﻪﺑ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ،ﺖﺳﺍ ﻩﺪﺷ ﻒﻗﻮﺘﻣ ﻪﮐ\nﻪﮐ ﺪﻫﺩ ﻩﺪﻋﻭ ﻭ ﺩﺩﺮﮔﺯﺎﺑ ﺩﻮﺧ ﯽﮕﺸﯿﻤﻫ ﯼﺎﻫﺕﺭﺎﻏ ﻭ ﺎﻫﺵﺭﻮﯾ ﻪﺑ ﺎﺗ\nﻞﻗﺍﺪﺣ ﺎﯾ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻡﺩﺮﻣ .ﺖﺸﮔ ﺪﻫﺍﻮﺧﺯﺎﺑ ﮓﻨﺟ ﺯﻭﺮﺑ ﺕﺭﻮﺻ ﺭﺩ\nﻪﺑ ﯽﺴﻔﻧ ،ﺪﻧﻮﺷ ﻭﺮﺑﻭﺭ ﻭﺍ ﯼﺎﻫﺵﺭﻮﯾ ﺎﺑ ﺪﻨﺘﺴﯿﻧ ﺭﻮﺒﺠﻣ ﻪﮐ ﯽﻧﺎﺴﮐ\nﻦﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﯼﺍﺮﺑ ﯽﺴﻧﺎﺷ ﺮﮕﯾﺩ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﮐ ﺪﻨﺸﮐﯽﻣ ﯽﺘﺣﺍﺭ\n.ﺩﺭﺍﺪﻧ ﻥﺎﺘﺳﺍ ﺮﺳﺍﺮﺳ ﺭﺩ ﺕﺭﺪﻗ"
+ kumul_khanate_events.71.a: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﮎﺮﺗ ﺍﺭ ﻥﺎﻤﺘﺧﺎﺳ ﺏﺎﺼﻗ"
+
+ kumul_khanate_events.72.t: "ﯽﻣﻼﺳﺍ ﻦﯿﻧﺍﻮﻗ ﯼﺭﺍﺮﻗﺮﺑ"
+ kumul_khanate_events.72.d: "ﻪﻠﺴﻠﺳ .ﺪﻨﺘﺴﻫ ﻡﻼﺳﺍ ﻦﯾﺩ ﻭﺮﯿﭘ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﻘﻄﻨﻣ ﻡﺩﺮﻣ ﺖﯾﺮﺜﮐﺍ\nﻡﺩﺮﻣ ﻪﺑ ﻪﮐ ﯽﻧﺎﻤﻠﺴﻣ ﺖﯿﻣﻮﻗ ،ﺖﺳﺍ ﺭﻮﻐﯾﻭﺍ ﺖﯿﻣﻮﻗ ﺯﺍ ﺎﻣ\n.ﺖﺳﺍ ﻦﯿﭼ ﯼﺎﻫﻥﺎﻫ ﺯﺍ ﺮﺗﮏﯾﺩﺰﻧ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﺭﺎﺒﺗﮎﺮﺗ\nﺯﺍ ﺶﯿﺑ ﻥﺎﺘﺳﺍ ﻦﯿﻧﺍﻮﻗ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ،ﻦﯾﺍﺮﺑﺎﻨﺑ\nﻦﯾﺍ ﺎﺑ .ﺩﻮﺷ ﻡﻼﺳﺍ ﺭﺩ ﻩﺪﺷ ﻩﺩﺍﺩ ﺵﺯﻮﻣﺁ ﻦﯿﻧﺍﻮﻗ ﻪﺑ ﻪﯿﺒﺷ ﺶﯿﭘ\nﻥﺎﮑﻣ ﻞﻘﻧ ﻥﺎﺘﺳﺍ ﻦﯾﺍ ﻪﺑ ﻪﮐ ﻥﺎﻫ ﺖﯿﻌﻤﺟ ﺯﺍ ﯽﮔﺭﺰﺑ ﺶﺨﺑ ،ﻝﺎﺣ\nﻭ ﻩﺩﺍﺩ ﻥﺎﺸﻧ ﻡﺍﺪﻗﺍ ﻦﯾﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﯼﺪﯾﺪﺷ ﺖﻣﻭﺎﻘﻣ ،ﺪﻧﺍﻩﺩﺮﮐ\n.ﻢﯿﺷﺎﺑ ﺮﺗﺭﻻﻮﮑﺳ ﺪﯾﺎﺑ ﺎﻣ ﺪﻨﯾﻮﮔﯽﻣ"
+ kumul_khanate_events.72.a: ".ﺖﻓﺮﮔ ﺪﻨﻫﺍﻮﺧ ﺩﺎﯾ ﯼﺩﻭﺯ ﻪﺑ ﺎﻫﻥﺁ"
+
+ kumul_khanate_events.80.t: "ﺭﻮﻐﯾﻭﺍ ﻥﺎﯿﺷﺭﻮﺷ ﺎﺑ ﺭﺍﺪﯾﺩ"
+ kumul_khanate_events.80.d: "ﺭﺎﻤﻗ ،ﺩﺮﮐ ﺭﺍﺪﯾﺩ ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﯽﻤﯾﺪﻗ ﻥﺎﯿﺷﺭﻮﺷ ﺎﺑ ﺽﺎﯿﻧﻪﺟﻮﺧ\nﻪﺑ ﻪﮐ ﯼﺮﻔﻧ ﺪﻨﭼ .ﻥﺎﺸﮐﺮﺘﺸﻣ ﺖﯿﻣﻮﻗ ﺱﺎﺳﺍ ﺮﺑ ﯼﺰﯿﻣﺁﻩﺮﻃﺎﺨﻣ\nﻥﺎﺸﻨﯿﻣﺯﺮﺳ ﻪﮐ ﺩﻮﺑ ﻞﯿﻟﺩ ﻦﯾﺍ ﻪﺑ ،ﺪﻧﺩﻮﺑ ﻩﺪﺷ ﻪﯿﺻﻮﺗ ﺽﺎﯿﻧﻪﺟﻮﺧ\nﺖﻋﺎﺳ ﻦﯾﺪﻨﭼ ﺯﺍ ﺲﭘ .ﺩﻮﺑ ﻩﺪﺷ ﻥﺍﺮﯾﻭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺶﺗﺭﺍ ﻂﺳﻮﺗ\nﺮﺑﺍﺮﺑ ﺭﺩ ﺭﻮﻐﯾﻭﺍ ﻥﺎﯿﺷﺭﻮﺷ ،ﻝﻮﻣﻮﮐ ﯽﻨﯾﺩ ﺱﺭﺍﺪﻣ ﺭﺩ ﻮﮕﺘﻔﮔ\nﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ،ﻥﺁ ﯼﺍﺯﺍ ﺭﺩ .ﺪﻧﺪﺷ ﻢﯿﻠﺴﺗ ﺽﺎﯿﻧﻪﺟﻮﺧ\n.ﺪﻧﻮﺷ ﺖﻟﻭﺩ ﺩﺭﺍﻭ ﺕﺎﺒﺛ ﻭ ﮏﻤﮐ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﻪﮐ"
+ kumul_khanate_events.80.a: "(ﮒﺭﺰﺑ ﺭﺩﺍﺮﺑ) !ﯽﺑﺎﻏﺁ"
+
+ kumul_khanate_events.81.t: "ﺖﻌﯾﺮﺷ ﻥﻮﻧﺎﻗ ﺎﺑ ﺕﻼﮑﺸﻣ"
+ kumul_khanate_events.81.d: "ﯼﺍﺮﺟﺍ ﯼﺍﺮﺑ ﺮﺘﺴﺑ ،ﻝﻮﻣﻮﮐ ﺭﺩ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﺐﯾﻮﺼﺗ ﻝﺎﺒﻧﺩ ﻪﺑ\nﻪﻠﺻﺎﻓﻼﺑ .ﺖﺳﺍ ﻩﺪﺷ ﻢﻫﺍﺮﻓ ﻝﻮﻣﻮﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ﺖﻌﯾﺮﺷ ﻥﻮﻧﺎﻗ\nﺎﻫﻪﻫﺩ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯽﺘﻔﻣ ﻦﯾﺮﺧﺁ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﻭﺮﺑ ﯽﺗﻼﮑﺸﻣ\nﺚﻋﺎﺑ ﺪﯾﺪﺟ ﯽﺘﻔﻣ ﮏﯾ ﺏﺎﺼﺘﻧﺍ ،ﻪﺠﯿﺘﻧ ﺭﺩ .ﺩﻮﺑ ﻪﺘﺨﯾﺮﮔ [773.GetCapitalVictoryPointName] ﻪﺑ ﺶﯿﭘ\nﺭﺩ ﯽﺘﻔﻣ ﺏﺎﺨﺘﻧﺍ ﯼﺍﺮﺑ ﯽﻠﻣ ﻞﮑﺗﻭﺮﭘ ﭻﯿﻫ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﻩﺪﺷ ﺮﺳﺩﺭﺩ\nﻝﻮﻣﻮﮐ ﻪﺑ ﻩﺮﻬﻟﺩ ﺎﺑ ﻪﮐ ﯽﻧﺎﺴﮐ ﯼﺍﺮﺑ .ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﻥﺎﻣﺎﻣﺍ ﻥﺎﯿﻣ\nﯽﻨﯾﺩ ﻪﺳﺭﺪﻣ ﺭﺩ ﻞﻘﺘﺴﻣ ﻥﺎﺘﺴﮐﺮﺗ ﻪﮐ ﺖﯿﻌﻗﺍﻭ ﻦﯾﺍ ،ﺪﻨﺘﺳﻮﯿﭘ\nﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻩﺪﻨﯾﺁ ﯽﺘﻔﻣ ﺶﯿﭘ ﺯﺍ ،ﺩﻮﺑ ﻪﺘﻓﺮﮔ ﻞﮑﺷ ﺮﻐﺷﺎﮐ\nﺭﻮﻃﻥﺎﻤﻫ ﻞﻘﺘﺴﻣ ﻪﯿﻘﻓ ﮏﯾ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﺎﺒﺘﻋﺍﯽﺑ ﯽﺳﺎﯿﺳ ﺭﺍﺰﺑﺍ\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺳﺍﻮﺧ ﻥﺁﺮﻗ ﺭﺩ ﻪﮐ"
+ kumul_khanate_events.81.a: "...ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻥﻼﺳﺭﺍ ﺐﯿﮑﺷ ﻢﯿﺘﺴﻧﺍﻮﺗﯽﻣ ﺵﺎﮐ ﯼﺍ"
+
+ kumul_khanate_events.82.t: "ﯽﻟﻮﻐﻣ ﮓﻨﻔﺗ ﺩﺍﺩﺭﺍﺮﻗ"
+ kumul_khanate_events.82.d: "ﺎﺑ ﯼﺭﺎﺼﺤﻧﺍ ﯼﺭﺎﺠﺗ ﺩﺍﺩﺭﺍﺮﻗ ﮏﯾ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﺢﺿﺍﻭ ﺕﻼﯿﮑﺸﺗ ﯼﺍﺮﺑ\nﺭﻮﻣﺄﻣ ،ﻪﺠﯿﺘﻧ ﺭﺩ .ﺎﻣ ﺎﺗ ﺖﺳﺎﻫﻥﺁ ﻊﻔﻧ ﻪﺑ ﺮﺘﺸﯿﺑ ﺎﻫﯽﻧﺎﻤﺜﻋ\nﻪﮐ ﺎﻫﻝﻮﻐﻣ .ﺖﺳﺍ ﻪﺘﻓﺭ ﻝﻮﻐﻣ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ ﻝﺎﺒﻧﺩ ﻪﺑ [KUM.GetLeader] ﺯﺍ ﯼﺮﯿﻟﺩ\n،ﺪﻧﺭﺍﺩ ﯼﺮﺘﻬﺑ ﺕﺭﺎﻬﻣ ﺕﺎﺤﯿﻠﺴﺗ ﯼﺍﺮﺑ ﻦﯿﭼ ﻭ ﻪﯿﺳﻭﺭ ﻪﺑ ﺵﺭﻮﯾ ﺭﺩ\nﺵﺯﺭﺍ [KUM.GetLeader] ،ﮓﻨﻔﺗ ﻪﻟﻮﻤﺤﻣ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ .ﺪﻨﺘﺴﻫ ﺕﺭﺎﺠﺗ ﻪﺑ ﻞﯾﺎﻣ\n.ﺖﺳﺍ ﻩﺩﺍﺩ ﻩﺪﻋﻭ ﻦﺗﻮﻫ ﯼﻼﻋﺍ ﯼﺎﻫﺵﺮﻓ ﺎﺑ ﺍﺭ ﺎﻫﻥﺁ"
+ kumul_khanate_events.82.a: ".ﺏﻮﺧ ﻪﻠﻣﺎﻌﻣ ﮏﯾ"
+
+ kumul_khanate_events.90.t: "ﺎﻫﺮﻬﺷ ﻪﻌﺳﻮﺗ"
+ kumul_khanate_events.90.d: "ﻝﻮﻣﻮﮐ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻪﺑ ﯽﮑﺘﻣ ﯽﻠﺴﻧ ﻦﯿﭼ ﺭﺩ ﯽﺳﺎﯿﺳ ﯽﮕﺘﻔﺷﺁ ﺎﻫﻥﺮﻗ\nﻭ ﺪﻧﺯﯽﻣ ﺲﭘ ﺍﺭ ﻥﺭﺪﻣ ﯽﺳﺎﯿﺳ ﺮﮑﻔﺗ ﻪﮐ ﯽﻠﺴﻧ ،ﺖﺳﺍ ﻩﺩﺍﺩ ﺵﺭﻭﺮﭘ\nﺎﺑ ﻩﺯﺭﺎﺒﻣ ﯼﺍﺮﺑ .ﺖﺳﺍ ﻩﺪﺷ ﻞﯾﺪﺒﺗ ﯼﺯﺎﺑ ﯼﺍﻩﺮﻬﻣ ﻪﺑ ﯼﺩﺍﻮﺳﯽﺑ ﺎﺑ\nﺭﺩ ﻥﺎﮑﺳﺍ ﺖﻤﯿﻗ [KUM.GetLeader] ،ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﻭ ﯽﺷﺯﻮﻣﺁ ﻩﺩﺮﺘﺴﮔ ﻞﻬﺟ ﻦﯾﺍ\nﻢﯾﺭﺍﻭﺪﯿﻣﺍ .ﺖﺳﺍ ﻩﺩﺍﺩ ﺶﻫﺎﮐ ﺩﻮﺧ ﺪﺣ ﻦﯾﺮﺗﻦﯿﯾﺎﭘ ﻪﺑ ﺍﺭ ﺎﻫﺮﻬﺷ\nﺪﻧﺍﻮﺗﯽﻣ [KUM.GetLeader] ﻪﮐ ﯼﺰﮐﺍﺮﻣ ﺭﺩ ﺎﺗ ﺪﻨﮐ ﻖﯾﻮﺸﺗ ﺍﺭ ﺮﯾﺎﺸﻋ ﺮﻣﺍ ﻦﯾﺍ\n.ﺪﻨﻧﺍﻭﺪﺑ ﻪﺸﯾﺭ ،ﺪﻨﮐ ﻝﺮﺘﻨﮐ ﺮﺗﺖﺣﺍﺭ"
+ kumul_khanate_events.90.a: "!ﯼﺯﺎﺳﯽﺑﺮﻏ ﺪﯿﯾﻮﮕﺑ ﻥﺁ ﻪﺑ ﺪﯿﻨﮑﻧ ﺖﺋﺮﺟ"
+
+ kumul_khanate_events.91.t: "ﺪﻧﻮﺷﯽﻣ ﻢﺘﺧ ﺍﻮﻬﯾﺩ ﻪﺑ ﺎﻫﻩﺩﺎﺟ ﻪﻤﻫ"
+ kumul_khanate_events.91.d: "ﻢﺘﺧ ﺍﻮﻬﯾﺩ ﻪﺑ ﺎﻫﻩﺩﺎﺟ ﻪﻤﻫ» ﯽﻨﻌﯾ ،ﺩﻮﺧ ﻪﻣﺎﻧﺮﺑ ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﺭﺩ ﯽﯾﺎﻫﻩﺩﺎﺟ ﺖﺧﺎﺳ ﯼﺍﺮﺑ ﯼﺍﻪﻣﺎﻧﺮﺑ ،ﺪﻨﮐﯽﻣ ﺯﺎﻏﺁ ﺍﺭ «ﺪﻧﻮﺷﯽﻣ\nﻪﻣﺎﻨﻌﻄﻗ ﻦﯾﺍ .ﺪﻧﻮﺷﯽﻣ ﯽﻬﺘﻨﻣ ﺍﻮﻬﯾﺩ ﺖﺨﺘﯾﺎﭘ ﻪﺑ ﻪﮐ ﺭﻮﺸﮐ ﺮﺳﺍﺮﺳ\nﺩﺎﯾ ﻪﺑ ﻪﮐ ﺩﻮﺷﯽﻣ ﻪﺟﺍﻮﻣ ﻝﻮﻣﻮﮐ ﻡﺩﺮﻣ ﺭﻮﺷﺮﭘ ﻝﺎﺒﻘﺘﺳﺍ ﺎﺑ\nﻝﺎﺣ ﺭﺩ ﯼﺎﻫﺶﺗﺭﺍ ﺯﺍ ﺏﺎﻨﺘﺟﺍ ﯼﺍﺮﺑ ﺪﻧﺩﻮﺑ ﺭﻮﺒﺠﻣ ﺪﻧﺭﻭﺁﯽﻣ\nﺪﯾﺪﺟ ﯼﺎﻫﻩﺩﺎﺟ .ﺪﻨﻨﮐ ﺭﻮﺒﻋ ﻥﺎﮑﻤﻠﮑﺗ ﻥﺎﺑﺎﯿﺑ ﺯﺍ ،ﺺﯾﺮﺣ ﯼﻭﺮﺸﯿﭘ\nﺎﻫﻩﺩﺎﺟ ﺮﯿﺴﻣ ﺯﺍ ﺝﺭﺎﺧ ﻪﮐ ﯼﺪﯾﺪﺟ ﯼﺎﻫﻩﺯﺍﻭ ﺯﺍ ﻦﯿﻨﭽﻤﻫ ﺍﻮﻬﯾﺩ ﻪﺑ\n.ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ،ﺪﻨﺘﺴﻫ"
+ kumul_khanate_events.91.a: ".ﯽﻟﺎﻋ"
+
+ kumul_khanate_events.92.t: "ﻦﯿﭼ ﻪﺑ ﺮﮕﯾﺩ ﯼﺍﻩﺩﺎﺟ"
+ kumul_khanate_events.92.d: "ﯼﺍﺮﺑ ﺎﻫﻩﺩﺎﺟ ﻦﯾﺮﺗﮎﺎﻧﺮﻄﺧ ﺯﺍ ﯽﮑﯾ ﯽﺴﮑﻫ ﻭ ﻝﻮﻣﻮﮐ ﻦﯿﺑ ﻩﺩﺎﺟ\nﯼﺎﻫﻪﻠﺗ ،ﻥﺍﺭﺍﺩﺮﺒﻫﻼﮐ ﺎﺗ ﻪﺘﻓﺮﮔ ﯽﻧﺰﻫﺍﺭ ﺯﺍ .ﺩﻮﺑ ﻥﺍﺮﻓﺎﺴﻣ\nﯼﺍﺮﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻪﻃﺎﺣﺍ ﺍﺭ ﯽﺑﺮﻏ ﻩﺯﺍﻭﺭﺩ ﺯﺍﻮﻧﺎﯾﺎﭘ ﻦﯾﺍ ﯼﺩﺎﯾﺯ\nﻦﯿﭼ ﺯﺍ ﮏﻤﮐ ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ ﯽﮔﺭﺰﺑ ﻊﻧﺎﻣ ﻩﺩﻮﺳﺮﻓ ﻩﺩﺎﺟ ﻦﯾﺍ ،[KUM.GetLeader]\nﺖﯿﻨﻣﺍ ﻭ ﻩﺩﺎﺟ ﺩﺪﺠﻣ ﯼﺭﺎﮐﺶﮐﻭﺭ ﺭﺎﺘﺳﺍﻮﺧ [KUM.GetLeader] ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺳﺍ\n.ﺖﺳﺍ ﻩﺪﺷ ﻥﺎﻧﺰﻫﺍﺭ ﯼﺯﺎﺴﮐﺎﭘ ﯼﺍﺮﺑ ﺮﺘﻬﺑ"
+ kumul_khanate_events.92.a: ".ﺏﻮﺧ ﺭﺎﮐ"
+
+ kumul_khanate_events.100.t: "ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﯽﻨﺸﺟ"
+ kumul_khanate_events.100.d: "ﺵﻼﺗ ﺭﺩ ﺖﺨﺳ ﯽﺘﻟﻭﺩ ﺕﺎﻣﺎﻘﻣ ﻭ ﻥﺍﺭﻻﺎﺳﻥﺍﻮﯾﺩ ،ﺍﺭﺯﻭ ،ﺎﻫﻩﺎﻣ ﯼﺍﺮﺑ\nﺭﺩ ﻡﺩﺮﻣ .ﺪﻧﺍﻩﺩﻮﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﻝﻮﻣﻮﮐ ﻝﺮﺘﻨﮐ ﺖﯿﺒﺜﺗ ﯼﺍﺮﺑ\nﺶﯿﭘ ﯼﺪﻨﮐ ﻪﺑ ﺕﺎﻃﺎﺒﺗﺭﺍ ﻭ ﺪﻧﺍﻩﺩﻮﺑ ﺭﺎﮐ ﻝﻮﻐﺸﻣ ﻥﺎﺘﺳﺍ ﺮﺳﺍﺮﺳ\nﺮﻬﺷ ﺭﺩ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﮏﯾ ﺖﻓﺮﮔ ﻢﯿﻤﺼﺗ [KUM.GetLeader] ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺳﺍ ﻪﺘﻓﺭ\n.ﺩﻮﺑ ﻩﺍﺮﻤﻫ ﺮﺗﮒﺭﺰﺑ ﯽﺘﺣ ﯽﺘﻓﺎﯿﺿ ﺎﺑ ﻪﮐ ﺪﻨﮐ ﺭﺍﺰﮔﺮﺑ ﻝﻮﻣﻮﮐ\nﻦﺸﺟ ﻭ ﺕﺎﻋﻼﻃﺍ ﻝﺩﺎﺒﺗ ،ﯽﯾﺎﻤﻫﺩﺮﮔ ﻦﯾﺍ ﺯﺍ ﻩﺪﺷﻡﻼﻋﺍ ﻑﺪﻫ ﻪﭼﺮﮔﺍ\nﯽﻧﺎﻬﻨﭘ ﯼﺎﻫﻩﺰﯿﮕﻧﺍ ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ﺎﻣﺍ ،ﺩﻮﺑ ﺭﺍﺪﯾﺎﭘ ﺕﺎﺒﺛ ﻦﺘﻓﺮﮔ\nﺪﻧﺭﺍﺩ ﺪﺼﻗ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ﺪﻧﺪﻘﺘﻌﻣ ﯼﺭﺎﯿﺴﺑ .ﺖﺳﺍ ﺭﺎﮐ ﺭﺩ\n:ﺪﻧﺮﯿﮕﺑ ﺍﺭ ﺖﻟﻭﺩ ﺭﺩ ﯼﺪﯿﻠﮐ ﯼﺎﻫﻩﺮﻬﭼ ﻩﺪﻨﯾﺍﺰﻓ ﺫﻮﻔﻧ ﯼﻮﻠﺟ\nﻭ ،ﻥﺎﻧﻮﺋﺎﯾ ﻦﻓ ﻥﺎﻫ ﺭﻻﺎﺳﻥﺍﻮﯾﺩ ،ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﯽﺷﺭﻮﺷ ﺭﻮﻐﯾﻭﺍ\nﻪﺑ ﯼﺭﺍﺩﺎﻓﻭ ﯼﺎﻋﺩﺍ ﺎﻫﻥﺁ ﻪﭼﺮﮔﺍ .ﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ ،ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ\nﺭﺩ ﯼﺮﮕﯾﺩ ﺪﺻﺎﻘﻣ ﻪﮐ ﺪﻧﺭﺍﺩ ﻥﺁ ﻢﯿﺑ ﯼﺭﺎﯿﺴﺑ ،ﺪﻧﺭﺍﺩ ﺍﺭ ﺎﻣ ﺖﻟﻭﺩ\n...ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺮﺳ\n\n،ﻥﺍﺯﺎﺑﺮﺳ .ﺩﻮﺑ ﺖﯿﻟﺎﻌﻓ ﺭﺩ ﻕﺮﻏ ﺮﻬﺷ ،ﻝﻮﻣﻮﮐ ﻪﺑ ﻪﻤﻫ ﺩﻭﺭﻭ ﺎﺑ\nﻦﯾﺍ ﯼﺍﺮﺑ ﯼﺯﺎﺳﻩﺩﺎﻣﺁ ﯼﻮﭘﺎﮑﺗ ﺭﺩ ﯽﮕﻤﻫ ﻥﺍﺭﻻﺎﺳﻥﺍﻮﯾﺩ ﻭ ﻥﺎﻧﺎﻘﻫﺩ\nﻩﺮﺻﺎﺤﻣ ﺭﺩ ،ﻪﻤﻫ ﺯﺍ ﺮﺗﺩﻭﺯ ﻥﺎﻧﻮﺋﺎﯾ ﻦﻓ .ﺪﻧﺩﻮﺑ ﮒﺭﺰﺑ ﺖﺴﺸﻧ\n،ﻭﺍ ﺯﺍ ﺲﭘ ﻪﻠﺻﺎﻓﻼﺑ ﻭ ﺪﯿﺳﺭ ﺩﻮﺧ ﻥﺎﻫ ﻥﺍﺭﺍﺩﺎﻓﻭ ﺯﺍ ﯽﻫﻭﺮﮔ\nﻦﺘﺧ ﯼﺎﻫﻩﻮﮐ ﺯﺍ ﺭﻮﻐﯾﻭﺍ ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﯽﻫﻭﺮﮔ ﺎﺑ ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ\nﺎﻣ ،ﺭﺮﻘﻣ ﻥﺎﻣﺯ ﺯﺍ ﺮﺗﺮﯾﺩ ﺖﻋﺎﺳ ﮏﯾ ،ﺖﯾﺎﻬﻧ ﺭﺩ .ﺪﺷ ﺩﺭﺍﻭ\nﺮﻬﺷ ﺭﺩ ﺶﻧﺍﺯﺎﺑﺮﺳ ﻩﻭﺮﮔ ﻩﺍﺮﻤﻫ ﮎﺎﯾﺮﺗ ﯼﻮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﮓﻨﯾﮓﻧﻭﮊ\nﺩﺭﻮﻣ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ﻂﺳﻮﺗ ﯽﮕﻤﻫ ﺎﻫﻥﺁ .ﺪﯿﺳﺭ ﻩﺍﺭ ﺯﺍ ،ﺪﯿﭽﯿﭘﯽﻣ\nﺖﺴﺸﻧ ﻦﯾﺍ .ﺪﻨﺘﻓﺭ ﻥﺍﺮﺒﻫﺭ ﺥﺎﮐ ﻪﺑ ﻭ ﺪﻨﺘﻓﺮﮔ ﺭﺍﺮﻗ ﻝﺎﺒﻘﺘﺳﺍ\n.ﺖﻓﺮﮔﺭﺩ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﺚﺤﺑ ﻭ ﺪﯿﻣﺎﺠﻧﺍ ﻝﻮﻃ ﻪﺑ ﺎﻫﺖﻋﺎﺳ\nﮓﻨﯾﮓﻧﻭﮊ ﺎﻣ ﻭ ﺩﺮﮐ ﻪﺴﻠﺟ ﮎﺮﺗ ﻪﺑ ﺪﯾﺪﻬﺗ ﺭﺎﺑ ﻦﯾﺪﻨﭼ ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ\nﻦﯾﺍ ﺎﺑ .ﺖﻓﺮﮔ ﺱﺭﺎﺒﻟﻮﯾ ﺕﺭﻮﺻ ﺖﻤﺳ ﻪﺑ ﺎﻤﯿﻘﺘﺴﻣ ﺍﺭ ﯼﺍﻪﺤﻠﺳﺍ ﯽﺘﺣ\nﻡﺎﺠﻧﺍﺮﺳ ﺢﻠﺻ ﻭ ﺪﺷ ﻞﺻﺎﺣ ﯽﺗﺎﻘﻓﺍﻮﺗ ،ﺪﯿﺷﺭﻮﺧ ﺏﻭﺮﻏ ﺎﺑ ،ﻝﺎﺣ\nﻭ ﺪﺷ ﻩﺩﺭﻭﺁ ﮒﺭﺰﺑ ﯽﺘﻓﺎﯿﺿ ﯼﺍﺮﺑ ﺍﺬﻏ ﺖﯾﺎﻬﻧ ﺭﺩ .ﺪﯾﺩﺮﮔ ﺭﺍﺮﻗﺮﺑ\nﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺕﺎﺒﺛ ﯽﺘﻣﻼﺳ ﻪﺑ ﯽﻣﺎﺟ ،ﻪﺴﻠﺟ ﺭﺩ ﺮﺿﺎﺣ ﻥﺍﺩﺮﻣ\n.ﺪﻧﺪﯿﺷﻮﻧ"
+ kumul_khanate_events.100.a: ".ﺖﺳﺍ ﺖﯿﻨﻣﺍ ﺭﺩ ﺕﺎﻧﺎﺧ"
+
+ kumul_khanate_events.101.t: "ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﯽﻨﺸﺟ"
+ kumul_khanate_events.101.d: "ﻝﻮﻐﺸﻣ ﺖﺨﺳ ﯽﺘﻟﻭﺩ ﺕﺎﻣﺎﻘﻣ ﻭ ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ،ﺍﺭﺯﻭ ،ﺎﻫﻩﺎﻣ ﯼﺍﺮﺑ\nﺮﺳﺍﺮﺳ ﺭﺩ ﻡﺩﺮﻣ .ﺪﻧﺍﻩﺩﻮﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺎﻫﯽﻟﻮﻣﻮﮐ ﻝﺮﺘﻨﮐ ﻦﯿﻣﺄﺗ\n[KUM.GetLeader] ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺪﻨﮐ ﺕﺎﻃﺎﺒﺗﺭﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺭﺎﮐ ﻥﺎﺘﺳﺍ\nﻦﺸﺟ ﮏﯾ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﮏﯾ ﺖﻓﺮﮔ ﻢﯿﻤﺼﺗ\n،ﺖﺴﺸﻧ ﻦﯾﺍ ﻩﺪﺷﻡﻼﻋﺍ ﻑﺪﻫ ﻪﭼﺮﮔﺍ .ﺪﻨﮐ ﺭﺍﺰﮔﺮﺑ ﺮﺗﮒﺭﺰﺑ ﯽﺘﺣ\nﺖﺳﺍ ﺢﺿﺍﻭ ﺎﻣﺍ ،ﺩﻮﺑ ﻡﻭﺍﺪﻣ ﺕﺎﺒﺛ ﻦﺘﻓﺮﮔ ﻦﺸﺟ ﻭ ﺕﺎﻋﻼﻃﺍ ﯼﺮﯿﮕﯿﭘ\nﻑﺪﻫ ﺪﻧﺪﻘﺘﻌﻣ ﯼﺭﺎﯿﺴﺑ .ﺩﺭﺍﺩ ﯼﺮﺗﯽﻧﺎﻬﻨﭘ ﯼﺎﻫﻩﺰﯿﮕﻧﺍ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ\nﻩﺮﻬﭼ ﻦﯾﺪﻨﭼ ﺪﺷﺭ ﻪﺑ ﻭﺭ ﺫﻮﻔﻧ ﻥﺩﺮﮐ ﻒﻗﻮﺘﻣ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader]\nﻥﺎﻫ ﺕﺍﺮﮐﻭﺭﻮﺑ ،ﺽﺎﯿﻧﻪﺟﻮﺧ ﺪﺗﺮﻣ ﺭﻮﻐﯾﻭﺍ :ﺖﺳﺍ ﺖﻟﻭﺩ ﺭﺩ ﯼﺪﯿﻠﮐ\nﺎﻋﺩﺍ ﺎﻫﻥﺁ ﻪﭼﺮﮔﺍ .ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ ﻭ ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﻪﮐ ﺪﻨﺳﺮﺗﯽﻣ ﯼﺭﺎﯿﺴﺑ ﺎﻣﺍ ،ﺪﻧﺭﺍﺩ ﯼﺭﺍﺩﺎﻓﻭ ﺎﻣ ﺖﻟﻭﺩ ﻪﺑ ﺪﻨﻨﮐﯽﻣ\n...ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯼﺮﮕﯾﺩ ﺕﺎﯿﻧ ﺎﻫﻥﺁ\n\n.ﺩﻮﺑ ﻩﺪﺷ ﺖﯿﻟﺎﻌﻓ ﺯﺍ ﻮﻠﻤﻣ ﺮﻬﺷ ،ﻝﻮﻣﻮﮐ ﻪﺑ ﻪﻤﻫ ﺩﻭﺭﻭ ﺎﺑ\nﻭ ﻥﺪﯾﻭﺩ ﻝﺎﺣ ﺭﺩ ﯽﮕﻤﻫ ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﻭ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ،ﻥﺍﺯﺎﺑﺮﺳ\n،ﺪﯿﺳﺭ ﻝﻭﺍ ﻥﺎﺋﻭﺎﯾ ﻦﻓ .ﺪﻧﺩﻮﺑ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﯼﺍﺮﺑ ﺕﺎﮐﺭﺍﺪﺗ ﻡﺎﺠﻧﺍ\nﻩﺩﺮﮐ ﻪﻃﺎﺣﺍ ﺍﺭ ﻭﺍ ﻥﺎﻫ ﻥﺍﺭﺍﺩﺎﻓﻭ ﺯﺍ ﯽﻫﻭﺮﮔ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﺭﺩ ،ﺪﻣﺁ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﺭﺎﻈﺘﻧﺍ ﺪﺣ ﺯﺍ ﺮﺗﺮﯾﺩ ﺖﻋﺎﺳ ﮏﯾ .ﺪﻧﺩﻮﺑ\nﺮﻬﺷ ﺭﺩ ﻪﮐ ﺩﻮﺑ ﺶﻧﺍﺯﺎﺑﺮﺳ ﻪﺘﺳﺩ ﻩﺍﺮﻤﻫ ﮎﺎﯾﺮﺗ ﯼﻮﺑ ﻪﮐ ﯽﻟﺎﺣ\n.ﺪﺷﯽﻣ ﺲﺣ ﺕﺪﺷ ﻪﺑ ﯽﺴﮐ ﯽﻟﺎﺧ ﯼﺎﺟ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺩﺯﯽﻣ ﻪﺳﺮﭘ\nﻡﻼﻋﺍ ﯼﺍﻪﻣﺎﻧ ﺭﺩ ﺶﯿﭘ ﺯﻭﺭ ﺪﻨﭼ ﻦﯿﻤﻫ ﻪﮑﻨﯾﺍ ﺩﻮﺟﻭ ﺎﺑ ،ﺽﺎﯿﻧﻪﺟﻮﺧ\nﻭ [KUM.GetLeader] ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﺷﯽﻤﻧ ﻩﺪﯾﺩ ﺎﺟﭻﯿﻫ ،ﺪﯾﺁﯽﻣ ﻪﮐ ﺩﻮﺑ ﻩﺩﺮﮐ\nﺖﺴﺸﻧ ،ﺪﻧﺩﺮﮐ ﻝﺪﺑ ﻭ ﺩﺭ ﻢﻫ ﻪﺑ ﯼﺍﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ ﯼﺎﻫﻩﺎﮕﻧ ﺱﺭﺎﺒﻟﻮﯾ\n.ﺩﻮﺷ ﺯﺎﻏﺁ ﻭﺍ ﻥﻭﺪﺑ ﺪﺷ ﺭﻮﺒﺠﻣ\n\nﯽﻟﺎﺣ ﺭﺩ .ﺩﺪﻧﻮﯿﭙﺑ ﺖﺴﺸﻧ ﻪﺑ ﺖﺷﺍﺩ ﺪﺼﻗ ﺽﺎﯿﻧﻪﺟﻮﺧ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﺮﺳ ﺖﺸﭘ ﺭﺍﺩﺎﻓﻭ ﺭﻮﻐﯾﻭﺍ ﺯﺎﺑﺮﺳ 500 ،ﺪﺷ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺩﺭﺍﻭ ﻭﺍ ﻪﮐ\nﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ ﻭ ﺮﻬﺷ ﻥﺎﻧﺎﺒﻬﮕﻧ ﻦﺘﺸﮐ ﺯﺍ ﺲﭘ .ﺪﻨﺘﻓﺭ ﻩﮊﺭ ﻭﺍ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻧﺩﺮﮐ ﻩﺮﺻﺎﺤﻣ ﺍﺭ ﻥﺍﺮﺒﻫﺭ ﺥﺎﮐ ﺎﻫﻥﺁ ،ﮓﻨﯿﮕﻧﻭﮊ\nﻪﺑ ﺎﻫﻥﺁ .ﺪﺷ ﺖﺴﺸﻧ ﺩﺭﺍﻭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﺯﺍ ﺮﻔﻧ 20 ﺎﺑ ﺽﺎﯿﻧﻪﺟﻮﺧ\nﺎﻣ ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﻭ ﺪﻨﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺖﺴﺸﻧ ﻝﺮﺘﻨﮐ ﺖﻋﺮﺳ\nﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﻧﺩﺮﮐ ﺮﯿﮕﺘﺳﺩ ﺍﺭ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ،ﮓﻨﯿﮕﻧﻭﮊ\nﻪﮐ ﯼﺩﺎﯾﺯ ﺫﻮﻔﻧ ﺎﺑ .ﺪﯾﺩ ﺪﻨﻫﺍﻮﺨﻧ ﺍﺭ ﯼﺩﺍﺯﺁ ﺮﮕﯾﺩ ﻻﺎﻤﺘﺣﺍ ﺎﻫﻥﺁ\n.ﺖﺳﺍ ﻩﺪﺷ ﺖﯿﺒﺜﺗ ﺶﯿﭘ ﺯﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ﺕﺭﺪﻗ ،ﺪﻧﺭﺍﺩ ﺖﻟﻭﺩ ﺭﺩ"
+ kumul_khanate_events.101.a: ".ﺪﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ ﻝﻮﻣﻮﮐ ﺭﺩ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+
+ kumul_khanate_events.102.t: "ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﯽﻨﺸﺟ"
+ kumul_khanate_events.102.d: "ﻝﻮﻐﺸﻣ ﺖﺨﺳ ﯽﺘﻟﻭﺩ ﺕﺎﻣﺎﻘﻣ ﻭ ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ،ﺍﺭﺯﻭ ،ﺎﻫﻩﺎﻣ ﯼﺍﺮﺑ\nﺮﺳﺍﺮﺳ ﺭﺩ ﻡﺩﺮﻣ .ﺪﻧﺍﻩﺩﻮﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺎﻫﯽﻟﻮﻣﻮﮐ ﻝﺮﺘﻨﮐ ﻦﯿﻣﺄﺗ\n[KUM.GetLeader] ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺪﻨﮐ ﺕﺎﻃﺎﺒﺗﺭﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺭﺎﮐ ﻥﺎﺘﺳﺍ\nﻦﺸﺟ ﮏﯾ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﮏﯾ ﺖﻓﺮﮔ ﻢﯿﻤﺼﺗ\n،ﺖﺴﺸﻧ ﻦﯾﺍ ﻩﺪﺷﻡﻼﻋﺍ ﻑﺪﻫ ﻪﭼﺮﮔﺍ .ﺪﻨﮐ ﺭﺍﺰﮔﺮﺑ ﺮﺗﮒﺭﺰﺑ ﯽﺘﺣ\nﺖﺳﺍ ﺢﺿﺍﻭ ﺎﻣﺍ ،ﺩﻮﺑ ﻡﻭﺍﺪﻣ ﺕﺎﺒﺛ ﻦﺘﻓﺮﮔ ﻦﺸﺟ ﻭ ﺕﺎﻋﻼﻃﺍ ﯼﺮﯿﮕﯿﭘ\nﻑﺪﻫ ﺪﻧﺪﻘﺘﻌﻣ ﯼﺭﺎﯿﺴﺑ .ﺩﺭﺍﺩ ﯼﺮﺗﯽﻧﺎﻬﻨﭘ ﯼﺎﻫﻩﺰﯿﮕﻧﺍ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ\nﻩﺮﻬﭼ ﻦﯾﺪﻨﭼ ﺪﺷﺭ ﻪﺑ ﻭﺭ ﺫﻮﻔﻧ ﻥﺩﺮﮐ ﻒﻗﻮﺘﻣ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader]\nﻥﺎﻫ ﺕﺍﺮﮐﻭﺭﻮﺑ ،ﺽﺎﯿﻧﻪﺟﻮﺧ ﺪﺗﺮﻣ ﺭﻮﻐﯾﻭﺍ :ﺖﺳﺍ ﺖﻟﻭﺩ ﺭﺩ ﯼﺪﯿﻠﮐ\nﺎﻋﺩﺍ ﺎﻫﻥﺁ ﻪﭼﺮﮔﺍ .ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ ﻭ ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﻪﮐ ﺪﻨﺳﺮﺗﯽﻣ ﯼﺭﺎﯿﺴﺑ ﺎﻣﺍ ،ﺪﻧﺭﺍﺩ ﯼﺭﺍﺩﺎﻓﻭ ﺎﻣ ﺖﻟﻭﺩ ﻪﺑ ﺪﻨﻨﮐﯽﻣ\n...ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯼﺮﮕﯾﺩ ﺕﺎﯿﻧ ﺎﻫﻥﺁ\n\n.ﺩﻮﺑ ﻩﺪﺷ ﺖﯿﻟﺎﻌﻓ ﺯﺍ ﻮﻠﻤﻣ ﺮﻬﺷ ،ﻝﻮﻣﻮﮐ ﻪﺑ ﻪﻤﻫ ﺩﻭﺭﻭ ﺎﺑ\nﻭ ﻥﺪﯾﻭﺩ ﻝﺎﺣ ﺭﺩ ﯽﮕﻤﻫ ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﻭ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ،ﻥﺍﺯﺎﺑﺮﺳ\n،ﺪﯿﺳﺭ ﻝﻭﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ .ﺪﻧﺩﻮﺑ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﯼﺍﺮﺑ ﺕﺎﮐﺭﺍﺪﺗ ﻡﺎﺠﻧﺍ\nﺖﻋﺎﺳ ﮏﯾ .ﻦﺗﻮﻫ ﯼﺎﻫﻩﻮﮐ ﺯﺍ ﺭﻮﻐﯾﻭﺍ ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﯽﻫﻭﺮﮔ ﺎﺑ\nﯼﻮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻣﺁ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﺭﺎﻈﺘﻧﺍ ﺪﺣ ﺯﺍ ﺮﺗﺮﯾﺩ\nﺎﺑ .ﺪﻧﺩﺯﯽﻣ ﻪﺳﺮﭘ ﺮﻬﺷ ﺭﺩ ﻪﮐ ﺩﻮﺑ ﺶﻧﺍﺯﺎﺑﺮﺳ ﻪﺘﺳﺩ ﻩﺍﺮﻤﻫ ﮎﺎﯾﺮﺗ\nﺎﺑ ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ .ﺪﺷﯽﻣ ﺲﺣ ﺕﺪﺷ ﻪﺑ ﯽﺴﮐ ﯽﻟﺎﺧ ﯼﺎﺟ ،ﻝﺎﺣ ﻦﯾﺍ\nﻪﮐ ﺩﻮﺑ ﻩﺩﺮﮐ ﻡﻼﻋﺍ ﯼﺍﻪﻣﺎﻧ ﺭﺩ ﺶﯿﭘ ﺯﻭﺭ ﺪﻨﭼ ﻦﯿﻤﻫ ﻪﮑﻨﯾﺍ ﺩﻮﺟﻭ\nﯼﺎﻫﻩﺎﮕﻧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﺷﯽﻤﻧ ﻩﺪﯾﺩ ﺎﺟﭻﯿﻫ ،ﺪﯾﺁﯽﻣ\nﻥﻭﺪﺑ ﺪﺷ ﺭﻮﺒﺠﻣ ﺖﺴﺸﻧ ،ﺪﻧﺩﺮﮐ ﻝﺪﺑ ﻭ ﺩﺭ ﻢﻫ ﻪﺑ ﯼﺍﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ\n.ﺩﻮﺷ ﺯﺎﻏﺁ ﻭﺍ\n\nﯽﻟﺎﺣ ﺭﺩ .ﺩﺪﻧﻮﯿﭙﺑ ﺖﺴﺸﻧ ﻪﺑ ﺖﺷﺍﺩ ﺪﺼﻗ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﻭﺍ ﺮﺳ ﺖﺸﭘ ﻥﺎﻫ ﺭﺍﺩﺎﻓﻭ ﺯﺎﺑﺮﺳ 250 ،ﺪﺷ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺩﺭﺍﻭ ﻭﺍ ﻪﮐ\nﻦﻓ ﻪﺑ ،ﺎﻫﻭﺮﯿﻧ ﺎﺑ ﻥﺪﯿﮕﻨﺟ ﯼﺎﺟ ﻪﺑ ﺮﻬﺷ ﻥﺎﻧﺎﺒﻬﮕﻧ .ﺪﻨﺘﻓﺭ ﻩﮊﺭ\n.ﺪﻧﺩﻮﺑ ﻪﺘﻓﺮﮔ ﻝﻮﭘ ﻭﺍ ﻂﺳﻮﺗ ﻭﺍ ﺩﻭﺭﻭ ﺯﺍ ﺶﯿﭘ ﺍﺮﯾﺯ ،ﺪﻨﺘﺳﻮﯿﭘ\nﻪﺑ ،ﺪﻧﺩﻮﺑ ﻡﺮﮔﺮﺳ ﻪﻧﺎﺨﺸﮐﻩﺮﯿﺷ ﮏﯾ ﺭﺩ ﻪﮐ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ\nﻦﻓ ﯼﻭﺮﯿﻧ ،ﻦﯾﺍ ﻝﺎﺒﻧﺩ ﻪﺑ .ﺪﻧﺪﺷ ﻪﺘﺷﺍﺩﺮﺑ ﻩﺍﺭ ﺮﺳ ﺯﺍ ﯽﺘﺣﺍﺭ\nﺮﻔﻧ 20 ﺎﺑ ﻦﻓ ﺩﻮﺧ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺩﺮﮐ ﻩﺮﺻﺎﺤﻣ ﺍﺭ ﻥﺍﺮﺒﻫﺭ ﺥﺎﮐ\nﻪﺑ ﺍﺭ ﺖﺴﺸﻧ ﻝﺮﺘﻨﮐ ﺖﻋﺮﺳ ﻪﺑ ﺎﻫﻥﺁ .ﺪﺷ ﺖﺴﺸﻧ ﺩﺭﺍﻭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﺯﺍ\nﺍﺭ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﺽﺎﯿﻧﻪﺟﻮﺧ ﻭ ﺪﻨﺘﻓﺮﮔ ﺖﺳﺩ\nﺍﺭ ﯼﺩﺍﺯﺁ ﺮﮕﯾﺩ ﻻﺎﻤﺘﺣﺍ ﺎﻫﻥﺁ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﻧﺩﺮﮐ ﺮﯿﮕﺘﺳﺩ\nﻦﻓ ﺕﺭﺪﻗ ،ﺩﺭﺍﺩ ﺖﻟﻭﺩ ﺭﺩ ﻪﮐ ﯼﺩﺎﯾﺯ ﺫﻮﻔﻧ ﺎﺑ .ﺪﯾﺩ ﺪﻨﻫﺍﻮﺨﻧ\n.ﺖﺳﺍ ﻩﺪﺷ ﺖﯿﺒﺜﺗ ﺶﯿﭘ ﺯﺍ ﻥﺎﺋﻭﺎﯾ"
+ kumul_khanate_events.102.a: ".ﺪﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ ﻝﻮﻣﻮﮐ ﺭﺩ ﻥﺎﺋﻭﺎﯾ ﻦﻓ"
+
+ kumul_khanate_events.103.t: "ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﯽﻨﺸﺟ"
+ kumul_khanate_events.103.d: "ﻝﻮﻐﺸﻣ ﺖﺨﺳ ﯽﺘﻟﻭﺩ ﺕﺎﻣﺎﻘﻣ ﻭ ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ،ﺍﺭﺯﻭ ،ﺎﻫﻩﺎﻣ ﯼﺍﺮﺑ\nﺮﺳﺍﺮﺳ ﺭﺩ ﻡﺩﺮﻣ .ﺪﻧﺍﻩﺩﻮﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺎﻫﯽﻟﻮﻣﻮﮐ ﻝﺮﺘﻨﮐ ﻦﯿﻣﺄﺗ\n[KUM.GetLeader] ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺪﻨﮐ ﺕﺎﻃﺎﺒﺗﺭﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﺭﺎﮐ ﻥﺎﺘﺳﺍ\nﻦﺸﺟ ﮏﯾ ﻩﺍﺮﻤﻫ ﻪﺑ ،ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺭﺩ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﮏﯾ ﺖﻓﺮﮔ ﻢﯿﻤﺼﺗ\n،ﺖﺴﺸﻧ ﻦﯾﺍ ﻩﺪﺷﻡﻼﻋﺍ ﻑﺪﻫ ﻪﭼﺮﮔﺍ .ﺪﻨﮐ ﺭﺍﺰﮔﺮﺑ ﺮﺗﮒﺭﺰﺑ ﯽﺘﺣ\nﺖﺳﺍ ﺢﺿﺍﻭ ﺎﻣﺍ ،ﺩﻮﺑ ﻡﻭﺍﺪﻣ ﺕﺎﺒﺛ ﻦﺘﻓﺮﮔ ﻦﺸﺟ ﻭ ﺕﺎﻋﻼﻃﺍ ﯼﺮﯿﮕﯿﭘ\nﻑﺪﻫ ﺪﻧﺪﻘﺘﻌﻣ ﯼﺭﺎﯿﺴﺑ .ﺩﺭﺍﺩ ﯼﺮﺗﯽﻧﺎﻬﻨﭘ ﯼﺎﻫﻩﺰﯿﮕﻧﺍ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ\nﻩﺮﻬﭼ ﻦﯾﺪﻨﭼ ﺪﺷﺭ ﻪﺑ ﻭﺭ ﺫﻮﻔﻧ ﻥﺩﺮﮐ ﻒﻗﻮﺘﻣ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader]\nﻥﺎﻫ ﺕﺍﺮﮐﻭﺭﻮﺑ ،ﺽﺎﯿﻧﻪﺟﻮﺧ ﺪﺗﺮﻣ ﺭﻮﻐﯾﻭﺍ :ﺖﺳﺍ ﺖﻟﻭﺩ ﺭﺩ ﯼﺪﯿﻠﮐ\nﺎﻋﺩﺍ ﺎﻫﻥﺁ ﻪﭼﺮﮔﺍ .ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻮﺴﻧﺎﮔ ﺏﺎﺼﻗ ﻭ ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﻪﮐ ﺪﻨﺳﺮﺗﯽﻣ ﯼﺭﺎﯿﺴﺑ ﺎﻣﺍ ،ﺪﻧﺭﺍﺩ ﯼﺭﺍﺩﺎﻓﻭ ﺎﻣ ﺖﻟﻭﺩ ﻪﺑ ﺪﻨﻨﮐﯽﻣ\n...ﺪﻨﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯼﺮﮕﯾﺩ ﺕﺎﯿﻧ ﺎﻫﻥﺁ\n\n.ﺩﻮﺑ ﻩﺪﺷ ﺖﯿﻟﺎﻌﻓ ﺯﺍ ﻮﻠﻤﻣ ﺮﻬﺷ ،ﻝﻮﻣﻮﮐ ﻪﺑ ﻪﻤﻫ ﺩﻭﺭﻭ ﺎﺑ\nﻭ ﻥﺪﯾﻭﺩ ﻝﺎﺣ ﺭﺩ ﯽﮕﻤﻫ ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﻭ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ،ﻥﺍﺯﺎﺑﺮﺳ\n،ﺪﯿﺳﺭ ﻝﻭﺍ ﻥﺎﺋﻭﺎﯾ ﻦﻓ .ﺪﻧﺩﻮﺑ ﮒﺭﺰﺑ ﺖﺴﺸﻧ ﯼﺍﺮﺑ ﺕﺎﮐﺭﺍﺪﺗ ﻡﺎﺠﻧﺍ\nﻩﺩﺮﮐ ﻪﻃﺎﺣﺍ ﺍﺭ ﻭﺍ ﻥﺎﻫ ﻥﺍﺭﺍﺩﺎﻓﻭ ﺯﺍ ﯽﻫﻭﺮﮔ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﯽﻫﻭﺮﮔ ﺎﺑ ﻪﮐ ﺽﺎﯿﻧﻪﺟﻮﺧ ﻂﺳﻮﺗ ﺖﻋﺮﺳ ﻪﺑ ﻭ ،ﺪﻧﺩﻮﺑ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﺷ ﻝﺎﺒﻧﺩ ،ﺩﻮﺑ ﻩﺪﯿﺳﺭ ﻦﺗﻮﻫ ﯼﺎﻫﻩﻮﮐ ﺯﺍ ﺭﻮﻐﯾﻭﺍ\nﻪﮑﻨﯾﺍ ﺩﻮﺟﻭ ﺎﺑ ،ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ .ﺪﺷﯽﻣ ﺲﺣ ﺕﺪﺷ ﻪﺑ ﯽﺴﮐ ﯽﻟﺎﺧ ﯼﺎﺟ\n،ﺪﯾﺁﯽﻣ ﻪﮐ ﺩﻮﺑ ﻩﺩﺮﮐ ﻡﻼﻋﺍ ﯼﺍﻪﻣﺎﻧ ﺭﺩ ﺶﯿﭘ ﺯﻭﺭ ﺪﻨﭼ ﻦﯿﻤﻫ\nﯼﺎﻫﻩﺎﮕﻧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﺷﯽﻤﻧ ﻩﺪﯾﺩ ﺎﺟﭻﯿﻫ\nﻥﻭﺪﺑ ﺪﺷ ﺭﻮﺒﺠﻣ ﺖﺴﺸﻧ ،ﺪﻧﺩﺮﮐ ﻝﺪﺑ ﻭ ﺩﺭ ﻢﻫ ﻪﺑ ﯼﺍﻩﺪﻨﻨﮐﻥﺍﺮﮕﻧ\n.ﺩﻮﺷ ﺯﺎﻏﺁ ﻭﺍ\n\nﺭﺩ .ﺩﺪﻧﻮﯿﭙﺑ ﺖﺴﺸﻧ ﻪﺑ ﺖﺷﺍﺩ ﺪﺼﻗ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﺵﺭﺍﺩﺎﻓﻭ ﻥﺍﺯﺎﺑﺮﺳ ﺯﺍ ﻦﺗ 500 ،ﺪﺷ ﻝﻮﻣﻮﮐ ﺮﻬﺷ ﺩﺭﺍﻭ ﻭﺍ ﻪﮐ ﯽﻟﺎﺣ\nﺥﺎﮐ ﺎﻫﻥﺁ ،ﺮﻬﺷ ﻥﺎﻧﺎﺒﻬﮕﻧ ﻦﺘﺸﮐ ﺯﺍ ﺲﭘ .ﺪﻨﺘﻓﺭ ﻩﮊﺭ ﻭﺍ ﺮﺳ ﺖﺸﭘ\nﺮﻔﻧ 20 ﺎﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﻧﺩﺮﮐ ﻩﺮﺻﺎﺤﻣ ﺍﺭ ﻥﺍﺮﺒﻫﺭ\nﻪﺑ ﺍﺭ ﺖﺴﺸﻧ ﻝﺮﺘﻨﮐ ﺖﻋﺮﺳ ﻪﺑ ﺎﻫﻥﺁ .ﺪﺷ ﺖﺴﺸﻧ ﺩﺭﺍﻭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﺯﺍ\nﺮﯿﮕﺘﺳﺩ ﺍﺭ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ [KUM.GetLeader] ،ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﻭ ﺪﻨﺘﻓﺮﮔ ﺖﺳﺩ\nﺍﺭ ﯼﺍﻪﭽﻧﺎﭙﺗ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﻪﺴﻠﺟ ﻕﺎﺗﺍ ﺭﺩ ﺎﺟﻥﺎﻤﻫ ﺖﺳﺭﺩ .ﺪﻧﺩﺮﮐ\nﺫﻮﻔﻧ ﺎﺑ .ﺩﺮﮐ ﮏﯿﻠﺷ ﻥﺍﺩﺮﻣ ﺯﺍ ﮏﯾ ﺮﻫ ﺮﺳ ﺖﺸﭘ ﻪﺑ ﻭ ﺪﯿﺸﮐ ﻥﻭﺮﯿﺑ\nﻩﺪﺷ ﺖﯿﺒﺜﺗ ﺶﯿﭘ ﺯﺍ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺕﺭﺪﻗ ،ﺩﺭﺍﺩ ﺖﻟﻭﺩ ﺭﺩ ﻪﮐ ﯼﺩﺎﯾﺯ\n.ﺖﺳﺍ"
+ kumul_khanate_events.103.a: ".ﺪﻨﮐﯽﻣ ﺖﻣﻮﮑﺣ ﻝﻮﻣﻮﮐ ﺭﺩ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ"
+
+ kumul_khanate_events.110.t: "ﮎﺎﯾﺮﺗ ﻕﺎﭼﺎﻗ ﺖﯾﺎﻨﺟ ﻭ ﻡﺮﺟ ﺝﻮﻣ"
+ kumul_khanate_events.110.d: "ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﺕﻻﻮﺼﺤﻣ ﺪﻧﺍﻩﺪﺷ ﻖﻓﻮﻣ ﻝﻮﻣﻮﮐ ﺵﻮﮐﺖﺨﺳ ﻥﺍﺯﺭﻭﺎﺸﮐ\nﻥﺪﺷ ﺝﺭﺎﺧ ﺎﺑ ،ﻥﻮﻨﮐﺍ .ﺪﻨﻨﮐ ﻆﻔﺣ ﮓﻨﺟ ﻝﻮﻃ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﮎﺎﯾﺮﺗ\nﻞﯿﻟﺩ ﻪﺑ ﯽﺳﺎﯿﺳ ﺖﻧﻮﺸﺧ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﯼﺍﺮﺑ ﺩﻮﺧ ﯼﺎﻫﺖﺴﭘ ﺯﺍ ﺲﯿﻠﭘ\nﺎﻫﺎﺘﺳﻭﺭ ﺭﺩ ﺖﻋﺮﺳ ﻪﺑ ﮎﺎﯾﺮﺗ ﻥﺎﯿﭽﻗﺎﭼﺎﻗ ،ﯽﻠﻣ ﯼﺭﺍﺮﻄﺿﺍ ﺖﯿﻌﺿﻭ\nﻦﯿﺸﮕﻧﺯ ﮓﻧﺎﯾ ﻩﺪﺷﺺﯿﺧﺮﺗ ﻥﺍﺯﺎﺑﺮﺳ ﻥﺩﺯ ﻦﻣﺍﺩ ﺎﺑ .ﺪﻧﺍﻩﺪﺷ ﺮﻫﺎﻇ\n،ﺪﻧﺭﺍﺪﻧ ﺪﯾﺪﺟ ﻢﯾﮊﺭ ﺭﺩ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﯼﺍﺮﺑ ﯼﺩﺎﯾﺯ ﺰﯿﭼ ﻪﮐ\nﻪﯿﻠﻋ ﺎﻫﻝﺎﺳ ﻪﮐ ﻝﻮﻣﻮﮐ ﻥﺎﻣﺎﻣﺍ .ﺪﻨﺑﺎﯾﯽﻣ ﺵﺮﺘﺴﮔ ﺎﻫﻪﻧﺎﺨﺸﮐﻩﺮﯿﺷ\nﻡﻼﺳﺍ ﻭ ﻦﯿﭼ ﯼﺩﻮﺑﺎﻧ ﯼﺍﺮﺑ ﯽﺘﺴﯿﻟﺎﯾﺮﻣﺍ ﯼﺍﻪﺌﻃﻮﺗ ﻪﭽﻧﺁ\n.ﺪﻧﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﯼﺪﯿﻣﺍﺎﻧ ﺭﺩ ،ﺪﻧﺩﺮﮐﯽﻣ ﻪﻈﻋﻮﻣ ﺪﻨﺘﺴﻧﺍﺩﯽﻣ"
+ kumul_khanate_events.110.a: "!ﻢﯾﺪﯾﺮﺧ ﺖﻔﻣ ﺍﺭ ﺲﯿﻠﭘ ﻩﺎﯿﺳ ﯼﺎﺒﯾﺯ ﯼﺎﻫﻡﺮﻔﯿﻧﻮﯾ ﺎﻣ"
+
+ kumul_khanate_events.111.t: "ﺪﻨﻨﮐﯽﻣ ﺾﻘﻧ ﺍﺭ ﻝﻮﻣﻮﮐ ﺯﺮﻣ ﻥﺎﻧﺰﻫﺍﺭ"
+ kumul_khanate_events.111.d: "ﻩﺪﺷ ﺭﺎﻬﻣ ﯽﻧﻮﻧﺎﻗﯽﺑ ﻪﯿﻠﻋ ﮎﺮﺘﺸﻣ ﻑﺪﻫ ﮏﯾ ﺎﺑ ﻪﮐ ﺞﯾﺍﺭ ﯽﻧﺰﻫﺍﺭ\nﺎﻘﺑﺎﺳ ﻥﺍﺭﺎﮑﺘﯾﺎﻨﺟ .ﺖﺳﺍ ﻪﺘﺸﮔﺯﺎﺑ ﻝﻮﻣﻮﮐ ﻪﺑ ،ﺩﻮﺑ\nﻭ ﻥﺎﺴﻧﺍ ﻥﺎﯿﭽﻗﺎﭼﺎﻗ ،ﻥﺍﺭﺍﺩﺮﺒﻫﻼﮐ ﺪﻨﻧﺎﻣ ﺰﯿﻣﺁﺖﻧﻮﺸﺧﺮﯿﻏ\n.ﺪﻧﺍﻩﺪﺷ ﺪﺤﺘﻣ ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﺎﮑﯾﺪﻨﺳ ﮏﯾ ﺐﻟﺎﻗ ﺭﺩ ﻥﺎﮔﺪﻨﻨﮐﻞﻌﺟ\nﻥﺍﺭﺎﮑﺘﯾﺎﻨﺟ ﻦﯾﺍ ﺯﺍ ﯽﺧﺮﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺍﺮﺟﺎﻣ ﺶﺨﺑ ﻦﯾﺮﺗﺪﺑ\nﻖﻃﺎﻨﻣ ﺭﺩ ﺯﻮﻨﻫ ﻥﺎﺷﺭﺍﺪﺘﻗﺍ ﻪﮐ ﺪﻨﺘﺴﻫ ﯽﺘﻟﻭﺩ ﻖﺑﺎﺳ ﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ\n.ﺩﺭﺍﺩ ﺫﻮﻔﻧ ﻝﻮﻣﻮﮐ ﯽﯾﺎﺘﺳﻭﺭ"
+ kumul_khanate_events.111.a: ".ﻢﯿﻨﮐ ﻮﻔﻋ ﺍﺭ ﺎﻫﻥﺁ ﺖﺴﯿﻧ ﯼﺯﺎﯿﻧ ﻞﻗﺍﺪﺣ ﺐﺧ"
+
+ kumul_khanate_events.112.t: "ﻦﯿﭼ ﺭﺩ ﮎﺎﯾﺮﺗ ﻦﯾﺮﺘﻬﺑ"
+ kumul_khanate_events.112.d: "ﻪﮐ ﺪﻨﻫﺩﯽﻣ ﯽﻫﺍﻮﮔ ﻩﺪﺷﻡﻮﮑﺤﻣ ﻩﺯﺎﺗ ﻥﺍﺭﺎﮑﺘﯾﺎﻨﺟ ﻭ ﻞﻘﺘﺴﻣ ﻥﺍﺮﻇﺎﻧ\nﺭﺩ ﺎﻫﻥﺁ .ﺩﺭﺍﺩ ﻥﺎﯾﺮﺟ ﻝﻮﻣﻮﮐ ﺭﺩ ﺖﯾﺎﻨﺟ ﻭ ﻡﺮﺟ ﺪﯾﺪﺟ ﺝﻮﻣ\nﺭﺩ ﮎﺎﯾﺮﺗ ﻦﯾﺮﺘﻬﺑ ﻝﻮﻣﻮﮐ ﮎﺎﯾﺮﺗ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺎﻋﺩﺍ ﺩﻮﺧ ﯼﺎﻫﺕﺩﺎﻬﺷ\nﻪﻨﺤﺻ ﯽﺳﺭﺮﺑ ﺍﺮﻫﺎﻇ ﻝﻮﻣﻮﮐ ﺭﺩ ﻉﺎﺠﺷ ﺭﺎﮕﻧﺮﺒﺧ ﮏﯾ ﯽﺘﺣ .ﺖﺳﺍ ﻦﯿﭼ\nﻭﺍ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﺢﯿﺿﻮﺗ ﻭ ﻩﺩﺮﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﻝﻮﻣﻮﮐ ﺭﺩ ﺭﺪﺨﻣ ﺩﺍﻮﻣ\nﻩﻮﺤﻧ ﻪﮐ» ،ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﻭﺩ ﺍﺭ ﻥﺁ ،ﮎﺎﯾﺮﺗ ﺕﺭﺪﻗ ﺮﺑ ﺕﺭﺎﻈﻧ ﯼﺍﺮﺑ\nﻥﺁ ﻭﺍ ﻪﮐ ﺩﻭﺰﻓﺍ ﺲﭙﺳ ﺭﺎﮕﻧﺮﺒﺧ ﻦﯾﺍ «.ﺖﺳﺍ ﻥﻮﻧﺎﻗ ﻥﺎﯾﺮﺠﻣ ﺭﺎﮐ\nﻥﻮﻨﮐﺍ ﮎﺎﯾﺮﺗ ﯽﻠﺤﻣ ﻑﺮﺼﻣ ﺖﺳﺍ ﺪﻘﺘﻌﻣ ﺍﺮﯾﺯ ﺖﺳﺍ ﻩﺩﺮﮐ ﺶﯾﺎﻣﺯﺁ ﺍﺭ\nﺭﺩ ﻭ ﺩﺍﺩ ﺖﺒﺴﻧ [QIE.GetLeader] ﻪﺑ ﺍﺭ ﻥﺁ ﻭﺍ ﻪﮐ ﯽﻟﻮﺤﺗ ؛ﺖﺳﺍ ﯼﻮﻗ ﺪﺣ ﺯﺍ ﺶﯿﺑ\nﻩﺩﺯ ﺐﯿﺳﺁ ﺍﺭ ﻡﺩﺮﻣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺰﻐﻣ» ﻭﺍ ﻪﮐ ﺩﺮﮐ ﺎﻋﺩﺍ ﺵﺍﻪﻟﺎﻘﻣ\n«.ﺖﺳﺍ"
+ kumul_khanate_events.112.a: ".ﯽﻟﺎﻋ"
+
+ kumul_khanate_events.113.t: "ﺪﺳﺎﻨﺷﯽﻣ ﺖﯿﻤﺳﺭ ﻪﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﯽﯾﻮﭘ ﺭﻮﺗﺍﺮﭙﻣﺍ"
+ kumul_khanate_events.113.d: "،ﺪﺷ ﻪﺟﺍﻮﻣ ﺪﯾﺩﺮﺗ ﺎﺑ ﺍﺪﺘﺑﺍ ﺭﺩ ﻮﭽﻨﻣ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ ﺮﯿﺧﺍ ﺭﺎﺒﺧﺍ\nﻥﺎﺸﻋﺎﺒﺗﺍ ﯼﺎﻫﺯﺎﯿﻧ ﻡﻭﺍﺪﻣ ﻦﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ ﻭ ﻦﮑﭘ ﺭﺎﺒﺧﺍ ﺍﺮﯾﺯ\nﮏﯾ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺑ ﻩﺪﯿﺳﺭ ﺕﺎﺒﺛﺍ ﻪﺑ ﺎﻫﺭﺎﺑ ﺎﻫﻥﺁ ﺖﻟﻭﺩ ﻂﺳﻮﺗ\nﺍﺭ ﻭﺍ ﯽﻌﻗﺍﻭ ﺶﻨﯿﺑ ﻭ ﻒﻄﻟ ﻥﺍﻮﺟ ﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﻮﺳ ﺯﺍ ﺪﯾﺪﺟ ﻪﯿﻣﻼﻋﺍ\nﺯﺍ ﺎﻣ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﺖﯾﺎﻤﺣ ﺭﻮﺗﺍﺮﭙﻣﺍ .ﺖﺳﺍ ﻩﺩﺍﺩ ﻥﺎﺸﻧ\nﻢﻫ ﺭﺎﻨﮐ ﺭﺩ ﻪﮐ ﺎﻫﻥﺮﻗ ﻖﺣﺮﺑ ﺙﺍﺮﯿﻣ ؛ﺖﺳﺍ ﻩﺩﺮﮐ ﻡﻼﻋﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ\n.ﺖﺳﺍ ﻩﺩﺎﺘﺴﯾﺍ ﻥﺭﻮﺷ ﻦﯿﺟ ﻥﺭﺪﻣ ﯼﺩﺍﺪﺒﺘﺳﺍ ﺭﻭﺮﺗ ﺮﺑﺍﺮﺑ ﺭﺩ"
+ kumul_khanate_events.113.a: ".ﯽﻟﺎﻋ"
+
+### Focuses ###
+ KUM_nasir_reign: "ﺮﯿﺼﻧ ﺕﺎﺣﻼﺻﺍ"
+ KUM_nasir_reign_desc: "،ﯼﺭﺎﺒﺟﺍ ﺭﺎﮐ ﻭ ﯽﻣﻮﺠﻧ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ ﯽﻨﻌﯾ ،ﻩﺎﺷ ﺩﻮﻌﺴﻣ ﯼﺎﻫﺖﺳﺎﯿﺳ\nﺭﺩ ﯽﺘﻓﺮﺸﯿﭘ ﻪﻧﻮﮔﺮﻫ ﻪﮐ ﺖﺳﺍ ﺭﻮﻔﻨﻣ ﻝﻮﻣﻮﮐ ﻡﺩﺮﻣ ﺩﺰﻧ ﯼﺭﺪﻗ ﻪﺑ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺏﻮﺒﺤﻣ ﺭﺎﯿﺴﺑ ﺎﻫﻥﺁ ﻪﺑ ﻥﺩﺍﺩ ﻥﺎﯾﺎﭘ ﺖﻬﺟ"
+
+ KUM_working_begs: "ﮓﯿﺑ 21"
+ KUM_working_begs_desc: "،ﻝﻮﻣﻮﮐ ﺭﺩ ﺭﻮﻐﯾﻭﺍ ﻥﺎﮑﻟﺎﻣ ﻦﯾﺮﺗﺪﻨﻤﺗﻭﺮﺛ ﺯﺍ ﯽﻌﻤﺠﻣ ،ﮓﯿﺑ 21\nﻪﻧﺍﺰﺧ ﺮﺑ ﯼﺮﺘﺸﯿﺑ ﻝﺮﺘﻨﮐ ﺎﺗ ﺪﻧﺍﻩﺩﺍﺩ ﺭﺍﺮﻗ ﺭﺎﺸﻓ ﺖﺤﺗ ﺍﺭ ﺮﯿﺼﻧ\nﺯﻭﺭﻪﺑ ﯼﺭﺎﻤﺷﺮﺳ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻫﮓﯿﺑ .ﺩﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﻝﻮﻣﻮﮐ ﯼﺭﺍﺩ\n.ﺪﻨﺘﺴﻫ ﺩﻮﺧ ﯽﺗﺎﯿﻟﺎﻣ ﺭﺎﺑ ﺶﻫﺎﮐ ﯼﺍﺮﺑ"
+
+ KUM_reordering_tax: "ﺎﻫﺕﺎﯿﻟﺎﻣ ﯽﯾﺍﺭﺁﺯﺎﺑ"
+ KUM_reordering_tax_desc: "ﻡﺎﺠﻧﺍ ﻞﺑﺎﻗ ،ﯽﺗﺎﯿﻟﺎﻣ ﺡﻼﺻﺍ ﻭ ﯼﺭﺎﻤﺷﺮﺳ ،ﺎﻫﮓﯿﺑ ﻪﺘﺳﺍﻮﺧ ﻦﯿﻟﻭﺍ\nﻭ ﺩﺍﺯﺁ ﺩﺍﺮﻓﺍ ،ﻥﺍﺮﺟﺄﺘﺴﻣ ﻪﻤﻫ ﺯﺍ ﯼﺭﺎﻤﺷﺮﺳ ﻪﮐ ﯽﻣﺎﮕﻨﻫ .ﺖﺳﺍ\nﻝﻼﺣ ﺖﺷﻮﮔ ﺪﯿﻟﻮﺗ ﺪﻨﻧﺎﻣ ،ﺪﻣﺁﺭﺩ ﻡﺮﻓ ﻦﯾﺪﻨﭼ ،ﺩﻮﺷ ﻡﺎﺠﻧﺍ ﺎﻫﻡﺍﺩ\n.ﺪﻧﻮﺷ ﻑﺎﻌﻣ ﺕﺎﯿﻟﺎﻣ ﺯﺍ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺕﻻﺁﻦﯿﺷﺎﻣ ﺎﺑ ﺭﺎﮐ ﻭ"
+
+ KUM_opening_autonomy: "ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺶﯾﺎﺸﮔ"
+ KUM_opening_autonomy_desc: "ﯼﻭﺭ ﻪﺑ ﺮﻬﺷ ﻦﺘﺴﺑ ﺎﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺩﺮﮐﯽﻣ ﺮﮑﻓ ﻩﺎﺷ ﺩﻮﻌﺴﻣ\nﺮﺗﺖﻔﺳ ﺍﺭ ﺕﺭﺪﻗ ﺮﺑ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ،ﮓﻨﯿﭼ ﻩﺯﺎﺟﺍ ﻥﻭﺪﺑ ﻥﺍﺮﺟﺎﻬﻣ\nﯼﺮﺘﺸﯿﺑ ﺭﻮﻐﯾﻭﺍ ﻥﺍﺪﻧﻭﺮﻬﺷ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺖﺳﺍﻮﺧﺭﺩ ﺎﻫﮓﯿﺑ .ﺪﻨﮐ\n.ﺩﻮﺷ ﺭﺎﺘﻓﺭ ﺩﺍﺯﺁ ﺩﺍﺮﻓﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻫﻥﺁ ﺎﺑ ﻭ ﺪﻧﻮﺷ ﺮﻬﺷ ﺩﺭﺍﻭ"
+
+ KUM_reform_administration: "ﯼﺭﺍﺩﺍ ﯽﺋﺰﺟ ﺕﺎﺣﻼﺻﺍ"
+ KUM_reform_administration_desc: "ﺩﻮﻌﺴﻣ .ﺖﺳﺍ ﺖﯿﺣﻼﺻ ﺪﻗﺎﻓ ﻼﻣﺎﮐ ﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﺯﺍ ﺮﭘ ﻝﻮﻣﻮﮐ ﺥﺎﮐ\nﺎﻣ .ﺩﺮﮑﻧ ﻡﺍﺪﺨﺘﺳﺍ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻥﺎﺤﺘﻣﺍ ﻩﺮﻤﻧ ﺎﺑ ﺍﺭ ﺲﮐﭻﯿﻫ ﻩﺎﺷ\nﯼﻮﺠﺘﺴﺟ ﯼﺍﺮﺑ ﺩﻮﺧ ﻥﺍﺮﯾﺪﻣ ﺯﺍ ﺖﺳﺍﻮﺧﺭﺩ ﺎﺑ ﯽﮔﺩﺎﺳ ﻪﺑ\n.ﻢﯿﻨﮐ ﺱﺮﻫ ﺍﺭ ﻥﺍﺰﯾﻭﺁ ﺩﺍﺮﻓﺍ ﻦﯾﺮﺗﺪﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻪﻣﺎﻨﯿﻫﺍﻮﮔ"
+
+ KUM_incorporate_advisory: "ﺍﺭﻮﺷ ﻢﯿﻈﻨﺗ"
+ KUM_incorporate_advisory_desc: "ﻩﮋﯾﻭ ﻪﺑ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺕﺎﻧﺎﺧ ﯼﺍﺮﺑ ﯼﺮﻄﺧ ﻪﺸﯿﻤﻫ ﺭﻭﺎﺸﻣ ﻭﺩ ﺕﺭﺪﻗ\n،ﻢﯿﻨﮐ ﺮﻘﺘﺴﻣ ﺮﻬﺷ ﯼﺎﻫﺭﺍﻮﯾﺩ ﻪﺑ ﺍﺭ ﻥﺍﺭﻭﺎﺸﻣ ﺮﮔﺍ .ﺽﺎﯿﻧﻪﺟﻮﺧ ﺎﺑ\n.ﻢﯿﻨﮐ ﺩﺭ ﺎﻫﻥﺁ ﺮﺳ ﺯﺍ ﺍﺭ ﺕﺎﺣﻼﺻﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻻﺎﻤﺘﺣﺍ"
+
+ KUM_increase_begs: "ﮓﯿﺑ 30"
+ KUM_increase_begs_desc: "ﺍﺭ ﺮﮕﯾﺩ ﺮﻔﻧ 9 ﺮﮔﺍ ،ﻝﻮﻣﻮﮐ ﻪﺑ ﯽﻓﺎﺿﺍ ﺭﻮﻐﯾﻭﺍ ﺩﺍﺮﻓﺍ ﺩﻭﺭﻭ ﺎﺑ\nﺖﺳﺍ ﻦﮑﻤﻣ ﮓﯿﺑ 30 .ﺖﺳﺎﻣ ﻊﻔﻧ ﻪﺑ ﻢﯿﻨﮐ ﻪﻓﺎﺿﺍ ﺕﻼﯿﮑﺸﺗ ﻦﯾﺍ ﻪﺑ\nﺎﻫﻥﺁ ﻩﺭﻭﺎﺸﻣ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ ﺎﻣﺍ ،ﺪﻨﻨﮑﺸﺑ ﺍﺭ ﯼﻭﺎﺴﺗ ﺪﻨﻧﺍﻮﺘﻧ\n.ﻢﯾﻮﺷ ﺪﻨﻣﻩﺮﻬﺑ"
+
+ KUM_keys_kumul: "ﻝﻮﻣﻮﮐ ﯼﺎﻫﺪﯿﻠﮐ"
+ KUM_keys_kumul_desc: "ﺎﻫﮓﯿﺑ .ﺖﺳﺍ ﻩﺩﻮﺑ ﻥﺍﺭﻭﺎﺸﻣ ﺎﺑ ﻪﮐ ﺖﺳﺎﻫﻪﻫﺩ ﻝﻮﻣﻮﮐ ﻥﺎﮔﺩﺎﭘ ﺕﺭﺪﻗ\nﯼﺫﺎﺧﺍ ﻥﻭﺪﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺎﻫﻥﺁ ﺭﻮﻐﯾﻭﺍ ﯼﺎﻫﻭﺮﯿﻧ ﻪﮐ ﺪﻨﻫﺩﯽﻣ ﻩﺪﻋﻭ\nﺮﻣﺍ ﻦﯾﺍ .ﺪﻨﻨﮐ ﻩﺭﺍﺩﺍ ﺍﺭ ﺮﻬﺷ ﯼﺎﻫﺭﺍﻮﯾﺩ ،ﻡﺩﺮﻣ ﺯﺍ ﻦﯿﮕﻨﺳ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺶﻫﺎﮐ ﺍﺭ ﺎﻣ ﯼﺎﻫﯽﻧﺍﺮﮕﻧ"
+
+ KUM_kind_hand: "ﻥﺎﺑﺮﻬﻣ ﺖﺳﺩ"
+ KUM_kind_hand_desc: ".ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺎﻫﮓﯿﺑ ﺖﯾﺎﻤﺣ ﻪﺑ ﺮﻤﺘﺴﻣ ﻝﻮﻣﻮﮐ ﻥﺎﺧ ﻩﺮﻬﭼ ﯼﺯﺎﺳﺯﺎﺑ\nﻥﺎﻧﺎﻤﻠﺴﻣ ﻡﻮﺳﺭ ﻭ ﺏﺍﺩﺁ ﻪﺑ ﯼﺪﻨﺒﯾﺎﭘ ،ﺮﺗﺭﺎﻗﻭﺎﺑ ﺮﻫﺎﻇ ﻖﯾﺮﻃ ﺯﺍ\nﺭﺎﮕﺘﺳﺭ ﺪﻨﻧﺍﻮﺗﯽﻣ ﻩﺎﺷ ﺮﯿﺼﻧ ،ﺎﻫﮓﯿﺑ ﻥﺎﻫﺩ ﻪﺑ ﻥﺎﻫﺩ ﻥﺎﻨﺨﺳ ﻭ\n.ﺩﻮﺷ"
+
+ KUM_crush_corvee: "ﯼﺭﺎﮕﯿﺑ ﺏﻮﮐﺮﺳ"
+ KUM_crush_corvee_desc: "ﻦﺘﺷﺍﺩ ﻪﮕﻧ ﻢﻈﻨﻣ ﯼﺍﺮﺑ (ﯼﺭﺎﮕﯿﺑ) ﯼﺭﺎﺒﺟﺍ ﺭﺎﮐ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\nﯽﺘﻨﺳ ﻪﻘﻓ ﺖﺤﺗ .ﺩﻮﺑ ﺩﻮﻌﺴﻣ ﻩﺪﯾﺍ ﺮﻬﺷ ﯼﺭﺍﺪﻬﮕﻧ ﻭ ﻦﯿﻣﺯ ﺕﺎﻌﻄﻗ\nﻩﺩﺎﻔﺘﺳﺍ ﯽﻧﺎﻣﺯ ﺪﯾﺎﺒﻧ ﯼﺭﺎﺒﺟﺍ ﺭﺎﮐ ،ﻦﯿﭼ ﯽﻧﺪﻣ ﻕﻮﻘﺣ ﻭ ﯽﻣﻼﺳﺍ\n.ﺪﻨﮐﯽﻤﻧ ﻪﯿﺟﻮﺗ ﺍﺭ ﻥﺁ ﻥﺍﺮﮔﺭﺎﮐ ﻢﯾﺍﺮﺟ ﻪﮐ ﺩﻮﺷ"
+
+ KUM_increased_constitutionalism: "ﻩﺪﻨﯾﺍﺰﻓ ﯽﯾﺍﺮﮔﻪﻃﻭﺮﺸﻣ"
+ KUM_increased_constitutionalism_desc: "ﻦﯿﭼ ﻕﺮﺷ ﻭ ﺏﻮﻨﺟ ﺭﺩ ﻪﮐ ﯽﺳﺎﯿﺳ ﯼﺎﻫﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﻡﺎﺴﻗﺍ ﻭ ﻉﺍﻮﻧﺍ\nﺎﻫﻥﺁ ،ﻢﮐﺖﺳﺩ .ﺪﻧﺍﻪﺘﻓﺎﯾ ﻩﺍﺭ ﻝﻮﻣﻮﮐ ﻪﺑ ،ﺪﻨﺘﺴﻫ ﺭﻭﺎﻨﺷ\nﻪﺑ ﺎﻣ ﻩﺪﻨﯾﺁ ﻦﯿﻧﺍﻮﻗ ﻦﺘﺷﻮﻧ ﯼﺍﺮﺑ ﯽﯾﺎﻨﺒﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ\n.ﺪﻨﻨﮐ ﻞﻤﻋ ﻥﺭﺪﻣ ﯽﺷﻭﺭ"
+
+ KUM_working_advisory: "ﺭﻭﺎﺸﻣ 2"
+ KUM_working_advisory_desc: "ﺖﺤﺗ ﺍﺭ ﺮﯿﺼﻧ ،ﺽﺎﯿﻧﻪﺟﻮﺧ ﻭ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ،ﺭﻭﺎﺸﻣ ﻝﺍﺮﻧﮊ ﻭﺩ\nﯼﺍﺮﺑ .ﺪﻨﮐ ﺖﻈﻓﺎﺤﻣ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺯﺍ ﺎﺗ ﺪﻧﺍﻩﺩﺍﺩ ﺭﺍﺮﻗ ﺭﺎﺸﻓ\nﯽﺳﺭﺮﺑ ﻭ ﻩﺪﺷ ﺖﺳﺮﻬﻓ ﻝﻮﻣﻮﮐ ﺭﺩ ﺪﯾﺎﺑ ﻝﺎﮑﯾﺩﺍﺭ ﻥﺎﯾﺍﺮﮔﭗﭼ ،ﻉﻭﺮﺷ\n.ﻥﺎﻨﯿﻤﻃﺍ ﯼﺍﺮﺑ ﺎﻓﺮﺻ .ﺪﻧﻮﺷ"
+
+ KUM_opening_reform: "ﺎﻫﺕﺭﺪﻗ ﻢﯿﻈﻨﺗ"
+ KUM_opening_reform_desc: "ﺖﺷﺍﺬﮔ ﺎﺟ ﻪﺑ ﺩﻮﺧ ﯽﻣﺎﻈﻧ ﻥﺍﺭﻭﺎﺸﻣ ﯼﺍﺮﺑ ﯽﺘﻗﻮﻣ ﺶﻘﻧ ﻩﺎﺷ ﺩﻮﻌﺴﻣ\nﺶﻘﻧ .ﺩﺮﮐ ﻊﯾﺯﻮﺗ ﺩﻮﺧ ﺱﻮﻫ ﻭ ﯼﻮﻫ ﺱﺎﺳﺍ ﺮﺑ ﺍﺭ ﺎﻫﻥﺁ ﯼﺎﻫﺶﻘﻧ ﻭ\nﺪﻫﺍﻮﺧ ﻩﺯﺎﺟﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ﻭ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻪﺑ ﻥﺍﺭﻭﺎﺸﻣ ﺮﺗﺱﻮﻤﻠﻣ\n.ﺪﻨﻨﮐ ﺖﻈﻓﺎﺤﻣ ﻝﻮﻣﻮﮐ ﺯﺍ ﺎﺗ ﺩﺍﺩ"
+
+ KUM_niyaz_ideals: "ﺽﺎﯿﻧﻪﺟﻮﺧ ﯼﺎﻫﻥﺎﻣﺭﺁ"
+ KUM_niyaz_ideals_desc: "ﺩﺎﯾ ﻪﺑ ،ﺮﯿﺼﻧ ﺭﺪﭘ ﻪﯿﻠﻋ ﺩﻮﺧ ﻖﻓﻮﻣﺎﻧ ﺵﺭﻮﺷ ﻥﺎﯾﺮﺟ ﺭﺩ ﺽﺎﯿﻧﻪﺟﻮﺧ\nﺪﻧﺪﺷﯽﻣ ﺕﺭﺎﻈﻧ ﻡﺎﻣﺍ ﮏﯾ ﻂﺳﻮﺗ ﻪﮐ ﯽﻧﺎﻣﺯ ﺶﻧﺎﯾﻮﺠﮕﻨﺟ ﻪﮐ ﺩﺭﻭﺁﯽﻣ\n.ﺪﻧﺪﯿﮕﻨﺟﯽﻣ ﺮﺘﻬﺑ ،ﺪﻨﺘﺷﺍﺬﮔﯽﻣ ﺭﺎﻨﮐ ﺎﻋﺩ ﯼﺍﺮﺑ ﺖﻗﻭ ﺯﻭﺭ ﺮﻫ ﻭ\nﺡﻭﺭ ﺎﺑ ﺍﺭ ﻝﻮﻣﻮﮐ ﻥﺎﻌﻓﺍﺪﻣ ﺖﺳﺎﯿﺳ ﻦﯾﺍ ﻪﮐ ﺖﺳﺍ ﺪﻘﺘﻌﻣ ﺽﺎﯿﻧﻪﺟﻮﺧ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺭﺍﺩﺍﻭ ﮓﻨﺟ ﻪﺑ ﻢﯾﺪﻗ ﻥﺎﯾﻮﺠﮕﻨﺟ"
+
+ KUM_sideline_begs: "ﺎﻫﮓﯿﺑ ﻥﺪﻧﺍﺭ ﻪﯿﺷﺎﺣ ﻪﺑ"
+ KUM_sideline_begs_desc: "ﻭﺍ ﯽﮕﻧﺎﮕﯿﺑ ﺱﺎﺴﺣﺍ ﻭ ﻩﺎﺷ ﺩﻮﻌﺴﻣ ﯽﯾﺎﻬﻨﺗ ﯼﺎﯾﺎﻘﺑ ﻝﻮﻣﻮﮐ ﮓﯿﺑ 21\nﺖﺳﺍ ﻦﯾﺍ ﺭﺎﮐ ﻦﯾﺮﺘﻬﺑ .ﺖﺳﻭﺍ ﯼﺭﺎﺴﮕﯿﻣ ﻞﯿﻟﺩ ﻪﺑ ﺶﻧﺎﺒﻫﺬﻣﻢﻫ ﺯﺍ\nﺭﺍﺪﯾﺩ ﺮﯿﺼﻧ ﺎﺑ ﺍﺪﺘﺑﺍ ﺎﻫﮓﯿﺑ ﺎﺑ ﺕﺭﻮﺸﻣ ﻥﻭﺪﺑ ﻥﺍﺭﻭﺎﺸﻣ ﻪﮐ\n.ﺪﻨﻨﮐ"
+
+ KUM_yulbars_doctrine: "ﺱﺭﺎﺒﻟﻮﯾ ﻦﯾﺮﺘﮐﺩ"
+ KUM_yulbars_doctrine_desc: "ﻩﺩﺮﮐ ﺖﻣﺪﺧ ﺕﺎﻧﺎﺧ ﻪﺑ ﺮﯿﺼﻧ ﮒﺭﺰﺑﺭﺪﭘ ﻥﺎﻣﺯ ﺯﺍ ﻪﮐ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ\nﻭﺍ ﻪﺑ ﯽﺣﻼﺻﺍ ﺕﺍﺩﺎﻬﻨﺸﯿﭘ ﯼﺍﺮﺑ ﺎﺗ ﺩﺭﺍﺩ ﯽﻓﺎﮐ ﻪﺑﺮﺠﺗ ،ﺖﺳﺍ\nﻥﺍﺯﺎﺑﺮﺳ ﻕﻮﻘﺣ ﻞﯾﺪﺒﺗ ﻪﮐ ﺖﺳﺍ ﺪﻘﺘﻌﻣ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ .ﺩﻮﺷ ﻪﻌﺟﺍﺮﻣ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺵﺭﻭﺮﭘ ﺍﺭ ﯼﺮﺗﻪﺘﺴﺑﺍﻭ ﻥﺍﺯﺎﺑﺮﺳ ،ﻻﺎﮐ ﻪﺑ ﻩﺮﻘﻧ ﺯﺍ"
+
+ KUM_lower_taxation: "ﺕﺎﯿﻟﺎﻣ ﺶﻫﺎﮐ"
+ KUM_lower_taxation_desc: "ﺶﻫﺎﮐ ﻞﻣﺎﺷ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﺕﺎﺣﻼﺻﺍ ﯼﺎﻫﻪﻨﯿﻣﺯ ﺯﺍ ﺮﮕﯾﺩ ﯽﮑﯾ\nﻪﺑ ﯼﺮﺘﺸﯿﺑ ﺩﺍﺮﻓﺍ ﻖﯾﻮﺸﺗ ﯼﺍﺮﺑ ﺎﻣ ﺶﺗﺭﺍ ﻥﺍﺯﺎﺑﺮﺳ ﺮﺑ ﺕﺎﯿﻟﺎﻣ\nﯽﻤﮐ ﯽﺗﺎﯿﻟﺎﻣ ﺪﻣﺁﺭﺩ ﯼﺎﻨﻌﻣ ﻪﺑ ﻦﯾﺍ ﻪﮐ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﻦﺘﺳﻮﯿﭘ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺮﺘﻤﮐ"
+
+ KUM_cavalry_horde: "ﻝﻮﻣﻮﮐ ﻡﺎﻈﻧ ﻩﺭﺍﻮﺳ ﻥﺍﺩﺮﮔ"
+ KUM_cavalry_horde_desc: "ﺱﺎﺳﺍ ﺮﺑ ﺍﺭ ﺖﻗﻮﻣ ﻡﺎﻈﻧ ﻩﺭﺍﻮﺳ ﻥﺍﺩﺮﮔ ﮏﯾ ﻞﯿﮑﺸﺗ ﻥﺍﺭﻭﺎﺸﻣ\nﻦﯾﺍ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺎﻋﺩﺍ ﻥﺍﺭﻭﺎﺸﻣ .ﺪﻨﻨﮐﯽﻣ ﻪﯿﺻﻮﺗ ﯽﯾﻮﻫ ﯼﺎﻫﻥﺍﺩﺮﮔ\nﻪﮐ ﺍﺭ ﯽﯾﺎﻫﺵﺭﻮﺷ ﺖﻋﺮﺳ ﻪﺑ ﺎﺗ ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻩﺯﺎﺟﺍ ﺮﯿﺼﻧ ﻪﺑ ﺮﻣﺍ\n.ﺪﻫﺩ ﻥﺎﯾﺎﭘ ،ﺪﻧﻮﺷﯽﻣ ﺮﻫﺎﻇ ﻝﻮﻣﻮﮐ ﺭﺩ ﯽﻫﺎﮔ ﺪﻨﭼ ﺯﺍ ﺮﻫ"
+
+ KUM_strengthening_nasir: "ﻥﺎﺧ ﯼﺎﻫﺕﺭﺪﻗ ﻆﻔﺣ"
+ KUM_strengthening_nasir_desc: "ﻪﺋﺍﺭﺍ ﻢﺴﺒﺘﻣ ﺭﻮﺗﺎﺘﮑﯾﺩ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺮﯿﺼﻧ ﺯﺍ ﯼﺮﯾﻮﺼﺗ ﻥﺍﺭﻭﺎﺸﻣ\nﺖﻈﻓﺎﺤﻣ ﺎﻫﯽﻨﯿﭼ ﺖﯿﻌﻄﻗ ﻡﺪﻋ ﺝﺍﻮﻣﺍ ﺯﺍ ﺍﺭ ﻝﻮﻣﻮﮐ ﻪﮐ ﺪﻨﻫﺩﯽﻣ\nﺢﺗﺎﻓ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺮﯿﺼﻧ ﺎﻫﻥﺁ ،ﻝﺎﺣ ﻦﯿﻋ ﺭﺩ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ\nﺮﯾﻮﺼﺗ ﻪﺑ ،ﺪﻧﺩﺍﺩ ﺖﺴﮑﺷ ﺍﺭ ﺖﺒﺗ ﻪﮐ ﯽﻧﺎﺴﮐ ﺪﻨﻧﺎﻣ ﯽﯾﺎﺘﻐﺟ\n.ﺪﻨﺸﮐﯽﻣ"
+
+ KUM_maintaining_corvee: "ﯼﺭﺎﮕﯿﺑ ﻆﻔﺣ"
+ KUM_maintaining_corvee_desc: "ﻪﮑﻨﯾﺍ ﯼﺎﻋﺩﺍ ﺎﺑ ﻥﺍﺭﻭﺎﺸﻣ ﺎﻣﺍ ،ﺖﺳﺍ ﻪﻧﺎﻤﻟﺎﻇ ﻪﭼﺮﮔﺍ\nﺕﺍﺯﺎﺠﻣ ،ﺪﻨﺘﺴﻫ ﺮﺟﺎﻓ ﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﻪﻧﺎﺘﺳﺁ ﺭﺩ ﻥﺍﺭﺎﮑﺘﯾﺎﻨﺟ\nﺭﺎﻬﻇﺍ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﻪﯿﺟﻮﺗ ﯽﻣﻼﺳﺍ ﻪﻘﻓ ﺯﺍ ﺝﺭﺎﺧ ﺍﺭ ﯼﺭﺎﺒﺟﺍ ﺭﺎﮐ\nﻪﺘﺴﺧ ﻡﺮﺟ ﺏﺎﮑﺗﺭﺍ ﯼﺍﺮﺑ ﺍﺭ ﺎﻫﻥﺁ ﯼﮊﺮﻧﺍ ﺭﺎﮐ ﻦﯾﺍ ﻪﮐ ﺪﻧﺍﻪﺘﺷﺍﺩ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ"
+
+ KUM_soft_fist: "ﻡﺮﻧ ﺖﺸﻣ"
+ KUM_soft_fist_desc: "ﺭﺎﺸﻗﺍ ﺮﯾﺎﺳ ﻪﺑ ﺩﻮﺧ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﺳﺎﯿﺳ ﺵﺮﺘﺴﮔ ﻪﺑ ﻉﻭﺮﺷ ﻥﺍﺭﻭﺎﺸﻣ\n،ﺪﻧﻮﺷﯽﻣ ﻭﺮﺑﻭﺭ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﯽﻧﺍﺪﻧﻭﺮﻬﺷ .ﺪﻧﺍﻩﺩﺮﮐ ﻝﻮﻣﻮﮐ ﺭﺩ\nﯼﺍﺮﺑ ،ﺩﻮﻌﺴﻣ ﺯﺍ ﻦﻣﺍ ﻭ ﻪﻧﺎﻨﻣﺆﻣ ﻑﺍﺮﺤﻧﺍ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺮﯿﺼﻧ\n.ﺪﻨﻫﺩﯽﻣ ﺺﯿﺨﺸﺗ ﻡﺩﺮﻣ ﻩﻮﮑﺷ"
+
+ KUM_xinjiang_administration: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﻩﺭﺍﺩﺍ"
+ KUM_xinjiang_administration_desc: ".ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺭﻮﺷ ﻦﯿﺟ ﺭﺎﮑﺘﯾﺎﻨﺟ ﻒﻄﻟ ﻪﺑ ﺩﺍﺪﺒﺘﺳﺍ ﺯﻭﺭ\nﺭﺩﺎﺻ ﺭﻮﺘﺳﺩ ﻪﮐ ﯽﻨﯿﭼ ﻥﺎﮔﺩﺎﭘ ﮏﯾ ﺎﺑ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻥﺎﺧ ﺕﺎﻀﻗ\nﻢﯿﻤﻬﻔﺑ ﺎﻣ ﺎﺗ ﺩﺮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﺯ .ﺪﻨﻨﮐ ﻡﺮﻧ ﻪﺠﻨﭘ ﻭ ﺖﺳﺩ ،ﺪﻨﮐﯽﻣ\n.ﺪﻫﺍﻮﺧﯽﻣ ﻪﭼ ﺎﻣ ﻥﺎﺘﺳﺍ ﺯﺍ ﻥﺎﮔﺩﺎﭘ"
+
+ KUM_greater_taxes: "ﺪﯾﺪﺟ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ"
+ KUM_greater_taxes_desc: "ﮓﻨﯿﭼ ﺖﻟﻭﺩ ﻪﺑ ﻩﺪﺷﻩﺩﺍﺩﻩﺪﻋﻭ ﺝﺍﺮﺧ ﻥﺪﯾﺩ ﻥﺎﮔﺩﺎﭘ ﺖﺳﺍﻮﺧﺭﺩ ﻦﯿﻟﻭﺍ\nﺎﻣ ﻥﺎﮔﺩﺎﭘ ﻦﯾﺍﺮﺑﺎﻨﺑ ﻭ ،ﺖﺴﯿﻧ ﺎﺠﻧﺁ ﻪﮐ ﺖﺳﺍ ﯽﻬﯾﺪﺑ ﺝﺍﺮﺧ .ﺖﺳﺍ\n.ﻢﯿﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﺮﻬﺷ ﻡﺩﺮﻣ ﺮﺑ ﺕﺎﯿﻟﺎﻣ ﺖﺳﺍ ﻩﺩﺮﮐ ﺭﻮﺒﺠﻣ ﺍﺭ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻦﯿﮕﻤﺸﺧ ﺍﺭ ﺎﻫﺭﻮﻐﯾﻭﺍ ﮏﺷ ﻥﻭﺪﺑ ﺭﺎﮐ ﻦﯾﺍ"
+
+ KUM_hire_more_tax_collectors: "ﺮﺘﺸﯿﺑ ﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻡﺍﺪﺨﺘﺳﺍ"
+ KUM_hire_more_tax_collectors_desc: "ﺮﯿﺼﻧ ﯼﺩﺍﺯﺁ ﺪﯿﻣﺍ ﻪﺑ ﺯﻮﻨﻫ ﻪﮐ ﺍﺭ ﺎﻣ ﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻥﺎﮔﺩﺎﭘ\nﻥﺍﺭﻮﻣﺄﻣ ﺪﯾﺎﺑ ﺎﻣ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺦﯿﺑﻮﺗ ،ﺪﻨﻨﮐﯽﻣ ﺖﻣﻭﺎﻘﻣ\nﻭ ﺪﻨﺘﺴﻫ ﯽﻨﯿﭼ ﯽﮕﻤﻫ ﻪﮐ ﻢﯾﺮﯾﺬﭙﺑ ﺍﺭ ﻥﺎﮔﺩﺎﭘ ﯼﺩﺎﻬﻨﺸﯿﭘ ﯽﺗﺎﯿﻟﺎﻣ\n.ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﯼﺫﺎﺧﺍ ﺎﻫﺭﻮﻐﯾﻭﺍ ﺯﺍ ﯽﻤﺣﺭ ﻥﻭﺪﺑ"
+
+ KUM_even_higher_taxes: "!ﺮﺗﻻﺎﺑ ﯽﺘﺣ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ"
+ KUM_even_higher_taxes_desc: "ﻪﻧﻻﺎﺳ ﺝﺍﺮﺧ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﯼﺍﺬﻏ ﻥﺩﺮﮐ ﻢﻫﺍﺮﻓ ﻪﺑ ﺭﺩﺎﻗ ﺮﻬﺷ ﻡﺩﺮﻣ\nﻡﺪﻋ ﺩﻮﺟﻭ ﺎﺑ ﺩﺭﺍﺩ ﺭﺍﺮﺻﺍ ﻥﺎﮔﺩﺎﭘ ﻪﮐ ﯽﺟﺍﺮﺧ ،ﺪﻨﺘﺴﯿﻧ ﻦﮑﭘ ﻪﺑ\n.ﻢﯿﻨﮐ ﻪﺘﺷﺎﺒﻧﺍ ﺍﺭ ﻥﺁ ،ﻪﺘﺷﺬﮔ ﯼﺎﻫﻝﺎﺳ ﺭﺩ ﻦﮑﭘ ﺖﺳﺍﻮﺧﺭﺩ\nﺪﻘﺘﻌﻣ ﻥﺎﮔﺩﺎﭘ ﻭ ﺖﺳﺍ ﻥﺪﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻝﺎﺣ ﺭﺩ ﯼﺪﯾﺪﺟ ﯼﺎﻫﺕﺎﯿﻟﺎﻣ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﻮﻨﺸﺧ ﺍﺭ ﻥﺭﻮﺷ ﻦﯿﺟ ﺭﺎﮐ ﻦﯾﺍ ﺖﺳﺍ"
+
+ KUM_seize_nobles_money: "ﻑﺍﺮﺷﺍ ﻝﻮﭘ ﻂﺒﺿ"
+ KUM_seize_nobles_money_desc: "ﯼﺍﺮﺑ ﻥﺎﮔﺩﺎﭘ ﻂﺳﻮﺗ ﯽﻠﻣ ﺖﯿﻨﻣﺍ ﻪﻧﺎﻬﺑ ﻪﺑ ﺕﺎﻧﺎﺧ ﯼﺎﻫﮓﯿﺑ\nﯼﺎﻫﻩﺩﺍﻮﻧﺎﺧ .ﺪﻧﺮﯿﮔﯽﻣ ﺭﺍﺮﻗ ﻮﺠﺘﺴﺟ ﺩﺭﻮﻣ ﯽﻓﺎﺿﺍ ﯽﻧﺎﺘﺳﺕﺎﯿﻟﺎﻣ\nﺮﻫ ﺍﺮﯾﺯ ،ﺪﻧﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﻩﺎﮕﯿﻔﺨﻣ ﺭﺩ ﺩﻮﺧ ﯼﻼﻃ ﺎﺑ ﻥﻮﻨﮐﺍ ﺎﻫﮓﯿﺑ\n.ﺪﻨﺘﺴﻫ ﻥﺎﮔﺩﺎﭘ ﺯﺍﺭﺩ ﺖﺳﺩ ﻑﺪﻫ ﻭﺩ"
+
+ KUM_punish_opposition: "ﻥﺎﻔﻟﺎﺨﻣ ﻪﯿﺒﻨﺗ"
+ KUM_punish_opposition_desc: "ﯼﺍﺮﺑ ﺵﻼﺗ ﻝﺎﺣ ﺭﺩ ﺕﺎﻀﻗ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻪﺟﻮﺘﻣ ﻡﺎﺠﻧﺍﺮﺳ ﻥﺎﮔﺩﺎﭘ\nﻭ ﯽﺗﺎﯿﻟﺎﻣ ﻥﺍﺭﻮﻣﺄﻣ ﻥﺎﯿﻣ ﺭﺩ .ﺪﻨﺘﺴﻫ ﺎﻫﻥﺁ ﺮﺑﺍﺮﺑ ﺭﺩ ﺖﻣﻭﺎﻘﻣ\nﻥﺁﺮﻗ ﯽﻨﻌﯾ ،ﺮﯿﺼﻧ ﯼﺎﻫﺩﺎﻤﻧ ﻥﺩﺮﮐ ﺩﺭ ﺯﺍ ﻪﮐ ﯽﻧﺎﺴﮐ ،ﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ\n.ﺪﻧﺍﻩﺪﺷ ﺭﺎﻨﮐﺮﺑ ،ﺪﻨﻨﮐﯽﻣ ﯼﺭﺍﺩﺩﻮﺧ ﺩﻮﺧ ﺭﺎﻌﺘﺴﻣ ﻡﺎﻧ ﻭ"
+
+ KUM_road_through_hami: "ﯽﻣﺎﻫ ﻩﺩﺎﺟ"
+ KUM_road_through_hami_desc: "ﻢﯾﺭﺎﺗ ﻪﺿﻮﺣ ﺎﺑ ﯼﺯﺍﻮﻣ ،ﺖﺳﺍ ﮎﺎﻧﺮﻄﺧ ﺍﻮﻬﯾﺩ ﻪﺑ ﯽﻣﺎﻫ ﻩﺩﺎﺟ\nﻩﺪﺷ ﻪﻃﺎﺣﺍ ﻥﺎﺑﺎﯿﺑ ﺎﻫﻞﯾﺎﻣ ﻂﺳﻮﺗ ﻑﺮﻃ ﻭﺩ ﺭﺩ ﻭ ﻪﺘﻓﺎﯾ ﺩﺍﺪﺘﻣﺍ\nﺮﯿﻤﻌﺗ ﯼﺍﺮﺑ ﺪﯾﺪﺟ ﯼﺭﺎﮕﯿﺑ ﮏﯾ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﺭﻮﺘﺳﺩ ﻥﺎﮔﺩﺎﭘ .ﺖﺳﺍ\n.ﺖﺳﺍ ﺪﯿﻌﺑ ﻥﺎﯿﻧﺍﺪﻧﺯ ﺖﺸﮔﺯﺎﺑ .ﺩﻮﺷ ﻞﯿﮑﺸﺗ ﺎﻣﺮﮔ ﺭﺩ ﻩﺩﺎﺟ"
+
+ KUM_consolidating_xinjiang: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺖﯿﺒﺜﺗ"
+ KUM_consolidating_xinjiang_desc: "ﺝﻭﺍ ﻪﺑ ﺪﺷ ﻡﺎﺠﻧﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ ﻭ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻂﺳﻮﺗ ﻪﮐ ﯼﺭﺎﻤﻗ\nﻭ ﺪﻨﺘﺴﻫ ﺎﻣ ﻥﺁ ﺯﺍ ﻥﻮﻨﮐﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺎﻫﺮﻬﺷ .ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺩﻮﺧ\nﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﯼﺍﺮﺑ ﻪﺘﺴﯾﺎﺷ ﺩﺍﺮﻓﺍ ﯼﻮﺠﺘﺴﺟ ﺎﻣ ﯼﺪﻌﺑ ﻪﻔﯿﻇﻭ\n.ﺖﺳﺍ ﺪﯾﺪﺟ ﺕﻼﯿﮑﺸﺗ ﮏﯾ ﺭﺩ ﺎﻣ ﻥﺍﺪﺤﺘﻣ"
+
+ KUM_rebuilding_xinjiang: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺯﺎﺳﺯﺎﺑ"
+ KUM_rebuilding_xinjiang_desc: "ﻪﺑ ﻡﺎﺠﻧﺍﺮﺳ ﺩﻮﺑ ﻪﺘﻓﺮﮔﺍﺮﻓ ﺍﺭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻭ ﻝﻮﻣﻮﮐ ﻪﮐ ﯼﺍﻪﻌﺟﺎﻓ\n.ﻢﯿﻨﮐ ﺯﺎﻏﺁ ﺍﺭ ﯼﺯﺎﺳﺯﺎﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ ﻭ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ\nﺍﺭ ﯼﺍﻩﺪﯾﺩﻢﺘﺳ ﻥﺍﺩﺮﻣ ﺎﺗ ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻡﺍﺰﻋﺍ ﺎﻫﺮﻬﺷ ﻪﺑ ﻥﺎﮔﺪﻨﯾﻮﺟ\n.ﺪﻨﺑﺎﯾ ﻼﺘﻋﺍ ﺎﻣ ﺖﯾﺎﻤﺣ ﺎﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺪﻨﻨﮐ ﺍﺪﯿﭘ"
+
+ KUM_southern_textiles: "ﯽﺑﻮﻨﺟ ﺕﺎﺟﻮﺴﻨﻣ"
+ KUM_southern_textiles_desc: "ﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ushanﻩ ﺎﻣ .ﺪﻨﺘﺴﻫ ﯼﺮﺘﺸﻣ ﻪﻨﺸﺗ ﻦﺗﻮﻫ ﻥﺎﻓﺎﺑﺵﺮﻓ\nﻑﻭﺮﻌﻣ ﯼﺎﻫﺵﺮﻓ ﺎﺗ ﻢﯿﻨﮐ ﻡﺍﺪﺨﺘﺳﺍ ﺍﺭ ﻦﺗﻮﻫ ﻥﺎﮔﺪﻨﻓﺎﺑ ﺎﻣ ﻪﮐ ﺖﺳﺍ\n.ﻢﯿﻨﮐ ﯼﺭﺎﺼﺤﻧﺍ ﺍﺭ ﺎﻫﻥﺁ"
+
+ KUM_expand_kumul_road: "ﻝﻮﻣﻮﮐ ﻩﺩﺎﺟ ﺵﺮﺘﺴﮔ"
+ KUM_expand_kumul_road_desc: "ﻩﺍﺭ ﺭﺩ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﺩﺮﺒﻧ ﻪﻨﺤﺻ ﻢﯾﺭﺎﺗ ﻪﺿﻮﺣ ﺩﺍﺪﺘﻣﺍ ﻩﺩﺎﺟ\nﺪﺷ ﻞﻤﺤﺘﻣ ﻩﺩﺎﺟ ﺮﯿﻤﻌﺗ ﯼﺍﺮﺑ ﯼﺭﺎﮕﯿﺑ ﻪﮐ ﯽﺷﻼﺗ .ﺩﻮﺑ ﯼﺯﻭﺮﯿﭘ\n.ﺩﻮﺷ ﺭﺍﺮﮑﺗ ﺪﯾﺎﺑ"
+
+ KUM_nascent_industry: "ﺎﭘﻮﻧ ﺖﻌﻨﺻ"
+ KUM_nascent_industry_desc: "ﮏﯾ ﺯﺎﻏﺁ ﺎﻬﻨﺗ ﯼﻭﺪﺑ ﯼﺎﻫﻩﺭﻮﮐ ﻭ ﻩﺪﺷﻡﻮﻣ ﻭ ﺮﻬﻣ ﮓﻨﻔﺗ ﯼﺎﻫﺐﻟﺎﻗ\nﻭ ﺪﯾﺪﺟ ﻥﺎﺳﺪﻨﻬﻣ ﻪﺑ ﻦﯾﺍ .ﺪﻨﺘﺴﻫ ﻝﻮﻣﻮﮐ ﺭﺩ ﺪﻣﺁﺭﺎﮐ ﯽﻣﺎﻈﻧ ﺖﻌﻨﺻ\nﺍﺭ ﻥﺁ ﺵﺯﺭﺍ ﺎﻫﺵﺍﺩﺎﭘ ﺎﻣﺍ ،ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﺯﺎﯿﻧ ﻕﺮﺑ ﯼﺎﻫﺭﻮﺗﺍﺮﻧﮊ\n.ﺖﺷﺍﺩ ﺪﻨﻫﺍﻮﺧ"
+
+ KUM_military_expansion: "ﯽﻣﺎﻈﻧ ﻪﻌﺳﻮﺗ"
+ KUM_military_expansion_desc: "ﻦﯾﺰﮕﯾﺎﺟ ﺪﯾﺎﺑ ﺪﻧﺪﺷ ﺖﯾﻮﻘﺗ ﺎﻣ ﮓﻨﺟ ﻝﻮﻃ ﺭﺩ ﻪﮐ ﯽﻋﺎﻓﺩ ﯼﺎﻫﺮﮑﺸﻟ\nﯼﺮﺗﻦﻣﺍ ﻭ ﺮﺗﮒﺭﺰﺑ ﺶﺗﺭﺍ ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﺩﺎﻗ ،ﺖﻗﻭ ﻑﺮﺻ ﺎﺑ .ﺪﻧﻮﺷ\n.ﻢﯿﻨﮐ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﻩﺪﻨﯾﺁ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ ﯼﺍﺮﺑ ﺍﺭ"
+
+ KUM_civilian_investments: "ﯽﻣﺎﻈﻧﺮﯿﻏ ﯼﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+ KUM_civilian_investments_desc: "ﻩﺯﺮﻟ ﻪﺑ ﺍﺭ ﻪﻧﺎﺧ ﺮﻫ ﻝﻮﻣﻮﮐ ﯼﺍﺮﺑ ﻩﺪﻣﺁ ﺭﺎﺑ ﻪﺑ ﯽﻧﺍﺮﯾﻭ\nﯼﺯﺎﺳﺯﺎﺑ ﻑﺮﺻ ﺍﺭ ﯽﺗﺪﻣ ﺮﮔﺍ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺪﯿﻔﻣ ﺎﻌﻄﻗ .ﺩﺭﻭﺁﺭﺩ\n.ﻢﯿﻨﮐ ﻩﺪﺷﺕﺭﺎﻏ ﯼﺎﻫﻩﺭﻮﮐ"
+
+ KUM_new_manufactories: "ﺪﯾﺪﺟ ﯽﺘﺳﺩ ﻊﯾﺎﻨﺻ"
+ KUM_new_manufactories_desc: "ﻝﻮﻣﻮﮐ ﻪﺑ ﻝﺎﺳﺭﺍ ﻝﺎﺣ ﺭﺩ ﮓﻨﯿﺘﺴﮑﯾﺍﺩ ﻥﺭﺪﻣ ﯼﺎﻫﺭﺍﺰﺑﺍ ﯼﺎﻫﻪﻟﻮﻤﺤﻣ\nﮓﻧﺎﯿﮐﻦﯿﺳ .ﺪﻧﻮﺷ ﻩﺩﺍﺩ ﺎﻣ ﺭﺍﺩﺎﻓﻭ ﻥﺍﺯﺎﺑﺮﺳﻪﻨﻬﮐ ﻪﺑ ﺎﺗ ﺪﻨﺘﺴﻫ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﺎﻓﻮﮑﺷ ﯼﺩﻭﺯ ﻪﺑ ﻞﮐ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ"
+
+ KUM_chinese_integration: "ﯽﻨﯿﭼ ﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ"
+ KUM_chinese_integration_desc: "،ﺽﻮﻋ ﺭﺩ .ﺩﻮﺷ ﻉﻮﻨﻤﻣ ﻝﻮﻣﻮﮐ ﺭﺩ ﺪﯾﺎﺒﻧ ﯽﻨﯿﭼ ﻥﺎﺑﺯ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ\nﺖﻗﺩ ﺎﺑ ﺎﻣ ﺕﺍﺭﻮﺘﺳﺩ ﻪﮐ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻦﯿﻤﻀﺗ ﻪﻧﺎﺑﺯﻭﺩ ﺕﻼﯿﮑﺸﺗ ﮏﯾ\nﺍﺮﺟﺍ ،ﺪﻨﻨﮐ ﻢﻫﺍﺮﻓ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺎﻣ ﻥﺎﻨﻤﺷﺩ ﻪﭽﻧﺁ ﻪﺑ ﺖﺒﺴﻧ ﯼﺮﺘﺸﯿﺑ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ"
+
+ KUM_restart_immigration: "ﺕﺮﺟﺎﻬﻣ ﯼﺮﯿﮔﺮﺳ ﺯﺍ"
+ KUM_restart_immigration_desc: "ﯽﻧﻻﻮﻃ ﺕﺪﻣ ﯼﺍﺮﺑ ﺍﺭ ﻩﻮﻘﻟﺎﺑ ﻥﺍﺮﺟﺎﻬﻣ ﯽﺑﺮﻏ ﻩﺯﺍﻭﺭﺩ ﺕﻼﮑﺸﻣ\nﺍﺭ ﺩﺪﺠﻣ ﻥﺎﮑﺳﺍ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ [KUM.GetLeader] ﯼﻮﺳ ﺯﺍ ﯼﺍ ﻪﯿﻣﻼﻋﺍ .ﺩﻮﺑ ﻩﺪﻧﺎﺳﺮﺗ\n.ﺪﻨﮐ ﻡﺍﺭﺁ ﺍﺭ ﺮﺘﺸﯿﺑ ﮓﻨﺟ ﺯﺍ ﺱﺮﺗ ﻭ ﻩﺩﺮﮐ ﻖﯾﻮﺸﺗ"
+
+ KUM_reach_out_to_china: "ﻦﯿﭼ ﻪﺑ ﯽﺑﺎﯾﺖﺳﺩ"
+ KUM_reach_out_to_china_desc: "ﻩﺯﺎﺟﺍ ﺎﻣ ﻪﺑ ﻢﯾﺩﺍﺩﯽﻣ ﻦﮑﭘ ﻪﺑ ﺭﺎﺑﮏﯾ ﻝﺎﺳ ﺖﻔﻫ ﺮﻫ ﻪﮐ ﯽﺟﺍﺮﺧ\nﻪﺘﺷﺎﺒﻧﺍ ﯽﻟﺎﻤﺷ ﯽﮕﻨﺟ ﻥﺍﺭﻻﺎﺳ ﺎﺑ ﻪﺑﺮﺠﺗ ﯼﺭﺍﺪﻘﻣ ﺖﺳﺍ ﻩﺩﺍﺩ\nﺖﻇﺎﻔﺣ ﯼﺍﺮﺑ ﻭ ﻢﯾﺯﺎﺴﺑ ﻡﺮﻫﺍ ﻩﺮﻃﺎﺧ ﻦﯾﺍ ﺯﺍ ﺪﯾﺎﺑ ﺎﻣ .ﻢﯿﻨﮐ\n.ﻢﯿﻨﮐ ﺯﺍﺭﺩ ﺖﺳﺩ ﻦﯿﭼ ﻪﺑ ﯽﻣﺎﻈﻧ"
+
+ KUM_autonomy_in_vogue: "ﺱﺭﻮﺑ ﯼﻭﺭ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ"
+ KUM_autonomy_in_vogue_desc: "ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻞﺻﺍ ﻥﺎﻤﻫ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﺖﻌﺳﻭ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ\n.ﻢﯿﻨﮐ ﻉﻮﺟﺭ ،ﺩﻮﺑ ﻩﺩﺮﮐ ﺎﻄﻋﺍ ﺎﻣ ﻪﺑ ﻦﯿﺸﮕﻧﺯ ﮓﻧﺎﯾ ﺭﺍﺪﻧﺎﻣﺮﻓ ﻪﮐ"
+
+ KUM_promote_local_businesses: "ﯽﻠﺤﻣ ﯼﺎﻫﺭﺎﮐﻭﺐﺴﮐ ﺞﯾﻭﺮﺗ"
+ KUM_promote_local_businesses_desc: "ﻪﮐ ﺖﺳﺍ ﯽﮑﯿﮑﻔﺗ ﻭ ﺶﻨﺗ ﺎﻫﻪﻫﺩ ﻩﺪﻨﻨﮐﺲﮑﻌﻨﻣ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺕﺭﺎﺠﺗ\nﯼﺎﻫﺭﺎﮐﻭﺐﺴﮐ ﺯﺍ ﺮﮔﺍ ،ﻥﻮﻨﮐﺍ .ﺪﻧﺩﺮﮐ ﻞﯿﻤﺤﺗ ﺎﻣ ﺮﺑ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ\nﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻢﯿﻨﮐ ﺖﯾﺎﻤﺣ ﮓﻧﺎﯿﮐﻦﯿﺳ ﮒﺭﺰﺑ ﯼﺎﻫﺮﻬﺷ ﻡﺎﻤﺗ ﺭﺩ ﯽﻠﺤﻣ\n.ﻢﯿﻨﮐ ﺞﯾﻭﺮﺗ ﺍﺭ ﯼﺮﺗﮓﻨﻫﺎﻤﻫ ﺩﺎﺼﺘﻗﺍ"
+
+ KUM_pardon_rebellious_uyghurs: "ﯽﺷﺭﻮﺷ ﯼﺎﻫﺭﻮﻐﯾﻭﺍ ﻮﻔﻋ"
+ KUM_pardon_rebellious_uyghurs_desc: "ﻥﺍﻮﺗﯽﻣ ﯽﺘﺣﺍﺭ ﻪﺑ ﺍﺭ ﺭﻮﻐﯾﻭﺍ ﻡﺩﺮﻣ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺕﺭﺍﺯﻭ ﺮﻈﻧ\nﺯﺍ ﯼﺩﻭﺪﻌﻣ ﺩﺍﺪﻌﺗ .ﺪﻧﺮﯾﺬﭙﺑ ﺍﺭ ﺎﻣ ﺖﻣﻮﮑﺣ ﺎﺗ ﺩﺮﮐ ﺭﺍﺩﺍﻭ\nﺪﻨﻫﺩ ﻞﯾﻮﺤﺗ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﺡﻼﺳ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﻦﻣﺆﻣ ﯼﺎﻫﺭﻮﻐﯾﻭﺍ\n.ﺪﻧﻮﺷ ﻮﻔﻋ ﺪﯾﺎﺑ"
+
+ KUM_seek_legitimacy: "ﺖﯿﻋﻭﺮﺸﻣ ﯼﻮﺠﺘﺴﺟ"
+ KUM_seek_legitimacy_desc: ".ﺪﻨﻧﺍﺩﯽﻤﻧ ﯽﺷﺭﻮﺷ ﺭﺎﮑﺘﻣﺪﺧ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ ﺍﺭ ﺎﻣ ﻦﯿﭼ ﺖﯾﺮﺜﮐﺍ\nﺪﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ﻥﺎﺷﺩﻮﺧ ﻥﺎﺑﺎﺑﺭﺍ ﺪﻧﺍﻮﺗﯽﻣ ﺎﯾﺍﺪﻫ ﺯﺍ ﯼﺍﻪﻋﻮﻤﺠﻣ\n.ﻢﯿﺘﺴﻫ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯽﻨﯿﺸﻧﺎﺟ ﻖﯾﻻ ﺎﻣ ﻪﮐ"
+
+ KUM_internal_stability: "ﯽﻠﺧﺍﺩ ﺕﺎﺒﺛ"
+ KUM_internal_stability_desc: "ﺮﮔﺍ .ﺪﻨﺘﺴﻫ ﺎﻣ ﺦﺳﺎﭘ ﺮﻈﺘﻨﻣ ﺦﺳﺎﭘﯽﺑ ﯼﺎﻫﺎﻋﺩﺍ ﺯﺍ ﯼﺪﻨﻠﺑ ﺖﺳﺮﻬﻓ\nﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻢﯿﻨﮐ ﯽﺿﺍﺭ ﺍﺭ ﻥﺎﯿﻋﺪﻣ ﻦﯾﺍ ﺯﺍ ﯽﻤﯿﻧ ﻞﻗﺍﺪﺣ ﻢﯿﻧﺍﻮﺘﺑ\n.ﻢﯿﻨﮐ ﺯﺎﺑ ﺍﺭ ﺩﻮﺧ ﺕﻼﯿﮑﺸﺗ ﺭﺩ ﯽﺗﺎﺒﺛﯽﺑ ﻩﺪﯿﭽﯿﭘ ﻑﻼﮐ"
+
+ KUM_responsible_government: "ﺮﯾﺬﭘﺖﯿﻟﻮﺌﺴﻣ ﺖﻟﻭﺩ"
+ KUM_responsible_government_desc: "ﯽﺷﺎﻧ ﺮﯾﺬﭘﺖﯿﻟﻮﺌﺴﻣ ﺩﺍﺮﻓﺍ ﺞﯾﻭﺮﺗ ﺯﺍ ﺎﻣ ﺕﻼﯿﮑﺸﺗ ﻪﺑ ﺩﺎﻤﺘﻋﺍ\nﺩﻮﺧ ﺭﺎﮐ ﯽﺻﺎﻋ ﻭ ﯽﺷﺭﻮﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻣ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﭼﺮﮔﺍ .ﺩﻮﺷﯽﻣ\nﺢﻟﺎﺻ ﻥﺎﯾﺮﺠﻣ ﻡﺍﺪﺨﺘﺳﺍ ﺯﺍ ﻊﻧﺎﻣ ﺮﻣﺍ ﻦﯾﺍ ﺎﻣﺍ ،ﻢﯾﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ\n.ﺩﻮﺷﯽﻤﻧ ﻥﺎﻣﺩﻮﺧ ﺕﻭﺎﻀﻗ"
+
+ KUM_defensive_neutrality: "ﯽﻋﺎﻓﺩ ﯽﻓﺮﻃﯽﺑ"
+ KUM_defensive_neutrality_desc: "ﻭ ﯼﺭﻮﭽﻨﻣ ﻥﺎﯿﺷﺭﻮﺷ ﯼﺍﺮﺑ ﺏﺍﺬﺟ ﯽﻓﺪﻫ ﻪﺑ ﻥﻮﻨﮐﺍ ﯽﺑﺮﻏ ﻩﺯﺍﻭﺭﺩ\nﻢﯿﻧﺍﻮﺨﺑ ﺍﺮﻓ ﺍﺭ ﻞﮐ ﺩﺎﺘﺳ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﻩﺪﺷ ﻞﯾﺪﺒﺗ ﻦﯿﭼ ﺏﻮﻨﺟ\nﻪﺑ ﺮﮕﯾﺩ ﯽﮕﻨﺟ ﺯﺍ ﯼﺮﯿﮔﻮﻠﺟ ﯼﺍﺮﺑ ﯽﻣﻮﻤﻋ ﯽﻋﺎﻓﺩ ﯼﮋﺗﺍﺮﺘﺳﺍ ﮏﯾ ﺎﺗ\n.ﺪﻨﮐ ﻦﯾﻭﺪﺗ ﯽﻠﺒﻗ ﮓﻨﺟ ﯽﺑﺮﺨﻣ"
+
+ KUM_crossroads_of_empires: "ﺎﻫﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺍﺭﺭﺎﻬﭼ"
+ KUM_crossroads_of_empires_desc: "ﺪﯾﺪﺟ ﯼﺯﺮﻣ ﻪﻘﻄﻨﻣ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻫﯽﻨﭘﺍﮊ ﯽﺘﺣ ﻭ ﺎﻫﮎﺮﺗ ،ﺎﻫﺱﻭﺭ\nﺎﻫﻥﺁ ﻥﺍﺭﻮﻣﺄﻣ ﺭﻮﻀﺣ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺮﮕﯾﺩ ﺎﻣ .ﺪﻧﺍﻪﺘﺧﻭﺩ ﻢﺸﭼ ﺎﻣ ﻪﺑ\nﻩﻮﻘﻟﺎﺑ ﻥﺎﻨﻤﺷﺩ ﻦﯾﺍ ﺎﺑ ﺪﯾﺎﺑ ﻭ ﻢﯿﻨﮐ ﺭﺎﮑﻧﺍ ﺩﻮﺧ ﻦﯿﻣﺯﺮﺳ ﺭﺩ ﺍﺭ\nﻊﻔﻧ ﻪﺑ ﯽﺴﮐ ﺎﯾﺁ ﻢﯿﻨﯿﺒﺑ ﻭ ﻢﯿﻨﮐ ﺭﺍﺮﻗﺮﺑ ﯽﻤﺳﺭ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺱﺎﻤﺗ\n.ﺮﯿﺧ ﺎﯾ ﺖﺳﺎﻣ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ"
+
+ KUM_safety_and_prosperity: "ﻩﺎﻓﺭ ﻭ ﺖﯿﻨﻣﺍ"
+ KUM_safety_and_prosperity_desc: "ﻭ ﺖﯿﻨﻣﺍ ؛ﺪﻧﻮﺸﻧ ﺍﺪﺟ ﻢﻫ ﺯﺍ ﯽﯾﻮﻫ ﻭ ﻥﺎﻫ ،ﺭﻮﻐﯾﻭﺍ ﻡﺩﺮﻣ ﺮﮔﺍ\nﻦﯿﺑ ﯼﺭﺎﮑﻤﻫ ﯽﻨﻌﯾ ﺎﻣ ﮒﺭﺰﺑ ﻑﺪﻫ ﻦﯾﺍ .ﺪﺷ ﺪﻫﺍﻮﺧ ﻦﯿﻤﻀﺗ ﻩﺎﻓﺭ\n.ﺖﺳﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺎﻫﺩﺍﮋﻧ"
+
+ KUM_khanate_continuation: "ﺕﺎﻧﺎﺧ ﻪﻣﺍﺩﺍ"
+ KUM_khanate_continuation_desc: "ﯼﺪﺟ ﺕﺎﻧﺎﺧ ﺡﻼﺻﺍ ﺮﺑ ﯽﻨﺒﻣ ﻭﺍ ﻩﺪﻋﻭ ،[KUM.GetLeader] ﻥﺪﯿﺳﺭ ﺕﺭﺪﻗ ﻪﺑ ﺯﺍ ﺲﭘ\nﺕﺎﺣﻼﺻﺍ ﺩﺭﺍﺩ ﺪﺼﻗ ﻥﺎﺧ ،ﺭﻭﺯ ﻪﻧﺍﻮﺘﺸﭘ ﺎﺑ ،ﻥﻮﻨﮐﺍ .ﺪﺸﻧ ﻪﺘﻓﺮﮔ\n.ﺪﻨﮐ ﺖﺑﺎﺛ ﺶﻣﺩﺮﻣ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻭ ﺪﻨﮐ ﺍﺮﺟﺍ ﺍﺭ ﺩﻮﺧ"
+
+ KUM_constitutionalism_prevails: "ﺩﻮﺷﯽﻣ ﺯﻭﺮﯿﭘ ﯽﯾﺍﺮﮔﻥﻮﻧﺎﻗ"
+ KUM_constitutionalism_prevails_desc: "ﻝﻮﻣﻮﮐ ﺖﺳﺎﯿﺳ ﺭﺩ ﺏﻮﻨﺟ ﺯﺍ ﯽﺗﺍﺩﺭﺍﻭ ﯽﯾﺍﺮﮔﻥﺎﻣﺭﺁ ﯼﺎﻫﺰﯾﺭﻩﺩﺮﺧ\nﻥﻮﻧﺎﻗ ﺮﺻﺎﻨﻋ ﺎﺑ ،ﯽﻧﺎﺘﺳﺍ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﮏﯾ .ﺖﺳﺍ ﻩﺪﺷ ﺯﻭﺮﯿﭘ\nﺞﯾﻭﺮﺗ ﻦﺳﺕﺎﯾ ﻥﻮﺳ ﻂﺳﻮﺗ ﻪﮐ ﯽﺑﺰﺣﮏﺗ ﯽﺘﺳﺮﭘﺮﺳ ﻭ ﯽﻧﺎﻤﺜﻋ ﯽﺳﺎﺳﺍ\n.ﺖﺳﺍ ﻩﺪﺷ"
+
+ KUM_invest_in_begs: "ﺎﻫﮓﯿﺑ ﯼﻭﺭ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+ KUM_invest_in_begs_desc: "ﯼﺎﻫﺵﺍﺩﺎﭘ ﺪﻧﺪﺸﻧ ﻥﺭﻮﺷ ﻦﯿﺟ ﻢﯿﻠﺴﺗ ﻪﮐ ﯼﺭﺍﺩﺎﻓﻭ ﯼﺎﻫﮓﯿﺑ\nﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺶﯾﺍﺰﻓﺍ ﺎﻫﻥﺁ ﮎﻼﻣﺍ .ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﯼﺪﻨﯾﺎﺷﻮﺧ\nﻕﻮﻘﺣ ،ﺵﺍﯼﺩﻮﺟﻭ ﻩﺯﺭﺎﺒﻣ ﻝﻮﻃ ﺭﺩ ﺕﺎﻧﺎﺧ ﻪﺑ ﺖﻣﺪﺧ ﯼﺍﺮﺑ ﻭ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻩﺩﺍﺩ ﺎﻫﻥﺁ ﻪﺑ ﯽﻣﻭﺩ ﯽﮕﺘﺴﺸﻧﺯﺎﺑ"
+
+ KUM_lessons_from_qing: "ﮓﻨﯿﭼ ﺯﺍ ﯽﯾﺎﻫﺱﺭﺩ"
+ KUM_lessons_from_qing_desc: "ﯽﻠﯾﮊ ﺕﺭﺎﻈﻧ ﺖﺤﺗ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﯽﯾﻮﭘ ﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﮐ ﯽﺗﺎﺣﻼﺻﺍ\nﺪﯾﺎﺑ ﻥﺭﺪﻣ ﻩﺎﺷﺩﺎﭘ ﮏﯾ .ﺪﻨﺘﺴﻫ ﺎﻣ ﺶﺨﺑﻡﺎﻬﻟﺍ ،ﺩﺍﺩ ﻡﺎﺠﻧﺍ ،ﺩﻮﺑ\nﻭ ﺪﻨﮐ ﺭﺎﯿﺘﺧﺍ ﺾﯾﻮﻔﺗ ،ﺭﻻﺎﺳﻪﺘﺴﯾﺎﺷ ﯽﻧﺪﻣ ﺖﻣﻮﮑﺣ ﻪﺑ ﺎﮑﺗﺍ ﺎﺑ\n.ﺪﻫﺩ ﺵﺭﻭﺮﭘ ﺍﺭ ﺩﺎﻤﺘﻋﺍ"
+
+ KUM_abolish_the_advisory: "ﺍﺭﻮﺷ ﻮﻐﻟ"
+ KUM_abolish_the_advisory_desc: ".ﺪﻧﺍﻩﺩﺮﮐ ﻡﺎﻤﺗ ﺍﺭ ﺩﻮﺧ ﻑﺮﺼﻣ ﺦﯾﺭﺎﺗ ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ ﻭ ﺽﺎﯿﻧﻪﺟﻮﺧ\nﯼﺎﻫﯼﺭﻮﺗﺎﺘﮑﯾﺩ ﺶﺨﺑﻡﺎﻬﻟﺍ ﺎﻬﻨﺗ ﺎﻣ ﺯﺍ ﻩﺪﺷ ﺍﺪﺟ ﺶﺗﺭﺍ ﻦﺘﺷﺍﺩ\nﻩﻮﻠﺟ ﻉﻭﺮﺸﻣ ﯼﺎﻫﺖﻟﻭﺩ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﺗ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻩﺪﻨﯾﺁ ﯽﻣﺎﻈﻧ\n.ﺪﻨﻨﮐ"
+
+ KUM_constitutional_council: "ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﯼﺍﺭﻮﺷ"
+ KUM_constitutional_council_desc: "ﯽﯾﺍﺭﻮﺷ .ﺪﯾﺁﯽﻣ ﺮﺗﻡﺮﺘﺤﻣ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﯼﺍﺭﻮﺷ ﮏﯾ ﺎﻫﮓﯿﺑ ﯼﻮﺳ ﺯﺍ\nﻭ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯽﻧﺎﻤﺜﻋ ﻥﺎﮔﺪﻨﯾﺎﻤﻧ ﺲﻠﺠﻣ ﻪﺑ ﻪﯿﺒﺷ ﻥﺁ ﻪﻔﯿﻇﻭ ﻪﮐ\nﻞﯿﻠﺠﺗ ،ﺪﺷﯽﻣ ﻞﯿﻠﺠﺗ ﻥﺎﻄﻠﺳ ﻪﮐ ﻩﺯﺍﺪﻧﺍ ﻥﺎﻤﻫ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻥﺎﺧ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ"
+
+ KUM_under_the_khan: "ﻥﺎﺧ ﻥﺎﻣﺮﻓ ﺖﺤﺗ"
+ KUM_under_the_khan_desc: "ﺮﺗﻢﯿﻘﺘﺴﻣ ﺖﻣﻮﮑﺣ ﻪﺑ ﻢﯿﻤﺼﺗ ﻭ ﻪﺘﻓﺮﯾﺬﭘ ﺍﺭ ﻥﺍﺭﻭﺎﺸﻣ ﻩﺭﻭﺎﺸﻣ [KUM.GetLeader]\n.ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﯽﻣﺎﻈﻧ ﺕﺭﺪﻗ ﺎﺑ ﺩﻮﺧ ﺪﯾﺪﺟ ﻦﯿﻣﺯﺮﺳ ﺮﺑ"
+
+ KUM_reform_advisory: "ﺍﺭﻮﺷ ﺡﻼﺻﺍ"
+ KUM_reform_advisory_desc: "،ﺎﻫﻥﺁ ﮓﻨﺟ ﺯﺍ ﺶﯿﭘ ﺶﻘﻧ ﯼﺎﯿﺣﺍ ﺎﺑ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﻥﺎﺧ\n.ﺪﻫﺩ ﻥﺎﺸﻧ ﺵﺭﻭﺎﺸﻣ ﻭﺩ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﯽﻧﺍﺩﺭﺪﻗ"
+
+ KUM_ensure_loyalty: "ﯼﺭﺍﺩﺎﻓﻭ ﻦﯿﻤﻀﺗ"
+ KUM_ensure_loyalty_desc: "ﺎﻫﺮﻬﺷ ﺭﺩ ﯽﻓﺎﮐ ﺭﺎﺸﻓ ﻡﺮﻫﺍ ﺎﻫﻥﺁ ﻪﮐ ﺪﻨﻫﺩﯽﻣ ﻩﺪﻋﻭ ﻥﺍﺭﻭﺎﺸﻣ\nﯼﺭﺪﯾﺮﻣ ﭻﯿﻫ ﺎﻫﻭﺭﺪﻨﺗ ﻭ ﺎﻫﻼﻣ ﻪﮐ ﺪﻨﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ ﺎﺗ ﺪﻧﺭﺍﺩ\n.ﺪﻧﺭﺍﺪﻧ ﺎﻣ ﺎﺑ ﺖﻔﻟﺎﺨﻣ ﯼﺍﺮﺑ"
+
+ KUM_royal_guards: "ﯽﺘﻨﻄﻠﺳ ﺩﺭﺎﮔ ﺩﺎﺠﯾﺍ"
+ KUM_royal_guards_desc: "ﺏﻮﮐﺮﺳ ﺍﺭ ﻩﺪﻨﯾﺁ ﺶﮐﺮﺳ ﯼﺎﻫﮓﯿﺑ ﺎﯾ ﻥﺍﺭﻭﺎﺸﻣ ﺪﻧﺍﻮﺘﺑ ﺪﯾﺎﺑ ﻥﺎﺧ\nﻝﻮﻣﻮﮐ ﺭﺩ ﯽﺘﻨﻄﻠﺳ ﺩﺭﺎﮔ ﮏﯾ ﺎﺑ ﻮﺤﻧ ﻦﯾﺮﺘﻬﺑ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ .ﺪﻨﮐ\nﻭﺍ ﻪﺑ ﻂﻘﻓ ﻭ ﺩﺮﯿﮔﯽﻣ ﺩﺰﻤﺘﺳﺩ ﻥﺎﺧ ﻂﺳﻮﺗ ﻪﮐ ﺪﺷ ﺪﻫﺍﻮﺧ ﻡﺎﺠﻧﺍ\n.ﺪﻨﮐﯽﻣ ﺖﻣﺪﺧ"
+
+ KUM_end_power_struggle: "ﺕﺭﺪﻗ ﮓﻨﺟ ﻪﺑ ﻥﺩﺍﺩ ﻥﺎﯾﺎﭘ"
+ KUM_end_power_struggle_desc: "ﻡﺪﻋ ﻭ ﯼﺩﺎﻤﺘﻋﺍﯽﺑ ﻪﺑ ﻝﻮﻣﻮﮐ ﻡﺩﺮﻣ ﻪﺑ ﻩﺪﺷ ﻩﺩﺍﺩ ﯼﺎﻫﻩﺪﻋﻭ ﻑﻼﮐ\nﻥﺩﺍﺩ ﻥﺎﯾﺎﭘ ﯼﺍﺮﺑ .ﺖﺳﺍ ﻩﺪﺷ ﺮﺠﻨﻣ ﺎﻣ ﺕﻼﯿﮑﺸﺗ ﺭﺩ ﯼﺩﺎﯾﺯ ﺖﯿﻌﻄﻗ\nﻪﺑ ﻪﮐ ﯽﯾﺎﻫﻩﺪﻋﻭ ﯽﺧﺮﺑ ﺯﺍ ﺪﯾﺎﺑ ،ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺕﺭﺪﻗ ﮓﻨﺟ ﻪﺑ\n.ﻢﯿﻨﮐ ﯽﺷﻮﭘﻢﺸﭼ ،ﻢﯾﺍﻩﺩﺍﺩ ﻩﺪﺷ ﺩﺍﺯﺁ ﻡﺩﺮﻣ"
+
+ KUM_necessary_adjustments: "ﯼﺭﻭﺮﺿ ﺕﺎﻤﯿﻈﻨﺗ"
+ KUM_necessary_adjustments_desc: "ﺎﻣ ﻪﮐ ﺪﻧﺩﺍﺩ ﺹﺎﺼﺘﺧﺍ ﯽﯾﺎﻫﻩﮊﻭﺮﭘ ﻪﺑ ﺍﺭ ﻝﻮﭘ ﺕﺎﻀﻗ ﺯﺍ ﯽﺧﺮﺑ\nﺎﻣ ﻪﺑ ﻝﻮﭘ ﻦﯾﺍ ﺯﺍ ﯼﺭﺍﺪﻘﻣ ﻦﺘﻓﺮﮔ ﺲﭘ .ﻢﯿﻨﮐ ﻝﺎﺒﻧﺩ ﻼﺻﺍ ﺪﯾﺎﺒﻧ\nﺮﮕﯾﺩ ﯼﺎﻫﻪﻬﺒﺟ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻩﺪﻋﻭ ﻪﮐ ﺪﻫﺩﯽﻣ ﺍﺭ ﻥﺎﮑﻣﺍ ﻦﯾﺍ\n.ﻢﯿﻨﮐ ﻞﯿﻤﮑﺗ"
+
+ KUM_public_schooling: "ﯽﻣﻮﻤﻋ ﻪﺳﺭﺪﻣ ﯼﺭﺍﺮﻗﺮﺑ"
+ KUM_public_schooling_desc: "ﮓﻨﺷ ﺎﺑ ﻥﺁ ﺭﺩ ﻪﮐ ﺖﺳﺎﻣ ﻝﻮﺻﺍ ﺩﻭﺪﻌﻣ ﺯﺍ ﯽﮑﯾ ﯽﻣﻮﻤﻋ ﻪﺳﺭﺪﻣ\nﯽﻨﯾﺩ ﺱﺭﺍﺪﻣ ﻢﯾﺭﺍﺪﻧ ﺪﺼﻗ ﺎﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯿﺘﺴﻫ ﻖﻓﺍﻮﻣ ﯼﺎﮐﯽﺷ\nﺭﺩ ﺍﺭ ﻡﺩﺮﻣ ﻭ ﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﺎﻫﻥﺁ ﺯﺍ ﻪﮑﻠﺑ ،ﻢﯿﻨﮐ ﻥﻮﮕﻧﺮﺳ ﺍﺭ\n.ﻢﯿﻫﺩﯽﻣ ﺵﺯﻮﻣﺁ ﻞﻤﮑﻣ ﯼﺎﻫﺕﺭﺎﻬﻣ"
+
+ KUM_contain_nationalism: "ﻢﺴﯾﺩﯼﺪﺟ ﺭﺎﻬﻣ"
+ KUM_contain_nationalism_desc: "ﻪﭼ ،ﺖﺳﺍ ﻝﻮﻣﻮﮐ ﯼﺍﺮﺑ ﯼﺮﻄﺧ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺍﺮﺑ ﺎﻫﺖﺴﯾﺩﯼﺪﺟ ﻞﯾﺎﻤﺗ\nﺖﻨﻄﻠﺳ ﺯﺍ ﻞﯿﻠﺠﺗ ﺭﺩ ﻪﭼ ﻭ ﺪﺷﺎﺑ ﻪﯿﺳﻭﺭ ﺎﺑ ﮓﻨﺟ ﺭﺩ ﺎﻫﻥﺁ ﻊﻓﺎﻨﻣ\nﺍﺭ ﯽﺘﺴﯿﻟﺎﻧﻮﯿﺳﺎﻧ ﺕﺎﺳﺎﺴﺣﺍ ﺪﯾﺎﺑ ﺎﻣ .ﺎﻣ ﻪﻨﯾﺰﻫ ﻪﺑ ﯽﻧﺎﻤﺜﻋ\n.ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﻭﺮﺑﻭﺭ ﯼﺮﮕﯾﺩ ﺵﺭﻮﺷ ﺎﺑ ﻪﻧﺮﮔﻭ ﻢﯿﻨﮐ ﺭﺎﻬﻣ"
+
+ KUM_divine_right: "ﯽﻬﻟﺍ ﻖﺣ"
+ KUM_divine_right_desc: "ﺖﺤﺗ ﺪﯾﺎﺑ ﻥﺎﺘﺳﺍ ﮏﯾ ﻖﺣﺮﺑ ﺖﻣﻮﮑﺣ ،ﮓﻧﺎﺗﻮﺋﺍﺪﯿﺷ ﻡﻼﺳﺍ ﺐﺘﮑﻣ ﺭﺩ\nﻭ ﺖﺳﺍ ﯽﻧﺎﻤﺜﻋ ﺮﺑ ﻡﺪﻘﻣ ﺎﻫﻥﺎﺧ ﻪﻠﺴﻠﺳ .ﺪﺷﺎﺑ ﺕﺭﺪﻗ ﯽﺘﻨﺳ ﻪﻠﺴﻠﺳ\n.ﺖﺳﺍ ﻖﺣﺮﺑ ﺎﻣ ﺖﻣﻮﮑﺣ ﻦﯾﺍﺮﺑﺎﻨﺑ"
+
+ KUM_modern_monarchy: "ﻥﺭﺪﻣ ﺖﻨﻄﻠﺳ ﮏﯾ"
+ KUM_modern_monarchy_desc: "ﯽﯾﺎﻫﺭﻮﺸﮐ ﺭﺩ ﺍﺭ ﯽﻫﺎﺷﺩﺎﭘ ﺯﺍ ﯼﺩﺎﯾﺯ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯼﺎﯿﺣﺍ ﺎﻣ\nﮓﻨﯿﭼ .ﺪﻧﻭﺭﯽﻣ ﺶﯿﭘ ﯽﮕﺘﻔﺷﺁ ﺖﻤﺳ ﻪﺑ ﺪﯿﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ﻪﮐ ﻢﯾﺍﻩﺪﯾﺩ\nﺍﺭ ﺎﻫﻥﺁ ﯼﺎﻫﺖﯿﻘﻓﻮﻣ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻨﺘﺴﻫ ﯽﻟﺎﻋ ﯼﺎﻫﻪﻧﻮﻤﻧ ﯽﻧﺎﻤﺜﻋ ﻭ\n.ﻢﯿﻨﮐ ﺪﯿﻠﻘﺗ"
+
+ KUM_benevolent_autocracy: "ﻢﺴﺒﺘﻣ ﺩﺍﺪﺒﺘﺳﺍ"
+ KUM_benevolent_autocracy_desc: "ﺯﺍ ﺎﻣ ﺕﻼﯿﮑﺸﺗ ﻪﮐ ﺪﻨﻨﮐ ﻝﻻﺪﺘﺳﺍ ﺖﺳﺍ ﻦﮑﻤﻣ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻖﻤﺣﺍ ﻥﺍﺪﻘﺘﻨﻣ ﻥﺁ ،ﺪﯿﮕﻨﺟ ﻥﺁ ﺎﺑ ﻪﮐ ﺪﻨﮐﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺭﻭﺯ ﻥﺎﻤﻫ\nﺎﺗ ﺎﻣ ﻥﺎﺘﺳﺍ ﻪﮐ ﯽﻫﺍﺭ ﺎﻬﻨﺗ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﻩﺩﺎﺳ ﺖﻘﯿﻘﺣ .ﺪﻨﺘﺴﻫ\n.ﺖﺳﺍ ﻩﺩﻮﺑ ﻢﺴﺒﺘﻣ ﯼﺎﻫﯼﺭﻮﺗﺎﺘﮑﯾﺩ ﺖﺤﺗ ﻩﺩﻮﺑ ﺕﺎﺒﺛﺎﺑ ﻝﺎﺣ ﻪﺑ"
+
+ KUM_khanate_no_more: "ﺕﺎﻧﺎﺧ ﮏﯾ ﻪﻧ ﺮﮕﯾﺩ"
+ KUM_khanate_no_more_desc: "ﮏﯾ ﺖﺤﺗ .ﺪﻨﻨﮐﯽﻣ ﯼﺩﺎﺷ ﺭﻮﻐﯾﻭﺍ ﻡﺩﺮﻣ ﻭ ﺖﺳﺍ ﻩﺪﺷ ﻝﺰﻋ ﻥﺎﺧ ﻦﯾﺮﺧﺁ\nﺦﯾﺭﺎﺗ ﺭﺎﺑ ﻥﻭﺪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻥﺎﺘﺳﺍ ،ﺮﺗﻮﮕﺨﺳﺎﭘ ﻭ ﺮﺗﺖﯿﺣﻼﺻﺎﺑ ﺮﺒﻫﺭ\n.ﺪﻨﮐ ﺖﮐﺮﺣ ﻮﻠﺟ ﻪﺑ ﻥﺎﺘﺳﺎﺑ"
+
+ KUM_hoja_niyaz: "ﺪﺗﺮﻣ"
+ KUM_hoja_niyaz_desc: "ﻒﯿﻌﺿ ﯼﺎﻫﻝﺮﺘﻨﮐ ﺮﺑ ﺽﺎﯿﻧﻪﺟﻮﺧ .ﯽﺷﺭﻮﺷ ﻪﺸﯿﻤﻫ ،ﯽﺷﺭﻮﺷ ﺭﺎﺑ ﮏﯾ\nﻩﺎﮕﯾﺎﺟ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺩﺭﺍﺩ ﺪﺼﻗ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ ﻪﺒﻠﻏ ﻝﻮﻣﻮﮐ ﯽﻠﺧﺍﺩ\n.ﺪﻨﮐ ﺖﯿﺒﺜﺗ ﺵﺪﯾﺪﺟ"
+
+ KUM_exploit_nationalism: "ﻢﺴﯾﺩﯼﺪﺟ ﺯﺍ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ"
+ KUM_exploit_nationalism_desc: "ﯽﺻﺎﺧ ﯼﺎﻫﺯﺎﯿﻧ ﻪﮐ ﯽﯾﺎﻫﻥﺁ ﻩﮋﯾﻭ ﻪﺑ ،ﺪﻨﺘﺴﯿﻧ ﺪﺑ ﻪﻤﻫ ﺎﻫﺖﺴﯾﺩﯼﺪﺟ\nﺪﯿﯾﺄﺗ ﻪﭼ ﻭ ﺪﺷﺎﺑ ﺏﺎﺘﮐ ﺯﺍ ﺝﺭﺎﺧ ﻥﺎﯾﺩﺍ ﻥﺩﺮﮐ ﻉﻮﻨﻤﻣ ﻪﭼ .ﺪﻧﺭﺍﺩ\nﯼﺍﺮﺑ ﯼﺩﺎﯾﺯ ﺖﯾﺎﻤﺣ ﯽﺋﺰﺟ ﯼﺎﻫﺖﺳﮊ ﻦﯾﺍ ،ﺖﻌﯾﺮﺷ ﯼﺎﻫﻩﺎﮔﺩﺍﺩ ﯽﻤﺳﺭ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﺎﺠﯾﺍ ﺎﻣ ﻢﯾﮊﺭ"
+
+ KUM_keep_them_divided: "ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﻩﺪﺷﻢﯿﺴﻘﺗ ﺍﺭ ﺎﻫﻥﺁ"
+ KUM_keep_them_divided_desc: "ﯼﺎﻘﺑ ﯼﺍﺮﺑ ﻊﻗﺍﻭ ﺭﺩ ﺩﺮﮐ ﺞﯾﻭﺮﺗ ﻩﺎﺷ ﺩﻮﻌﺴﻣ ﻪﮐ ﯼﺩﺍﮋﻧ ﮏﯿﮑﻔﺗ\nﻭﺍ ﯼﺎﻫﻥﺎﻣﺭﺁ ﻪﺑ ﻦﯿﻧﺍﻮﻗ ﻦﯾﺍ ﻆﻔﺣ ﺎﺑ [KUM.GetLeader] ﻭ ﺩﻮﺑ ﺪﯿﻔﻣ ﻝﻮﻣﻮﮐ\n.ﺖﺷﺍﺬﮔ ﺪﻫﺍﻮﺧ ﻡﺍﺮﺘﺣﺍ"
+
+ KUM_matters_of_state: "ﯽﺘﻟﻭﺩ ﺭﻮﻣﺍ"
+ KUM_matters_of_state_desc: "ﺖﺳﺍ ﻦﮑﻤﻣ ﻥﻮﻨﮐﺍ ﻞﺒﻨﺗ ﻭ ﺖﯾﺎﻔﮐﯽﺑ ﯽﺟﺭﺎﺧ ﯽﺳﺎﻤﻠﭙﯾﺩ ﺎﻫﻝﺎﺳ\nﺖﺳﺍ ﻦﮑﻤﻣ ﻡﺎﺠﻧﺍﺮﺳ ﯽﺟﺭﺎﺧ ﺖﺳﺎﯿﺳ ﻭ ﯽﺘﻟﻭﺩ ﺭﻮﻣﺍ .ﺩﻮﺷ ﻥﻮﮔﮊﺍﻭ\n.ﺪﻧﻮﺷ ﺪﺤﺘﻣ ﺽﺎﯿﻧﻪﺟﻮﺧ ﺖﺤﺗ"
+
+ KUM_cast_off_ideology: "ﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﻦﺘﺷﺍﺬﮔ ﺭﺎﻨﮐ"
+ KUM_cast_off_ideology_desc: "ﺎﺑ ﺍﺭ ﺩﻮﺧ ﻡﺩﺮﻣ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﯽﻟﺎﻤﺘﺣﺍ ﻥﺍﺮﺒﻫﺭ ﻪﭼﺮﮔﺍ\nﺭﺩ .ﺖﺳﺍ ﻡﺎﯿﭘ ﻥﺎﻤﻫ ﻪﺸﯾﺭ ﺭﺩ ﺎﻣﺍ ،ﺪﻨﻫﺩﯽﻣ ﻥﺎﻣﺮﻓ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ\nﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻪﮐ ﻪﻘﻄﻨﻣ ﺭﺩ ﯽﺗﺭﺪﻗ ﺮﻫ ﺎﺑ ﻢﯿﻠﯾﺎﻣ ﺎﻣ ،ﺦﺳﺎﭘ\n.ﻢﯾﻮﺷ ﺪﺤﺘﻣ ،ﺪﻨﮐ ﻦﯿﻤﻀﺗ ﺍﺭ ﺩﺍﺩ ﺎﻣ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﭽﻧﺁ ﺯﺍ"
+
+ KUM_hojas_republic: "ﯼﺯﺎﯿﻧﻪﺟﺍﻮﺧ ﯼﺭﻮﻬﻤﺟ"
+ KUM_hojas_republic_desc: "ﯼﺍﺮﺑ ﺖﺴﻧﺍﺩﯽﻤﻧ ،ﺪﯿﮕﻨﺟ ﻩﺎﺷ ﺩﻮﻌﺴﻣ ﻪﯿﻠﻋ ﺽﺎﯿﻧﻪﺟﻮﺧ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﻩﺪﺷ ﻪﺟﻮﺘﻣ [KUM.GetLeader] ﻥﻮﻨﮐﺍ ﻭ ﺪﯾﺁﯽﻣ ﺩﺮﺧ ﻝﺎﺳ ﻭ ﻦﺳ ﺎﺑ .ﺪﮕﻨﺟﯽﻣ ﻪﭼ\nﮏﯾ ﺭﻮﻬﻤﺟﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﯾﺎﺑ ،ﻖﻠﻄﻣ ﺕﺭﺪﻗ ﻦﺘﺷﺍﺩ ﺎﺑ ﻪﮐ ﺖﺳﺍ\n.ﺪﻨﮐ ﺖﻣﺪﺧ ﯼﺭﻮﻬﻤﺟ"
+
+ KUM_flexible_diplomacy: "ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﯽﺳﺎﻤﻠﭙﯾﺩ"
+ KUM_flexible_diplomacy_desc: "ﯼﺪﻬﻌﺗ ﻭ ﻩﺪﻋﻭ ﭻﯿﻫ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻔﮔ ﻝﻮﻣﻮﮐ ﺭﺩ ﻪﺟﺭﺎﺧ ﺮﺘﻓﺩ ﻪﺑ\nﺭﺩﺎﻗ ﺍﺭ ﺎﻣ ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﺖﺳﺎﯿﺳ ﮏﯾ ﻆﻔﺣ .ﺪﻫﺪﻧ ﺎﻣ ﻥﺎﮕﯾﺎﺴﻤﻫ ﻪﺑ\nﺍﺭ ﺩﻮﺧ ﺖﺷﻮﻧﺮﺳ ﺖﯾﺎﻬﻧ ﺭﺩ ﻭ ﺩﻮﺧ ﯼﺭﺍﺩﺎﻓﻭ ﺎﺗ ﺖﺧﺎﺳ ﺪﻫﺍﻮﺧ\n.ﻢﯿﻨﮐ ﻝﺮﺘﻨﮐ"
+
+ KUM_let_them_pick_us: "ﺪﻨﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﺎﻣ ﺎﻫﻥﺁ ﺪﯾﺭﺍﺬﮕﺑ"
+ KUM_let_them_pick_us_desc: "ﻭ ﺖﺳﺍ ﻩﺪﺷ ﯽﻃﺮﺷ ﺮﺛﺆﻣ ﺪﯾﺩﺮﺗ ﺖﻤﺳ ﻪﺑ ﻡﺎﺠﻧﺍﺮﺳ ﻪﺟﺭﺎﺧ ﺮﺘﻓﺩ\nﺎﺑ ﺍﺭ ﻦﯿﭼ ﯼﺎﻫﺡﺎﻨﺟ ﯽﺘﺳﺭﺩ ﻪﺑ ﺖﺳﺍ ﺭﺩﺎﻗ ﻥﻮﻨﮐﺍ ﺽﺎﯿﻧﻪﺟﻮﺧ\n.ﺪﻨﮐ ﯼﺭﺎﮕﺘﺳﺍﻮﺧ ﺩﻮﺧ ﻂﯾﺍﺮﺷ"
+
+ KUM_fan_yaonan: "ﺕﺍﺮﮐﻭﺭﻮﺑ"
+ KUM_fan_yaonan_desc: "ﺭﺍﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ،ﮒﺮﻣ ﺯﺍ ﺭﺍﺮﻓ ﺯﺍ ﺲﭘ ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﻩﺩﺍﺩ ﺭﺍﺮﻗ ﺮﻤﻋ ﺭﺩ ﺭﺎﺑ ﮏﯾ ﺖﺻﺮﻓ ﻦﯿﻣﻭﺩ ﺭﺩ ﻝﻮﻣﻮﮐ ﺭﺩ ﮓﻧﺎﯿﮐﻦﯿﺳ\n.ﺖﺳﺍ"
+
+ KUM_open_for_business: "ﺭﺎﮐﻭﺐﺴﮐ ﯼﺍﺮﺑ ﺯﺎﺑ"
+ KUM_open_for_business_desc: "ﻥﺎﺋﻭﺎﯾ ﻦﻓ .ﺩﻮﺑ ﻦﯿﺸﮕﻧﺯ ﮓﻧﺎﯾ ﯽﺒﻠﻃﺍﻭﺰﻧﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺖﺴﮑﺷ ﻞﯿﻟﺩ\nﺡﻼﺻﺍ ﺍﺭ ﻪﻧﺍﺮﯿﮔﺖﺨﺳ ﯼﺭﺎﺠﺗ ﺖﺳﺎﯿﺳ ﺎﻫﻪﻫﺩ ﺎﺗ ﺖﺳﺍ ﻩﺩﺎﻣﺁ ﺎﻨﺌﻤﻄﻣ\n.ﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻪﺑ ﺍﺭ ﻩﺎﻓﺭ ﻭ ﺪﻨﮐ"
+
+ KUM_request_administrators: "ﻥﺍﺮﯾﺪﻣ ﺖﺳﺍﻮﺧﺭﺩ"
+ KUM_request_administrators_desc: "ﻪﺑ ﺩﻮﺧ ﻉﻭﺮﺸﻣ ﯼﺎﻫﺕﺭﺪﻗ ﺯﺍ ﯼﺭﺍﺩﺮﺑﻩﺮﻬﺑ ﻝﺎﺣ ﺭﺩ ﻥﺎﺋﻭﺎﯾ ﻦﻓ\nﻥﺎﺤﺘﻣﺍ ﻪﮐ ﺖﺳﺍ ﯼﺪﯾﺪﺟ ﻥﺍﺮﯾﺪﻣ ﻡﺍﺪﺨﺘﺳﺍ ﯼﺍﺮﺑ ﺭﺍﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ\n.ﺪﻧﺍﻩﺪﻧﺍﺭﺬﮔ ﺍﺭ ﯽﻧﺪﻣ ﺕﺎﻣﺪﺧ"
+
+ KUM_safe_investment: "ﻦﻣﺍ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﮏﯾ"
+ KUM_safe_investment_desc: "ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻥﻮﻨﮐﺍ ﺪﻧﺩﻮﺑ ﻪﺘﺷﺎﺒﻧﺍ ﺪﺳﺎﻓ ﻥﺍﺭﺍﺪﻧﺎﻣﺮﻓ ﻪﮐ ﯽﺗﻭﺮﺛ\nﻪﺑ ﺮﻣﺍ ﻦﯾﺍ .ﺩﻮﺷ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺩﺎﺼﺘﻗﺍ ﺭﺩ ﯽﺘﺳﺭﺩ\nﻪﺑ ﺎﻣ ﯽﻧﺎﺘﺳﺕﺎﯿﻟﺎﻣ ﺯﺍ ﺎﺗ ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻩﺯﺎﺟﺍ ﯼﺮﺘﺸﯿﺑ ﺩﺍﺮﻓﺍ\n.ﺪﻨﻨﮐ ﻭﺭﺩ ﺕﺪﻣ ﻩﺎﺗﻮﮐ ﯼﺎﯾﺍﺰﻣ ،ﺭﺍﺪﻧﺎﻣﺮﻓ ﻂﻘﻓ ﯼﺎﺟ"
+
+ KUM_open_the_gates: "ﺪﯿﻨﮐ ﺯﺎﺑ ﺍﺭ ﺎﻫﻩﺯﺍﻭﺭﺩ"
+ KUM_open_the_gates_desc: "ﻪﺑ ﻥﺎﺋﻭﺎﯾ ﻦﻓ .ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﺑ ﻩﺭﺎﺑﻭﺩ ﻡﺎﺠﻧﺍﺮﺳ ﯽﺑﺮﻏ ﻩﺯﺍﻭﺭﺩ\nﺢﻠﺻ ﻆﻔﺣ ﯼﺍﺮﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ ﻡﺩﺮﻣ ﻝﺎﺒﻗ ﺭﺩ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ ﺯﺍ ﯽﺑﻮﺧ\n.ﺖﺳﺍ ﻩﺎﮔﺁ ﺭﻮﻐﯾﻭﺍ ﻭ ﯽﯾﻮﻫ ،ﻥﺎﻫ ﻦﯿﺑ"
+
+ KUM_common_cause: "ﮎﺮﺘﺸﻣ ﻑﺪﻫ ﮏﯾ"
+ KUM_common_cause_desc: "ﻥﺎﯿﭼﻥﺪﻌﻣ ﺯﺍ .ﺖﺳﺍ ﻩﺎﻓﺭ ﮓﻧﺎﯿﮐﻦﯿﺳ ﯼﺎﻫﺩﺍﮋﻧ ﻪﻤﻫ ﮎﺮﺘﺸﻣ ﻑﺪﻫ\n،ﮎﺮﺘﺸﻣ ﻝﻮﭘ ﺪﺣﺍﻭ ﮏﯾ .ﺎﯾﺭﺎﻐﻧﻮﺟ ﻥﺎﯿﭼﺭﺎﮑﺷ ﺎﺗ ﻪﺘﻓﺮﮔ ﻦﺗﻮﻫ\nﺪﻧﺍﻮﺗﯽﻣ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺪﻨﻧﺎﻣ ﯽﮐﺮﺘﺸﻣ ﻥﺎﻨﻤﺷﺩ ﺎﺑ ﺖﺑﺎﻗﺭ ﻭ ﻉﺎﻓﺩ\n.ﺪﻨﮐ ﺪﺤﺘﻣ ﺍﺭ ﺎﻣ ﻪﻤﻫ"
+
+ KUM_political_malleability: "ﯽﺳﺎﯿﺳ ﯼﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ"
+ KUM_political_malleability_desc: "ﯼﺪﻬﻌﺗ ﻭ ﻩﺪﻋﻭ ﭻﯿﻫ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻔﮔ ﻝﻮﻣﻮﮐ ﺭﺩ ﻪﺟﺭﺎﺧ ﺮﺘﻓﺩ ﻪﺑ\nﺭﺩﺎﻗ ﺍﺭ ﺎﻣ ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﺖﺳﺎﯿﺳ ﮏﯾ ﻆﻔﺣ .ﺪﻫﺪﻧ ﺎﻣ ﻥﺎﮕﯾﺎﺴﻤﻫ ﻪﺑ\nﺍﺭ ﺩﻮﺧ ﺖﺷﻮﻧﺮﺳ ﺖﯾﺎﻬﻧ ﺭﺩ ﻭ ﺩﻮﺧ ﯼﺭﺍﺩﺎﻓﻭ ﺎﺗ ﺖﺧﺎﺳ ﺪﻫﺍﻮﺧ\n.ﻢﯿﻨﮐ ﻝﺮﺘﻨﮐ"
+
+ KUM_stability_means_prosperity: "ﺖﺳﺍ ﻩﺎﻓﺭ ﯼﺎﻨﻌﻣ ﻪﺑ ﺕﺎﺒﺛ"
+ KUM_stability_means_prosperity_desc: "ﺮﺳﺍﺮﺳ ﺭﺩ ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺎﺠﯾﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﻥﺎﺋﻭﺎﯾ ﻦﻓ ﻪﮐ ﯽﺗﺎﺒﺛ\nﺭﺎﯿﺴﺑ ﻥﺎﮑﻣ ﻪﺑ ﺍﺭ ﻥﺁ ﺮﻣﺍ ﻦﯾﺍ .ﺖﺳﺍ ﺮﯿﻈﻧﯽﺑ ﺎﺒﯾﺮﻘﺗ ﻦﯿﭼ ﻪﯿﻘﺑ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯾﺪﺒﺗ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﻭ ﯼﺩﺎﺼﺘﻗﺍ ﻪﻌﺳﻮﺗ ﯼﺍﺮﺑ ﯼﺮﺘﻬﺑ"
+
+ KUM_zhongying_gang: "ﺯﻮﺗﻪﻨﯿﮐ ﻝﺍﺮﻧﮊ"
+ KUM_zhongying_gang_desc: "ﻩﺪﺷ ﺯﻭﺮﯿﭘ ﯽﻣﺎﻫ ﺭﺩ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ،ﺶﯾﺎﻫﻭﺮﯿﻧ ﺕﺭﺪﻗ ﻖﯾﺮﻃ ﺯﺍ\nﯼﺮﺒﻫﺭ ﻢﯿﻠﺴﺗ ﻥﺎﻧﺰﻫﺍﺭ ﻭ ﻝﺍﺩﻮﺌﻓ ﻥﺎﺑﺎﺑﺭﺍ ﻪﮐ ﺖﺳﺍ ﯽﻬﯾﺪﺑ .ﺖﺳﺍ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ،ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﮐ ﯽﻧﺭﺪﻣ ﯼﺩﺍﺪﺒﺘﺳﺍ"
+
+ KUM_punish_dissent: "ﻥﺎﻔﻟﺎﺨﻣ ﺕﺍﺯﺎﺠﻣ"
+ KUM_punish_dissent_desc: "ﻪﮑﻨﯾﺍ ﺯﺍ ﺶﯿﭘ ﺍﺭ ﻝﺎﮑﯾﺩﺍﺭ ﯼﺎﻫﺶﺒﻨﺟ ﺪﯾﺎﺑ ﻥﺭﺪﻣ ﯼﺎﻫﺩﺍﺪﺒﺘﺳﺍ\nﻪﺑ .ﺪﻨﻨﮐ ﯼﺮﯿﮕﻫﺭ ﻭ ﺪﻨﻫﺩ ﺺﯿﺨﺸﺗ ،ﺪﻨﻨﮐ ﻊﻤﺟ ﺭﺎﺨﺑ ﺪﻨﻧﺍﻮﺘﺑ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻞﯿﻟﺩ ﻦﯿﻤﻫ\nﻮﻐﻟ ،ﺩﻮﺑ ﻩﺩﺍﺩ ﻩﺪﻧﻮﺷﻢﯿﻠﺴﺗ ﻥﺎﻫﺪﻧﺎﻣﺮﻓ ﻪﺑ ﻪﮐ ﺍﺭ ﯽﯾﺎﻫﻮﻔﻋ\n.ﺪﻨﮐ"
+
+ KUM_slash_and_burn: "ﻪﺘﺧﻮﺳ ﻦﯿﻣﺯ ﺖﺳﺎﯿﺳ"
+ KUM_slash_and_burn_desc: "ﺎﮑﺗﺍ ﺎﻫﻥﺁ ﯽﯾﺍﺬﻏ ﺮﯾﺎﺧﺫ ﻭ ﻡﺩﺮﻣ ﻒﻌﺿ ﻪﺑ ﺎﯾﺭﺎﻐﻧﻮﺟ ﻥﺎﻧﺰﻫﺍﺭ\nﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﯽﻨﯿﭼ ﺖﻣﻭﺎﻘﻣ ﯼﺎﻫﺵﺯﺭﺍ ﻦﯿﻨﭼ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ .ﺪﻧﺭﺍﺩ\nﻭ ﻢﯿﻨﮐ ﻥﻭﺮﯿﺑ ﺍﺭ ﺎﻫﻥﺁ ﺽﻮﻋ ﺭﺩ ﺪﯾﺎﺑ ﻦﯾﺍﺮﺑﺎﻨﺑ ،ﻢﯿﻨﮐ ﺎﻘﻟﺍ\n.ﻢﯿﻫﺩ ﯽﮕﻨﺳﺮﮔ ﺍﺭ ﺩﻮﺧ ﻥﺎﻨﻤﺷﺩ"
+
+ KUM_army_with_state: "ﺖﻟﻭﺩ ﮏﯾ ﺎﺑ ﺶﺗﺭﺍ ﮏﯾ"
+ KUM_army_with_state_desc: "ﺖﯿﻤﻫﺍ ﺯﺍ ﻥﺭﺪﻣ ﯼﺩﺍﺪﺒﺘﺳﺍ ﺖﻟﻭﺩ ﮏﯾ ﯼﺍﺮﺑ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺶﺗﺭﺍ\nﻥﺎﮑﺳﺍ ﻭ ﯽﻧﺎﺘﺳﺕﺎﯿﻟﺎﻣ ﺭﺩ ﺪﯾﺎﺑ ﺎﻫﻥﺁ .ﺖﺳﺍ ﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﯾﻻﺎﺑ\n.ﺪﻨﻨﮐ ﺖﻓﺎﯾﺭﺩ ﺍﺭ ﺖﯾﻮﻟﻭﺍ ﻦﯾﺮﺗﻻﺎﺑ ﺕﺎﻣﺎﻘﻣ"
+
+ KUM_all_for_one: "ﯽﮑﯾ ﯼﺍﺮﺑ ﻪﻤﻫ"
+ KUM_all_for_one_desc: "ﻢﯿﻫﺍﻮﺧﯽﻣ ﺮﮔﺍ ﺩﺮﯿﮔ ﺭﺍﺮﻗ ﮓﻨﯿﮕﻧﻭﮊ ﺎﻣ ﺮﺳ ﺖﺸﭘ ﺪﯾﺎﺑ ﯽﻣﺎﻫ ﻞﮐ\n.ﻢﯾﺮﺒﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ ﻩﺪﻨﯾﺁ ﻝﺎﺳ ﺪﻨﭼ ﺯﺍ"
+
+ KUM_the_kumul_army: "ﻝﻮﻣﻮﮐ ﺶﺗﺭﺍ"
+ KUM_the_kumul_army_desc: "ﺩﻮﺧ ﺯﺍ ﻉﺎﻓﺩ ﯼﻭﺮﯿﻧ ﮏﯾ ﺩﻮﺑ ﺭﺍﺮﻗ ﻪﭽﻧﺁ ﺯﺍ ﻪﮐ ﻝﻮﻣﻮﮐ ﺶﺗﺭﺍ\nﺭﺩ ﯽﻣﺯﺭ ﯼﻭﺮﯿﻧ ﻦﯾﺮﺗﻥﺎﺟﺖﺨﺳ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ،ﺖﺳﺍ ﻩﺪﺷ ﻡﺭﻮﺘﻣ ﺪﺷﺎﺑ\n.ﺩﻮﺷ ﻞﯾﺪﺒﺗ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ"
+
+ KUM_small_but_strong: "ﯼﻮﻗ ﺎﻣﺍ ﮏﭼﻮﮐ"
+ KUM_small_but_strong_desc: "،ﺪﻨﮐﯽﻣ ﺍﺪﺟ ﯽﻧﺎﺘﺳﺍ ﺶﺗﺭﺍ ﺎﯾ ﻮﺴﻧﺎﮔ ﻥﺎﻋﺎﺠﺷ ﺯﺍ ﺍﺭ ﻝﻮﻣﻮﮐ ﻪﭽﻧﺁ\nﺭﺩ ﺎﻫﺶﺗﺭﺍ ﺮﯾﺎﺳ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺎﻣ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﯾﺎﮑﺗﺍﺩﻮﺧ\nﻩﺪﻨﯾﺁ ﯼﺯﻭﺮﯿﭘ ﻥﺁ ﻢﯿﺘﺴﻫ ﺭﺩﺎﻗ ﺎﻣ ،ﺪﻨﻧﺯﯽﻣ ﮓﻨﻟ ﻪﻗﻭﺫﺁ ﺩﻮﺒﻤﮐ\n.ﻢﯿﻨﮐ ﯽﻨﯿﺑﺶﯿﭘ ﺩﻮﺧ ﻞﺑﺎﻘﻣ ﺭﺩ ﻥﺎﺑﺎﯿﺑ ﯽﻧﻻﻮﻃ ﯼﺎﻫﻩﺩﺎﺟ ﺭﺩ ﺍﺭ"
+
+ KUM_new_guns: "ﻪﻗﻭﺮﺴﻣ ﯼﺎﻫﮓﻨﻔﺗ ﻞﯿﻠﺤﺗ ﻭ ﻪﯾﺰﺠﺗ"
+ KUM_new_guns_desc: "ﺭﺩ ﻪﮐ ﯽﻨﯿﭼ ﯼﺎﻫﻝﺪﻣ ﻪﺑ ﺪﯾﺎﺑ ﺎﻣ ،ﯽﺟﺭﺎﺧ ﺖﯾﺎﻤﺣ ﻥﺩﻮﺑ ﺏﺎﯿﻤﮐ ﺎﺑ\nﺎﺗ ﻢﯿﻨﮐ ﻪﯿﮑﺗ ،ﺪﻨﺘﺴﻫ ﯽﯾﺎﭘﻭﺭﺍ ﯼﺎﻫﺡﻼﺳ ﯽﭙﮐ ﺮﺿﺎﺣ ﻝﺎﺣ\nﺭﺩ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﮐ ﺍﺭ ﯽﻧﺎﻤﺟﺎﻬﻣ ﺪﻨﻧﺍﻮﺘﺑ ﻪﮐ ﻢﯾﺯﺎﺴﺑ ﯽﺗﺍﺰﯿﻬﺠﺗ\n.ﺪﻨﻫﺩ ﺖﺴﮑﺷ ،ﻢﯾﻮﺷ ﻭﺮﺑﻭﺭ ﺎﻫﻥﺁ ﺎﺑ ﻩﺪﻨﯾﺁ"
+
+ KUM_increased_conscription: "ﯼﺮﯿﮔﺯﺎﺑﺮﺳ ﺶﯾﺍﺰﻓﺍ"
+ KUM_increased_conscription_desc: "!ﺪﻫﺩﯽﻣ ﻝﻮﻣﻮﮐ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﻩﺪﺷ ﺪﻟﻮﺘﻣ ﺮﺴﭘ ﺎﻬﻨﺗ ﯼﺩﺮﻣ ﺮﻫ"
+
+ KUM_cold_warriors: "ﯽﺨﯾ ﻥﺎﯾﻮﺠﮕﻨﺟ"
+ KUM_cold_warriors_desc: "ﻭ ﻪﺘﺴﺧ ﻥﺎﮕﻧﺎﮕﯿﺑ ﺯﺍ ﯼﺮﺘﻬﺑ ﺩﺮﮑﻠﻤﻋ ﺎﻣﺮﺳ ﺎﺑ ﺭﺎﮔﺯﺎﺳ ﯼﺎﻫﭗﯿﺗ\n.ﺪﻨﻨﮐﯽﻣ ﺪﯾﺪﻬﺗ ﺍﺭ ﻝﻮﻣﻮﮐ ﻪﮐ ﺖﺷﺍﺩ ﺪﻨﻫﺍﻮﺧ ﯽﻧﺍﺯﺮﻟ"
+
+ KUM_new_factory: "ﺍﻮﻬﯾﺩ ﺕﺎﺤﯿﻠﺴﺗ ﻪﻧﺎﺧﺭﺎﮐ"
+ KUM_new_factory_desc: "ﺖﻣﺪﺧ ﺭﺩ ﺪﻧﺍﻮﺗﯽﻣ ﺎﻫﻥﺁ ﺕﺎﺤﯿﻠﺴﺗ ﻪﻧﺎﺧﺭﺎﮐ ،ﺍﻮﻬﯾﺩ ﺐﺣﺎﺼﺗ ﺎﺑ\n.ﺩﺮﯿﮔ ﺭﺍﺮﻗ ﯽﻠﻣ ﻉﺎﻓﺩ"
+
+ KUM_steppe_scouts: "ﭗﺘﺳﺍ ﻥﺎﮕﻨﻫﺎﺸﯿﭘ"
+ KUM_steppe_scouts_desc: "،ﯽﮕﻨﻫﺎﺸﯿﭘ ﺕﺭﺪﻗ ،ﭗﺘﺳﺍ ﻡﺩﺮﻣ ﺯﺍ ﻞﮑﺸﺘﻣ ،ﻩﮋﯾﻭ ﯼﺎﻫﺮﮑﺸﻟ ﺩﺎﺠﯾﺍ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺎﻣ ﯼﺎﻫﺮﮑﺸﻟ ﻪﺑ ﯼﺮﺘﻬﺑ ﯽﯾﺎﺳﺎﻨﺷ ﻭ ﺖﻋﺮﺳ"
+
+ KUM_mountainous_province: "ﻥﺎﺘﺴﻫﻮﮐ ﺵﺯﻮﻣﺁ"
+ KUM_mountainous_province_desc: "ﯼﺎﻫﺪﺣﺍﻭ ،ﺎﻫﻩﻮﮐ ﺯﺍ ﻡﻮﻗﻩﺮﻗ ﻡﺩﺮﻣ ﺯﺍ ﯼﺍﻩﮋﯾﻭ ﯼﺎﻫﭗﯿﺗ ﺹﺎﺼﺘﺧﺍ\nﺭﺩ ﺎﻣ ﻦﺸﺧ ﯼﺎﻫﻩﻮﮐﻪﺘﺷﺭ ﺭﺩ ﺩﺮﺒﻧ ﯼﺍﺮﺑ ﺍﺭ ﯽﻣﻭﺎﻘﻣ ﺭﺎﯿﺴﺑ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﺎﺠﯾﺍ ﮓﻧﺎﯿﮐﻦﯿﺳ"
+
+### Characters ###
+ KUM_nasir_shah: "ﻩﺎﺷ ﺮﯿﺼﻧ"
+ KUM_nasir_shah_leader_desc: "§Lﮒﺭﺰﺑ ﻦﯿﭼ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﻝﻮﻣﻮﮐ ﺭﺩ ،1888§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﺧ ﺎﺗ ﺪﺷ ﮒﺭﺰﺑ ﻭ ﺪﻟﻮﺘﻣ ﺩﻮﺧ ﺮﻤﻋ ﻝﻮﻃ ﻡﺎﻤﺗ ﺭﺩ ﺮﯿﺼﻧ§! §Y:ﻪﻨﯿﺸﯿﭘ§!\n§Lﺶﯿﭘ ﺎﻫﻥﺮﻗ ﺯﺍ ﯽﯾﺎﻫﻥﺎﺧ ﻞﺴﻧ ﺯﺍ ﻭﺍ ﻩﺩﺍﻮﻧﺎﺧ .ﺪﺷﺎﺑ ﻝﻮﻣﻮﮐ ﺪﯾﺪﺟ§!\n§Lﺭﺪﭘ .ﺪﻧﺍﻩﺩﺮﮐ ﺖﻣﻮﮑﺣ ﻝﻮﻣﻮﮐ ﺮﺑ ﻩﺯﺍﺪﻧﺍ ﻥﺎﻤﻫ ﻪﺑ ﻭ ﺪﻨﺘﺴﻫ§!\n§Lﯽﯾﺎﻫﺵﺭﻮﺷ ﻪﺑ ﻪﮐ ﺩﻮﺑ ﯽﺸﺣﻭ ﺮﮔﺩﺍﺪﺒﺘﺳﺍ ﮏﯾ ،ﻩﺎﺷ ﺩﻮﻌﺴﻣ ،ﺮﯿﺼﻧ§!\n§Lﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺪﺷ ﺮﺠﻨﻣ 1912 ﻭ 1907 ﯼﺎﻫﻝﺎﺳ ﺭﺩ ﻭﺍ ﯼﺮﺒﻫﺭ ﻪﯿﻠﻋ§!\n§Lﻦﯿﺑ ﺯﺍ ﺰﮔﺮﻫ ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﯽﺘﯾﺎﺿﺭﺎﻧ ﺎﻣﺍ ،ﺪﻧﺪﺷ ﺏﻮﮐﺮﺳ ﺎﻫﺵﺭﻮﺷ§!\n§Lﺮﺘﺸﯿﺑ ،ﺪﺷ ﺵﺭﺪﭘ ﻦﯿﺸﻧﺎﺟ 1930 ﻝﺎﺳ ﺭﺩ ﺮﯿﺼﻧ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ﻭ ﺖﻓﺮﻧ§!\n§Lﺪﻨﻧﺎﻣ ﺮﯿﺼﻧ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﺷ ﻞﻘﺘﻨﻣ ﺮﯿﺼﻧ ﻪﺑ ﯽﺘﯾﺎﺿﺭﺎﻧ ﻥﺁ§!\n§Lﺪﻫﺍﻮﺧﯽﻣ ﻭ ﺖﺳﺍ ﺕﺎﺣﻼﺻﺍ ﯼﺍﺮﯾﺬﭘ ﺭﺎﯿﺴﺑ ﻭ ﺖﺴﯿﻧ ﺩﻮﺧ ﺪﺒﺘﺴﻣ ﺭﺪﭘ§!\n§L.ﺪﻫﺪﺑ ﺎﻫﮓﯿﺑ ﻭ ﻥﺍﺭﻭﺎﺸﻣ ﻪﺑ ﯼﺮﺘﺸﯿﺑ ﺕﺭﺪﻗ§!"
+
+ KUM_bashir_shah: "ﻩﺎﺷ ﺮﯿﺸﺑ"
+ KUM_bashir_shah_leader_desc: "§Lﮒﺭﺰﺑ ﻦﯿﭼ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﻝﻮﻣﻮﮐ ﺭﺩ ،1911§! §Y:ﺪﻟﻮﺗ§!"
+
+ KUM_yulbars_khan: "ﻥﺎﺧ ﺱﺭﺎﺒﻟﻮﯾ"
+ KUM_yulbars_khan_sic_desc: "§Lﻦﯿﭼ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﺭﺎﺼﺣ ﯽﮕﻨﯾ ﺭﺩ ،1889 ﺕﻭﺍ 13§! §Y:ﺪﻟﻮﺗ§!\n§Lﮒﺭﺰﺑ§!"
+
+ KUM_hoja_niyaz_haji: "ﯽﺟﺎﺣ ﺽﺎﯿﻧﻪﺟﻮﺧ"
+ KUM_hoja_niyaz_haji_army_chief_desc: "§Lﮒﺭﺰﺑ ﻦﯿﭼ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﻝﻮﻣﻮﮐ ﺭﺩ ،1889§! §Y:ﺪﻟﻮﺗ§!"
+
+ KUM_mahmut_muhiti: "ﯽﺘﯿﺤﻣ ﺩﻮﻤﺤﻣ"
+ KUM_mahmut_muhiti_sic_desc: "§Lﮒﺭﺰﺑ ﻦﯿﭼ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﻥﺎﭘﺭﻮﺗ ﺭﺩ ،1887§! §Y:ﺪﻟﻮﺗ§!"
+
+ KUM_khans_court: "ﻥﺎﺧ ﺭﺎﺑﺭﺩ"
+ KUM_khans_court_sic_desc: "§Lﮒﺭﺰﺑ ﻦﯿﭼ ،ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﺭﺩ ،1696§! §Y:ﺲﯿﺳﺄﺗ§!"
+
+ #劉希增
+ KUM_liu_xizeng: "ﮓﻧﺰﯿﺷ ﻮﯿﻟ"
+ KUM_liu_xizeng_sic_desc: "§Lﺮﯿﺒﮐ ﮓﻨﯿﭼ ﺭﺩ§! §Y:ﺯﻭﺭﺩﺍﺯ§!" # No further details
+
+ #李謙
+ KUM_li_qian: "ﻥﺎﯿﭼ ﯽﻟ"
+ KUM_li_qian_advisor_desc: "§Lﺮﯿﺒﮐ ﮓﻨﯿﭼ ﺭﺩ§! §Y:ﺯﻭﺭﺩﺍﺯ§!" # No further details
+ KUM_sengchen_thubbstan_tshering: "ﮓﻨﯾﺮﺸﺗ ﻥﺎﺘﺴﺑﻮﺛ ﻦﭽﮕﻨﺳ"
+ KUM_sengchen_thubbstan_tshering_advisor_desc: "§Lﻥﺎﻣﺩﻭﺩ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﮓﻨﯿﺠﻫ ﻥﺎﺘﺳﺮﻬﺷ ﺭﺩ ،1887§! §Y:ﻩﺎﮔﺩﺍﺯ§!\n§Lﮓﻨﯿﭼ§!"
+
+ KUM_tahir_beg: "ﮓﯿﺑ ﺮﻫﺎﻃ"
+ KUM_tahir_beg_advisor_desc: "§Lﮒﺭﺰﺑ ﻦﯿﭼ ،ﮓﻧﺎﯿﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!" # No further details
+
+ #馬福元
+ KUM_ma_fuyuan: "ﻥﺍﻮﯾﻮﻓ ﺎﻣ"
+ KUM_ma_fuyuan_advisor_desc: "§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ ،ﻮﺴﻧﺎﮔ ﻥﺎﺘﺳﺍ ﺭﺩ§! §Y:ﻩﺎﮔﺩﺍﺯ§!" # No further details
+
+ #馬占倉
+ KUM_ma_zhancang: "ﮓﻧﺎﮐﮓﻧﺍﮊ ﺎﻣ"
+ KUM_ma_zhancang_high_command_desc: "§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ ،ﻮﺴﻧﺎﮔ ﻥﺎﺘﺳﺍ ﺭﺩ ،1887§! §Y:ﻩﺎﮔﺩﺍﺯ§!"
+
+ KUM_dalelkhan_sugirbayev: "ﻒﯾﺎﺑﺮﯿﮔﻮﺳ ﻥﺎﺧﻞﯿﻟﺩ"
+ KUM_dalelkhan_sugirbayev_high_command_desc: "§L،ﯽﺟﺭﺎﺧ ﻥﺎﺘﺴﻟﻮﻐﻣ ،ﺩﻭﻮﺧ ﻭﺮﻤﻠﻗ ﺭﺩ ،1906 ﻦﺋﻭﮊ 24§! §Y:ﻩﺎﮔﺩﺍﺯ§!\n§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ§!"
+
+ #羅文幹
+ KUM_luo_wengan: "ﻥﺎﮕﻧﻭ ﻮﻟ"
+ KUM_luo_wengan_advisor_desc: "§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ ،ﮓﻧﻭﺩﮓﻧﺍﻮﮔ ﻥﺎﺘﺳﺍ ،ﻭﮊﮓﻧﺍﻮﮔ ﺭﺩ ،1888§! §Y:ﻩﺎﮔﺩﺍﺯ§!"
+
+ KUM_ospan_islamuly: "ﯽﻟﻭﺍﻡﻼﺳﺍ ﻥﺎﻤﺜﻋ"
+ KUM_ospan_islamuly_army_chief_desc:  "§L،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﯼﺎﮐﻮﺘﮐﻮﮐ ﻥﺎﺘﺳﺮﻬﺷ ﺭﺩ ،1899§! §Y:ﻩﺎﮔﺩﺍﺯ§!\n§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ§!"
+
+ #包青山
+ KUM_pau_tisan: "ﻥﺎﺴﯿﺗ ﻮﺋﺎﭘ"
+ KUM_pau_tisan_advisor_desc: "§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ ،ﯽﻠﯾﮊ ﻥﺎﺘﺳﺍ ،ﻦﮑﭘ ﺭﺩ ،1887§! §Y:ﻩﺎﮔﺩﺍﺯ§!"
+
+ KUM_kemal_kaya_efendi: "ﯼﺪﻨﻓﺍ ﺎﯾﺎﮐ ﻝﺎﻤﮐ"
+ KUM_kemal_kaya_efendi_high_command_desc: "§Lﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻪﯿﻨﻄﻨﻄﺴﻗ ﺖﯾﻻﻭ ،ﻪﯿﻨﻄﻨﻄﺴﻗ ﺭﺩ§! §Y:ﺪﻟﻮﺘﻣ§!"
+
+ #馬仲傑
+ KUM_ma_zhongjie: "ﯽﺟﮓﻧﻭﮊ ﺎﻣ"
+ KUM_ma_zhongjie_high_command_desc: "§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ ،ﻮﺴﻧﺎﮔ ﻥﺎﺘﺳﺍ ،ﻭﮊﻪﻫ ﺭﺩ§! §Y:ﻩﺎﮔﺩﺍﺯ§!" # Brother of Ma Zhongying
+
+ KUM_kalibek_rakhimbekovich: "ﭻﯾﻭﻮﮑﺑﻢﯿﺣﺭ ﮏﺒﯿﻟﺎﮐ"
+ KUM_kalibek_rakhimbekovich_army_chief_desc: "§Lﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ،ﺮﯿﯾﺍﮊ ﻩﻮﮐ ﺭﺩ ،1908§! §Y:ﻩﺎﮔﺩﺍﺯ§!"
+
+ #張純熙
+ KUM_zhang_chunxi: "ﯽﺷﻥﻮﭼ ﮓﻧﺍﮊ"
+ KUM_zhang_chunxi_sic_desc: "§Lﺮﯿﺒﮐ ﮓﻨﯿﭼ ﺭﺩ§! §Y:ﺯﻭﺭﺩﺍﺯ§!" # No further details
+
+### Traits ###
+ KUM_first_reformer: "ﺐﻠﻃﺡﻼﺻﺍ ﻦﯿﺘﺴﺨﻧ"
+ KUM_first_reformer2: "ﺐﻠﻃﺡﻼﺻﺍ ﻦﯿﺘﺴﺨﻧ"
+ KUM_first_reformer3: "ﺐﻠﻃﺡﻼﺻﺍ ﻦﯿﺘﺴﺨﻧ"
+ KUM_first_reformer4: "ﺐﻠﻃﺡﻼﺻﺍ ﻦﯿﺘﺴﺨﻧ"

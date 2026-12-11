@@ -1,0 +1,49 @@
+﻿l_english:
+
+### Americas ###
+ faction_southern_syndicalist_alliance: "ﯽﺑﻮﻨﺟ ﯼﺎﻫﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﺩﺎﺤﺗﺍ" #created by history\countries\CHL - Chile.txt history file and paraguay_events.80 event
+
+ faction_manifest_defeat_argentina_name: "ﻦﯿﺘﻧﺍﮊﺭﺁ ﺖﺴﮑﺷ"
+ faction_manifest_defeat_argentina_desc: ".ﻦﯿﺘﻧﺍﮊﺭﺁ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﻝﺮﺘﻨﮐ"
+
+ faction_democratic_alliance_of_the_caribbean: "ﺐﯿﺋﺍﺭﺎﮐ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺩﺎﺤﺗﺍ" #created by CENdem_form_faction and COS_form_faction decisions and COS_Ferrer_takes_Control focus
+
+ faction_manifest_bastion_of_american_democracy_name: "ﺎﮑﯾﺮﻣﺁ ﯽﺳﺍﺮﮐﻮﻣﺩ ﮊﺩ"
+ faction_manifest_bastion_of_american_democracy_desc: "ﺕﻼﺧﺍﺪﻣ ﻖﯾﺮﻃ ﺯﺍ ﻪﭼ ،ﯽﯾﺍﺮﮔﻁﺍﺮﻓﺍ ﺯﺍ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ﺎﮑﯾﺮﻣﺁ ﻩﺭﺎﻗ\nﻥﺁ ﻥﺎﻣﺯ .ﺩﺮﺑﯽﻣ ﺞﻧﺭ ،ﯽﻠﺧﺍﺩ ﯽﺗﺎﺒﺛﯽﺑ ﻖﯾﺮﻃ ﺯﺍ ﻪﭼ ﻭ ﯽﺟﺭﺎﺧ\nﺭﺩ ﺍﺭ ﯽﺳﺍﺮﮐﻮﻣﺩ ﻭ ﻢﯿﻫﺩ ﻥﺎﯾﺎﭘ ﺩﺍﺪﺒﺘﺳﺍ ﻦﯾﺍ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ\n!ﻢﯿﻫﺩ ﺵﺮﺘﺴﮔ ﻩﺭﺎﻗ ﻪﯿﻘﺑ"
+
+ faction_liberal_pact: "ﻝﺍﺮﺒﯿﻟ ﻥﺎﻤﯿﭘ" #created by CEN_found_liberal_pact decision
+ faction_peoples_vanguard: "ﻖﻠﺧ ﮓﻨﻫﺎﺸﯿﭘ" #created by CEN_found_military_pact decision
+ faction_revolutionary_front: "ﯽﺑﻼﻘﻧﺍ ﻪﻬﺒﺟ" #created by CEN_found_revolutionary_pact decision
+
+ faction_manifest_unite_central_america_name: "ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﺩﺎﺤﺗﺍ"
+ faction_manifest_unite_central_america_desc: "ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﻪﮐ ﯽﻧﺎﻣﺯ ﺯﺍ ﻥﺮﻗ ﮏﯾ ﺩﻭﺪﺣ\nﮏﯾ ﻪﮐ ﺖﺳﺍ ﻥﺁ ﻥﺎﻣﺯ .ﺩﺭﺬﮔﯽﻣ ﺖﺷﺍﺩ ﺩﻮﺟﻭ ﯽﺳﺎﯿﺳ ﺖﯾﺩﻮﺟﻮﻣ\n!ﻢﯿﻨﮐ ﺎﯿﺣﺍ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﺪﺤﺘﻣ ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ"
+
+### Asia ###
+ faction_bombay_pact: "ﯽﺌﺒﻤﺑ ﻥﺎﻤﯿﭘ"
+
+ faction_manifest_reunification_of_india_name: "ﺪﻨﻫ ﺩﺪﺠﻣ ﺩﺎﺤﺗﺍ"
+ faction_manifest_reunification_of_india_desc: ".ﺪﻨﻫ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﻝﺮﺘﻨﮐ"
+
+ faction_andijan_alliance: "ﻥﺎﺠﯾﺪﻧﺍ ﺩﺎﺤﺗﺍ" #created by central_asian_crisis_events.514 event
+ faction_pishpek_pact: "ﮏﭙﺸﯿﭘ ﻥﺎﻤﯿﭘ" #created by central_asian_crisis_events.468 event
+
+ faction_manifest_survive_the_russian_onslaught_name: "ﻪﯿﺳﻭﺭ ﻡﻮﺠﻫ ﺮﺑﺍﺮﺑ ﺭﺩ ﺎﻘﺑ"
+ faction_manifest_survive_the_russian_onslaught_desc: "ﺐﺣﺎﺼﺗ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﺭﺩ ﺍﺭ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﻦﯿﻣﺯ ﻪﯿﺳﻭﺭ ﻪﭼﺮﻫ\n.ﺩﻮﺷﯽﻣ ﺮﺗﺪﻨﻣﻭﺮﯿﻧ ﺎﻣ ﺖﻣﻭﺎﻘﻣ ،ﺪﻨﮐﯽﻣ"
+
+ faction_pan_turkic_pact: "ﮎﺭﻮﺗ-ﻥﺎﭘ ﻥﺎﻤﯿﭘ" #created by turkestan_republic_events.712 and turkestan_republic_events.717 events and CA_invite_ETS decision
+
+ faction_manifest_achieve_turkic_unity_name: "ﺎﻫﮎﺮﺗ ﺩﺎﺤﺗﺍ ﻪﺑ ﯽﺑﺎﯿﺘﺳﺩ"
+ faction_manifest_achieve_turkic_unity_desc: "ﯽﻧﺎﺑﺮﻗ ﯽﻧﻻﻮﻃ ﯼﺎﻫﺕﺪﻣ ﯼﺍﺮﺑ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﮎﺮﺗ ﯼﺎﻫﺖﻠﻣ\nﺎﺑ ﺪﯾﺎﺑ ﻡﺎﺠﻧﺍﺮﺳ .ﺪﻧﺍﻩﺩﻮﺑ ﻥﺍﺮﯾﺍ ﻭ ﻦﯿﭼ ،ﻪﯿﺳﻭﺭ ﻢﺴﯿﻟﺎﯾﺮﭙﻣﺍ\n.ﻢﯿﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﻪﺘﺷﺬﮔ ﺕﺎﻫﺎﺒﺘﺷﺍ ﺭﺍﺮﮑﺗ ﺯﺍ ﺎﺗ ﻢﯾﻮﺷ ﺪﺤﺘﻣ ﻢﻫ\n\nﺖﻟﺎﯾﺍ ﻭ ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ،ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﮏﻟﺎﻣ\n.ﺪﯿﺷﺎﺑ ﺩﺎﺑﺁﻖﺸﻋ"
+
+### Europe ###
+ faction_baltic_last_stand: "ﮏﯿﺘﻟﺎﺑ ﯽﮔﺩﺎﺘﺴﯾﺍ ﻦﯾﺮﺧﺁ" #created by latvia_foreign_policy_events.28 event
+
+ faction_manifest_baltic_defence_name: "ﮏﯿﺘﻟﺎﺑ ﺖﯿﻤﮐﺎﺣ"
+ faction_manifest_baltic_defence_desc: ".ﮏﯿﺘﻟﺎﺑ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﻝﺮﺘﻨﮐ"
+
+ faction_intermarium: "ﻡﻮﯾﺭﺎﻣﺮﺘﻨﯾﺍ" #created by POL_found_intermarium decision
+ faction_league_of_european_states: "ﯽﯾﺎﭘﻭﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ ﻪﯾﺩﺎﺤﺗﺍ" #renamed by ukraine_events.93 event
+ faction_small_pact: "ﮏﭼﻮﮐ ﻥﺎﻤﯿﭘ" #created by UKR_small_pact decision
+
+ faction_manifest_liberation_of_europe_name: "ﺎﭘﻭﺭﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ faction_manifest_liberation_of_europe_desc: "ﺎﻣ ،ﺪﻧﺍﻩﺩﺮﮐ ﻩﺮﺻﺎﺤﻣ ﺍﺭ ﺎﻣ ﻮﺳ ﺮﻫ ﺯﺍ ﻥﺎﻨﻤﺷﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﻩﺪﻬﻋ ﺮﺑ ﺍﺭ ﺎﭘﻭﺭﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ ﻦﮑﻤﻣﺮﯿﻏ ﺮﻫﺎﻇ ﻪﺑ ﺖﯾﺭﻮﻣﺄﻣ\n.ﻢﯾﺭﺍﺪﻧ ﻥﺩﺍﺩ ﺖﺳﺩ ﺯﺍ ﯼﺍﺮﺑ ﯼﺰﯿﭼ ﺖﻣﻭﺎﻘﻣ ﺎﺑ ﺎﻣ .ﻢﯾﺭﺍﺩ\n\nﺎﻣ ﺡﺎﻨﺟ ﺭﺩ ﺎﭘﻭﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ ﻪﮐ ﺪﯿﻨﮐ ﻞﺻﺎﺣ ﻥﺎﻨﯿﻤﻃﺍ\n.ﺪﻨﺷﺎﺑ"

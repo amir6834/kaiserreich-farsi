@@ -1,0 +1,60 @@
+﻿l_english:
+
+### KBR: Bornu
+ KBR: "ﻮﻧﺭﻮﺑ"
+ KBR_ADJ: "ﻮﻧﺭﻮﺑ"
+ KBR_DEF: "ﻮﻧﺭﻮﺑ"
+
+ KBR_totalist: "ﻮﻧﺭﻮﺑ ﺩﺎﺤﺗﺍ"
+ KBR_totalist_DEF: "ﻮﻧﺭﻮﺑ ﺩﺎﺤﺗﺍ"
+ KBR_syndicalist: "ﻮﻧﺭﻮﺑ ﺩﺎﺤﺗﺍ"
+ KBR_syndicalist_DEF: "ﻮﻧﺭﻮﺑ ﺩﺎﺤﺗﺍ"
+ KBR_radical_socialist: "ﻮﻧﺭﻮﺑ ﺩﺎﺤﺗﺍ"
+ KBR_radical_socialist_DEF: "ﻮﻧﺭﻮﺑ ﺩﺎﺤﺗﺍ"
+ KBR_social_democrat: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_social_democrat_DEF: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_social_liberal: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_social_liberal_DEF: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_market_liberal: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_market_liberal_DEF: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_social_conservative: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_social_conservative_DEF: "ﻮﻧﺭﻮﺑ ﯼﺭﻮﻬﻤﺟ"
+ KBR_authoritarian_democrat: "ﻮﻧﺭﻮﺑ ﺕﺭﺎﻣﺍ"
+ KBR_authoritarian_democrat_DEF: "ﻮﻧﺭﻮﺑ ﺕﺭﺎﻣﺍ"
+ KBR_paternal_autocrat: "ﻮﻧﺭﻮﺑ ﺕﺭﺎﻣﺍ"
+ KBR_paternal_autocrat_DEF: "ﻮﻧﺭﻮﺑ ﺕﺭﺎﻣﺍ"
+ KBR_national_populist: "ﻮﻧﺭﻮﺑ ﺕﺭﺎﻣﺍ"
+ KBR_national_populist_DEF: "ﻮﻧﺭﻮﺑ ﺕﺭﺎﻣﺍ"
+
+ ### Characters ###
+ KBR_shehu_sanda_kyarimi: "ﯽﻤﯾﺭﺎﯿﮐ ﺍﺪﻨﺳ ﺦﯿﺷ"
+ KBR_shehu_sanda_kyarimi_leader_desc: "§Lﻮﻧﺭﻮﺑ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺭﺩ ،1872§! §Y:ﺪﻟﻮﺗ§!"
+
+### NGA: Nigeria
+ NGA: "ﻪﯾﺮﺠﯿﻧ"
+ NGA_ADJ: "ﯼﺍﻪﯾﺮﺠﯿﻧ"
+ NGA_DEF: "ﻪﯾﺮﺠﯿﻧ"
+
+ NGA_BWA: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺎﻘﯾﺮﻓﺁ ﺏﺮﻏ"
+ NGA_BWA_ADJ: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺎﻘﯾﺮﻓﺁ ﺏﺮﻏ"
+ NGA_BWA_DEF: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺎﻘﯾﺮﻓﺁ ﺏﺮﻏ"
+
+ ### Characters ###
+ NGA_Benjamin_Nnamdi_Azikiwe: "ﻩﻮﯿﮑﯾﺯﺁ ﯼﺪﻣﺎﻤﻧ ﻦﯿﻣﺎﯿﻨﺑ"
+ NGA_benjamin_nnamdi_azikiwe_leader_desc: "§Lﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﻭﺭﻮﮕﻧﻭﺯ ﺭﺩ ،1904 ﺮﺒﻣﺍﻮﻧ 16§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﻟﺎﻤﺷ ﯼﻪﯾﺮﺠﯿﻧ§!"
+ NGA_Obafemi_Awolowo: "ﻭﻭﻮﻟﻭﻭﺁ ﯽﻤﯿﻓﺎﺑﻭﺍ"
+ NGA_obafemi_awolowo_leader_desc: "§Lﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﻪﻨﮑﯾﺍ ﺭﺩ ،1909 ﺱﺭﺎﻣ 6§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﺑﻮﻨﺟ ﯼﻪﯾﺮﺠﯿﻧ§!"
+ NGA_Funmilayo_Ransome_Kuti: "ﯽﺗﻮﮐ ﻪﻣﻭﺰﻧﺍﺭ ﻮﯾﻼﯿﻣﻮﻓ"
+ NGA_funmilayo_ransome_kuti_leader_desc: "§Lﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﺎﺗﻮﮐﻮﺌﺑﺁ ﺭﺩ ،1900 ﺮﺒﺘﮐﺍ 25§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﺑﻮﻨﺟ ﯼﻪﯾﺮﺠﯿﻧ§!"
+ NGA_Francis_Akanu_Ibiam: "ﻡﺎﯿﺒﯾﺍ ﯽﻧﺎﮐﺁ ﺲﯿﺴﻧﺍﺮﻓ"
+ NGA_francis_akanu_ibiam_leader_desc: "§Lﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﺎﻧﺍﻮﻧﻭﺍ ﺭﺩ ،1906 ﺮﺒﻣﺍﻮﻧ 26§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﺑﻮﻨﺟ ﯼﻪﯾﺮﺠﯿﻧ§!"
+ NGA_Hezekiah_Oladipo_Davies: "ﺲﯾﻮﯾﺩ ﻮﭙﯾﺩﻻﻭﺍ ﺎﯿﮐﺰﻫ"
+ NGA_hezekiah_oladipo_davies_leader_desc: "§Lﺱﻮﮔﻻ ﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﺱﻮﮔﻻ ﺭﺩ ،1905 ﻞﯾﺭﻭﺁ 5§! §Y:ﺪﻟﻮﺗ§!"
+ NGA_Michael_Athokhamien_Imoudu: "ﻭﺩﻭﻮﻤﯾﺍ ﻦﯿﻣﺎﺧﻮﺗﺁ ﻞﮑﯾﺎﻣ"
+ NGA_michael_athokhamien_imoudu_leader_desc: "§Lﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﯽﺑﺮﻏ ﻥﺍﻭﺍ ﺭﺩ ،1902 ﺮﺒﻣﺎﺘﭙﺳ 7§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﺑﻮﻨﺟ ﯼﻪﯾﺮﺠﯿﻧ ﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ§!"
+ NGA_Samuel_Akisanya: "ﺎﯿﻧﺎﺴﯿﮐﺁ ﻞﺋﻮﻣﺎﺳ"
+ NGA_samuel_akisanya_leader_desc: "§Lﯼﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﺍﺭﺎﺸﯾﺍ ﺭﺩ ،1898 ﺕﻭﺍ 1§! §Y:ﺪﻟﻮﺗ§!\n§Lﯽﺑﻮﻨﺟ ﯼﻪﯾﺮﺠﯿﻧ§!"
+ NGA_Herbert_Richmond_Palmer: "ﺮﻤﻟﺎﭘ ﺪﻧﻮﻤﭽﯾﺭ ﺕﺮﺑﺮﻫ"
+ NGA_herbert_richmond_palmer_leader_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﺮﯾﺎﺷﺎﮑﻧﻻ ،ﺮﺘﺴﮑﻨﻟ ﺭﺩ ،1877 ﻞﯾﺭﻭﺁ 20§! §Y:ﺪﻟﻮﺗ§!"
+ NGA_Edward_Twining: "ﮓﻨﯿﻨﯾﻮﺗ ﺩﺭﺍﻭﺩﺍ"
+ NGA_edward_twining_leader_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﻥﺪﻨﻟ ،ﺮﺘﺴﻨﯿﻣﺖﺳﻭ ﺭﺩ ،1899 ﻦﺋﻭﮊ 29§! §Y:ﺪﻟﻮﺗ§!"

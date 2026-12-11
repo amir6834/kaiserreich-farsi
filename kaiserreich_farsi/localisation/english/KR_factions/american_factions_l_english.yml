@@ -1,0 +1,23 @@
+﻿l_english:
+
+# ACC, APG, USA faction
+ faction_league_of_america: "ﯽﯾﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ ﻪﯾﺩﺎﺤﺗﺍ"
+
+# NEE factions
+ faction_organisation_of_american_states: "ﯽﯾﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ ﻥﺎﻣﺯﺎﺳ" #created by NEE_Organisation_of_American_States focus
+
+# WCA faction
+ faction_socialist_league_of_the_americas: "ﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻪﯾﺩﺎﺤﺗﺍ"
+
+# NEE-ACC War Time Faction
+ faction_joint_pacific_atlantic_command: "ﮏﯿﺘﻧﻼﺗﺍ-ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﮎﺮﺘﺸﻣ ﯽﻫﺪﻧﺎﻣﺮﻓ" #created by new_england_events.138 event
+
+# Manifests
+ faction_manifest_reinforce_the_monroe_doctrine_name: "ﻭﺮﻧﻮﻣ ﻦﯾﺮﺘﮐﺩ ﺖﯾﻮﻘﺗ"
+ faction_manifest_reinforce_the_monroe_doctrine_desc: "ﻩﺭﺎﻗ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺫﻮﻔﻧ ﺪﯾﺎﺑ ،ﺎﮑﯾﺮﻣﺁ ﻪﻨﯾﺮﯾﺩ ﻆﻓﺎﺤﻣ ﻥﺍﻮﻨﻋ ﻪﺑ\nﺪﯾﺪﻬﺗ ﻭ ﯽﺟﺭﺎﺧ ﺫﻮﻔﻧ ﻡﺎﻤﺗ ،ﺮﯿﺴﻣ ﻦﯾﺍ ﺭﺩ .ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ\n.ﺩﻭﺮﺑ ﻦﯿﺑ ﺯﺍ ﺪﯾﺎﺑ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ"
+
+ faction_manifest_torchbearer_of_american_socialism_name: "ﯽﯾﺎﮑﯾﺮﻣﺁ ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ﺭﺍﺩﻞﻌﺸﻣ"
+ faction_manifest_torchbearer_of_american_socialism_desc: "ﻪﮐ ﺖﺳﺍ ﻥﺁ ﻥﺎﻣﺯ ،ﺎﮑﯾﺮﻣﺁ ﺭﺩ ﯼﺭﺍﺩﻪﯾﺎﻣﺮﺳ ﻢﺘﺴﯿﺳ ﯼﺩﻮﺑﺎﻧ ﺎﺑ\nﺎﺗ ﺎﮑﺳﻻﺁ ﺯﺍ ﺍﺭ ﻥﺁ ﻭ ﻢﯿﻨﮐ ﻞﻤﺣ ﻢﯾﺩﺮﮐ ﻦﺷﻭﺭ ﻪﮐ ﺍﺭ ﯽﻠﻌﺸﻣ\nﻮﻧ ﯽﻤﻈﻧ ﻪﮐ ﺖﺳﺍ ﺕﺭﻮﺻ ﻦﯾﺍ ﺭﺩ ﺎﻬﻨﺗ .ﻢﯿﻫﺩ ﺵﺮﺘﺴﮔ ﺎﯿﻧﻮﮔﺎﺗﺎﭘ\n.ﺩﻮﺷ ﺭﺍﺮﻗﺮﺑ ﺪﻧﺍﻮﺗﯽﻣ"
+
+ faction_manifest_secure_america_name: "ﺎﮑﯾﺮﻣﺁ ﺖﯿﻨﻣﺍ ﺖﯿﺒﺜﺗ"
+ faction_manifest_secure_america_desc: "ﻦﯿﻤﻀﺗ ﯼﺍﺮﺑ ﯼﺭﻭﺮﺿ ﯽﻤﯿﻤﺼﺗ ﯽﻗﺮﺷ ﻭ ﯽﺑﺮﻏ ﻞﺣﺍﻮﺳ ﻦﯿﺑ ﯼﺭﺎﮑﻤﻫ\nﺎﮑﯾﺮﻣﺁ ﯽﺳﺍﺮﮐﻮﻣﺩ .ﺖﺳﺍ ﺎﮑﯾﺮﻣﺁ ﻡﻭﺩ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺭﺩ ﯼﺯﻭﺮﯿﭘ\n!ﺩﺩﺮﮔﺯﺎﺑ ﯽﺘﻤﯿﻗ ﺮﻫ ﻪﺑ ﺪﯾﺎﺑ"

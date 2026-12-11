@@ -1,0 +1,347 @@
+﻿l_english:
+
+ ##################
+ ### KR MIO loc ###
+ ##################
+
+ ################################
+ ### KR MIO Decision Category ###
+ ################################
+
+ MIO_decisions: "ﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ"
+
+ #####################
+ ### KR MIO Titles ###
+ #####################
+
+ ### Generic ###
+
+ generic_KR_general_purpose_organization: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﻩﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+
+ #########################################
+ ### KR Subtitles (initial trait name) ###
+ #########################################
+
+ ### Material Equipment ###
+
+ generic_KR_general_purpose_initial_trait: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﺡﺍﺮﻃ"
+
+ #####################
+ ### KR MIO Traits ###
+ #####################
+
+ ### Press Ctrl+F and type in modifier that you want to apply an MIO trait name to (when I'm sleepy/drunk/run out of ideas for new trait names)
+ #any = can apply to any buff
+
+ ### KR Generic Traits ###
+
+ KR_MIO_Trait_optical_sights: "ﯽﮑﯿﺘﭘﺍ ﯼﺎﻫﻭﺭﻪﻧﺎﺸﻧ" #soft_attack/hard_attack/defense/breakthrough/ap_attack/air_attack/surface_detection/lg_attack/hg_attack
+ KR_MIO_Trait_experimental_anti_tank_grenades: "ﯽﺸﯾﺎﻣﺯﺁ ﮏﻧﺎﺗﺪﺿ ﯼﺎﻫﮏﺠﻧﺭﺎﻧ" #hard_attack/ap_attack/breakthrough/defense
+ KR_MIO_Trait_expanded_fragmentation_grenades: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﻩﺪﻧﻮﺷﺶﮐﺮﺗ ﯼﺎﻫﮏﺠﻧﺭﺎﻧ" #soft_attack/breakthrough/defense
+ KR_MIO_Trait_experimental_body_armour: "ﯽﺸﯾﺎﻣﺯﺁ ﻥﺪﺑ ﻩﺭﺯ" #defense/breakthrough
+ KR_MIO_Trait_experimental_anti_vehicle_mines: "ﯽﺸﯾﺎﻣﺯﺁ ﻭﺭﺩﻮﺧﺪﺿ ﯼﺎﻫﻦﯿﻣ" #hard_attack/ap_attack/breakthrough/defense
+ KR_MIO_Trait_fire_selectors: "ﺶﺗﺁ ﯼﺎﻫﺮﮔﺏﺎﺨﺘﻧﺍ" #reliability/soft_attack/defense/breakthrough
+ KR_MIO_Trait_lmg_rotary_feed_cylinders: "LMG ﻥﺎﺧﺮﭼ ﮎﺍﺭﻮﺧ ﯼﺎﻫﻪﻧﺍﻮﺘﺳﺍ" #soft_attack/defense/breakthrough/reliability
+ KR_MIO_Trait_experimental_semi_automatic_rifles: "ﯽﺸﯾﺎﻣﺯﺁ ﺭﺎﮐﺩﻮﺧﻪﻤﯿﻧ ﯼﺎﻫﮓﻨﻔﺗ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_mortar_spring_loaded_shock_absorbers: "ﻩﺭﺎﭙﻤﺧ ﯼﺮﻨﻓ ﻪﺑﺮﺿ ﯼﺎﻫﺏﺫﺎﺟ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_smoothed_hmg_feeding_system: "ﻩﺪﺷﺭﺍﻮﻤﻫ HMG ﻪﯾﺬﻐﺗ ﻢﺘﺴﯿﺳ" #soft_attack/defense/breakthrough/reliability
+ KR_MIO_Trait_mine_tilt_rod_fuses: "ﻦﯿﻣ ﺭﺍﺩﺐﯿﺷ ﯼﺍﻪﻠﯿﻣ ﯼﺎﻫﺯﻮﯿﻓ" #soft_attack/defense/hard_attack/ap_attack
+ KR_MIO_Trait_heavier_mortar_strike_packages: "ﺮﺗﻦﯿﮕﻨﺳ ﻩﺭﺎﭙﻤﺧ ﯽﺘﺑﺮﺿ ﯼﺎﻫﺞﯿﮑﭘ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_lighter_infantry_equipment: "ﺮﺗﮏﺒﺳ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ" #maximum_speed
+ KR_MIO_Trait_incendiary_bottles: "ﺍﺯﺶﺗﺁ ﯼﺎﻫﯼﺮﻄﺑ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_clear_cycling_jamming_faults: "ﺶﺧﺮﭼ ﻥﺩﺮﮐ ﺮﯿﮔ ﯼﺎﻫﺺﻘﻧ ﯼﺯﺎﺴﮐﺎﭘ" #reliability
+ KR_MIO_Trait_increased_fire_rate: "ﺶﺗﺁ ﺥﺮﻧ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/hard_attack/breakthrough/air_superiority/air_attack/lg_attack/hg_attack/air_attack/torpedo_attack
+ KR_MIO_Trait_increased_small_arms_fire_rate: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﺶﺗﺁ ﺥﺮﻧ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_repurposed_civilian_motorcycles: "ﻩﺪﺷ ﻩﺩﺍﺩ ﯼﺮﺑﺭﺎﮐ ﺮﯿﯿﻐﺗ ﯽﻣﺎﻈﻧﺮﯿﻏ ﯼﺎﻫﺖﻠﮑﯿﺳﺭﻮﺗﻮﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_incendiary_anti_tank_ampulla_throwers: "ﺍﺯﺶﺗﺁ ﮏﻧﺎﺗﺪﺿ ﯼﺎﻫﻦﮐﺏﺎﺗﺮﭘﻝﻮﭙﻣﺍ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_government_enticement: "ﯽﺘﻟﻭﺩ ﺐﯿﻏﺮﺗ" #military_industrial_organization_research_bonus/military_industrial_organization_funds_gain/military_industrial_organization_size_up_requirement
+ KR_MIO_Trait_extended_smg_lmg_magazines: "SMG/LMG ﻪﺘﻓﺎﯾﻪﻌﺳﻮﺗ ﯼﺎﻫﺏﺎﺸﺧ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_emergency_replacement_parts: "ﯼﺭﺍﺮﻄﺿﺍ ﻦﯾﺰﮕﯾﺎﺟ ﺕﺎﻌﻄﻗ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor/reliability
+ KR_MIO_Trait_long_life_production_run: "ﺮﻤﻋﯽﻧﻻﻮﻃ ﺪﯿﻟﻮﺗ ﻂﺧ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_standardise_parts: "ﺕﺎﻌﻄﻗ ﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_joint_front_line_designer_development_teams: "ﻡﺪﻘﻣ ﻂﺧ ﮎﺮﺘﺸﻣ ﯽﺣﺍﺮﻃ ﻭ ﻪﻌﺳﻮﺗ ﯼﺎﻫﻢﯿﺗ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_influence_from_competing_branches: "ﺐﯿﻗﺭ ﯼﺎﻫﻪﺧﺎﺷ ﯼﻮﺳ ﺯﺍ ﺫﻮﻔﻧ" #any
+ KR_MIO_Trait_internal_development_of_anti_air_guns: "ﺎﻤﯿﭘﺍﻮﻫﺪﺿ ﯼﺎﻫﭖﻮﺗ ﯽﻠﺧﺍﺩ ﻪﻌﺳﻮﺗ" #any
+ KR_MIO_Trait_expanded_engineer_department: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﯽﺳﺪﻨﻬﻣ ﻥﺎﻤﺗﺭﺎﭘﺩ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/
+ KR_MIO_Trait_extended_barrel_life: "ﻪﻟﻮﻟ ﺮﻤﻋ ﻝﻮﻃ ﺶﯾﺍﺰﻓﺍ" #reliability
+ KR_MIO_Trait_increased_firing_range: "ﮏﯿﻠﺷ ﺩﺮﺑ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/breakthrough/hard_attack/ap_attack/air_attack/air_superiority/hg_attack/lg_attack/torpedo_attack
+ KR_MIO_Trait_improved_repair_procedures: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺮﯿﻤﻌﺗ ﯼﺎﻫﺵﻭﺭ" #reliability
+ KR_MIO_Trait_simplified_iterative_design_process: "ﻩﺪﺷﻩﺩﺎﺳ ﻩﺪﻧﻮﺷﺭﺍﺮﮑﺗ ﯽﺣﺍﺮﻃ ﺪﻨﯾﺁﺮﻓ" #reliability/military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost
+ KR_MIO_Trait_specialize_in_heavy_artillery: "ﻦﯿﮕﻨﺳ ﻪﻧﺎﺨﭘﻮﺗ ﺭﺩ ﺺﺼﺨﺗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_apc_shells: "APC ﯼﺎﻫﻪﻟﻮﻠﮔ" #hard_attack/ap_attack/breakthrough/defense
+ KR_MIO_Trait_short_term_government_contracts: "ﺕﺪﻣﻩﺎﺗﻮﮐ ﯽﺘﻟﻭﺩ ﯼﺎﻫﺩﺍﺩﺭﺍﺮﻗ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_long_term_government_contracts: "ﺕﺪﻣﺪﻨﻠﺑ ﯽﺘﻟﻭﺩ ﯼﺎﻫﺩﺍﺩﺭﺍﺮﻗ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_specialize_in_siege_artillery: "ﯼﺍﻩﺮﺻﺎﺤﻣ ﻪﻧﺎﺨﭘﻮﺗ ﺭﺩ ﺺﺼﺨﺗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_specialize_in_naval_artillery: "ﯽﯾﺎﯾﺭﺩ ﻪﻧﺎﺨﭘﻮﺗ ﺭﺩ ﺺﺼﺨﺗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_quality_manufacturing_tools: "ﺖﯿﻔﯿﮐﺎﺑ ﺪﯿﻟﻮﺗ ﯼﺎﻫﺭﺍﺰﺑﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_dedicated_conversion_facilities: "ﯽﺻﺎﺼﺘﺧﺍ ﻞﯾﺪﺒﺗ ﺕﻼﯿﻬﺴﺗ" #production_conversion_speed_factor
+ KR_MIO_Trait_decreased_shell_windage: "ﺩﺎﺑ ﺮﺛﺍ ﺭﺩ ﻪﻟﻮﻠﮔ ﻑﺍﺮﺤﻧﺍ ﺶﻫﺎﮐ" #soft_attack/defense/breakthrough/hard_attack/ap_attack/air_attack/air_superiority/hg_attack/lg_attack
+ KR_MIO_Trait_crane_operated_reloading_mechanism: "ﯽﻘﺛﺍﺮﺟ ﯼﺭﺍﺬﮔﺭﺎﺑ ﻡﺰﯿﻧﺎﮑﻣ" #railway_gun_attack
+ KR_MIO_Trait_experimental_prototypes: "ﯽﺸﯾﺎﻣﺯﺁ ﻪﯿﻟﻭﺍ ﯼﺎﻫﻪﻧﻮﻤﻧ" #any
+ KR_MIO_Trait_thoroughly_tested_designs: "ﻩﺪﺷﺶﯾﺎﻣﺯﺁ ﻼﻣﺎﮐ ﯼﺎﻫﺡﺮﻃ" #reliability/military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost
+ KR_MIO_Trait_illumination_shells: "ﯽﯾﺎﻨﺷﻭﺭ ﯼﺎﻫﻪﻟﻮﻠﮔ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_standardised_ammunition_sizes: "ﺕﺎﻤﻬﻣ ﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﯼﺎﻫﻩﺯﺍﺪﻧﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_increased_propellant: "ﻪﻧﺍﺮﺸﯿﭘ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/breakthrough/hard_attack/ap_attack/air_attack/air_superiority/hg_attack/lg_attack
+ KR_MIO_Trait_interservice_competition_for_material_suppliers: "ﺩﺍﻮﻣ ﻥﺎﮔﺪﻨﻨﮐﻦﯿﻣﺄﺗ ﯼﺍﺮﺑ ﯽﺴﯾﻭﺮﺳﻥﺎﯿﻣ ﺖﺑﺎﻗﺭ" #production_resource_need_factor/production_resource_penalty_factor
+ KR_MIO_Trait_interservice_cooperation: "ﯽﺴﯾﻭﺮﺳﻥﺎﯿﻣ ﯼﺭﺎﮑﻤﻫ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_build_our_own_facilities: "ﻥﺎﻣﺩﻮﺧ ﺕﺎﺴﯿﺳﺄﺗ ﺖﺧﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_build_joint_facilities: "ﮎﺮﺘﺸﻣ ﺕﺎﺴﯿﺳﺄﺗ ﺖﺧﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_share_engine_design_with_aircraft_department: "ﺎﻤﯿﭘﺍﻮﻫ ﻥﺎﻤﺗﺭﺎﭘﺩ ﺎﺑ ﺭﻮﺗﻮﻣ ﯽﺣﺍﺮﻃ ﯼﺭﺍﺬﮔﮎﺍﺮﺘﺷﺍ" #maximum_speed/fuel_consumption/build_cost_ic
+ KR_MIO_Trait_increased_salaries: "ﺎﻫﻕﻮﻘﺣ ﺶﯾﺍﺰﻓﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_workplace_propaganda: "ﺭﺎﮐ ﻂﯿﺤﻣ ﯼﺍﺪﻧﺎﮔﺎﭘﻭﺮﭘ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_expanded_design_department: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﯽﺣﺍﺮﻃ ﻥﺎﻤﺗﺭﺎﭘﺩ" #military_industrial_organization_design_team_assign_cost/military_industrial_organization_research_bonus
+ KR_MIO_Trait_improved_fragmentation_rockets: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻩﺪﻧﻮﺷﺶﮐﺮﺗ ﯼﺎﻫﺖﮐﺍﺭ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_improved_shrapnel_rockets: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺍﺯﺶﮐﺮﺗ ﯼﺎﻫﺖﮐﺍﺭ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_larger_rocket_rack: "ﺮﺗﮒﺭﺰﺑ ﺖﮐﺍﺭ ﻪﺴﻔﻗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_heavier_rocket_payload: "ﺮﺗﻦﯿﮕﻨﺳ ﺖﮐﺍﺭ ﻪﻟﻮﻤﺤﻣ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_spiral_launch_frame: "ﭻﯿﭘﺭﺎﻣ ﺏﺎﺗﺮﭘ ﺏﺎﻗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_recognise_survivourship_bias_reports: "ﺎﻘﺑ ﯼﺎﻄﺧ ﯼﺎﻫﺵﺭﺍﺰﮔ ﺺﯿﺨﺸﺗ" #military_industrial_organization_design_team_assign_cost/military_industrial_organization_research_bonus
+ KR_MIO_Trait_weight_centered_turret_design: "ﻥﺯﻭ ﺱﺎﺳﺍ ﺮﺑ ﺍﺮﮔﺰﮐﺮﻣ ﮏﺟﺮﺑ ﯽﺣﺍﺮﻃ" #any
+ KR_MIO_Trait_composite_armour: "ﺖﯾﺯﻮﭙﻣﺎﮐ ﻩﺭﺯ" #armor_value/hardness/defense/breakthrough/air_defence/air_superiority
+ KR_MIO_Trait_gurdier_alloys: "ﺮﺗﻢﮑﺤﺘﺴﻣ ﯼﺎﻫﮊﺎﯿﻟﺁ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_improved_dozer_equipment: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺭﺯﻭﺪﻟﻮﺑ ﺕﺍﺰﯿﻬﺠﺗ" #armor_value/hardness/defense/entrenchment
+ KR_MIO_Trait_side_skurts: "ﯼﺭﺎﻨﮐ ﯼﺎﻫﻦﻣﺍﺩ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_telescopic_sights: "ﯽﭘﻮﮑﺴﻠﺗ ﯼﺎﻫﻦﯿﺑﺭﻭﺩ" #soft_attack/defense/breakthrough/hard_attack/sufrace_detection
+ KR_MIO_Trait_increased_muzzle_velocity: "ﻪﻧﺎﻫﺩ ﺖﻋﺮﺳ ﺶﯾﺍﺰﻓﺍ" #hard_attack/ap_attack/breakthrough/defense
+ KR_MIO_Trait_inner_ridged_cannon: "ﯽﻠﺧﺍﺩ ﯽﺸﮐﻥﺎﺧ ﺎﺑ ﭖﻮﺗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack/hg_attack/lg_attack
+ KR_MIO_Trait_experimental_apds_ammunition: "ﯽﺸﯾﺎﻣﺯﺁ APDS ﺕﺎﻤﻬﻣ" #hard_attack/ap_attack/breakthrough/defense
+ KR_MIO_Trait_reinforced_tracks: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﯽﻨﺷ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_mine_resistant_underside: "ﻦﯿﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﻡﻭﺎﻘﻣ ﻪﻧﺪﺑ ﺮﯾﺯ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_suspension_improvements: "ﻖﯿﻠﻌﺗ ﻢﺘﺴﯿﺳ ﯼﺎﻫﺩﻮﺒﻬﺑ" #reliability/maximum_speed/defense/breakthrough
+ KR_MIO_Trait_frontline_design_reporters: "ﻡﺪﻘﻣ ﻂﺧ ﯽﺣﺍﺮﻃ ﻥﺍﺮﮕﺷﺭﺍﺰﮔ" #military_industrial_organization_design_team_assign_cost/military_industrial_organization_research_bonus
+ KR_MIO_Trait_politically_connected_designers: "ﯽﺳﺎﯿﺳ ﺕﺎﻃﺎﺒﺗﺭﺍ ﯼﺍﺭﺍﺩ ﻥﺎﺣﺍﺮﻃ" #military_industrial_organization_design_team_assign_cost/military_industrial_organization_research_bonus/military_industrial_organization_funds_gain
+ KR_MIO_Trait_spare_on_board_parts: "ﻩﺍﺮﻤﻫ ﯽﮐﺪﯾ ﺕﺎﻌﻄﻗ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_eliminate_small_arms_weak_spots: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﻒﻌﺿ ﻁﺎﻘﻧ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_refined_gearbox: "ﻩﺪﺷﺡﻼﺻﺍ ﻩﺪﻧﺩﻪﺒﻌﺟ" #reliability/maximum_speed
+ KR_MIO_Trait_increased_internal_ammunition_capacity: "ﺕﺎﻤﻬﻣ ﯽﻠﺧﺍﺩ ﺖﯿﻓﺮﻇ ﺶﯾﺍﺰﻓﺍ" #any
+ KR_MIO_Trait_additional_space_for_fuel_drums: "ﺖﺧﻮﺳ ﯼﺎﻫﻪﮑﺸﺑ ﯼﺍﺮﺑ ﯽﻓﺎﺿﺍ ﯼﺎﻀﻓ" #fuel_capacity
+ KR_MIO_Trait_efficient_engine_design: "ﺪﻣﺁﺭﺎﮐ ﺭﻮﺗﻮﻣ ﯽﺣﺍﺮﻃ" #maximum_speed/fuel_consumption/fuel_capacity
+ KR_MIO_Trait_experimental_hei_ammunition: "ﯽﺸﯾﺎﻣﺯﺁ HEI ﺕﺎﻤﻬﻣ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_experimental_hesh_ammunition: "ﯽﺸﯾﺎﻣﺯﺁ HESH ﺕﺎﻤﻬﻣ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_joint_allied_research_department: "ﮎﺮﺘﺸﻣ ﻦﯿﻘﻔﺘﻣ ﯽﺗﺎﻘﯿﻘﺤﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ" #military_industrial_organization_research_bonus
+ KR_MIO_Trait_joint_allied_production_department: "ﮎﺮﺘﺸﻣ ﻦﯿﻘﻔﺘﻣ ﯼﺪﯿﻟﻮﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_inspiration_from_anti_air_gun_designs: "ﺎﻤﯿﭘﺍﻮﻫﺪﺿ ﭖﻮﺗ ﯼﺎﻫﺡﺮﻃ ﺯﺍ ﻡﺎﻬﻟﺍ" #air_attack
+ KR_MIO_Trait_longer_work_hours: "ﺮﺗﯽﻧﻻﻮﻃ ﯼﺭﺎﮐ ﺕﺎﻋﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_prevent_internal_armour_fragmentation: "ﯽﻠﺧﺍﺩ ﻩﺭﺯ ﻥﺪﺷﺶﮐﺮﺗ ﺯﺍ ﯼﺮﯿﮔﻮﻠﺟ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_repurposed_infantry_support_weapons: "ﻪﺘﻓﺎﯾﯼﺮﺑﺭﺎﮐﺮﯿﯿﻐﺗ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﺡﻼﺳ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_simplify_engine_design: "ﺭﻮﺗﻮﻣ ﯽﺣﺍﺮﻃ ﯼﺯﺎﺳﻩﺩﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_cheaper_ignition_setup: "ﺮﺗﻥﺍﺯﺭﺍ ﻕﺍﺮﺘﺣﺍ ﻢﺘﺴﯿﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_setup_additional_facilities: "ﯽﻓﺎﺿﺍ ﺕﺎﺴﯿﺳﺄﺗ ﯼﺯﺍﺪﻧﺍﻩﺍﺭ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_adaptable_hull_design: "ﻕﺎﺒﻄﻧﺍ ﻞﺑﺎﻗ ﻪﻧﺪﺑ ﯽﺣﺍﺮﻃ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_local_arms_factories: "ﯽﻠﺤﻣ ﯽﺗﺎﺤﯿﻠﺴﺗ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_earth_pits_for_casting_armour: "ﻩﺭﺯ ﯼﺮﮔﻪﺘﺨﯾﺭ ﯼﺍﺮﺑ ﯽﮐﺎﺧ ﯼﺎﻫﻝﺍﺩﻮﮔ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_designed_obsolesence: "ﻩﺪﺷﯽﺣﺍﺮﻃ ﯼﺯﺎﺳﺥﻮﺴﻨﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_experimental_radar: "ﯽﺸﯾﺎﻣﺯﺁ ﺭﺍﺩﺍﺭ" #sub_detection/surface_detection/air_bombing/night_penalty
+ KR_MIO_Trait_expanded_fuel_storage: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﺖﺧﻮﺳ ﯼﺯﺎﺳﻩﺮﯿﺧﺫ" #air_range/naval_range/fuel_consumption
+ KR_MIO_Trait_reduced_torpedo_size: "ﺭﺩﮊﺍ ﻩﺯﺍﺪﻧﺍ ﺶﻫﺎﮐ" #torpedo_attack/naval_strike_attack/naval_strike_targetting
+ KR_MIO_Trait_torpedo_impact_testing: "ﺭﺩﮊﺍ ﺩﺭﻮﺧﺮﺑ ﺶﯾﺎﻣﺯﺁ" #torpedo_attack/naval_strike_attack/naval_strike_targetting
+ KR_MIO_Trait_attract_foreign_private_investments: "ﯽﺟﺭﺎﺧ ﯽﺻﻮﺼﺧ ﯼﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺏﺬﺟ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_attract_government_investments: "ﯽﺘﻟﻭﺩ ﯼﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺏﺬﺟ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_lighter_fuselage: "ﺮﺗﮏﺒﺳ ﻪﻧﺪﺑ" #air_superiority/naval_strike_attack/naval_strike_targetting/weight/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_experimental_fuselage_designs: "ﯽﺸﯾﺎﻣﺯﺁ ﻪﻧﺪﺑ ﯼﺎﻫﺡﺮﻃ" #air_superiority/naval_strike_attack/naval_strike_targetting/weight/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_improved_materials_for_radiator_cooling: "ﺭﻮﺗﺎﯾﺩﺍﺭ ﯼﺯﺎﺳﮏﻨﺧ ﯼﺍﺮﺑ ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺩﺍﻮﻣ" #air_superiority/naval_strike_attack/naval_strike_targetting/thrust/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_improve_engine_overheat_limit: "ﺭﻮﺗﻮﻣ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﻥﺩﺮﮐﻍﺍﺩ ﺪﺣ ﺩﻮﺒﻬﺑ" #air_superiority/naval_strike_attack/naval_strike_targetting/thrust/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_standardized_torpedo_locks: "ﺭﺩﮊﺍ ﻩﺪﺷ ﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﯼﺎﻫﻞﻔﻗ" #reliability
+ KR_MIO_Trait_heavier_torpedo_payload: "ﺮﺗﻦﯿﮕﻨﺳ ﺭﺩﮊﺍ ﻪﻟﻮﻤﺤﻣ" #naval_strike_attack/naval_strike_targetting
+ KR_MIO_Trait_additional_minelaying_storage: "ﯽﻓﺎﺿﺍ ﯼﺰﯾﺭﻦﯿﻣ ﯼﺯﺎﺳﻩﺮﯿﺧﺫ" #mines_planting
+ KR_MIO_Trait_stronger_magnetic_demining_coil: "ﯽﺑﻭﺭﻦﯿﻣ ﯼﺍﺮﺑ ﺮﺗﯼﻮﻗ ﯽﺴﯿﻃﺎﻨﻐﻣ ﻞﯾﻮﮐ" #mines_sweeping
+ KR_MIO_Trait_improved_aerodynamic_profile: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﮑﯿﻣﺎﻨﯾﺩﻭﺮﯾﺁ ﻞﯿﻓﻭﺮﭘ" #air_superiority/naval_strike_attack/naval_strike_targetting/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_reduce_machine_gun_spread: "ﺭﺎﺑﺮﯿﺗ ﺶﺨﭘ ﺶﻫﺎﮐ" #air_superiority/air_attack/soft_attack/defense/breakthrough
+ KR_MIO_Trait_eliminate_aircraft_weak_spots: "ﺎﻤﯿﭘﺍﻮﻫ ﻒﻌﺿ ﻁﺎﻘﻧ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ" #air_superiority/naval_strike_attack/naval_strike_targetting/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_improved_gliding_potential: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﮓﻨﯾﺪﯾﻼﮔ ﻞﯿﺴﻧﺎﺘﭘ" #air_range
+ KR_MIO_Trait_improved_ammunition_yawing: "ﺕﺎﻤﻬﻣ ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ (Yawing) ﯽﺒﻧﺎﺟ ﻑﺍﺮﺤﻧﺍ" #air_attack/soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_redesigned_cockpit: "ﻩﺪﺷﯽﺣﺍﺮﻃﺯﺎﺑ ﻥﺎﺒﻠﺧ ﻦﯿﺑﺎﮐ" #air_defence
+ KR_MIO_Trait_improved_turning_capabilities: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺶﺧﺮﭼ ﯼﺎﻫﺖﯿﻠﺑﺎﻗ" #air_superiority/air_agility/air_defence
+ KR_MIO_Trait_eliminate_wasteful_fuel_use: "ﺖﺧﻮﺳ ﺯﺮﻫ ﻑﺮﺼﻣ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ" #air_range/fuel_consumption
+ KR_MIO_Trait_internal_component_isolation: "ﯽﻠﺧﺍﺩ ﯼﺍﺰﺟﺍ ﯼﺯﺎﺳﻪﻟﻭﺰﯾﺍ" #reliability
+ KR_MIO_Trait_increase_wing_loading_limit: "ﻝﺎﺑ ﯼﺮﯿﮔﺭﺎﺑ ﺪﺣ ﺶﯾﺍﺰﻓﺍ" #air_superiority/naval_strike_attack/naval_strike_targetting/air_agility/air_attack/air_defence
+ KR_MIO_Trait_eliminate_random_engine_fires: "ﺭﻮﺗﻮﻣ ﯽﻓﺩﺎﺼﺗ ﯼﺎﻫﯼﺯﻮﺳﺶﺗﺁ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ" #reliability
+ KR_MIO_Trait_improved_propeller_design: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺦﻠﻣ ﯽﺣﺍﺮﻃ" #air_superiority/naval_strike_attack/naval_strike_targetting/thrust/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_hexagonal_bombs: "ﯽﻌﻠﺿﺶﺷ ﯼﺎﻫﺐﻤﺑ" #air_bombing/air_ground_attack
+ KR_MIO_Trait_cluster_munitions: "ﯼﺍﻪﺷﻮﺧ ﺕﺎﻤﻬﻣ" #air_bombing/air_ground_attack/soft_attack/defense/breakthrough
+ KR_MIO_Trait_heavier_explosive_payload: "ﺮﺗﻦﯿﮕﻨﺳ ﯼﺭﺎﺠﻔﻧﺍ ﻪﻟﻮﻤﺤﻣ" #soft_attack/hard_attack/ap_attack/defense/breakthrough/lg_attack/hg_attack/hg_armor_piercing/lg_armor_piercing/torpedo_attack/sub_attack/air_bombing/air_ground_attack
+ KR_MIO_Trait_air_ground_radar: "ﻦﯿﻣﺯ ﻪﺑ ﺍﻮﻫ ﺭﺍﺩﺍﺭ" #sub_detection/surface_detection/air_bombing/night_penalty
+ KR_MIO_Trait_additional_weakspot_protection: "ﻒﻌﺿ ﻁﺎﻘﻧ ﺮﺑﺍﺮﺑ ﺭﺩ ﯽﻓﺎﺿﺍ ﺖﻈﻓﺎﺤﻣ" #defense/breakthrough/armor_value/hardness/naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/air_superiority/reliability/air_defence
+ KR_MIO_Trait_improved_bomb_fins: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺐﻤﺑ ﯼﺎﻫﻪﻟﺎﺑ" #air_bombing/air_ground_attack
+ KR_MIO_Trait_standardise_cas_parts: "CAS ﺕﺎﻌﻄﻗ ﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_externally_mounted_bombs: "ﯽﺟﺭﺎﺧ ﻩﺪﺷﺐﺼﻧ ﯼﺎﻫﺐﻤﺑ" #air_bombing/air_ground_attack
+ KR_MIO_Trait_engine_turbocharger: "ﺭﻮﺗﻮﻣ ﺭﮊﺭﺎﺷﻮﺑﺭﻮﺗ" #air_superiority/naval_strike_attack/naval_strike_targetting/thrust/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_reinforced_undercarriage: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﺩﻭﺮﻓ ﻪﺑﺍﺭﺍ" #air_defence
+ KR_MIO_Trait_increased_work_hours: "ﯼﺭﺎﮐ ﺕﺎﻋﺎﺳ ﺶﯾﺍﺰﻓﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_eliminate_resource_waste: "ﻊﺑﺎﻨﻣ ﺕﺎﻌﯾﺎﺿ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ" #production_resource_need_factor/production_resource_penalty_factor
+ KR_MIO_Trait_material_recycling: "ﺩﺍﻮﻣ ﺖﻓﺎﯾﺯﺎﺑ" #production_resource_need_factor/production_resource_penalty_factor
+ KR_MIO_Trait_simplified_dissasembly_procedures: "ﻩﺪﺷﻩﺩﺎﺳ ﯼﺯﺎﺳﺍﺪﺟ ﯼﺎﻫﺵﻭﺭ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_cheaper_materials: "ﺮﺗﻥﺍﺯﺭﺍ ﺩﺍﻮﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_double_bottom: "ﻪﻧﺎﮔﻭﺩ ﻒﮐ" #armor_value/naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_double_hull: "ﻪﻧﺎﮔﻭﺩ ﻪﻧﺪﺑ" #armor_value/naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_additional_aircraft_spacing: "ﺎﻤﯿﭘﺍﻮﻫ ﯽﻓﺎﺿﺍ ﯼﺭﺍﺬﮔﻪﻠﺻﺎﻓ" #carrier_size
+ KR_MIO_Trait_universalized_carrier_designs: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﻩﺪﺷﯽﻧﺎﻬﺟ ﯼﺎﻫﺡﺮﻃ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_autonomous_turbine_columns: "ﻞﻘﺘﺴﻣ ﻦﯿﺑﺭﻮﺗ ﯼﺎﻫﻥﻮﺘﺳ" #naval_speed/naval_range
+ KR_MIO_Trait_impulse_type_turbines: "ﯼﺍﻪﺑﺮﺿ ﻉﻮﻧ ﯼﺎﻫﻦﯿﺑﺭﻮﺗ" #naval_speed/naval_range
+ KR_MIO_Trait_welded_armoured_decks: "ﻩﺪﺷﯼﺭﺎﮐﺩﺵﻮﺟ ﺵﻮﭘﻩﺭﺯ ﯼﺎﻫﻪﺷﺮﻋ" #armor_value/naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_individual_fire_pumps: "ﯼﺩﺮﻓ ﯽﻧﺎﺸﻧﺶﺗﺁ ﯼﺎﻫﭗﻤﭘ" #reliability/max_strength
+ KR_MIO_Trait_fire_main_pipe: "ﯽﻧﺎﺸﻧﺶﺗﺁ ﯽﻠﺻﺍ ﻪﻟﻮﻟ" #reliability/max_strength
+ KR_MIO_Trait_collaborate_with_national_companies: "ﯽﻠﻣ ﯼﺎﻫﺖﮐﺮﺷ ﺎﺑ ﯼﺭﺎﮑﻤﻫ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost
+ KR_MIO_Trait_additional_fuel_capacity_for_plane_catapult_module: "ﺎﻤﯿﭘﺍﻮﻫ ﻖﯿﻨﺠﻨﻣ ﻝﻭﮊﺎﻣ ﯼﺍﺮﺑ ﯽﻓﺎﺿﺍ ﺖﺧﻮﺳ ﺖﯿﻓﺮﻇ" #surface_detection
+ KR_MIO_Trait_improve_light_gunnery_targetting: "ﻪﻧﺎﺨﭘﻮﺗ ﯼﺮﯿﮔﻑﺪﻫ ﺩﻮﺒﻬﺑ" #naval_light_gun_hit_chance_factor/naval_heavy_gun_hit_chance_factor/hg_attack/lg_attack
+ KR_MIO_Trait_improve_torpedo_targetting: "ﺭﺩﮊﺍ ﯼﺮﯿﮔﻑﺪﻫ ﺩﻮﺒﻬﺑ" #naval_torpedo_hit_chance_factor/torpedo_attack
+ KR_MIO_Trait_sonobuoys: "ﺎﻫﯼﻮﺑﻮﻧﻮﺳ" #sub_detection
+ KR_MIO_Trait_denser_small_calibre_penetration_materials: "ﺮﺗﻢﮐﺍﺮﺘﻣ ﮏﭼﻮﮐ ﺮﺒﯿﻟﺎﮐ ﺫﻮﻔﻧ ﺩﺍﻮﻣ" #soft_attack/defense/breakthrough/defense/lg_attack/lg_armor_piercing
+ KR_MIO_Trait_denser_heavy_calibre_penetration_materials: "ﺮﺗﻢﮐﺍﺮﺘﻣ ﻦﯿﮕﻨﺳ ﺮﺒﯿﻟﺎﮐ ﺫﻮﻔﻧ ﺩﺍﻮﻣ" #hard_attack/ap_attack/breakthrough/defense/hg_attack/hg_armor_piercing
+ KR_MIO_Trait_efficient_engine_designs: "ﺪﻣﺁﺭﺎﮐ ﺭﻮﺗﻮﻣ ﯼﺎﻫﺡﺮﻃ" #maximum_speed/reliability/naval_speed/thrust/air_agility/air_defence
+ KR_MIO_Trait_simplified_internal_compartments: "ﻩﺪﺷﻩﺩﺎﺳ ﯽﻠﺧﺍﺩ ﯼﺎﻫﻪﻈﻔﺤﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_simplified_ship_designs: "ﻩﺪﺷﻩﺩﺎﺳ ﯽﺘﺸﮐ ﯼﺎﻫﺡﺮﻃ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_improved_ship_camouflage_patterns: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﺘﺸﮐ ﺭﺎﺘﺘﺳﺍ ﯼﺎﻫﻮﮕﻟﺍ" #surface_visibility/sub_visibility
+ KR_MIO_Trait_additional_anti_air_weapons: "ﯽﻓﺎﺿﺍ ﺎﻤﯿﭘﺍﻮﻫﺪﺿ ﯼﺎﻫﺡﻼﺳ" #air_attack
+ KR_MIO_Trait_increased_fuel_efficiency: "ﺖﺧﻮﺳ ﯼﺭﻭﻩﺮﻬﺑ ﺶﯾﺍﺰﻓﺍ" #fuel_consumption
+ KR_MIO_Trait_high_quality_engines: "ﻻﺎﺑ ﺖﯿﻔﯿﮐﺎﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ" #maximum_speed/reliability/naval_speed/thrust/air_agility/air_defence
+ KR_MIO_Trait_extensive_testing: "ﻩﺩﺮﺘﺴﮔ ﯼﺎﻫﺶﯾﺎﻣﺯﺁ" #reliability
+ KR_MIO_Trait_increase_worker_salaries: "ﻥﺍﺮﮔﺭﺎﮐ ﻕﻮﻘﺣ ﺶﯾﺍﺰﻓﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_larger_externally_mounted_fuel_tanks: "ﻩﺪﺷﺐﺼﻧ ﺮﺗﮒﺭﺰﺑ ﯽﺟﺭﺎﺧ ﺖﺧﻮﺳ ﯼﺎﻫﮎﺎﺑ" #fuel_capacity
+ KR_MIO_Trait_stronger_tracks: "ﺮﺗﯼﻮﻗ ﯼﺎﻫﯽﻨﺷ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_extended_engine_lifespan: "ﺭﻮﺗﻮﻣ ﺮﻤﻋ ﻝﻮﻃ ﺶﯾﺍﺰﻓﺍ" #reliability
+ KR_MIO_Trait_clear_gearbox_faults: "ﻩﺪﻧﺩﻪﺒﻌﺟ ﯼﺎﻫﺺﻘﻧ ﯼﺯﺎﺴﮐﺎﭘ" #reliability
+ KR_MIO_Trait_smoothed_steering: "ﺮﺗﻥﺍﻭﺭ ﻥﺎﻣﺮﻓ" #reliability
+ KR_MIO_Trait_increased_anti_air_explosive_shell_packaging: "ﺎﻤﯿﭘﺍﻮﻫﺪﺿ ﯼﺭﺎﺠﻔﻧﺍ ﯼﺎﻫﻪﻟﻮﻠﮔ ﯼﺪﻨﺑﻪﺘﺴﺑ ﺶﯾﺍﺰﻓﺍ" #air_attack
+ KR_MIO_Trait_expanded_labour_pool: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﺭﺎﮐ ﯼﻭﺮﯿﻧ ﺮﺨﺘﺳﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_long_life_production_runs: "ﺮﻤﻋﯽﻧﻻﻮﻃ ﺪﯿﻟﻮﺗ ﻁﻮﻄﺧ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_rapid_upscaling: "ﻊﯾﺮﺳ ﯼﺮﯾﺬﭘﺱﺎﯿﻘﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_extreme_rapid_upscaling: "ﻊﯾﺮﺳ ﺭﺎﯿﺴﺑ ﯼﺮﯾﺬﭘﺱﺎﯿﻘﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_smoothen_bureaucratic_procedures: "ﯽﺳﺍﺮﮐﻭﺮﺑ ﯼﺎﻫﻪﯾﻭﺭ ﯼﺯﺎﺳﻥﺍﻭﺭ" #military_industrial_organization_design_team_assign_cost
+ KR_MIO_Trait_government_contract_favoritism: "ﯽﺘﻟﻭﺩ ﯼﺎﻫﺩﺍﺩﺭﺍﺮﻗ ﺭﺩ ﯼﺭﺍﺪﺒﻧﺎﺟ" #military_industrial_organization_design_team_assign_cost/military_industrial_organization_research_bonus/military_industrial_organization_funds_gain
+ KR_MIO_Trait_mass_produced_interchangable_armour_plates: "ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ ﺾﯾﻮﻌﺗ ﻞﺑﺎﻗ ﯽﻫﺭﺯ ﯼﺎﻫﮎﻼﭘ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_thicker_side_skurts: "ﺮﺗﻢﯿﺨﺿ ﯼﺭﺎﻨﮐ ﯼﺎﻫﻦﻣﺍﺩ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_double_plated_side_skurts: "ﻪﮐﻼﭘﻭﺩ ﯼﺭﺎﻨﮐ ﯼﺎﻫﻦﻣﺍﺩ" #armor_value/hardness/defense/breakthrough
+ KR_MIO_Trait_wedge_breechblocks: "ﯼﺍﻪﻫﻮﮔ ﭻﯾﺮﺑ ﯼﺎﻫﻩﺪﻨﻨﮐﺩﻭﺪﺴﻣ" #soft_attack/hard_attack/lg_attack/defense/breakthrough
+ KR_MIO_Trait_top_side_turret_machinegun_protection: "ﯽﯾﻻﺎﺑ ﺶﺨﺑ ﺭﺩ ﮏﺟﺮﺑ ﺭﺎﺑﺮﯿﺗ ﺖﻈﻓﺎﺤﻣ" #hardness/defense
+ KR_MIO_Trait_expanded_state_investment: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﯽﺘﻟﻭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_thicker_armour_plating: "ﺮﺗﻢﯿﺨﺿ ﻩﺭﺯ ﻕﺭﻭ" #hardness/defense/armor_value
+ KR_MIO_Trait_extensively_detailed_crew_manuals: "ﻩﺩﺮﺘﺴﮔ ﺕﺎﯿﺋﺰﺟ ﺎﺑ ﻪﻣﺪﺧ ﯼﺎﻤﻨﻫﺍﺭ ﯼﺎﻫﻪﭼﺮﺘﻓﺩ" #any
+ KR_MIO_Trait_hire_additional_designers: "ﯽﻓﺎﺿﺍ ﻥﺎﺣﺍﺮﻃ ﻡﺍﺪﺨﺘﺳﺍ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost
+ KR_MIO_Trait_fully_cast_turret: "ﻩﺪﺷﯼﺮﮔﻪﺘﺨﯾﺭ ﻼﻣﺎﮐ ﮏﺟﺮﺑ" #hardness/defense/armor_value
+ KR_MIO_Trait_double_layered_armour: "ﯼﺰﻠﻓﻭﺩ ﻩﺭﺯ" #hardness/defense/armor_value/max_strength
+ KR_MIO_Trait_ergonomic_interior: "ﮏﯿﻣﻮﻧﻮﮔﺭﺍ ﯽﻠﺧﺍﺩ ﯼﺎﻀﻓ" #any
+ KR_MIO_Trait_denser_shell_tipped_penetration_materials: "ﺮﺗﻢﮐﺍﺮﺘﻣ ﻪﻟﻮﻠﮔﮎﻮﻧ ﺫﻮﻔﻧ ﺩﺍﻮﻣ" #soft_attack/hard_attack/ap_attack/breakthrough/defense/air_attack/lg_attack/hg_attack/lg_armor_piercing/hg_armor_piercing
+ KR_MIO_Trait_increased_shell_payload: "ﻪﻟﻮﻠﮔ ﻪﻟﻮﻤﺤﻣ ﺶﯾﺍﺰﻓﺍ" #soft_attack/hard_attack/ap_attack/breakthrough/defense/air_attack/lg_attack/hg_attack/lg_armor_piercing/hg_armor_piercing
+ KR_MIO_Trait_increased_shell_velocity: "ﻪﻟﻮﻠﮔ ﺖﻋﺮﺳ ﺶﯾﺍﺰﻓﺍ" #soft_attack/hard_attack/ap_attack/breakthrough/defense/air_attack/lg_attack/hg_attack/lg_armor_piercing/hg_armor_piercing
+ KR_MIO_Trait_stable_firing_mechanisms: "ﺭﺍﺪﯾﺎﭘ ﮏﯿﻠﺷ ﯼﺎﻫﻡﺰﯿﻧﺎﮑﻣ" #soft_attack/hard_attack/ap_attack/breakthrough/defense/air_attack/lg_attack/hg_attack/
+ KR_MIO_Trait_external_armour_belt: "ﯽﺟﺭﺎﺧ ﯽﻫﺭﺯ ﺪﻨﺑﺮﻤﮐ" #hardness/defense/armor_value/max_strength
+ KR_MIO_Trait_increase_gun_calibre: "ﭖﻮﺗ ﺮﺒﯿﻟﺎﮐ ﺶﯾﺍﺰﻓﺍ" #soft_attack/hard_attack/ap_attack/breakthrough/defense/air_attack/lg_attack/hg_attack/lg_armor_piercing/hg_armor_piercing
+ KR_MIO_Trait_increased_passive_sonar_range: "ﻝﺎﻌﻓﺮﯿﻏ ﺭﺎﻧﻮﺳ ﺩﺮﺑ ﺶﯾﺍﺰﻓﺍ" #sub_detection/surface_detection
+ KR_MIO_Trait_increased_fuel_tank_capacity: "ﺖﺧﻮﺳ ﻥﺰﺨﻣ ﺖﯿﻓﺮﻇ ﺶﯾﺍﺰﻓﺍ" #fuel_capacity
+ KR_MIO_Trait_additional_anti_air_weapon_systems: "ﯽﻓﺎﺿﺍ ﺎﻤﯿﭘﺍﻮﻫﺪﺿ ﺡﻼﺳ ﯼﺎﻫﻢﺘﺴﯿﺳ" #air_attack
+ KR_MIO_Trait_increased_activate_sonar_range: "ﻝﺎﻌﻓ ﺭﺎﻧﻮﺳ ﺩﺮﺑ ﺶﯾﺍﺰﻓﺍ" #sub_detection/surface_detection
+ KR_MIO_Trait_increased_depth_charge_inventory: "ﻕﺎﻤﻋﺍ ﯼﺎﻫﺐﻤﺑ ﯼﺩﻮﺟﻮﻣ ﺶﯾﺍﺰﻓﺍ" #sub_attack
+ KR_MIO_Trait_increased_depth_charge_payload: "ﻕﺎﻤﻋﺍ ﺐﻤﺑ ﻪﻟﻮﻤﺤﻣ ﺶﯾﺍﺰﻓﺍ" #sub_attack
+ KR_MIO_Trait_sturdier_hulls: "ﺮﺗﻢﮑﺤﺘﺴﻣ ﯼﺎﻫﻪﻧﺪﺑ" #hardness/defense/armor_value/max_strength
+ KR_MIO_Trait_dedicated_refit_bays: "ﯽﺻﺎﺼﺘﺧﺍ ﯼﺯﺎﺳﺯﺎﺑ ﻭ ﺮﯿﻤﻌﺗ ﯼﺎﻫﺞﯿﻠﺧ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_dedicated_conversion_bays: "ﯽﺻﺎﺼﺘﺧﺍ ﻞﯾﺪﺒﺗ ﯼﺎﻫﺞﯿﻠﺧ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_dedicated_repair_bays: "ﯽﺻﺎﺼﺘﺧﺍ ﺮﯿﻤﻌﺗ ﯼﺎﻫﺞﯿﻠﺧ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_anti_torpedo_bulge: "ﻭﺪﭘﺭﻮﺗﺪﺿ ﯽﮔﺪﻣﺁﺮﺑ" #naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_counter_flooding_system: "ﯽﮕﺘﻓﺮﮔﺏﺁ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﻢﺘﺴﯿﺳ" #naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_flooding_boundries: "ﯽﮕﺘﻓﺮﮔﺏﺁ ﯼﺎﻫﺯﺮﻣ" #naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_harden_external_armour_belt: "ﯽﺟﺭﺎﺧ ﯽﻫﺭﺯ ﺪﻨﺑﺮﻤﮐ ﯼﺯﺎﺳﺖﺨﺳ" #naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength/armor_value
+ KR_MIO_Trait_isolated_and_secure_magazine_storage: "ﻦﻣﺍ ﻭ ﻪﻟﻭﺰﯾﺍ ﺕﺎﻤﻬﻣ ﯼﺯﺎﺳﻩﺮﯿﺧﺫ" #naval_torpedo_enemy_critical_chance_factor/naval_torpedo_damage_reduction_factor/max_strength
+ KR_MIO_Trait_regular_inspections: "ﻢﻈﻨﻣ ﯼﺎﻫﯽﺳﺭﺯﺎﺑ" #reliability
+ KR_MIO_Trait_reduce_propellor_noise: "ﺦﻠﻣ ﯼﺍﺪﺻ ﻭ ﺮﺳ ﺶﻫﺎﮐ" #sub_visibility
+ KR_MIO_Trait_improved_hydrodynamic_design: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﮑﯿﻣﺎﻨﯾﺩﻭﺭﺪﯿﻫ ﯽﺣﺍﺮﻃ" #naval_speed
+ KR_MIO_Trait_increase_mine_capacity: "ﻦﯿﻣ ﺖﯿﻓﺮﻇ ﺶﯾﺍﺰﻓﺍ" #mines_planting
+ KR_MIO_Trait_open_cycle_propulsion: "ﺯﺎﺑ ﻪﺧﺮﭼ ﻥﺍﺮﺸﯿﭘ" #naval_speed
+ KR_MIO_Trait_large_torpedo_banks: "ﮒﺭﺰﺑ ﺭﺩﮊﺍ ﯼﺎﻫﮏﻧﺎﺑ" #torpedo_attack
+ KR_MIO_Trait_increased_contact_detonator_reliability: "ﺱﺎﻤﺗ ﯽﻨﺷﺎﭼ ﻥﺎﻨﯿﻤﻃﺍ ﺖﯿﻠﺑﺎﻗ ﺶﯾﺍﺰﻓﺍ" #reliability
+ KR_MIO_Trait_longer_catapult_launch_system: "ﺮﺗﯽﻧﻻﻮﻃ ﻖﯿﻨﺠﻨﻣ ﺏﺎﺗﺮﭘ ﻢﺘﺴﯿﺳ" #surface_detection
+ KR_MIO_Trait_longer_radar_range: "ﺮﺗﯽﻧﻻﻮﻃ ﺭﺍﺩﺍﺭ ﺩﺮﺑ" #sub_detection/surface_detection
+ KR_MIO_Trait_high_quality_optics: "ﻻﺎﺑ ﺖﯿﻔﯿﮐﺎﺑ ﮏﯿﺘﭘﺍ" #sub_detection/surface_detection/soft_attack/hard_attack/defense/breakthrough/surface_detection
+ KR_MIO_Trait_additional_radar_arrays: "ﯽﻓﺎﺿﺍ ﺭﺍﺩﺍﺭ ﯼﺎﻫﻪﯾﺍﺭﺁ" #sub_detection/surface_detection
+ KR_MIO_Trait_additional_dockyard_facilities: "ﯽﻓﺎﺿﺍ ﮏﺸﺧ ﻪﻠﮑﺳﺍ ﺕﺎﺴﯿﺳﺄﺗ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_restructure_development_procedures: "ﻪﻌﺳﻮﺗ ﯼﺎﻫﻪﯾﻭﺭ ﺩﺪﺠﻣ ﯽﻫﺩﺭﺎﺘﺧﺎﺳ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_prioritise_acquiring_machine_tools: "ﯼﺭﺎﮐﻦﯿﺷﺎﻣ ﯼﺎﻫﺭﺍﺰﺑﺍ ﻪﯿﻬﺗ ﯼﺪﻨﺑﺖﯾﻮﻟﻭﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_rush_design_process: "ﯽﺣﺍﺮﻃ ﺪﻧﻭﺭ ﻪﺑ ﻥﺩﺍﺩ ﺏﺎﺘﺷ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_government_lobbying: "ﯽﺘﻟﻭﺩ ﯼﺮﮔﯽﺑﻻ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost/military_industrial_organization_funds_gain
+ KR_MIO_Trait_stricter_design_specifications: "ﺮﺗﻪﻧﺍﺮﯿﮔﺖﺨﺳ ﯽﺣﺍﺮﻃ ﺕﺎﺼﺨﺸﻣ" #military_industrial_organization_research_bonus/military_industrial_organization_design_team_assign_cost
+ KR_MIO_Trait_space_efficient_designs: "ﺎﻀﻓ ﺮﻈﻧ ﺯﺍ ﻩﺪﺷ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ ﯼﺎﻫﺡﺮﻃ" #any
+ KR_MIO_Trait_expanded_bomb_bay: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﺐﻤﺑ ﻪﻈﻔﺤﻣ" #air_bombing/air_ground_attack
+ KR_MIO_Trait_improved_aerodynamic_bomb_profile: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺐﻤﺑ ﯽﮑﯿﻣﺎﻨﯾﺩﻭﺮﯾﺁ ﻞﯿﻓﻭﺮﭘ" #air_bombing/air_ground_attack
+ KR_MIO_Trait_invest_in_aerial_mining_demining_equipment: "ﯽﯾﺍﻮﻫ ﯼﺭﺍﺬﮔﻦﯿﻣ ﻭ ﯽﺑﻭﺭﻦﯿﻣ ﺕﺍﺰﯿﻬﺠﺗ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ" #mines_planting/mines_sweeping
+ KR_MIO_Trait_increased_fuel_tank_size: "ﺖﺧﻮﺳ ﻥﺰﺨﻣ ﻩﺯﺍﺪﻧﺍ ﺶﯾﺍﺰﻓﺍ" #naval_range/air_range/fuel_consumption/fuel_capacity
+ KR_MIO_Trait_eliminate_torpedo_lock_jams: "ﺭﺩﮊﺍ ﻞﻔﻗ ﻥﺩﺮﮐ ﺮﯿﮔ ﻥﺩﺮﺑ ﻦﯿﺑ ﺯﺍ" #reliability
+ KR_MIO_Trait_reinforced_fuselage: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﻪﻧﺪﺑ" #air_superiority/naval_strike_attack/naval_strike_targetting/weight/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_high_quality_materials_for_radiator_cooling: "ﺭﻮﺗﺎﯾﺩﺍﺭ ﯼﺯﺎﺳﮏﻨﺧ ﯼﺍﺮﺑ ﻻﺎﺑ ﺖﯿﻔﯿﮐﺎﺑ ﺩﺍﻮﻣ" #air_superiority/naval_strike_attack/naval_strike_targetting/thrust/maximum_speed/air_range/air_agility/air_attack/air_defence
+ KR_MIO_Trait_increased_fire_accuracy: "ﮏﯿﻠﺷ ﺖﻗﺩ ﺶﯾﺍﺰﻓﺍ" #air_superiority/air_attack/soft_attack/hard_attack/ap_attack/defense/breakthrough/lg_attack/hg_attack/torpedo_attack
+ KR_MIO_Trait_increased_armament_fire_rate: "ﺕﺎﺤﯿﻠﺴﺗ ﺶﺗﺁ ﺥﺮﻧ ﺶﯾﺍﺰﻓﺍ" #air_superiority/air_attack
+ KR_MIO_Trait_increased_wing_loading_limit: "ﻝﺎﺑ ﯼﺮﯿﮔﺭﺎﺑ ﺪﺣ ﺶﯾﺍﺰﻓﺍ" #air_superiority/naval_strike_attack/naval_strike_targetting/air_agility/air_attack/air_defence
+ KR_MIO_Trait_redesign_engine: "ﺭﻮﺗﻮﻣ ﯽﺣﺍﺮﻃﺯﺎﺑ" #air_superiority/naval_strike_attack/naval_strike_targetting/thrust/maximum_speed/air_range/air_agility/air_attack/air_defence/naval_range
+ KR_MIO_Trait_fuel_efficient_engines: "ﻑﺮﺼﻣﻢﮐ ﯼﺎﻫﺭﻮﺗﻮﻣ" #fuel_consumption/air_range/naval_range
+ KR_MIO_Trait_on_board_fuel_tank_storage: "ﯽﻠﺧﺍﺩ ﺖﺧﻮﺳ ﻥﺰﺨﻣ ﯼﺯﺎﺳﻩﺮﯿﺧﺫ" #air_range/fuel_capacity
+ KR_MIO_Trait_expanded_external_fuel_tanks: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﯽﺟﺭﺎﺧ ﺖﺧﻮﺳ ﯼﺎﻫﮎﺎﺑ" #air_range/fuel_capacity
+ KR_MIO_Trait_r_d_department_expansion: "ﻪﻌﺳﻮﺗ ﻭ ﻖﯿﻘﺤﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ ﺵﺮﺘﺴﮔ" #military_industrial_organization_research_bonus
+ KR_MIO_Trait_heat_bombs: "(HEAT) ﻩﺭﺯﺪﺿ ﯼﺎﻫﺐﻤﺑ" #air_ground_attack
+ KR_MIO_Trait_improved_air_brakes: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﯾﺍﻮﻫ ﯼﺎﻫﺰﻣﺮﺗ" #air_superiority/naval_strike_attack/naval_strike_targetting/air_agility/air_attack/air_defence/air_ground_attack
+ KR_MIO_Trait_air_burst_turret_munitions: "ﯽﯾﺍﻮﻫ ﯼﺭﺎﺠﻔﻧﺍ ﮏﺟﺮﺑ ﺕﺎﻤﻬﻣ" #air_defence/air_attack
+ KR_MIO_Trait_increased_turret_fire_rate: "ﮏﺟﺮﺑ ﺶﺗﺁ ﺥﺮﻧ ﺶﯾﺍﺰﻓﺍ" #air_defence/air_attack
+ KR_MIO_Trait_additional_turret_ammunition_storage: "ﯽﻓﺎﺿﺍ ﮏﺟﺮﺑ ﺕﺎﻤﻬﻣ ﯼﺯﺎﺳﻩﺮﯿﺧﺫ" #air_defence/air_attack
+ KR_MIO_Trait_increased_turret_accuracy: "ﮏﺟﺮﺑ ﺖﻗﺩ ﺶﯾﺍﺰﻓﺍ" #air_defence/air_attack
+ KR_MIO_Trait_bigger_bomb_bay: "ﺮﺗﮒﺭﺰﺑ ﺐﻤﺑ ﻪﻈﻔﺤﻣ" #air_bombing/air_ground_attack
+ KR_MIO_Trait_simplify_dissasembly_procedures: "ﯼﺯﺎﺳﺍﺪﺟ ﯼﺎﻫﻪﯾﻭﺭ ﯼﺯﺎﺳﻩﺩﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_simplify_assembly_procedures: "ﮊﺎﺘﻧﻮﻣ ﯼﺎﻫﻪﯾﻭﺭ ﯼﺯﺎﺳﻩﺩﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_inner_barrel_rifling: "ﯽﻠﺧﺍﺩ ﻪﻟﻮﻟ ﯽﺸﮐﻥﺎﺧ" #soft_attack/hard_attack/ap_attack/defense/breakthrough/hg_attack/lg_attack/hg_armor_piercing/lg_armor_piercing/air_attack/air_defense
+ KR_MIO_Trait_increase_mine_explosive_yield: "ﻦﯿﻣ ﯼﺭﺎﺠﻔﻧﺍ ﻩﺩﺯﺎﺑ ﺶﯾﺍﺰﻓﺍ" #soft_attack/hard_attack/ap_attack/defense/breakthrough
+ KR_MIO_Trait_lightweight_infantry_equipment: "ﻥﺯﻭﮏﺒﺳ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ" #maximum_speed
+ KR_MIO_Trait_increased_hmg_lmg_fire_rate: "HMG/LMG ﺶﺗﺁ ﺥﺮﻧ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_increased_hmg_lmg_accuracy: "ﮏﺒﺳ/ﻦﯿﮕﻨﺳ ﺭﺎﺑﺮﯿﺗ ﺖﻗﺩ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_increased_recoilless_rifle_velocity: "ﻥﺩﺯﺲﭘ ﻥﻭﺪﺑ ﮓﻨﻔﺗ ﻪﻧﺎﻫﺩ ﺖﻋﺮﺳ ﺶﯾﺍﺰﻓﺍ" #hard_attack/ap_attack/defense/breakthrough
+ KR_MIO_Trait_extended_hmg_lmg_magazines: "HMG/LMG ﻪﺘﻓﺎﯾﻪﻌﺳﻮﺗ ﯼﺎﻫﺏﺎﺸﺧ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_increased_rifle_magazines: "ﻪﺘﻓﺎﯾﺶﯾﺍﺰﻓﺍ ﮓﻨﻔﺗ ﯼﺎﻫﺏﺎﺸﺧ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_anti_tank_sticky_bombs: "ﮏﻧﺎﺗﺪﺿ ﻩﺪﻨﺒﺴﭼ ﯼﺎﻫﮏﺠﻧﺭﺎﻧ" #hard_attack/ap_attack/defense/breakthrough
+ KR_MIO_Trait_clear_magazine_jam_faults: "ﺏﺎﺸﺧ ﻥﺩﺮﮐ ﺮﯿﮔ ﯼﺎﻫﺺﻘﻧ ﯼﺯﺎﺴﮐﺎﭘ" #reliability
+ KR_MIO_Trait_simplify_mortar_designs: "ﻩﺭﺎﭙﻤﺧ ﯼﺎﻫﺡﺮﻃ ﯼﺯﺎﺳﻩﺩﺎﺳ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_simplified_bazooka_designs: "ﺎﮐﻭﺯﺎﺑ ﻩﺪﺷﻩﺩﺎﺳ ﯼﺎﻫﺡﺮﻃ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_cheaper_ammunition: "ﺮﺗﻥﺍﺯﺭﺍ ﺕﺎﻤﻬﻣ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_standardise_optical_sights: "ﯽﮑﯿﺘﭘﺍ ﯼﺎﻫﻭﺭﻪﻧﺎﺸﻧ ﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+ KR_MIO_Trait_apbc_shells: "APBC ﯼﺎﻫﻪﻟﻮﻠﮔ" #hard_attack/ap_attack/defense/breakthrough
+ KR_MIO_Trait_increased_fragmentation_shell_fragments: "ﻩﺪﻧﻮﺷﺶﮐﺮﺗ ﻪﻟﻮﻠﮔ ﯼﺎﻫﺶﮐﺮﺗ ﺶﯾﺍﺰﻓﺍ" #soft_attack/defense/breakthrough
+ KR_MIO_Trait_specialise_in_heavy_artillery: "ﻦﯿﮕﻨﺳ ﻪﻧﺎﺨﭘﻮﺗ ﺭﺩ ﺺﺼﺨﺗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_apcbc_shells: "APCBC ﯼﺎﻫﻪﻟﻮﻠﮔ" #hard_attack/ap_attack/defense/breakthrough
+ KR_MIO_Trait_expertly_timed_fuses: "ﻪﻧﺍﺮﻫﺎﻣ ﯼﺪﻨﺑﻥﺎﻣﺯ ﺎﺑ ﯼﺎﻫﺯﻮﯿﻓ" #soft_attack/defense/breakthrough/hard_attack/ap_attack/hg_attack/lg_attack
+ KR_MIO_Trait_specialise_in_siege_artillery: "ﯼﺍﻩﺮﺻﺎﺤﻣ ﻪﻧﺎﺨﭘﻮﺗ ﺭﺩ ﺺﺼﺨﺗ" #soft_attack/defense/breakthrough/hard_attack/ap_attack
+ KR_MIO_Trait_increased_air_burst_munition_fragments: "ﯽﯾﺍﻮﻫ ﯼﺭﺎﺠﻔﻧﺍ ﺕﺎﻤﻬﻣ ﯼﺎﻫﺶﮐﺮﺗ ﺶﯾﺍﺰﻓﺍ" #air_attack
+ KR_MIO_Trait_bigger_gun_shields: "ﺮﺗﮒﺭﺰﺑ ﭖﻮﺗ ﯼﺎﻫﺮﭙﺳ" #hardness/defense
+ KR_MIO_Trait_reduce_small_arms_vulnerabilities: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﯼﺎﻫﯼﺮﯾﺬﭘﺐﯿﺳﺁ ﺶﻫﺎﮐ" #hardness/defense/armor_value/breakthrough
+ KR_MIO_Trait_closed_chassis: "ﻪﺘﺴﺑ ﯽﺳﺎﺷ" #hardness/defense/armor_value/breakthrough
+ KR_MIO_Trait_bullet_proof_panels: "ﻪﻟﻮﻠﮔﺪﺿ ﯼﺎﻫﻞﻨﭘ" #hardness/defense/armor_value/breakthrough
+ KR_MIO_Trait_armoured_pulpit_mount: "ﺵﻮﭘﻩﺭﺯ ﺮﺒﻨﻣ ﻪﯾﺎﭘ" #hardness/defense/armor_value/breakthrough
+ KR_MIO_Trait_utilise_lighter_materials: "ﺮﺗﮏﺒﺳ ﺩﺍﻮﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ" #maximum_speed
+ KR_MIO_Trait_clear_random_engine_jams: "ﺭﻮﺗﻮﻣ ﯽﻓﺩﺎﺼﺗ ﯼﺎﻫﻥﺩﺮﮐ ﺮﯿﮔ ﯼﺯﺎﺴﮐﺎﭘ" #reliability
+ KR_MIO_Trait_stress_tested_gearbox: "ﺶﻨﺗ ﺖﺴﺗ ﺖﺤﺗ ﻩﺪﻧﺩﻪﺒﻌﺟ" #reliability/maximum_speed
+ KR_MIO_Trait_stress_tested_supension_system: "ﺶﻨﺗ ﺖﺴﺗ ﺖﺤﺗ ﻖﯿﻠﻌﺗ ﻢﺘﺴﯿﺳ" #reliability
+ KR_MIO_Trait_reduced_engine_noise: "ﺭﻮﺗﻮﻣ ﯼﺍﺪﺻ ﻭ ﺮﺳ ﺶﻫﺎﮐ" #sub_visibility
+ KR_MIO_Trait_longer_barrels: "ﺮﺗﺪﻨﻠﺑ ﯼﺎﻫﻪﻟﻮﻟ" #hard_attack/ap_attack/soft_attack/defense/breakthrough
+ KR_MIO_Trait_smoother_transmission: "ﺮﺗﻥﺍﻭﺭ ﺕﺭﺪﻗ ﻝﺎﻘﺘﻧﺍ" #maximum_speed
+ KR_MIO_Trait_rush_production_process: "ﺪﯿﻟﻮﺗ ﺪﻨﯾﺁﺮﻓ ﻪﺑ ﻥﺩﺍﺩ ﺏﺎﺘﺷ" #build_cost_ic/production_cost_factor/production_capacity_factor/production_efficiency_cap_factor/production_efficiency_gain_factor/production_conversion_speed_factor
+
+ ##################
+ ### KR Headers ###
+ ##################
+
+ KR_mio_header_artillery: "ﻪﻧﺎﺨﭘﻮﺗ"
+ KR_mio_header_infantry_equipment: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ"
+ KR_mio_header_motorised: "ﻩﺰﯿﻧﺎﮑﻣ"
+ KR_mio_header_support_equipment: "ﯽﻧﺎﺒﯿﺘﺸﭘ ﺕﺍﺰﯿﻬﺠﺗ"
+
+ #######################
+ ### KR MIO Tooltips ###
+ #######################
+
+ ### KR MIO Bound Localisation ###
+
+ KR_available_mio_tt: "$available_mio_tt$\n$MIO$ ($TYPE|H$)"
+ KR_unavailable_mio_tt: "$unavailable_mio_tt$\n$MIO$ ($TYPE|H$)"
+
+ KR_mio_trait_mutually_exclusive_with: "§g$TRAIT_2|H$ ﻭ $TRAIT_1|H$ ﺎﺑ ﯼﺭﺎﺼﺤﻧﺍ ﻼﺑﺎﻘﺘﻣ§!"
+
+ KR_mio_has_completed_trait: "§gﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ $TRAIT|Y$ ﯽﮔﮋﯾﻭ§! £GFX_trigger_yes"
+ KR_mio_has_completed_trait_NOT: "§gﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ $TRAIT|Y$ ﯽﮔﮋﯾﻭ§! £GFX_trigger_no"
+ KR_mio_has_completed_trait_2: "§gﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ $TRAIT_2|Y$ ﯽﮔﮋﯾﻭ ﺎﯾ $TRAIT_1|Y$ ﯽﮔﮋﯾﻭ§! £GFX_trigger_yes"
+ KR_mio_has_completed_trait_2_NOT: "§gﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ $TRAIT_2|Y$ ﯽﮔﮋﯾﻭ ﺎﯾ $TRAIT_1|Y$ ﯽﮔﮋﯾﻭ§! £GFX_trigger_no"
+
+ MIO_more_than_X_funds: "ﺖﺳﺍ §Yﻪﺟﺩﻮﺑ§! $FUNDS$ ﯼﺍﺭﺍﺩ ﻞﻗﺍﺪﺣ §Y[THIS.GetName]§!"

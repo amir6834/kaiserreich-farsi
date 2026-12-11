@@ -1,0 +1,156 @@
+﻿l_english:
+
+### Characters ###
+
+ BNG_sarat_chandra_bose: "ﺱﻮﺑ ﺍﺭﺪﻧﺎﭼ ﺕﺍﺭﺎﺳ"
+ BNG_sarat_chandra_bose_leader_desc: "§Lﺭﺩ ﻡﺎﯿﻠﯾﻭ ﮎﻮﻓ ﺖﺳﺎﯾﺭ ،ﮎﺎﺗﺎﮐ ﺭﺩ ،1889 ﺮﺒﻣﺎﺘﭙﺳ 6§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﻝﺎﮕﻨﺑ§!"
+ BNG_muzaffar_ahmad: "ﺪﻤﺣﺍ ﺮﻔﻈﻣ"
+ BNG_muzaffar_ahmad_leader_desc: "§Lﺭﺩ ﻡﺎﯿﻠﯾﻭ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﭗﯾﻭﺪﻧﺎﺳ ﺭﺩ ،1889 ﺕﻭﺍ 5§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﻝﺎﮕﻨﺑ§!"
+ BNG_abdul_hamid_khan_bhashan: "ﻥﺎﺷﺎﻬﺑ ﻥﺎﺧ ﺪﯿﻤﺤﻟﺍﺪﺒﻋ"
+ BNG_abdul_hamid_khan_bhashan_leader_desc: "§Lﺭﺩ ﻡﺎﯿﻠﯾﻭ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﺞﻨﮔﺝﺍﺮﺳ ﺭﺩ ،1880 ﺮﺒﻣﺎﺳﺩ 12§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﻝﺎﮕﻨﺑ§!"
+ BNG_huseyn_shaheed_suhrawardy: "ﯼﺩﺭﻭﺮﻬﺳ ﺪﯿﻬﺷ ﻦﯿﺴﺣ"
+ BNG_huseyn_shaheed_suhrawardy_leader_desc: "§Lﺭﺩ ﻡﺎﯿﻠﯾﻭ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﺭﻮﭘﺎﻧﺪﯿﻣ ﺭﺩ ،1892 ﺮﺒﻣﺎﺘﭙﺳ 8§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﻝﺎﮕﻨﺑ§!"
+ BNG_khawaja_nazimuddin: "ﻦﯾﺪﻟﺍﻢﻇﺎﻧ ﻪﺟﺍﻮﺧ"
+ BNG_khawaja_nazimuddin_leader_desc: "§Lﺭﺩ ﻡﺎﯿﻠﯾﻭ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﺎﮑﮐﺍﺩ ﺭﺩ ،1894 ﻪﯿﺋﻭﮊ 19§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ ،ﻝﺎﮕﻨﺑ§!"
+ BNG_abdul_waheed_choudhury: "ﯼﺭﺩﻮﭼ ﺪﯿﺣﻮﻟﺍﺪﺒﻋ"
+ BNG_abdul_waheed_choudhury_leader_desc: "§L،ﻝﺎﮕﻨﺑ ﺭﺩ ﻡﺎﯿﻠﯾﻭ ﺕﺭﻮﻓ ﺖﺳﺎﯾﺭ ،ﺭﻮﭙﯾﺎﯾﺭﺍﺩ ﺭﺩ ،1914§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﺪﻨﻫ§!"
+
+### Country Names ###
+
+ BNG: "ﻝﺎﮕﻨﺑ"
+ BNG_ADJ: "ﯽﻟﺎﮕﻨﺑ"
+ BNG_DEF: "ﻝﺎﮕﻨﺑ ﺩﺍﺯﺁ ﺖﻟﻭﺩ"
+ BNG_totalist_DEF: "ﻝﺎﮕﻨﺑ ﯼﺮﮔﺭﺎﮐ ﯼﺭﻮﻬﻤﺟ"
+ BNG_syndicalist_DEF: "ﻝﺎﮕﻨﺑ ﯼﺮﮔﺭﺎﮐ ﯼﺭﻮﻬﻤﺟ"
+ BNG_radical_socialist_DEF: "ﻝﺎﮕﻨﺑ ﯼﺮﮔﺭﺎﮐ ﯼﺭﻮﻬﻤﺟ"
+
+ BNG_bangladesh: "ﺵﺩﻼﮕﻨﺑ"
+ BNG_bangladesh_ADJ: "ﯽﺷﺩﻼﮕﻨﺑ"
+ BNG_bangladesh_DEF: "ﺵﺩﻼﮕﻨﺑ ﯼﺭﻮﻬﻤﺟ"
+ BNG_bangladesh_totalist_DEF: "ﺵﺩﻼﮕﻨﺑ ﯼﺮﮔﺭﺎﮐ ﯼﺭﻮﻬﻤﺟ"
+ BNG_bangladesh_syndicalist_DEF: "ﺵﺩﻼﮕﻨﺑ ﯼﺮﮔﺭﺎﮐ ﯼﺭﻮﻬﻤﺟ"
+ BNG_bangladesh_radical_socialist_DEF: "ﺵﺩﻼﮕﻨﺑ ﯼﺮﮔﺭﺎﮐ ﯼﺭﻮﻬﻤﺟ"
+
+### Party Names ###
+
+ BNG_totalist_party_long: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺏﺰﺣ"
+ BNG_totalist_party: "SRP"
+ BNG_syndicalist_party_long: "ﻝﺎﮕﻨﺑ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ BNG_syndicalist_party: "CPB"
+ BNG_radical_socialist_party_long: "ﻝﺎﮕﻨﺑ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ BNG_radical_socialist_party: "CPB"
+ BNG_bangladesh_syndicalist_party_long: "ﺵﺩﻼﮕﻨﺑ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ BNG_bangladesh_syndicalist_party: "CPB"
+ BNG_bangladesh_radical_socialist_party_long: "ﺵﺩﻼﮕﻨﺑ ﺖﺴﯿﻧﻮﻤﮐ ﺏﺰﺣ"
+ BNG_bangladesh_radical_socialist_party: "CPB"
+ BNG_social_democrat_party_long: "(ﺎﻫﻝﺎﮑﯾﺩﺍﺭ) ﯽﻣﺍﻮﻋ ﮓﯿﻟ"
+ BNG_social_democrat_party: "(ﺎﻫﻝﺎﮑﯾﺩﺍﺭ) ﯽﻣﺍﻮﻋ ﮓﯿﻟ"
+ BNG_social_liberal_party_long: "(ﺎﻫﻭﺭﻪﻧﺎﯿﻣ) ﯽﻣﺍﻮﻋ ﮓﯿﻟ"
+ BNG_social_liberal_party: "(ﺎﻫﻭﺭﻪﻧﺎﯿﻣ) ﯽﻣﺍﻮﻋ ﮓﯿﻟ"
+ BNG_market_liberal_party_long: "(ﺐﻠﻃﺡﻼﺻﺍ) ﻝﺎﮕﻨﺑ ﻥﺎﻧﺎﻤﻠﺴﻣ ﺩﺎﺤﺗﺍ" #Intentionally kept as Bengal even with the Bangladesh cosmetic
+ BNG_market_liberal_party: "(ﺐﻠﻃﺡﻼﺻﺍ) BMA"
+ BNG_social_conservative_party_long: "(ﺭﺎﮐﻪﻈﻓﺎﺤﻣ) ﻝﺎﮕﻨﺑ ﻥﺎﻧﺎﻤﻠﺴﻣ ﺩﺎﺤﺗﺍ"
+ BNG_social_conservative_party: "(ﺭﺎﮐﻪﻈﻓﺎﺤﻣ) BMA"
+ BNG_authoritarian_democrat_party_long: "(ﻭﺭﺪﻨﺗ) ﻝﺎﮕﻨﺑ ﻥﺎﻧﺎﻤﻠﺴﻣ ﺩﺎﺤﺗﺍ"
+ BNG_authoritarian_democrat_party: "(ﻭﺭﺪﻨﺗ) BMA"
+ BNG_paternal_autocrat_party_long: "ﻝﺎﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_paternal_autocrat_party: "ﻝﺎﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_national_populist_party_long: "(ﻥﻮﯿﻃﺍﺮﻓﺍ) ﻝﺎﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_national_populist_party: "(ﻥﻮﯿﻃﺍﺮﻓﺍ) ﻝﺎﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_bangladesh_paternal_autocrat_party_long: "ﺵﺩﻼﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_bangladesh_paternal_autocrat_party: "ﺵﺩﻼﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_bangladesh_national_populist_party_long: "(ﻥﻮﯿﻃﺍﺮﻓﺍ) ﺵﺩﻼﮕﻨﺑ ﺶﺗﺭﺍ"
+ BNG_bangladesh_national_populist_party: "(ﻥﻮﯿﻃﺍﺮﻓﺍ) ﺵﺩﻼﮕﻨﺑ ﺶﺗﺭﺍ"
+
+### Focuses ###
+ bengal_focus: "ﻝﺎﮕﻨﺑ ﺰﮐﺮﻤﺗ ﺖﺧﺭﺩ"
+
+ BNG_scion_of_the_revolution: "ﺏﻼﻘﻧﺍ ﻩﺩﺭﻭﺮﭘ"
+ BNG_unity_of_the_workers: "ﻥﺍﺮﮔﺭﺎﮐ ﺩﺎﺤﺗﺍ"
+ BNG_refitting_the_republics_constitution: "ﯼﺭﻮﻬﻤﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﯽﺴﯾﻮﻧﺯﺎﺑ"
+ BNG_abandonment_of_gandhism: "ﯼﺮﮔﯼﺪﻧﺎﮔ ﻥﺩﺮﮐ ﺎﻫﺭ"
+ BNG_upholding_the_rebel_legacy: "ﻥﺎﯿﺷﺭﻮﺷ ﺙﺍﺮﯿﻣ ﻆﻔﺣ"
+
+ BNG_the_republic_of_the_people: "ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ BNG_compulsory_mother_tongue_education: "ﯼﺭﺩﺎﻣ ﻥﺎﺑﺯ ﻪﺑ ﯼﺭﺎﺒﺟﺍ ﺵﺯﻮﻣﺁ"
+ BNG_subsidise_rice_cooperatives: "ﺞﻧﺮﺑ ﯼﺎﻫﯽﻧﻭﺎﻌﺗ ﻪﺑ ﻪﻧﺍﺭﺎﯾ"
+ BNG_judicial_executive_separation_act: "ﻪﯾﺮﺠﻣ ﻭ ﻪﯿﺋﺎﻀﻗ ﯼﺍﻮﻗ ﮏﯿﮑﻔﺗ ﻥﻮﻧﺎﻗ"
+ BNG_universal_adult_suffrage: "ﻥﻻﺎﺴﮔﺭﺰﺑ ﯽﻧﺎﮕﻤﻫ ﯼﺍﺭ ﻖﺣ"
+ BNG_the_fight_against_corruption: "ﺩﺎﺴﻓ ﺎﺑ ﻩﺯﺭﺎﺒﻣ"
+
+ BNG_the_sensible_approach: "ﻪﻧﺍﺯﺭﻭﺩﺮﺧ ﺩﺮﮑﯾﻭﺭ"
+ BNG_civil_service_pay_rationalisation: "ﯼﺭﻮﺸﮐ ﺕﺎﻣﺪﺧ ﻕﻮﻘﺣ ﯼﺯﺎﺳﯽﻘﻄﻨﻣ"
+ BNG_prioritise_agricultural_exports: "ﯼﺯﺭﻭﺎﺸﮐ ﺕﺍﺭﺩﺎﺻ ﯼﺪﻨﺑﺖﯾﻮﻟﻭﺍ"
+ BNG_foundations_of_a_new_constitution: "ﺪﯾﺪﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﮏﯾ ﯼﺎﻫﻪﯾﺎﭘ"
+ BNG_electoral_reform_act: "ﯽﺗﺎﺑﺎﺨﺘﻧﺍ ﺕﺎﺣﻼﺻﺍ ﻥﻮﻧﺎﻗ"
+
+ BNG_nation_of_steel: "ﻦﯾﺩﻻﻮﭘ ﺖﻠﻣ"
+ BNG_fund_university_of_dacca_expansion: "ﺎﮑﮐﺍﺩ ﻩﺎﮕﺸﻧﺍﺩ ﻪﻌﺳﻮﺗ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+ BNG_recovery_from_socialism: "ﻢﺴﯿﻟﺎﯿﺳﻮﺳ ﺯﺍ ﯼﺩﻮﺒﻬﺑ"
+ BNG_defence_of_public_order_decree: "ﯽﻣﻮﻤﻋ ﻢﻈﻧ ﺯﺍ ﻉﺎﻓﺩ ﻥﺎﻣﺮﻓ"
+ BNG_furthering_militarisation_of_society: "ﻪﻌﻣﺎﺟ ﯼﺮﮔﯽﻣﺎﻈﻧ ﺩﺮﺒﺸﯿﭘ"
+ BNG_crackdown_on_socialist_remnants: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﯾﺎﻘﺑ ﺏﻮﮐﺮﺳ"
+ BNG_begin_economic_privatisation: "ﯼﺩﺎﺼﺘﻗﺍ ﯼﺯﺎﺳﯽﺻﻮﺼﺧ ﺯﺎﻏﺁ"
+
+ BNG_a_composite_bengal: "ﺐﮐﺮﻣ ﻝﺎﮕﻨﺑ ﮏﯾ"
+ BNG_reserved_seats_for_hindus: "ﺎﻫﻭﺪﻨﻫ ﯼﺍﺮﺑ ﻩﺪﺷ ﻭﺭﺯﺭ ﯼﺎﻫﯽﺳﺮﮐ"
+ BNG_the_shared_ministry: "ﮎﺮﺘﺸﻣ ﻪﻧﺎﺨﺗﺭﺍﺯﻭ"
+ BNG_scheduled_caste_protections: "ﻩﺪﺷﺖﺳﺮﻬﻓ ﯼﺎﻫﺖﺳﺎﮐ ﺯﺍ ﺖﯾﺎﻤﺣ"
+ BNG_never_another_partition: "ﻪﻧ ﻪﯾﺰﺠﺗ ﺰﮔﺮﻫ ﺮﮕﯾﺩ"
+
+ BNG_guaranteeing_muslim_supremacy: "ﻥﺎﻧﺎﻤﻠﺴﻣ ﯼﺮﺗﺮﺑ ﻦﯿﻤﻀﺗ"
+ BNG_prioritise_muslim_officers: "ﻥﺎﻤﻠﺴﻣ ﻥﺍﺮﺴﻓﺍ ﻪﺑ ﻥﺩﺍﺩ ﺖﯾﻮﻟﻭﺍ"
+ BNG_erosion_of_secularism: "ﻢﺴﯾﺭﻻﻮﮑﺳ ﺶﯾﺎﺳﺮﻓ"
+ BNG_disenfranchise_hindu_voters: "ﻭﺪﻨﻫ ﻥﺎﮔﺪﻨﻫﺩﯼﺃﺭ ﺯﺍ ﯼﺍﺭ ﻖﺣ ﺐﻠﺳ"
+
+ BNG_autonomy_for_the_seven_sisters: "ﺮﻫﺍﻮﺧ ﺖﻔﻫ ﯼﺍﺮﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ"
+ BNG_bangla_language_law: "ﯽﻟﺎﮕﻨﺑ ﻥﺎﺑﺯ ﻥﻮﻧﺎﻗ"
+ BNG_wealth_of_the_northeast: "ﻕﺮﺷ ﻝﺎﻤﺷ ﺕﻭﺮﺛ"
+
+ BNG_the_second_partition: "ﻡﻭﺩ ﻪﯾﺰﺠﺗ"
+ BNG_resettling_indian_refugees: "ﯼﺪﻨﻫ ﻥﺎﮔﺪﻨﻫﺎﻨﭘ ﺩﺪﺠﻣ ﻥﺎﮑﺳﺍ"
+ BNG_growth_of_dacca: "ﺎﮑﮐﺍﺩ ﺪﺷﺭ"
+ BNG_replacing_lost_industry: "ﻪﺘﻓﺭﺖﺳﺩ ﺯﺍ ﻊﯾﺎﻨﺻ ﯽﻨﯾﺰﮕﯾﺎﺟ"
+ BNG_chittagong_steel_mills: "ﮓﻧﻮﮔﺎﺘﯿﭼ ﺩﻻﻮﻓ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ BNG_economic_protection_act: "ﯼﺩﺎﺼﺘﻗﺍ ﺖﯾﺎﻤﺣ ﻥﻮﻧﺎﻗ"
+ BNG_a_secular_constitution: "ﺭﻻﻮﮑﺳ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ ﮏﯾ"
+ BNG_officialisation_of_islam: "ﻡﻼﺳﺍ ﯼﺯﺎﺳﯽﻤﺳﺭ"
+
+ BNG_in_war_in_peace: "ﺢﻠﺻ ﺭﺩ ،ﮓﻨﺟ ﺭﺩ"
+ BNG_specialise_our_doctrines: "ﻥﺎﻤﯾﺎﻫﻦﯾﺮﺘﮐﺩ ﻥﺩﺮﮐ ﯽﺼﺼﺨﺗ"
+ BNG_rifle_recovery_efforts: "ﺎﻫﮓﻨﻔﺗ ﯽﺑﺎﯾﺯﺎﺑ ﯼﺍﺮﺑ ﺵﻼﺗ"
+ BNG_reorganising_the_bengal_regiment: "ﻝﺎﮕﻨﺑ ﺮﮑﺸﻟ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ BNG_protectors_of_the_nation: "ﺖﻠﻣ ﻥﺎﻈﻓﺎﺤﻣ"
+ BNG_strengthen_the_artillery_corp: "ﻪﻧﺎﺨﭘﻮﺗ ﻩﺎﭙﺳ ﺖﯾﻮﻘﺗ"
+ BNG_expand_the_pioneers: "ﻥﺍﻭﺮﺸﯿﭘ ﻥﺎﮕﯾ ﺵﺮﺘﺴﮔ"
+ BNG_tigers_of_the_jungle: "ﻞﮕﻨﺟ ﯼﺎﻫﺮﺒﺑ"
+
+ BNG_the_free_skies_of_bengal: "ﻝﺎﮕﻨﺑ ﺩﺍﺯﺁ ﻥﺎﻤﺳﺁ"
+ BNG_developing_dacca_airfields: "ﺎﮑﮐﺍﺩ ﯼﺎﻫﻩﺎﮔﺩﻭﺮﻓ ﻪﻌﺳﻮﺗ"
+ BNG_purchasing_old_bombers: "ﯽﻤﯾﺪﻗ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ ﺪﯾﺮﺧ"
+ BNG_air_land_cooperation: "ﯽﻨﯿﻣﺯ-ﯽﯾﺍﻮﻫ ﯼﺭﺎﮑﻤﻫ"
+
+ BNG_invincible_at_sea: "ﺎﯾﺭﺩ ﺭﺩ ﺮﯾﺬﭘﺎﻧﺖﺴﮑﺷ"
+ BNG_defending_the_bay: "ﺞﯿﻠﺧ ﺯﺍ ﻉﺎﻓﺩ"
+ BNG_creating_bns_chittagong: "ﮓﻧﻮﮔﺎﺘﯿﭼ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺩﺎﺠﯾﺍ"
+ BNG_sundarbans_fortifications: "ﺲﻧﺎﺑﺭﺍﺪﻧﻮﺳ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ"
+
+### Focuses ###
+
+ BNG_continuing_the_revolution: "ﺏﻼﻘﻧﺍ ﻪﻣﺍﺩﺍ"
+ BNG_rice_cooperatives: "ﺞﻧﺮﺑ ﯼﺎﻫﯽﻧﻭﺎﻌﺗ"
+ BNG_the_peoples_republic: "ﻖﻠﺧ ﯼﺭﻮﻬﻤﺟ"
+ BNG_bengali_conservatism: "ﯽﻟﺎﮕﻨﺑ ﯼﺭﺎﮐﻪﻈﻓﺎﺤﻣ"
+ BNG_prioritising_agricultural_exports: "ﯼﺯﺭﻭﺎﺸﮐ ﺕﺍﺭﺩﺎﺻ ﯼﺪﻨﺑﺖﯾﻮﻟﻭﺍ"
+ BNG_the_strongest_authority: "ﺭﺍﺪﺘﻗﺍ ﻦﯾﺮﺗﺪﻨﻤﺗﺭﺪﻗ"
+ BNG_economic_privatisation: "ﯼﺩﺎﺼﺘﻗﺍ ﯼﺯﺎﺳﯽﺻﻮﺼﺧ"
+
+ BNG_one_nation_two_peoples: "ﻖﻠﺧ ﻭﺩ ،ﺖﻠﻣ ﮏﯾ"
+ BNG_islamic_dominance: "ﯽﻣﻼﺳﺍ ﻂﻠﺴﺗ"
+ BNG_minority_autonomy: "ﺎﻫﺖﯿﻠﻗﺍ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ"
+ BNG_our_only_tongue: "ﺎﻣ ﻥﺎﺑﺯ ﺎﻬﻨﺗ"
+ BNG_amar_sonar_bangla: "ﻼﮕﻨﺑ ﺭﺎﻧﻮﺳ ﺭﺎﻣﺍ"
+
+ BNG_ever_high_is_my_head: "ﻦﻣ ﺮﺳ ﺖﺳﺍ ﺯﺍﺮﻓﺍﺮﺳ ﻪﺸﯿﻤﻫ"
+ BNG_skies_of_bengal: "ﻝﺎﮕﻨﺑ ﻥﺎﻤﺳﺁ"
+ BNG_invincible_at_sea_idea: "ﺎﯾﺭﺩ ﺭﺩ ﺮﯾﺬﭘﺎﻧﺖﺴﮑﺷ"

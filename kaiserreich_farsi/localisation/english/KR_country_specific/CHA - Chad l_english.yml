@@ -1,0 +1,79 @@
+﻿l_english:
+
+### Country Names ###
+ CHA: "ﺩﺎﭼ"
+ CHA_ADJ: "ﯼﺩﺎﭼ"
+ CHA_DEF: "ﺩﺎﭼ"
+
+ CHA_totalist: "ﺩﺎﭼ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ CHA_totalist_DEF: "ﺩﺎﭼ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ CHA_syndicalist: "ﺩﺎﭼ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ CHA_syndicalist_DEF: "ﺩﺎﭼ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ CHA_radical_socialist: "ﺩﺎﭼ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ CHA_radical_socialist_DEF: "ﺩﺎﭼ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+
+ CHA_monarchy: "ﯽﯾﺍﺩﺍﻭ"
+ CHA_monarchy_ADJ: "ﯽﯾﺍﺩﺍﻭ"
+ CHA_monarchy_DEF: "ﯽﯾﺍﺩﺍﻭ"
+
+ CHA_monarchy_social_democrat: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_social_democrat_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_social_liberal: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_social_liberal_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_market_liberal: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_market_liberal_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_social_conservative: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_social_conservative_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_authoritarian_democrat: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_authoritarian_democrat_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_paternal_autocrat: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_paternal_autocrat_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_national_populist: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+ CHA_monarchy_national_populist_DEF: "ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+
+### Parties ###
+ CHA_totalist_party_long: "ﯼﺩﺎﭼ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ CHA_totalist_party: "CS"
+ CHA_syndicalist_party_long: "ﯼﺩﺎﭼ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ CHA_syndicalist_party: "CS"
+ CHA_radical_socialist_party_long: "ﯼﺩﺎﭼ ﯼﺎﻫﺖﺴﯿﻟﺎﯿﺳﻮﺳ"
+ CHA_radical_socialist_party: "CS"
+ CHA_social_democrat_party_long: "ﺩﺎﭼ ﯽﻗﺮﺘﻣ ﺏﺰﺣ"
+  #Bechir Sow
+ CHA_social_democrat_party: "PPT"
+ CHA_social_liberal_party_long: "ﺩﺎﭼ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﻪﯾﺩﺎﺤﺗﺍ"
+  #Gontchome
+ CHA_social_liberal_party: "UDT"
+ CHA_market_liberal_party_long: "ﻪﺴﻧﺍﺮﻓ ﻊﻓﺎﻨﻣ"
+  #French Business by Pierre Olivier Lapie
+ CHA_market_liberal_party: "ﻪﺴﻧﺍﺮﻓ ﻊﻓﺎﻨﻣ"
+ CHA_social_conservative_party_long: "ﯽﯾﺍﺩﺍﻭ ﻑﺍﺮﺷﺍ"
+  #Conservative Traditionalist Tobio dit Markinzaye
+ CHA_social_conservative_party: "ﯽﯾﺍﺩﺍﻭ ﻑﺍﺮﺷﺍ"
+ CHA_authoritarian_democrat_party_long: "ﯽﯾﺍﺩﺍﻭ ﻥﺍﺭﺍﺩﺎﻓﻭ\n§L.ﯽﺳﻮﻨﺳ ﺪﻨﻧﺎﻣ ،ﯽﺒﯿﻟ ﻭ ﻥﺍﺩﻮﺳ ﺭﺩ ﺎﻫﻩﻭﺮﮔ ﺎﺑ ﻁﺎﺒﺗﺭﺍ ﻭ ﺶﺨﺑﺕﺪﺣﻭ ﯼﻭﺮﯿﻧ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻡﻼﺳﺍ ﺮﺑ ﺪﯾﺪﺷ ﺪﯿﮐﺄﺗ .ﺪﻨﺘﺴﻫ ﻦﮐﺎﺳ ﻪﻘﻄﻨﻣ ﺭﺩ ﻪﮐ ﺮﺑﺮﺑ ﻭ ﺏﺮﻋ ،ﯽﻧﺍﺩﻮﺳ ﯼﺎﻫﻩﻭﺮﮔ ﯽﺧﺮﺑ ﻦﯿﻨﭽﻤﻫ ﻭ ﺎﺑﺎﻣ ﺎﺗﺪﻤﻋ ،ﯽﯾﺍﺩﺍﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻥﺎﻣﺩﺮﻣ§!\n"
+ CHA_authoritarian_democrat_party: "ﯽﯾﺍﺩﺍﻭ ﻥﺍﺭﺍﺩﺎﻓﻭ"
+ CHA_paternal_autocrat_party_long: "ﯽﻣﺮﯿﮔﺎﺑ ﻥﺍﺭﺍﺩﺎﻓﻭ"
+ CHA_paternal_autocrat_party: "ﯽﻣﺮﯿﮔﺎﺑ ﻥﺍﺭﺍﺩﺎﻓﻭ"
+ CHA_national_populist_party_long: "ﻪﻧﻮﮔﻮﻟ ﮏﯿﻠﮐ"
+ CHA_national_populist_party: "ﻪﻧﻮﮔﻮﻟ ﮏﯿﻠﮐ"
+
+ ### Characters ###
+ CHA_ahmed_koulamallah: "ﻪﻠﻟﺎﻣﻻﻮﮐ ﺪﻤﺣﺍ"
+ CHA_ahmed_koulamallah_leader_desc: "§Lﯼﺎﻘﯾﺮﻓﺁ ،ﺩﺎﭼ ﻭﺮﻤﻠﻗ ،ﺎﯿﻨﺳﺎﻣ ﺭﺩ ،1912 ﻪﯾﺭﻮﻓ 11§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﯾﺍﻮﺘﺳﺍ§!"
+ CHA_mohamed_bechir_sow: "ﻮﺳ ﺮﯿﺸﺑ ﺪﻤﺤﻣ"
+ CHA_mohamed_bechir_sow_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﺩﺎﭼ ،ﯽﻣﻻ-ﺕﺭﻮﻓ ﺭﺩ ،1907 ﺮﺒﻣﺍﻮﻧ 27§! §Y:ﺪﻟﻮﺗ§!"
+ CHA_gontchome_sahoulba: "ﺎﺒﻟﻮﺧﺎﺳ ﻪﻣﻮﭽﻧﻮﮔ"
+ CHA_gontchome_sahoulba_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﺩﺎﭼ ،ﯽﺒﮐ-ﻮﯾﺎﻣ ﺭﺩ ،1909 ﺮﺒﺘﮐﺍ 16§! §Y:ﺪﻟﻮﺗ§!"
+ CHA_pierre_olivier_lapie: "ﯽﭘﻻ ﻪﯾﻮﯿﻟﻭﺍ ﺮﯿﭘ"
+ CHA_pierre_olivier_lapie_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﻦﻠﯾﻭ-ﺍ-ﻞﯾﺍ ،ﻥﺭ ﺭﺩ ،1901 ﻞﯾﺭﻭﺁ 2§! §Y:ﺪﻟﻮﺗ§!"
+ CHA_tobio_dit_markinzaye: "ﻪﯾﺍﺰﻨﯿﮐﺭﺎﻣ ﺖﯾﺩ ﻮﯿﺑﻮﺗ"
+ CHA_tobio_dit_markinzaye_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﺩﺎﭼ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ CHA_muhammad_urada_ibn_ibrahim: "ﻢﯿﻫﺍﺮﺑﺍ ﻦﺑ ﻩﺩﺍﺭﻭﺍ ﺪﻤﺤﻣ"
+ CHA_muhammad_urada_ibn_ibrahim_leader_desc: "§Lﯽﯾﺍﺩﺍﻭ ﻦﯿﺸﻧﻥﺎﻄﻠﺳ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ CHA_mahamat_abdelkader: "ﺭﺩﺎﻘﻟﺍﺪﺒﻋ ﺖﻣﺎﺤﻣ"
+ CHA_mahamat_abdelkader_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﺩﺎﭼ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ CHA_yorgui_koli: "ﯽﻟﻮﮐ ﯽﮔﺭﻮﯾ"
+ CHA_yorgui_koli_leader_desc: "§Lﯽﻣﺮﯿﮔﺎﺑ ﻦﯿﺸﻧﻥﺎﻄﻠﺳ ،ﻻﺎﺴﯾﻮﻣ ﺭﺩ ،1896 ﻪﯾﻮﻧﺍﮊ 8§! §Y:ﺪﻟﻮﺗ§!"
+
+ CHA_georges_koudoukou: "ﻮﮐﻭﺩﻮﮐ ﮊﺭﮊ"
+ CHA_georges_koudoukou_commander_desc: "§Lﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ ﻩﺮﻤﻌﺘﺴﻣ ،ﻞﭙﻣﺍﺮﮐ-ﺕﺭﻮﻓ ﺭﺩ ،1894§! §Y:ﺪﻟﻮﺗ§!"

@@ -1,0 +1,2550 @@
+﻿l_english:
+
+###################################################################################################
+#### Code and UX localization
+###################################################################################################
+
+INDUSTRIAL_ORG_PP_COST: "ﺯﻭﺭ/$VALUE|H$ £GFX_pol_power_icon"
+INDUSTRIAL_ORG_PP_COST_KEEP_COLOR: "ﺯﻭﺭ/$VALUE|H$ £GFX_pol_power_icon"
+INDUSTRIAL_ORG_ARMY_XP_COST: "£GFX_army_experience $VALUE$"
+INDUSTRIAL_ORG_AIR_XP_COST: "£GFX_air_experience $VALUE$"
+INDUSTRIAL_ORG_NAVY_XP_COST: "£GFX_navy_experience $VALUE$"
+INDUSTRIAL_ORG_ANY_XP_COST: "£GFX_neutral_experience $VALUE$"
+INDUSTRIAL_ORG_POLICY_PP_COST: "£GFX_pol_power_icon $VALUE|H$"
+
+#SORTING
+mio_sorting_name: "ﻡﺎﻧ"
+mio_sorting_task_capacity: "ﺖﯿﻓﺮﻇ"
+mio_sorting_task_cost: "ﻪﻨﯾﺰﻫ"
+
+INDUSTRIAL_ORG_LIST_WINDOW_TITLE: "ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_TITLE: "ﻥﺎﻣﺯﺎﺳ ﺕﺎﯿﺋﺰﺟ"
+INDUSTRIAL_ORG_OPEN_DETAILS_WINDOW: "ﺕﺎﯿﺋﺰﺟ"
+INDUSTRIAL_ORG_OPEN_DETAILS_WINDOW_TOOLTIP: ".ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ ﺕﺎﯿﺋﺰﺟ ﻥﺩﺮﮐ ﺯﺎﺑ"
+INDUSTRIAL_ORG_OPEN_DETAILS_WINDOW_TOOLTIP_DELAYED: "ﯽﮔﮋﯾﻭ ﺯﺎﯿﺘﻣﺍ $NUMBER|Y0$ ﯼﺍﺭﺍﺩ $NAME|Y$\n.ﺖﺳﺍ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺍﺮﺑ"
+INDUSTRIAL_ORG_LIST_INITIAL_TRAIT_NAME: "$NAME|Y$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_OPEN_QUEUE_BUTTON: "ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_OPEN_QUEUE_BUTTON_WITH_ITEMS: "$INDUSTRIAL_ORG_DETAIL_WINDOW_OPEN_QUEUE_BUTTON$ ($NUMBER_ITEMS$)"
+INDUSTRIAL_ORG_QUEUE_WINDOW_INSTRUCTION: "،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﮔﮋﯾﻭ ﺯﺎﯿﺘﻣﺍ ﻥﺎﻣﺯﺎﺳ ﻦﯾﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﻞﯿﻤﮑﺗ ﻒﺻ ﻦﯾﺍ ﺭﺩ ﺱﺮﺘﺳﺩﺭﺩ ﯽﮔﮋﯾﻭ ﻦﯿﺘﺴﺨﻧ\nﻒﺻ ﻦﯾﺍ ﻪﺑ§Y ﺍﺭ ﻥﺁ ،ﯽﮔﮋﯾﻭ ﺮﻫ ﯼﻭﺭ §Gﮏﯿﻠﮐ + Shift§! ﺎﺑ\n.§Yﺪﯿﻨﮐ ﻪﻓﺎﺿﺍ§! §!\nﺍﺭ ﻒﺻ ﺐﯿﺗﺮﺗ§Y ﺪﯿﻧﺍﻮﺗﯽﻣ §Gﻥﺩﺮﮐ ﺎﻫﺭ ﻭ ﻥﺪﯿﺸﮐ§! ﺎﺑ\n.§Yﺪﯿﻫﺩ ﺮﯿﯿﻐﺗ§! §!"
+INDUSTRIAL_ORG_QUEUE_WINDOW_ITEM_DRAGDROP: "ﻒﺻ ﺭﺩ ﺐﯿﺗﺮﺗ ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ §Gﻥﺩﺮﮐ ﺎﻫﺭ ﻭ ﻥﺪﯿﺸﮐ§!"
+INDUSTRIAL_ORG_QUEUE_WINDOW_REMOVE_TOOLTIP: "ﻒﺻ ﺯﺍ ﻑﺬﺣ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_TRAITS_TAB: "ﺎﻫﯽﮔﮋﯾﻭ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_TAB: "ﻪﭽﺨﯾﺭﺎﺗ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_VARIANTS_HEADER: "ﯽﺣﺍﺮﻃ ﻭ ﺶﻫﻭﮋﭘ ﮥﭽﺨﯾﺭﺎﺗ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_PRODUCTION_HEADER: "ﺪﯿﻟﻮﺗ ﻂﺧ ﮥﭽﺨﯾﺭﺎﺗ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_OUTDATED_TOOLTIP: "§g.ﺖﺳﺍ ﻩﺪﺷ ﺥﻮﺴﻨﻣ ﺕﺍﺰﯿﻬﺠﺗ ﻦﯾﺍ§!"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_NO_UPGRADE_TOOLTIP: "§g ﻦﯾﺮﺗﺪﯾﺪﺟ ﯼﺎﻫﺵﺍﺩﺎﭘ ﺯﺍ ﻥﻮﻨﮐﺍﻢﻫ ﺕﺍﺰﯿﻬﺠﺗ ﻦﯾﺍ§!\nﻪﻧﻮﮔ ﯼﺎﻘﺗﺭﺍ ﻪﺑ ﯼﺯﺎﯿﻧ .ﺖﺳﺍ ﺭﺍﺩﺭﻮﺧﺮﺑ ﺎﻫﯽﮔﮋﯾﻭ§g\n§g.ﺖﺴﯿﻧ§! §!"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_UPGRADE_VARIANTS_TOOLTIP_CANT_AFFORD: "§R.ﺪﯾﺭﺍﺪﻧ ﺍﺭ ﻪﻧﻮﮔ ﯼﺎﻘﺗﺭﺍ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﮥﺑﺮﺠﺗ§!"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_ENTRY_EQUIMENT_NAME: "$NAME|H$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_ENTRY_ARCHETYPE_NAME: "$NAME$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_ENTRY_FLAVOR_RESEARCH_DATE: "ﻩﺪﺷﺶﻫﻭﮋﭘ: $DATE$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_ENTRY_FLAVOR_DESIGN_DATE: "ﻩﺪﺷﯽﺣﺍﺮﻃ: $DATE$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_ENTRY_FLAVOR_UNITS_PRODUCED: "ﻩﺪﺷﺪﯿﻟﻮﺗ ﯼﺎﻫﺪﺣﺍﻭ: $NUMBER|0H$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_UPGRADE_VARIANTS_CONFIRM_POPUP_HEADER: "(ﺎﻫ)ﯽﮔﮋﯾﻭ ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺑ ﺎﻘﺗﺭﺍ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_HISTORY_UPGRADE_VARIANTS_CONFIRM_POPUP_DESC: "ﺎﺑ ﺍﺭ $EQUIPMENT_NAME|Y$ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n؟ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺎﻫﯽﮔﮋﯾﻭ ﻦﯾﺮﺗﺪﯾﺪﺟ\n\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ $XPCOST|Y$ ﺎﻘﺗﺭﺍ ﮥﻨﯾﺰﻫ"
+
+INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_PROD_LINE_TOOLTIP: ".ﺪﯿﻟﻮﺗ ﻂﺧ ﻦﯾﺍ ﻪﺑ §Yﺺﯿﺼﺨﺗ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_SHIP_REFIT_TOOLTIP: ".ﯽﺘﺸﮐ ﺩﺪﺠﻣ ﺰﯿﻬﺠﺗ ﻪﺑ §Yﺺﯿﺼﺨﺗ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_VARIANT_TOOLTIP: ".ﺕﺍﺰﯿﻬﺠﺗ ﮥﻧﻮﮔ ﻦﯾﺍ ﻪﺑ §Yﺺﯿﺼﺨﺗ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_RESEARCH_TOOLTIP: ".ﯼﺭﻭﺎﻨﻓ ﻦﯾﺍ ﻪﺑ §Yﺺﯿﺼﺨﺗ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_LIST_WINDOW_UNASSIGN_DESIGN_TEAM_TOOLTIP: ".ﺡﺮﻃ ﻦﯾﺍ ﺯﺍ §Rﺺﯿﺼﺨﺗ ﻮﻐﻟ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_LIST_WINDOW_UNASSIGN_MANUFACTURER_TOOLTIP: ".ﺪﯿﻟﻮﺗ ﻂﺧ ﻦﯾﺍ ﺯﺍ §Rﺺﯿﺼﺨﺗ ﻮﻐﻟ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+
+INDUSTRIAL_ORG_LIST_WINDOW_FILTER_CATEGORY_TANK: "ﺎﻫﮏﻧﺎﺗ"
+INDUSTRIAL_ORG_LIST_WINDOW_FILTER_CATEGORY_SHIP: "ﺎﻫﯽﺘﺸﮐ"
+INDUSTRIAL_ORG_LIST_WINDOW_FILTER_CATEGORY_PLANE: "ﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+INDUSTRIAL_ORG_LIST_WINDOW_FILTER_CATEGORY_MATERIEL: "ﺕﺍﻭﺩﺍ ﻭ ﺕﺍﺰﯿﻬﺠﺗ"
+INDUSTRIAL_ORG_LIST_WINDOW_FILTER_CATEGORY_TOOLTIP: "$CATEGORY|Y$ ﯼﺍﺮﺑ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ ﻂﻘﻓ ﺶﯾﺎﻤﻧ"
+INDUSTRIAL_ORG_POLITICAL_SCREEN_OPEN_ROSTER_WITH_FILTER: "§Gِﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ ﺶﯾﺎﻤﻧ ﯼﺍﺮﺑ§!\n§Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§! $CATEGORY|Y$"
+
+INDUSTRIAL_ORG_LIST_WINDOW_FILTER_CAN_UNLOCK_TOOLTIP: "ﺯﺎﯿﺘﻣﺍ ﯼﺍﺭﺍﺩ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ ﻂﻘﻓ ﺶﯾﺎﻤﻧ\n ﻩﺩﺎﻔﺘﺳﺍ ﻞﺑﺎﻗ ﯽﮔﮋﯾﻭ"
+
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIERS: "ﺎﻫﻪﺼﺨﺸﻣ"
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIERS_TOTAL: "ﻉﻮﻤﺠﻣ: $VALUE$"
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIERS_BASE: "  ﻪﯾﺎﭘ: $VALUE$"
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIERS_FROM_TRAITS: "  ﯽﺸﻣﻂﺧ ﻭ ﺎﻫﯽﮔﮋﯾﻭ ﺯﺍ: $VALUE$"
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIERS_FROM_COUNTRY: "  ﺭﻮﺸﮐ ﺯﺍ: $VALUE$"
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIERS_VALUE: "$VALUE$"
+INDUSTRIAL_ORG_DETAIL_MIO_FUND_GAIN_MODIFIER_VALUE: "$VALUE|+=0%$"
+INDUSTRIAL_ORG_DETAIL_EQUIPMENT_BONUSES: "ﺕﺍﺰﯿﻬﺠﺗ ﯼﺎﻫﺵﺍﺩﺎﭘ"
+INDUSTRIAL_ORG_DETAIL_INITIAL_TRAIT_BONUSES: "ﻪﯿﻟﻭﺍ ﯽﮔﮋﯾﻭ"
+INDUSTRIAL_ORG_DETAIL_TRAIT_POINTS: "ﯽﮔﮋﯾﻭ ﯼﺎﻫﺯﺎﯿﺘﻣﺍ: $VALUE|H$"
+INDUSTRIAL_ORG_DETAIL_TRAIT_POINTS_DELAYED: "ﯼﺍﺮﺑ ﺎﻫﯽﮔﮋﯾﻭ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ ﯽﮔﮋﯾﻭ ﯼﺎﻫﺯﺎﯿﺘﻣﺍ\nﻦﯾﺍ .ﺪﻧﻭﺭﯽﻣ ﺭﺎﮐ ﻪﺑ ﺎﻤﺷ §Yﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ§!\nﻖﯾﺮﻃ ﺯﺍ §Yﻪﺟﺩﻮﺑ§! ﯽﻓﺎﮐ ﺭﺍﺪﻘﻣ ﯼﺭﻭﺁﻊﻤﺟ ﺎﺑ ﺎﻫﺯﺎﯿﺘﻣﺍ\n§Yﺪﯿﻟﻮﺗ ﻂﺧ§Y ﮏﯾ ﻪﺑ ﻦﺘﻓﺎﯾ ﺺﯿﺼﺨﺗ ﺎﯾ §!ﺶﻫﻭﮋﭘ§! ﻞﯿﻤﮑﺗ\n.ﺪﻨﯾﺁﯽﻣ ﺖﺳﺩ ﻪﺑ"
+INDUSTRIAL_ORG_DETAIL_RESEARCH_BONUS: "ﺶﻫﻭﮋﭘ ﺵﺍﺩﺎﭘ: $VALUE|0%$"
+INDUSTRIAL_ORG_DETAIL_TASK_CAPACITY: "ﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ: $VALUE|0%$"
+INDUSTRIAL_ORG_DETAIL_MIO_MODIFIER_ITEM: "$NAME$: $VALUE$"
+INDUSTRIAL_ORG_DETAIL_MIO_INITIAL_TRAIT_ITEM: "$NAME|Y$"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_HEADER: "§Yﻪﺟﺩﻮﺑ§!"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_VALUES: "$VALUE|H0$ / $LIMIT|H0$ ($PERCENT|0%$)"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_VALUES_DELAYED: "ﺭﺩ §Yﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ§Y ﺖﻓﺮﺸﯿﭘ ﮤﺪﻨﻫﺩﻥﺎﺸﻧ §!ﻪﺟﺩﻮﺑ§!\nﮏﯾ ،ﺶﯾﺍﺰﻓﺍ ﺯﺍ ﺲﭘ .ﺖﺳﺍ §Yﻩﺯﺍﺪﻧﺍ§! ﺶﯾﺍﺰﻓﺍ ﯼﺎﺘﺳﺍﺭ\nﻥﺁ ﺯﺍ ﺪﯿﻧﺍﻮﺗﯽﻣ ﻪﮐ ﺪﯿﻨﮐﯽﻣ ﺖﻓﺎﯾﺭﺩ ﯽﮔﮋﯾﻭ ﺯﺎﯿﺘﻣﺍ\n.ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﯽﮔﮋﯾﻭ ﮏﯾ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_FROM_PRODUCING: ":ﺪﯿﻟﻮﺗ ﻝﺎﺣ ﺭﺩ"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_PER_PROD_LINE: "(ﺯﻭﺭ/ﻪﺟﺩﻮﺑ $FUNDS|+2$) $EQUIPMENT_NAME|Y$"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_FROM_RESEARCHING: ":ﺶﻫﻭﮋﭘ ﻝﺎﺣ ﺭﺩ"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_FUNDS_PER_RESEARCH_SLOT: "(ﺯﻭﺭ $DAYS|Y$ ﻑﺮﻇ ﻪﺟﺩﻮﺑ $FUNDS|+0$) $TECH_NAME|Y$"
+INDUSTRIAL_ORG_DETAIL_TOOLTIP_DESIGN_TEAM_CHANGE_COST_DELAYED: "ﻪﺑ ﺍﺭ §Yﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ§! ﻪﮐ ﯽﻣﺎﮕﻨﻫ\nﮥﻨﯾﺰﻫ ﺎﻤﺷ ﯼﺍﺮﺑ ،ﺪﯿﻨﮐﯽﻣ ﻪﻓﺎﺿﺍ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺎﻫﻪﻧﻮﮔ\nﻦﯾﺍ ،ﺕﺍﺰﯿﻬﺠﺗ ﻉﻮﻧ ﻪﺑ ﻪﺘﺴﺑ .ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ §Yﻪﺑﺮﺠﺗ§!\nﮥﺑﺮﺠﺗ £GFX_navy_experience ،ﯽﻨﯿﻣﺯ ﯼﻭﺮﯿﻧ ﮥﺑﺮﺠﺗ £GFX_army_experience ﻞﻣﺎﺷ ﻪﻨﯾﺰﻫ\nﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﮥﺑﺮﺠﺗ £GFX_air_experience ﺎﯾ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ"
+
+INDUSTRIAL_ORGANIZATION_TOOLTIP_NAME: "$NAME|H$"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_EQUIPMENT_WILL_GET: ":ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ $EQUIPMENT|H$"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_TASK_CAPACITY: "ﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ: $USED|Y0$/$TOTAL|Y0$"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_REFIT_CAPACITY: "§R ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﺎﻬﻨﺗ ﯽﺘﻌﻨﺻ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ ﻦﯾﺍ§!\nﺩﺪﺠﻣ ﺰﯿﻬﺠﺗ ﻂﺧ $TOTAL$ ﻉﻮﻤﺠﻣ ﺯﺍ ﻂﺧ $NUM$§R\n§R.ﺪﺑﺎﯾ ﺺﯿﺼﺨﺗ§! §!"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_CANT_ASSIGN_TASK_CAPACITY: "ﻝﺎﺣ ﺭﺩ ،ﺩﻮﺧ §Yﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ§R ﻒﻘﺳ §!ﻪﺑ ﻥﺪﯿﺳﺭ§! ﺎﺑ ﺎﻫﻥﺁ\n.ﺪﻨﺑﺎﯾ ﺹﺎﺼﺘﺧﺍ ﯼﺮﺘﺸﯿﺑ ﻒﯾﺎﻇﻭ ﻪﺑ ﺪﻨﻧﺍﻮﺗﯽﻤﻧ ﺮﺿﺎﺣ"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_SIZE: "ﻩﺯﺍﺪﻧﺍ: $SIZE|Y0$ ($PERCENT|Y%0$)"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_SIZE_DELAYED: "ﺮﻈﻧ ﺯﺍ ﺎﻤﺷ §Yﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ§! ﻪﮐ ﺭﺎﺑ ﺮﻫ\nﺖﺳﺩ ﻪﺑ ﯽﮔﮋﯾﻭ ﺯﺎﯿﺘﻣﺍ ﮏﯾ ،ﺪﺑﺎﯾﯽﻣ ﺎﻘﺗﺭﺍ §Yﻩﺯﺍﺪﻧﺍ§!\nﺍﺭ ﯽﮔﮋﯾﻭ ﮏﯾ ﺪﯿﻧﺍﻮﺗﯽﻣ ﻥﺁ ﺎﺑ ﻪﮐ ﺪﯾﺭﻭﺁﯽﻣ\n.ﺪﯿﻨﮐ ﺯﺎﺑ"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_COST: " :ﻪﻨﯾﺰﻫ"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_RESEARCH_BONUS: "ﺶﻫﻭﮋﭘ ﺵﺍﺩﺎﭘ: $VALUE|0%+=$"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_GAINED_FUNDS_PROD_LINE: "ﻩﺪﺷﺪﯿﻟﻮﺗ §Hِﯽﺘﻌﻨﺻ ﺖﯿﻓﺮﻇ§!/$VALUE|+2$ :ﻪﺟﺩﻮﺑ"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_MAX_FUNDS_PROD_LINE: ").ﺯﻭﺭ ﺭﺩ $MAX|Y0$ ﺮﺜﮐﺍﺪﺣ)"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_GAINED_FUNDS_DESIGNER: "ﻪﺟﺩﻮﺑ: $VALUE|+0$"
+INDUSTRIAL_ORGANIZATION_TOOLTIP_GAINED_FUNDS_RESEARCH: "(ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ) $VALUE|+0$ :ﻪﺟﺩﻮﺑ"
+
+INDUSTRIAL_ORG_TOOLTIP_HEADER: "§Yﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ§!"
+INDUSTRIAL_ORG_MANUFACTURER: "ﯽﺘﻌﻨﺻ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+INDUSTRIAL_ORG_DESIGN_TEAM: "ﯽﺣﺍﺮﻃ ﻢﯿﺗ"
+INDUSTRIAL_ORG_MANUFACTURER_TOOLTIP_NAME: "$NAME|H$"
+INDUSTRIAL_ORG_TOOLTIP_CLICK_TO_ASSIGN: ".ﺺﯿﺼﺨﺗ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_TOOLTIP_CLICK_TO_CHANGE: ".ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_TOOLTIP_RIGHT_CLICK_TO_UNASSIGN: ".§Rﻑﺬﺣ§G ﯼﺍﺮﺑ §!ﮏﯿﻠﮐﺖﺳﺍﺭ§!"
+INDUSTRIAL_ORG_TOOLTIP_UPGRADE_ALREADY_ASSIGNED_MIO_HEADER: "§Yﺎﻫﯽﮔﮋﯾﻭ ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺑ ﺎﻘﺗﺭﺍ§!"
+INDUSTRIAL_ORG_TOOLTIP_UPGRADE_ALREADY_ASSIGNED_MIO: "ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺗ ﺪﯿﻨﮐ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺍﺭ ﺩﻮﺧ ﺕﺍﺰﯿﻬﺠﺗ\n.ﺩﻮﺷ ﻝﺎﻤﻋﺍ ﺎﻫﻥﺁ ﯼﻭﺭ §Yﯽﺣﺍﺮﻃ ﻢﯿﺗ§! ﯼﺎﻫﯽﮔﮋﯾﻭ"
+INDUSTRIAL_ORG_TOOLTIP_UPGRADE_ALREADY_ASSIGNED_MIO_CREATE_VARIANT: ".ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﺎﺠﯾﺍ ﺪﯾﺪﺟ ﻝﺪﻣ ﮏﯾ ﺭﺎﮐ ﻦﯾﺍ"
+INDUSTRIAL_ORG_TOOLTIP_UPGRADE_BONUS_DIFF: "ﺪﯾﺪﺟ ﻝﺪﻣ ﻪﺑ ﺍﺭ ﺩﺭﺍﻮﻣ ﻦﯾﺍ ،ﻥﺩﺍﺩ ﺎﻘﺗﺭﺍ\n:ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻪﻓﺎﺿﺍ"
+INDUSTRIAL_ORG_TOOLTIP_NO_UPGRADE_ALREADY_ASSIGNED_MIO: "ﻞﺑﺎﻗ ﺕﺍﺰﯿﻬﺠﺗ ﻦﯾﺍ ﯼﺍﺮﺑ ﻪﮐ ﯼﺪﯾﺪﺟ ﯽﮔﮋﯾﻭ ﭻﯿﻫ\n.ﺖﺴﯿﻧ ﺎﻘﺗﺭﺍ ﻪﺑ ﯼﺯﺎﯿﻧ .ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺪﺷﺎﺑ ﻝﺎﻤﻋﺍ"
+INDUSTRIAL_ORG_TOOLTIP_UPGRADE_ALREADY_ASSIGNED_MIO_DELAYED: "§Y ﻥﺎﻣﺯﺎﺳ§! ﮏﯾ ﺯﺍ ﯼﺮﺗﯽﻤﯾﺪﻗ ﮥﺨﺴﻧ ﺎﺑ ﻪﮐ ﯽﺗﺍﺰﯿﻬﺠﺗ\nﻩﺩﺍﺩ ﺎﻘﺗﺭﺍ ﺪﯾﺎﺑ ،ﺪﻧﺍﻩﺪﺷ ﻪﺘﺧﺎﺳ §Yﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ§!\nﯼﻭﺭ §Yﯽﺣﺍﺮﻃ ﻢﯿﺗ§! ﯼﺎﻫﯽﮔﮋﯾﻭ ﻦﯾﺮﺧﺁ ﺎﺗ ﺪﻧﻮﺷ\n.ﺩﺩﺮﮔ ﻝﺎﻤﻋﺍ ﺎﻫﻥﺁ"
+INDUSTRIAL_ORG_TOOLTIP_NO_RELEVANT_ORGANISATION: "ﺭﺩ ﺕﺍﺰﯿﻬﺠﺗ ﻉﻮﻧ ﻦﯾﺍ ﻪﺑ ﺺﯿﺼﺨﺗ ﯼﺍﺮﺑ ﯽﻧﺎﻣﺯﺎﺳ ﺎﻤﺷ\n.§Rﺪﯾﺭﺍﺪﻧ§! ﺭﺎﯿﺘﺧﺍ"
+INDUSTRIAL_ORG_TOOLTIP_IS_LICENSED: "§Rﺪﻨﺘﺴﯿﻧ ﻂﯾﺍﺮﺷ ﺪﺟﺍﻭ ﺲﻧﺎﺴﯿﻟ ﺖﺤﺗ ﺕﺍﺰﯿﻬﺠﺗ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_NAME: "$NAME|H$"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_LIMIT_TYPE: ":$TYPE|H$ ﯼﺍﺮﺑ ﻂﻘﻓ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ALL_TYPES: "$TYPES|H$:"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_ASSIGN_TO_TECH: ":ﯼﺭﻭﺎﻨﻓ ﮏﯾ ﻪﺑ ﺺﯿﺼﺨﺗ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_ASSIGN_TO_VARIANT: ":ﺕﺍﺰﯿﻬﺠﺗ ﻝﺪﻣ ﮏﯾ ﻪﺑ ﺺﯿﺼﺨﺗ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_ASSIGN_TO_PRODUCTION_LINE: ":ﺪﯿﻟﻮﺗ ﻂﺧ ﮏﯾ ﻪﺑ ﺺﯿﺼﺨﺗ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_TECH_CANCELLED: ":ﻪﺘﻓﺎﯾﺺﯿﺼﺨﺗ ﯼﺭﻭﺎﻨﻓ ﻮﻐﻟ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_TECH_COMPLETED: ":ﻪﺘﻓﺎﯾﺺﯿﺼﺨﺗ ﯼﺭﻭﺎﻨﻓ ﻞﯿﻤﮑﺗ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_UNASSIGN_FROM_PRODUCTION_LINE: ":ﺪﯿﻟﻮﺗ ﻂﺧ ﮏﯾ ﺯﺍ ﺺﯿﺼﺨﺗ ﻮﻐﻟ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_COST: "ﯽﮔﮋﯾﻭ ﺯﺎﯿﺘﻣﺍ §Y1§! :ﻪﻨﯾﺰﻫ"
+
+DESIGN_TEAM_RESEARCH_BONUS_GOOD: "$NAME$: $VALUE|G=0%$"
+DESIGN_TEAM_RESEARCH_BONUS_BAD: "$NAME$: $VALUE|R=0%$"
+
+INDUSTRIAL_ORG_AUTOGENERATED_TRAIT_DEFAULT_NAME: "ﺎﻘﺗﺭﺍ"
+
+INDUSTRIAL_ORG_TASK_COUNT: "$NUM_ASSIGNED$ / $CAPACITY$"
+INDUSTRIAL_ORG_TASK_CAPACITY_TITLE: "§Hﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ§!"
+INDUSTRIAL_ORG_TASK_CAPACITY_DESC: "ﺖﯿﻓﺮﻇ: $NUM_ASSIGNED|H$/$CAPACITY|H$"
+INDUSTRIAL_ORG_TASK_PRODUCTION_LINE_DESC: "ﺪﯿﻟﻮﺗ ﻝﺎﺣ ﺭﺩ: $EQUIPMENT|H$"
+INDUSTRIAL_ORG_TASK_RESEARCH_DESC: "ﺶﻫﻭﮋﭘ ﻝﺎﺣ ﺭﺩ: $RESEARCH|H$"
+INDUSTRIAL_ORG_TASK_REFIT_DESC: "ﯼﺯﺎﺳﻮﻧ ﻝﺎﺣ ﺭﺩ: $NAME|H$"
+INDUSTRIAL_ORG_TASK_NOT_ASSIGNED: ".ﺖﺳﺍ ﻪﺘﻓﺎﯿﻧ ﺹﺎﺼﺘﺧﺍ ﯼﺍﻪﻔﯿﻇﻭ ﭻﯿﻫ ﻪﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ"
+INDUSTRIAL_ORG_TASK_HELP: "ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ ﮏﯾ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺮﮕﻧﺎﯿﺑ ﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ\n§Hﺶﻫﻭﮋﭘ ﻩﺎﮕﯾﺎﺟ§! ﺩﺍﺪﻌﺗ ﻪﭼ ﻪﺑ ﺮﺜﮐﺍﺪﺣ ﺪﻧﺍﻮﺗﯽﻣ ﯽﻣﺎﻈﻧ\n.ﺪﺑﺎﯾ ﺹﺎﺼﺘﺧﺍ §Hﺪﯿﻟﻮﺗ ﻂﺧ§! ﺎﯾ"
+
+INDUSTRIAL_ORG_EMPTY_PRODUCE: "§Hﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ§! ﻥﻭﺪﺑ ﺪﯿﻟﻮﺗ"
+INDUSTRIAL_ORG_EMPTY_REFIT: "§Hﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ§! ﻥﻭﺪﺑ ﯼﺯﺎﺳﻮﻧ"
+INDUSTRIAL_ORG_EMPTY_RESEARCH: "§Hﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ§! ﻥﻭﺪﺑ ﺶﻫﻭﮋﭘ"
+INDUSTRIAL_ORG_EMPTY_GENERIC: "§Hﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ§! ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻡﺪﻋ"
+
+INDUSTRIAL_ORG_RESEARCH_TOOLTIP: "ﺶﻫﻭﮋﭘ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_RESEARCH_TOOLTIP_MIO: "ﺶﻫﻭﮋﭘ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ§!\nﻥﺎﻣﺯﺎﺳ ﻥﻭﺪﺑ ﺶﻫﻭﮋﭘ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ + Shift§!\nﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ"
+INDUSTRIAL_ORG_RESEARCH_TOOLTIP_MIO_ALREADY_ASSIGNED: "ﺶﻫﻭﮋﭘ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ§!\n$ORG|H$ ﺎﺑ ﺶﻫﻭﮋﭘ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ + Shift§!"
+INDUSTRIAL_ORG_DELAYED_TOOLTIP_PRODUCE: "ﺪﯿﻟﻮﺗ ﺯﺎﻏﺁ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ§!\nﻥﺎﻣﺯﺎﺳ ﻥﻭﺪﺑ ﺪﯿﻟﻮﺗ ﯼﺍﺮﺑ §Gﮏﯿﻠﮐ + Shift§!\nﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ"
+
+INDUSTRIAL_ORG_PP_GENERATION_COST: "$ORGANIZATION_NAME$: $VALUE|2+=$"
+
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_TITLE: "ﯽﮔﮋﯾﻭ ﻞﯿﻤﮑﺗ"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_DESC: "$TRAIT|Y$ ﯽﮔﮋﯾﻭ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n؟ﺪﯿﻨﮐ ﻞﯿﻤﮑﺗ $INDUSTRIAL_ORG|Y$ ﺭﺩ ﺍﺭ\n\nﻪﻨﯾﺰﻫ §Rﯽﮔﮋﯾﻭ ﺯﺎﯿﺘﻣﺍ 1§! ،ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﻞﯿﻤﮑﺗ\n.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS: "ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺑ ﺕﺍﺰﯿﻬﺠﺗ ﻝﺪﻣ $VALUE|H0$ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ\n$XPCOST$ ﯼﺍﺯﺍ ﻪﺑ §Yﯽﺣﺍﺮﻃ ﻢﯿﺗ (ﯼﺎﻫ)ﯽﮔﮋﯾﻭ§!"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_NO_COST: "ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺑ ﺕﺍﺰﯿﻬﺠﺗ ﻝﺪﻣ $VALUE|H0$ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ\n§Yﯽﺣﺍﺮﻃ ﻢﯿﺗ (ﯼﺎﻫ)ﯽﮔﮋﯾﻭ§!"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_NO_UPGRADE_VARIANTS: "§g ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺑ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺎﻫﻝﺪﻣ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ§!\n§Yﯽﺣﺍﺮﻃ ﻢﯿﺗ (ﯼﺎﻫ)ﯽﮔﮋﯾﻭ§g§!§!"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_HEADER: "§Y(ﺎﻫ)ﯽﮔﮋﯾﻭ ﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺑ ﺎﻘﺗﺭﺍ§!\nﻦﯾﺮﺗﺪﯾﺪﺟ ﺎﺗ ﺪﯿﻨﮐ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺍﺭ ﺩﻮﺧ ﺕﺍﺰﯿﻬﺠﺗ\nﻦﯾﺍ .ﺩﻮﺷ ﻝﺎﻤﻋﺍ ﺎﻫﻥﺁ ﯼﻭﺭ §Yﯽﺣﺍﺮﻃ ﻢﯿﺗ (ﯼﺎﻫ)ﯽﮔﮋﯾﻭ§!\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﺎﺠﯾﺍ ﺪﯾﺪﺟ ﻝﺪﻣ ﮏﯾ ﺭﺎﮐ"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_NO_VARIANTS: "§g ﻦﯾﺍ ﺮﯿﺛﺄﺗ ﺖﺤﺗ ﯽﺗﺍﺰﯿﻬﺠﺗ ﻝﺪﻣ ﭻﯿﻫ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ§!\n§g.ﺖﺴﯿﻧ ﺎﻘﺗﺭﺍ ﻪﺑ ﯼﺯﺎﯿﻧ .ﺖﺳﺍ ﻪﺘﻓﺮﮕﻧ ﺭﺍﺮﻗ ﯽﮔﮋﯾﻭ§!"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_CANT_AFFORD: "ﺮﯿﺛﺄﺗ ﺖﺤﺗ ﯼﺎﻫﻝﺪﻣ ﯼﺎﻘﺗﺭﺍ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﮥﺑﺮﺠﺗ§R\n§R.ﺪﯾﺭﺍﺪﻧ§! §!"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_COST: "ﻪﻨﯾﺰﻫ: $XPCOST$"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_COST_ENTRY: "- $VARIANT|H$: $XPCOST$"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_DELAYED: "§Y ﻥﺎﻣﺯﺎﺳ§! ﮏﯾ ﺯﺍ ﯼﺮﺗﯽﻤﯾﺪﻗ ﮥﺨﺴﻧ ﺎﺑ ﻪﮐ ﯽﺗﺍﺰﯿﻬﺠﺗ\nﻩﺩﺍﺩ ﺎﻘﺗﺭﺍ ﺪﯾﺎﺑ ،ﺪﻧﺍﻩﺪﺷ ﻪﺘﺧﺎﺳ §Yﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ§!\nﯼﻭﺭ §Yﯽﺣﺍﺮﻃ ﻢﯿﺗ ﯼﺎﻫﯽﮔﮋﯾﻭ§! ﻦﯾﺮﺧﺁ ﺎﺗ ﺪﻧﻮﺷ\n.ﺩﺩﺮﮔ ﻝﺎﻤﻋﺍ ﺎﻫﻥﺁ"
+INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_NOT_VALID_ANYMORE_TOOLTIP: "§Rﺖﺴﯿﻧ ﺮﺒﺘﻌﻣ ﺮﮕﯾﺩ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ§!"
+
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_UNLOCK_: "§Yﯽﮔﮋﯾﻭ ﻞﯿﻤﮑﺗ§G ﯼﺍﺮﺑ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ADD_TO_QUEUE_UNLOCK: "§Yﻞﯿﻤﮑﺗ ﻒﺻ ﻪﺑ ﯽﮔﮋﯾﻭ ﻥﺩﻭﺰﻓﺍ§G ﯼﺍﺮﺑ §!ﮏﯿﻠﮐ + Shift§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_REMOVE_FROM_QUEUE_UNLOCK: "§Yﻞﯿﻤﮑﺗ ﻒﺻ ﺯﺍ ﯽﮔﮋﯾﻭ ﻑﺬﺣ§G ﯼﺍﺮﺑ §!ﮏﯿﻠﮐ + Shift§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_NOT_ENOUGH_FUNDS: "§R ﻪﺑ ﺺﯿﺼﺨﺗ ﻖﯾﺮﻃ ﺯﺍ ﻪﺟﺩﻮﺑ ﺐﺴﮐ ﺎﺑ ﺎﻬﻨﺗ ﺎﻫﯽﮔﮋﯾﻭ§!\n§R.ﺪﻨﺘﺴﻫ ﻞﯿﻤﮑﺗ ﻞﺑﺎﻗ ﺪﯿﻟﻮﺗ ﺎﯾ ﺶﻫﻭﮋﭘ ﻁﻮﻄﺧ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ORGANIZATION_AVAILABLE: "§Gﺖﺳﺍ ﺱﺮﺘﺳﺩﺭﺩ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ORGANIZATION_NOT_AVAILABLE: "§Rﺖﺴﯿﻧ ﺱﺮﺘﺳﺩﺭﺩ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_TRAIT_AVAILABLE: "§Gﺖﺳﺍ ﺱﺮﺘﺳﺩﺭﺩ ﯽﮔﮋﯾﻭ ﻦﯾﺍ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_TRAIT_NOT_AVAILABLE: "§Rﺖﺴﯿﻧ ﺱﺮﺘﺳﺩﺭﺩ ﯽﮔﮋﯾﻭ ﻦﯾﺍ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_PARENT_NOT_UNLOCKED: "§Rﺖﺳﺍ ﻩﺪﺸﻧ ﻞﯿﻤﮑﺗ ﺯﻮﻨﻫ ﺩﺭﻮﻣ ﻦﯾﺍ ﺪﻟﺍﻭ ﯽﮔﮋﯾﻭ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_MUTUALLY_EXCLUSIVE_ALREADY_UNLOCKED: "§R ﻩﺪﺷﻞﯿﻤﮑﺗ ﯼﺎﻫﯽﮔﮋﯾﻭ ﺯﺍ ﯽﮑﯾ ﺎﺑ ﯽﮔﮋﯾﻭ ﻦﯾﺍ§!\n§Rﺖﺳﺍ ﻊﻤﺠﻟﺍﺔﻌﻧﺎﻣ§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_PICK_CENTRAL_TREE: "ﺎﯾ ﺏﺎﺨﺘﻧﺍ ﺍﺭ §Yﺺﺼﺨﺗ§! ﮏﯾ ،ﺎﻫﯽﮔﮋﯾﻭ ﮤﺪﻫﺎﺸﻣ ﯼﺍﺮﺑ\nﺪﯿﻨﮐ ﺶﯾﺎﻤﻧﺶﯿﭘ"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ON_COMPLETE: ":ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ"
+
+INDUSTRIAL_ORG_POLICY_BUTTON: "ﺎﻫﯽﺸﻣﻂﺧ"
+INDUSTRIAL_ORG_POLICY_WINDOW_INSTRUCTION: "ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ §Yﯽﺸﻣﻂﺧ§! ﮏﯾ"
+INDUSTRIAL_ORG_POLICY_ATTACH_POLICY_POPUP_TITLE: "ﯽﺸﻣﻂﺧ ﻕﺎﺼﻟﺍ"
+INDUSTRIAL_ORG_POLICY_ATTACH_POLICY_POPUP_DESC: "$POLICY|Y$ ﯽﺸﻣﻂﺧ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n؟ﺪﯿﻨﮐ ﻕﺎﺼﻟﺍ $INDUSTRIAL_ORG|Y$ ﻪﺑ ﺍﺭ"
+INDUSTRIAL_ORG_POLICY_UNATTACH_POLICY_POPUP_TITLE: "ﯽﺸﻣﻂﺧ ﻑﺬﺣ"
+INDUSTRIAL_ORG_POLICY_UNATTACH_POLICY_POPUP_DESC: "$POLICY|Y$ ﯽﺸﻣﻂﺧ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n؟ﺪﯿﻨﮐ ﻑﺬﺣ $INDUSTRIAL_ORG|Y$ ﺯﺍ ﺍﺭ"
+INDUSTRIAL_ORG_POLICY_SWAP_POLICY_POPUP_TITLE: "ﯽﺸﻣﻂﺧ ﺮﯿﯿﻐﺗ"
+INDUSTRIAL_ORG_POLICY_SWAP_POLICY_POPUP_DESC: "$OLDPOLICY|Y$ ﯽﺸﻣﻂﺧ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n$INDUSTRIAL_ORG|Y$ ﺭﺩ $NEWPOLICY|Y$ ﯽﺸﻣﻂﺧ ﺎﺑ ﺍﺭ\n؟ﺪﯿﻨﮐ ﻦﯾﺰﮕﯾﺎﺟ"
+INDUSTRIAL_ORG_POLICY_POPUP_COST_DESC: "ﺩﻮﺑ ﺪﻫﺍﻮﺧ $VALUE|H$ £GFX_pol_power_icon ﻥﺁ ﮥﻨﯾﺰﻫ"
+INDUSTRIAL_ORG_POLICY_COOLDOWN: "ﺮﯿﯿﻐﺗ ﻪﺑ ﺭﺩﺎﻗ ﺯﻭﺭ $VALUE|H$ ﺕﺪﻣ ﻪﺑ\n.ﺩﻮﺑ ﺪﯿﻫﺍﻮﺨﻧ ﯽﺸﻣﻂﺧ"
+INDUSTRIAL_ORG_POLICY_AVAILABLE: "§Gﺖﺳﺍ ﺱﺮﺘﺳﺩﺭﺩ ﯽﺸﻣﻂﺧ ﻦﯾﺍ§!"
+INDUSTRIAL_ORG_POLICY_NOT_AVAILABLE: "§Rﺖﺴﯿﻧ ﺱﺮﺘﺳﺩﺭﺩ ﯽﺸﻣﻂﺧ ﻦﯾﺍ§!"
+INDUSTRIAL_ORG_POLICY_IN_COOLDOWN: "§Rﺖﺴﯿﻧ ﺮﯿﯿﻐﺗ ﻞﺑﺎﻗ ﺮﮕﯾﺩ ﺯﻭﺭ $NBDAYS$ ﺎﺗ ﯽﺸﻣﻂﺧ§!"
+INDUSTRIAL_ORG_POLICY_NOT_ENOUGH_PP: "§Rﺖﺳﺍ ﺯﺎﯿﻧ $NBPOWER$ ﻪﺑ ﯽﺸﻣﻂﺧ ﻕﺎﺼﻟﺍ ﯼﺍﺮﺑ§!"
+INDUSTRIAL_ORG_POLICY_ON_ATTACH: " :ﻕﺎﺼﻟﺍ ﻡﺎﮕﻨﻫ"
+INDUSTRIAL_ORG_POLICY_ON_REMOVE: " :ﻑﺬﺣ ﻡﺎﮕﻨﻫ"
+same_as_mio: "ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ ﺕﺍﺰﯿﻬﺠﺗ ﯽﻣﺎﻤﺗ"
+INDUSTRIAL_ORG_POLICY_COST: "§Yﻪﻨﯾﺰﻫ§!: £GFX_pol_power_icon $VALUE|H$"
+INDUSTRIAL_ORG_POLICY_CLICK_TO_ATTACH: "§Y!ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ ﻪﺑ ﻕﺎﺼﻟﺍ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_POLICY_CLICK_TO_UNATTACH: "§Y!ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ ﺯﺍ ﻥﺩﺮﮐ ﺍﺪﺟ§G ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_POLICY_WINDOW_INSTRUCTION_TT: "§Yﯽﺸﻣﻂﺧ§G ﮏﯾ ﺏﺎﺨﺘﻧﺍ ﯼﺍﺮﺑ ﺪﯿﻨﮐ §!ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_POLICY_TOOLTIP_HEADER: "§Yﺎﻫﯽﺸﻣﻂﺧ§!"
+INDUSTRIAL_ORG_POLICY_TOOLTIP_POLICY_NAME: "$NAME|Y$"
+INDUSTRIAL_ORG_POLICY_TOOLTIP_NO_POLICY_AVAILABLE: "ﺖﺴﯿﻧ ﺱﺮﺘﺳﺩﺭﺩ §Yﯼﺍﯽﺸﻣﻂﺧ§! ﭻﯿﻫ"
+INDUSTRIAL_ORG_POLICY_TOOLTIP_NO_POLICY_SELECTED: "ﺖﺳﺍ ﻩﺪﺸﻧ ﺏﺎﺨﺘﻧﺍ §Yﯼﺍﯽﺸﻣﻂﺧ§! ﭻﯿﻫ"
+INDUSTRIAL_ORG_POLICY_TOOLTIP_CANT_CHANGE: "$NUMBER|Y$ ﺎﺗ ﺍﺭ ﺩﻮﺧ §Yﯽﺸﻣﻂﺧ§R §!ﺪﯿﻧﺍﻮﺗﯽﻤﻧ§! ﺎﻤﺷ\nﺪﯿﻫﺩ ﺮﯿﯿﻐﺗ ﺯﻭﺭ"
+INDUSTRIAL_ORG_POLICY_DESCRIPTION_TT: "ﮏﻤﮐ ﺎﻤﺷ §Yﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ§! ﻪﺑ ﺎﻫﯽﺸﻣﻂﺧ\nﺎﯾ ﺶﻫﻭﮋﭘ ﺯﺍ ﯽﺻﺎﺧ ﯼﺎﻫﻪﺒﻨﺟ ﺭﺩ ﺎﺗ ﺪﻨﻨﮐﯽﻣ\n.ﺪﺑﺎﯾ ﺺﺼﺨﺗ ﺪﯿﻟﻮﺗ"
+INDUSTRIAL_ORG_POLICY_DESCRIPTION_COOLDOWN_TT: "ﻥﺎﮑﻣﺍ ﺯﻭﺭ $NUMBER|Y$ ﺎﺗ ،§Yﯽﺸﻣﻂﺧ§! ﮏﯾ ﺏﺎﺨﺘﻧﺍ ﺯﺍ ﺲﭘ\nﺖﺷﺍﺩ ﺪﻫﺍﻮﺨﻧ ﺩﻮﺟﻭ ﻥﺁ ﺮﯿﯿﻐﺗ"
+
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_NOT_MATCHING_CONTEXT: "§R .ﺩﺭﺍﺪﻧ ﺖﻘﺑﺎﻄﻣ ﺕﺍﺰﯿﻬﺠﺗ ﻉﻮﻧ ﻦﯾﺍ ﺎﺑ§! $TYPE|Y$\n§R.ﺪﺷ ﺪﻨﻫﺍﻮﺨﻧ ﻝﺎﻤﻋﺍ ﻩﺪﺷﻞﯿﻤﮑﺗ ﯼﺎﻫﯽﮔﮋﯾﻭ§!"
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_NO_EQUIPMENT_IN_CONTEXT: "§R ،ﺪﻨﮐﯽﻤﻧ ﺯﺎﺑ ﺍﺭ ﯼﺪﯾﺪﺟ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺭﻭﺎﻨﻓ ﻦﯾﺍ§!\n§R.ﺪﺷ ﺪﻨﻫﺍﻮﺨﻧ ﻝﺎﻤﻋﺍ ﻩﺪﺷﻞﯿﻤﮑﺗ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻦﯾﺍﺮﺑﺎﻨﺑ§!"
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_DESIGN_TEAM_BONUSES: "ﺕﺍﺰﯿﻬﺠﺗ ﯼﺎﻫﻪﻧﻮﮔ ﯼﺍﺮﺑ ﺎﻫﺵﺍﺩﺎﭘ§Y: §!"
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_MANUFACTURER_BONUSES: "ﺪﯿﻟﻮﺗ ﻁﻮﻄﺧ ﯼﺍﺮﺑ ﺎﻫﺵﺍﺩﺎﭘ§Y: §!"
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_AFFECTED_EQUIPMENT: "ﺮﯿﺛﺄﺗﺖﺤﺗ ﺕﺍﺰﯿﻬﺠﺗ§Y: §!"
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_LIMIT_TYPE: ":$TYPE|H$ ﯼﺍﺮﺑ ﻂﻘﻓ"
+INDUSTRIAL_ORG_EQUIPMENT_HEADER_LIMIT_TYPE_ALSO: ":$TYPE|H$ ﯼﺍﺮﺑ ﻂﻘﻓ ﻦﯿﻨﭽﻤﻫ"
+
+INDUSTRIAL_ORG_AVAILABLE_TOOLTIP_TITLE: ":ﻖﺒﻄﻨﻣ §Yِﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ§!"
+INDUSTRIAL_ORG_AVAILABLE_TOOLTIP_ITEM: " - $NAME|H$"
+INDUSTRIAL_ORG_AVAILABLE_TOOLTIP_ITEM_WITH_CAPACITY: "ﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ) :$INDUSTRIAL_ORG_AVAILABLE_TOOLTIP_ITEM$: $TASKS|Y$/$CAPACITY|Y$)"
+INDUSTRIAL_ORG_AVAILABLE_TOOLTIP_ITEM_WITH_CAPACITY_FULL: "ﻒﯾﺎﻇﻭ ﺖﯿﻓﺮﻇ) :$INDUSTRIAL_ORG_AVAILABLE_TOOLTIP_ITEM$: $TASKS|R$/$CAPACITY|R$)"
+INDUSTRIAL_ORG_AVAILABLE_MIOS: "$TOTAL|H$"
+
+INDUSTRIAL_ORG_TOOLTIP_PRODUCTION_TASK_INFO: "§Y ﻥﺎﻣﺯﺎﺳ§! ﮏﯾ ﻪﺑ ﺪﯿﻟﻮﺗ ﻂﺧ ﮥﻔﯿﻇﻭ ﺹﺎﺼﺘﺧﺍ\nﻂﺧ ﻥﺁ ﺮﺑ ﺍﺭ ﺪﯿﻟﻮﺗ ﯼﺎﻫﺵﺍﺩﺎﭘ ،§Yﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ§!\n.ﺪﻨﮐﯽﻣ ﻝﺎﻤﻋﺍ"
+INDUSTRIAL_ORG_TOOLTIP_RESEARCH_TASK_INFO: "،§Yﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ§! ﮏﯾ ﻪﺑ ﯽﺸﻫﻭﮋﭘ ﮥﻔﯿﻇﻭ ﺹﺎﺼﺘﺧﺍ\nﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﺪﻫﺩﯽﻣ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﺶﻫﻭﮋﭘ ﺖﻋﺮﺳ\n.ﺪﻨﮐ ﻝﺎﻤﻋﺍ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺍﺮﺑ ﯼﺍﻩﮋﯾﻭ ﯼﺎﻫﺵﺍﺩﺎﭘ"
+
+
+###################################################################################################
+#### Content localization
+###################################################################################################
+
+### Just for testing
+my_custom_mio: "ﻦﻣ ﯽﺷﺭﺎﻔﺳ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ"
+FRA_my_custom_mio: "ﻦﻣ ﯽﺻﺎﺼﺘﺧﺍ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ"
+my_custom_mio_custom_1: "ﻦﻣ ﭗﭼ ﺖﻤﺳ ﻻﺎﺑ ﯽﮔﮋﯾﻭ"
+FRA_my_custom_mio_custom_1: "ﻦﻣ ﭗﭼ ﺖﻤﺳ ﻻﺎﺑ ﯽﮔﮋﯾﻭ"
+my_custom_mio_initial_trait: "ﻪﯿﻟﻭﺍ ﯽﮔﮋﯾﻭ"
+FRA_my_custom_mio_initial_trait: "ﻪﯿﻟﻭﺍ ﯽﮔﮋﯾﻭ"
+### end of testing stuff
+
+
+
+########  #######  ##     ## #### ########  ##     ## ######## ##    ## ########     ######   ########   #######  ##     ## ########   ######  
+##       ##     ## ##     ##  ##  ##     ## ###   ### ##       ###   ##    ##       ##    ##  ##     ## ##     ## ##     ## ##     ## ##    ## 
+##       ##     ## ##     ##  ##  ##     ## #### #### ##       ####  ##    ##       ##        ##     ## ##     ## ##     ## ##     ## ##       
+######   ##     ## ##     ##  ##  ########  ## ### ## ######   ## ## ##    ##       ##   #### ########  ##     ## ##     ## ########   ######  
+##       ##  ## ## ##     ##  ##  ##        ##     ## ##       ##  ####    ##       ##    ##  ##   ##   ##     ## ##     ## ##              ## 
+##       ##    ##  ##     ##  ##  ##        ##     ## ##       ##   ###    ##       ##    ##  ##    ##  ##     ## ##     ## ##        ##    ## 
+########  ##### ##  #######  #### ##        ##     ## ######## ##    ##    ##        ######   ##     ##  #######   #######  ##         ######  
+
+mio_cat_eq_all_light_tank: "ﮏﺒﺳ ﮏﻧﺎﺗ ﺕﺍﺰﯿﻬﺠﺗ ﯽﻣﺎﻤﺗ"
+mio_cat_eq_all_medium_tank: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﺕﺍﺰﯿﻬﺠﺗ ﯽﻣﺎﻤﺗ"
+mio_cat_eq_all_heavy_tank: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗ ﺕﺍﺰﯿﻬﺠﺗ ﯽﻣﺎﻤﺗ"
+mio_cat_eq_all_tank_destroyers: "ﮏﻧﺎﺗ ﯽﭼﺭﺎﮑﺷ ﺕﺍﺰﯿﻬﺠﺗ ﯽﻣﺎﻤﺗ"
+mio_cat_eq_all_tanks: "ﮏﻧﺎﺗ ﺕﺍﺰﯿﻬﺠﺗ ﯽﻣﺎﻤﺗ"
+mio_cat_eq_all_carrier: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ ﻡﺎﻤﺗ"
+mio_cat_eq_all_cruiser: "ﺎﻫﻭﺎﻧﻡﺯﺭ ﻡﺎﻤﺗ"
+mio_cat_eq_all_destroyer: "ﺎﻫﻦﮑﺷﻭﺎﻧ ﻡﺎﻤﺗ"
+mio_cat_eq_all_battleship: "ﺎﻫﻭﺎﻧﺩﺮﺒﻧ ﻡﺎﻤﺗ"
+mio_cat_eq_all_ships_no_convoys: "ﯽﮕﻨﺟ ﯼﺎﻫﯽﺘﺸﮐ ﻡﺎﻤﺗ"
+mio_cat_eq_all_small_plane: "ﻦﯿﺸﻧﻭﺎﻧ ﻭ ﮏﭼﻮﮐ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻡﺎﻤﺗ"
+mio_cat_eq_all_medium_plane: "ﻂﺳﻮﺘﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻡﺎﻤﺗ"
+mio_cat_eq_all_large_plane: "ﮒﺭﺰﺑ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻡﺎﻤﺗ"
+mio_cat_eq_only_light_fighter: "ﻦﯿﺸﻧﻭﺎﻧ ﮤﺪﻨﮕﻨﺟ ﻭ ﻩﺪﻨﮕﻨﺟ"
+mio_cat_eq_only_light_fighter_no_cv: "ﻩﺪﻨﮕﻨﺟ"
+mio_cat_eq_only_light_fighter_and_CAS_no_cv: "ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ ﻭ ﻩﺪﻨﮕﻨﺟ"
+mio_cat_eq_only_tactical_bomber: "ﯽﮑﯿﺘﮐﺎﺗ ﻦﮑﻓﺍﺐﻤﺑ"
+mio_cat_eq_only_strategic_bomber: "ﯼﺩﺮﺒﻫﺍﺭ ﻦﮑﻓﺍﺐﻤﺑ"
+mio_cat_eq_all_cv_aircraft: "ﻦﯿﺸﻧﻭﺎﻧ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻡﺎﻤﺗ"
+mio_cat_eq_all_artillery: "ﻪﻧﺎﺨﭘﻮﺗ ﺕﺍﺰﯿﻬﺠﺗ ﻡﺎﻤﺗ"
+mio_cat_eq_all_infantry_and_support_equipment: "ﯽﻧﺎﺒﯿﺘﺸﭘ ﻭ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ ﻡﺎﻤﺗ"
+
+
+##     ## ########    ###    ########  ######## ########   ######  
+##     ## ##         ## ##   ##     ## ##       ##     ## ##    ## 
+##     ## ##        ##   ##  ##     ## ##       ##     ## ##       
+######### ######   ##     ## ##     ## ######   ########   ######  
+##     ## ##       ######### ##     ## ##       ##   ##         ## 
+##     ## ##       ##     ## ##     ## ##       ##    ##  ##    ## 
+##     ## ######## ##     ## ########  ######## ##     ##  ######  
+
+#######################
+##### MIO HEADERS #####
+#######################
+mio_header_light_tank_department: "ﮏﺒﺳ ﮏﻧﺎﺗ ﺶﺨﺑ"
+mio_header_medium_tank_department: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﺶﺨﺑ"
+mio_header_heavy_tank_department: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗ ﺶﺨﺑ"
+mio_header_production_department: "ﺪﯿﻟﻮﺗ ﺶﺨﺑ"
+mio_header_design_department: "ﯽﺣﺍﺮﻃ ﺶﺨﺑ"
+mio_header_operational_department: "ﺕﺎﯿﻠﻤﻋ ﺶﺨﺑ"
+mio_header_engines_department: "ﺎﻫﺭﻮﺗﻮﻣ ﺶﺨﺑ"
+mio_header_armor: "ﻩﺭﺯ"
+mio_header_systems: "ﺎﻫﻪﻧﺎﻣﺎﺳ"
+mio_header_support: "ﯽﻧﺎﺒﯿﺘﺸﭘ"
+mio_header_weapons: "ﺕﺎﺤﯿﻠﺴﺗ"
+mio_header_chassis: "ﯽﺳﺎﺷ"
+mio_header_design_and_production: "ﺪﯿﻟﻮﺗ ﻭ ﯽﺣﺍﺮﻃ"
+mio_header_production: "ﺪﯿﻟﻮﺗ"
+mio_header_design: "ﯽﺣﺍﺮﻃ"
+mio_header_mechanical_design: "ﯽﮑﯿﻧﺎﮑﻣ ﯽﺣﺍﺮﻃ"
+mio_header_armament_and_ammunition: "ﺕﺎﻤﻬﻣ ﻭ ﺕﺎﺤﯿﻠﺴﺗ"
+mio_header_engines: "ﺎﻫﺭﻮﺗﻮﻣ"
+mio_header_wings: "ﺎﻫﻝﺎﺑ"
+mio_header_engine_and_suspension: "ﻖﯿﻠﻌﺗ ﻢﺘﺴﯿﺳ ﻭ ﺭﻮﺗﻮﻣ"
+mio_header_armament: "ﺕﺎﺤﯿﻠﺴﺗ"
+mio_header_armor_and_armaments: "ﺕﺎﺤﯿﻠﺴﺗ ﻭ ﻩﺭﺯ"
+mio_header_engine_and_drive_system: "ﺕﺭﺪﻗ ﻝﺎﻘﺘﻧﺍ ﮥﻧﺎﻣﺎﺳ ﻭ ﺭﻮﺗﻮﻣ"
+mio_header_guns_and_turret: "ﮏﺟﺮﺑ ﻭ ﺎﻫﭖﻮﺗ"
+mio_header_tank_construction: "ﮏﻧﺎﺗ ﺖﺧﺎﺳ"
+mio_header_equipment_and_specialization: "ﯼﺯﺎﺳﯽﺼﺼﺨﺗ ﻭ ﺕﺍﺰﯿﻬﺠﺗ"
+mio_header_long_range_focus: "ﺪﻨﻠﺑ ﺩﺮﺑ ﺮﺑ ﺰﮐﺮﻤﺗ"
+mio_header_stealth_focus: "ﯼﺭﺎﮐﻥﺎﻬﻨﭘ ﺮﺑ ﺰﮐﺮﻤﺗ"
+mio_header_supremacy_focus: "ﯼﺮﺗﺮﺑ ﺮﺑ ﺰﮐﺮﻤﺗ"
+mio_header_high_speed_focus: "ﻻﺎﺑ ﺖﻋﺮﺳ ﺮﺑ ﺰﮐﺮﻤﺗ"
+mio_header_trains: "ﺎﻫﺭﺎﻄﻗ"
+mio_header_fighter_aircraft: "ﻩﺪﻨﮕﻨﺟ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+mio_header_bomber_aircraft: "ﻦﮑﻓﺍﺐﻤﺑ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+mio_header_naval_aircraft: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+mio_header_light_aircraft: "ﮏﺒﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+mio_header_medium_aircraft: "ﻂﺳﻮﺘﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+mio_header_motorized: "ﻩﺰﯾﺭﻮﺗﻮﻣ"
+mio_header_mechanized: "ﻩﺰﯿﻧﺎﮑﻣ"
+mio_header_anti_tank: "ﮏﻧﺎﺗﺪﺿ"
+mio_header_protection: "ﺖﻇﺎﻔﺣ"
+mio_header_specialization: "ﯼﺯﺎﺳﯽﺼﺼﺨﺗ"
+mio_header_light_assault_gun_department: "ﮏﺒﺳ ﯽﻤﺟﺎﻬﺗ ﭖﻮﺗ ﺶﺨﺑ"
+mio_header_armored_cars: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ"
+mio_header_medium_assault_gun_department: "ﻂﺳﻮﺘﻣ ﯽﻤﺟﺎﻬﺗ ﭖﻮﺗ ﺶﺨﺑ"
+mio_header_heavy_assault_gun_department: "ﻦﯿﮕﻨﺳ ﯽﻤﺟﺎﻬﺗ ﯼﺎﻫﭖﻮﺗ ﺶﺨﺑ"
+mio_header_helicopter_construction: "ﺩﺮﮕﻟﺎﺑ ﺖﺧﺎﺳ"
+mio_header_single_rotor: "ﺭﻮﺗﻭﺭﮏﺗ"
+mio_header_tandem_rotor: "ﯽﻟﺍﻮﺘﻣ ﺭﻮﺗﻭﺭ"
+
+
+
+
+########   #######  ##       ####  ######  #### ########  ######  
+##     ## ##     ## ##        ##  ##    ##  ##  ##       ##    ## 
+##     ## ##     ## ##        ##  ##        ##  ##       ##       
+########  ##     ## ##        ##  ##        ##  ######    ######  
+##        ##     ## ##        ##  ##        ##  ##             ## 
+##        ##     ## ##        ##  ##    ##  ##  ##       ##    ## 
+##         #######  ######## ####  ######  #### ########  ######  
+
+
+ mio_policy_general_ruthless_contracts: "ﻪﻧﺎﻤﺣﺭﯽﺑ ﯼﺎﻫﺩﺍﺩﺭﺍﺮﻗ"
+ mio_policy_general_assembly_line_optimisers: "ﮊﺎﺘﻧﻮﻣ ﻂﺧ ﻥﺍﺯﺎﺳﻪﻨﯿﻬﺑ"
+ mio_policy_general_vertical_integration: "ﯼﺩﻮﻤﻋ ﻡﺎﻏﺩﺍ"
+ mio_policy_general_mechanical_genius: "ﯽﮑﯿﻧﺎﮑﻣ ﻍﻮﺒﻧ"
+ mio_policy_general_experimental_development_teams: "ﯽﺸﯾﺎﻣﺯﺁ ﮥﻌﺳﻮﺗ ﯼﺎﻫﻢﯿﺗ"
+
+ mio_policy_land_armor_welding_specialists: "ﻩﺭﺯ ﯼﺭﺎﮑﺷﻮﺟ ﻥﺎﺼﺼﺨﺘﻣ"
+ mio_policy_land_casting_specialists: "ﯼﺮﮔﻪﺘﺨﯾﺭ ﻥﺎﺼﺼﺨﺘﻣ"
+ mio_policy_land_heavy_gantry_cranes: "ﻦﯿﮕﻨﺳ ﯼﺍﻩﺯﺍﻭﺭﺩ ﯼﺎﻫﻞﯿﻘﺛﺮﺟ"
+ mio_policy_land_factory_applied_camouflage: "ﯼﺍﻪﻧﺎﺧﺭﺎﮐ ﺭﺎﺘﺘﺳﺍ"
+ mio_policy_land_cutting_corners: "ﺎﻫﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﺯﺍ ﻦﺘﺳﺎﮐ"
+
+ mio_policy_air_perfect_finish: "ﺺﻘﻧﯽﺑ ﺖﺧﺍﺩﺮﭘ"
+ mio_policy_air_heavy_gantry_cranes: "ﻦﯿﮕﻨﺳ ﯼﺍﻩﺯﺍﻭﺭﺩ ﯼﺎﻫﻞﯿﻘﺛﺮﺟ"
+ mio_policy_air_propulsion_experimenters: "ﻥﺍﺮﺸﯿﭘ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ ﻥﺍﺮﮔﺶﯾﺎﻣﺯﺁ"
+ mio_policy_air_wind_tunnel_pioneers: "ﺩﺎﺑ ﻞﻧﻮﺗ ﻥﺎﻣﺎﮕﺸﯿﭘ"
+ mio_policy_air_modular_assembly: "ﯼﺍﻪﻧﺎﻤﯿﭘ ﮊﺎﺘﻧﻮﻣ"
+
+ mio_policy_navy_welding_specialists: "ﯼﺭﺎﮑﺷﻮﺟ ﻥﺎﺼﺼﺨﺘﻣ"
+ mio_policy_navy_space_efficient_design: "ﺎﻀﻓ ﮥﻨﯿﻬﺑ ﯽﺣﺍﺮﻃ"
+ mio_policy_navy_stable_platforms: "ﺭﺍﺪﯾﺎﭘ ﮥﻧﺎﺨﭘﻮﺗ ﯼﺎﻫﻮﮑﺳ"
+ mio_policy_navy_great_sea_keeping: "ﯼﺩﺭﻮﻧﺎﯾﺭﺩ ﯽﻟﺎﻋ ﺖﯿﻠﺑﺎﻗ"
+ mio_policy_navy_coastal_battlefleet: "ﯽﻠﺣﺎﺳ ﯽﻣﺯﺭ ﻥﺎﮔﻭﺎﻧ"
+
+
+
+#   #  ##   ###  ##  ###       ##   ##  #  # #  # ### ###  ### ###  ## 
+## ## #  #    # #  # #  #     #  # #  # #  # ## #  #  #  #  #  #   #   
+# # # ####    # #  # ###      #    #  # #  # # ##  #  ###   #  ##   #  
+#   # #  # #  # #  # #  #     #  # #  # #  # #  #  #  #  #  #  #     # 
+#   # #  #  ##   ##  #  #      ##   ##   ##  #  #  #  #  # ### ### ##  
+
+###################
+####### USA #######
+###################
+
+### ORGANIZATIONS ### 
+ USA_marmon_herrington_organization: "$marmon_herrington$"
+ USA_chrysler_organization: "$chrysler$"
+ USA_army_ordnance_department_organization: "$army_ordnance_department$"
+
+ USA_norfolk_naval_yard_organization: "$norfolk_naval_yard$"
+ USA_electric_boat_company_organization: "$electric_boat_company$"
+ USA_brooklyn_naval_yard_organization: "$brooklyn_naval_yard$"
+ USA_newport_news_shipbuilding_organization: "$newport_news_shipbuilding$"
+
+ USA_north_american_aviation_organization: "$north_american_aviation$"
+ USA_lockheed_organization: "$lockheed$"
+ USA_douglas_aircraft_company_organization: "$douglas_aircraft_company$"
+ USA_boeing_organization: "$boeing$"
+ USA_grumman_organization: "$grumman$"
+
+ USA_springfield_armory_organization: "$springfield_armory$"
+ USA_ford_motor_company_organization: "$ford_motor_company$"
+ USA_rock_island_arsenal_organization: "$rock_island_arsenal$"
+ USA_sikorsky_organization: "ﯽﮑﺳﺭﻮﮑﯿﺳ ﯼﺩﺭﻮﻧﺍﻮﻫ ﺖﮐﺮﺷ"
+
+### TRAITS ###
+ USA_mio_trait_lockeed_aircraft: "ﺪﯿﻬﮐﻻ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ"
+ USA_mio_trait_medium_tank_organization: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﻥﺎﻣﺯﺎﺳ"
+ USA_mio_trait_mechanized_production: "ﻩﺰﯿﻧﺎﮑﻣ ﺪﯿﻟﻮﺗ"
+ USA_mio_trait_outsourced_engines: "ﻩﺪﺷﯼﺭﺎﭙﺳﻥﻭﺮﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ USA_mio_trait_strict_design_specifications: "ﻪﻧﺍﺮﯿﮔﺖﺨﺳ ﯽﺣﺍﺮﻃ ﺕﺎﺼﺨﺸﻣ"
+ USA_mio_trait_expanded_production_facilities: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﯼﺪﯿﻟﻮﺗ ﺕﺎﺴﯿﺳﺄﺗ"
+ USA_mio_trait_periscope_sights: "ﯽﭘﻮﮑﺴﯾﺮﭘ ﯼﻭﺭﻪﻧﺎﺸﻧ ﯼﺎﻫﻦﯿﺑﺭﻭﺩ"
+ USA_mio_trait_superfortress: "ﺱﺮﺗﺭﻮﻓﺮﭘﻮﺳ"
+ USA_mio_trait_smooth_finish: "ﯽﻠﻘﯿﺻ ﺖﺧﺍﺩﺮﭘ"
+ USA_mio_trait_jet_fighter_design: "ﺖﺟ ﮤﺪﻨﮕﻨﺟ ﯽﺣﺍﺮﻃ"
+ USA_mio_trait_remote_controlled_turrets: "ﺭﻭﺩ ﻩﺍﺭ ﺯﺍ ﻝﺮﺘﻨﮐ ﯼﺎﻫﮏﺟﺮﺑ"
+ USA_mio_trait_specialist_nose_configurations: "ﻪﻏﺎﻣﺩ ﯽﺼﺼﺨﺗ ﯼﺎﻫﯼﺪﻨﺑﺮﮑﯿﭘ"
+ USA_mio_trait_arsenal_of_democracy: "ﯽﺳﺍﺮﮐﻮﻣﺩ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ USA_mio_trait_shipyard_expansion: "ﯼﺯﺎﺳﯽﺘﺸﮐ ﮥﻧﺎﺧﺭﺎﮐ ﮥﻌﺳﻮﺗ"
+ USA_mio_trait_naval_station_norfolk: "ﮏﻓﺭﻮﻧ ﯽﯾﺎﯾﺭﺩ ﻩﺎﮕﯾﺎﭘ"
+ USA_mio_trait_gould_centrifugal_pump: "ﺪﻟﻮﮔ ﺰﮐﺮﻣ ﺯﺍ ﺰﯾﺮﮔ ﭗﻤﭘ"
+ USA_mio_trait_radar_experimentation: "ﺭﺍﺩﺍﺭ ﯽﺑﺮﺠﺗ ﺕﺎﻘﯿﻘﺤﺗ"
+ USA_mio_trait_the_can_do_shipyard: "«ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ» ﯼﺯﺎﺳﯽﺘﺸﮐ ﮥﻧﺎﺧﺭﺎﮐ"
+ USA_mio_trait_drydock_expansion: "ﮏﺸﺧ ﮥﭽﺿﻮﺣ ﮥﻌﺳﻮﺗ"
+ USA_mio_trait_north_carolina_shipbuilding_company: "ﯽﻟﺎﻤﺷ ﯼﺎﻨﯿﻟﻭﺭﺎﮐ ﯼﺯﺎﺳﯽﺘﺸﮐ ﺖﮐﺮﺷ"
+ USA_mio_trait_carrier_specialists: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﻥﺎﺼﺼﺨﺘﻣ"
+
+### INITIAL TRAITS ###
+USA_mio_trait_light_long_range_aircraft: "ﮏﺒﺳ ﺩﺮﺑﺭﻭﺩ ﯼﺎﻤﯿﭘﺍﻮﻫ"
+USA_mio_trait_medium_long_range_aircraft: "ﻂﺳﻮﺘﻣ ﺩﺮﺑﺭﻭﺩ ﯼﺎﻤﯿﭘﺍﻮﻫ"
+USA_mio_trait_light_aircraft_development: "ﮏﺒﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮥﻌﺳﻮﺗ"
+USA_mio_trait_mass_production_of_armor: "ﯽﻫﺭﺯ ﺕﺍﻭﺩﺍ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+USA_mio_trait_medium_tank_manufacturer: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+USA_mio_trait_dedicated_tank_factory: "ﮏﻧﺎﺗ ﯽﺻﺎﺼﺘﺧﺍ ﮥﻧﺎﺧﺭﺎﮐ"
+
+###################
+###### JAPAN ######
+###################
+
+### ORGANIZATIONS ### 
+ JAP_kure_naval_arsenal_organization: "$kure_naval_arsenal$"
+ JAP_yokosuka_naval_arsenal_organization: "$yokosuka_naval_arsenal$"
+ JAP_maizuru_naval_arsenal_organization: "$maizuru_naval_arsenal$"
+ JAP_sasebo_naval_arsenall_organization: "$sasebo_naval_arsenall$"
+
+ JAP_mitsubishi_organization: "$mitsubishi$"
+ JAP_aichi_organization: "$aichi$"
+ JAP_nakajima_organization: "$nakajima$"
+ JAP_yokosuka_organization: "$yokosuka$"
+ JAP_sasebo_naval_arsenal_organization: "$sasebo_naval_arsenal$"
+
+ JAP_kokura_arsenal_organization: "$kokura_arsenal$"
+ JAP_osaka_army_arsenal_artillery_organization: "$osaka_army_arsenal$"
+ JAP_nissan_organization: "$nissan$"
+ JAP_tokyo_automobile_industries_organization: "$tokyo_automobile_industries$"
+ JAP_isuzu_motors_organization: "$isuzu_motors$"
+ JAP_sagami_army_arsenal_organization: "$sagami_army_arsenal$"
+ JAP_nagoya_arsenal_organization: "$nagoya_arsenal$"
+ JAP_kayaba_industry_organization: "$kayaba_industry$"
+ JAP_kawanishi_aircraft_company_organization: "$kawanishi_aircraft_company$"
+ JAP_hikari_naval_arsenal_organization: "$hikari_naval_arsenal$"
+ JAP_mitsubishi_heavy_industries_organization: "$mitsubishi_heavy_industries$"
+ JAP_hitachi_arms_department_organization: "$hitachi_arms_department$"
+ JAP_osaka_army_arsenal_organization: "$osaka_army_arsenal$"
+ JAP_kawasaki_aircraft_industries_organization: "$kawasaki_aircraft_industries$"
+ JAP_mitsubishi_kobe_shipyard_organization: "$mitsubishi_kobe_shipyard$"
+ JAP_tachikawa_aircraft_company_organization: "$tachikawa_aircraft_company$"
+ JAP_kawasaki_dockyards_organization: "$kawasaki_dockyards$"
+ JAP_isuzu_motors: "ﺯﺭﻮﺗﻮﻣ ﻭﺯﻮﺴﯾﺍ"
+
+ JAP_kawasaki_dockyards_org_name: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﺖﯾﺭﻮﺤﻣ ﺎﺑ ﯽﯾﺍﺬﯾﺍ ﻥﺎﮔﻭﺎﻧ"
+
+### TRAITS ###
+
+ JAP_mio_trait_rapid_counterflooding_system: "ﻊﯾﺮﺳ ﻞﺑﺎﻘﺘﻣ ﯼﺮﯿﮔﺏﺁ ﮥﻧﺎﻣﺎﺳ"
+ JAP_generic_mio_trait_advanced_hydrodynamic_design: "ﯼﺯﺎﯿﭘ ﮥﻏﺎﻣﺩ"
+ JAP_mio_trait_enhanced_optics: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﮑﯿﺘﭘﺍ ﺕﺍﺰﯿﻬﺠﺗ"
+ JAP_mio_trait_armor_plating_to_hull_strength: "ﻪﻧﺪﺑ ﻡﺎﮑﺤﺘﺳﺍ ﺭﺩ ﺮﺛﺆﻣ ﯽﻫﺭﺯ ﺕﺎﺤﻔﺻ"
+ JAP_mio_trait_type_94_fire_control: "۹۴ ﭗﯾﺎﺗ ﯽﯾﺍﻮﻫﺪﺿ ﺶﺗﺁ ﺖﯾﺍﺪﻫ ﻩﺎﮕﺘﺳﺩ"
+ JAP_mio_trait_torpedo_reloads: "ﺭﺩﮊﺍ ﺩﺪﺠﻣ ﯼﺭﺍﺬﮔﺭﺎﺑ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ"
+ JAP_mio_trait_type_97_torpedo_control_director: "۹۷ ﭗﯾﺎﺗ ﺭﺩﮊﺍ ﺶﺗﺁ ﺖﯾﺍﺪﻫ ﮥﻧﺎﻣﺎﺳ"
+ JAP_mio_trait_high_pressure_boilers: "ﺭﺎﺸﻓﺮﭘ ﺭﺎﺨﺑ ﯼﺎﻫﮓﯾﺩ"
+ JAP_mio_trait_army_aircraft_manufacturer: "ﺶﺗﺭﺍ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻧﺯﺎﺳ"
+
+ JAP_mio_trait_unified_research_and_development: "ﻪﭼﺭﺎﭙﮑﯾ ﮥﻌﺳﻮﺗ ﻭ ﺶﻫﻭﮋﭘ"
+ JAP_mio_trait_unified_research_and_development_taken_flag: "$generic_has_already_completed_this_trait$"
+
+ JAP_mio_trait_type_91_aerial_torpedo_integration: "۹۱ ﭗﯾﺎﺗ ﮥﯾﺎﭘﺍﻮﻫ ﺭﺩﮊﺍ ﻡﺎﻏﺩﺍ"
+
+ JAP_mio_trait_foreign_research_and_development_cooperation: "ﻪﻌﺳﻮﺗ ﻭ ﺶﻫﻭﮋﭘ ﺭﺩ ﯽﺟﺭﺎﺧ ﯼﺭﺎﮑﻤﻫ"
+ JAP_mio_trait_foreign_research_and_development_cooperation_taken_flag: "$generic_has_already_completed_this_trait$"
+
+ JAP_mio_trait_strength_in_numbers: "ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ ﺭﺎﮑﺘﺑﺍ"
+ JAP_mio_trait_strength_in_numbers_taken_flag: "$generic_has_already_completed_this_trait$"
+
+ JAP_mio_trait_cooperation_with_kurogane: "ﻪﻧﺎﮔﻭﺭﻮﮐ ﻮﯿﮔﻮﮐ ﻮﯿﮐﻮﺗ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+
+ JAP_mio_trait_military_arsenal_trait: "ﺶﺗﺭﺍ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+
+ JAP_mio_trait_zaibatsu_production_capabilities_trait: "ﻮﺴﺗﺎﺒﯾﺍﺯ ﯼﺪﯿﻟﻮﺗ ﯼﺎﻫﯼﺪﻨﻤﻧﺍﻮﺗ"
+
+ JAP_mio_trait_naval_arsenal_trait: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+
+ JAP_mio_trait_special_government_contracts_mitsubishi_trait: "ﯽﺘﻟﻭﺩ ﮤﮋﯾﻭ ﯼﺎﻫﺩﺍﺩﺭﺍﺮﻗ"
+ JAP_mio_trait_special_government_contracts_taken_flag: "ﯽﺸﯿﺑﻮﺴﺘﯿﻣ ﻥﺎﻣﺯﺎﺳ ﮏﯾ ﺭﺩ ﺍﺭ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ﺶﯿﭘ ﺯﺍ \nﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺮﮕﯾﺩ"
+ mitsubishi_trait_will_not_be_available_in_other_organizations: "§R ﯽﺸﯿﺑﻮﺴﺘﯿﻣ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ ﺮﯾﺎﺳ ﺭﺩ ﺮﮕﯾﺩ ﯽﮔﮋﯾﻭ ﻦﯾﺍ§!\n.§Rﺩﻮﺑ ﺪﻫﺍﻮﺨﻧ ﺱﺮﺘﺳﺩ ﺭﺩ§!"
+
+ JAP_mio_trait_special_government_contracts_nissan_trait: "$JAP_mio_trait_special_government_contracts_mitsubishi_trait$"
+
+ JAP_mio_trait_special_government_contracts_nakajima_trait: "$JAP_mio_trait_special_government_contracts_mitsubishi_trait$"
+
+
+
+
+######################
+#### SOVIET UNION ####
+######################
+
+### ORGANIZATIONS ### 
+ SOV_mytishchy_machine_building_plant_organization: "$SOV_mytishchy_machine_building_plant$"
+ SOV_tupolev_design_bureau_organization: "$tupolev_design_bureau$"
+ SOV_morozov_design_bureau_organization: "$morozov_design_bureau$"
+ SOV_astrov_design_bureau_organization: "$astrov_design_bureau$"
+ SOV_okmo_organization: "$okmo$"
+ SOV_kirov_organization: "$SOV_kirov$"
+ SOV_nevskoye_design_bureau_organization: "$nevskoye_design_bureau$"
+ SOV_rubin_design_bureau_organization: "$SOV_rubin_design_bureau$"
+ SOV_black_sea_shipyard_organization: "$SOV_black_sea_shipyard$"
+ SOV_sevastopol_marine_plant_organization: "$SOV_sevastopol_marine_plant$"
+ SOV_mig_design_bureau_organization: "$mig_design_bureau$"
+ SOV_ilyushin_design_bureau_organization: "$ilyushin_design_bureau$"
+ SOV_yakovlev_design_bureau_organization: "$yakovlev_design_bureau$"
+ SOV_grabin_design_bureau_organization: "$grabin_design_bureau$"
+ SOV_tula_arms_plant_organization: "$tula_arms_plant$"
+ SOV_gaz_organization: "$gaz$"
+
+### TRAITS ###
+ SOV_mio_trait_gas_tank_protection: "ﺖﺧﻮﺳ ﻥﺰﺨﻣ ﺯﺍ ﺖﻇﺎﻔﺣ"
+ SOV_mio_trait_lightened_reduction_gear: "ﻩﺪﺷﯼﺯﺎﺳﮏﺒﺳ ﮤﺪﻨﻫﺎﮐ ﮤﺪﻧﺩﺥﺮﭼ"
+
+ SOV_merge_plant_no_174_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_plant_no_112_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_ural_heavy_machine_building_plant_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_plant_no_370_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_mariupol_plant_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_plant_no_28_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_plant_no_150_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_vef_plant_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_nkmz_plant_flag: "$generic_has_already_completed_this_trait$"
+ SOV_merge_magnitogorsk_metallurgical_plant_flag: "$generic_has_already_completed_this_trait$"
+
+
+########################
+#### UNITED KINGDOM ####
+########################
+
+### ORGANIZATIONS ###
+ ENG_harland_wolff_organization: "$harland_wolff$"
+ ENG_cammell_laird_organization: "$cammell_laird$"
+ ENG_yarrow_shipbuilders_organization: "$yarrow_shipbuilders$"
+ ENG_john_brown_organization: "$john_brown_company$"
+ ENG_supermarine_organization: "$supermarine$"
+ ENG_hawker_organization: "$hawker$"
+ ENG_de_havilland_organization: "$de_havilland$"
+ ENG_fairey_aviation_organization: "$fairey_aviation$"
+ ENG_rsaf_enfield_organization: "$rsaf_enfield$"
+ ENG_vauxhall_organization: "$vauxhall$"
+ ENG_royal_arsenal_organization: "$royal_arsenal$"
+ ENG_vickers_armstrong_eng_organization: "$vickers_armstrong_eng$"
+ ENG_avro_organization: "$avro$"
+
+### TRAITS ###
+ ENG_mio_trait_flared_bow: "ﻩﺪﻣﺁﺮﺑ ﮥﻨﯿﺳ"
+ ENG_mio_trait_super_charges: "ﺕﺭﺪﻗﺮﭘ ﯼﺎﻫﺝﺮﺧ"
+ ENG_mio_trait_seaplane_origins: "ﻦﯿﺸﻧﺏﺁ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺭﺩ ﻪﺸﯾﺭ"
+ ENG_mio_trait_elliptical_wings: "ﯼﻮﻀﯿﺑ ﯼﺎﻫﻝﺎﺑ"
+ ENG_mio_trait_supercharger: "ﺭﮊﺭﺎﺷﺮﭘﻮﺳ"
+ ENG_mio_trait_piat: "PIAT"
+ ENG_mio_trait_sten_submachine_guns: "ﻦﺘﺳﺍ ﯽﺘﺳﺩ ﯼﺎﻫﻞﺴﻠﺴﻣ"
+ ENG_mio_trait_expanded_turret_capacity: "ﮏﺟﺮﺑ ﺶﯾﺎﺠﻨﮔ ﺶﯾﺍﺰﻓﺍ"
+ ENG_mio_trait_expanded_production_facilities: "ﺪﯿﻟﻮﺗ ﺕﺎﺴﯿﺳﺄﺗ ﮥﻌﺳﻮﺗ"
+
+
+################
+#### FRANCE ####
+################
+
+### ORGANIZATIONS ###
+ FRA_panhard_organization: "$FRA_panhard$"
+ FRA_renault_organization: "$renault_fra$"
+ FRA_hotchkiss_organization: "$FRA_hotchkiss$"
+ FRA_apx_organization: "$FRA_APX$"
+ FRA_amx_organization: "$FRA_AMX$"
+
+ FRA_somua_organization: "$somua$"
+ FRA_mas_organization: "$mas$"
+ FRA_schneider_organization: "$schneider$"
+
+ FRA_morane_saulnier_organization: "$morane_saulnier$"
+ FRA_bloch_organization: "$bloch$"
+ FRA_amiot_organization: "$amiot$"
+ FRA_levasseur_organization: "$levasseur$"
+
+ FRA_fcm_organization: "$fcm$"
+ FRA_aeb_organization: "$aeb$"
+ FRA_acl_organization: "$acl$"
+ FRA_acf_organization: "$acf$"
+
+### TRAITS ###
+ FRA_mio_trait_light_tank_improvements: "ﮏﺒﺳ ﯼﺎﻫﮏﻧﺎﺗ"
+ FRA_mio_trait_medium_tank_improvements: "ﺩﺮﺒﻧ ﯼﺎﻫﮏﻧﺎﺗ"
+ FRA_mio_trait_automitrailleuses: "ﺭﺍﺩﺭﺎﺑﺮﯿﺗ ﯼﺎﻫﺵﻮﭘﻩﺭﺯ"
+ FRA_mio_trait_production_division: "AMX ﺪﯿﻟﻮﺗ ﺶﺨﺑ"
+ FRA_mio_trait_standardized_turrets: "APX ﯼﺎﻫﮏﺟﺮﺑ"
+ FRA_mio_trait_b1_bis_suspension: "bis B1 ﻖﯿﻠﻌﺗ ﻢﺘﺴﯿﺳ"
+ FRA_mio_trait_l_35: "L/35"
+
+
+#################
+#### GERMANY ####
+#################
+
+#### ORGANIZATIONS ####
+ GER_porsche_organization: "$porsche$"
+ GER_henschel_organization: "$henschel$"
+ GER_man_organization: "$GER_MAN$"
+ GER_daimler_benz_organization: "ﺰﻨﺑ-ﺮﻠﻤﯾﺍﺩ"
+ GER_alkett_organization: "$GER_alkett$"
+ GER_germaniawerft_organization: "$germaniawerft$"
+ GER_blohm_und_voss_organization: "$blohm_und_voss$"
+ GER_hdw_organization: "$GER_hdw$"
+ GER_deschimag_organization: "$GER_deschimag$"
+ GER_deutsche_werke_organization: "$GER_deutsche_werke$"
+ GER_kriegsmarinewerft_wilhelmshaven_organization: "$GER_kriegsmarinewerft_wilhelmshaven$"
+ GER_messerschmitt_organization: "$messerschmitt$"
+ GER_junkers_organization: "$junkers$"
+ GER_focke_wulf_organization: "$focke_wulf$"
+ GER_heinkel_organization: "$heinkel$"
+ GER_dornier_organization: "$dornier$"
+ GER_arado_flugzeugwerke_organization: "$GER_arado_flugzeugwerke$"
+ GER_fieseler_organization: "$GER_fieseler$"
+ GER_focke_achgelis_organization: "ﺲﯿﻠﮕﺧﺁ-ﻪﮐﻮﻓ"
+ GER_rheinmetall_organization: "$rheinmetall$"
+ GER_mauser_organization: "$mauser$"
+ GER_opel_organization: "$opel$"
+ GER_carl_walther_organization: "$GER_carl_walther$"
+ GER_auto_union_organization: "$GER_auto_union$"
+
+### TRAITS ###
+ GER_mio_trait_hotrolled_armor: "ﻡﺮﮔ ﺩﺭﻮﻧ ﻩﺭﺯ"
+ GER_mio_trait_multilayer_armour: "ﯽﻗﺎﺤﻟﺍ ﻩﺭﺯ"
+ GER_mio_trait_maintenance_first_design: "ﯼﺭﺍﺪﻬﮕﻧ ﻭ ﺮﯿﻤﻌﺗ ﺖﯾﻮﻟﻭﺍ ﺎﺑ ﯽﺣﺍﺮﻃ"
+ GER_mio_trait_fuselage_based_weapons: "ﻪﻧﺪﺑ ﺭﺩ ﺮﻘﺘﺴﻣ ﺕﺎﺤﯿﻠﺴﺗ"
+ GER_mio_trait_early_jet_engine_adopter: "ﺖﺟ ﺭﻮﺗﻮﻣ ﯼﺮﯿﮔﺭﺎﮐﻪﺑ ﺭﺩ ﻡﺎﮕﺸﯿﭘ"
+ GER_mio_trait_psychological_warfare: "ﯽﻧﺍﻭﺭ ﮓﻨﺟ"
+ GER_mio_trait_hoesch_facilities: "ﺶﺋﻮﻫ ﺕﺎﺴﯿﺳﺄﺗ"
+ GER_hoesch_facilities_trait_taken_flag: "$generic_has_already_completed_this_trait$"
+ GER_mio_trait_hamburger_flugzeugbau: "ﻮﺋﺎﺑﮏﯾﻮﺴﺗﮒﻮﻠﻓ ﺮﮔﺭﻮﺒﻣﺎﻫ"
+ GER_hamburger_flugzeugbau_trait_taken_flag: "$generic_has_already_completed_this_trait$"
+ GER_mio_trait_amerikabomber_learnings: "ﺮﺒﻣﻮﺑﺎﮑﯾﺮﻣﺍ ﺡﺮﻃ ﯼﺎﻫﺩﺭﻭﺎﺘﺳﺩ"
+ GER_mio_trait_ford_facilities: "ﺩﺭﻮﻓ ﺕﺎﺴﯿﺳﺄﺗ"
+ GER_mio_trait_efficiency_in_mass_production: "ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ ﺭﺩ ﯼﺭﻭﻩﺮﻬﺑ"
+ GER_mio_trait_continental_ag_tires: "ﮒ.ﺁ ﻝﺎﺘﻨﻨﯿﺘﻧﺎﮐ ﯼﺎﻫﺮﯾﺎﺗ"
+ GER_mio_trait_involve_porsche_in_special_projects: "ﻩﮋﯾﻭ ﯼﺎﻫﻩﮊﻭﺮﭘ ﺭﺩ ﻪﺷﺭﻮﭘ ﺖﮐﺭﺎﺸﻣ"
+ GER_mio_trait_involve_henschel_in_special_projects: "ﻩﮋﯾﻭ ﯼﺎﻫﻩﮊﻭﺮﭘ ﺭﺩ ﻞﺸﻨﻫ ﺖﮐﺭﺎﺸﻣ"
+ GER_mio_trait_steel_wheel_design: "ﯼﺩﻻﻮﻓﻡﺎﻤﺗ ﯼﺎﻫﺥﺮﭼ ﯽﺣﺍﺮﻃ"
+ GER_mio_trait_telescopic_sight: "ﯽﭘﻮﮑﺴﻠﺗ ﯼﻭﺭﻪﻧﺎﺸﻧ ﻦﯿﺑﺭﻭﺩ"
+ GER_mio_trait_technical_superiority: "ﯽﻨﻓ ﯼﺮﺗﺮﺑ"
+ GER_mio_trait_multi_role_tanks: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺎﻫﮏﻧﺎﺗ"
+ GER_mio_trait_anti_tank_specialization: "ﮏﻧﺎﺗﺪﺿ ﺭﺩ ﺺﺼﺨﺗ"
+ GER_mio_trait_unorthodox_transmission_design: "ﺕﺭﺪﻗ ﻝﺎﻘﺘﻧﺍ ﻢﺘﺴﯿﺳ ﻑﺭﺎﻌﺘﻣﺮﯿﻏ ﯽﺣﺍﺮﻃ"
+ GER_mio_trait_versatile_chassis: "ﻩﺭﺎﮐﺪﻨﭼ ﯽﺳﺎﺷ"
+ GER_mio_trait_tungsten_tipped_rounds: "ﯽﻨﺘﺴﮕﻨﺗ ﻪﺘﺴﻫ ﯼﺎﻫﻪﻟﻮﻠﮔ"
+ GER_mio_trait_history_of_battleships: "ﺎﻫﻭﺎﻧﺩﺮﺒﻧ ﮥﻨﯿﺸﯿﭘ"
+ GER_mio_trait_krupp_guns: "ﭖﻭﺮﮐ ﯼﺎﻫﭖﻮﺗ"
+ GER_mio_trait_h_class_battleships: "H ﺱﻼﮐ ﯼﺎﻫﻭﺎﻧﺩﺮﺒﻧ"
+ GER_mio_trait_heavy_raiders: "ﻦﯿﮕﻨﺳ ﻥﺎﻤﺟﺎﻬﻣ"
+ GER_mio_trait_o_class_battlecruisers: "O ﺱﻼﮐ ﯼﺎﻫﻭﺎﻧﻡﺯﺭ"
+ GER_mio_trait_u_boat_yards: "ﺕﻮﺑ-ﻮﯾ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻩﺎﮔﺭﺎﮐ"
+ GER_mio_trait_high_test_peroxide: "ﻆﯿﻠﻏ ﻥﮊﻭﺭﺪﯿﻫ ﺪﯿﺴﮐﺍﺮﭘ"
+ GER_mio_trait_ocean_u_boats: "ﺎﻤﯿﭘﺱﻮﻧﺎﯿﻗﺍ ﯼﺎﻫﺕﻮﺑ-ﻮﯾ"
+ GER_mio_trait_kilian_submarine_bunker: "ﻥﺎﯿﻠﯿﮐ ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﻩﺎﮕﻫﺎﻨﭘ"
+ GER_mio_trait_saddle_tanks: "ﯽﻨﯾﺯ ﻥﺯﺎﺨﻣ"
+ GER_mio_trait_excellent_diving_performance: "ﯼﺭﻭﻪﻃﻮﻏ ﺭﺩ ﯽﻟﺎﻋ ﺩﺮﮑﻠﻤﻋ"
+ GER_mio_trait_atlantic_raiders: "ﺲﻠﻃﺍ ﺱﻮﻧﺎﯿﻗﺍ ﻥﺎﻤﺟﺎﻬﻣ"
+ GER_mio_trait_krupp_contacts: "ﭖﻭﺮﮐ ﺎﺑ ﺕﺎﻃﺎﺒﺗﺭﺍ"
+ GER_mio_trait_armored_design: "ﯽﻫﺭﺯ ﯽﺣﺍﺮﻃ"
+ GER_mio_trait_shipyard_conglomerate: "ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺍﺮﻣﻮﻠﮕﻨﮐ"
+ GER_mio_trait_auxilliary_shipyard: "ﯽﮑﻤﮐ ﯼﺯﺎﺳﯽﺘﺸﮐ ﮥﻧﺎﺧﺭﺎﮐ"
+ GER_mio_trait_foreign_influences: "ﯽﺟﺭﺎﺧ ﺕﺍﺮﯿﺛﺄﺗ"
+ GER_mio_trait_raider_doctrine: "ﯽﯾﺎﯾﺭﺩ ﺩﺮﺒﺘﺳﺩ ﻦﯾﺮﺘﮐﺩ"
+ GER_mio_trait_fast_raiders: "ﻭﺭﺪﻨﺗ ﯼﺎﻫﻥﺯﺩﺮﺒﺘﺳﺩ"
+ GER_mio_trait_carrier_raiders: "ﻥﺯﺩﺮﺒﺘﺳﺩ ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ"
+ GER_mio_trait_historical_shipyard: "ﯽﺨﯾﺭﺎﺗ ﯼﺯﺎﺳﯽﺘﺸﮐ ﮥﻧﺎﺧﺭﺎﮐ"
+ GER_mio_trait_upgrade_panzerschiffs: "ﺵﻮﭘﻩﺭﺯ ﯼﺎﻫﯽﺘﺸﮐ ﯼﺎﻘﺗﺭﺍ"
+ GER_mio_trait_innovative_battleship_designs: "ﻭﺎﻧﺩﺮﺒﻧ ﮥﻧﺍﺭﻭﺁﻮﻧ ﯼﺎﻫﺡﺮﻃ"
+ GER_mio_trait_high_velocity_armament: "ﻻﺎﺑ ﮥﻧﺎﻫﺩ ﺖﻋﺮﺳ ﺎﺑ ﺕﺎﺤﯿﻠﺴﺗ"
+ GER_mio_trait_schachtellaufwerk: "ﮎﺭﻭﻑﻭﻻﻞﺘﺧﺎﺷ"
+ GER_mio_trait_mobility_design_philosophy: "ﮎﺮﺤﺗ ﺮﺑ ﯽﻨﺘﺒﻣ ﯽﺣﺍﺮﻃ ﮥﻔﺴﻠﻓ"
+ GER_mio_trait_panzerjager: "ﺮﮔﺎﯾﺮﺴﺘﻧﺎﭘ"
+ GER_mio_trait_armored_superstructure_specialist: "ﯽﻫﺭﺯ ﯼﺎﻨﺑﻭﺭ ﺺﺼﺨﺘﻣ"
+ GER_mio_trait_sturmhaubitze: "ﻩﺰﺘﯿﺑﻭﺎﻫﻡﺭﻮﺘﺷﺍ"
+ GER_mio_trait_90_degree_dives: "ﻪﺟﺭﺩ ۹۰ ﯼﺎﻫﻪﺟﺮﯿﺷ"
+ GER_mio_trait_long_nose_design: "ﻩﺪﯿﺸﮐ ﮥﻏﺎﻣﺩ ﯽﺣﺍﺮﻃ"
+ GER_mio_trait_work_horse_design_philosophy: "ﯼﺭﺎﮐ ﺐﺳﺍ ﯽﺣﺍﺮﻃ ﮥﻔﺴﻠﻓ"
+ GER_mio_trait_bomber_destroyer: "ﻦﮑﻓﺍﺐﻤﺑ ﯽﭼﺭﺎﮑﺷ"
+ GER_mio_trait_radial_engine: "ﯽﻋﺎﻌﺷ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ GER_mio_trait_doppel_blitz: "ﺲﺘﯿﻠﺑ-ﻞﭘﻭﺩ"
+ GER_mio_trait_advanced_night_equipment: "ﻪﻧﺎﺒﺷ ﺕﺎﯿﻠﻤﻋ ﮥﺘﻓﺮﺸﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ"
+ GER_mio_trait_stepless_cockpit: "ﻪﭼﺭﺎﭙﮑﯾ ﻦﯿﺑﺎﮐ"
+ GER_mio_trait_flying_boat_specialist: "ﻩﺪﻧﺮﭘ ﻖﯾﺎﻗ ﺺﺼﺨﺘﻣ"
+ GER_mio_trait_schnellbomber_doctrine: "ﻊﯾﺮﺳ ﻦﮑﻓﺍﺐﻤﺑ ﻦﯾﺮﺘﮐﺩ"
+ GER_mio_trait_jet_bomber_innovator: "ﺖﺟ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ ﺭﻭﺁﻮﻧ"
+ GER_mio_trait_dual_recoil_mechanism: "ﻪﻧﺎﮔﻭﺩ ﯽﻧﺯﺲﭘ ﺭﺎﮐﻭﺯﺎﺳ"
+ GER_mio_trait_versatile_carriage: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﭖﻮﺗ ﮥﺑﺍﺭﺍ"
+ GER_mio_trait_experienced_manufacturer: "ﻪﺑﺮﺠﺗﺎﺑ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ GER_mio_trait_export_models: "ﯽﺗﺍﺭﺩﺎﺻ ﯼﺎﻫﻝﺪﻣ"
+ GER_mio_trait_karabiner: "ﺮﻨﯿﺑﺍﺭﺎﮐ"
+ GER_mio_trait_sturmgewehr: "ﺭﻮﮔﻡﺭﻮﺘﺷﺍ"
+ GER_mio_trait_innovative_safety_features: "ﻪﻧﺍﺭﻭﺁﻮﻧ ﯽﻨﻤﯾﺍ ﯼﺎﻫﯽﮔﮋﯾﻭ"
+ GER_mio_trait_policiary_equipment: "ﺲﯿﻠﭘ ﺕﺍﺰﯿﻬﺠﺗ"
+ GER_mio_trait_improved_engines: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ GER_mio_trait_racing_pedigree: "ﯼﺍﻪﻘﺑﺎﺴﻣ ﮥﻨﯿﺸﯿﭘ"
+ GER_mio_trait_military_exclusivity: "ﯽﻣﺎﻈﻧ ﺭﺎﺼﺤﻧﺍ"
+ GER_mio_trait_schwerer_panzerspahwagen: "ﻦﮔﺍﻭﻪﭙﺷﺍﺮﺴﺘﻧﺎﭘ ﺭِﺭﻮﺷ"
+ GER_mio_trait_placeholder_helicopter: "ﯼﺩﻭﺯﻪﺑ ﺩﺮﮕﻟﺎﺑ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ ﺖﺧﺭﺩ\nﺪﺷ ﺪﻫﺍﻮﺧ ﻪﻓﺎﺿﺍ"
+ generic_mio_initial_trait_helicopter_designer: "ﺩﺮﮕﻟﺎﺑ ﮥﯿﻟﻭﺍ ﺡﺍﺮﻃ"
+ GER_mio_trait_aerodynamic_research_insitute: "ﮏﯿﻣﺎﻨﯾﺩﻭﺮﯾﺁ ﯼﺎﻫﺶﻫﻭﮋﭘ ﮥﺴﺳﺆﻣ ﮥﭼﺭﺎﭙﮑﯾ ﺶﺨﺑ"
+ GER_mio_trait_aerodynamic_research_insitute_taken_flag: "$generic_has_already_completed_this_trait$"
+
+
+
+###################
+###### ITALY ######
+###################
+
+#### ORGANIZATIONS ####
+ ITA_fiat_organization: "$fiat$"
+ ITA_crda_organization: "$crda$"
+ ITA_cantiere_oto_organization: "$ITA_cantiere_oto$"
+ ITA_navalmeccanica_organization: "$ITA_navalmeccanica$"
+ ITA_cantiere_navale_di_ancona_organization: "$ITA_cantiere_navale_di_ancona$"
+ ITA_cantieri_navali_tosi_organization: "$ITA_cantieri_navali_tosi$"
+ ITA_macchi_organization: "$macchi$"
+ ITA_savoia_marchetti_organization: "$savoia_marchetti$"
+ ITA_caproni_organization: "$caproni$"
+ ITA_piaggio_organization: "$piaggio$"
+ ITA_imam_organization: "$ITA_imam$"
+ ITA_crda_cant_organization: "$ITA_crda_cant$"
+ ITA_fiat_aviazione_organization: "$ITA_fiat_aviazione$"
+ ITA_beretta_organization: "$beretta$"
+ ITA_lancia_organization: "$lancia$"
+ ITA_breda_organization: "$breda$"
+ ITA_brescia_arsenal_organization: "$ITA_brescia_arsenal$"
+ ITA_officine_meccaniche_organization: "$ITA_officine_meccaniche$"
+
+### TRAITS ###
+ ITA_mio_trait_air_race_pedigree: "ﯽﯾﺍﻮﻫ ﺕﺎﻘﺑﺎﺴﻣ ﮥﻨﯿﺸﯿﭘ"
+ ITA_mio_trait_special_aerotorpedoes_unit: "ﯽﯾﺍﻮﻫ ﯼﺎﻫﺭﺩﮊﺍ ﮤﮋﯾﻭ ﻥﺎﮕﯾ"
+ ITA_mio_trait_remote_operated: "ﺭﻭﺩ ﻩﺍﺭ ﺯﺍ ﻝﺮﺘﻨﮐ"
+ ITA_mio_trait_high_altitude_fighter_development: "ﻻﺎﺑ ﻉﺎﻔﺗﺭﺍ ﮤﺪﻨﮕﻨﺟ ﮥﻌﺳﻮﺗ"
+ ITA_new_ricostruzione_industriale_motorized: "(ﻩﺰﯾﺭﻮﺗﻮﻣ) $ITA_new_ricostruzione_industriale$"
+ ITA_new_ricostruzione_industriale_mechanized: "(ﻩﺰﯿﻧﺎﮑﻣ) $ITA_new_ricostruzione_industriale$"
+ ITA_new_ricostruzione_industriale_train: "(ﺎﻫﺭﺎﻄﻗ) $ITA_new_ricostruzione_industriale$"
+
+
+###  ##   ##  ### ### #  # ### ###      ###  ##  ###      #   # ###  ##  ###  ##  ###  #   # 
+ #  #  # #    #    #  #  # #   #  #     #   #  # #  #     #   #  #  #  #  #  #  # #  #  # #  
+ #  #  # # ## ##   #  #### ##  ###      ##  #  # ###       # #   #  #     #  #  # ###    #   
+ #  #  # #  # #    #  #  # #   #  #     #   #  # #  #      # #   #  #  #  #  #  # #  #   #   
+ #   ##   ##  ###  #  #  # ### #  #     #    ##  #  #       #   ###  ##   #   ##  #  #   #   
+
+
+#####################
+#### NEW ZEALAND ####
+#####################
+
+### ORGANIZATIONS ###
+ NZL_port_chalmers_shipbuilding_organization: "$NZL_port_chalmers_shipbuilding$"
+ NZL_st_mary_bay_ship_organization: "$NZL_st_mary_bay_ship$"
+ NZL_nz_railways_organization: "$NZL_nz_railways$"
+ NZL_christchurch_workshops_organization: "$NZL_christchurch_workshops$"
+ NZL_charlton_mw_organization: "$NZL_charlton_mw$"
+
+
+###################
+#### AUSTRALIA ####
+###################
+
+### ORGANIZATIONS ###
+ AST_cockatoo_doe_organization: "$Cockatoo_doe$"
+ AST_evans_deakin_co_organization: "$evans_deakin_co$"
+ AST_new_south_wales_rc_organization: "$new_south_wales_rc$"
+ AST_lysaghts_works_organization: "$lysaghts_works$"
+ AST_lithgow_saf_organization: "$lithgow_saf$"
+ AST_com_aircraft_corporation_organization: "$AST_commonwealth_aircraft_corporation$"
+
+
+#####################
+#### BRITISH RAJ ####
+#####################
+
+### ORGANIZATIONS ###
+ RAJ_mazagon_dock_limited_organization: "$mazagon_dock_limited$"
+ RAJ_garden_reach_shipbuilders_organization: "$garden_reach_shipbuilders$"
+ RAJ_scindia_shipyard_organization: "$scindia_shipyard$"
+ RAJ_ishapore_rifle_factory_organization: "$ishapore_rifle_factory$"
+ RAJ_ordnance_factories_board_organization: "$ordnance_factories_board$"
+ RAJ_hindustan_aircraft_organization: "$hindustan_aircraft$"
+ RAJ_ordnance_factory_medak_organization: "ﮎﺪﻣ ﯼﺯﺎﺳﺕﺎﻤﻬﻣ ﮥﻧﺎﺧﺭﺎﮐ"
+ RAJ_mio_trait_ordnance_factory_kanpur_uttar_pradesh_art: "ﺭﻮﭘﻥﺎﮐ ﯼﺯﺎﺳﺕﺎﻤﻬﻣ ﮥﻧﺎﺧﺭﺎﮐ"
+ RAJ_mio_trait_ordnance_factory_kanpur_uttar_pradesh_inf: "$RAJ_mio_trait_ordnance_factory_kanpur_uttar_pradesh_art$"
+ mio_policy_RAJ_general_ordnance_factory_board: "ﯼﺯﺎﺳﺕﺎﻤﻬﻣ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ ﺖﺌﯿﻫ"
+ RAJ_mio_trait_chariot_of_victory: "ﯼﺯﻭﺮﯿﭘ ﮥﺑﺍﺭﺍ"
+ RAJ_mio_trait_apc_research_effort: "ﯽﻫﺭﺯ ﺮﺑﺮﻔﻧ ﯽﺗﺎﻘﯿﻘﺤﺗ ﺵﻼﺗ"
+ RAJ_supermarine_organization: "ﺪﻨﻫ ﮥﺒﻌﺷ - $supermarine$"
+ RAJ_vickers_armstrong_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﮓﻧﺍﺮﺘﺴﻣﺭﺁ ﺯﺮﮑﯾﻭ"
+ RAJ_vauxhall_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻝﻮﺴﮐﺍﻭ"
+ RAJ_harland_wolff_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻒﻟﻭ ﻭ ﺪﻨﻟﺭﺎﻫ"
+ RAJ_cammell_laird_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﺩﺮﯿﻟ ﻞﻤﮐ"
+ RAJ_yarrow_shipbuilders_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻭﺭﺎﯾ ﯼﺯﺎﺳﯽﺘﺸﮐ"
+ RAJ_john_brown_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻥﻭﺍﺮﺑ ﻥﺎﺟ"
+ RAJ_hawker_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﺮﮐﻭﺎﻫ"
+ RAJ_de_havilland_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﺪﻨﻠﯾﻭﺎﻫ ﯼﺩ"
+ RAJ_fairey_aviation_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﯼﺮﯿﻓ ﯼﺩﺭﻮﻧﺍﻮﻫ"
+ RAJ_avro_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻭﺭﻭﺁ"
+ RAJ_rsaf_enfield_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﺪﻠﯿﻔﻧﺍ RSAF"
+ RAJ_vauxhall_automotive_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻝﻮﺴﮐﺍﻭ ﯼﺯﺎﺳﻭﺭﺩﻮﺧ"
+ RAJ_royal_arsenal_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﻝﺎﻨﺳﺭﺁ ﻝﺎﯾﻭﺭ"
+ RAJ_crossley_motors_organization: "ﺪﻨﻫ ﺶﺨﺑ - ﺯﺭﻮﺗﻮﻣ ﯽﻠﺳﺍﺮﮐ"
+
+
+
+
+
+######################
+#### SOUTH AFRICA ####
+######################
+
+### ORGANIZATIONS ###
+ SAF_iscor_organization: "$iscor$"
+
+
+################
+#### CANADA ####
+################
+
+### CANADIAN ORGANIZATIONS ###
+ CAN_kingston_shipbuilding_organization: "$kingston_shipbuilding$"
+ CAN_halifax_shipyard_organization: "$halifax_shipyard_limited$"
+ CAN_vickers_armstrong_can_organization: "$vickers_armstrong_can$"
+ CAN_inglis_company_organization: "$inglis_company$"
+ CAN_small_arms_limited_organization: "$small_arms_limited$"
+ CAN_de_havilland_organization: "$de_havilland$"
+ CAN_canadian_car_foundry_organization: "$canadian_car_foundry$"
+ CAN_fairchild_aircraft_ltd_organization: "$CAN_fairchild_aircraft_ltd$"
+ CAN_handley_page_organization: "$CAN_handley_page$"
+
+### CANADIAN TRAITS ###
+ CAN_mio_trait_cookie_carriers: "$CAN_cookie_carriers$"
+ CAN_mio_trait_fairchilds_funded: "ﺪﻠﯾﺎﭼﺮﯿﻓ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+
+
+
+###  ###  ##  ### #  #      ##  ###      ###  ###  ## #  #  ##  #  #  ##  ###  
+#  # #   #  #  #  #  #     #  # #  #     #  #  #  #   #  # #  # ## # #  # #  # 
+#  # ##  ####  #  ####     #  # ###      #  #  #   #  #### #  # # ## #  # ###  
+#  # #   #  #  #  #  #     #  # #  #     #  #  #    # #  # #  # #  # #  # #  # 
+###  ### #  #  #  #  #      ##  #  #     ###  ### ##  #  #  ##  #  #  ##  #  # 
+
+
+########################
+#### CZECHOSLOVAKIA ####
+########################
+
+### CZECHOSLOVAKIAN ORGANIZATIONS ###
+ CZE_skoda_shipyards_organization: "$CZE_skoda_shipyards$"
+ CZE_ckd_organization: "$CZE_ckd$"
+ CZE_tatra_organization: "$CZE_tatra$"
+ CZE_skoda_armor_organization: "$CZE_skoda_armor$"
+ CZE_zbrojovka_brno_organization: "$CZE_zbrojovka_brno$"
+ CZE_skoda_artillery_organization: "$CZE_skoda_artillery$"
+ CZE_praga_organization: "$CZE_praga$"
+ CZE_ckd_praga_organization: "$CZE_ckd_praga$"
+ CZE_avia_organization: "$CZE_avia$"
+ CZE_aero_organization: "$CZE_aero$"
+ CZE_letov_organization: "$CZE_letov$"
+
+### CZECHOSLOVAKIAN TRAITS ###
+ CZE_mio_trait_skoda_works: "$CZE_skoda_works$"
+
+
+#################
+#### HUNGARY ####
+#################
+
+### HUNGARIAN ORGANIZATIONS ###
+ HUN_ganz_danubius_organization: "$HUN_ganz_danubius$"
+ HUN_femaru_fegyver_es_gepgyar_organization: "$HUN_femaru_fegyver_es_gepgyar$"
+ HUN_mw_aircraft_organization: "$mw_aircraft$"
+ HUN_obudai_hajogyar_organization: "$HUN_obudai_hajogyar$"
+ HUN_mavag_aircraft_organization: "$mavag_aircraft$"
+ HUN_mrt_aircraft_organization: "$HUN_mrt_aircraft$"
+ HUN_danuvia_inf_organization: "$HUN_danuvia_inf$"
+ HUN_mwg_raba_organization: "$HUN_mwg_raba$"
+ HUN_hti_turan_organization: "$HUN_hti_turan$"
+ HUN_mavag_assault_guns_organization: "$HUN_mavag_assault_guns$"
+ HUN_mio_trait_army_ammunition_and_wepaons_works: "ﺕﺎﺤﯿﻠﺴﺗ ﻭ ﺕﺎﻤﻬﻣ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ HUN_digep_artillery: "ﺭﻮﯾﺪﺷﻮﯾﺩ ﯼﺯﺎﺳﭖﻮﺗ ﻪﻧﺎﺧﺭﺎﮐ"
+
+
+ ## FOREIGN ###
+ ENG_crossley_motors_organization: "$HUN_crossley_motors$"
+ HUN_fiat_tankettes_organization: "$ITA_fiat_organization$"
+ HUN_henschel_organization: "$GER_henschel_organization$"
+ HUN_mio_trait_aircraft_production_plant: "$aircraft_production_plant$"
+
+ ### HUNGARIAN TRAITS ###
+ HUN_mio_trait_naval_warfare: "$HUN_naval_warfare$"
+ HUN_mio_trait_danuvia_two_part_lever_delayed_blowback_bolt: "ﯽﻣﺮﻫﺍ ﯼﺮﯿﺧﺄﺗ ﯽﻧﺯﺲﭘ ﺎﺑ ﻪﮑﺗﻭﺩ ﻥﺪﮕﻨﻠﮔ"
+ HUN_mio_trait_danuvia_motorcycles: "ﺎﻫﺖﻠﮑﯿﺳﺭﻮﺗﻮﻣ"
+ HUN_mio_trait_danuvia_improved_stock: "ﻮﺷﺎﺗ ﯼﺰﻠﻓ ﯼﺎﻫﻕﺍﺪﻨﻗ"
+ HUN_mio_trait_heavy_mauser_rounds: "ﺭﺯﻭﺎﻣ ﯼﺮﺘﻣﯽﻠﯿﻣ ۲۵×۹ ﯼﺎﻫﮓﻨﺸﻓ"
+
+ ### FOREIGN TRAITS ###
+ GER_mio_trait_3_7_cm_pak: "ﯼﺮﺘﻣﯽﺘﻧﺎﺳ ۳.۷ ﮏﻧﺎﺗﺪﺿ ﭖﻮﺗ"
+ GER_mio_trait_7_5_cm_pak: "ﯼﺮﺘﻣﯽﺘﻧﺎﺳ ۷.۵ ﮏﻧﺎﺗﺪﺿ ﭖﻮﺗ"
+
+
+#################
+#### ROMANIA ####
+#################
+
+### ROMANIAN ORGANIZATIONS ###
+ ROM_constanta_shipyard_organization: "$constanta_shipyard$"
+ ROM_galati_shipyard_organization: "$ROM_coastal_defense_navy_designer$"
+ ROM_Braila_organization: "$ROM_black_sea_dominance_designer$"
+ ROM_pzinz_organization: "$pzinz_rom$"
+ ROM_leonidas_works_organization: "$ROM_leonidas_works$"
+ ROM_malaxa_organization: "$ROM_malaxa$"
+ ROM_cugir_organization: "$ROM_cugir$"
+ ROM_resita_works_organization: "$ROM_resita$"
+ ROM_vauxhall_organization: "$ROM_vauxhall$"
+ ROM_ENG_vauxhall_organization: "$ROM_vauxhall$"
+ ROM_ford_organization: "$ROM_ford$"
+ ROM_opel_organization: "$ROM_opel$"
+ ROM_iar_organization: "$ROM_iar$"
+ ROM_icar_organization: "$ROM_ICAR$"
+ ROM_set_organization: "$ROM_SET$"
+ ROM_ENG_vauxhall_automotive_organization: "$ROM_vauxhall$"
+ ROM_GER_opel_organization: "$ROM_opel$"
+ ROM_USA_ford_motor_company_organization: "$ROM_ford$"
+
+### ROMANIAN TRAITS ###
+ ROM_mio_trait_iar_investment: "IAR ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+ ROM_mio_trait_black_sea_armor: "ﻩﺎﯿﺳ ﯼﺎﯾﺭﺩ ﻩﺭﺯ"
+ ROM_mio_trait_black_sea_weapons: "ﻩﺎﯿﺳ ﯼﺎﯾﺭﺩ ﺕﺎﺤﯿﻠﺴﺗ"
+ ROM_mio_trait_coastal_defense_weapons: "ﯽﻠﺣﺎﺳ ﻉﺎﻓﺩ ﺕﺎﺤﯿﻠﺴﺗ"
+ ROM_mio_trait_coastal_defense_production: "ﯽﻠﺣﺎﺳ ﻉﺎﻓﺩ ﺪﯿﻟﻮﺗ"
+ ROM_mio_trait_mobile_tank_destroyers: "$ROM_mobile_tank_destroyers$"
+
+
+####################
+#### YUGOSLAVIA ####
+####################
+
+### YUGOSLAVIC ORGANIZATIONS ###
+ YUG_jadransko_brodogradiliste_organization: "$jadransko_brodogradiliste$"
+ YUG_zastava_arms_organization: "$zastava_arms$"
+ YUG_ikarus_organization: "$YUG_ikarus$"
+ YUG_rogozarski_organization: "$YUG_rogozarski$"
+ YUG_zmaj_organization: "$YUG_zmaj$"
+
+### YUGOSLAVIC TRAITS ###
+ YUG_mio_trait_ikarus_funding: "$YUG_ikarus$ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+ YUG_mio_trait_rogozarski_funding: "$YUG_rogozarski$ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+ YUG_mio_trait_zmaj_funding: "$YUG_zmaj$ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+
+
+
+#   #  ##  # # ### #  #  ##      ### #  # ###     ### ###  ##  ### ###  
+#   # #  # # #  #  ## # #         #  #  # #        #   #  #    #   #  # 
+# # # #### ##   #  # ## # ##      #  #### ##       #   #  # ## ##  ###  
+# # # #  # # #  #  #  # #  #      #  #  # #        #   #  #  # #   #  # 
+ # #  #  # # # ### #  #  ##       #  #  # ###      #  ###  ##  ### #  # 
+
+
+##########################
+#### CHINESE FACTIONS ####
+##########################
+
+### CHINESE ORGANIZATIONS ###
+ CHI_jiangnan_shipyard_group_organization: "$jiangnan_shipyard_group$"
+ CHI_dagu_shipyard_organization: "$dagu_shipyard$"
+ CHI_morozov_design_bureau_organization: "$morozov_design_bureau$"
+ CHI_sino_german_technical_mission_organization: "$german_chinese_tank_designer$"
+ CHI_taiyuan_arsenal_organization: "$CHI_taiyuan_arsenal$"
+ CHI_liaoning_arsenal_organization: "$CHI_liaoning_arsenal$"
+ CHI_hanyan_arsenal_organization: "$CHI_hanyan_arsenal$"
+ CHI_mukden_arsenal_organization: "$CHI_mukden_arsenal$"
+ CHI_camco_organization: "$CHI_camco_1$"
+ CHI_camco_medium_organization:  "$CHI_camco_1$"
+ CHI_camco_fighter_organization: "$CHI_camco_2$"
+ CHI_camco_bomber_organization: "$CHI_camco_3$"
+
+### CHINESE TRAITS ###
+ CHI_mio_trait_chinese_panzer_armor: "ﯽﻨﯿﭼ ﺭﺰﻧﺎﭘ ﻩﺭﺯ"
+ CHI_mio_trait_chinese_panzer_weapons: "ﯽﻨﯿﭼ ﺭﺰﻧﺎﭘ ﺕﺎﺤﯿﻠﺴﺗ"
+ CHI_mio_trait_morozov_reliability: "ﻑﻭﺯﻭﺭﻮﻣ ﻥﺎﻨﯿﻤﻃﺍ ﺖﯿﻠﺑﺎﻗ"
+ CHI_mio_trait_morozov_speed: "ﻑﻭﺯﻭﺭﻮﻣ ﺖﻋﺮﺳ"
+ CHI_mio_trait_raf_cooperation: "RAF ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+ CHI_mio_trait_camco_fighters: "ﻮﮑﻣﺎﮐ ﯼﺎﻫﻩﺪﻨﮕﻨﺟ"
+ CHI_mio_trait_camco_bombers: "ﻮﮑﻣﺎﮐ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ"
+
+
+###################
+#### MANCHUKUO ####
+###################
+
+### MANCHUKUO ORGANIZATIONS ###
+ MAN_mamc_organization: "$MAN_manshu$"
+ MAN_mamc_light_organization: "$MAN_mamc_light$"
+ MAN_mamc_medium_organization: "$MAN_mamc_medium$"
+ MAN_mamc_heavy_organization: "$MAN_mamc_heavy$"
+
+### MANCHUKUO TRAITS ###
+ MAN_mio_trait_mamc_fighters: "ﯼﺭﻮﭽﻨﻣ ﯼﺎﻫﻩﺪﻨﮕﻨﺟ"
+ MAN_mio_trait_mamc_bombers: "ﯼﺭﻮﭽﻨﻣ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ"
+ MAN_mio_trait_mamc_heavy: "ﯼﺭﻮﭽﻨﻣ ﮒﺭﺰﺑ ﯼﺎﻫﻩﮊﻭﺮﭘ"
+
+
+
+
+#   #  ##  #  #     ### #  # ###      ##  #  # #  #  ## 
+## ## #  # ## #      #  #  # #       #    #  # ## # #   
+# # # #### # ##      #  #### ##      # ## #  # # ##  #  
+#   # #  # #  #      #  #  # #       #  # #  # #  #   # 
+#   # #  # #  #      #  #  # ###      ##   ##  #  # ##  
+
+#####################
+#### NETHERLANDS ####
+#####################
+
+### ORGANIZATIONS ###
+ HOL_fokker_organization: "$fokker$"
+ HOL_koolhoven_organization: "$koolhoven$"
+ HOL_nsm_amsterdam_organization: "$nsm_amsterdam$"
+ HOL_wilton_fijenoord_organization: "$wilton_fijenoord$"
+ HOL_daf_organization: "$HOL_daf$"
+ HOL_artillerie_inrichtingen_organization: "$artillerie_inrichtingen$"
+ HOL_hih_siderius_organization: "$hih_siderius$"
+
+
+### TRAITS ###
+
+
+####################
+###### MEXICO ######
+####################
+
+### ORGANIZATIONS ###
+ MEX_tga_organization: "$MEX_tga$"
+ MEX_GER_porsche_organization: "$MEX_germano_mexican_tanks$"
+ MEX_SOV_morozov_design_bureau_organization: "$MEX_russo_mexican_tanks$"
+ MEX_USA_chrysler_organization: "$MEX_american_mexican_tanks$"
+ MEX_astimar_gulf_organization: "$MEX_astimar_gulf$"
+ MEX_astimar_pacific_organization: "$MEX_astimar_pacific$"
+ MEX_tnca_organization: "$MEX_tnca$"
+ MEX_fabrica_nacional_armas_organization: "$fabrica_nacional_armas$"
+ MEX_comesa_organization: "$comesa$"
+ MEX_USA_ford_motor_company_organization: "$mexican_ford$"
+
+
+### TRAITS ###
+
+
+
+
+#    ##      ###  ###  ## ###  ## ###  ##  #  #  ##  ### 
+#   #  #     #  # #   #    #  #    #  #  # ## # #  # #   
+#   ####     ###  ##   #   #   #   #  #### # ## #    ##  
+#   #  #     #  # #     #  #    #  #  #  # #  # #  # #   
+### #  #     #  # ### ##  ### ##   #  #  # #  #  ##  ### 
+
+###################
+###### SPAIN ######
+###################
+
+### ORGANIZATIONS ###
+ SPR_secn_vanilla_organization: "$secn$"
+ SPR_secn_organization: "$secn$"
+ SPR_euskalduna_organization: "$SPR_euskalduna$"
+ SPR_casa_vanilla_organization: "$casa$"
+ SPR_casa_organization: "$casa$"
+ SPR_hispano_aviacion_organization: "$SPR_hispano_aviacion$"
+ SPR_star_bonifacio_echeverria_organization: "$SPR_star_bonifacio_echeverria$"
+ SPR_esperanza_y_cia_organization: "$SPR_esperanza_y_cia$"
+ SPR_llama_gabilondo_y_cia_organization: "$SPR_llama_gabilondo_y_cia$"
+ SPR_hispano_suiza_organization: "$SPR_hispano_suiza$"
+
+### TRAITS ###
+
+
+####################
+##### PORTUGAL #####
+####################
+
+### ORGANIZATIONS ###
+ POR_ogma_organization: "$ogma$"
+ POR_arsenal_alfeite_organization: "$arsenal_alfeite$"
+ POR_fnmal_organization: "$fnmal$"
+ POR_fabrica_material_guerra_organization: "$fabrica_material_guerra$"
+ POR_ogme_organization: "$ogme$"
+ POR_fma_organization: "$fma$"
+ POR_generic_infantry_equipment_organization: "$POR_fabrica_material_guerra_organization$"
+
+### TRAITS ###
+
+
+
+
+###   ##  ### ### #   ###     ###  ##  ###      ### #  # ###     ###   ##   ## ###   ##  ###  #  #  ## 
+#  # #  #  #   #  #   #       #   #  # #  #      #  #  # #       #  # #  # #   #  # #  # #  # #  # #   
+###  ####  #   #  #   ##      ##  #  # ###       #  #### ##      ###  #  #  #  ###  #  # ###  #  #  #  
+#  # #  #  #   #  #   #       #   #  # #  #      #  #  # #       #  # #  #   # #    #  # #  # #  #   # 
+###  #  #  #   #  ### ###     #    ##  #  #      #  #  # ###     ###   ##  ##  #     ##  #  #  ##  ##  
+
+
+####################
+###### TURKEY ######
+####################
+
+### ORGANIZATIONS ###
+ TUR_ticaret_organization: "$koc_ticaret_as_armor$"
+ TUR_tulomsas_organization: "$tulomsas$"
+ TUR_thk_organization: "$thk$"
+ TUR_thk_bftb_organization: "$thk_bftb$"
+ TUR_ktf_organization: "$ktf$"
+ TUR_gok_okulu_organization: "$gok_okulu$"
+ TUR_tomtasch_organization: "$tomtasch$"
+ TUR_nud_organization: "$nud$"
+ TUR_golcuk_nsy_organization: "$golcuk_nsy$"
+ TUR_cgt_organization: "$cgt$"
+ TUR_koc_ticaret_as_shipyard_organization: "$koc_ticaret_as_shipyard$"
+ TUR_istanbul_military_industries_organization: "$istanbul_military_industries$"
+ TUR_killigil_endustrileri_organization: "$killigil_endustrileri$"
+ TUR_koc_ticaret_as_defense_industry_organization: "$koc_ticaret_as_defense_industry$"
+
+### TRAITS ###
+
+
+
+####################
+###### GREECE ######
+####################
+
+### ORGANIZATIONS ###
+ GRE_biamax_organization: "$GRE_biamax$"
+ GRE_gnaf_organization: "$gnaf$"
+ GRE_aekkea_organization: "$GRE_aekkea$"
+ GRE_phaliron_aircraft_organization: "$GRE_phaliron_aircraft$"
+ GRE_royal_hellenic_naval_shipyard_organization: "$royal_hellenic_naval_shipyard$"
+ GRE_basileiades_organization: "$GRE_basileiades$"
+ GRE_astilleros_onassis_organization: "$GRE_astilleros_onassis$"
+ GRE_pyrkal_organization: "$GRE_pyrkal$"
+ GRE_petropoulos_organization: "$GRE_petropoulos$"
+
+### TRAITS ###
+
+
+####################
+##### BULGARIA #####
+####################
+
+### ORGANIZATIONS ###
+ BUL_varna_naval_dockyard_organization: "$BUL_varna_naval_dockyard$"
+ BUL_dar_organization: "$BUL_dar$"
+ BUL_kaproni_bulgarski_organization: "$BUL_kaproni_bulgarski$"
+ BUL_dvf_organization: "$BUL_dvf$"
+ BUL_dvf_sopot_organization: "$BUL_dvf_sopot$"
+
+### TRAITS ###
+
+ has_invited_mio_tt: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺕﻮﻋﺩ §Y[ROOT.GetName]§Y ﺯﺍ §![ROOT.owner.GetNameWithFlag]§!"
+
+
+#  #  ##       ## ### ### ###      ###   ##   ##  # # 
+## # #  #     #    #  #   #  #     #  # #  # #  # # # 
+# ## #  #      #   #  ##  ###      ###  #### #    ##  
+#  # #  #       #  #  #   #        #  # #  # #  # # # 
+#  #  ##      ##   #  ### #        ###  #  #  ##  # # 
+
+
+###############
+### POLAND ###
+###############
+
+### ORGANIZATIONS ###
+ POL_pzl_organization: "ﯽﺘﻟﻭﺩ ﯼﺩﺭﻮﻧﺍﻮﻫ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ POL_pws_organization: "ﯽﺳﻻﺩﻮﭘ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﻪﻧﺎﺧﺭﺎﮐ"
+ POL_pzinz_organization: "ﯽﺘﻟﻭﺩ ﯽﺳﺪﻨﻬﻣ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ POL_fb_organization: "ﻡﻭﺩﺍﺭ – «ﮏﯿﻨﭼﻭﻭ» ﯼﺯﺎﺳﻪﺤﻠﺳﺍ ﻪﻧﺎﺧﺭﺎﮐ"
+ POL_lrl_organization: "ﻦﯾﺎﺘﺸﻧﻭﻮﻟ ﻭ ﻭﺍﺭ ،ﭖﻮﭙﻠﯿﻟ"
+ POL_stocznia_gdynia_organization: "ﺎﯿﻧﺪﮔ ﯼﺯﺎﺳﯽﺘﺸﮐ"
+ POL_smpa_organization: "ﯼﺍﯽﭘﻡﺍﺱﺍ"
+ POL_USA_ford_motor_company_organization: "$POL_ford$"
+ POL_ENG_vauxhall_organization: "$POL_vauxhall$"
+ POL_FRA_somua_organization: "$POL_somua$"
+
+
+### TRAITS ###
+ POL_mio_trait_cruiser_tanks: "ﺭﺯﻭﺮﮐ ﯼﺎﻫﮏﻧﺎﺗ"
+ POL_mio_trait_multi_role_tank_designer: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﮏﻧﺎﺗ ﺡﺍﺮﻃ"
+
+
+#####################
+### BALTIC SHARED ###
+#####################
+
+### ORGANIZATIONS ###
+ BALTIC_ford_organization: "$BALTIC_ford$"
+ BALTIC_rsaf_enfield_organization: "$BALTIC_RSAF_enfield$"
+ BALTIC_royal_arsenal_organization: "$BALTIC_royal_arsenal$"
+ BALTIC_RAF_organization: "$BALTIC_RAF$"
+
+### TRAITS ###
+
+
+###############
+### ESTONIA ###
+###############
+
+### ORGANIZATIONS ###
+ EST_paldiski_port_organization: "$paldiski_port$"
+ EST_arsenal_organization: "$arsenal$"
+
+### TRAITS ###
+
+
+
+##############
+### LATVIA ###
+##############
+
+### ORGANIZATIONS ###
+ LAT_lkod_organization: "$lkod$"
+ LAT_vef_organization: "$vef$"
+
+### TRAITS ###
+
+
+
+#################
+### LITHUANIA ###
+#################
+
+### ORGANIZATIONS ###
+ LIT_anbo_organization: "$anbo$"
+
+### TRAITS ###
+
+
+
+###  #   #     ###  #    ##   ##  ###       ##  #    ##  #  # ### 
+#  #  # #      #  # #   #  # #  # #  #     #  # #   #  # ## # #   
+###    #       ###  #   #  # #  # #  #     #### #   #  # # ## ##  
+#  #   #       #  # #   #  # #  # #  #     #  # #   #  # #  # #   
+###    #       ###  ###  ##   ##  ###      #  # ###  ##  #  # ### 
+
+
+
+ ##  ###  #   #  ##      ##   ##   ##  ### #  #  ## ###     ### #   # ###   ##  #  # #  # #   # 
+#  # #  # ## ## #       #  # #    #  #  #  ## # #    #       #   # #  #  # #  # ## # ## #  # #  
+#### ###  # # #  #      #### # ## ####  #  # ##  #   #       #    #   ###  #### # ## # ##   #   
+#  # #  # #   #   #     #  # #  # #  #  #  #  #   #  #       #    #   #  # #  # #  # #  #   #   
+#  # #  # #   # ##      #  #  ##  #  # ### #  # ##   #       #    #   #  # #  # #  # #  #   #   
+
+
+
+###############
+### SWEDEN ###
+###############
+
+### SWEDISH ORGANIZATIONS ###
+ SWE_bofors_organization: "ﺱﺭﻮﻓﻮﺑ"
+ SWE_landsverk_organization: "ﮎﺭﻮﺳﺪﻧﻻ"
+ SWE_volvo_organization: "ﻭﻮﻟﻭ"
+ SWE_scania_vabis_organization: "ﺲﯿﺑﺍﻭ-ﺎﯿﻧﺎﮑﺳﺍ"
+ SWE_saab_organization: "ﺏﺎﺳ"
+ SWE_gotaverken_organization: "ﻦﮐﺭﻭﺎﺗﻮﯾ"
+ SWE_husqvarna_organization: "AB ﺎﻧﺭﺍﻮﮑﺳﻮﻫ"
+ SWE_kockums_organization: "ﺲﻣﻮﮐﻮﮐ"
+
+### SWEDISH TRAITS ###
+ SWE_mio_trait_german_landsverk_tech_exchange: "ﺪﺋﻮﺳ ﻭ ﻥﺎﻤﻟﺁ ﮏﻧﺎﺗ ﯼﺭﻭﺎﻨﻓ ﻝﺩﺎﺒﺗ"
+ SWE_mio_trait_lancer_tank: "ﺮﺴﻨﻟ"
+ SWE_mio_trait_recoil_operation: "ﺡﻼﺳ ﺪﮕﻟ ﺎﺑ ﻥﺪﺷﺢﻠﺴﻣ"
+ SWE_mio_trait_defense_in_depth: "ﻪﺘﻓﺮﺸﯿﭘ ﮤﺭﺯﺪﺿ ﺕﺎﻤﻬﻣ"
+ SWE_mio_trait_high_capacity_dockyard: "ﺖﯿﻓﺮﻇﺮﭘ ﯼﺯﺎﺳﯽﺘﺸﮐ ﮥﻧﺎﺧﺭﺎﮐ"
+ SWE_mio_trait_forefront_of_aeroplane_development: "ﺎﻤﯿﭘﺍﻮﻫ ﮥﻌﺳﻮﺗ ﺭﺩ ﻡﺎﮕﺸﯿﭘ"
+ SWE_mio_trait_booming_domestic_production: "ﯽﻠﺧﺍﺩ ﺪﯿﻟﻮﺗ ﻖﻧﻭﺭ"
+
+
+###############
+### FINLAND ###
+###############
+
+### FINNISH ORGANIZATIONS ###
+ FIN_valtion_panssaritehdas_organization: "ﺱﺍﺪﻬﺗﯼﺭﺎﺴﻧﺎﭘ ﻥﻮﯿﺘﻟﺍﻭ"
+ FIN_crichton_vulcan_organization: "ﻥﺎﮑﻟﻭ-ﻥﻮﺘﯾﺍﺮﮐ"
+ FIN_valtion_lentokonetehdas_organization: "ﺱﺍﺪﻬﺘﻧﻮﮐﻮﺘﻨﻟ ﻥﻮﯿﺘﻟﺍﻭ"
+ FIN_sisu_auto_organization: "ﻮﺗﺍ ﻮﺴﯿﺳ"
+ FIN_valtion_kivaaritehdas_organization: "ﺱﺍﺪﻬﺗﯼﺭﺍﻮﯿﮐ ﻥﻮﯿﺘﻟﺍﻭ"
+ FIN_valtion_tykkitehdas_organization: "ﺱﺍﺪﻬﺗﯽﮑﯿﺗ ﻥﻮﯿﺘﻟﺍﻭ"
+
+### FINNISH TRAITS ###
+ FIN_mio_trait_recycled_materials: "ﯽﺘﻓﺎﯾﺯﺎﺑ ﺩﺍﻮﻣ"
+ FIN_mio_trait_contract_with_yhteissisu: "ﻮﺴﯿﺳﯽﺘﻫﻮﯾ ﺎﺑ ﺩﺍﺩﺭﺍﺮﻗ"
+ FIN_mio_trait_yhteissisus_modern_premises: "ﻮﺴﯿﺳﯽﺘﻫﻮﯾ ﻥﺭﺪﻣ ﺕﺎﺴﯿﺳﺄﺗ"
+ FIN_mio_trait_alternative_materials: "ﻦﯾﺰﮕﯾﺎﺟ ﺩﺍﻮﻣ"
+ FIN_mio_trait_salvaged_and_retooled: "ﻩﺪﺷﺰﯿﻬﺠﺗﺯﺎﺑ ﻭ ﯽﺑﺎﯾﺯﺎﺑ"
+ FIN_mio_trait_repurposed_equipment: "ﻪﺘﻓﺎﯾﯼﺮﺑﺭﺎﮐﺮﯿﯿﻐﺗ ﺕﺍﺰﯿﻬﺠﺗ"
+ FIN_mio_trait_oy_tikkakoski: "ﯽﮑﺳﻮﮐﺎﮑﯿﺗ ﯼﻭﺍ"
+ FIN_mio_trait_andros_engines: "ﺱﻭﺭﺪﻧﺁ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ FIN_mio_trait_rapid_raiders: "$FIN_rapid_raiders$"
+ FIN_mio_trait_deep_sea_raiders: "$FIN_deep_sea_raiders$"
+ FIN_mio_trait_repurposed_equipment_trigger_tt: "ﺶﻫﻭﮋﭘ ﺍﺭ (۱۹۴۴ ﮤﺰﯿﻧﺎﮑﻣ ﯼﺭﻭﺎﻨﻓ) §Y$FIN_mechanized_equipment_3$§!\nﺪﺷﺎﺑ ﻩﺩﺮﮐ"
+ FIN_mio_trait_wartsila_engine_production: "$FIN_wartsila_engine_production$"
+ FIN_mio_trait_modernization_program: "ﯼﺯﺎﺳﻮﻧ ﮥﻣﺎﻧﺮﺑ"
+
+
+###############
+### DENMARK ###
+###############
+
+### DANISH ORGANIZATIONS ###
+ DEN_DISA_organization: "A/S ﺕﺎﮑﯾﺪﻨﺳ ﯼﺮﺘﺳﺍﺪﻨﯾﺍ ﮏﺴﻧﺍﺩ"
+ DEN_haerens_tekniske_korps_organization: "ﺲﭘﺭﻮﮐ ﻪﮑﺴﯿﻨﮑﺗ ﺲﻧﺮﻫ"
+ DEN_triangel_organization: "ﻞﮕﻧﺎﯾﺍﺮﺗ ﺮﮑﯾﺮﺑﺎﻓﺭﻮﺗﻮﻣ ﻩﺪﻧﺭﻮﻓ ﺩ"
+ DEN_burmeister_wain_organization: "ﻦﯾﺍﻭ ﺪﻧﺍ ﺮﺘﺴﯾﺎﻣﺭﻮﺑ"
+ DEN_orlogsvaerftet_organization: "ﺖﺘﻓﺭﻭﺲﮔﻮﻟﺭﻭﺍ"
+ DEN_flyvertroppernes_organization: "ﺭﺪﺘﺴﮐﺭﻭ ﺲﻧﺮﭘﻭﺮﺗﺭﻮﯿﻠﻓ"
+ DEN_flyvemaskinevaerksted_organization: "ﺪﺘﺴﮐﺭﻭﻪﻨﯿﮑﺳﺎﻣﻩﻮﯿﻠﻓ ﺖﺘﻓﺭﻭﺲﮔﻮﻟﺭﻭﺍ"
+
+### DANISH TRAITS ###
+ DEN_mio_trait_burmeister_wain_engines: "ﻦﯾﺍﻭ ﺪﻧﺍ ﺮﺘﺴﯾﺎﻣﺭﻮﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ DEN_mio_trait_coastal_defense_ship_modernization: "ﯽﻠﺣﺎﺳ ﻉﺎﻓﺩ ﯼﺎﻫﺭﻭﺎﻨﺷ ﯼﺯﺎﺳﻮﻧ"
+ DEN_mio_trait_weibel_development: "ﻞﺒﯾﺍﻭ ﮥﻧﻮﻤﻧﺶﯿﭘ ﺩﻮﺒﻬﺑ"
+ DEN_mio_trait_madsen_heavy_machine_gun: "ﻦﺳﺩﺎﻣ ﺭﺎﮐﺩﻮﺧ ﭖﻮﺗ"
+ DEN_mio_trait_fodfolkskanoner: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﯼﺎﻫﭖﻮﺗ"
+ DEN_mio_trait_feltkanoner: "ﯽﯾﺍﺮﺤﺻ ﯼﺎﻫﭖﻮﺗ"
+ DEN_mio_trait_madsen_20_mm: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﮤﺭﺯﺪﺿ ﯼﺭﺎﺠﻔﻧﺍ ﺕﺎﻤﻬﻣ"
+ DEN_mio_trait_repurpose_triangel_factories: "ﻞﮕﻧﺎﯾﺍﺮﺗ ﮥﺘﻓﺎﯾﯼﺮﺑﺭﺎﮐﺮﯿﯿﻐﺗ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+
+################
+#### NORWAY ####
+################
+
+### NORWEGIAN ORGANIZATIONS ###
+ NOR_thunes_mekaniske_verksted_organization: "ﺪﺘﺴﮐﺭﻭ ﻪﮑﺴﯿﻧﺎﮑﻣ ﺲﻧﻮﺗ"
+ NOR_akers_mekaniske_verksted_organization: "ﺪﺘﺴﮐﺭﻭ ﻪﮑﺴﯿﻧﺎﮑﻣ ﺯﺮﮐﺁ"
+ NOR_karljohansvern_verft_organization: "ﺖﻓﺭﻭ ﻥﺭﻭﺲﻧﺎﻫﻮﯾﻝﺭﺎﮐ"
+ NOR_marinens_flyvebaatfabrikk_organization: "ﮏﯾﺮﺑﺎﻓﺕﺎﺑﻩﻮﯿﻠﻓ ﺲﻨﻨﯾﺭﺎﻣ"
+ NOR_kongsberg_vaapenfabrikk_organization: "ﮏﯾﺮﺑﺎﻓﻦﭘﺍﻭ ﮒﺮﺒﺴﮕﻧﻮﮐ"
+ NOR_norsk_spraengstofindustri_organization: "ﯼﺮﺘﺳﺍﺪﻨﯾﺍﻑﻮﺘﺳﺍﮓﻧﺮﭙﺳﺍ ﮏﺳﺭﻮﻧ"
+ NOR_raufoss_ammunisjonsfabrikker_organization: "ﺮﮑﯾﺮﺑﺎﻓﺰﻧﻮﺸﯿﻧﻮﻣﺁ ﺱﻮﻓﻭﺍﺭ"
+ NOR_cadillac_organization: "ﮎﻼﯾﺩﺎﮐ"
+ NOR_morozov_design_bureau_nord_organization: "ﻝﺎﻤﺷ $SOV_morozov_design_bureau_organization$"
+ NOR_rubin_design_bureau_nord_organization: "ﻝﺎﻤﺷ $SOV_rubin_design_bureau_organization$"
+ NOR_gaz_nord_organization: "ﻝﺎﻤﺷ $SOV_gaz_organization$"
+ NOR_porsche_norge_organization: "$GER_porsche_organization$"
+ NOR_messerschmitt_norge_organization: "$GER_messerschmitt_organization$"
+ NOR_heinkel_norge_organization: "$GER_heinkel_organization$"
+ NOR_SOV_morozov_design_bureau_organization: "$NOR_morozov_design_bureau_nord_organization$"
+ NOR_SOV_rubin_design_bureau_organization: "$NOR_rubin_design_bureau_nord_organization$"
+ NOR_SOV_gaz_organization: "$NOR_gaz_nord_organization$"
+
+### NORWEGIAN TRAITS ###
+ NOR_mio_initial_trait_mechanical_workshop: "ﻦﯿﮕﻨﺳ ﺕﻻﺁﻦﯿﺷﺎﻣ ﻩﺎﮔﺭﺎﮐ"
+ NOR_mio_initial_trait_convoy_and_escort_fleet: "ﺕﺭﻮﮑﺳﺍ ﻭ ﯼﺭﺎﺠﺗ ﯼﺎﻫﯽﺘﺸﮐ ﮤﺪﻧﺯﺎﺳ"
+
+ mio_policy_NOR_general_permanent_industrial_revolution: "ﻡﻭﺍﺪﻣ ﯽﺘﻌﻨﺻ ﺏﻼﻘﻧﺍ"
+ NOR_mio_trait_forsvarets_forskningsinstitutt: "ﺕﻮﺘﯿﺘﺴﻨﯾﺍﺰﮕﻨﯿﻨﮑﺳﺭﻮﻓ ﺲﺗﺭﻮﺳﺭﻮﻓ ﺶﺨﺑ"
+ NOR_mio_trait_trondhjems_mekaniske_vaerksted: "ﺪﺘﺴﮐﺭﻭ ﻪﮑﺴﯿﻧﺎﮑﻣ ﺰﻤﯾﺎﻫﺪﻧﻭﺮﺗ"
+ NOR_mio_trait_cruiser_specialization: "ﻭﺎﻧﻡﺯﺭ ﺺﺼﺨﺗ"
+
+################
+#### NORDIC ####
+################
+
+### NORDIC TRAITS ###
+ NORDIC_mio_department_design_infantry_name: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ ﺶﺨﺑ"
+ NORDIC_mio_department_design_tank_general_name: "ﮏﻧﺎﺗ ﺶﺨﺑ"
+ NORDIC_joint_MIO: "ﺕﺎﺤﯿﻠﺴﺗ ﺶﺨﺑ [THIS.OWNER.NORDIC_get_adjective]"   
+ NORDIC_mio_trait_large_scale_production_tank: "$NORDIC_large_scale_production$"
+ NORDIC_mio_trait_large_scale_production_infantry: "$NORDIC_large_scale_production$"
+ NORDIC_mio_trait_improved_assembly_tank: "$NORDIC_improve_assembly$"
+ NORDIC_mio_trait_improved_assembly_infantry: "$NORDIC_improve_assembly$"
+
+
+########################################################################
+
+#      /$$$$$                              
+#     |__  $$                              
+#        | $$ /$$   /$$ /$$$$$$$   /$$$$$$ 
+#        | $$| $$  | $$| $$__  $$ /$$__  $$
+#   /$$  | $$| $$  | $$| $$  \ $$| $$  \ $$
+#  | $$  | $$| $$  | $$| $$  | $$| $$  | $$
+#  |  $$$$$$/|  $$$$$$/| $$  | $$|  $$$$$$/
+#   \______/  \______/ |__/  |__/ \______/ 
+#                                                       
+
+################
+#### Brazil ####
+################
+
+ BRA_amrj_organization: "ﻭﺮﯿﻧﺍﮊ ﻭﺩ ﻮﯾﺭ ﯽﯾﺎﯾﺭﺩ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ BRA_rossi_organization: "ﯽﺳﻭﺭ ﻮﺋﺩﺎﻣﺁ"
+ BRA_cbc_organization: "(CBC) ﺕﺎﻤﻬﻣ ﯽﻠﯾﺯﺮﺑ ﺖﮐﺮﺷ"
+ BRA_fnm_organization: "ﺭﻮﺗﻮﻣ ﯽﻠﻣ ﮥﻧﺎﺧﺭﺎﮐ"
+ BRA_embraer_organization: "ﻞﯾﺯﺮﺑ ﯼﺩﺭﻮﻧﺍﻮﻫ ﺖﮐﺮﺷ"
+ BRA_bernadini_organization: "ﯽﻨﯾﺩﺭﺎﻧﺮﺑ"
+ BRA_ddam_organization: "ﻪﻧﺎﺨﭘﻮﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ"
+
+#CHILE
+ CHL_arsenales_de_marina_organization: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﻪﻧﺎﺧﺩﺍﺭﺯ"
+ CHL_epartamento_de_tanques_del_ejercito_organization: "ﺶﺗﺭﺍ ﯼﺎﻫﮏﻧﺎﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ"
+ CHL_enaer_organization: "ENAER"
+ CHL_fanaero_chile_organization: "ﯽﻠﯿﺷ-ﻭﺮﺋﺎﻧﺎﻓ"
+ CHL_famae_organization: "ﻪﺋﺎﻣﺎﻓ"
+ CHL_famae_rama_de_artilleria_organization: "ﻪﻧﺎﺨﭘﻮﺗ ﺶﺨﺑ - ﻪﺋﺎﻣﺎﻓ"
+ CHL_willys_famae_corvo_organization: "ﻭﻭﺭﻮﮐ ﻪﺋﺎﻣﺎﻓ ﺲﯿﻠﯾﻭ"
+ CHL_csav_organization: "CSAV"
+
+#ARGENTINA
+
+ ARG_fabricaciones_militares_epartamento_de_tanques_del_ejercito_organization: "ﺶﺗﺭﺍ ﯼﺎﻫﮏﻧﺎﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ - ﺱﺭﺎﺘﯿﻠﯿﻣ ﺲﻧﻮﯿﺳﺎﮑﯾﺮﺑﺎﻓ"
+ ARG_arsenales_de_marina_organization: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﻪﻧﺎﺧﺩﺍﺭﺯ"
+ ARG_astarsa_organization: "ﺎﺳﺭﺎﺘﺳﺁ"
+ ARG_fma_organization: "FMA"
+ ARG_fabricaciones_militares_organization: "ﺱﺭﺎﺘﯿﻠﯿﻣ ﺲﻧﻮﯿﺳﺎﮑﯾﺮﺑﺎﻓ"
+ ARG_fabricaciones_militares_art_organization: "ﻪﻧﺎﺨﭘﻮﺗ ﻥﺎﻤﺗﺭﺎﭘﺩ - ﺱﺭﺎﺘﯿﻠﯿﻣ ﺲﻧﻮﯿﺳﺎﮑﯾﺮﺑﺎﻓ"
+ ARG_hispano_argentina_organization: "ﻦﯿﺘﻧﺍﮊﺭﺁ - ﻮﻧﺎﭙﺴﯿﻫ"
+ ARG_mio_trait_dreams_of_a_domestic_tank_trait: "ﯽﻣﻮﺑ ﮏﻧﺎﺗ ﯼﺎﯾﻭﺭ"
+
+########################################################################
+
+
+ ##      ## ##     ## ##    ## ########  ######## ########  ##      ##    ###    ######## ######## ########                                                     
+ ##  ##  ## ##     ## ###   ## ##     ## ##       ##     ## ##  ##  ##   ## ##   ##       ##       ##                                                           
+ ##  ##  ## ##     ## ####  ## ##     ## ##       ##     ## ##  ##  ##  ##   ##  ##       ##       ##                                                           
+ ##  ##  ## ##     ## ## ## ## ##     ## ######   ########  ##  ##  ## ##     ## ######   ######   ######                                                       
+ ##  ##  ## ##     ## ##  #### ##     ## ##       ##   ##   ##  ##  ## ######### ##       ##       ##                                                           
+ ##  ##  ## ##     ## ##   ### ##     ## ##       ##    ##  ##  ##  ## ##     ## ##       ##       ##                                                           
+  ###  ###   #######  ##    ## ########  ######## ##     ##  ###  ###  ##     ## ##       ##       ########  
+
+ ##########################
+ ######## AUSTRIA #########
+ ##########################
+
+ AUS_ansaldo_organization: "ﻭﺪﻟﺎﺴﻧﺁ"
+ AUS_stabilimento_tecnico_triestino_organization: "ﻮﻨﯿﺘﺴﯾﺮﺗ ﻮﮑﯿﻨﮑﺗ ﻮﺘﻨﯿﻤﯿﻠﺑﺎﺘﺳﺍ"
+ AUS_ELIN_organization: "ﻦﯿﻟﺍ"
+ AUS_phonix_fleugzeugwerke_organization: "ﻪﮐﺭﻭﮏﯾﻮﺴﺗﮒﻮﻠﻓ ﺲﮑﯿﻧﻮﻓ"
+ AUS_hirtenberger_organization: "ﺮﮔﺮﺒﻨﺗﺮﯿﻫ ﯽﻋﺎﻓﺩ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ"
+ AUS_steyr_organization: "ﺰﻣﺭﺁ ﺮﯾﺎﺘﺷﺍ"
+ AUS_graf_and_stift_organization: "ﺖﻔﯿﺘﺷﺍ ﻭ ﻑﺮﮔ"
+ AUS_osterreichische_saurerwerke_organization: "ﻪﮐﺭﻭﺭﻭﺍﺯ ﻪﺸﯿﺸﯾﺍﺮﺘﺳﻭﺍ"
+ AUS_mio_robust_light_aircraft: "ﻢﮑﺤﺘﺴﻣ ﮏﺒﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ AUS_mio_trait_static_wings: "ﺎﻫﺮﭙﻬﺷ ﺩﻮﺒﻬﺑ"
+ AUS_mio_trait_weight_optimization: "ﻥﺯﻭ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ"
+ AUS_mio_trait_structural_integrity: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺍﻩﺯﺎﺳ ﻡﺎﮑﺤﺘﺳﺍ"
+ AUS_mio_trait_range_speed: "ﺭﻮﺗﻮﻣ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ"
+ AUS_mio_trait_production_speed: "ﻩﺪﺷﯼﺯﺎﺳﻥﺍﻭﺭ ﺪﯿﻟﻮﺗ"
+ AUS_mio_trait_radar_improvements: "ﺭﺎﻧﻮﺳ ﻭ ﺭﺍﺩﺍﺭ ﻡﺎﻏﺩﺍ"
+ AUS_mio_initial_trait_technologically_advanced_submarines: "ﻪﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﺡﺍﺮﻃ"
+ AUS_mio_standardize_piercing_ammunition: "ﻩﺭﺯﺪﺿ ﺕﺎﻤﻬﻣ"
+ AUS_mio_standardize_cheaper_ammunition: "ﺮﺗﻥﺍﺯﺭﺍ ﺕﺎﻤﻬﻣ"
+ AUS_graf_und_stift_initial_mio_trait_speed_focused_organization: "ﻭﺭﺪﻨﺗ ﯼﺎﻫﻭﺭﺩﻮﺧ ﮤﺪﻧﺯﺎﺳ"
+ AUS_mio_trait_improved_suspensions: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻖﯿﻠﻌﺗ ﯼﺎﻫﻢﺘﺴﯿﺳ"
+ AUS_mio_trait_fuel_effeicient_engines: "ﻑﺮﺼﻣﻢﮐ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ AUS_mio_trait_thorough_construction: "ﯽﻟﻮﺻﺍ ﻭ ﻖﯿﻗﺩ ﺖﺧﺎﺳ"
+ AUS_mio_trait_modular_construction: "ﯼﺍﻪﻧﺎﻤﯿﭘ ﺖﺧﺎﺳ"
+ AUS_saurerwerke_initial_mio_trait_attack_focused_organization: "ﺭﻮﺤﻣﻢﺟﺎﻬﺗ ﯼﺎﻫﻭﺭﺩﻮﺧ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ AUS_mio_trait_improved_armaments: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺕﺎﺤﯿﻠﺴﺗ"
+ AUS_mio_trait_high_quality_mass_production: "ﻻﺎﺑ ﺖﯿﻔﯿﮐ ﺎﺑ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ AUS_mio_trait_innovative_riflemaking: "ﻪﻧﺍﺭﻭﺁﻮﻧ ﯽﺣﺍﺮﻃ"
+ AUS_mio_trait_cutting_corners: "ﺎﻫﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﺯﺍ ﻦﺘﺳﺎﮐ"
+ AUS_osterreichische_fleugzeugfabrik_organization: "AG ﮏﯾﺮﺑﺎﻓﮏﯾﻮﺴﺗﮒﻮﻠﻓ ﻪﺸﯿﺸﯾﺍﺮﺘﺳﻭﺍ"
+
+ #BELGIUM - Organizations
+ BEL_vickers_armstrong_bel_organization: "ﮏﯾﮋﻠﺑ ﮓﻧﺍﺮﺘﺴﻣﺭﺁ-ﺯﺮﮑﯾﻭ"
+ BEL_fonderie_royale_canons: "ﭖﻮﺗ ﯽﺘﻨﻄﻠﺳ ﯼﺮﮔﻪﺘﺨﯾﺭ"
+ BEL_renault_organization: "ﮏﯾﮋﻠﺑ ﻮﻧﺭ"
+ BEL_stampe_et_renard: "ﺭﺎﻧﺭ ﻭ ﭗﻣﺎﺘﺳﺍ"
+ BEL_fonderie_royale_de_canons_liege_organization: "ﮋﯿﻟ ﭖﻮﺗ ﯽﺘﻨﻄﻠﺳ ﯼﺮﮔﻪﺘﺨﯾﺭ"
+ BEL_fn_herstal_organization: "ﻝﺎﺘﺳﺮﻫ ﻥﺍﻑﺍ"
+ BEL_minerva_imperia_armored_car_organization: "ﺎﯾﺮﭙﻤﯾﺍ-ﺍﻭﺮﻨﯿﻣ ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ"
+ BEL_minerva_imperia_motorized_organization: "ﺎﯾﺮﭙﻤﯾﺍ-ﺍﻭﺮﻨﯿﻣ ﯼﺯﺎﺳﻭﺭﺩﻮﺧ"
+ BEL_laboratoire_aerotechnique_de_belgique_organization: "ﮏﯾﮋﻠﺑ ﮏﯿﻨﮑﺗﻭﺮﺋﺁ ﻩﺎﮕﺸﯾﺎﻣﺯﺁ"
+ 
+ 
+ #BELGIUM - MIO Traits
+ BEL_mio_initial_trait_fn_herstal: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ BEL_mio_trait_belgium_congo_link: "ﻮﮕﻨﮐ ﻭ ﮏﯾﮋﻠﺑ ﺪﻧﻮﯿﭘ"
+ BEL_mio_trait_high_speed_transport: "ﺖﻋﺮﺳﺮﭘ ﯼﺮﺑﺍﺮﺗ"
+ BEL_mio_trait_anti_submarine_expertise: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯﺪﺿ ﺺﺼﺨﺗ"
+ BEL_mio_trait_all_metal_expertise: "ﯼﺰﻠﻓﻡﺎﻤﺗ ﯼﺎﻫﻩﺯﺎﺳ ﺭﺩ ﺕﺭﺎﻬﻣ"
+ BEL_mio_trait_browning_collaboration: "ﮓﻨﯿﻧﻭﺍﺮﺑ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+ BEL_mio_trait_outsourced_production: "ﻩﺪﺷﯼﺭﺎﭙﺳﻥﻭﺮﺑ ﺪﯿﻟﻮﺗ"
+ BEL_mio_trait_browning_automatic_rifles: "ﮓﻨﯿﻧﻭﺍﺮﺑ ﺭﺎﮐﺩﻮﺧ ﯼﺎﻫﮓﻨﻔﺗ"
+ BEL_mio_trait_assault_rifles: "ﯽﻤﺟﺎﻬﺗ ﯼﺎﻫﮓﻨﻔﺗ"
+ BEL_mio_trait_47mm_at_guns: "ﯼﺮﺘﻣﯽﻠﯿﻣ ۴۷ ﮏﻧﺎﺗﺪﺿ ﯼﺎﻫﭖﻮﺗ"
+ BEL_mio_trait_excellent_machining_tools: "ﯽﻟﺎﻋ ﯼﺎﻫﺭﺍﺰﺑﺍﻦﯿﺷﺎﻣ"
+ BEL_mio_trait_knight_engines: "ﺖﯾﺎﻧ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ BEL_mio_trait_heavy_machine_guns: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﻞﺴﻠﺴﻣ"
+ BEL_mio_trait_high_grade_armor: "ﮏﯾﻪﺟﺭﺩ ﻩﺭﺯ"
+ BEL_mio_trait_flourishing_automobile_industry: "ﺎﻓﻮﮑﺷ ﯼﺯﺎﺳﻭﺭﺩﻮﺧ ﺖﻌﻨﺻ"
+ BEL_mio_trait_fonderie_royale_canons: "ﯽﺘﻨﻄﻠﺳ ﯼﺮﮔﻪﺘﺨﯾﺭ ﯼﺎﻫﭖﻮﺗ"
+ BEL_mio_trait_stampe_et_vertrongen: "ﻦﮕﻧﻭﺮﺗﺭﻭ ﻭ ﭗﻣﺎﺘﺳﺍ"
+ BEL_mio_trait_stampe_et_renard: "ﺭﺎﻧﺭ ﻭ ﭗﻣﺎﺘﺳﺍ"
+
+ #CONGO - Organizations
+ COG_fonderie_royale_de_canons_leopoldville_organization: "ﻞﯾﻭﺪﻟﻮﭘﻮﺌﻟ ﭖﻮﺗ ﯽﺘﻨﻄﻠﺳ ﯼﺮﮔﻪﺘﺨﯾﺭ"
+ COG_fn_hershal_organization: "ﻝﺎﺷﺮﻫ ﻥﺍﻑﺍ"
+ COG_explosifs_congo_organization: "ﻮﮕﻨﮐ ﯽﯾﺎﻘﯾﺮﻓﺁ ﮤﺮﺠﻔﻨﻣ ﺩﺍﻮﻣ ﺖﮐﺮﺷ"
+
+
+ #AFGHANISTAN - Organizations
+ AFG_naval_organization: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+ AFG_tanks_organization: "ﺕﺍﺮﻫ ﯼﺎﻫﻪﻧﺎﺧﺩﺍﺭﺯ"
+ afg_tank_factory_mio: "ﺕﺎﻤﯿﻤﺼﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﯽﺘﻟﻭﺩ ﯼﺯﺎﺳﮏﻧﺎﺗ ﮥﻧﺎﺧﺭﺎﮐ\nﺪﺷﺎﺑ ﻩﺩﺮﮐ ﺲﯿﺳﺄﺗ §Y$AFG_placate_the_graduates$§!"
+ AFG_aircraft_organization: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯼﺩﺭﻮﻧﺍﻮﻫ ﺖﮐﺮﺷ"
+ afg_aircraft_factory_mio: "ﺕﺎﻤﯿﻤﺼﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﯽﺘﻟﻭﺩ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﮥﻧﺎﺧﺭﺎﮐ\nﺪﺷﺎﺑ ﻩﺩﺮﮐ ﺲﯿﺳﺄﺗ §Y$AFG_placate_the_graduates$§!"
+ AFG_infantry_organization: "ﻞﺑﺎﮐ ﯼﺯﺎﺳﮓﻨﻔﺗ ﺖﮐﺮﺷ"
+ afg_artillery_factory_mio: "ﺕﺎﻤﯿﻤﺼﺗ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﯽﺘﻟﻭﺩ ﯼﺯﺎﺳﭖﻮﺗ ﮥﻧﺎﺧﺭﺎﮐ\nﺪﺷﺎﺑ ﻩﺩﺮﮐ ﺲﯿﺳﺄﺗ ﺕﺎﻤﯿﻤﺼﺗ §Y$AFG_placate_the_graduates$§!"
+ AFG_artillery_organization: "ﻞﺑﺎﮐ ﯼﺮﮔﻪﺘﺨﯾﺭ ﮥﻧﺎﺧﺭﺎﮐ"
+ AFG_construct_mio_in_progress: "ﺖﺳﺍ ﻥﺎﯾﺮﺟ ﺭﺩ ﯽﺘﻌﻨﺻ-ﯽﻣﺎﻈﻧ ﻥﺎﻣﺯﺎﺳ ﺖﺧﺎﺳ"
+ AFG_khyber_pass_rifling_org: "ﺮﺒﯿﺧ ﮥﻧﺩﺮﮔ ﯽﺸﮐﻥﺎﺧ"
+ AFG_khyber_pass_rifling_org_cost_reduction_1: "ﯽﮕﻧﺎﺧ ﻊﯾﺎﻨﺻ"
+ AFG_khyber_pass_rifling_org_cost_reduction_2: "ﺕﺎﻌﯾﺎﺿ ﻞﯾﺪﺒﺗ"
+ AFG_khyber_pass_rifling_org_cost_reduction_3: "ﯽﺘﻨﺳ ﺕﺭﺎﻬﻣ"
+
+ #IRAN - Organizations
+ PER_tehran_armor_organization: "ﻥﺍﺮﻬﺗ ﯽﻫﺭﺯ ﻊﯾﺎﻨﺻ"
+ PER_qorkhaneh_organization: "ﻪﻧﺎﺧﺭﻮﻗ"
+ PER_shahbaz_organization: "ﺯﺎﺒﻬﺷ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ"
+ PER_iranian_shipyards_organization: "ﻥﺍﺮﯾﺍ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+ PER_motor_organization: "ﻝﺎﻧﻮﯿﺳﺎﻧ ﻥﺍﺮﯾﺍ ﺖﮐﺮﺷ"
+
+ #Iraq - Organizations
+ IRQ_tanks_organization: "ﺖﯾﺮﮑﺗ ﯽﻫﺭﺯ ﻊﯾﺎﻨﺻ"
+ IRQ_naval_organization: "ﻩﺮﺼﺑ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+ IRQ_aircraft_organization: "ﻪﯿﻧﺎﺒﺣ ﮏﯿﻣﺎﻨﯾﺩﻭﺮﯾﺁ ﻊﯾﺎﻨﺻ"
+ IRQ_infantry_organization: "ﻒﺠﻧ ﯼﺯﺎﺳﮓﻨﻔﺗ ﺖﮐﺮﺷ"
+ IRQ_artillery_organization: "ﺩﺍﺪﻐﺑ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ IRQ_motor_organization: "ﻞﺻﻮﻣ ﯼﺯﺎﺳﺭﻮﺗﻮﻣ ﺖﮐﺮﺷ"
+ IRQ_support_organization: "ﻼﺑﺮﮐ ﮎﺎﺷﻮﭘ ﻭ ﺖﻧﺯﺮﺑ ﮥﻧﺎﺧﺭﺎﮐ"
+ IRQ_multi_role_aircraft_organization: "ﻪﺒﯿﻌﺷ ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﻥﺎﻤﺗﺭﺎﭘﺩ"
+ IRQ_close_air_support_aircraft_organization: "ﺪﯿﺷﺮﻟﺍ ﯽﯾﺍﻮﻫ ﯽﻨﻓ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ IRQ_submarine_organization: "ﺮﺼﻗﻡﺍ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﭽﺿﻮﺣ"
+ IRQ_kuwait_dockyards_organization: "ﺖﯾﻮﮐ ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﭽﺿﻮﺣ"
+
+ CHI_camco_organization_sea: "$CHI_camco_1$"
+ CHI_sinaw_organization_sea: "SINAW"
+ CHI_shanghai_arsenal: "ﯼﺎﻬﮕﻧﺎﺷ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ CHI_taiyuan_arsenal_organization_sea: "$CHI_taiyuan_arsenal_organization$"
+ CHI_liaoning_arsenal_organization_sea: "$CHI_liaoning_arsenal_organization$"
+ CHI_hanyan_arsenal_organization_sea: "$CHI_hanyan_arsenal_organization$"
+ CHI_mukden_arsenal_organization_sea: "$CHI_mukden_arsenal_organization$"
+ CHI_china_automobile_corporation_organization: "ﻦﯿﭼ ﯼﺯﺎﺳﻭﺭﺩﻮﺧ ﺖﮐﺮﺷ"
+ CHI_kiangnan_shipyard_group_organization_sea: "ﻥﺎﻧﮓﻧﺎﯿﺟ ﯼﺯﺎﺳﯽﺘﺸﮐ ﮥﻧﺎﺧﺭﺎﮐ"
+ CHI_dagu_shipyard_organization_sea: "$CHI_dagu_shipyard_organization$"
+ CHI_jinling_arsenal_organization: "ﮓﻨﯿﻟﻦﯿﺟ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ generic_mio_initial_trait_light_armored_manufacturer: "ﮏﺒﺳ ﯽﻫﺭﺯ ﺕﺍﻭﺩﺍ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_trait_locally_sourced_alloys: "ﯽﻠﺤﻣ ﻊﺑﺎﻨﻣ ﺯﺍ ﻩﺪﺷﻪﯿﻬﺗ ﯼﺎﻫﮊﺎﯿﻟﺁ"
+ generic_mio_trait_reinforcing_plates: "ﻩﺪﻨﻨﮐﺖﯾﻮﻘﺗ ﺕﺎﺤﻔﺻ"
+ generic_mio_trait_self_cycling_guns: "ﺭﺍﺬﮔﺭﺎﺑﺩﻮﺧ ﻡﺮﮔ ﯼﺎﻫﺡﻼﺳ"
+ generic_mio_trait_superior_fuel_mix: "ﺮﺗﺮﺑ ﺖﺧﻮﺳ ﺐﯿﮐﺮﺗ"
+ generic_mio_trait_fully_auto_pistol: "ﺭﺎﮐﺩﻮﺧﻪﻤﯿﻧ ﯼﺎﻫﻪﭽﻧﺎﭙﺗ"
+ generic_mio_trait_long_range_priority: "ﺪﻨﻠﺑ ﺩﺮﺑ ﺖﯾﻮﻟﻭﺍ"
+ generic_mio_trait_sufficient_armor: "ﯽﻓﺎﮐ ﻩﺭﺯ"
+ generic_mio_trait_simplified_hulls: "ﻩﺪﺷﻩﺩﺎﺳ ﯼﺎﻫﻪﻧﺪﺑ"
+ generic_mio_trait_modular_construction: "ﯼﺍﻪﻧﺎﻤﯿﭘ ﺖﺧﺎﺳ"
+ generic_mio_trait_increased_amount_of_bulkheads: "ﻒﻋﺎﻀﻣ ﺪﻨﺑﺏﺁ ﯼﺎﻫﻩﺭﺍﻮﯾﺩ"
+ CHI_local_bomber_production_tt: "ﺪﺷﺎﺑ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ §Y$CHI_local_bomber_production$§! ﺰﮐﺮﻤﺗ"
+ CHI_local_fighter_production_tt: "ﺪﺷﺎﺑ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ §Y$CHI_local_fighter_production$§! ﺰﮐﺮﻤﺗ"
+ CHI_camco_tt: "ﺪﺷﺎﺑ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ §Y$CHI_camco$§! ﺰﮐﺮﻤﺗ"
+ CHI_chinese_panzers_TT: "ﺪﺷﺎﺑ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ ﺍﺭ §Y$CHI_chinese_panzers$§! ﺰﮐﺮﻤﺗ"
+
+
+
+
+
+
+ ### PRC - Organizations
+ PRC_factory_617_organization: "۶۱۷ ﮥﻧﺎﺧﺭﺎﮐ"
+ PRC_factory_617_early_mbt_trait: "ﻪﯿﻟﻭﺍ ﺩﺮﺒﻧ ﻥﺍﺪﯿﻣ ﯽﻠﺻﺍ ﯼﺎﻫﮏﻧﺎﺗ"
+ PRC_first_tractor_company_organization: "ﯼﺯﺎﺳﺭﻮﺘﮐﺍﺮﺗ ﺖﮐﺮﺷ ﻦﯿﺘﺴﺨﻧ"
+ PRC_first_tractor_company_peoples_tank_trait: "ﻖﻠﺧ ﮏﻧﺎﺗ"
+ PRC_shipbuilding_industry_bureau_organization: "ﯼﺯﺎﺳﯽﺘﺸﮐ ﻊﯾﺎﻨﺻ ﮤﺭﺍﺩﺍ"
+ PRC_shipbuilding_industry_bureau_nascant_shipbuilding_trait: "ﺎﭘﻮﻧ ﯼﺯﺎﺳﯽﺘﺸﮐ"
+ PRC_dalian_shipbuilding_company_organization: "ﻥﺎﯿﻟﺍﺩ ﯼﺯﺎﺳﯽﺘﺸﮐ ﺖﮐﺮﺷ"
+ PRC_dalian_shipbuilding_company_carrier_learners: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﻥﺍﺯﻮﻣﺁﻮﻧ"
+ PRC_dalian_shipbuilding_company_domestic_carriers_trait: "ﯽﻣﻮﺑ ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﮥﻣﺎﻧﺮﺑ"
+ PRC_dalian_shipbuilding_company_mass_production_carriers_trait: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ PRC_peoples_aviation_company_of_china_organization: "ﻦﯿﭼ ﻖﻠﺧ ﯼﺩﺭﻮﻧﺍﻮﻫ ﺖﮐﺮﺷ"
+ PRC_peoples_aviation_company_of_china_power_of_monopoly_trait: "ﺭﺎﺼﺤﻧﺍ ﺕﺭﺪﻗ"
+ PRC_shenyang_aircraft_corporation_organization: "ﮓﻧﺎﯾﻦﺷ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﺖﮐﺮﺷ"
+ PRC_shenyang_aircraft_corporation_domestic_jet_manufacturer_trait: "ﺖﺟ ﯽﻣﻮﺑ ﮤﺪﻧﺯﺎﺳ"
+ PRC_harbin_aircraft_industry_group_organization: "ﻦﯿﺑﺭﺎﻫ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﻊﯾﺎﻨﺻ ﻩﻭﺮﮔ"
+ PRC_harbin_aircraft_industry_group_harbin_aircraft_manufacturing_plant_trait: "ﻦﯿﺑﺭﺎﻫ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﮥﻧﺎﺧﺭﺎﮐ"
+ PRC_harbin_aircraft_industry_group_factory_122_trait: "۱۲۲ ﮥﻧﺎﺧﺭﺎﮐ"
+ PRC_harbin_aircraft_industry_group_organization_non_gtd: "ﻦﯿﺑﺭﺎﻫ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﻊﯾﺎﻨﺻ ﻩﻭﺮﮔ"
+ PRC_ordenance_bureau_organization: "ﺕﺎﺤﯿﻠﺴﺗ ﮤﺭﺍﺩﺍ"
+ PRC_ordenance_bureau_central_planning_trait: "ﯼﺰﮐﺮﻣ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ"
+ PRC_huangyadong_arsenal_organization: "ﮓﻧﻭﺩﺎﯾﮓﻧﺍﻮﻫ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ PRC_huangyadong_arsenal_cave_industry_trait: "ﯼﺭﺎﻏ ﺖﻌﻨﺻ"
+ PRC_huangyadong_arsenal_jewell_in_the_crown_trait: "ﺝﺎﺗ ﻦﯿﮕﻧ"
+ PRC_cmc_military_industry_bureau_organization: "ﯼﺰﮐﺮﻣ ﯽﻣﺎﻈﻧ ﻥﻮﯿﺴﯿﻤﮐ ﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﮤﺭﺍﺩﺍ"
+ PRC_cmc_military_industry_bureau_center_of_the_red_arsenal_trait: "ﺥﺮﺳ ﮥﻧﺎﺧﺩﺍﺭﺯ ﺰﮐﺮﻣ"
+ PRC_first_automative_works_organization: "ﯼﺯﺎﺳﻭﺭﺩﻮﺧ ﮥﻧﺎﺧﺭﺎﮐ ﻦﯿﺘﺴﺨﻧ"
+ PRC_first_automative_works_organization_non_lar: "ﯼﺯﺎﺳﻭﺭﺩﻮﺧ ﮥﻧﺎﺧﺭﺎﮐ ﻦﯿﺘﺴﺨﻧ"
+ PRC_first_automative_works_soviet_advisors_trait: "ﯼﻭﺭﻮﺷ ﻥﺍﺭﺎﺸﺘﺴﻣ"
+ PRC_harbin_aircraft_industry_group_organization_header: "ﺎﻫﺩﺮﮕﻟﺎﺑ"
+ PRC_dalian_shipbuilding_company_organization_header: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﮥﻣﺎﻧﺮﺑ"
+ PRC_shipbuilding_industry_bureau_organization_header: "ﺖﻌﻨﺻ"
+ PRC_huangyadong_arsenal_organization_header: "ﺖﻌﻨﺻ"
+ PRC_shenyang_aircraft_corporation_factory_112_trait: "۱۱۲ ﮥﻧﺎﺧﺭﺎﮐ"
+ PRC_peoples_aviation_company_of_china_transport_planes_trait: "ﻦﯿﺷﻮﯿﻠﯾﺍ ﻥﺎﮔﻭﺎﻧ"
+ PRC_shipbuilding_industry_bureau_office_of_the_science_technology_committee_trait: "ﯼﺭﻭﺎﻨﻓ ﻭ ﻢﻠﻋ ﮥﺘﯿﻤﮐ ﺮﺘﻓﺩ"
+
+ ### Philippines MIOs ###
+
+ PHI_mio_trait_rugged_construction: "ﻡﻭﺎﻘﻣ ﺖﺧﺎﺳ"
+ PHI_mio_trait_use_local_materials: "ﯽﻠﺤﻣ ﺩﺍﻮﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ"
+ PHI_mio_trait_naval_caliber_artillery: "ﯽﯾﺎﯾﺭﺩ ﺮﺒﯿﻟﺎﮐ ﮥﻧﺎﺨﭘﻮﺗ"
+ PHI_mio_trait_civilian_smugglers: "ﯽﻣﺎﻈﻧﺮﯿﻏ ﻥﺎﯿﭽﻗﺎﭼﺎﻗ"
+ PHI_mio_trait_ethanol_fuel_adaptations: "ﻝﻮﻧﺎﺗﺍ ﺖﺧﻮﺳ ﺎﺑ ﯼﺭﺎﮔﺯﺎﺳ"
+ PHI_mio_trait_coconut_fuel_adaptations: "ﻞﯿﮔﺭﺎﻧ ﺖﺧﻮﺳ ﺎﺑ ﯼﺭﺎﮔﺯﺎﺳ"
+ PHI_mio_trait_coastal_specialization: "ﯽﻠﺣﺎﺳ ﺺﺼﺨﺗ"
+ PHI_mio_trait_employ_civilian_cargo: "ﯽﻣﺎﻈﻧﺮﯿﻏ ﯼﺭﺎﺑ ﯼﺎﻫﺭﻭﺎﻨﺷ ﯼﺮﯿﮔﺭﺎﮐﻪﺑ"
+ PHI_mio_trait_ad_hoc_armor_reinforcement: "ﻩﺭﺯ ﮥﻫﺍﺪﺑ ﺖﯾﻮﻘﺗ"
+ PHI_mio_trait_widened_tracks: "ﺮﺗﻦﻬﭘ ﯼﺎﻫﯽﻨﺷ"
+ PHI_mio_trait_widened_tires: "ﺮﺗﻦﻬﭘ ﯼﺎﻫﮏﯿﺘﺳﻻ"
+ PHI_mio_trait_improvised_bombs: "ﺯﺎﺳﺖﺳﺩ ﯼﺎﻫﺐﻤﺑ"
+ PHI_mio_trait_engine_filters: "ﺭﻮﺗﻮﻣ ﯼﺎﻫﺮﺘﻠﯿﻓ"
+
+
+########################################################################                                                 
+
+ ######   ######## ##    ## ######## ########  ####  ######   ######  
+##    ##  ##       ###   ## ##       ##     ##  ##  ##    ## ##    ## 
+##        ##       ####  ## ##       ##     ##  ##  ##       ##       
+##   #### ######   ## ## ## ######   ########   ##  ##        ######  
+##    ##  ##       ##  #### ##       ##   ##    ##  ##             ## 
+##    ##  ##       ##   ### ##       ##    ##   ##  ##    ## ##    ## 
+ ######   ######## ##    ## ######## ##     ## ####  ######   ######  
+
+
+### GENERIC TOOLTIPS FOR SPECIAL TRAITS ##
+ generic_has_already_completed_this_trait: "ﯼﺮﮕﯾﺩ ﻥﺎﻣﺯﺎﺳ ﺭﺩ ﺍﺭ ﯽﮔﮋﯾﻭ ﻦﯾﺍ ،ﻦﯾﺍ ﺯﺍ ﺶﯿﭘ \nﺖﺳﺍ ﻩﺩﺮﮐ ﻞﯿﻤﮑﺗ"
+ generic_trait_will_not_be_available_in_other_organizations: "ﺱﺮﺘﺳﺩ ﺭﺩ ﺎﻫﻥﺎﻣﺯﺎﺳ ﺮﯾﺎﺳ ﺭﺩ ﺮﮕﯾﺩ ﯽﮔﮋﯾﻭ ﻦﯾﺍ§R\n.§Rﺩﻮﺑ ﺪﻫﺍﻮﺨﻧ§! §!"
+
+
+###  ##  #  # # #     #   # ###  ##       ##  ###   ##  #  # ### ### #   # ###  ###  ## 
+ #  #  # ## # # #     ## ##  #  #  #     #  # #  # #  # #  # #    #   # #  #  # #   #   
+ #  #### # ## ##      # # #  #  #  #     #### ###  #    #### ##   #    #   ###  ##   #  
+ #  #  # #  # # #     #   #  #  #  #     #  # #  # #  # #  # #    #    #   #    #     # 
+ #  #  # #  # # #     #   # ###  ##      #  # #  #  ##  #  # ###  #    #   #    ### ##  
+
+
+################################
+#### GENERAL TANK DESIGNER ####
+################################
+ generic_tank_organization: "ﮏﻧﺎﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_standardized_production: "ﻩﺪﺷﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_simplified_suspension: "ﻩﺪﺷﻩﺩﺎﺳ ﻖﯿﻠﻌﺗ ﻢﺘﺴﯿﺳ"
+ generic_mio_trait_crew_ergonomics: "ﻪﻣﺪﺧ ﯽﻣﻮﻧﻮﮔﺭﺍ"
+ generic_mio_trait_improved_tracks: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺎﻫﯽﻨﺷ"
+ generic_mio_trait_command_upgrades: "ﺪﯾﺩ ﻥﺍﺪﯿﻣ ﺩﻮﺒﻬﺑ"
+ generic_mio_trait_standardized_components: "ﻩﺪﺷﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﺕﺎﻌﻄﻗ"
+ generic_mio_trait_improved_tooling: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺯﺎﺳﺭﺍﺰﺑﺍ"
+ generic_mio_trait_quality_improvements: "ﺖﯿﻔﯿﮐ ﺩﻮﺒﻬﺑ"
+ generic_mio_trait_defensive_equipment: "ﯼﺭﻮﺤﻣ ﮥﯾﺎﭘ ﺮﺑ ﻩﺪﺷﺐﺼﻧ ﯼﺎﻫﺡﻼﺳ"
+ generic_mio_trait_long_barreled_guns: "ﺪﻨﻠﺑﻪﻟﻮﻟ ﯼﺎﻫﭖﻮﺗ"
+ generic_mio_trait_anti_tank_specialization: "ﮏﻧﺎﺗﺪﺿ ﺺﺼﺨﺗ"
+ generic_mio_trait_infantry_support_tanks: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﮏﻧﺎﺗ"
+
+
+################################
+#### INFANTRY TANK DESIGNER ####
+################################
+ generic_infantry_tank_organization: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﮏﻧﺎﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_infantry_tanks_designer: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﮏﻧﺎﺗ ﺡﺍﺮﻃ"
+ generic_mio_trait_single_engine: "ﻡﺍﻭﺩﺎﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_dual_engine_redundancy: "ﻥﺎﻨﯿﻤﻃﺍﻞﺑﺎﻗ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_interleaved_track_wheels: "ﮒﺭﺰﺑ ﺮﺑﺭﺎﺑ ﯼﺎﻫﺥﺮﭼ"
+ generic_mio_trait_overlapped_track_wheels: "ﮏﭼﻮﮐ ﺮﺑﺭﺎﺑ ﯼﺎﻫﺥﺮﭼ"
+ generic_mio_trait_battle_tank_specifications: "ﻪﻨﺧﺭ ﮏﻧﺎﺗ ﺕﺎﺼﺨﺸﻣ"
+ generic_mio_trait_adaptable_turret_ring: "ﺮﯾﺬﭘﻖﯿﺒﻄﺗ ﮏﺟﺮﺑ ﮥﻘﻠﺣ"
+ generic_mio_trait_turret_sights: "ﮎﺪﺒﻨﮔ ﺪﯾﺩ ﻥﺍﺪﯿﻣ ﺩﻮﺒﻬﺑ"
+ generic_mio_trait_close_support_role: "ﮏﯾﺩﺰﻧ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺶﻘﻧ"
+ generic_mio_trait_anti_tank_role: "ﮏﻧﺎﺗﺪﺿ ﺶﻘﻧ"
+ generic_mio_trait_adaptable_chassis: "ﺮﯾﺬﭘﻖﯿﺒﻄﺗ ﯽﺳﺎﺷ"
+ generic_mio_trait_light_tank_specialization: "ﮏﺒﺳ ﮏﻧﺎﺗ ﺺﺼﺨﺗ"
+ generic_mio_trait_medium_tank_specialization: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﺺﺼﺨﺗ"
+ generic_mio_trait_heavy_tank_specialization: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗ ﺺﺼﺨﺗ"
+ generic_mio_trait_thick_armor: "ﻢﯿﺨﺿ ﻩﺭﺯ"
+ generic_mio_trait_even_thicker_armor: "ﺮﺗﻢﯿﺨﺿ ﯽﺘﺣ ﻩﺭﺯ"
+
+
+################################
+#### MOBILE TANK DESIGNER ######
+################################
+ generic_mobile_tank_organization: "ﮎﺮﺤﺘﻣ ﮏﻧﺎﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_fast_tanks_designer: "ﻊﯾﺮﺳ ﮏﻧﺎﺗ ﺡﺍﺮﻃ"
+ generic_mio_trait_improved_boogies: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﮊﻮﺑ ﯼﺎﻫﺥﺮﭼ"
+ generic_mio_engine_optimization: "ﺭﻮﺗﻮﻣ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ"
+ generic_mio_reduced_fuel_usage: "ﺖﺧﻮﺳ ﯼﺭﻭﻩﺮﻬﺑ"
+ generic_mio_improved_ventilation: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﮥﯾﻮﻬﺗ"
+ generic_mio_improved_tracks_and_suspension: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻖﯿﻠﻌﺗ ﻢﺘﺴﯿﺳ ﻭ ﯽﻨﺷ"
+ generic_mio_sloping_armor: "ﺭﺍﺩﺐﯿﺷ ﻩﺭﺯ"
+ generic_mio_lighter_materials: "ﺮﺗﮏﺒﺳ ﺩﺍﻮﻣ"
+ generic_mio_armor_hardening_process: "ﻩﺭﺯ ﯼﺭﺎﮐﺖﺨﺳ ﺪﻨﯾﺍﺮﻓ"
+ generic_mio_enlarged_breech: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺭﺎﺠﻔﻧﻻﺍﺪﯾﺪﺷ ﺕﺎﻤﻬﻣ"
+ generic_mio_gunner_sight_improvements: "ﯽﭽﭘﻮﺗ ﯼﻭﺭﻪﻧﺎﺸﻧ ﮥﻧﺎﻣﺎﺳ ﺩﻮﺒﻬﺑ"
+ generic_mio_quality_assurance_routines: "ﺖﯿﻔﯿﮐ ﻦﯿﻤﻀﺗ ﯼﺎﻫﻝﺍﻭﺭ"
+ generic_mio_streamlined_production: "ﻩﺪﺷﯼﺯﺎﺳﻥﺍﻭﺭ ﺪﯿﻟﻮﺗ"
+
+
+################################
+#### MEDIUM TANK DESIGNER ######
+################################
+ generic_medium_tank_organization: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_medium_tank_designer: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﺡﺍﺮﻃ"
+ generic_mio_trait_power_traverse: "ﮏﺟﺮﺑ ﮤﺰﯿﻧﺎﮑﻣ ﺵﺩﺮﮔ"
+ generic_mio_trait_all_round_cupola: "ﻪﺒﻧﺎﺟﻪﻤﻫ ﺪﯾﺩ ﺎﺑ ﮎﺪﺒﻨﮔ"
+ generic_mio_trait_simplified_turret_design: "ﮏﺟﺮﺑ ﮤﺪﺷﻩﺩﺎﺳ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_specialist_shells: "APBC ﺕﺎﻤﻬﻣ"
+ generic_mio_trait_improved_gun_metallurgy: "ﭖﻮﺗ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﮊﺭﻮﻟﺎﺘﻣ"
+ generic_mio_trait_advanced_shells: "APCR ﺕﺎﻤﻬﻣ"
+ generic_mio_trait_armor_steel_working: "ﻩﺭﺯ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_spaced_armor: "ﺭﺍﺩﻪﻠﺻﺎﻓ ﻩﺭﺯ"
+ generic_mio_trait_crew_survival_layout: "ﻪﻣﺪﺧ ﯼﺮﯾﺬﭘﺎﻘﺑ"
+ generic_mio_trait_sloped_side_armor: "ﺭﺍﺩﺐﯿﺷ ﯽﺒﻧﺎﺟ ﻩﺭﺯ"
+ generic_mio_trait_truck_engines: "ﻥﻮﯿﻣﺎﮐ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_aircraft_engines: "ﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_improved_suspension: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻖﯿﻠﻌﺗ ﮥﻧﺎﻣﺎﺳ"
+
+
+################################
+##### HEAVY TANK DESIGNER ######
+################################
+ generic_heavy_tank_organization: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_heavy_tank_designer: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗ ﺡﺍﺮﻃ"
+ generic_mio_trait_wide_tracks: "ﺾﯾﺮﻋ ﯼﺎﻫﯽﻨﺷ"
+ generic_mio_trait_fire_extinguishers: "ﻖﯾﺮﺣ ﯼﺎﻔﻃﺍ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ"
+ generic_mio_trait_one_piece_hull_side_coverings: "ﯼﺍﻪﻧﺎﻤﯿﭘ ﮊﺎﺘﻧﻮﻣ"
+ generic_mio_trait_simplified_transmission_system: "ﻩﺪﺷﻩﺩﺎﺳ ﺕﺭﺪﻗ ﻝﺎﻘﺘﻧﺍ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_improved_engine_output: "ﺭﻮﺗﻮﻣ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﺟﻭﺮﺧ ﻥﺍﻮﺗ"
+ generic_mio_trait_sloping_armor: "ﺭﺍﺩﺐﯿﺷ ﻩﺭﺯ"
+ generic_mio_trait_improved_crew_ergonomics: "ﻪﻣﺪﺧ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﻣﻮﻧﻮﮔﺭﺍ"
+ generic_mio_trait_reinforced_construction: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﺭﺎﺘﺧﺎﺳ"
+ generic_mio_trait_fully_cast_turret: "ﻩﺪﺷﯼﺮﮔﻪﺘﺨﯾﺭ ًﻼﻣﺎﮐ ﮏﺟﺮﺑ"
+ generic_mio_trait_commander_cupola: "ﻩﺪﻧﺎﻣﺮﻓ ﮎﺪﺒﻨﮔ"
+ generic_mio_trait_simplified_layout: "ﻩﺪﺷﻩﺩﺎﺳ ﯼﺪﻨﺑﺡﺮﻃ"
+ generic_mio_trait_high_explosive_shells: "ﯽﺸﮐﺮﺗ-ﯼﺭﺎﺠﻔﻧﺍ ﯼﺎﻫﻪﻟﻮﻠﮔ"
+ generic_mio_trait_apcr_hvap_shells: "APCR/HVAP ﺕﺎﻤﻬﻣ"
+
+
+#####################################
+##### TANK REFURBISHMENT PLANT ######
+#####################################
+ generic_tank_refurbishment_plant_organization: "ﮏﻧﺎﺗ ﯼﺯﺎﺳﺯﺎﺑ ﮥﻧﺎﺧﺭﺎﮐ"
+ generic_mio_initial_trait_tank_refurbishment_plant: "ﮏﻧﺎﺗ ﯼﺯﺎﺳﺯﺎﺑ ﮥﻧﺎﺧﺭﺎﮐ"
+ generic_mio_trait_enemy_tank_refitting: "ﯽﺘﻤﯿﻨﻏ ﯼﺎﻫﮏﻧﺎﺗ ﺩﺪﺠﻣ ﺰﯿﻬﺠﺗ"
+ generic_mio_trait_efficient_scrap_recycling: "ﺕﺎﻌﯾﺎﺿ ﺪﻣﺁﺭﺎﮐ ﺖﻓﺎﯾﺯﺎﺑ"
+ generic_mio_trait_high_volume_smelter: "ﺖﯿﻓﺮﻇﺮﭘ ﺏﻭﺫ ﮤﺭﻮﮐ"
+ generic_mio_trait_high_powered_engine_production: "ﺕﺭﺪﻗﺮﭘ ﯼﺎﻫﺭﻮﺗﻮﻣ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_heavy_duty_machine_tools: "ﺭﺎﮐﻦﯿﮕﻨﺳ ﯼﺎﻫﺭﺍﺰﺑﺍﻦﯿﺷﺎﻣ"
+ generic_mio_trait_multi_plant_cooperation: "ﯼﺍﻪﻧﺎﺧﺭﺎﮐﻦﯿﺑ ﯼﺭﺎﮑﻤﻫ"
+ generic_mio_trait_standardized_secondary_armament: "ﻩﺪﺷﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﮥﯾﻮﻧﺎﺛ ﺕﺎﺤﯿﻠﺴﺗ"
+ generic_mio_trait_mass_small_arms_ammunition_production: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﺕﺎﻤﻬﻣ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_plant_tech_exchange: "ﯼﺍﻪﻧﺎﺧﺭﺎﮐ ﯼﺭﻭﺎﻨﻓ ﻝﺩﺎﺒﺗ"
+ generic_mio_trait_dual_plant_main_armament_production: "ﻪﻧﺎﺧﺭﺎﮐ ﻭﺩ ﺭﺩ ﯽﻠﺻﺍ ﺕﺎﺤﯿﻠﺴﺗ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_24h_rotation_shifts: "ﻪﺘﻋﺎﺳ ۲۴ ﯽﺸﺧﺮﭼ ﯼﺎﻫﺖﻔﯿﺷ"
+ generic_mio_trait_long_distance_escort: "ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ ﻦﮔﺍﻭ"
+ generic_mio_trait_barrels_of_hell: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﭖﻮﺗ ﯼﺮﺑﺭﺎﮐ ﺮﯿﯿﻐﺗ"
+
+ #####################################
+ ##### ASSAULT GUNS MANUFACTURER #####
+ #####################################
+ generic_assault_guns_organization: "ﯽﻤﺟﺎﻬﺗ ﯼﺎﻫﭖﻮﺗ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_assault_guns_organization: "ﯽﻤﺟﺎﻬﺗ ﯼﺎﻫﭖﻮﺗ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_trait_light_assault_gun_improvements: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺭﻮﮑﺳﺍ ﯼﺎﻫﺭﺎﺒﺸﺗﺁ"
+ generic_mio_trait_light_assault_gun_anti_tank_combo: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﮤﺭﺯﺪﺿ ﯼﺭﺎﺠﻔﻧﺍ ﺕﺎﻤﻬﻣ"
+ generic_mio_trait_light_assault_gun_improved_cannon_stabilization: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺭﺎﺠﻔﻧﺍ ﺕﺎﻤﻬﻣ"
+ generic_mio_trait_light_assault_gun_10_5_iefh_ammunition: "ﺪﮕﻟ ﯼﺎﻫﻩﺪﻨﻨﮐﻞﯾﺪﻌﺗ ﺩﻮﺒﻬﺑ"
+ generic_mio_trait_medium_assault_gun_improvements: "ﯽﻤﺟﺎﻬﺗ ﮥﻧﺎﺨﭘﻮﺗ"
+ generic_mio_lighter_materials_assault_guns: "ﺮﺗﮏﺒﺳ ﺩﺍﻮﻣ"
+ generic_mio_armor_hardening_process_assault_guns: "ﻩﺭﺯ ﯼﺭﺎﮐﺖﺨﺳ ﮤﺩﺮﺘﺴﮔ ﯼﺎﻫﺪﻨﯾﺍﺮﻓ"
+ generic_mio_medium_assault_gun_rocket_tubes: "ﯽﻫﺭﺯ ﯽﺸﺸﮐﺩﻮﺧ ﺯﺍﺪﻧﺍﺖﮐﺍﺭ"
+ generic_mio_medium_assault_gun_75_mm_43M_tank_gun: "ﯽﻤﺸﭼﻭﺩ ﯽﮑﯿﺘﭘﺍ ﺕﺍﺰﯿﻬﺠﺗ"
+ generic_mio_medium_assault_gun_low_slung_superstructure_and_fighting_compartment: "ﻉﺎﻔﺗﺭﺍﻢﮐ ﯼﺎﻨﺑﻭﺭ"
+ generic_mio_trait_heavy_assault_gun_improvements: "ﮎﺮﺤﺘﻣ ﺶﺗﺁ ﯼﺎﻫﻩﺎﮕﯾﺎﭘ"
+ generic_mio_trait_fully_cast_turret_assault_gun: "ﻩﺪﯿﺷﻮﭘﺮﺳ ﯼﺎﻨﺑﻭﺭ"
+ generic_mio_trait_assault_gun_improved_tracks: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﯽﻨﺷ"
+
+
+
+ ## #  # ### ###      #   # ###  ##       ##  ###   ##  #  # ### ### #   # ###  ###  ## 
+#   #  #  #  #  #     ## ##  #  #  #     #  # #  # #  # #  # #    #   # #  #  # #   #   
+ #  ####  #  ###      # # #  #  #  #     #### ###  #    #### ##   #    #   ###  ##   #  
+  # #  #  #  #        #   #  #  #  #     #  # #  # #  # #  # #    #    #   #    #     # 
+##  #  # ### #        #   # ###  ##      #  # #  #  ##  #  # ###  #    #   #    ### ##  
+
+
+######################################
+#### TASK FORCE SHIP MANUFACTURER ####
+######################################
+ generic_task_force_ship_organization: "ﻩﻭﺮﮔﻭﺎﻧ ﯼﺎﻫﯽﺘﺸﮐ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_task_force_ship_builders: "ﻩﻭﺮﮔﻭﺎﻧ ﻥﺍﺯﺎﺳﯽﺘﺸﮐ"
+ generic_mio_trait_long_range_cruising: "ﺩﺮﺑﺭﻭﺩ ﺶﯾﺎﻤﯿﭘ"
+ generic_mio_trait_high_speed_cruising: "ﻻﺎﺑ ﺖﻋﺮﺳ ﺎﺑ ﺶﯾﺎﻤﯿﭘ"
+ generic_mio_trait_splinter_protection: "ﺶﮐﺮﺗ ﺮﺑﺍﺮﺑ ﺭﺩ ﺖﻇﺎﻔﺣ"
+ generic_mio_trait_transom_stern: "ﯽﮑﯿﻣﺎﻨﯾﺩﻭﺭﺪﯿﻫ ﯼﺎﻫﺩﻮﺒﻬﺑ"
+ generic_mio_trait_underway_replenishment_equipment: "ﺖﮐﺮﺣ ﻝﺎﺣ ﺭﺩ ﯽﻧﺎﺳﺭﺕﺎﮐﺭﺍﺪﺗ ﺕﺍﺰﯿﻬﺠﺗ"
+ generic_mio_trait_secondary_fire_director_control: "ﻪﯾﻮﻧﺎﺛ ﺶﺗﺁ ﺖﯾﺍﺪﻫ ﻩﺎﮕﺘﺳﺩ ﻝﺮﺘﻨﮐ"
+ generic_mio_trait_flight_deck_edge_aa_mounts: "ﺯﺍﻭﺮﭘ ﮥﺷﺮﻋ ﮥﺒﻟ ﯽﯾﺍﻮﻫﺪﺿ ﯼﺎﻫﻪﯾﺎﭘ"
+ generic_mio_trait_gyro_stabilized_mounts: "ﭖﻮﮑﺳﻭﺮﯾﮊ ﺎﺑ ﻩﺪﺷﺖﯿﺒﺜﺗ ﯼﺎﻫﻪﯾﺎﭘ"
+ generic_mio_trait_rapid_fire_guns: "ﻊﯾﺮﺳﺶﺗﺁ ﯼﺎﻫﭖﻮﺗ"
+ JAP_generic_mio_trait_rapid_fire_guns: "۹۵ ﭗﯾﺎﺗ ﯼﺮﺘﻣﯽﻠﯿﻣ ۲۵ ﮥﻧﺎﮔﻪﺳ ﯽﯾﺍﻮﻫﺪﺿ ﮥﯾﺎﭘ"
+ generic_mio_trait_advanced_fitting_works: "ﻪﺘﻓﺮﺸﯿﭘ ﺰﯿﻬﺠﺗ ﺕﺎﯿﻠﻤﻋ"
+ generic_mio_trait_carrier_flight_operations_center: "ﻖﯾﺮﺣ ﯼﺎﻔﻃﺍ ﮥﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﭗﻤﭘ"
+ generic_mio_trait_primary_fire_director_control: "ﯽﻠﺻﺍ ﺶﺗﺁ ﺖﯾﺍﺪﻫ ﻝﺮﺘﻨﮐ"
+ generic_mio_trait_high_velocity_guns: "ﺖﻋﺮﺳﺮﭘ ﯼﺎﻫﭖﻮﺗ"
+ JAP_generic_mio_trait_high_velocity_guns: "ﻥﺎﻨﯿﻤﻃﺍﻞﺑﺎﻗ ﻩﺭﺯﺪﺿ ﯼﺎﻫﻩﺭﻮﺳﺎﻣ"
+
+#######################################
+#### BATTLE LINE SHIP MANUFACTURER ####
+#######################################
+ generic_battle_line_ship_organization: "ﺩﺮﺒﻧ ﻂﺧ ﯼﺎﻫﯽﺘﺸﮐ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_battle_line_ship_builders: "ﺩﺮﺒﻧ ﻂﺧ ﻥﺍﺯﺎﺳﯽﺘﺸﮐ"
+ generic_mio_trait_external_armor_belt: "ﯼﺩﻮﻤﻋ ﯽﻫﺭﺯ ﺪﻨﺑﺮﻤﮐ"
+ generic_mio_trait_internal_armor_belt: "ﻞﯾﺎﻣ ﯽﻫﺭﺯ ﺪﻨﺑﺮﻤﮐ"
+ generic_mio_trait_hardened_critical_components: "ﻩﺪﺷﯼﺯﺎﺳﻡﻭﺎﻘﻣ ﯽﺗﺎﯿﺣ ﺕﺎﻌﻄﻗ"
+ JAP_generic_mio_trait_hardened_critical_components: "ﺕﻻﺁﻦﯿﺷﺎﻣ ﺶﺨﺑ ﮤﺩﺮﺘﺴﮔ ﮏﯿﮑﻔﺗ"
+ generic_mio_trait_advanced_hydrodynamic_design: "ﻪﺘﻓﺮﺸﯿﭘ ﯽﮑﯿﻣﺎﻨﯾﺩﻭﺭﺪﯿﻫ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_advanced_armor_design: "ﻪﺘﻓﺮﺸﯿﭘ ﻩﺭﺯ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_anti_air_layout: "ﻩﺪﺷﻪﻨﯿﻬﺑ ﯽﯾﺍﻮﻫﺪﺿ ﺶﺗﺁ ﯼﺎﯾﺍﻭﺯ"
+ generic_mio_trait_secondary_battery_layout: "ﯽﻋﺮﻓ ﺭﺎﺒﺸﺗﺁ ﻥﺎﻣﺪﯿﭼ"
+ generic_mio_trait_combat_information_center: "ﯽﻣﺯﺭ ﺕﺎﻋﻼﻃﺍ ﺰﮐﺮﻣ"
+ generic_mio_trait_primary_battery_layout: "ﯽﻠﺻﺍ ﺭﺎﺒﺸﺗﺁ ﻥﺎﻣﺪﯿﭼ"
+ JAP_generic_mio_trait_primary_battery_layout: "ﻪﺘﻓﺮﺸﯿﭘ ﮏﯿﺘﺴﻟﺎﺑ"
+ generic_mio_trait_super_heavy_shells: "ﻥﺪﺷﺩﺮﺧ ﺮﺑﺍﺮﺑ ﺭﺩ ﻡﻭﺎﻘﻣ ﮏﻫﻼﮐ"
+ generic_mio_trait_semi_armor_piercing_shells: "ﻩﺭﺯﺪﺿﻪﻤﯿﻧ ﯼﺎﻫﻪﻟﻮﻠﮔ"
+
+##################################
+#### ESCORT SHIP MANUFACTURER ####
+##################################
+ generic_escort_ship_organization: "ﺕﺭﻮﮑﺳﺍ ﯼﺎﻫﯽﺘﺸﮐ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_escort_fleet: "ﺕﺭﻮﮑﺳﺍ ﻥﺍﺯﺎﺳﯽﺘﺸﮐ"
+ generic_mio_trait_submarine_hunters: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯﺪﺿ ﺶﻘﻧ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ"
+ JAP_generic_mio_trait_submarine_hunters: "۲ ﭗﯾﺎﺗ ﯽﻘﻤﻋ ﯼﺎﻫﺐﻤﺑ"
+ generic_mio_trait_high_speed_mine_hunting_equipment: "ﺖﻋﺮﺳﺮﭘ ﯽﺑﻭﺭﻦﯿﻣ ﺕﺍﺰﯿﻬﺠﺗ"
+ JAP_generic_mio_trait_high_speed_mine_hunting_equipment: "۳ ﭗﯾﺎﺗ ﻂﺳﻮﺘﻣ ﯽﺑﻭﺭﻦﯿﻣ ﺕﺍﺰﯿﻬﺠﺗ"
+ generic_mio_trait_fleet_escorts: "ﻥﺎﮔﻭﺎﻧ ﺕﺭﻮﮑﺳﺍ ﺶﻘﻧ"
+ JAP_generic_mio_trait_fleet_escorts: "ﯽﻔﯿﮐ ﯼﺮﺗﺮﺑ"
+ generic_mio_trait_anti_air_ships: "ﯽﯾﺍﻮﻫﺪﺿ ﯼﺎﻫﯽﺘﺸﮐ"
+ generic_mio_trait_escort_in_force: "ﺍﻮﻗ ﻡﺎﻤﺗ ﺎﺑ ﺕﺭﻮﮑﺳﺍ"
+ JAP_generic_mio_trait_escort_in_force: "ﭖﻮﺗ ﺭﻮﺼﺤﻣ ﯼﺎﻫﻪﯾﺎﭘ"
+ generic_mio_trait_improved_anti_air_gun_mounting: "ﯽﯾﺍﻮﻫﺪﺿ ﭖﻮﺗ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺎﻫﻪﯾﺎﭘ"
+ generic_mio_trait_mass_production: "ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ JAP_generic_mio_trait_mass_production: "ﻩﺪﺷﯼﺭﺎﮑﺷﻮﺟ ﯽﮐﻮﻠﺑ ﺖﺧﺎﺳ"
+ generic_mio_trait_improved_light_gun_mounting: "ﮏﺒﺳ ﭖﻮﺗ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺎﻫﻪﯾﺎﭘ"
+ JAP_generic_mio_trait_improved_light_gun_mounting: "۹۵ ﭗﯾﺎﺗ ﯼﺮﺘﻣﯽﻠﯿﻣ ۲۵ ﯽﯾﺍﻮﻫﺪﺿ ﮥﻧﺎﮔﻪﺳ ﮥﯾﺎﭘ"
+
+##################################
+#### RAIDER SHIP MANUFACTURER ####
+##################################
+ generic_raider_ship_organization: "ﻥﺯﻩﺍﺭ ﯼﺎﻫﯽﺘﺸﮐ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_raiding_fleet: "ﻥﺯﻩﺍﺭ ﯼﺎﻫﺭﻭﺎﻨﺷ ﻥﺍﺯﺎﺳﯽﺘﺸﮐ"
+ generic_mio_trait_long_range_raiding: "ﺩﺮﺑﺭﻭﺩ ﯽﻧﺯﻩﺍﺭ"
+ generic_mio_trait_high_speed_raiding: "ﺖﻋﺮﺳﺮﭘ ﯽﻧﺯﻩﺍﺭ"
+ generic_mio_trait_diesel_powerplants: "ﯽﻟﺰﯾﺩ ﯼﺎﻫﻪﻧﺍﺮﺸﯿﭘ"
+ generic_mio_trait_high_speed_operation_stores: "ﺖﻋﺮﺳﺮﭘ ﺕﺎﯿﻠﻤﻋ ﺕﺎﮐﺭﺍﺪﺗ"
+ generic_mio_trait_raiding_capital_ships: "ﻥﺯﻩﺍﺭ ﯽﻠﺻﺍ ﯼﺎﻫﯽﺘﺸﮐ"
+ generic_mio_trait_long_range_engagement_ethos: "ﺩﺮﺑﺭﻭﺩ ﯼﺮﯿﮔﺭﺩ ﺩﺮﮑﯾﻭﺭ"
+ generic_mio_trait_high_quality_optics: "ﺖﯿﻔﯿﮐﺎﺑ ﯽﮑﯿﺘﭘﺍ ﺕﺍﺰﯿﻬﺠﺗ"
+ generic_mio_trait_raider_escort_requirements: "ﻥﺯﻩﺍﺭ ﺕﺭﻮﮑﺳﺍ ﺕﺎﻣﺍﺰﻟﺍ"
+ generic_mio_trait_unescorted_raider_requirements: "ﺕﺭﻮﮑﺳﺍ ﻥﻭﺪﺑ ﻥﺯﻩﺍﺭ ﺕﺎﻣﺍﺰﻟﺍ"
+ generic_mio_trait_raiding_cruisers: "ﻥﺯﻩﺍﺭ ﯼﺎﻫﻭﺎﻨﻣﺯﺭ"
+ generic_mio_trait_raiding_submarines: "ﻥﺯﻩﺍﺭ ﯼﺎﻫﯽﯾﺎﯾﺭﺩﺮﯾﺯ"
+ generic_mio_trait_spotting_tops: "ﻞﮐﺩ ﯽﻧﺎﺑﻩﺪﯾﺩ ﯼﺎﻫﻮﮑﺳ"
+ generic_mio_trait_large_torpedo_banks: "ﺭﺩﮊﺍ ﺮﮕﺑﺎﺗﺮﭘ ﮒﺭﺰﺑ ﯼﺎﻫﻪﺘﺳﺩ"
+ generic_mio_trait_mass_produced_raiders: "ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ ﻥﺯﻩﺍﺭ ﯼﺎﻫﺭﻭﺎﻨﺷ"
+
+##############################
+### SUBMARINE MANUFACTURER ###
+##############################
+ generic_submarine_organization: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_submarine_designer: "ﻥﺍﺯﺎﺳﯽﯾﺎﯾﺭﺩﺮﯾﺯ"
+ generic_mio_trait_decalin_fueled_torpedo: "ﻦﯿﻟﺎﮐﺩ ﺖﺧﻮﺳ ﺎﺑ ﺭﺩﮊﺍ"
+ generic_mio_trait_efficient_fuel_engines: "ﻑﺮﺼﻣﻢﮐ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_highly_efficient_diesel_electric_propulsion_systems: "ﺪﻣﺁﺭﺎﮐ ﺭﺎﯿﺴﺑ ﮏﯾﺮﺘﮑﻟﺍ-ﻝﺰﯾﺩ ﻥﺍﺮﺸﯿﭘ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ"
+ generic_mio_trait_high_powered_engines: "ﺕﺭﺪﻗﺮﭘ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_open_cycle_propulsion: "ﺯﺎﺑ ﻪﺧﺮﭼ ﻥﺍﺮﺸﯿﭘ"
+ generic_mio_trait_experimental_anechoic_tiles: "ﯽﺸﯾﺎﻣﺯﺁ ﺕﻮﺻ ﺏﺫﺎﺟ ﯼﺎﻫﯽﺷﺎﮐ"
+ generic_mio_trait_improved_torpedo_detonators: "ﺭﺩﮊﺍ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺎﻫﯽﻨﺷﺎﭼ"
+ generic_mio_trait_simplified_pressure_hull_design: "ﯼﺭﺎﺸﻓ ﮥﻧﺪﺑ ﮤﺪﺷﻩﺩﺎﺳ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_advanced_periscope: "ﻪﺘﻓﺮﺸﯿﭘ ﭖﻮﮑﺴﯾﺮﭘ"
+ generic_mio_trait_emergency_main_ballast_tank_blow: "ﯽﻠﺻﺍ ﻝﺩﺎﻌﺗ ﻥﺯﺎﺨﻣ ﯼﺭﺍﺮﻄﺿﺍ ﮥﯿﻠﺨﺗ"
+ generic_mio_trait_radar_warning_receiver: "ﯼﺭﺍﺩﺍﺭ ﺭﺍﺪﺸﻫ ﮤﺪﻧﺮﯿﮔ"
+ generic_mio_trait_crash_dive_flood_tanks: "ﯼﺭﺍﺮﻄﺿﺍ ﯼﺭﻭﻪﻃﻮﻏ ﯼﺮﯿﮔﺏﺁ ﻥﺯﺎﺨﻣ"
+ generic_mio_trait_submarine_mass_production: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_advanced_sonar: "ﻪﺘﻓﺮﺸﯿﭘ ﺭﺎﻧﻮﺳ"
+ generic_mio_trait_deck_guns: "ﻪﺷﺮﻋ ﯼﺎﻫﭖﻮﺗ"
+ generic_mio_trait_high_capacity_mine_storage: "ﺖﯿﻓﺮﻇﺮﭘ ﻦﯿﻣ ﺭﺎﺒﻧﺍ"
+
+
+##############################
+### BLACK SEA MANUFACTURER ###
+##############################
+ generic_black_sea_fleet_organization: "ﻩﺎﯿﺳ ﯼﺎﯾﺭﺩ ﻥﺎﮔﻭﺎﻧ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_black_sea_fleet_designer: "ﻩﺎﯿﺳ ﯼﺎﯾﺭﺩ ﻥﺍﺯﺎﺳﯽﺘﺸﮐ"
+ generic_mio_trait_submarine_hunters_black_sea: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﻥﺎﯿﭼﺭﺎﮑﺷ"
+ generic_mio_trait_efficient_patrolling_scheme: "ﺪﻣﺁﺭﺎﮐ ﯽﻧﺯﺖﺸﮔ ﺡﺮﻃ"
+ generic_mio_trait_advanced_sub_scanners: "ﯽﯾﺎﯾﺭﺩﺮﯾﺯ ﮥﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﺏﺎﯾﺩﺭ"
+ generic_mio_trait_high_altitute_catapult: "ﻻﺎﺑ ﻉﺎﻔﺗﺭﺍ ﺏﺎﺗﺮﭘ ﻖﯿﻨﺠﻨﻣ"
+ generic_mio_trait_light_armor_piercing_guns: "ﻩﺭﺯﺪﺿ ﯼﺎﻫﭖﻮﺗ"
+ generic_mio_trait_brass_case_reloader: "ﯽﺠﻧﺮﺑ ﯼﺎﻫﻪﮐﻮﭘ ﺩﺪﺠﻣ ﻥﺩﺮﮐﺮﭘ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_anti_air_defense: "ﯽﯾﺍﻮﻫﺪﺿ ﺪﻨﻓﺍﺪﭘ"
+ generic_mio_trait_heavy_guns: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﭖﻮﺗ"
+ generic_mio_advanced_periscope: "ﻪﺘﻓﺮﺸﯿﭘ ﭖﻮﮑﺴﯾﺮﭘ"
+ generic_mio_trait_piercing_rounds: "ﻩﺭﺯﺪﺿ ﯼﺎﻫﻪﻟﻮﻠﮔ"
+ generic_mio_trait_base_defense: "ﻩﺎﮕﯾﺎﭘ ﺯﺍ ﻉﺎﻓﺩ"
+ generic_mio_trait_state_sponsored_growth: "ﯽﺘﻟﻭﺩ ﺖﯾﺎﻤﺣ ﺎﺑ ﺪﺷﺭ"
+ generic_mio_trait_state_sponsored_research: "ﯽﺘﻟﻭﺩ ﺖﯾﺎﻤﺣ ﺎﺑ ﺶﻫﻭﮋﭘ"
+ generic_mio_trait_24h_shifts: "ﻪﺘﻋﺎﺳ ۲۴ ﯼﺎﻫﺖﻔﯿﺷ"
+ generic_mio_trait_state_subsidizing: "ﯽﺘﻟﻭﺩ ﯽﻫﺩﻪﻧﺍﺭﺎﯾ"
+ generic_mio_trait_deck_guns_black_sea: "ﻪﺷﺮﻋ ﯼﺎﻫﭖﻮﺗ"
+
+
+
+
+ generic_refurbishment_repair_organization: "ﺕﺍﺮﯿﻤﻌﺗ ﻭ ﯼﺯﺎﺳﻮﻧ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_refurbishment_repair_organization: "$generic_refurbishment_repair_organization$"
+ generic_mio_trait_heavy_armored_hull: "ﻦﯿﮕﻨﺳ ﯽﻫﺭﺯ ﮥﻧﺪﺑ"
+ generic_mio_trait_isolated_firemains: "ﻩﺪﺷﮏﯿﮑﻔﺗ ﻖﯾﺮﺣ ﯼﺎﻔﻃﺍ ﯽﻠﺻﺍ ﮥﮑﺒﺷ"
+ generic_mio_trait_counter_flooding_system: "ﻞﺑﺎﻘﺘﻣ ﯼﺮﯿﮔﺏﺁ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ"
+ generic_mio_trait_anti_torpedo_bulge: "ﺭﺩﮊﺍ ﺪﺿ ﯽﮔﺪﻣﺁﺮﺑ"
+ generic_mio_trait_foam_fire_extinguishers: "ﯽﻣﻮﻓ ﯽﻧﺎﺸﻧﺶﺗﺁ ﯼﺎﻫﻝﻮﺴﭙﮐ"
+ generic_mio_trait_bulkhead_shoring_procedure: "ﺎﻫﻩﺭﺍﻮﯾﺩ ﯼﺪﻨﺑﻊﻤﺷ ﮤﻮﯿﺷ"
+ generic_mio_trait_high_powered_steering: "ﺕﺭﺪﻗﺮﭘ ﺖﯾﺍﺪﻫ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_flooding_boundries: "ﯽﮕﺘﻓﺮﮔﺏﺁ ﺭﺎﻬﻣ ﯼﺎﻫﺯﺮﻣ"
+ generic_mio_trait_protected_pumps: "ﻩﺪﺷﺖﻈﻓﺎﺤﻣ ﯼﺎﻫﭗﻤﭘ"
+ generic_mio_trait_advanced_scanners: "ﻪﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﺏﺎﯾﺩﺭ"
+ generic_mio_trait_capital_destroyer_shells: "ﯽﻠﺻﺍ ﯼﺎﻫﯽﺘﺸﮐ ﮤﺪﻨﻨﮐﺩﻮﺑﺎﻧ ﯼﺎﻫﻪﻟﻮﻠﮔ"
+ generic_mio_trait_naval_all_purpose_defense_systems: "ﻩﺭﻮﻈﻨﻣﻪﻤﻫ ﯽﻋﺎﻓﺩ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ"
+
+
+
+
+ ##  ### ###   ##  ###   ##  ### ###     #   # ###  ##       ##  ###   ##  #  # ### ### #   # ###  ###  ## 
+#  #  #  #  # #  # #  # #  # #    #      ## ##  #  #  #     #  # #  # #  # #  # #    #   # #  #  # #   #   
+####  #  ###  #    ###  #### ##   #      # # #  #  #  #     #### ###  #    #### ##   #    #   ###  ##   #  
+#  #  #  #  # #  # #  # #  # #    #      #   #  #  #  #     #  # #  # #  # #  # #    #    #   #    #     # 
+#  # ### #  #  ##  #  # #  # #    #      #   # ###  ##      #  # #  #  ##  #  # ###  #    #   #    ### ##  
+
+
+#######################################
+#### GENERAL AIRCRAFT MANUFACTURER ####
+#######################################
+ generic_general_aircraft_organization: "ﺎﻤﯿﭘﺍﻮﻫ ﯽﻣﻮﻤﻋ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_general_aircraft_designer: "ﺎﻤﯿﭘﺍﻮﻫ ﯽﻣﻮﻤﻋ ﺡﺍﺮﻃ"
+ generic_mio_trait_conservative_designs: "ﻪﻧﺍﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﯼﺎﻫﺡﺮﻃ"
+ generic_mio_trait_fighter_aircraft_specialists: "ﻩﺪﻨﮕﻨﺟ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻥﺎﺼﺼﺨﺘﻣ"
+ generic_mio_trait_high_speed_design: "ﺖﻋﺮﺳﺮﭘ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_agility_wing_design: "ﻻﺎﺑ ﯽﮑﺑﺎﭼ ﺎﺑ ﻝﺎﺑ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_fighter_aircraft_production: "ﻩﺪﻨﮕﻨﺟ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_bomber_aircraft_specialists: "ﻦﮑﻓﺍﺐﻤﺑ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻥﺎﺼﺼﺨﺘﻣ"
+ generic_mio_trait_bomb_trucks: "ﺐﻤﺑ ﯼﺎﻫﻥﻮﯿﻣﺎﮐ"
+ generic_mio_trait_fast_bombers: "ﻭﺭﺪﻨﺗ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ"
+ generic_mio_trait_bomber_aircraft_production: "ﻦﮑﻓﺍﺐﻤﺑ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_naval_aircraft_specialists: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻥﺎﺼﺼﺨﺘﻣ"
+ generic_mio_trait_naval_strike: "ﯽﯾﺎﯾﺭﺩ ﮥﻠﻤﺣ"
+ generic_mio_trait_naval_air_patrol: "ﯽﯾﺎﯾﺭﺩ ﯽﯾﺍﻮﻫ ﺖﺸﮔ"
+ generic_mio_trait_naval_aircraft_production: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺪﯿﻟﻮﺗ"
+
+
+#####################################
+#### LIGHT AIRCRAFT MANUFACTURER ####
+#####################################
+ generic_light_aircraft_organization: "ﮏﺒﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_light_aircraft_designer: "ﮏﺒﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_expanded_production_facilities: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﯼﺪﯿﻟﻮﺗ ﺕﺎﺴﯿﺳﺄﺗ"
+ generic_mio_trait_fixed_tailwheels: "ﺖﺑﺎﺛ ﻡﺩ ﯼﺎﻫﺥﺮﭼ"
+ generic_mio_trait_removable_wings: "ﻩﺪﻧﻮﺷﺍﺪﺟ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_liquid_cooled_engines: "ﻊﯾﺎﻣ ﺎﺑ ﻩﺪﻧﻮﺷﮏﻨﺧ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_maritime_duties: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺖﯾﺭﻮﻣﺄﻣ"
+ generic_mio_trait_advanced_aerodynamics: "ﻪﺘﻓﺮﺸﯿﭘ ﮏﯿﻣﺎﻨﯾﺩﻭﺮﯾﺁ"
+ generic_mio_trait_fuselage_ordinance_rack: "ﻪﻧﺪﺑ ﺕﺎﻤﻬﻣ ﻩﺎﮕﯾﺎﺟ"
+ generic_mio_trait_ongoing_developmental_upgrades: "ﻡﻭﺍﺪﻣ ﯼﺍﻪﻌﺳﻮﺗ ﯼﺎﻫﺎﻘﺗﺭﺍ"
+ generic_mio_trait_heavier_airframe: "ﺩﺮﮔﺍﻮﻫ ﺮﺗﻦﯿﮕﻨﺳ ﮥﻧﺪﺑ"
+ generic_mio_trait_maximum_wing_loads: "ﻝﺎﺑ ﺭﺎﺑ ﺮﺜﮐﺍﺪﺣ"
+ generic_mio_trait_gun_pods: "ﭖﻮﺗ ﯼﺎﻫﻑﻼﻏ"
+ generic_mio_trait_multi_purpose_aircraft: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+ generic_mio_trait_fighter_specialization: "ﻩﺪﻨﮕﻨﺟ ﺺﺼﺨﺗ"
+ generic_mio_trait_close_air_support_specialization: "ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺺﺼﺨﺗ"
+ generic_mio_trait_flexible_design: "ﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_fighter_expertise: "ﻩﺪﻨﮕﻨﺟ ﺕﺭﺎﻬﻣ"
+ generic_mio_trait_close_air_support_expertise: "ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺕﺭﺎﻬﻣ"
+
+######################################
+#### MEDIUM AIRCRAFT MANUFACTURER ####
+######################################
+ generic_medium_aircraft_organization: "ﻂﺳﻮﺘﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_multi_role_tactical_aircraft: "ﻂﺳﻮﺘﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_narrow_build: "ﮏﯾﺭﺎﺑ ﮤﺯﺎﺳ"
+ generic_mio_trait_mixed_material_construction: "ﯽﺒﯿﮐﺮﺗ ﺩﺍﻮﻣ ﺎﺑ ﺖﺧﺎﺳ"
+ generic_mio_trait_multi_role_transport: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺮﺑﺍﺮﺗ"
+ generic_mio_trait_refined_engines: "ﻩﺪﺷﻪﻨﯿﻬﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_twin_tail: "ﻪﻧﺎﮔﻭﺩ ﻡﺩ"
+ generic_mio_trait_reinforced_wing_braces: "ﻝﺎﺑ ﮤﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﺪﻨﺑﺭﺎﻬﻣ"
+ generic_mio_trait_expanded_cockpit: "ﻪﺘﻓﺎﯾﺵﺮﺘﺴﮔ ﻥﺎﺒﻠﺧ ﻦﯿﺑﺎﮐ"
+ generic_mio_trait_metal_nose_replacement: "ﻦﯾﺰﮕﯾﺎﺟ ﯼﺰﻠﻓ ﮥﻏﺎﻣﺩ"
+ generic_mio_trait_streamlined_fuselage: "ﮏﯿﻣﺎﻨﯾﺩﻭﺮﯾﺁ ﮥﻧﺪﺑ"
+ generic_mio_trait_extra_machine_guns: "ﯽﻓﺎﺿﺍ ﯼﺎﻫﺭﺎﺑﺮﯿﺗ"
+ generic_mio_trait_adaptable_build: "ﺮﯾﺬﭘﻖﯿﺒﻄﺗ ﮤﺯﺎﺳ"
+ generic_mio_trait_heavy_fighter_specialization: "ﻦﯿﮕﻨﺳ ﮤﺪﻨﮕﻨﺟ ﺺﺼﺨﺗ"
+ generic_mio_trait_tactical_bomber_specialization: "ﯽﮑﯿﺘﮐﺎﺗ ﻦﮑﻓﺍﺐﻤﺑ ﺺﺼﺨﺗ"
+ generic_mio_trait_skip_bombing: "ﯽﺸﻬﺟ ﻥﺍﺭﺎﺒﻤﺑ"
+ generic_mio_trait_high_frequency_direction_finding: "ﻻﺎﺑ ﺲﻧﺎﮐﺮﻓ ﯽﺑﺎﯾﺖﻬﺟ"
+
+#####################################
+#### HEAVY AIRCRAFT MANUFACTURER ####
+#####################################
+ generic_heavy_aircraft_organization: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_heavy_aircraft_designer: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_reinforced_frames: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﺏﻮﭼﺭﺎﭼ"
+ generic_mio_trait_transport_conversions: "ﯼﺮﺑﺍﺮﺗ ﻪﺑ ﯼﺮﺑﺭﺎﮐ ﺮﯿﯿﻐﺗ"
+ generic_mio_trait_standardized_alloys: "ﻩﺪﺷﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ ﯼﺎﻫﮊﺎﯿﻟﺁ"
+ generic_mio_trait_drop_hammer_alloy_straining: "ﯽﻃﻮﻘﺳ ﺶﮑﭼ ﺎﺑ ﮊﺎﯿﻟﺁ ﯽﻫﺩﺶﻧﺮﮐ"
+ generic_mio_trait_refined_secondary_aluminium: "ﻩﺪﺷﻪﯿﻔﺼﺗ ﮥﯾﻮﻧﺎﺛ ﻡﻮﯿﻨﯿﻣﻮﻟﺁ"
+ generic_mio_trait_high_quality_aluminium_alloys: "ﺖﯿﻔﯿﮐﺎﺑ ﻡﻮﯿﻨﯿﻣﻮﻟﺁ ﯼﺎﻫﮊﺎﯿﻟﺁ"
+ generic_mio_trait_pressurized_cockpit: "ﺭﺎﺸﻓ ﺖﺤﺗ ﻥﺎﺒﻠﺧ ﻦﯿﺑﺎﮐ"
+ generic_mio_trait_advanced_turbochargers: "ﻪﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﺭﮊﺭﺎﺷﻮﺑﺭﻮﺗ"
+ generic_mio_trait_extended_rear_fuselage: "ﻪﻧﺪﺑ ﮤﺪﺷﻩﺪﯿﺸﮐ ﯽﯾﺎﻬﺘﻧﺍ ﺶﺨﺑ"
+ generic_mio_trait_auto_levelled_bombsights: "ﺭﺎﮐﺩﻮﺧ ﺯﺍﺮﺗ ﺎﺑ ﻥﺍﺭﺎﺒﻤﺑ ﯼﺎﻫﺖﯾﺎﺳ"
+ generic_mio_trait_air_deployed_sonobuoys: "ﺏﺎﺗﺮﭘﺍﻮﻫ ﯼﺎﻫﯼﻮﺑﻮﻧﻮﺳ"
+ generic_mio_trait_cockpit_controlled_remote_gun_turrets: "ﻦﯿﺑﺎﮐ ﺯﺍ ﺭﻭﺩ ﻩﺍﺭ ﺯﺍ ﻝﺮﺘﻨﮐ ﮥﺤﻠﺳﺍ ﯼﺎﻫﮏﺟﺮﺑ"
+ generic_mio_trait_flying_fortress: "ﻩﺪﻧﺮﭘ ﮊﺩ"
+ generic_mio_trait_advanced_instruments: "ﻪﺘﻓﺮﺸﯿﭘ ﯼﺯﺍﻭﺮﭘ ﺕﺍﻭﺩﺍ"
+
+###################################
+#### CAS AIRCRAFT MANUFACTURER ####
+###################################
+ generic_cas_aircraft_organization: "ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_cas_aircraft_designer: "ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_selectional_construction: "ﯽﺸﺨﺑ ﺖﺧﺎﺳ"
+ generic_mio_trait_low_altitude_attacks: "ﻦﯿﯾﺎﭘ ﻉﺎﻔﺗﺭﺍ ﺭﺩ ﺕﻼﻤﺣ"
+ generic_mio_trait_canopies_and_firewalls: "ﺶﺗﺁ ﯼﺎﻫﻩﺭﺍﻮﯾﺩ ﻭ ﺎﻫﯽﭘﻮﻧﺎﮐ"
+ generic_mio_trait_automatic_pull_out: "ﻪﺟﺮﯿﺷ ﺯﺍ ﺭﺎﮐﺩﻮﺧ ﺝﻭﺮﺧ"
+ generic_mio_trait_integrated_armor_designs: "ﻪﭼﺭﺎﭙﮑﯾ ﻩﺭﺯ ﯼﺎﻫﺡﺮﻃ"
+ generic_mio_trait_gull_wings: "ﯽﯾﺎﯾﺭﺩ ﻍﺮﻣ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_reinforced_wings: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_heavily_armed_aircraft: "ﺢﻠﺴﻣﻦﯿﮕﻨﺳ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ"
+ generic_mio_trait_air_brakes: "ﯽﯾﺍﻮﻫ ﯼﺎﻫﺰﻣﺮﺗ"
+ generic_mio_trait_wingborne_fuel_tanks: "ﻝﺎﺑ ﻥﻭﺭﺩ ﺖﺧﻮﺳ ﻥﺯﺎﺨﻣ"
+ generic_mio_trait_bombs: "ﺎﻫﺐﻤﺑ"
+ generic_mio_trait_rockets: "ﺎﻫﺖﮐﺍﺭ"
+ generic_mio_heat_bombs: "HEAT ﻩﺭﺯﺪﺿ ﯼﺎﻫﺐﻤﺑ"
+ generic_mio_cluster_bombs: "ﯼﺍﻪﺷﻮﺧ ﯼﺎﻫﺐﻤﺑ"
+
+
+#####################################
+#### NAVAL AIRCRAFT MANUFACTURER ####
+#####################################
+ generic_naval_aircraft_organization: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻥﺎﻣﺯﺎﺳ"
+ generic_mio_initial_trait_naval_aircraft_designer: "ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_navigation_equipment: "ﯼﺮﺑﻭﺎﻧ ﺕﺍﺰﯿﻬﺠﺗ"
+ generic_mio_trait_patrol_fuel_tanks: "ﯽﻧﺯﺖﺸﮔ ﺖﺧﻮﺳ ﻥﺯﺎﺨﻣ"
+ generic_mio_trait_internal_torpedo_mountings: "ﺭﺩﮊﺍ ﯽﻠﺧﺍﺩ ﯼﺎﻫﻩﺎﮕﯾﺎﺟ"
+ generic_mio_trait_high_speed_torpedo_release: "ﻻﺎﺑ ﺖﻋﺮﺳ ﺭﺩ ﺭﺩﮊﺍ ﯼﺯﺎﺳﺎﻫﺭ"
+ generic_mio_trait_reinforced_fuselage: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﮥﻧﺪﺑ"
+ generic_mio_agility_wing_design: "ﻻﺎﺑ ﯽﮑﺑﺎﭼ ﺎﺑ ﻝﺎﺑ ﯽﺣﺍﺮﻃ"
+ generic_mio_strength_wing_design: "ﻻﺎﺑ ﻡﺎﮑﺤﺘﺳﺍ ﺎﺑ ﻝﺎﺑ ﯽﺣﺍﺮﻃ"
+ generic_mio_high_capacity_ammunition_stores: "ﺖﯿﻓﺮﻇﺮﭘ ﺕﺎﻤﻬﻣ ﻥﺯﺎﺨﻣ"
+ generic_mio_larger_bomb_loads: "ﺮﺗﮒﺭﺰﺑ ﺐﻤﺑ ﮥﻟﻮﻤﺤﻣ"
+ generic_mio_air_cooled_engines: "ﺍﻮﻫ ﺎﺑ ﻩﺪﻧﻮﺷﮏﻨﺧ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_multi_stage_super_charger: "ﯼﺍﻪﻠﺣﺮﻣﺪﻨﭼ ﺭﮊﺭﺎﺷﺮﭘﻮﺳ"
+ generic_mio_water_injection: "ﺏﺁ ﻖﯾﺭﺰﺗ"
+ generic_mio_advanced_materials: "ﻪﺘﻓﺮﺸﯿﭘ ﺩﺍﻮﻣ"
+
+
+##########################################
+#### MULTI-ROLE AIRCRAFT MANUFACTURER ####
+##########################################
+ generic_multi_role_aircraft_organization: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_multi_role_aircraft_designer: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_armored_cockpit: "ﯽﻫﺭﺯ ﻦﯿﺑﺎﮐ"
+ generic_mio_trait_escort_designs: "ﺕﺭﻮﮑﺳﺍ ﯼﺎﻫﺡﺮﻃ"
+ generic_mio_trait_light_airframe: "ﮏﺒﺳ ﺩﺮﮔﺍﻮﻫ ﮥﻧﺪﺑ"
+ generic_mio_trait_medium_airframe: "ﻂﺳﻮﺘﻣ ﺩﺮﮔﺍﻮﻫ ﮥﻧﺪﺑ"
+ generic_mio_trait_hardened_frames: "ﻩﺪﺷﯼﺯﺎﺳﻡﻭﺎﻘﻣ ﯼﺎﻫﻩﺯﺎﺳ"
+ generic_mio_trait_belly_shackles: "ﻪﻧﺪﺑ ﺮﯾﺯ ﯼﺎﻫﺏﻼﻗ"
+ generic_mio_trait_oversized_propeller: "ﮒﺭﺰﺑﻕﻮﻓ ﺦﻠﻣ"
+ generic_mio_trait_variable_pitch_propellers: "ﺮﯿﻐﺘﻣ ﻡﺎﮔ ﺎﺑ ﯼﺎﻫﺦﻠﻣ"
+ generic_mio_trait_upgraded_air_air_weapons: "ﻪﺘﻓﺎﯾﺎﻘﺗﺭﺍ ﯼﺍﻮﻫﻪﺑﺍﻮﻫ ﺕﺎﺤﯿﻠﺴﺗ"
+ generic_mio_trait_reinforced_wing_hardpoints: "ﻝﺎﺑ ﮤﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﻩﺎﮕﯾﺎﺟ"
+ generic_mio_trait_transport_duties: "ﯼﺮﺑﺍﺮﺗ ﯼﺎﻫﺖﯾﺭﻮﻣﺄﻣ"
+ generic_mio_trait_upgraded_engines: "ﻪﺘﻓﺎﯾﺎﻘﺗﺭﺍ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_not_enough_guns_never_enough_guns: "ﺖﺴﯿﻧ ﯽﻓﺎﮐ ﺖﻗﻭﭻﯿﻫ ،ﺖﺴﯿﻧ ﯽﻓﺎﮐ ﺡﻼﺳ"
+ generic_mio_trait_lengthened_wings: "ﺮﺗﻩﺪﯿﺸﮐ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_bubble_canopy: "ﯽﺑﺎﺒﺣ ﯽﭘﻮﻧﺎﮐ"
+ generic_mio_trait_bomber_specialization: "ﻦﮑﻓﺍﺐﻤﺑ ﺺﺼﺨﺗ"
+
+
+####################################################
+#### HIGH AGILITY FIGHTER AIRCRAFT MANUFACTURER ####
+####################################################
+ generic_high_agility_fighter_aircraft_organization: "ﮏﺑﺎﭼ ﺭﺎﯿﺴﺑ ﮤﺪﻨﮕﻨﺟ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_high_agility_fighters_designer: "ﮏﺑﺎﭼ ﺭﺎﯿﺴﺑ ﯼﺎﻫﻩﺪﻨﮕﻨﺟ ﺡﺍﺮﻃ"
+ generic_mio_trait_bigger_engines: "ﺮﺗﮒﺭﺰﺑ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_cantilever_wing_structure: "ﯼﺍﻩﺮﻃ ﻝﺎﺑ ﮤﺯﺎﺳ"
+ generic_mio_trait_minimum_weapon_requirements: "ﯽﺗﺎﺤﯿﻠﺴﺗ ﺕﺎﻣﺍﺰﻟﺍ ﻞﻗﺍﺪﺣ"
+ generic_mio_trait_fabric_skin: "ﯼﺍﻪﭼﺭﺎﭘ ﮥﺘﺳﻮﭘ"
+ generic_mio_trait_metal_skin: "ﯼﺰﻠﻓ ﮥﺘﺳﻮﭘ"
+ generic_mio_trait_shortened_wings: "ﺮﺗﻩﺎﺗﻮﮐ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_high_octane_fuels: "ﻻﺎﺑ ﻥﺎﺘﮐﺍ ﺎﺑ ﯼﺎﻫﺖﺧﻮﺳ"
+ generic_mio_trait_interceptor: "ﺮﯿﮕﻫﺭ"
+ generic_mio_trait_gunboat: "ﺭﺍﺩﭖﻮﺗ ﯼﺎﻤﯿﭘﺍﻮﻫ"
+ generic_mio_trait_fuel_injection_engines: "ﯼﺭﻮﺘﮐﮋﻧﺍ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ generic_mio_trait_stiffened_wings: "ﻩﺪﺷﻢﮑﺤﻣ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_subsidiary_suppliers: "ﻪﻌﺑﺎﺗ ﻥﺎﮔﺪﻨﻨﮐﻦﯿﻣﺄﺗ"
+ generic_mio_trait_fighter_interceptors: "ﺮﯿﮕﻫﺭ ﯼﺎﻫﻩﺪﻨﮕﻨﺟ"
+
+
+#############################################
+#### RANGE FOCUSED AIRCRAFT MANUFACTURER ####
+#############################################
+ generic_range_focused_aircraft_organization: "ﺩﺮﺑ ﺮﺑ ﺰﮐﺮﻤﺘﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_range_focused_aircraft_designer: "ﺩﺮﺑ ﺮﺑ ﺰﮐﺮﻤﺘﻣ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺡﺍﺮﻃ"
+ generic_mio_trait_large_rudders_and_flaps: "ﮒﺭﺰﺑ ﯼﺎﻫﭗﻠﻓ ﻭ ﺎﻫﻥﺎﮑﺳ"
+ generic_mio_trait_variable_dihedral: "ﻝﺎﺑ ﺮﯿﻐﺘﻣ ﯽﮕﺘﻔﻫ ﮥﯾﻭﺍﺯ"
+ generic_mio_trait_high_capacity_ammunition: "ﻻﺎﺑ ﺖﯿﻓﺮﻇ ﺎﺑ ﺕﺎﻤﻬﻣ"
+ generic_mio_trait_extra_cargo_doors: "ﯽﻓﺎﺿﺍ ﯼﺮﺑﺭﺎﺑ ﯼﺎﻫﺭﺩ"
+ generic_mio_trait_improved_air_frame_strength: "ﺩﺮﮔﺍﻮﻫ ﮥﻧﺪﺑ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻡﺎﮑﺤﺘﺳﺍ"
+ generic_mio_trait_glider_hook_modifications: "ﺭﺪﯾﻼﮔ ﺏﻼﻗ ﺕﺎﺣﻼﺻﺍ"
+ generic_mio_trait_advanced_production_techniques: "ﺪﯿﻟﻮﺗ ﮥﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﺵﻭﺭ"
+ generic_mio_trait_low_drag_wings: "ﺎﺴﭘﻢﮐ ﯼﺎﻫﻝﺎﺑ"
+ generic_mio_trait_strafing_techniques: "ﯽﯾﺍﻮﻫ ﻥﺍﺭﺎﺑﺮﯿﺗ ﯼﺎﻫﻩﻮﯿﺷ"
+ generic_mio_trait_long_range_modifications: "ﺩﺮﺑﺭﻭﺩ ﺕﺎﺣﻼﺻﺍ"
+ generic_mio_trait_anti_interception_tactics: "ﯼﺮﯿﮕﻫﺭ ﺪﺿ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ"
+ generic_mio_trait_high_explosive_payload: "ﺭﺎﺠﻔﻧﻻﺍﺪﯾﺪﺷ ﮥﻟﻮﻤﺤﻣ"
+ generic_mio_trait_long_range_fighters: "ﺩﺮﺑﺭﻭﺩ ﯼﺎﻫﻩﺪﻨﮕﻨﺟ"
+ generic_mio_trait_heavy_fighters: "ﻦﯿﮕﻨﺳ ﯼﺎﻫﻩﺪﻨﮕﻨﺟ"
+ generic_mio_trait_tactical_bombers: "ﯽﮑﯿﺘﮐﺎﺗ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ"
+
+
+
+#   #  ##  ### ### ###  ### ### #       #   # ###  ##       ##  ###   ##  #  # ### ### #   # ###  ###  ## 
+## ## #  #  #  #   #  #  #  #   #       ## ##  #  #  #     #  # #  # #  # #  # #    #   # #  #  # #   #   
+# # # ####  #  ##  ###   #  ##  #       # # #  #  #  #     #### ###  #    #### ##   #    #   ###  ##   #  
+#   # #  #  #  #   #  #  #  #   #       #   #  #  #  #     #  # #  # #  # #  # #    #    #   #    #     # 
+#   # #  #  #  ### #  # ### ### ###     #   # ###  ##      #  # #  #  ##  #  # ###  #    #   #    ### ##  
+
+
+
+############################################
+############ ARTLLERY MANUFRACTURER ########
+############################################
+ generic_artillery_organization: "ﻪﻧﺎﺨﭘﻮﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_artillery_manufacturer: "$generic_artillery_organization$"
+ generic_mio_trait_mobile_limbers: "ﮎﺮﺤﺘﻣ ﯼﺎﻫﻪﻧﻭﺩﺮﮔﺶﯿﭘ"
+ generic_mio_trait_stable_platforms: "ﺭﺍﺪﯾﺎﭘ ﯼﺎﻫﻮﮑﺳ"
+ generic_mio_trait_improved_hydraulic_recoil_system: "ﮏﯿﻟﻭﺭﺪﯿﻫ ﯽﻧﺯﺲﭘ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_improved_direct_fire_targeting: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻢﯿﻘﺘﺴﻣ ﺶﺗﺁ ﯼﺮﯿﮔﻑﺪﻫ"
+ generic_mio_trait_advanced_anti_air_targeting: "ﻪﺘﻓﺮﺸﯿﭘ ﯽﯾﺍﻮﻫﺪﺿ ﯼﺮﯿﮔﻑﺪﻫ"
+ generic_mio_trait_advanced_trajectory_calculations: "ﺮﯿﺳ ﻂﺧ ﮥﺘﻓﺮﺸﯿﭘ ﺕﺎﺒﺳﺎﺤﻣ"
+ generic_mio_trait_sliding_breech_block: "ﻪﻟﻮﻟ ﻪﺗ ﯽﯾﻮﺸﮐ ﻞﻔﻗ"
+ generic_mio_trait_rapid_fire: "ﻊﯾﺮﺳ ﺶﺗﺁ"
+ generic_mio_trait_advanced_barrel_forging: "ﻪﻟﻮﻟ ﮥﺘﻓﺮﺸﯿﭘ ﯼﺮﮕﻨﻫﺁ" #ALSO FOR INFANTRY WEAPONS
+ generic_mio_trait_big_guns: "ﮒﺭﺰﺑ ﯼﺎﻫﭖﻮﺗ"
+ generic_mio_trait_gun_mass_production: "ﭖﻮﺗ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_super_charges: "ﺕﺭﺪﻗﺮﭘ ﯼﺎﻫﺝﺮﺧ"
+ generic_mio_trait_light_weight_barrels: "ﻥﺯﻭﮏﺒﺳ ﯼﺎﻫﻪﻟﻮﻟ"
+
+##################################
+#### Infantry Weapons         ####
+##################################
+ generic_infantry_equipment_organization: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺍﺰﯿﻬﺠﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_infantry_manufacturer: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﯼﺎﻫﺡﻼﺳ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_trait_drum_pattern_sights: "ﯽﮑﻠﺒﻃ ﯼﻭﺭﻪﻧﺎﺸﻧ ﯼﺎﻫﻩﺎﮕﺘﺳﺩ"
+ generic_mio_trait_reinforced_stocks: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﻕﺍﺪﻨﻗ"
+ generic_mio_trait_bolt_action: "ﯽﻧﺪﮕﻨﻠﮔ ﯼﺎﻫﮓﻨﻔﺗ"
+ generic_mio_trait_semi_auto: "ﺭﺎﮐﺩﻮﺧﻪﻤﯿﻧ ﯼﺎﻫﮓﻨﻔﺗ"
+ generic_mio_trait_medium_machineguns: "ﻂﺳﻮﺘﻣ ﯼﺎﻫﻞﺴﻠﺴﻣ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_mass_rifle_production: "ﮓﻨﻔﺗ ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_quality_materials: "ﺖﯿﻔﯿﮐﺎﺑ ﺩﺍﻮﻣ"
+ generic_mio_trait_improved_small_arms_bullet_design: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﯽﻣﺮﻣ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_armor_piercing_rounds: "ﻩﺭﺯﺪﺿ ﯼﺎﻫﮓﻨﺸﻓ"
+ generic_mio_trait_heavy_anti_armor_ammunition: "ﻩﺭﺯﺪﺿ ﻦﯿﮕﻨﺳ ﺕﺎﻤﻬﻣ"
+ generic_mio_trait_vehicle_mounted_capabilities: "ﻭﺭﺩﻮﺧ ﺮﺑ ﺐﺼﻧ ﺖﯿﻠﺑﺎﻗ"
+ generic_mio_trait_rubber_cushioned_buttpad: "ﮓﻨﻔﺗ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺪﮕﻟ"
+ generic_mio_trait_anti_vechicle_land_mines: "ﻭﺭﺩﻮﺧﺪﺿ ﯽﻨﯿﻣﺯ ﯼﺎﻫﻦﯿﻣ"
+
+##################################
+#### Mot/Mech                 ####
+##################################
+ generic_motorized_mechanized_organization: "ﻩﺰﯾﺭﻮﺗﻮﻣ ﯼﺎﻫﻭﺭﺩﻮﺧ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_motorized_mechanized_manufacturer: "ﻭﺭﺩﻮﺧ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_trait_composite_cargo_bed: "ﯽﺘﯾﺯﻮﭙﻣﺎﮐ ﺭﺎﺑ ﻕﺎﺗﺍ"
+ generic_mio_trait_steel_cargo_bed: "ﯼﺩﻻﻮﻓ ﺭﺎﺑ ﻕﺎﺗﺍ"
+ generic_mio_trait_all_wheel_drive: "ﮎﺮﺤﻣ ﺥﺮﭼﻡﺎﻤﺗ"
+ generic_mio_trait_attached_wood_gas_generator: "ﯽﻗﺎﺤﻟﺍ ﺏﻮﭼ ﺯﺎﮔ ﺭﻮﺗﺍﺮﻧﮊ"
+ generic_mio_trait_high_powered_engine: "ﺕﺭﺪﻗﺮﭘ ﺭﻮﺗﻮﻣ"
+ generic_mio_trait_medium_machinegun_mounts: "ﯽﺒﻧﺎﺟ ﻂﺳﻮﺘﻣ ﯼﺎﻫﻞﺴﻠﺴﻣ"
+ generic_mio_trait_armored_pulpit_mount: "ﯼﺮﺒﻨﻣ ﯽﻫﺭﺯ ﮥﯾﺎﭘ"
+ generic_mio_trait_heavy_machinegun_mount: "ﻩﺪﺷﺐﺼﻧ ﻦﯿﮕﻨﺳ ﻞﺴﻠﺴﻣ"
+ generic_mio_trait_advanced_artillery_racks: "ﻪﻧﺎﺨﭘﻮﺗ ﮥﺘﻓﺮﺸﯿﭘ ﯼﺎﻫﻪﺴﻔﻗ"
+ generic_mio_trait_mounted_light_anti_tank_gun: "ﻩﺪﺷﺐﺼﻧ ﮏﺒﺳ ﮏﻧﺎﺗﺪﺿ ﭖﻮﺗ"
+ generic_mio_trait_open_chassi: "ﺯﺎﺑﻭﺭ ﯽﺳﺎﺷ"
+ generic_mio_trait_closed_chassi: "ﻪﺘﺴﺑ ﯽﺳﺎﺷ"
+ generic_mio_trait_bulletproof_panels: "ﻪﻟﻮﻠﮔﺪﺿ ﺕﺎﺤﻔﺻ"
+ generic_mio_trait_light_flame_projectors: "ﮏﺒﺳ ﯼﺎﻫﻦﮑﻓﺍﻪﻠﻌﺷ"
+ generic_mio_trait_land_mine_racks: "ﯽﻨﯿﻣﺯ ﻦﯿﻣ ﯼﺎﻫﻩﺎﮕﯾﺎﺟ"
+
+##################################
+#### Support Eq               ####
+##################################
+ generic_support_equipment_organization: "ﯽﻧﺎﺒﯿﺘﺸﭘ ﺕﺍﺰﯿﻬﺠﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_initial_trait_support_equipment_manufacturer: "ﯽﻧﺎﺒﯿﺘﺸﭘ ﺕﺍﺰﯿﻬﺠﺗ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_trait_material_recycling: "ﺩﺍﻮﻣ ﺖﻓﺎﯾﺯﺎﺑ"
+ generic_mio_trait_scrap_melting: "ﻪﺿﺍﺮﻗ ﺏﻭﺫ"
+ generic_mio_trait_high_quality_material_blend: "ﺖﯿﻔﯿﮐﺎﺑ ﺩﺍﻮﻣ ﺐﯿﮐﺮﺗ"
+ generic_mio_trait_research_program: "ﯽﺗﺎﻘﯿﻘﺤﺗ ﮥﻣﺎﻧﺮﺑ"
+ generic_mio_trait_efficient_scale_up: "ﻪﻨﯿﻬﺑ ﺱﺎﯿﻘﻣ ﺶﯾﺍﺰﻓﺍ"
+ generic_mio_trait_private_scientists_program: "ﯽﺻﻮﺼﺧ ﺶﺨﺑ ﻥﺍﺪﻨﻤﺸﻧﺍﺩ ﮥﻣﺎﻧﺮﺑ"
+ generic_mio_trait_private_tenders: "ﯽﺻﻮﺼﺧ ﯼﺎﻫﻪﺼﻗﺎﻨﻣ"
+ generic_mio_trait_anti_tank_rifle: "ﮏﻧﺎﺗﺪﺿ ﮓﻨﻔﺗ"
+ generic_mio_trait_single_shot_man_portable_anti_tank_system: "ﯼﺩﺍﺮﻔﻧﺍ ﺮﯿﺗﮏﺗ ﮏﻧﺎﺗﺪﺿ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_small_sidearms: "ﮏﭼﻮﮐ ﯼﺮﻤﮐ ﯼﺎﻫﺡﻼﺳ"
+ generic_mio_trait_light_mortar: "ﮏﺒﺳ ﺯﺍﺪﻧﺍﻩﺭﺎﭙﻤﺧ"
+ generic_mio_trait_pontoons: "ﺭﻭﺎﻨﺷ ﯼﺎﻫﻞﭘ"
+
+##################################
+#### ARMORED CAR MANUFACTURER ####
+##################################
+ generic_armored_car_organization: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_initial_trait_armored_car_manufacturer: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﺡﺍﺮﻃ"
+ generic_mio_trait_flash_suppressor: "ﺵﻮﭘﻪﻠﻌﺷ"
+ generic_mio_trait_glacis_armor: "ﯽﻧﺎﺸﯿﭘ ﻩﺭﺯ"
+ generic_mio_trait_heavy_anti_tank_rifle: "ﻩﺪﺷﺐﺼﻧ ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗﺪﺿ ﮓﻨﻔﺗ"
+ generic_mio_trait_light_anti_personnel_machinegun: "ﮏﺒﺳ ﺮﻔﻧﺪﺿ ﻞﺴﻠﺴﻣ"
+ generic_mio_trait_combat_group: "ﯽﻣﺯﺭ ﻩﻭﺮﮔ"
+ generic_mio_trait_machine_gun_group: "ﻞﺴﻠﺴﻣ ﻩﻭﺮﮔ"
+ generic_mio_trait_transceiver_station: "ﻩﺪﻧﺮﯿﮔ-ﻩﺪﻨﺘﺳﺮﻓ ﻩﺎﮕﺘﺴﯾﺍ"
+ generic_mio_trait_water_tank: "ﺏﺁ ﻥﺰﺨﻣ"
+ generic_mio_trait_reinforced_suspension: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﻖﯿﻠﻌﺗ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_reverser: "ﺱﻮﮑﻌﻣ ﺖﮐﺮﺣ ﮥﻧﺎﻣﺎﺳ"
+ generic_mio_trait_officer_support_car: "ﻥﺍﺮﺴﻓﺍ ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﻭﺭﺩﻮﺧ"
+ generic_mio_trait_heavy_anti_tank_gun: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗﺪﺿ ﭖﻮﺗ"
+ generic_mio_trait_reinforced_wheels: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﯼﺎﻫﺥﺮﭼ"
+
+#################################
+#### HELICOPTER MANUFACTURER ####
+#################################
+generic_helicopter_organization: "ﺩﺮﮕﻟﺎﺑ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+generic_mio_initial_trait_helicopter_manufacturer: "ﺩﺮﮕﻟﺎﺑ ﮥﻌﺳﻮﺗ"
+generic_mio_trait_tandem_rotor_innovations: "ﯽﻟﺍﻮﺘﻣ ﺭﻮﺗﻭﺭ ﯼﺎﻫﯼﺭﻭﺁﻮﻧ"
+generic_mio_trait_single_rotor_innovations: "ﺭﻮﺗﻭﺭﮏﺗ ﯼﺎﻫﯼﺭﻭﺁﻮﻧ"
+generic_mio_trait_side_venting_exhaust: "ﯽﺒﻧﺎﺟ ﯽﺟﻭﺮﺧ ﺎﺑ ﺯﻭﺰﮔﺍ"
+generic_mio_trait_improved_engine: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﺭﻮﺗﻮﻣ"
+generic_mio_trait_extra_seating: "ﯽﻓﺎﺿﺍ ﯼﺎﻫﯽﻟﺪﻨﺻ"
+generic_mio_trait_co_axial_rotors: "ﺭﻮﺤﻣﻢﻫ ﯼﺎﻫﺭﻮﺗﻭﺭ"
+generic_mio_trait_mass_production_certification: "ﻩﻮﺒﻧﺍ ﺪﯿﻟﻮﺗ ﮥﯾﺪﯿﯾﺄﺗ"
+
+
+########### DEBUG #############
+
+ DEBUG_generic_tank_organization: "$generic_tank_organization$"
+ DEBUG_generic_infantry_tank_organization: "$generic_infantry_tank_organization$"
+ DEBUG_generic_mobile_tank_organization: "$generic_mobile_tank_organization$"
+ DEBUG_generic_medium_tank_organization: "$generic_medium_tank_organization$"
+ DEBUG_generic_heavy_tank_organization: "$generic_heavy_tank_organization$"
+ DEBUG_generic_tank_refurbishment_plant_organization: "$generic_tank_refurbishment_plant_organization$"
+ DEBUG_generic_task_force_ship_organization: "$generic_task_force_ship_organization$"
+ DEBUG_generic_battle_line_ship_organization: "$generic_battle_line_ship_organization$"
+ DEBUG_generic_escort_ship_organization: "$generic_escort_ship_organization$"
+ DEBUG_generic_raider_ship_organization: "$generic_raider_ship_organization$"
+ DEBUG_generic_submarine_organization: "$generic_submarine_organization$"
+ DEBUG_generic_black_sea_fleet_organization: "$generic_black_sea_fleet_organization$"
+ DEBUG_generic_general_aircraft_organization: "$generic_general_aircraft_organization$"
+ DEBUG_generic_light_aircraft_organization: "$generic_light_aircraft_organization$"
+ DEBUG_generic_medium_aircraft_organization: "$generic_medium_aircraft_organization$"
+ DEBUG_generic_heavy_aircraft_organization: "$generic_heavy_aircraft_organization$"
+ DEBUG_generic_cas_aircraft_organization: "$generic_cas_aircraft_organization$"
+ DEBUG_generic_naval_aircraft_organization: "$generic_naval_aircraft_organization$"
+ DEBUG_generic_multi_role_aircraft_organization: "$generic_multi_role_aircraft_organization$"
+ DEBUG_generic_high_agility_fighter_aircraft_organization: "$generic_high_agility_fighter_aircraft_organization$"
+ DEBUG_generic_artillery_organization: "$generic_artillery_organization$"
+ DEBUG_generic_infantry_equipment_organization: "$generic_infantry_equipment_organization$"
+ DEBUG_generic_support_equipment_organization: "$generic_support_equipment_organization$"
+ DEBUG_generic_motorized_mechanized_organization: "$generic_motorized_mechanized_organization$"
+ DEBUG_generic_armored_car_organization: "$generic_armored_car_organization$"
+INDUSTRIAL_ORG_DETAIL_WINDOW_SAVE_QUEUE_DESCRIPTION: "§Hﻞﯾﺎﻓ ﺭﺩ ﻩﺮﯿﺧﺫ§!\nﺭﺩ ﺎﺗ ﺪﯿﻨﮐ ﻩﺮﯿﺧﺫ ﻞﯾﺎﻓ ﺭﺩ ﺍﺭ ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﻦﯾﺍ\n.ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﺳﺮﺘﺳﺩ ﻥﺁ ﻪﺑ ﯼﺯﺎﺑ ﯼﺪﻌﺑ ﯼﺎﻫﺭﻭﺩ"
+INDUSTRIAL_ORG_DETAIL_WINDOW_DELETE_QUEUE_DESCRIPTION: "§Hﻩﺪﺷﻩﺮﯿﺧﺫ ﻒﺻ ﻑﺬﺣ§!\nﻒﺻ ﻑﺬﺣ ﻭ ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﻥﺩﺮﮐ ﮎﺎﭘ ﯼﺍﺮﺑ\nﻒﺻ ﺮﮔﺍ .ﺪﯿﻨﮐ ﮏﯿﻠﮐ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﮤﺪﺷﻩﺮﯿﺧﺫ\n§R ﻒﺻ§! ﺭﺎﮐ ﻦﯾﺍ ،ﺪﺷﺎﺑ ﻩﺪﺷ ﺏﺎﺨﺘﻧﺍ ﯼﺍﻩﺪﺷﻩﺮﯿﺧﺫ\n.§Rﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻑﺬﺣ ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺍﺭ ﻩﺪﺷﻩﺮﯿﺧﺫ§!"
+INDUSTRIAL_ORG_DETAIL_WINDOW_DELETE_SPECIFIC_QUEUE_DESCRIPTION: "§Hﻩﺪﺷﻩﺮﯿﺧﺫ ﻒﺻ ﻑﺬﺣ§!\nﮏﯿﻠﮐ ﻩﺪﺷﻩﺮﯿﺧﺫ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﯽﻤﺋﺍﺩ ﻑﺬﺣ ﯼﺍﺮﺑ§R\n.§Rﺪﯿﻨﮐ§! §!"
+INDUSTRIAL_ORG_DETAIL_WINDOW_IMPORT_FROM_OTHER_MIO_TOOLTIP: "ﯼﺍﺮﺑ ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺯﺍ ﺮﺒﺘﻌﻣ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻥﺩﺮﮐ ﺩﺭﺍﻭ\nﺮﮕﯾﺩ ﯽﻣﺎﻈﻧ ﯽﺘﻌﻨﺻ ﻥﺎﻣﺯﺎﺳ: $ORG|Y$."
+INDUSTRIAL_ORG_QUEUE_WINDOW_ITEM: "§Gﻩﺪﺷﻞﯿﻤﮑﺗ§!"
+INDUSTRIAL_ORG_QUEUE_NAME: ":ﻒﺻ"
+INDUSTRIAL_ORG_QUEUE_OVERWRITE: "ﯽﺴﯾﻮﻧﺯﺎﺑ"
+INDUSTRIAL_ORG_QUEUE_RENAME: "ﻡﺎﻧ ﺮﯿﯿﻐﺗ"
+INDUSTRIAL_ORG_QUEUE_RENAME_AND_OVERWRITE: "ﯽﻨﯾﺰﮕﯾﺎﺟ"
+INDUSTRIAL_ORG_QUEUE_SAVE_DESCRIPTION: "ﺎﺗ ﺪﯿﻨﮐ ﻩﺮﯿﺧﺫ ﻞﯾﺎﻓ ﺭﺩ ﺍﺭ ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ\n.ﺩﺮﮐ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺯﺎﺑ ﯼﺪﻌﺑ ﯼﺎﻫﺭﻭﺩ ﺭﺩ ﻥﺁ ﺯﺍ ﻥﺍﻮﺘﺑ"
+INDUSTRIAL_ORG_QUEUE_SAVE_OVERWRITE_DESC: "ﺩﻮﺷ ﯽﺴﯾﻮﻧﺯﺎﺑ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺍﺭ ﯽﯾﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ\nﮤﺪﺷﻩﺮﯿﺧﺫ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ ؛ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ\n:ﺪﯾﺭﺍﺬﮕﺑ ﯽﻟﺎﺧ ﺍﺭ ﻥﺁ ،ﺪﯾﺪﺟ"
+INDUSTRIAL_ORG_QUEUE_SAVE_NAME_DESC: "ﻩﺮﯿﺧﺫ ﻪﮐ ﯽﯾﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﯼﺍﺮﺑ (ﺪﯾﺪﺟ) ﯽﻣﺎﻧ\n:ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺩﻮﺷﯽﻣ"
+INDUSTRIAL_ORG_QUEUE_SAVE_AS: "ﻥﺍﻮﻨﻋ ﻪﺑ ﻩﺮﯿﺧﺫ"
+INDUSTRIAL_ORG_QUEUE_SAVE: "ﻩﺮﯿﺧﺫ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BUTTON_DISABLED_TOOLTIP: "ﯽﻟﺎﺧﺮﯿﻏ ﯽﻣﺎﻧ ﻪﺑ ﻥﺪﺷ ﻩﺮﯿﺧﺫ ﯼﺍﺮﺑ ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ§R\n§R.ﺩﺭﺍﺩ ﺯﺎﯿﻧ§! §!"
+INDUSTRIAL_ORG_QUEUE_SAVE_BUTTON_ENABLED_TOOLTIP: "ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﮤﺮﯿﺧﺫ ﯼﺍﺮﺑ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!"
+INDUSTRIAL_ORG_QUEUE_SAVE_BUTTON_CREATE_NEW_ENABLED_TOOLTIP: "ﻩﺮﯿﺧﺫ \"$SAVED|Y$\" ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!\n.ﺩﺩﺮﮔ ﺩﺎﺠﯾﺍ ﺪﯾﺪﺟ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﮏﯾ ﻭ ﺩﻮﺷ"
+INDUSTRIAL_ORG_QUEUE_DISCARD_BUTTON_TOOLTIP: "§Rﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺕﺍﺮﯿﯿﻐﺗ ﻮﻐﻟ§G ﯼﺍﺮﺑ §!ﺪﯿﻨﮐ ﮏﯿﻠﮐ§!\n\".$LOAD|Y$\" ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﯼﺭﺍﺬﮔﺭﺎﺑ ﻭ"
+INDUSTRIAL_ORG_QUEUE_DISCARD_BUTTON_CREATE_NEW_TOOLTIP: "§Rﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺕﺍﺮﯿﯿﻐﺗ ﻮﻐﻟ§G ﯼﺍﺮﺑ §!ﺪﯿﻨﮐ ﮏﯿﻠﮐ§!\n.ﺪﯾﺪﺟ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺩﺎﺠﯾﺍ ﻭ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_LOAD_TITLE: "ﯼﺭﺍﺬﮔﺭﺎﺑ ﺯﺍ ﺶﯿﭘ ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﮤﺮﯿﺧﺫ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_LOAD_DESC: "ﺪﻨﻫﺍﻮﺧ ﺖﺳﺩ ﺯﺍ ﻪﮐ ﺪﯾﺭﺍﺩ ﯼﺍﻩﺪﺸﻧﻩﺮﯿﺧﺫ ﺕﺍﺮﯿﯿﻐﺗ§Y\n§Y.ﺖﻓﺭ§! §!\n\n\"$SAVED|Y$\" ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺪﯿﻫﺍﻮﺧﯽﻣ ﺎﯾﺁ\n\"$LOAD|Y$\" ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﯼﺭﺍﺬﮔﺭﺎﺑ ﺯﺍ ﺶﯿﭘ ﺍﺭ\n؟ﺪﯾﺮﯿﮕﺑ ﻩﺪﯾﺩﺎﻧ ﺍﺭ ﺕﺍﺮﯿﯿﻐﺗ ﺎﯾ ﺪﯿﻨﮐ ﻩﺮﯿﺧﺫ\n\n§R ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺕﺍﺮﯿﯿﻐﺗ§! ،ﺪﯿﻨﮑﻧ ﻩﺮﯿﺧﺫ ﺮﮔﺍ\n.§Rﺖﻓﺭ ﺪﻫﺍﻮﺧ ﺖﺳﺩ ﺯﺍ§!"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_LOAD_SAVE: "ﻩﺮﯿﺧﺫ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_LOAD_TOOLTIP: "ﻩﺮﯿﺧﺫ \"$SAVED|Y$\" ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!\n.ﺩﻮﺷ ﯼﺭﺍﺬﮔﺭﺎﺑ \"$LOAD|Y$\" ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﻭ ﻩﺪﺷ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_LOAD_DISCARD_SAVE: "ﺮﻈﻧﻑﺮﺻ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_CREATE_NEW_DESC: "ﺪﻨﻫﺍﻮﺧ ﺖﺳﺩ ﺯﺍ ﻪﮐ ﺪﯾﺭﺍﺩ ﯼﺍﻩﺪﺸﻧﻩﺮﯿﺧﺫ ﺕﺍﺮﯿﯿﻐﺗ§Y\n§Y.ﺖﻓﺭ§! §!\n\n\"$SAVED|Y$\" ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺪﯿﻫﺍﻮﺧﯽﻣ ﺎﯾﺁ\nﻩﺮﯿﺧﺫ ﺪﯾﺪﺟ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﮏﯾ ﺩﺎﺠﯾﺍ ﺯﺍ ﺶﯿﭘ ﺍﺭ\n؟ﺪﯾﺮﯿﮕﺑ ﻩﺪﯾﺩﺎﻧ ﺍﺭ ﺕﺍﺮﯿﯿﻐﺗ ﺎﯾ ﺪﯿﻨﮐ\n\n§R ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺕﺍﺮﯿﯿﻐﺗ§! ،ﺪﯿﻨﮑﻧ ﻩﺮﯿﺧﺫ ﺮﮔﺍ\n.`§Rﺖﻓﺭ ﺪﻫﺍﻮﺧ ﺖﺳﺩ ﺯﺍ§!"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_CREATE_NEW_SAVE: "ﻩﺮﯿﺧﺫ"
+INDUSTRIAL_ORG_QUEUE_SAVE_BEFORE_CREATE_NEW_DISCARD_SAVE: "ﺮﻈﻧﻑﺮﺻ"
+INDUSTRIAL_ORG_QUEUE_LOAD_FROM_SIMILAR_MIO: "$MIO|Y$ ﯼﺍﺮﺑ ﻒﺻ ﺯﺍ ﮎﺮﺘﺸﻣ ﯼﺎﻫﯽﮔﮋﯾﻭ ﯼﺭﺍﺬﮔﺭﺎﺑ"
+INDUSTRIAL_ORG_QUEUE_LOAD_UNKNOWN_MIO: "ﺺﺨﺸﻣﺎﻧ ﯽﻣﺎﻈﻧ ﯽﺘﻌﻨﺻ ﻥﺎﻣﺯﺎﺳ"
+INDUSTRIAL_ORG_DELETE_QUEUE_TITLE: "ﻩﺪﺷﻩﺮﯿﺧﺫ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﻑﺬﺣ"
+INDUSTRIAL_ORG_DELETE_QUEUE_DESC: "ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n$MIO|Y$ MIO ﯼﺍﺮﺑ ﺍﺭ $QUEUE|Y$ ﮤﺪﺷﻩﺮﯿﺧﺫ\n؟ﺪﯿﻨﮐ ﻑﺬﺣ\n\nﻩﺩﺮﮐ ﮎﺎﭘ ﻒﺻ ﺯﺍ ﺍﺭ ﻩﺪﺷﻩﺮﯿﺧﺫ ﯼﺎﻫﯽﮔﮋﯾﻭ ﺭﺎﮐ ﻦﯾﺍ\n.§Rﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻑﺬﺣ ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ§! ﻭ"
+INDUSTRIAL_ORG_DELETE_QUEUE_CONFIRM: "ﻑﺬﺣ"
+INDUSTRIAL_ORG_CLEAR_QUEUE_TITLE: "ﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﻥﺩﺮﮐ ﮎﺎﭘ"
+INDUSTRIAL_ORG_CLEAR_QUEUE_DESC: "ﯼﺎﻫﯽﮔﮋﯾﻭ ﻒﺻ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ\n؟ﺪﯿﻨﮐ ﮎﺎﭘ ﺍﺭ ﯽﻧﻮﻨﮐ"
+INDUSTRIAL_ORG_CLEAR_QUEUE_CONFIRM: "ﻥﺩﺮﮐ ﮎﺎﭘ"
+mio_cat_eq_only_light_cas: "ﻦﯿﺸﻧﻭﺎﻧ CAS ﻭ ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ"
+mio_cat_eq_only_light_nav: "ﻦﯿﺸﻧﻭﺎﻧ NAV ﻭ ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﻦﮑﻓﺍﺐﻤﺑ"
+mio_cat_eq_only_artillery: "$artillery_equipment$"
+mio_header_aircraft_weapons: "ﺎﻤﯿﭘﺍﻮﻫ ﺕﺎﺤﯿﻠﺴﺗ"
+mio_header_light_tank_destroyers_department: "ﮏﺒﺳ ﮏﻧﺎﺗ ﯼﺎﻫﯽﭼﺭﺎﮑﺷ ﻥﺎﻤﺗﺭﺎﭘﺩ"
+mio_header_medium_tank_destroyers_department: "ﻂﺳﻮﺘﻣ ﮏﻧﺎﺗ ﯼﺎﻫﯽﭼﺭﺎﮑﺷ ﻥﺎﻤﺗﺭﺎﭘﺩ"
+mio_header_heavy_tank_destroyers_department: "ﻦﯿﮕﻨﺳ ﮏﻧﺎﺗ ﯼﺎﻫﯽﭼﺭﺎﮑﺷ ﻥﺎﻤﺗﺭﺎﭘﺩ"
+mio_header_tank_production: "ﮏﻧﺎﺗ ﺪﯿﻟﻮﺗ"
+ JAP_nippon_sharyo_organization: "ﺎﺸﯾﺎﮐ ﻭﺰﯿﺳ ﻮﯾﺭﺎﺷ ﻥﻮﭙﯿﻧ"
+ FRA_mio_trait_scam_facilities: "SACM ﺕﺎﺴﯿﺳﺄﺗ"
+ ITA_ansaldo_train_organization: "$AUS_ansaldo_organization$"
+ AST_new_south_wales_government_railways_organization: "ﺰﻟﻭ ﺕﻭﺎﺳ ﻮﯿﻧ ﯽﺘﻟﻭﺩ ﻦﻫﺁﻩﺍﺭ"
+ AST_vulcan_foundry_organization: "ﯼﺭﺪﻧﻮﻓ ﻥﺎﮑﻟﻭ"
+ AST_nuffield_mechanizations_and_aero_organization: "ﻭﺮﯾِﺍ ﺪﻧﺍ ﺰﻨﺸﯾﺰﯾﺎﻧﺎﮑﻣ ﺪﻠﯿﻓﺎﻧ"
+ AST_american_car_and_foundry_organization: "ﯼﺭﺪﻧﻮﻓ ﺪﻧﺍ ﺭﺎﮐ ﻦﮑﯾﺮﻣﺍ"
+ AST_commonwealth_aircraft_corporation_organization: "ﺚﻟﻭﻦﻣﺎﮐ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﺖﮐﺮﺷ"
+ AST_government_aircraft_factories_organization: "ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﯽﺘﻟﻭﺩ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ"
+ AST_de_havilland_australia_organization: "ﺎﯿﻟﺍﺮﺘﺳﺍ ﺪﻨﻠﯾﻮﻫ ﺩ"
+ AST_gloster_aircraft_organization: "ﺮﺘﺳﻼﮔ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ"
+ AST_lockheed_organization: "ﺪﯿﻬﮐﻻ"
+ AST_curtiss-wright_organization: "ﺖﯾﺍﺭ-ﺲﯿﺗﺮﮐ"
+ AST_lithgow_arms_organization: "ﻮﮕﺜﯿﻟ ﯼﺯﺎﺳﻪﺤﻠﺳﺍ"
+ AST_lysaght_organization: "ﺕﺎﺴﯾﻻ"
+ AST_holden_organization: "ﻥﺪﻟﻮﻫ"
+ AST_ford_australia_organization: "ﺎﯿﻟﺍﺮﺘﺳﺍ ﺩﺭﻮﻓ"
+ AST_vickers-ruwolt_organization: "ﺖﻟﻭﻭﺭ-ﺯﺮﮑﯾﻭ"
+ AST_evan_deakin_and_company_organization: "ﻦﯿﮑﯾﺩ ﺰﻧﺍﻮﯾﺍ ﺖﮐﺮﺷ"
+ AST_morts_dock_organization: "ﺕﺭﻮﻣ ﮏﺸﺧ ﮥﭽﺿﻮﺣ"
+ AST_cockatoo_docks_organization: "ﻮﺗﺎﮐﺎﮐ ﯼﺎﻫﻪﭽﺿﻮﺣ"
+ AST_john_brown_and_company_organization: "ﻥﻭﺍﺮﺑ ﻥﺎﺟ ﺖﮐﺮﺷ"
+ CZE_praga_aviation_organization: "$CZE_praga$ ﯼﺩﺭﻮﻧﺍﻮﻫ"
+ CHI_ncns_sino_german_technical_mission_organization: "$german_chinese_tank_designer$"
+ BEL_ateliers_metallurgiques_tubize_organization: "ﺰﯿﺑﻮﺗ ﯼﮊﺭﻮﻟﺎﺘﻣ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ INS_nsm_amsterdam_name_nationalized: "ﺎﺗﺭﺎﮐﺎﺟ ﻡﺍﺱﺍﻥﺍ"
+ INS_nsm_amsterdam_name_normal: "ﻡﺍﺩﺮﺘﺴﻣﺁ ﻡﺍﺱﺍﻥﺍ"
+ INS_nsm_amsterdam_organization: "[INS_nsm_amsterdam_name]"
+ nsm_amsterdam_ins: "[INS_nsm_amsterdam_name]"
+ INS_marine_establishment_organization: "ﯽﯾﺎﯾﺭﺩ ﺕﺎﺴﯿﺳﺄﺗ"
+ marine_establishment_ins: "ﯽﯾﺎﯾﺭﺩ ﺕﺎﺴﯿﺳﺄﺗ"
+ INS_fokker_name_normal: "ﺮﮐﻮﻓ"
+ INS_fokker_name_nationalized: "ﺍﺭﺎﺘﻧﺎﺳﻮﻧ ﯽﺗﯽﭘﯼﺁ"
+ INS_fokker_organization: "[INS_fokker_name]"
+ fokker_ins: "[INS_fokker_name]"
+ INS_knilm_name_normal: "KNILM"
+ INS_knilm_name_nationalized: "ﯼﺰﻧﻭﺪﻧﺍ ﺍﺩﻭﺭﺎﮔ"
+ INS_knilm_organization: "[INS_knilm_name]"
+ knilm: "[INS_knilm_name]"
+ INS_artillerie_inrichtingen_name_normal: "ﻪﻧﺎﺨﭘﻮﺗ ﺭﺍﺰﻓﺍﮓﻨﺟ ﻊﯾﺎﻨﺻ"
+ INS_artillerie_inrichtingen_name_nationalized: "ﺭﻮﺸﮐ ﯼﺭﺍﺰﻓﺍﮓﻨﺟ ﻊﯾﺎﻨﺻ"
+ INS_artillerie_inrichtingen_organization: "[INS_artillerie_inrichtingen_name]"
+ artillerie_inrichtingen_ins: "[INS_artillerie_inrichtingen_name]"
+ INS_artillerie_inrichtingen_pyrotechnische_name_normal: "ﻦﮕﻨﯿﺘﺨﯾﺮﻨﯾﺍ ﯼﺮﻠﺗﺭﺁ ﯼﺯﺎﺳﺕﺎﻤﻬﻣ ﻩﺎﮔﺭﺎﮐ"
+ INS_artillerie_inrichtingen_pyrotechnische_name_nationalized: "ﺕﺎﻤﻬﻣ ﯼﺭﺍﺰﻓﺍﮓﻨﺟ ﻊﯾﺎﻨﺻ"
+ INS_artillerie_inrichtingen_pyrotechnische_organization: "[INS_artillerie_inrichtingen_pyrotechnische_name]"
+ artillerie_inrichtingen_pyrotechnische: "[INS_artillerie_inrichtingen_pyrotechnische_name]"
+ INS_bio_pharma_name_normal: "ﺭﻮﺘﺳﺎﭘ-ﮎﻮﭘﻮﮐﺯﺪﻨﻟ"
+ INS_bio_pharma_name_nationalized: "ﺎﻣﺭﺎﻓ ﻮﯾﺎﺑ"
+ INS_bio_pharma_organization: "[INS_bio_pharma_name]"
+ bio_pharma: "[INS_bio_pharma_name]"
+ INS_machinefabriek_braat_name_normal: "ﺕﺍﺮﺑ ﯼﺯﺎﺳﻦﯿﺷﺎﻣ ﺖﮐﺮﺷ"
+ INS_machinefabriek_braat_name_nationalized: "ﺎﯾﺎﺑﺍﺭﻮﺳ ﯼﺯﺎﺳﻦﯿﺷﺎﻣ ﻪﻧﺎﺧﺭﺎﮐ"
+ INS_machinefabriek_braat_organization: "[INS_machinefabriek_braat_name]"
+ machinefabriek_braat: "[INS_machinefabriek_braat_name]"
+ AST_mio_trait_lee_enfield_no1_mark3: "$AST_lee_enfield_no1_mark3$"
+ AST_mio_trait_owen_gun: "$AST_owen_gun$"
+ AST_mio_trait_better_ammo_supply: "ﺕﺎﻤﻬﻣ ﺮﺘﻬﺑ ﻦﯿﻣﺄﺗ"
+ AST_mio_trait_yeramba_engineering: "ﺎﺒﻣﺍﺮﯾ ﯽﺳﺪﻨﻬﻣ"
+ AST_mio_trait_anti_tank_improvements: "ﮏﻧﺎﺗﺪﺿ ﯼﺎﻫﺩﻮﺒﻬﺑ"
+ AST_mio_trait_commonwealth_exports: "ﺚﻟﻭﻦﻣﺎﮐ ﺕﺍﺭﺩﺎﺻ"
+ AST_mio_trait_defensive_emplacements: "ﯽﻋﺎﻓﺩ ﻊﺿﺍﻮﻣ"
+ AST_mio_trait_utility_conversions: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺎﻫﻭﺭﺩﻮﺧ ﻪﺑ ﻞﯾﺪﺒﺗ"
+ AST_mio_trait_all_australian_drive: "ﯽﯾﺎﯿﻟﺍﺮﺘﺳﺍﻡﺎﻤﺗ ﺶﯾﻮﭘ"
+ AST_mio_trait_bush_modifications: "ﺭﺍﻮﻤﻫﺎﻧ ﯽﺿﺍﺭﺍ ﯼﺍﺮﺑ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ"
+ AST_mio_trait_light_vehicle_standardization: "ﮏﺒﺳ ﯼﺎﻫﻭﺭﺩﻮﺧ ﯼﺯﺎﺳﺩﺭﺍﺪﻧﺎﺘﺳﺍ"
+ AST_mio_trait_corrugated_iron_ingenuity: "ﺭﺍﺩﺝﻮﻣ ﻦﻫﺁ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺭﺩ ﺭﺎﮑﺘﺑﺍ"
+ AST_mio_trait_integrated_steelworks: "ﻪﭼﺭﺎﭙﮑﯾ ﯼﺯﺎﺳﺩﻻﻮﻓ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ AST_mio_trait_mosquito_local_production: "ﻮﺘﯿﮑﺳﺎﻣ ﯽﻣﻮﺑ ﺪﯿﻟﻮﺗ"
+ AST_mio_trait_timber_frame_mastery: "ﯽﺑﻮﭼ ﯼﺎﻫﻩﺯﺎﺳ ﺮﺑ ﻂﻠﺴﺗ"
+ AST_mio_trait_high_altitude_calibration: "ﻻﺎﺑ ﻉﺎﻔﺗﺭﺍ ﯼﺍﺮﺑ ﻥﻮﯿﺳﺍﺮﺒﯿﻟﺎﮐ"
+ AST_mio_trait_nationalised_production_standards: "ﻩﺪﺷﯽﻠﻣ ﺪﯿﻟﻮﺗ ﯼﺎﻫﺩﺭﺍﺪﻧﺎﺘﺳﺍ"
+ AST_mio_trait_trainer_to_combat_pipeline: "ﯽﻣﺯﺭ ﻪﺑ ﯽﺷﺯﻮﻣﺁ ﯼﺎﻤﯿﭘﺍﻮﻫ ﻞﯾﺪﺒﺗ ﺪﻨﯾﺍﺮﻓ"
+ AST_mio_trait_commonwealth_procurement_office: "ﺚﻟﻭﻦﻣﺎﮐ ﺕﺎﮐﺭﺍﺪﺗ ﮤﺭﺍﺩﺍ"
+ AST_mio_trait_boomerang_spirit: "ﮓﻧﺮﻣﻮﺑ ﮥﯿﺣﻭﺭ"
+ AST_mio_trait_indigenous_airframe_design: "ﺩﺮﮔﺍﻮﻫ ﮥﻧﺪﺑ ﯽﻣﻮﺑ ﯽﺣﺍﺮﻃ"
+ AST_mio_trait_wirraway_versatility: "ﯼﻭﺍﺮﯾﻭ ﯼﺮﯾﺬﭘﻑﺎﻄﻌﻧﺍ"
+ AST_mio_trait_raf_doctrine_integration: "ﯽﺘﻨﻄﻠﺳ ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﻦﯾﺮﺘﮐﺩ ﺎﺑ ﻡﺎﻏﺩﺍ"
+ AST_mio_trait_gladiator_lessons_learned: "ﺭﻮﺗﺎﯾﺩﻼﮔ ﺯﺍ ﻪﺘﺧﻮﻣﺁ ﯼﺎﻫﺱﺭﺩ"
+ AST_mio_trait_jet_transition_pathway: "ﺖﺟ ﯼﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﻪﺑ ﺭﺍﺬﮔ ﺮﯿﺴﻣ"
+ AST_mio_trait_kittyhawk_reliability_programme: "ﮎﻭﺎﻫﯽﺘﯿﮐ ﻥﺎﻨﯿﻤﻃﺍ ﺖﯿﻠﺑﺎﻗ ﮥﻣﺎﻧﺮﺑ"
+ AST_mio_trait_cross_pacific_logistics: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍﺍﺮﻓ ﮏﯿﺘﺴﺠﻟ"
+ AST_mio_trait_dive_bombing_refinement: "ﯼﺍﻪﺟﺮﯿﺷ ﻥﺍﺭﺎﺒﻤﺑ ﺩﻮﺒﻬﺑ"
+ AST_mio_trait_hudson_coastal_patrol: "ﻦﺳﺩﺎﻫ ﯽﻠﺣﺎﺳ ﺖﺸﮔ"
+ AST_mio_trait_pacific_overwater_endurance: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﺯﺍﺮﻓ ﺮﺑ ﯼﺯﺍﻭﺮﭘ ﺖﻣﻭﺍﺪﻣ"
+ AST_mio_trait_ventura_strike_packages: "ﺍﺭﻮﺘﻧﻭ ﯽﺘﺑﺮﺿ ﯼﺎﻫﻪﺘﺴﺑ"
+ AST_mio_trait_evans_deakin_coral_sea_hunters: "ﻥﺎﺟﺮﻣ ﯼﺎﯾﺭﺩ ﻥﺎﯿﭼﺭﺎﮑﺷ"
+ AST_mio_trait_evans_deakin_pacific_raider_refit: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﻥﺎﻤﺟﺎﻬﻣ ﯼﺯﺎﺳﻮﻧ"
+ AST_mio_trait_evans_deakin_lightweight_hull_construction: "ﮏﺒﺳ ﮥﻧﺪﺑ ﺖﺧﺎﺳ"
+ AST_mio_trait_morts_dock_convoy_protection_protocols: "ﻥﺍﻭﺭﺎﮐ ﺯﺍ ﺖﻇﺎﻔﺣ ﯼﺎﻫﻪﻣﺎﻧﻩﻮﯿﺷ"
+ AST_mio_trait_morts_dock_sydney_harbour_defenders: "ﯽﻧﺪﯿﺳ ﺭﺪﻨﺑ ﻥﺎﻌﻓﺍﺪﻣ"
+ AST_mio_trait_morts_dock_endurance_refit_standards: "ﯼﺩﺭﻮﻧﺎﯾﺭﺩ ﺖﻣﻭﺍﺪﻣ ﯼﺯﺎﺳﻮﻧ ﯼﺎﻫﺩﺭﺍﺪﻧﺎﺘﺳﺍ"
+ AST_mio_trait_cockatoo_docks_battle_damage_overhaul: "ﺩﺮﺒﻧ ﺕﺍﺭﺎﺴﺧ ﯽﺳﺎﺳﺍ ﺮﯿﻤﻌﺗ"
+ AST_mio_trait_cockatoo_docks_allied_fleet_servicing: "ﻦﯿﻘﻔﺘﻣ ﻥﺎﮔﻭﺎﻧ ﻪﺑ ﯽﻧﺎﺳﺭﺕﺎﻣﺪﺧ"
+ AST_mio_trait_cockatoo_docks_drydock_capacity_expansion: "ﮏﺸﺧ ﮥﭽﺿﻮﺣ ﺖﯿﻓﺮﻇ ﮥﻌﺳﻮﺗ"
+ AST_mio_trait_john_brown_clyde_built_standard: "ﺪﯾﻼﮐ ﺖﺧﺎﺳ ﺩﺭﺍﺪﻧﺎﺘﺳﺍ"
+ AST_mio_trait_john_brown_capital_ship_heritage: "ﯽﻠﺻﺍ ﯼﺎﻫﯽﺘﺸﮐ ﺙﺍﺮﯿﻣ"
+ AST_mio_trait_john_brown_wartime_surge_capacity: "ﮓﻨﺟ ﻥﺎﻣﺯ ﺪﯿﻟﻮﺗ ﺶﻬﺟ ﺖﯿﻓﺮﻇ"
+ AST_mio_trait_nuffield_liberty_engine_refinement: "ﯽﺗﺮﺒﯿﻟ ﺭﻮﺗﻮﻣ ﺩﻮﺒﻬﺑ"
+ AST_mio_trait_nuffield_cruiser_tank_lineage: "ﺭﺯﻭﺮﮐ ﯼﺎﻫﮏﻧﺎﺗ ﺭﺎﺒﺗ"
+ AST_mio_trait_nuffield_pursuit_doctrine_optimisation: "ﺐﯿﻘﻌﺗ ﻦﯾﺮﺘﮐﺩ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ"
+ AST_mio_trait_vulcan_matilda_pacific: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﯼﺍﺪﻠﯿﺗﺎﻣ"
+ AST_mio_trait_vulcan_jungle_assault_modifications: "ﻞﮕﻨﺟ ﺭﺩ ﻢﺟﺎﻬﺗ ﺕﺎﺣﻼﺻﺍ"
+ AST_mio_trait_vulcan_slow_and_steady_resilience: "ﻪﺘﺳﻮﯿﭘ ﻭ ﻪﺘﺴﻫﺁ ﯼﺭﻭﺁﺏﺎﺗ"
+ AST_mio_trait_nswgr_sentinel_casting_programme: "ﻞﻨﯿﺘﻨﺳ ﯼﺮﮔﻪﺘﺨﯾﺭ ﮥﻣﺎﻧﺮﺑ"
+ AST_mio_trait_nswgr_railway_foundry_capacity: "ﻦﻫﺁﻩﺍﺭ ﯼﺮﮔﻪﺘﺨﯾﺭ ﺖﯿﻓﺮﻇ"
+ AST_mio_trait_nswgr_progressive_up_armouring: "ﻩﺭﺯ ﯽﺠﯾﺭﺪﺗ ﺖﯾﻮﻘﺗ"
+ AST_mio_trait_acf_production_pipeline: "ﺪﯿﻟﻮﺗ ﮥﺘﺳﻮﯿﭘ ﮤﺮﯿﺠﻧﺯ"
+ AST_mio_trait_acf_lend_lease_integration: "ﻩﺭﺎﺟﺍ ﻭ ﻡﺍﻭ ﺎﺑ ﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ"
+ AST_mio_trait_acf_arsenal_of_the_pacific: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ SIA_army_ordnance_department_organzation: "ﺶﺗﺭﺍ ﮏﺒﺳ ﺕﺎﺤﯿﻠﺴﺗ ﮤﺭﺍﺩﺍ"
+ SIA_army_ordnance_department_artillery_organzation: "ﺶﺗﺭﺍ ﺕﺎﺤﯿﻠﺴﺗ ﮥﻧﺎﺨﭘﻮﺗ ﮤﺭﺍﺩﺍ"
+ SIA_thai_rung_organization: "ﮓﻧﻭﺭ ﯼﺎﺗ"
+ SIA_directorate_of_aeronautical_engineering: "ﯼﺩﺭﻮﻧﺍﻮﻫ ﯽﺳﺪﻨﻬﻣ ﻞﮐ ﮤﺭﺍﺩﺍ"
+ SIA_chaiseri_organization: "ﯼﺮﺴﯾﺎﭼ"
+ SIA_bangkok_dock_organization: "ﮎﺍﺩ ﮎﻮﮑﻧﺎﺑ"
+ CZE_zbrojovka_vsetin_organization: "ﻦﯿﺘﺳﻭ-ﺎﮑﻓﻮﯾﻭﺮﺑﺯ"
+ CZE_benees_mraz_organization: "ﺯﺍﺮﻣ-ﺶﻨﺑ"
+ CZE_zlin_aircraft_organization: "ﻦﯿﻟﺯ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ"
+ CZE_CKD_plzen_organization: "ﻥﺰﻠﭘ-ﯼﺩﯽﮐﯽﺳ"
+ CZE_ceska_zbrojovka_uhersky_brod_organization: "ﺩﻭﺮﺑ ﯽﮑﺳﺮﻫﻭﺍ ﺩﺯﯽﺳ"
+ CZE_ringhoffer_tatra_organization: "ﺍﺮﺗﺎﺗ-ﺮﻓﻮﻬﮕﻨﯾﺭ"
+ CZE_skoda_plzen_tank_destroyer_organization: "ﻥﺰﻠﭘ-ﯽﻫﺭﺯ ﺍﺩﻮﮑﺷﺍ"
+ CZE_skoda_works_german_organization: "ﮒﺍﺮﭘ-$CZE_skoda_works$"
+ CZE_bohmische_mahrische_maschinenfabrik_ag_german_organization: "ﮒ.ﺁ ﺎﯾﻭﺍﺭﻮﻣ ﻭ ﻢﻫﻮﺑ ﯼﺯﺎﺳﻦﯿﺷﺎﻣ"
+ GER_henschel_kassel_organization: "ﻞﺳﺎﮐ-ﻞﺸﻨﻫ"
+ ENG_crewe_works_organization: "ﻭﺮﮐ ﻊﯾﺎﻨﺻ"
+ USA_baldwin_locomotive_works_organization: "ﻦﯾﻭﺪﻟﺎﺑ ﯼﺯﺎﺳﻮﯿﺗﻮﻣﻮﮐﻮﻟ"
+ FRA_alsthom_organization: "ﻡﻮﺘﺴﻟﺁ"
+ SOV_kolomna_locomotive_plant_name_dynamic: "[SOV_kolomna_locomotive_plant_name_dynamic]"
+ SOV_kolomna_locomotive_plant_communist: "ﻒﺸﯿﺒﯾﻮﮐ .ﻭ .ﻭ ﯼﺯﺎﺳﻮﯿﺗﻮﻣﻮﮐﻮﻟ ﮥﻧﺎﺧﺭﺎﮐ"
+ SOV_kolomna_locomotive_plant_default: "ﺎﻨﻣﻮﻟﻮﮐ ﯼﺯﺎﺳﻮﯿﺗﻮﻣﻮﮐﻮﻟ"
+ CZE_mio_trait_walter_co_name: "$CZE_walter_co$ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ CZE_bata_corporation_name: "$CZE_bata_corporation$ ﺕﺎﺴﯿﺳﺄﺗ"
+ CZE_mio_trait_walter_co_taken_flag: " $GER_hoesch_facilities_trait_taken_flag$"
+ CZE_mio_trait_bata_corporation_taken_flag: " $GER_hoesch_facilities_trait_taken_flag$"
+ CZE_mio_trait_gun_smuggling_difficulties: "ﺡﻼﺳ ﻕﺎﭼﺎﻗ ﯼﺎﻫﯼﺭﺍﻮﺷﺩ"
+ CZE_mio_trait_panzer_38t_chassis_conversion: "(ﯽﺗ)۳۸ ﺭﺰﻧﺎﭘ ﯽﺳﺎﺷ ﻞﯾﺪﺒﺗ"
+ CZE_mio_trait_messerschmitt_integration: "ﺖﯿﻤﺷﺮﺴﻣ ﺪﯿﻟﻮﺗ ﻁﻮﻄﺧ ﺭﺩ ﻡﺎﻏﺩﺍ"
+ CZE_mio_trait_walter_co_german_taken_flag: "  $GER_hoesch_facilities_trait_taken_flag$"
+ GER_mio_trait_lokomotivfabrik_floridsdorf: "ﻑﺭﻭﺪﺳﺪﯾﺭﻮﻠﻓ ﯼﺯﺎﺳﻮﯿﺗﻮﻣﻮﮐﻮﻟ ﺕﺎﺴﯿﺳﺄﺗ"
+ generic_mio_trait_compulsory_tank_designer: "ﮏﻧﺎﺗ ﯼﺭﺎﺒﺟﺍ ﮤﺪﻧﺯﺎﺳ"
+ generic_mio_trait_off_the_board_designs: "ﻑﺭﺎﻌﺘﻣﺎﻧ ﯼﺎﻫﺡﺮﻃ"
+ generic_mio_trait_armor_improvements: "ﻩﺭﺯ ﯼﺎﻫﺩﻮﺒﻬﺑ"
+ generic_mio_trait_cruiser_tank_production: "ﺭﺯﻭﺮﮐ ﮏﻧﺎﺗ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_additional_anti_aircraft_machine_guns: "ﯽﻓﺎﺿﺍ ﯽﯾﺍﻮﻫﺪﺿ ﯼﺎﻫﻞﺴﻠﺴﻣ"
+ ENG_mio_trait_lms_logistical_expertise: "LMS ﯽﻠﯾﺭ ﮏﯿﺘﺴﺠﻟ ﺺﺼﺨﺗ"
+ CZE_mio_trait_minimalist_wagon_design: "ﺍﺮﮔﻩﺩﺎﺳ ﻦﮔﺍﻭ ﯽﺣﺍﺮﻃ"
+ ENG_mio_trait_lms_class_stanier_class_5_black_five: "LMS ﯼﺎﻫﻮﯾﺎﻓ ﮏﻠﺑ"
+ ENG_mio_trait_vickers_armstrong_knowledge_sharing: "ﺶﻧﺍﺩ ﮎﺍﺮﺘﺷﺍ $ENG_vickers_armstrong_eng_organization$"
+ CZE_mio_trait_scam_facilities: "ﺯﻮﻟﻮﻣ ﮥﻧﺎﺧﺭﺎﮐ"
+ SLO_povazska_bystrica_organization: "ﺎﺴﺘﯾﺮﺘﺴﯿﺑ ﺎﮑﺳﮊﺍﻭﻮﭘ-ﺍﺩﻮﮑﺷﺍ"
+ SLO_CZE_skoda_artillery_organization: "ﻢﻫﺍﻭ ﺩﺎﻧ ﺎﺴﺘﯿﻨﺑﻭﺩ-ﺍﺩﻮﮑﺷﺍ"
+ SLO_zbrojnica_roth_organization: "ﺕﻭﺭ ﮥﻧﺎﺧﺩﺍﺭﺯ"
+ SLO_generic_escort_ship_organization: "ﺍﻭﻼﺴﯿﺗﺍﺮﺑ ﻩﺎﮔﺭﺪﻨﺑ"
+ SLO_CZE_letov_organization: "ﺍﻭﻼﺴﯿﺗﺍﺮﺑ-ﻑﻮﺘﻟ"
+ SLO_generic_general_aircraft_organization: "ﻪﮑﺳﮊﺍﻭﻮﭘ ﯼﺯﺎﺳﻦﯿﺷﺎﻣ"
+ SLO_svit_organization: "ﺖﯾﻮﺳ"
+ SLO_CZE_skoda_armor_organization: "ﻢﻫﺍﻭ ﺩﺎﻧ ﺎﺴﺘﯿﻨﺑﻭﺩ-ﺍﺩﻮﮑﺷﺍ"
+ SLO_CZE_skoda_plzen_tank_destroyer_organization: "ﻦﯿﮕﻨﺳ ﯼﺯﺎﺳﻦﯿﺷﺎﻣ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+ CZE_mio_initial_trait_automatic_manufacturer: "ﺭﺎﮐﺩﻮﺧ ﯼﺎﻫﺡﻼﺳ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ CZE_mio_trait_drum_mags: "ﯽﮑﻠﺒﻃ ﯼﺎﻫﺏﺎﺸﺧ"
+ CZE_mio_trait_box_mags: "ﯼﺍﻪﺒﻌﺟ ﯼﺎﻫﺏﺎﺸﺧ"
+ CZE_mio_trait_9_mm: "ﯼﺮﺘﻣﯽﻠﯿﻣ ۹ ﯼﺎﻫﺮﺒﯿﻟﺎﮐ"
+ CZE_mio_trait_larger_calibers: "ﯼﺮﺘﻣﯽﻠﯿﻣ ۴۵ ﯼﺎﻫﺮﺒﯿﻟﺎﮐ"
+ CZE_mio_trait_maintain_current_firing_mechanism: "ﮏﯿﻠﺷ ﺭﺎﮐﻭﺯﺎﺳ ﯽﻧﻮﻨﮐ ﯼﺎﻫﯽﺣﺍﺮﻃ ﻆﻔﺣ"
+ CZE_mio_trait_simplified_firing_mechanisms: "ﻩﺪﺷﻩﺩﺎﺳ ﮏﯿﻠﺷ ﺭﺎﮐﻭﺯﺎﺳ"
+ CZE_mio_trait_reduce_use_of_wooden_parts: "ﯽﺑﻮﭼ ﮥﻧﺪﺑ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺶﻫﺎﮐ"
+ CZE_mio_trait_stamp_steel_components: "ﻩﺪﺷﯼﺭﺎﮐﺱﺮﭘ ﺩﻻﻮﻓ ﺎﺑ ﺖﺧﺎﺳ"
+ CZE_mio_trait_anti_tank_rifles: "ﮏﻧﺎﺗﺪﺿ ﯼﺎﻫﮓﻨﻔﺗ"
+ CZE_mio_trait_simplified_barrel_forging: "ﻪﻟﻮﻟ ﮤﺪﺷﻩﺩﺎﺳ ﯼﺮﮕﻨﻫﺁ"
+ CZE_tank_destroyer_organization: "ﮏﻧﺎﺗ ﯽﭼﺭﺎﮑﺷ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ CZE_mio_trait_initial_trait_tank_destroyer_guns_organization: "ﮏﻧﺎﺗ ﯽﭼﺭﺎﮑﺷ ﺡﺍﺮﻃ"
+ CZE_mio_trait_mobile_tank_destroyers: "ﺰﯾﺮﮔ ﻭ ﺖﺑﺮﺿ ﯼﺎﻫﯽﭼﺭﺎﮑﺷ"
+ CZE_mio_trait_multi_purpose_ammunition_tank_destoryer: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﺕﺎﻤﻬﻣ"
+ CZE_mio_trait_light_tank_destroyer_artillery_gun_combo: "ﻪﻧﺎﺨﭘﻮﺗ ﻭ ﭖﻮﺗ ﺐﯿﮐﺮﺗ"
+ CZE_mio_trait_light_tank_destroyer_gun_improved_muzzle_breaks: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﮥﻧﺎﻫﺩ ﯼﺎﻫﺰﻣﺮﺗ"
+ CZE_mio_trait_medium_tank_hunters_tank_destoryer: "ﮎﺮﺤﺘﻣ ﮏﻧﺎﺗ ﯼﺎﻫﯽﭼﺭﺎﮑﺷ"
+ CZE_mio_trait_low_profile_ambushers_tank_destoryer: "ﻉﺎﻔﺗﺭﺍﻢﮐ ﻥﺍﺮﮔﻦﯿﻤﮐ"
+ CZE_mio_trait_armor_reinforced_sloped_armor_tank_destroyer: "ﻩﺪﺷﺖﯾﻮﻘﺗ ﺭﺍﺩﺐﯿﺷ ﻩﺭﺯ"
+ CZE_mio_trait_rear_and_low_ammo_compartment_tank_destroyer: "ﻦﯿﯾﺎﭘ ﻭ ﺐﻘﻋ ﺭﺩ ﺕﺎﻤﻬﻣ ﮥﻈﻔﺤﻣ"
+ CZE_mio_trait_medium_tank_destroyer_gun_high_velocity_rounds: "ﺖﻋﺮﺳﺮﭘ ﯼﺎﻫﻪﻟﻮﻠﮔ"
+ CZE_mio_trait_medium_tank_destroyer_extended_barrel_length: "ﻪﻟﻮﻟ ﻝﻮﻃ ﺶﯾﺍﺰﻓﺍ"
+ CZE_mio_trait_heavy_mobile_siege_cannons: "ﮎﺮﺤﺘﻣ ﮤﺮﺻﺎﺤﻣ ﯼﺎﻫﭖﻮﺗ"
+ CZE_mio_trait_improved_barrel_cooling: "ﻪﻟﻮﻟ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺭﺎﮐﮏﻨﺧ"
+ CZE_mio_minimalist_gun_designs: "ﭖﻮﺗ ﮥﻧﺎﯾﺍﺮﮔﻩﺩﺎﺳ ﯼﺎﻫﯽﺣﺍﺮﻃ"
+ CZE_mio_trait_additional_ammo_storage: "ﯽﻓﺎﺿﺍ ﺕﺎﻤﻬﻣ ﮤﺮﯿﺧﺫ ﯼﺎﻀﻓ"
+ CZE_mio_trait_easier_gun_maintance: "ﭖﻮﺗ ﺮﺗﻥﺎﺳﺁ ﯼﺭﺍﺪﻬﮕﻧ"
+ CZE_mio_trait_cannon_improvements: "ﭖﻮﺗ ﯼﺎﻫﺩﻮﺒﻬﺑ"
+ generic_mio_initial_trait_generic_train_manufacturer: "ﺭﺎﻄﻗ ﮤﺪﻨﻨﮐﺪﯿﻟﻮﺗ"
+ generic_mio_trait_material_improvements: "ﻪﯿﻟﻭﺍ ﺩﺍﻮﻣ ﺩﻮﺒﻬﺑ"
+ generic_mio_trait_joint_stock_scheme: "ﯽﻣﺎﻬﺳ ﯼﺎﻫﺖﮐﺮﺷ ﯼﺎﻫﺡﺮﻃ"
+ generic_rapid_production_upscaling: "ﺪﯿﻟﻮﺗ ﺱﺎﯿﻘﻣ ﻊﯾﺮﺳ ﺶﯾﺍﺰﻓﺍ"
+ generic_mio_trait_additional_flak_wagons: "ﯽﻓﺎﺿﺍ ﯽﯾﺍﻮﻫﺪﺿ ﯼﺎﻫﻦﮔﺍﻭ"
+ generic_mio_trait_improved_axle_fitting: "ﺎﻫﺭﻮﺤﻣ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﻝﺎﺼﺗﺍ"
+ generic_mio_trait_improved_wagon_design: "ﻦﮔﺍﻭ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﺣﺍﺮﻃ"
+ generic_mio_trait_improved_loading: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺮﯿﮔﺭﺎﺑ ﯼﺎﻫﺵﻭﺭ"
+ generic_mio_trait_ugly_ducklings: "ﺖﺷﺯ ﯼﺎﻫﮎﺩﺭﺍﻪﺟﻮﺟ"
+ generic_mio_trait_armor_plating: "ﯽﻫﺭﺯ ﺕﺎﺤﻔﺻ"
+ generic_mio_trait_simplified_rail_carrier: "ﻩﺪﺷﻩﺩﺎﺳ ﯽﻠﯾﺭ ﻞﻣﺎﺣ"
+ generic_mio_trait_improved_barrel_lining: "ﻪﻟﻮﻟ ﮥﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺮﺘﺳﺁ"
+ generic_mio_trait_quick_design_turnarounds: "ﯽﺣﺍﺮﻃ ﻊﯾﺮﺳ ﮥﺧﺮﭼ"
+ generic_mio_trait_salavage_destoryed_locomotives: "ﻩﺪﺷﻡﺪﻬﻨﻣ ﯼﺎﻫﻮﯿﺗﻮﻣﻮﮐﻮﻟ ﯽﺑﺎﯾﺯﺎﺑ"
+ generic_mio_trait_train_production_at_scale: "ﻩﻮﺒﻧﺍ ﺱﺎﯿﻘﻣ ﺭﺩ ﺪﯿﻟﻮﺗ"
+ generic_mio_trait_machine_assembly: "ﯽﻨﯿﺷﺎﻣ ﮊﺎﺘﻧﻮﻣ"

@@ -1,0 +1,14 @@
+﻿l_english:
+
+### UGA: Uganda
+ UGA: "ﺍﺪﻧﺎﮔﻭﺍ"
+ UGA_ADJ: "ﺍﺪﻧﺎﮔﻭﺍ"
+ UGA_DEF: "ﺍﺪﻧﺎﮔﻭﺍ"
+
+ ### Characters ###
+ UGA_Mutesa_II: "ﻡﻭﺩ ﺎﺴﺗﻮﻣ"
+ UGA_mutesa_ii_leader_desc: "§Lﯼﺎﻘﯾﺮﻓﺁ ﺰﮐﺮﻣ ،ﺍﺪﻧﺎﮔﻭﺍ ،ﻻﺎﭙﻣﺎﮐ ﺭﺩ ،1924 ﺮﺒﻣﺍﻮﻧ 19§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﺎﻤﻟﺁ§!"
+ UGA_Ignatius_K_Musaazi: "ﯼﺰﯿﺳﻮﻣ .ﺎﮐ ﺲﺋﻮﯿﺗﺎﻨﮕﯾﺍ"
+ UGA_ignatius_k_musaazi_leader_desc: "§Lﺍﺪﻧﺎﮔﻭﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﺎﻧﻮﻤﯿﺗ ﺭﺩ ،1905§! §Y:ﺪﻟﻮﺗ§!"
+ UGA_Andrew_Cohen: "ﻦﻫﻮﮐ ﻭﺭﺪﻧﺍ"
+ UGA_andrew_cohen_leader_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﺮﺷﺩﺭﻮﻔﺗﺮﻫ ،ﺪﺘﺴﻣﺎﻬﮐﺮﺑ ﺭﺩ ،1909 ﺮﺒﺘﮐﺍ 7§! §Y:ﺪﻟﻮﺗ§!"

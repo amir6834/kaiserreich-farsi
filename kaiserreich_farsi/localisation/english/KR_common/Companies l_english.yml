@@ -1,0 +1,127 @@
+﻿l_english:
+
+ generic_arms_company: "ﮏﺒﺳ ﯼﺎﻫﺡﻼﺳ ﺖﮐﺮﺷ"
+ generic_artillery_company: "ﻪﻧﺎﺨﭘﻮﺗ ﺖﮐﺮﺷ"
+ generic_car_company: "ﯼﺯﺎﺳﻭﺭﺩﻮﺧ ﺖﮐﺮﺷ"
+
+ generic_tank_company: "ﯽﻫﺭﺯ ﺖﮐﺮﺷ"
+
+ generic_naval_company: "ﯽﯾﺎﯾﺭﺩ ﺖﮐﺮﺷ"
+
+ generic_light_aircraft_company: "ﮏﺒﺳ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﺖﮐﺮﺷ"
+ generic_medium_aircraft_company: "ﻂﺳﻮﺘﻣ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﺖﮐﺮﺷ"
+ generic_naval_aircraft_company: "ﯽﯾﺎﯾﺭﺩ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﺖﮐﺮﺷ"
+ generic_multi_role_aircraft_company: "ﻩﺭﻮﻈﻨﻣﺪﻨﭼ ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﺖﮐﺮﺷ"
+
+ generic_industrial_company: "ﯽﺘﻌﻨﺻ ﺖﮐﺮﺷ"
+ generic_electronics_company: "ﮏﯿﻧﻭﺮﺘﮑﻟﺍ ﺖﮐﺮﺷ"
+
+### Armour ###
+ general_tank_manufacturer: "$generic_mio_initial_trait_general_tank_designer$"
+ general_tank_manufacturer_improved: "$general_tank_manufacturer$"
+
+ infantry_tank_manufacturer: "$generic_mio_initial_trait_infantry_tanks_designer$"
+ infantry_tank_manufacturer_improved: "$infantry_tank_manufacturer$"
+
+ assault_gun_manufacturer: "$generic_mio_initial_trait_assault_guns_organization$"
+ assault_gun_manufacturer_improved: "$assault_gun_manufacturer$"
+
+ mobile_tank_manufacturer: "$generic_mio_initial_trait_fast_tanks_designer$"
+ mobile_tank_manufacturer_improved: "$mobile_tank_manufacturer$"
+
+ medium_tank_manufacturer: "$generic_mio_initial_trait_medium_tank_designer$"
+ medium_tank_manufacturer_improved: "$medium_tank_manufacturer$"
+
+ heavy_tank_manufacturer: "$generic_mio_initial_trait_heavy_tank_designer$"
+ heavy_tank_manufacturer_improved: "$heavy_tank_manufacturer$"
+
+ tank_refurbishment_plant: "$generic_mio_initial_trait_tank_refurbishment_plant$"
+ tank_refurbishment_plant_improved: "$tank_refurbishment_plant$"
+
+### Air ###
+ general_aircraft_manufacturer: "$generic_mio_initial_trait_general_aircraft_designer$"
+ general_aircraft_manufacturer_improved: "$general_aircraft_manufacturer$"
+
+ light_aircraft_manufacturer: "$generic_mio_initial_trait_light_aircraft_designer$"
+ light_aircraft_manufacturer_improved: "$light_aircraft_manufacturer$"
+
+ medium_aircraft_manufacturer: "$generic_mio_initial_trait_medium_aircraft_designer$"
+ medium_aircraft_manufacturer_improved: "$medium_aircraft_manufacturer$"
+
+ heavy_aircraft_manufacturer: "$generic_mio_initial_trait_heavy_aircraft_designer$"
+ heavy_aircraft_manufacturer_improved: "$heavy_aircraft_manufacturer$"
+
+ cas_aircraft_manufacturer: "$generic_mio_initial_trait_cas_aircraft_designer$"
+ cas_aircraft_manufacturer_improved: "$cas_aircraft_manufacturer$"
+
+ naval_aircraft_manufacturer: "$generic_mio_initial_trait_naval_aircraft_designer$"
+ naval_aircraft_manufacturer_improved: "$naval_aircraft_manufacturer$"
+
+ multi_role_aircraft_manufacturer: "$generic_mio_initial_trait_multi_role_aircraft_designer$"
+ multi_role_aircraft_manufacturer_improved: "$multi_role_aircraft_manufacturer$"
+
+ high_agility_fighter_aircraft_manufacturer: "$generic_mio_initial_trait_high_agility_fighters_designer$"
+ high_agility_fighter_aircraft_manufacturer_improved: "$high_agility_fighter_aircraft_manufacturer$"
+
+ range_focused_aircraft_manufacturer: "$generic_mio_initial_trait_range_focused_aircraft_designer$"
+ range_focused_aircraft_manufacturer_improved: "$range_focused_aircraft_manufacturer$"
+
+### Materiel ###
+ infantry_equipment_manufacturer_offence: "ﯽﻤﺟﺎﻬﺗ ﺕﺎﺤﯿﻠﺴﺗ ﺡﺍﺮﻃ"
+ infantry_equipment_manufacturer_defence: "ﯽﻋﺎﻓﺩ ﺕﺎﺤﯿﻠﺴﺗ ﺡﺍﺮﻃ"
+ infantry_equipment_manufacturer_reliable: "ﺩﺎﻤﺘﻋﺍ ﻞﺑﺎﻗ ﺕﺎﺤﯿﻠﺴﺗ ﺡﺍﺮﻃ"
+ infantry_equipment_manufacturer_quality: "ﺖﯿﻔﯿﮐﺎﺑ ﺕﺎﺤﯿﻠﺴﺗ ﺡﺍﺮﻃ"
+ infantry_equipment_manufacturer_cheap: "ﺖﻤﯿﻗﻥﺍﺯﺭﺍ ﺕﺎﺤﯿﻠﺴﺗ ﺡﺍﺮﻃ"
+
+ artillery_equipment_manufacturer_offence: "ﯽﻤﺟﺎﻬﺗ $generic_mio_initial_trait_artillery_manufacturer$"
+ artillery_equipment_manufacturer_defence: "ﯽﻋﺎﻓﺩ $generic_mio_initial_trait_artillery_manufacturer$"
+ artillery_equipment_manufacturer_cheap: "ﺖﻤﯿﻗﻥﺍﺯﺭﺍ $generic_mio_initial_trait_artillery_manufacturer$"
+
+ support_equipment_manufacturer: "$generic_mio_initial_trait_support_equipment_manufacturer$"
+
+ motorised_equipment_manufacturer: "$generic_mio_initial_trait_motorized_mechanized_manufacturer$"
+
+ mechanised_equipment_manufacturer_offence: "ﯽﻤﺟﺎﻬﺗ ﯽﻨﺷﻪﻤﯿﻧ ﯼﻭﺭﺩﻮﺧ ﺡﺍﺮﻃ"
+ mechanised_equipment_manufacturer_defence: "ﯽﻋﺎﻓﺩ ﯽﻨﺷﻪﻤﯿﻧ ﯼﻭﺭﺩﻮﺧ ﺡﺍﺮﻃ"
+ mechanised_equipment_manufacturer_cheap: "ﺖﻤﯿﻗﻥﺍﺯﺭﺍ ﯽﻨﺷﻪﻤﯿﻧ ﯼﻭﺭﺩﻮﺧ ﺡﺍﺮﻃ"
+
+ armored_car_manufacturer: "$generic_mio_initial_trait_armored_car_manufacturer$"
+
+### Naval ###
+ task_force_ship_manufacturer: "$generic_mio_initial_trait_task_force_ship_builders$"
+ task_force_ship_manufacturer_improved: "$task_force_ship_manufacturer$"
+
+ battle_line_ship_manufacturer: "$generic_mio_initial_trait_battle_line_ship_builders$"
+ battle_line_ship_manufacturer_improved: "$battle_line_ship_manufacturer$"
+
+ escort_ship_manufacturer: "$generic_mio_initial_trait_escort_fleet$"
+ escort_ship_manufacturer_improved: "$escort_ship_manufacturer$"
+
+ raider_ship_manufacturer: "$generic_mio_initial_trait_raiding_fleet$"
+ raider_ship_manufacturer_improved: "$raider_ship_manufacturer$"
+
+ submarine_manufacturer: "$generic_mio_initial_trait_submarine_designer$"
+ submarine_manufacturer_improved: "$submarine_manufacturer$"
+
+ small_fleet_manufacturer: "$generic_mio_initial_trait_small_fleet_designer$"
+ small_fleet_manufacturer_improved: "$small_fleet_manufacturer$"
+
+ refurbishment_repair_dockyard: "$generic_mio_refurbishment_repair_dockyard_organization$"
+ refurbishment_repair_dockyard_improved: "$refurbishment_repair_dockyard$"
+
+ merchant_marine_manufacturer: "ﯼﺭﺎﺠﺗ ﺯﺎﺳﯽﺘﺸﮐ"
+
+### General Industry ###
+ mining_company: "ﯼﻭﺎﮐﻥﺪﻌﻣ ﺖﮐﺮﺷ"
+ chemical_producer: "ﯽﯾﺎﯿﻤﯿﺷ ﺖﮐﺮﺷ"
+ industrial_manufacturer: "ﯽﺘﻌﻨﺻ ﻪﺴﺳﻮﻣ"
+ electronics_manufacturer: "ﮏﯿﻧﻭﺮﺘﮑﻟﺍ ﻩﺪﻨﻫﺩﻪﻌﺳﻮﺗ"
+ railroad_company: "ﻦﻫﺁﻩﺍﺭ ﺖﮐﺮﺷ"
+ oil_concern: "ﺖﻔﻧ ﺖﮐﺮﺷ"
+ energy_company: "ﯼﮊﺮﻧﺍ ﺖﮐﺮﺷ"
+ construction_company: "ﯽﻧﺎﻤﺘﺧﺎﺳ ﺖﮐﺮﺷ"
+ industrial_conglomerate: "ﯽﺘﻌﻨﺻ ﮓﻨﯾﺪﻠﻫ"
+ industrial_monopoly: "ﯽﺘﻌﻨﺻ ﺭﺎﺼﺤﻧﺍ"
+ refinery_company: "ﺖﻔﻧ ﺶﯾﻻﺎﭘ ﺖﮐﺮﺷ"
+ steelworks: "ﯼﺯﺎﺳﺩﻻﻮﻓ"
+ transport_company: "ﯼﺮﺑﺍﺮﺗ ﺖﮐﺮﺷ"

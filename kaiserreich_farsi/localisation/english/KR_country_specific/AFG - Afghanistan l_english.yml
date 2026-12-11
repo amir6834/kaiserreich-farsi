@@ -1,0 +1,201 @@
+﻿l_english:
+
+### World Tension ###
+ AFG_anglo_afghan_war_threat: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ"
+
+### Events ###
+ afghanistan_events.0.t: "؟ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ"
+ afghanistan_events.0.d: "،[CAN_king_full_name] ﻥﺪﯿﺳﺭ ﺕﺭﺪﻗ ﻪﺑ ﻝﺎﺒﻧﺩ ﻪﺑ ،ﺎﻣ ﻕﺮﺷ ﺭﺩ ﺝﺍﺭ ﯼﺎﯾﺎﻘﺑ ﺭﺩ\nﺎﻣ ،ﻞﺑﺎﮐ ﺭﺩ .ﺪﻧﺍﻩﺪﯿﯾﻭﺭ ﯽﺸﺣﻭ ﯼﺎﻫﻞﮔ ﺪﻨﻧﺎﻣ ﺎﻫﯽﺘﯾﺎﺿﺭﺎﻧ\n.ﻢﯾﺭﺍﺩ ﺕﺎﺣﻼﺻﺍ ﻥﺎﻬﻨﭘ ﯽﺘﯾﺎﺿﺭﺎﻧ ﺭﺎﻬﻣ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺹﺎﺧ ﺕﻼﮑﺸﻣ\nﺪﻧﺍﻮﺗﯽﻣ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﻡﺭﺎﻬﭼ ﻪﻧﺍﺪﻨﻣﺯﻭﺮﯿﭘ ﮓﻨﺟ ﺭﺍﺮﮑﺗ\nﻭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻝﺎﺣ ﻦﯿﻋ ﺭﺩ ﻭ ﺪﻨﮐ ﻢﯿﮑﺤﺗ ﺍﺭ ﺎﻣ ﺩﻮﺧ ﺖﯿﻌﻗﻮﻣ\n!ﺩﺭﻭﺎﯿﺑ ﻥﺎﻐﻣﺭﺍ ﻪﺑ ﺖﺨﺗﻭﺝﺎﺗ ﯼﺍﺮﺑ ﺍﺭ ﯼﺪﯾﺪﺟ ﺕﺎﻋﻮﺿﻮﻣ"
+ afghanistan_events.0.a: "!ﻢﯿﻨﮐ ﺭﺍﺮﮑﺗ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﯼﺯﻭﺮﯿﭘ ﺪﯿﯾﺎﯿﺑ !ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺎﻣﺯ"
+ afghanistan_events.0.b: "؟ﺩﺭﺍﺩ ﻪﭼ ﻭﺎﮔ ﺰﺟ ﻪﺑ ﺪﻨﻫ"
+
+ afghanistan_events.1.t: "!ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻪﻠﻤﺣ"
+ afghanistan_events.1.d: "،ﻢﺠﻨﭘ ﺝﺮﺟ ﮒﺮﻣ ﺯﺍ ﺲﭘ ﻒﻌﺿ ﯼﺍﻪﻈﺤﻟ ﻥﺩﺮﮐ ﺲﺣ ﺎﺑ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ\nﻦﯿﻨﭼ ﻪﺑ ﺖﺳﺩ ﺎﻫﻥﺁ ﻪﮐ ﺖﺴﯿﻧ ﺭﺎﺑ ﻦﯿﻟﻭﺍ ﻦﯾﺍ !ﺖﺳﺍ ﻩﺩﺮﮐ ﻪﻠﻤﺣ\nﯼﺯﺮﻣ ﻥﺎﺘﺳﺍ ﻪﺑ ﺎﻫﻥﺁ ،ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺍ ﺲﭘ ﺍﺮﯾﺯ ،ﺪﻨﻧﺯﯽﻣ ﯼﺭﺎﮐ\nﺯﺍ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻧﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﻥﺁ ﻭ ﻩﺩﺮﮐ ﻪﻠﻤﺣ ﯽﺑﺮﻏ ﻝﺎﻤﺷ\n!ﺪﻨﻫ ﯼﺎﺟ !ﻢﯿﻨﮐ ﻉﺎﻓﺩ ﻥﻮﯿﺘﺳﺍ"
+ afghanistan_events.1.a: "!ﺖﻓﺮﮔ ﻢﯿﻫﺍﻮﺧ ﺲﭘ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻭ ﺪﻧﺍﺭ ﻢﯿﻫﺍﻮﺧ ﺲﭘ ﺍﺭ ﺎﻫﮓﺳ ﻦﯾﺍ"
+
+ afghanistan_events.2.t: "ﯼﺪﻨﯿﭘﺍﺭ ﻥﺎﻤﯿﭘ ﻦﯿﻣﻮﺳ"
+ afghanistan_events.2.d: "ﻝﺍﻭﺯ ﻪﺑ ﻭﺭ ﺯﻮﻣﺁﺖﺳﺩ ﯼﺎﻫﮓﺳ ﺎﻣ !ﺖﺳﺎﻣ ﻥﺁ ﺯﺍ ﯼﺯﻭﺮﯿﭘ\nﺭﺩ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻭ ﻢﯾﺍﻪﺘﺴﮑﺷ ﻢﻫﺭﺩ ﺕﺪﺷ ﻪﺑ ﺍﺭ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ\nﺖﺳﺍ ﻦﮑﻤﻣ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﺷ ﺮﻘﺘﺴﻣ ﺎﻫﻥﺁ ﺖﺨﺘﯾﺎﭘ ﻩﺩﺯﺩﻭﺩ ﯼﺎﯾﺎﻘﺑ\nﺎﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺪﺷﺎﺑ ﺕﺍﺯﺎﯿﺘﻣﺍ ﻪﺒﻟﺎﻄﻣ ﯼﺍﺮﺑ ﻥﺎﻣﺯ ﻦﯾﺮﺘﻬﺑ\n.ﻢﯾﺭﺍﺩ ﺍﺭ ﺮﺗﺮﺑ ﺖﺳﺩ ﻥﺎﻨﭽﻤﻫ"
+ afghanistan_events.2.a: "ﺪﺷ ﻢﯿﻫﺍﻮﺧ ﻪﺘﯾﻮﮐ ﯼﺩﺍﺯﺁ ﺭﺎﺘﺳﺍﻮﺧ ﺎﻣ"
+ afghanistan_events.2.b: "ﻥﺎﺘﺴﭼﻮﻠﺑ ﻭ ﻪﺘﯾﻮﮐ ﻥﺎﻣﺰﻤﻫ ﻪﺒﻟﺎﻄﻣ"
+ afghanistan_events.2.c: "!ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺍﺭ ﻥﺁ ﺯﺍ ﺮﺘﺸﯿﺑ ﯽﺘﺣ ﯼﺎﻋﺩﺍ ﻭ ﺪﯿﻨﮐ ﻪﺒﻟﺎﻄﻣ ﺍﺭ ﻭﺩ ﺮﻫ"
+
+ afghanistan_events.3.t: "ﺎﻫﻥﺎﻐﻓﺍ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ"
+ afghanistan_events.3.d: "ﺯﺍﺮﻓﺍﺮﺳ ﺖﻠﻣ ﻭ ﺪﻧﺍﻩﺪﺷ ﻩﺮﯿﭼ ﺎﻣ ﺮﺑ ﻼﻣﺎﮐ ﻥﺎﻐﻓﺍ ﯼﺎﻫﮓﺳ !ﺖﻨﻌﻟ\nﺭﺎﺘﺳﺍﻮﺧ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻩﺎﺷ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻧﺎﺸﮐ ﺖﻔﺧ ﻪﺑ ﺍﺭ ﺎﻣ\nﺪﻨﺳ ﻪﻧﺎﻫﺩ ﻪﺑ ﯽﺳﺮﺘﺳﺩ ﻭ ﺮﯿﻤﺸﮐ ﻦﯿﺸﻧﻩﺩﺍﺰﻫﺎﺷ ﺖﻟﺎﯾﺍ ﯼﺭﺍﺬﮔﺍﻭ\nﺖﺳﺍ ﻪﻧﻼﻗﺎﻋ ﺎﻣﺍ ،ﺪﻨﺘﺴﻫ ﯽﺘﺨﺳ ﻂﯾﺍﺮﺷ ﺎﻫﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺖﺳﺎﻣ ﻂﺳﻮﺗ\nﺖﯿﻌﻗﻮﻣ ﯼﻭﺭ ﺮﺑ ﻩﺭﺎﻗ ﺭﺩ ﺎﻣ ﯼﺎﺒﻗﺭ ﺍﺩﺎﺒﻣ ﺎﺗ ﻢﯾﻮﺷ ﻢﯿﻠﺴﺗ ﻪﮐ\n.ﺪﻨﻧﺰﺑ ﻡﺍﺪﻗﺍ ﻪﺑ ﺖﺳﺩ ﺎﻣ ﺮﯾﺬﭘﺐﯿﺳﺁ"
+ afghanistan_events.3.a: "...ﻢﯾﺭﺍﺪﻧ ﯼﺮﮕﯾﺩ ﻩﺭﺎﭼ ﻥﻮﭼ ﻢﯿﻫﺩﯽﻣ ﻢﯿﻠﺴﺗ ﻪﺑ ﻦﺗ ﺎﻣ"
+ afghanistan_events.3.b: "!ﺩﺎﺑ ﻩﺪﻧﺯ ﻥﺎﺘﺳﻭﺪﻨﻫ !ﺪﻨﻨﮐ ﯽﺧﻮﺷ ﺪﯾﺎﺑ ﺎﻫﻥﺁ"
+
+ afghanistan_events.4.t: "!ﺩﺯﺭﻭﯽﻣ ﻉﺎﻨﺘﻣﺍ [RAJ.GetNameDefCap]"
+ afghanistan_events.4.d: "ﺎﻣ ﻖﺣﺮﺑ ﯼﺎﻫﺎﻋﺩﺍ ﺵﺮﯾﺬﭘ ﺯﺍ ﻪﻧﺎﻬﻠﺑﺍ ﺎﯿﻧﺎﺘﯾﺮﺑ ﺯﻮﻣﺁﺖﺳﺩ ﯼﺎﻫﮓﺳ\n.ﺪﻧﺩﺯ ﺯﺎﺑ ﺮﺳ"
+ afghanistan_events.4.a: "!ﺩﺭﺍﺩ ﻪﻣﺍﺩﺍ ﮓﻨﺟ"
+
+ afghanistan_events.5.t: "!ﺩﻮﺷﯽﻣ ﻢﯿﻠﺴﺗ [RAJ.GetNameDefCap]"
+ afghanistan_events.5.d: "ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ [RAJ.GetNameDef] ﯼﺎﻫﻭﺮﯿﻧ ،ﺪﻣﺁ ﺖﺳﺩ ﻪﺑ ﯽﮔﺭﺰﺑ ﯼﺯﻭﺮﯿﭘ ﺯﻭﺮﻣﺍ\nﺮﺑﺍﺮﺑ ﺭﺩ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﺎﺑ ﺎﻫﻥﺁ ﯼﺮﺒﻫﺭ ﻭ ﺪﻧﺪﺷ ﻪﺘﺴﮑﺷ ﻢﻫﺭﺩ\nﻡﺎﻤﺗ ﻡﺎﻘﺘﻧﺍ ﻡﺎﺠﻧﺍﺮﺳ ﺖﻠﻣ ﻦﯾﺍ .ﺩﺮﮐ ﺖﻘﻓﺍﻮﻣ ﺎﻣ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ\n،ﺪﻧﺩﻮﺑ ﻩﺪﻣﺁﺭﺩ ﺎﭘ ﺯﺍ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺎﻫﮓﺳ ﻂﺳﻮﺗ ﻪﮐ ﺍﺭ ﯽﻧﺎﺴﮐ\nﺪﻫﺍﻮﺨﻧ ﺭﺎﻤﺜﺘﺳﺍ ﺎﻫﻥﺁ ﻂﺳﻮﺗ ﺰﮔﺮﻫ ﺮﮕﯾﺩ ﻪﮐ ﺩﺮﮐ ﻦﯿﻤﻀﺗ ﻭ ﺖﻓﺮﮔ\n.ﺪﺷ"
+ afghanistan_events.5.a: "!ﺩﺮﺑ ﺪﻫﺍﻮﺨﻧ ﻝﺍﻮﺳ ﺮﯾﺯ ﺍﺭ ﺎﻣ ﺕﺭﺪﻗ ﺰﮔﺮﻫ ﺮﮕﯾﺩ ﺲﮐﭻﯿﻫ"
+
+ afghanistan_events.6.t: "!ﯼﺯﻭﺮﯿﭘ :ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ"
+ afghanistan_events.6.d: "ﺪﻨﻫ ﺭﺩ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺫﻮﻔﻧ ﺵﺮﺘﺴﮔ ﯼﺍﺮﺑ ﻥﺎﺧ ﻪﻠﻟﺍﻥﺎﻣﺍ ﯽﺒﻠﻃﻩﺎﺟ\nﺪﻧﺍﻩﺩﺮﮐ ﺭﻮﺒﻋ ﺪﻧﺭﻮﯾﺩ ﻂﺧ ﺯﺍ ﻥﻮﯿﺘﺳﺍ ﯼﺎﻫﻭﺮﯿﻧ .ﺪﺷ ﻪﺘﺴﮑﺷ ﻢﻫﺭﺩ\nﺭﺩ ،ﺪﻧﺍﻪﺘﻓﺮﮔ ﺲﭘ ﺍﺭ ﻪﺘﻓﺭ ﺖﺳﺩ ﺯﺍ ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﯼﺯﺮﻣ ﻥﺎﺘﺳﺍ ﻭ\nﺭﺩ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺖﻟﻭﺩ .ﺪﻨﻨﮐﯽﻣ ﺪﯾﺪﻬﺗ ﺍﺭ ﻞﺑﺎﮐ ﺩﻮﺧ ﻪﮐ ﯽﻟﺎﺣ\nﺢﻠﺻ ﺱﺎﻤﺘﻟﺍ ﻥﺁ ﻡﺩﺮﻣ ﯼﺎﻫﻩﺩﻮﺗ ﻭ ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ ﻞﻣﺎﮐ ﯽﮕﺘﻔﺷﺁ\nﻦﯿﻣﺯﺮﺳ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ ﺮﺑ ﺭﺍﺮﺻﺍ ﯼﺍﺮﺑ ﯽﻤﮐ ﻞﯿﻟﺩ ﺎﻣ .ﺪﻧﺭﺍﺩ\nﺎﻣﺍ ،ﻢﯾﺮﯾﺬﭙﺑ ﺍﺭ ﺎﻫﻥﺁ ﻢﯿﻠﺴﺗ ﺪﯾﺎﺑ ﻻﺎﻤﺘﺣﺍ ﻭ ﻢﯾﺭﺍﺩ ﻩﺪﺷﻝﺎﻐﺷﺍ\nﻪﺑ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﺰﯿﭼ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺪﻧﺪﻘﺘﻌﻣ ﻪﮐ ﺪﻨﺘﺴﻫ ﯽﻧﺎﺴﮐ ﻪﺸﯿﻤﻫ\n...ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﮓﻨﺟ"
+ afghanistan_events.6.a: ".ﺮﺘﺸﯿﺑ ﻪﻧ ،ﺪﯿﻨﮐ ﻥﻭﺮﯿﺑ ﻩﺪﺷﻝﺎﻐﺷﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﺍﺭ ﺎﻫﻥﺎﻐﻓﺍ"
+ afghanistan_events.6.b: "!ﺩﻮﺷ ﻩﺪﻧﺍﺭ ﻥﻭﺮﯿﺑ ﻞﺑﺎﮐ ﺯﺍ ﻪﻠﻟﺍﻥﺎﻣﺍ ﯽﻨﻌﯾ ﺭﺎﻣ ﻥﺁ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﺖﻓﺎﯾ ﺪﻫﺍﻮﺨﻧ ﻥﺎﯾﺎﭘ ﮓﻨﺟ"
+
+ afghanistan_events.7.t: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻥﺪﺷ ﻢﯿﻠﺴﺗ"
+ afghanistan_events.7.d: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻢﮑﺤﻣ ﺭﻮﻃ ﻪﺑ ﻭﺩ ﺮﻫ ﺯﺮﻣ ﻭ ﻞﺑﺎﮐ ﻦﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺎﺑ\nﻥﻮﻨﮐﺍ ﻪﻠﻟﺍﻥﺎﻣﺍ ﺯﻭﺮﻓﺍﮓﻨﺟ .ﺪﻧﺍﻩﺪﺷ ﺩﺮﺧ ﻼﻣﺎﮐ ﺎﻫﻥﺎﻐﻓﺍ ،ﺎﻣ\nﺰﺟ ﯼﺍﻩﺭﺎﭼ ﺎﻫﻥﺎﻐﻓﺍ ﻭ ﺖﺴﯿﻧ ﺎﻣ ﯼﺍﺮﺑ ﯽﻧﺍﺪﻧﺯ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﯼﺰﯿﭼ\n.ﺪﻧﺭﺍﺪﻧ ﺩﻮﺧ ﺩﺪﺠﻣ ﺭﺎﻤﻌﺘﺳﺍ ﺵﺮﯾﺬﭘ"
+ afghanistan_events.7.a: ".ﺪﻧﺎﺸﮐ ﯽﻧﺍﺮﯾﻭ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ،ﺎﻫﻥﺁ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺲﻔﻧﻪﺑﺩﺎﻤﺘﻋﺍ"
+
+ afghanistan_events.8.t: "؟ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻣﻮﮑﺣ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺮﺑ ﯽﺴﮐ ﻪﭼ"
+ afghanistan_events.8.d: "ﺪﯾﺎﺑ ،ﺩﺭﺍﺩ ﺭﺍﺮﻗ ﺎﻣ ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﺭﺩ ﻼﻣﺎﮐ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻪﮐ ﻥﻮﻨﮐﺍ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯽﺴﮐ ﻪﭼ ﻥﺁ ﻢﮐﺎﺣ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ afghanistan_events.8.a: ".ﺪﻧﺭﺍﺩ ﺖﺳﻭﺩ ﺍﺭ ﻭﺍ ﻡﺩﺮﻣ ،ﺪﻧﺎﻤﺑ ﯽﻗﺎﺑ ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﺮﺑ ﻥﺎﺧ ﻪﻠﻟﺍﻥﺎﻣﺍ ﺪﯾﺭﺍﺬﮕﺑ"
+ afghanistan_events.8.b: ".ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺭﺍﺩﺎﻓﻭ ﺎﻣ ﻪﺑ ﻭﺍ ،ﺪﯾﺭﻭﺎﯿﺑ ﺭﺎﮐ ﯼﻭﺭ ﺍﺭ ﻥﺎﺧ ﺭﺩﺎﻧ ﺪﻤﺤﻣ"
+
+ afghanistan_events.9.t: "ﯼﺪﻨﯿﭘﺍﺭ ﻥﺎﻤﯿﭘ ﻦﯿﻣﻮﺳ"
+ afghanistan_events.9.d: "ﻩﺪﺷ ﻭﺭﻪﺑﻭﺭ ﻩﺪﻨﻨﮐﻩﺮﯿﺧ ﯽﺘﺴﮑﺷ ﺎﺑ [RAJ.GetNameDef] ﻪﯿﻠﻋ ﺎﻣ ﯽﺸﮐﺮﮑﺸﻟ !ﻪﻌﺟﺎﻓ\nﺮﺒﯿﺧ ﻪﻧﺩﺮﮔ ﻖﯾﺮﻃ ﺯﺍ ﺭﺍﺮﻓ ﻝﺎﺣ ﺭﺩ ﯽﮕﻤﯿﺳﺍﺮﺳ ﺎﺑ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﻭ\nﺖﺸﮔﺯﺎﺑ ﺭﺎﺘﺳﺍﻮﺧ ﻭ ﻩﺩﺍﺩ ﺢﻠﺻ ﺩﺎﻬﻨﺸﯿﭘ ،[RAJ.GetLeader] ،ﺎﻫﻥﺁ ﺮﺒﻫﺭ .ﺪﻨﺘﺴﻫ\nﺩﺭ ﻪﺑ ﺭﺩﺎﻗ ﺎﻣ ،ﻪﻧﺎﻔﺳﺄﺘﻣ .ﺖﺳﺍ ﻩﺪﺷ 1925 ﺯﺍ ﻞﺒﻗ ﯼﺎﻫﺯﺮﻣ ﻪﺑ\n...ﺩﻮﺷ ﺩﻮﺑﺎﻧ ﺎﻣ ﺖﻠﻣ ﺩﻮﺧ ﺍﺩﺎﺒﻣ ،ﻢﯿﺘﺴﯿﻧ ﻥﺁ ﻥﺩﺮﮐ"
+ afghanistan_events.9.d.puppet: "...ﺩﻮﺷ ﺩﻮﺑﺎﻧ ﺎﻣ ﺖﻠﻣ ﺩﻮﺧ ﺍﺩﺎﺒﻣ ،ﻢﯿﺘﺴﯿﻧ ﻥﺁ ﻥﺩﺮﮐ ﺩﺭ ﻪﺑ ﺭﺩﺎﻗ ﺎﻣ ،ﻪﻧﺎﻔﺳﺄﺘﻣ .ﺖﺳﺍ ﻩﺪﺷ ﺎﻫﻥﺁ ﺖﻟﻭﺩ ﻪﺑ ﺎﻣ ﺖﻟﻭﺩ ﯽﻤﺋﺍﺩ ﻢﯿﻠﺴﺗ ﻭ 1925 ﺯﺍ ﻞﺒﻗ ﯼﺎﻫﺯﺮﻣ ﻪﺑ ﺖﺸﮔﺯﺎﺑ ﺭﺎﺘﺳﺍﻮﺧ ﻭ - ﺖﺳﺍ ﻩﺩﺍﺩ ﺢﻠﺻ ﺩﺎﻬﻨﺸﯿﭘ ،[RAJ.GetLeader] ،ﺮﺒﻫﺭ .ﺪﻨﺘﺴﻫ ﺮﺒﯿﺧ ﻪﻧﺩﺮﮔ ﻖﯾﺮﻃ ﺯﺍ ﺭﺍﺮﻓ ﻝﺎﺣ ﺭﺩ ﯽﮕﻤﯿﺳﺍﺮﺳ ﺎﺑ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﻭ ﻩﺪﺷ ﻭﺭﻪﺑﻭﺭ ﻩﺪﻨﻨﮐﻩﺮﯿﺧ ﯽﺘﺴﮑﺷ ﺎﺑ [RAJ.GetNameDef] ﻪﯿﻠﻋ ﺎﻣ ﯽﺸﮐﺮﮑﺸﻟ !ﻪﻌﺟﺎﻓ"
+ afghanistan_events.9.a: "...ﻢﯾﺭﺍﺪﻧ ﯼﺮﮕﯾﺩ ﻩﺭﺎﭼ ﻥﻮﭼ ﻢﯿﻫﺩﯽﻣ ﻢﯿﻠﺴﺗ ﻪﺑ ﻦﺗ ﺎﻣ"
+
+ afghanistan_events.10.t: "ﮓﻨﺟ ﺯﺍ ﻪﻌﯿﺷ ﻥﺎﻧﺎﻤﻠﺴﻣ ﺭﺍﺮﻓ"
+ afghanistan_events.10.d: "ﻩﺩﻮﺑ ﻢﯿﺧﻭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺭﺩ ﻪﻌﯿﺷ ﺖﯿﻠﻗﺍ ﺖﯿﻌﺿﻭ ،ﺎﻫﻪﻫﺩ ﯼﺍﺮﺑ\nﺮﮕﯾﺩ ﯽﮕﻨﺟ ﻭ ﺖﺷﺍﺪﻧ ﯽﻧﺍﺪﻨﭼ ﻒﯾﺮﻌﺗ ﺰﯿﻧ ﮓﻨﺟ ﺯﺍ ﺲﭘ ﻂﯾﺍﺮﺷ .ﺖﺳﺍ\nﺭﺩ ﻪﻌﯿﺷ ﻥﺎﻣﺎﻣﺍ .ﺪﻨﮐ ﻢﯿﺧﻭ ﺶﯿﭘ ﺯﺍ ﺶﯿﺑ ﺍﺭ ﻉﺎﺿﻭﺍ ﺖﺴﻧﺍﻮﺗﯽﻣ\nﻪﺑ ﺎﺗ ﺪﻧﺍﻩﺩﺮﮐ ﻖﯾﻮﺸﺗ ﺍﺭ ﻪﻌﯿﺷ ﺖﯿﻠﻗﺍ ،ﻩﺍﺮﻓ ﻭ ﺕﺍﺮﻫ ﯼﺎﻫﺖﯾﻻﻭ\nﻢﯾﺭﺍﻭﺪﯿﻣﺍ .ﺪﻧﺮﺒﺑ ﻩﺎﻨﭘ ،ﻥﺍﺮﯾﺍ ،ﺎﻣ ﻪﯾﺎﺴﻤﻫ ﻭ ﺖﺳﻭﺩ ﺭﻮﺸﮐ\nﯽﻧﺎﺴﻧﺍ ﯼﻭﺮﯿﻧ ﻪﺑ ﺎﻣ ﻪﮐ ﺍﺮﭼ ،ﺪﻨﻧﺍﺩﺮﮔﺯﺎﺑ ﺍﺭ ﺎﻫﻥﺁ ﺎﻫﯽﻧﺍﺮﯾﺍ\n.ﻢﯾﺭﺍﺩ ﻡﺮﺒﻣ ﺯﺎﯿﻧ ﺎﻫﻥﺁ"
+ afghanistan_events.10.a: "!ﻥﺍﺭﺎﮑﺘﻧﺎﯿﺧ"
+
+ afghanistan_events.11.t: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺯﺍ ﻥﺎﯾﻮﺟﻩﺎﻨﭘ"
+ afghanistan_events.11.d: ".ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﻏﺁ ﺪﻨﻫ ﻥﻮﯿﺘﺳﺍ ﻭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻥﺎﯿﻣ ﯼﺮﮕﯾﺩ ﮓﻨﺟ\nﺖﯿﻌﺿﻭ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ ﺪﻧﺭﺍﺩ ﻥﺁ ﻢﯿﺑ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺭﺩ ﻪﻌﯿﺷ ﺖﯿﻠﻗﺍ\nﺭﺩ ﺍﺭ ﯼﺪﯾﺪﺟ ﯽﮔﺪﻧﺯ ﺪﻧﺍﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﻭ ،ﺪﻨﮐ ﺮﺗﺪﺑ ﺍﺭ ﺎﻫﻥﺁ\nﻪﭽﻧﺁ ﺯﺍ ﺖﺳﺍ ﻦﮑﻤﻣ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﺯﺎﻏﺁ ﺎﺠﻨﯾﺍ\nﺩﻮﺧ ﺭﻮﺸﮐ ﺭﺩ ﺍﺭ ﺩﺍﺮﻓﺍ ﻦﯾﺍ ﺮﮔﺍ .ﺪﺷﺎﺑ ﺮﺗﺯﺎﺳﻞﮑﺸﻣ ﻢﯿﻨﮐﯽﻣ ﺮﮑﻓ\nﺪﻫﺍﻮﺧ ﺮﻃﺎﺧ ﻩﺪﯿﺠﻧﺭ ﺎﻣ ﺯﺍ ﺎﻘﯿﻤﻋ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺖﻟﻭﺩ ،ﻢﯾﺮﯾﺬﭙﺑ\n.ﺪﺷ"
+ afghanistan_events.11.a: "!ﺪﯿﻫﺩ ﻥﺎﺸﻧﺎﮑﺳﺍ ﺪﻬﺸﻣ ﺭﺩ ،ﺪﻧﺪﻣﺁﺵﻮﺧ ﺶﯿﭘ ﺯﺍ ﺶﯿﺑ ﺎﻫﻥﺁ"
+ afghanistan_events.11.b: "!ﺪﯿﻨﮐ ﻥﺎﺷﺩﺭ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯽﻠﺧﺍﺩ ﺖﺳﺎﯿﺳ ﺭﺩ ﺖﻟﺎﺧﺩ ﺭﺎﮐ ﻦﯾﺍ"
+
+ afghanistan_events.12.t: "ﺖﺴﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﺯﺮﻣ ﻥﺍﺮﯾﺍ"
+ afghanistan_events.12.d: "ﻪﻧﺎﺧ ﻪﺑ ﺍﺭ ﺎﻣ ﻡﺩﺮﻣ ﻭ ﺪﻧﺩﺮﮐ ﯽﺘﺳﺭﺩ ﺏﺎﺨﺘﻧﺍ ﺎﻫﯽﻧﺍﺮﯾﺍ\n.ﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+ afghanistan_events.12.a: "!ﺍﺭﻮﻫ"
+
+ afghanistan_events.13.t: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺖﺴﮑﺷ ﻪﺑ ﯽﻠﺧﺍﺩ ﺶﻨﮐﺍﻭ"
+ afghanistan_events.13.d: "ﻪﺑ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﯼﺭﻭﺁﮎﻮﺷ ﺝﺍﻮﻣﺍ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﺖﺴﮑﺷ\nﺯﺍ ﻢﯿﻈﻋ ﯽﺘﯾﺎﺿﺭﺎﻧ ﺯﺍ ﺎﻣ ﯽﻔﺨﻣ ﯼﺎﻫﺲﯾﻭﺮﺳ !ﺖﺳﺍ ﻪﺘﺧﺍﺪﻧﺍ ﻩﺍﺭ\nﺯﺍ ﺮﺗﺪﺑ !ﺪﻨﻫﺩﯽﻣ ﺮﺒﺧ ﺶﺗﺭﺍ ﻭ ﻥﺎﻧﺎﻘﻫﺩ ﻥﺎﯿﻣ ﺭﺩ ﯽﺘﻨﻄﻠﺳ ﺖﻣﻮﮑﺣ\nﺵﺭﻮﺷ ﮏﯾ ﯼﺍﺮﺑ ﺖﯾﺎﻤﺣ ﺞﯿﯿﻬﺗ ﻝﺎﺣ ﺭﺩ ﻭﺭﺪﻨﺗ ﻥﻮﯿﻧﺎﺣﻭﺭ ،ﻥﺁ\nﺎﻌﻗﺍﻭ ﺎﻫﻦﯾﺍ !ﺪﻨﺘﺴﻫ ﯽﺘﻨﻄﻠﺳ ﺕﺎﺣﻼﺻﺍ ﻪﻣﺎﻧﺮﺑ ﻪﯿﻠﻋ ﯽﻣﻮﻤﻋ\n.ﺖﺳﺎﻣ ﮏﭼﻮﮐ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺍﺮﺑ ﯽﮑﯾﺭﺎﺗ ﯼﺎﻫﺯﻭﺭ"
+ afghanistan_events.13.a: "!ﺪﯿﻨﮐ ﺏﻮﮐﺮﺳ ﺍﺭ ﯽﺷﺭﻮﺷ ﻪﻧﻮﮔ ﺮﻫ !ﺪﻨﮑﺑ ﺪﻧﺍﻮﺗﯽﻣ ﺪﻫﺍﻮﺨﺑ ﻪﭼ ﺮﻫ ﻩﺎﺷ"
+ afghanistan_events.13.c: "!ﺩﻮﻤﻧ ﻡﻼﻋﺍ ﻩﺎﺷﺩﺎﭘ ﺍﺭ ﺩﻮﺧ ﻭ ﺩﺮﮐ ﻝﺰﻋ ﺍﺭ ﻪﻠﻟﺍﻥﺎﻣﺍ ،ﺭﺩﺎﻧ ﺪﻤﺤﻣ"
+
+ afghanistan_events.14.t: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺭﺩ ﻢﻈﻧ"
+ afghanistan_events.14.d: "ﻢﻈﻧ ﺎﻣ ﻭ ﻩﺪﺷ ﺏﻮﮐﺮﺳ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﯽﺑﻼﻘﻧﺍ ﺕﻼﯾﺎﻤﺗ\n.ﻢﯾﺍﻩﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﺭﻮﺸﮐ ﻪﺑ ﺍﺭ"
+ afghanistan_events.14.a: ".ﺮﺘﻬﺑ ﯽﯾﺍﺩﺮﻓ ﯽﺘﻣﻼﺳ ﻪﺑ"
+
+ afghanistan_events.15.t: "!ﺏﻮﺷﺁ ﺭﺩ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ"
+ afghanistan_events.15.d: "ﻩﺎﺷ ﯼﺎﻫﻭﺮﯿﻧ ،ﯽﺷﺭﻮﺷ ﯼﺎﻫﻭﺮﯿﻧ ،ﺎﻣ ﯼﺎﻫﺵﻼﺗ ﻡﺎﻤﺗ ﻢﻏﺮﯿﻠﻋ\nﺍﺭ ﺭﻮﺸﮐ ﻝﺮﺘﻨﮐ ﻼﻤﻋ ﻭ ﺪﻧﺍﻩﺪﻧﺍﺭ ﻥﻭﺮﯿﺑ ﻞﺑﺎﮐ ﺯﺍ ﺍﺭ ﻪﻠﻟﺍﻥﺎﻣﺍ\n!ﺪﻧﺭﺍﺩ ﺖﺳﺩ ﺭﺩ"
+ afghanistan_events.15.a: "!ﺪﻨﻨﮐﯽﻣ ﻡﻼﻋﺍ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻭﺍ ﻭ ﺪﻨﻨﮑﺷﯽﻣ ﻢﻫ ﺭﺩ ﺍﺭ ﺎﻫﺖﻔﻟﺎﺨﻣ ﻡﺎﻤﺗ ﺭﺩﺎﻧ ﻝﺍﺮﻧﮊ ﯼﺎﻫﭗﯿﺗ"
+
+ afghanistan_events.20.t: "ﺖﺨﺗﻭﺝﺎﺗ ﺮﺑ ﻥﺎﺧ ﺭﺩﺎﻧ ﺪﻤﺤﻣ ﯼﺎﻋﺩﺍ"
+ afghanistan_events.20.d: "ﺶﻄﺑﺍﻭﺭ ﻒﻄﻟ ﻪﺑ ﻭ ﻪﻧﺎﺘﺳﻭﺩ ﻥﺍﺪﻨﭼﻪﻧ ﯼﺎﻫﺵﻭﺭ ﺎﺑ ﻭﺍ ﻪﮐ ﺎﺠﻧﺁ ﺯﺍ\nﺭﺩﺎﻧ ﺪﻤﺤﻣ ،ﺖﺳﺍ ﻩﺩﺯ ﻪﯿﮑﺗ ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ ﯽﺘﻨﻄﻠﺳ ﻩﺩﺍﻮﻧﺎﺧ ﺎﺑ\n.ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺩﻮﺧ ﻢﯾﮊﺭ ﺖﯾﻮﻘﺗ ﯼﺍﺮﺑ ﺖﯿﻋﻭﺮﺸﻣ ﻪﺑ ﺕﺪﺷ ﻪﺑ ﻥﺎﺧ\n(ﮒﺭﺰﺑ ﻊﻤﺠﻣ) «ﻪﮔﺮﺟ ﻪﯾﻮﻟ» ﮏﯾ ﺕﺮﻀﺤﯿﻠﻋﺍ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﺩﺎﻬﻨﺸﯿﭘ\n.ﺪﻧﺍﻮﺨﺑ ﺍﺮﻓ ﺵﺩﻮﻌﺻ ﺪﯿﯾﺄﺗ ﯼﺍﺮﺑ ﺍﺭ ﻥﻮﺘﺸﭘ ﻥﺍﺮﺒﻫﺭ ﺯﺍ"
+ afghanistan_events.20.a: "!ﺪﯿﻧﺍﻮﺨﺑ ﺍﺮﻓ ﻡﺩﻮﻌﺻ ﺪﯿﯾﺄﺗ ﯼﺍﺮﺑ ﻪﮔﺮﺟ ﻪﯾﻮﻟ ﮏﯾ"
+
+ afghanistan_events.21.t: "ﻪﮔﺮﺟ ﻪﯾﻮﻟ ﻭ ﻥﺎﺧ ﺭﺩﺎﻧ ﺪﻤﺤﻣ"
+ afghanistan_events.21.d: "،ﯼﺍﻪﻠﯿﺒﻗ ﻥﺍﺮﺒﻫﺭ ﮒﺭﺰﺑ ﻊﻤﺠﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﯽﻧﺍﺮﻨﺨﺳ ﺎﺑ ﻥﺎﺧ ﺭﺩﺎﻧ\nﻊﻧﺎﻣ ﻥﻭﺪﺑ ﺶﺘﻣﻮﮑﺣ ﻪﻣﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﯽﻓﺎﮐ ﺖﯾﺎﻤﺣ ﺖﺳﺍ ﺭﺍﻭﺪﯿﻣﺍ\n.ﺪﻨﮐ ﺖﻓﺎﯾﺭﺩ"
+ afghanistan_events.21.a: "!ﺪﻨﮐﯽﻣ ﺶﯾﺎﺘﺳ ﻩﺎﺷﺩﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺭﺩﺎﻧ ﺪﻤﺤﻣ ،ﻊﻤﺠﻣ"
+
+ afghanistan_events.22.t: "ﻥﺎﺧ ﺭﺩﺎﻧ ﯽﺷﺭﺎﮕﯿﻟﺍ ﯽﻫﺎﺷﺩﺎﭘ"
+ afghanistan_events.22.d: "ﺭﺩﺎﻧ ،ﻢﻈﻧ ﺯﺍ ﯽﻠﯾﺎﻤﺷ ﻪﺑ ﻩﺩﺯﮓﻨﺟ ﺭﻮﺸﮐ ﻡﺎﺠﻧﺍﺮﺳ ﺖﺸﮔﺯﺎﺑ ﺎﺑ\nﻡﻭﺍﺪﻣ ﺕﺎﺒﺛ ﻦﯿﻤﻀﺗ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﻪﻨﯿﺑﺎﮐ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ ﻥﺎﺧ\nﺎﺑ ﺖﻟﻭﺩ ﻦﺘﺷﺎﺒﻧﺍ .ﺪﻨﮐ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ\nﻪﺑ ﯽﺘﻟﻭﺩ ﻩﺎﮕﺘﺳﺩ ﻥﺩﺍﺩ ﺪﻧﻮﯿﭘ ﯼﺍﺮﺑ ﺭﺎﮑﺷﺁ ﯽﻫﺍﺭ ﻥﺍﺪﻧﻭﺎﺸﯾﻮﺧ\nﻥﺎﯿﻣﺎﺣ ﺯﺍ ﯽﺧﺮﺑ ﻪﺑ ﯽﺑﺎﯾ ﺖﺳﺩ ﺎﻣﺍ ،ﺖﺳﺍ ﺭﺩﺎﻧ ﯼﺎﻫﯽﺒﻠﻃﻩﺎﺟ\nﻭ ﻭﺭﺪﻨﺗ ﻥﺎﺒﻠﻃﺡﻼﺻﺍ ﻥﺎﯿﻣ ﻖﯿﻤﻋ ﻑﺎﮑﺷ ﺪﻧﺍﻮﺗﯽﻣ ﺰﯿﻧ ﻪﻠﻟﺍﻥﺎﻣﺍ\n.ﺪﻨﮐ ﺮﭘ ﺍﺭ ﻭﺭ ﻪﻧﺎﯿﻣ"
+ afghanistan_events.22.a: "!ﺖﻓﺮﮔ ﺪﻫﺍﻮﺧ ﻩﺪﻬﻋ ﺮﺑ ﺍﺭ ﻪﻨﯿﺑﺎﮐ «ﯼﺮﺒﻫﺭ» ،ﻢﯾﻼﻣ ﻦﯿﺴﯿﻣﺩﺎﮐﺁ ،ﺭﺎﺒﻏ ﺪﻤﺤﻣ"
+ afghanistan_events.22.b: "!ﺪﯿﻨﮐ ﺏﻮﺼﻨﻣ ﺍﺭ ﯽﯾﺍﺩ ﯼﺩﺎﻬﻟﺍﺪﺒﻋ ﻭ ﻩﺩﺮﮐ ﺏﺬﺟ ﺍﺭ ﻪﻠﻟﺍﻥﺎﻣﺍ ﮏﯿﻠﮐ"
+ afghanistan_events.22.c: "!ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻆﻔﺣ ﺍﺭ ﺖﻤﺳ ﻦﯾﺍ ،ﻥﺎﺧ ﺩﻮﻤﺤﻣ ،ﻦﻣ ﺖﻌﯿﺒﻃﻢﯾﻼﻣ ﺭﺩﺍﺮﺑ"
+
+ afghanistan_events.23.t: "ﻪﻠﻟﺍﻥﺎﻣﺍ ﺕﺎﺣﻼﺻﺍ ﺖﯿﻌﺿﻭ"
+ afghanistan_events.23.d: "ﺖﻓﺮﺸﯿﭘ ﯼﺍﺮﺟﺍ ﺭﺩ ﻥﺎﺧ ﻪﻠﻟﺍﻥﺎﻣﺍ ﯽﻣﺎﮐﺎﻧ ﺯﺍ ﺲﭘ ﻥﺎﺧ ﺭﺩﺎﻧ ﺪﻤﺤﻣ\n.ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺎﻣ ﻝﺰﻟﺰﺘﻣ ﺭﻮﺸﮐ ﻝﺮﺘﻨﮐ ،ﻥﺎﺘﺴﻧﺎﻐﻓﺍ\n،ﺩﻮﺧ ﻒﻠﺳ ﻁﻮﻘﺳ ﯽﻠﺻﺍ ﻞﻣﺎﻋ ﻪﮑﻨﯾﺍ ﺯﺍ ﻞﻣﺎﮐ ﯽﻫﺎﮔﺁ ﺎﺑ ﻥﺎﺧ ﺭﺩﺎﻧ\nﻪﺑ ﺪﯾﺎﺑ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﺖﺳﺍ ﻩﺩﻮﺑ ﻭﺍ ﯼﺯﺎﺳﯽﺑﺮﻏ ﺕﺎﺣﻼﺻﺍ ﺖﻋﺮﺳ\n.ﺩﺯﺍﺩﺮﭙﺑ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯼﺯﺎﺳﺯﺎﺑ ﮒﺭﺰﺑ ﻪﻠﺌﺴﻣ"
+ afghanistan_events.23.a: "!ﻥﺎﻤﯾﺎﻫﺖﺧﺎﺳﺮﯾﺯ ﺩﻮﺒﻬﺑ ﻖﯾﻮﺸﺗ ﺎﻣﺍ ،ﯽﻋﺎﻤﺘﺟﺍ ﺕﺎﺣﻼﺻﺍ ﻒﻗﻮﺗ"
+ afghanistan_events.23.b: "!ﺪﯿﻨﮐ ﺎﻫﺭ ﺍﺭ ﻪﺘﯿﻧﺭﺪﻣ ﯼﺎﻋﺩﺍ ﻪﻧﻮﮔﺮﻫ ﻭ ﺪﯾﻮﺷ ﻥﺎﯾﺍﺮﮔﺖﻨﺳ ﻢﯿﻠﺴﺗ"
+ afghanistan_events.23.c: "!ﺩﺮﮐ ﻢﻫﺍﻮﺧ ﻥﺭﺪﻣ ﯼﺎﯿﻧﺩ ﺩﺭﺍﻭ ﺍﺭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺪﺷ ﻢﻫﺍﻮﺧ ﺯﻭﺮﯿﭘ ﺩﺭﻮﺧ ﺖﺴﮑﺷ ﻪﻠﻟﺍﻥﺎﻣﺍ ﻪﮐ ﯽﯾﺎﺟ ﻦﻣ"
+
+ afghanistan_events.24.t: "ﺪﻨﻨﮐﯽﻣ ﮎﺮﺗ ﺍﺭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻥﺎﻓﺍﺮﺻ"
+ afghanistan_events.24.d: "ﻭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻦﯿﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﯼﺪﻨﻫ ﻥﺎﻧﺎﮔﺭﺯﺎﺑ ﺯﺍ ﯽﻫﻭﺮﮔ ﻥﺎﻓﺍﺮﺻ\nﻭﺩ ﺮﻫ ﺭﺩ ﺍﺭ ﺎﻫﻻﺎﮐ ﻭ ﺪﻨﻨﮐﯽﻣ ﻝﺩﺎﺒﺗ ﻝﻮﭘ ،ﺪﻨﻨﮐﯽﻣ ﺮﻔﺳ [RAJ.GetNameDef]\nﯽﮕﺘﺴﺑ ﺎﻫﻥﺁ ﯼﺎﻫﺪﯾﺩﺯﺎﺑ ﻪﺑ ﯽﺘﺨﺳ ﻪﺑ ﺎﻣ ﺩﺎﺼﺘﻗﺍ .ﺪﻨﻨﮐﯽﻣ ﺕﺭﺎﺠﺗ\nﺎﻬﻨﺗ .ﺪﻨﺘﺴﯿﻧ ﻦﻣﺍ ﺮﮕﯾﺩ ﺎﻫﺯﺮﻣ ﻭ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﮓﻨﺟ ﻥﻮﻨﮐﺍ .ﺩﺭﺍﺩ\nﻪﮐ ﺪﻧﺭﺍﺩ ﺖﻋﺎﺠﺷ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ ﻥﺎﻓﺍﺮﺻ ﻦﯾﺍ ﺯﺍ ﯽﻤﮐ ﺩﺍﺪﻌﺗ\n،ﻥﺎﺸﯾﺎﻫﻥﺍﻭﺭﺎﮐ ﺮﺘﺸﯿﺑ ﻦﺘﻓﺭ ﺎﺑ .ﺪﻨﻫﺩ ﻪﻣﺍﺩﺍ ﺎﻣ ﺎﺑ ﺕﺭﺎﺠﺗ ﻪﺑ\n.ﻢﯾﺮﺑﯽﻣ ﺞﻧﺭ ﯼﺩﺎﺼﺘﻗﺍ ﻥﺍﺮﺤﺑ ﺯﺍ ﻥﻮﻨﮐﺍ"
+ afghanistan_events.24.a: "!ﻢﯾﺭﺍﺪﻧ ﯼﺯﺎﯿﻧ ﯼﺪﻨﻫ ﯼﺎﻫﮓﺳ ﻦﯾﺍ ﻪﺑ ﻝﺎﺣ ﺮﻫ ﻪﺑ ﺎﻣ"
+
+ afghanistan_events.25.t: "ﻥﺎﻓﺍﺮﺻ ﺖﺸﮔﺯﺎﺑ"
+ afghanistan_events.25.d: "ﭻﯿﻫ ﺮﮕﯾﺩ .ﺪﻨﺘﺴﻫ ﻦﻣﺍ ﻥﻮﻨﮐﺍ ﺎﻫﺯﺮﻣ ﻭ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﮓﻨﺟ\nﻥﻮﻨﮐﺍ ﻢﻫ ﺯﺍ ﺎﻫﻥﺁ ﺝﻮﻣ ﻦﯿﻟﻭﺍ ﻭ ﺪﻫﺩﯽﻤﻧ ﺭﺍﺯﺁ ﺍﺭ ﻥﺎﻓﺍﺮﺻ ﺰﯿﭼ\nﯼﺩﻭﺯ ﻪﺑ .ﺪﻧﺍﻪﺘﻓﺮﮔ ﺮﺳ ﺯﺍ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺕﺭﺎﺠﺗ\n.ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺩﻮﺒﻬﺑ ﺎﻣ ﺩﺎﺼﺘﻗﺍ"
+ afghanistan_events.25.a: "!ﻥﺎﯾﺎﻗﺁ ،ﺪﯾﺪﻣﺁ ﺵﻮﺧ"
+
+ afghanistan_events.30.t: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ"
+ afghanistan_events.30.d: "ﮓﻨﺟ ﻭ ﻥﺍﺮﺤﺑ ﺭﺩ ﺎﯿﻧﺎﺘﯾﺮﺑ ﺝﺍﺭ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ،ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺍ ﺲﭘ\nﻥﺍﻮﻨﻋ ﻪﺑ ﺖﺻﺮﻓ ﻦﯾﺍ ﺯﺍ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻪﯾﺎﺴﻤﻫ ﺕﺭﺎﻣﺍ ،ﺪﯿﺷﺎﭘ ﻭﺮﻓ\nﺖﺳﺩ ﺯﺍ ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﯼﺯﺮﻣ ﻥﺎﺘﺳﺍ ﻑﺮﺼﺗ ﯼﺍﺮﺑ ﯽﺘﯿﻌﻗﻮﻣ\nﯼﺎﻫﺵﻼﺗ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻪﭼﺎﭙﺘﺳﺩ ﯼﺎﻫﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ\nﺎﺑ ﻪﺘﺷﺬﮔ ﯼﺎﻫﻪﻫﺩ ﯽﻃ ﻥﻮﯿﺳﺍﺰﯿﻧﺭﺪﻣ ﯼﺍﺮﺑ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺖﻟﻭﺩ\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺟﺍﻮﻣ ﺭﻮﺸﮐ ﻞﺧﺍﺩ ﺭﺩ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﺮﺻﺎﻨﻋ ﺪﯾﺪﺷ ﺖﻣﻭﺎﻘﻣ\nﻩﺪﺷﺽﺮﻓ ﻥﺍﺮﺤﺑ ﺯﺍ ﻪﮐ ﺖﺳﺍ ﺭﺍﻭﺪﯿﻣﺍ ﻥﻮﻨﮐﺍ ﻥﺎﺧ ﻪﻠﻟﺍﻥﺎﻣﺍ ﻩﺎﺷ\nﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﻊﻔﻧ ﻪﺑ ﻢﺠﻨﭘ ﺝﺮﺟ ﮒﺮﻣ ﻝﺎﺒﻧﺩ ﻪﺑ ﺲﭘ ﺭﻮﻫﻻ ﺭﺩ\n.ﺪﻨﮐ\n\nﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻣﺭﺎﻬﭼ ﺖﯿﻘﻓﻮﻣ ﺭﺍﺮﮑﺗ ﺎﺑ ﺖﺳﺍ ﺭﺍﻭﺪﯿﻣﺍ ﻩﺎﺷﺩﺎﭘ\nﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻭ ﺪﻨﮐ ﺖﮐﺎﺳ ﺍﺭ ﺭﺎﮐﻪﻈﻓﺎﺤﻣ ﻥﺎﻔﻟﺎﺨﻣ ،ﻥﺎﺘﺴﻧﺎﻐﻓﺍ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺭﻭﺎﯿﺑ ﻥﺎﻐﻣﺭﺍ ﻪﺑ ﺖﺨﺗﻭﺝﺎﺗ ﯼﺍﺮﺑ ﺍﺭ ﯼﺪﯾﺪﺟ\nﮏﭼﻮﮐ ﺖﻠﻣ ﻦﯾﺍ ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﯽﻧﺍﺪﻨﭼ ﺪﯿﻣﺍ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﻥﺎﺳﺎﻨﺷﺭﺎﮐ\n.ﺪﻧﺭﺍﺪﻧ ﯼﺮﯿﮔﺭﺩ ﻦﯾﺍ ﺭﺩ ﯽﻧﺎﺘﺴﻫﻮﮐ"
+ afghanistan_events.30.a: "؟ﺖﺴﯿﭼ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺪﻫﺩﯽﻣ ﺖﯿﻤﻫﺍ ﯽﺴﮐ ﻪﭼ"
+
+### Parties ###
+ AFG_totalist_party: "ﻞﺑﺎﮐ ﻥﺎﯾﻮﺠﺸﻧﺍﺩ ﻪﯾﺩﺎﺤﺗﺍ"
+ AFG_totalist_party_long: "(ﻞﺑﺎﮐ ﻥﺎﯾﻮﺠﺸﻧﺍﺩ ﻪﯾﺩﺎﺤﺗﺍ) ﻞﺑﺎﮐ ﻥﻮﺘﻨﻫﻮﭘ ﻦﯿﻠﺼﺤﻣ ﻪﯾﺩﺎﺤﺗﺍ"
+
+ AFG_syndicalist_party: "ﻞﺑﺎﮐ ﻥﺎﯾﻮﺠﺸﻧﺍﺩ ﻪﯾﺩﺎﺤﺗﺍ"
+ AFG_syndicalist_party_long: "(ﻞﺑﺎﮐ ﻥﺎﯾﻮﺠﺸﻧﺍﺩ ﻪﯾﺩﺎﺤﺗﺍ) ﻞﺑﺎﮐ ﻥﻮﺘﻨﻫﻮﭘ ﻦﯿﻠﺼﺤﻣ ﻪﯾﺩﺎﺤﺗﺍ"
+
+ AFG_radical_socialist_party: "ﯽﻠﻣ ﻪﻬﺒﺟ"
+ AFG_radical_socialist_party_long: "ﯽﻠﻣ ﻪﻬﺒﺟ"
+
+ AFG_social_democrat_party: "ﯽﻠﻣ ﻪﻬﺒﺟ"
+ AFG_social_democrat_party_long: "ﯽﻠﻣ ﻪﻬﺒﺟ"
+
+ AFG_social_liberal_party: "ﯼﺮﮑﻔﻨﺷﻭﺭ ﻞﻓﺎﺤﻣ"
+ AFG_social_liberal_party_long: "(ﯼﺮﮑﻔﻨﺷﻭﺭ ﻞﻓﺎﺤﻣ) ﻥﺍﺮﮑﻔﻨﺷﻭﺭ"
+
+ AFG_market_liberal_party: "ﻥﺍﻮﺟ ﯼﺎﻫﻥﺎﻐﻓﺍ"
+ AFG_market_liberal_party_long: "ﻥﺎﻐﻓﺍ ﻥﺎﻧﺍﻮﺟ"
+
+ AFG_social_conservative_party: "ﺎﻤﻠﻋ"
+
+ AFG_authoritarian_democrat_party: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺶﺗﺭﺍ"
+
+ AFG_paternal_autocrat_party: "ﯼﺰﮐﺭﺎﺑ"
+
+ AFG_national_populist_party: "(ﯽﻠﻣ ﻩﺎﮕﺷﺎﺑ) ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺶﺗﺭﺍ"
+ AFG_national_populist_party_long: "(ﯽﻠﻣ ﭖﻮﻠﮐ) ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺶﺗﺭﺍ"
+
+### Country Names ###
+ AFG: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ"
+ AFG_ADJ: "ﻥﺎﻐﻓﺍ"
+ AFG_DEF: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ"
+
+ AFG_totalist: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ AFG_totalist_DEF: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ AFG_syndicalist: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ AFG_syndicalist_DEF: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ AFG_radical_socialist: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+ AFG_radical_socialist_DEF: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﯼﺭﻮﻬﻤﺟ"
+
+### Tooltips ###
+ AFG_chaos_tooltip: "\n§gﺪﻧﺰﺑ ﻪﯿﮑﺗ ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ §!§Yﻥﺎﺧ ﺭﺩﺎﻧ§!§g ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯼﺩﺎﯾﺯ ﻝﺎﻤﺘﺣﺍ ،ﺪﻨﮐ ﻁﻮﻘﺳ ﺖﻟﻭﺩ ﺮﮔﺍ .ﺩﻮﺷ ﺮﺠﻨﻣ ﺭﻮﺸﮐ ﺮﺳﺍﺮﺳ ﺭﺩ §!§Rﯽﻣﺍﺭﺁﺎﻧ§!§g ﻭ §!§Rﺏﻮﺷﺁ§!§g ﻪﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﺏﺎﺨﺘﻧﺍ ﻦﯾﺍ§!"
+ AFG_nadir_king_tt: ".ﺩﻮﺷﯽﻣ §Yﯼﺭﺪﭘ ﻪﻣﺎﮐﺩﻮﺧ§! ﺏﺰﺣ ﺮﺒﻫﺭ §Y$AFG_mohammad_nadir_khan$§!"
+
+### Intro Screen ###
+ AFG_country_intro_background: "GFX_AFG_intro"
+ AFG_country_intro_header: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯽﻫﺎﺷﺩﺎﭘ"
+ AFG_guide: "($paternal_autocrat_coloured$) §Mﻥﺎﺧ ﻪﻠﻟﺍﻥﺎﻣﺍ§!\n.ﺪﯿﻨﮑﻧ ﻡﻼﻋﺍ ﺍﺭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﺲﯿﻠﮕﻧﺍ ﮓﻨﺟ ﻦﯿﻤﺠﻨﭘ ﺎﯾ ﺪﯾﻮﺷ ﺯﻭﺮﯿﭘ £white_dot\n.ﺪﻨﮐ ﺏﻮﮐﺮﺳ ﺍﺭ ﺵﺭﻮﺷ ﻭ ﺪﻨﮑﺑ ﺪﻫﺍﻮﺧﯽﻣ ﻪﭼ ﺮﻫ ﻩﺎﺷﺩﺎﭘ ﺪﯾﺭﺍﺬﮕﺑ ،ﺖﺴﮑﺷ ﺕﺭﻮﺻ ﺭﺩ £white_dot\n.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﯼﺯﺎﺑ ﻦﯿﻧﺍﻮﻗ ﺭﺩ ﺍﺭ §Yﻪﻠﻟﺍﻥﺎﻣﺍ ﻂﺳﻮﺗ ﻝﺮﺘﻨﮐ ﻆﻔﺣ§! ﻥﻮﻧﺎﻗ ﺩﻮﺷﯽﻣ ﻪﯿﺻﻮﺗ ﻦﯾﺍﺮﺑﺎﻨﺑ ،ﺩﻮﺷ ﻭﺍ ﯼﺭﺎﻨﮐﺮﺑ ﻪﺑ ﺮﺠﻨﻣ ﺪﻧﺍﻮﺗﯽﻣ ﻥﺎﻨﭽﻤﻫ ﺮﻣﺍ ﻦﯾﺍ £white_dot\n\n($paternal_autocrat_coloured$) §Mﻥﺎﺧ ﺭﺩﺎﻧ ﺪﻤﺤﻣ§!\n.ﺪﯾﺎﻤﻧ ﻡﻼﻋﺍ ﻩﺎﺷﺩﺎﭘ ﺍﺭ ﺩﻮﺧ ﻭ ﺪﻨﮐ ﻝﺰﻋ ﺍﺭ ﻪﻠﻟﺍﻥﺎﻣﺍ ،ﺭﺩﺎﻧ ﺪﯿﻫﺩ ﻩﺯﺎﺟﺍ ،ﺖﺴﮑﺷ ﺕﺭﻮﺻ ﺭﺩ £white_dot"
+
+### Characters ###
+ AFG_amanullah_khan: "ﻥﺎﺧ ﻪﻠﻟﺍﻥﺎﻣﺍ"
+ AFG_amanullah_khan_leader_desc: "§YBorn:§! §LJune 1st, 1892, in Paghman, Kabul Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LWho but Babur has ever brought greater change and prestige to Afghanistan than Amanullah Khan? Ascended to the throne amidst the Weltkrieg, Amanullah immediately attacked the British Empire and won handsome concessions. He capitalised on this victory and subsequent further gains following the collapse of the British Empire to implement sweeping social reforms. Though Amanullah's rule remains absolute, he dreams of bringing true constitutional governance to Afghanistan and overcoming the nation's deep ethnic and tribal divisions. Time will tell if this great reformer's vision shall come to be.§!"
+
+ AFG_habibullah_kalakani: "ﯽﻧﺎﮑﻠﮐ ﻪﻠﻟﺍﺐﯿﺒﺣ"
+ AFG_habibullah_kalakani_leader_desc: "§YBorn:§! §LJanuary 19th, 1891, in Kalakan, Kabul Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LAn ethnic Tajik, Kalakani was a longtime officer in the Afghan Royal Army who deserted a bit before the chaos of the collapse of the British Empire. Using that chaos and the regular army's pre-occupation, Kalakani turned to a life of crime. Once the army managed to restore a modicum of order, however, Kalakani fled and sought the protection of his Tajik co-ethnics.\nOutspokenly opposed to the reforms and modernisation campaigns of Amanullah Khan, Kalakani came to head a rural ultra-conservative movement bearing his name. Rather shockingly, his movement successfully overthrew Amanullah and Kalakani has won the Afghan crown.§!"
+
+ AFG_mohammad_nadir_khan: "ﻥﺎﺧ ﺭﺩﺎﻧ ﺪﻤﺤﻣ"
+ AFG_mohammad_nadir_khan_army_chief_desc: "§YBorn:§! §LApril 9th, 1883, in Dehra, North-Western Provinces and Oudh, British India§!"
+ AFG_wali_khan: "ﻥﺎﺧ ﯽﻟﻭ"
+ AFG_wali_khan_high_command_desc: "§YBorn:§! §LApril 16th, 1888, in Dehra, North-Western Provinces and Oudh, British India§!"
+ AFG_mohammad_daoud_khan: "ﻥﺎﺧ ﺩﻭﻭﺍﺩ ﺪﻤﺤﻣ"
+ AFG_mohammad_daoud_khan_high_command_desc: "§YBorn:§! §LJuly 18th, 1909, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_nasrullah_khan: "ﻥﺎﺧ ﻪﻠﻟﺍﺮﺼﻧ"
+ AFG_nasrullah_khan_sic_desc: "§YBorn:§! §L1874, in Samarkand, Samarkand Oblast, Russian Empire§!"
+ AFG_mahmud_khan: "ﻥﺎﺧ ﺩﻮﻤﺤﻣ"
+ AFG_mahmud_khan_sic_desc: "§YBorn:§! §L1890, in Dehra, North-Western Provinces and Oudh, British India§!"
+ AFG_mohammad_ghobar: "ﺭﺎﺒﻏ ﺪﻤﺤﻣ ﻡﻼﻏ"
+ AFG_mohammad_ghobar_sic_desc: "§YBorn:§! §L1897, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_abdul_hadi_dawi: "ﯽﯾﺍﺩ ﯼﺩﺎﻬﻟﺍﺪﺒﻋ"
+ AFG_abdul_hadi_dawi_sic_desc: "§YBorn:§! §L1894, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_mohammad_hashim_khan: "ﻥﺎﺧ ﻢﺷﺎﻫ ﺪﻤﺤﻣ"
+ AFG_mohammad_hashim_khan_high_command_desc: "§YBorn:§! §L1884, in Dehra, North-Western Provinces and Oudh, British India§!"
+ AFG_mohammad_gul_khan_momand: "ﺪﻨﻣﻮﻣ ﻥﺎﺧ ﻞﮔ ﺪﻤﺤﻣ"
+ AFG_mohammad_gul_khan_momand_high_command_desc: "§YBorn:§! §LJanuary 17th, 1885, in Andrabayo, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_inayatullah_khan: "ﻥﺎﺧ ﻪﻠﻟﺍﺖﯾﺎﻨﻋ"
+ AFG_inayatullah_khan_high_command_desc: "§YBorn:§! §LOctober 1888, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_ali_ahmad_khan: "ﻥﺎﺧ ﺪﻤﺣﺍ ﯽﻠﻋ"
+ AFG_ali_ahmad_khan_high_command_desc: "§YBorn:§! §L1883, in Mashhad, Khorasan Province, Sublime State of Persia§!"
+ AFG_faiz_mohammad_khan_zikeria: "ﺎﯾﺮﮐﺯ ﻥﺎﺧ ﺪﻤﺤﻣ ﺾﯿﻓ"
+ AFG_faiz_mohammad_khan_zikeria_advisor_desc: "§YBorn:§! §L1892, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_mohammad_yusuf: "ﻒﺳﻮﯾ ﺪﻤﺤﻣ"
+ AFG_mohammad_yusuf_advisor_desc: "§YBorn:§! §LJanuary 21st, 1917, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_abdul_ahad_wardak: "ﮎﺩﺭﻭ ﺪﺣﻻﺍﺪﺒﻋ"
+ AFG_abdul_ahad_wardak_advisor_desc: "§YBorn:§! §L1880, in Wardak, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_abdul_majid_zabuli: "ﯽﻠﺑﺍﺯ ﺪﯿﺠﻤﻟﺍﺪﺒﻋ"
+ AFG_abdul_majid_zabuli_advisor_desc: "§YBorn:§! §LAugust 14th, 1896, in Husain Khail, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_sher_khan_nashir: "ﺮﯿﺷﺎﻧ ﻥﺎﺧﺮﯿﺷ"
+ AFG_sher_khan_nashir_advisor_desc: "§YBorn:§! §Lin Ghazni, Kabul Vilayet, Emirate of Afghanistan§!"
+ AFG_abdul_rahman_mahmoodi: "ﯼﺩﻮﻤﺤﻣ ﻦﻤﺣﺮﻟﺍﺪﺒﻋ"
+ AFG_abdul_rahman_mahmoodi_leader_desc: "§YBorn:§! §L1909, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!"

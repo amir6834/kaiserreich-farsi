@@ -1,0 +1,222 @@
+﻿l_english:
+  #   /$$$$$$ /$$   /$$ /$$$$$$$   /$$$$$$  /$$   /$$ /$$$$$$$$  /$$$$$$  /$$$$$$  /$$$$$$ 
+  #  |_  $$_/| $$$ | $$| $$__  $$ /$$__  $$| $$$ | $$| $$_____/ /$$__  $$|_  $$_/ /$$__  $$
+  #    | $$  | $$$$| $$| $$  \ $$| $$  \ $$| $$$$| $$| $$      | $$  \__/  | $$  | $$  \ $$
+  #    | $$  | $$ $$ $$| $$  | $$| $$  | $$| $$ $$ $$| $$$$$   |  $$$$$$   | $$  | $$$$$$$$
+  #    | $$  | $$  $$$$| $$  | $$| $$  | $$| $$  $$$$| $$__/    \____  $$  | $$  | $$__  $$
+  #    | $$  | $$\  $$$| $$  | $$| $$  | $$| $$\  $$$| $$       /$$  \ $$  | $$  | $$  | $$
+  #   /$$$$$$| $$ \  $$| $$$$$$$/|  $$$$$$/| $$ \  $$| $$$$$$$$|  $$$$$$/ /$$$$$$| $$  | $$
+  #  |______/|__/  \__/|_______/  \______/ |__/  \__/|________/ \______/ |______/|__/  |__/
+
+  # Country Leaders
+  INS_sukarno: "ﻮﻧﺭﺎﮐﻮﺳ"
+  INS_a_t_van_starkenborgh_stachouwer: "ﺭﻭﺎﺧﺎﺘﺳﺍ ﺥﺭﻮﺑﻦﮐﺭﺎﺘﺳﺍ ﻥﺎﻓ .ﺕ .ﺁ"
+  INS_bonifacius_cornelis_de_jonge: "ﻪﮕﻧﻮﯾ ﺩ ﺲﯿﻠﻧﺭﻮﮐ ﺱﻮﯿﺳﺎﻔﯿﻧﻮﺑ"
+  INS_amir_sjarifuddin_harahap: "ﻦﯾﺪﻟﺍﻒﯾﺮﺷ ﺮﯿﻣﺍ"
+  INS_sutan_sjahrir: "ﻞﯾﺭﺎﯿﺳ ﻥﺎﺗﻮﺳ"
+  INS_tan_malaka: "ﺎﮐﻻﺎﻣ ﻥﺎﺗ"
+  INS_mohammad_hatta: "ﺎﺘﺣ ﺪﻤﺤﻣ"
+  INS_national_committee: "ﯽﻠﻣ ﮥﺘﯿﻤﮐ"
+
+  # Advisors - Dutch
+  INS_andries_cornelis_dirk_de_graeff: "ﻑﺍﺮﮔ ﺩ ﮎﺮﯾﺩ ﺲﯿﻠﻧﺭﻮﮐ ﺲﯾﺭﺪﻧﺁ"
+  INS_charles_welter: "ﺮﺘﻟﻭ ﻝﺭﺎﺷ"
+  INS_christian_willhelm_bodenhausen: "ﻥﺯﻭﺎﻫﻥﺩﻮﺑ ﻥﺎﯿﺘﺴﯾﺮﮐ"
+  INS_harry_kuneman: "ﻥﺎﻤﻧﻮﮐ ﯼﺮﻫ"
+  INS_adipati_soejono: "ﻮﻧﻮﺟﻮﺳ ﯽﺗﺎﭙﯾﺩﺁ"
+  INS_mohammad_hunsi_tharmin: "ﻦﯾﺮﻤﺛ ﺪﻤﺤﻣ"
+  INS_oto_iskandar_di_nata: "ﺎﺗﺎﻧ ﯼﺩ ﺭﺪﻨﮑﺳﺍ ﻮﺗﻭﺍ"
+  INS_i_j_k_hendrowahyono: "ﻮﻨﺋﻮﯿﻫﺍﻭﻭﺭﺪﻨﻫ .ﯽﮐ .ﯽﺟ .ﯼﺁ"
+  INS_dick_de_hoog: "ﮒﻮﻫ ﺩ ﮏﯾﺩ"
+  INS_soetardjo_kartohadikusomo: "ﻮﻣﻮﺳﻮﮑﯾﺩﺎﻫﻮﺗﺭﺎﮐ ﻮﺟﺭﺎﺗﻮﺳ"
+  INS_hok_hoei_kan: "ﻥﺎﮐ ﯼﻮﻫ ﮎﻮﻫ"
+
+  # Advisors - Republic
+  INS_sam_ratulangi: "ﯽﮕﻧﻻﻮﺗﺍﺭ ﻡﺎﺳ"
+  INS_achmad_soebardjo: "ﻮﺟﺭﺎﺑﻮﺳ ﺪﻤﺣﺍ"
+  INS_wirantakusumah_v: "ﻢﺠﻨﭘ ﺎﻣﻮﺳﻮﮐﺎﺗﺎﻧﺍﺮﯾﻭ"
+  INS_surachman_tjokoadisurjo: "ﻮﯾﺭﻮﺴﯾﺩﺁﻭﺮﮐﻮﭼ ﻥﺎﻤﺧﺍﺭﻮﺳ"
+  INS_supomo: "ﻮﻣﻮﭘﻮﺳ"
+  INS_dr_samsi_sastrawidagda: "ﺍﺪﮔﺍﺪﯾﻭﺍﺮﺘﺳﺎﺳ ﯽﺴﻣﺎﺳ ﺮﺘﮐﺩ"
+  INS_ki_hajar_dewantara: "ﺍﺭﺎﺘﻧﺍﻮﯾﺩ ﺭﺎﺟﺎﻫ ﯽﮐ"
+  INS_iwa_kusuma_sumantri: "ﯼﺮﺘﻧﺎﻣﻮﺳ ﺎﻣﻮﺳﻮﮐ ﺍﻮﯾﺍ"
+  INS_dr_boentaran_martooatmodjo: "ﻮﺟﺩﻮﻤﺗﺁﻮﺗﺭﺎﻣ ﻥﺍﺭﺎﺘﻧﻮﺑ ﺮﺘﮐﺩ"
+  INS_mohammad_natsir: "ﺮﺻﺎﻧ ﺪﻤﺤﻣ"
+  INS_mohammad_roem: "ﻡﻭﺭ ﺪﻤﺤﻣ"
+  INS_sjafruddin_prawiranegara: "ﺍﺭﺎﮕﻧﺍﺮﯾﻭﺍﺮﭘ ﻦﯾﺪﻟﺍﺮﻔﺷ"
+  INS_njono: "ﻮﻧﻮﯿﻧ"
+  INS_setyadjit_soegondo: "ﻭﺪﻧﻮﮔﻮﺳ ﺖﯿﺟﺎﯿﺘﺳ"
+  INS_musso: "ﻮﺳﻮﻣ"
+
+  # Generals/MHC - Dutch
+  INS_murk_boersta: "ﺍﺮﺘﺳﺭﻮﺑ ﮎﺭﻮﻣ"
+  INS_henri_gerard_winkelman: "ﻥﺎﻤﻠﮑﻨﯾﻭ ﺩﺭﺍﺮﺟ ﯼﺮﻨﻫ"
+  INS_gerardus_johannes_berenschot: "ﺕﻮﺸﻧﺮﺑ ﺲﻧﺎﻫﻮﯾ ﺱﻭﺩﺭﺍﺮﮔ"
+  INS_tjalling_bakker: "ﺮﮐﺎﺑ ﮓﻨﯿﻟﺎﯿﺗ"
+  INS_gustav_adolf_ilgen: "ﻦﮕﻠﯾﺍ ﻒﻟﻭﺩﺁ ﻭﺎﺘﺳﻮﮔ"
+  INS_jacob_jan_pesman: "ﻥﺎﻤﺴﭘ ﻥﺎﯾ ﺏﻮﮐﺎﯾ"
+  INS_pierre_antoine_cox: "ﺲﮐﻮﮐ ﻥﺍﻮﺘﻧﺁ ﺮﯿﭘ"
+  INS_ludolph_hendrik_van_oyen: "ﻦﯾﻭﺍ ﻥﺎﻓ ﮏﯾﺭﺪﻨﻫ ﻒﻟﻭﺩﻮﻟ"
+  INS_conrad_helfrich: "ﺶﯾﺮﻔﻠﻫ ﺩﺍﺮﻨﮐ"
+  INS_dirk_reinhard_adelbert_van_langen: "ﻦﮕﻧﻻ ﻥﺎﻓ ﺕﺮﺒﻟﺩﺁ ﺩﺭﺎﻬﻨﯾﺭ ﮎﺮﯾﺩ"
+  INS_simon_spoor: "ﺭﻮﭙﺳﺍ ﻥﻮﻤﯿﺳ"
+  INS_gustave_statius_muller: "ﺮﻟﻮﻣ ﺱﻮﯿﺗﺎﺘﺳﺍ ﻭﺎﺘﺳﻮﮔ"
+
+  # Generals/MHC - Republic
+  INS_sudirman: "ﻥﺎﻣﺮﯾﺩﻮﺳ"
+  INS_oerip_soemohardjo: "ﻮﺟﺩﺭﺎﻫﻮﻣﻮﺳ ﭗﯾﺭﻭﺍ"
+  INS_gatot_soebroto: "ﻮﺗﻭﺮﺑﻮﺳ ﺕﻮﺗﺎﮔ"
+  INS_soengkono: "ﻮﻧﻮﮑﮕﻧﻮﺳ"
+  INS_moestopo: "ﻮﭘﻮﺘﺳﻮﻣ"
+  INS_sutomo: "ﻮﻣﻮﺗﻮﺳ"
+  INS_supriyadi: "ﯼﺩﺎﯾﺮﭘﻮﺳ"
+  INS_djatikoesoemo: "ﻮﻣﻮﺳﻮﮐﯽﺗﺎﺟ"
+  INS_maludin_simbolan: "ﻥﻻﻮﺒﻤﯿﺳ ﻦﯾﺩﻮﻟﺎﻣ"
+  INS_soerjadi_soerjadarma: "ﺎﻣﺭﺍﺩﺎﯾﺭﻮﺳ ﯼﺩﺎﯾﺭﻮﺳ"
+  INS_mas_pardi: "ﯼﺩﺭﺎﭘ ﺲﻣ"
+  INS_mohammad_nazir_isa: "ﯽﺴﯿﻋ ﺮﯿﻈﻧ ﺪﻤﺤﻣ"
+  INS_t_b_simatupang: "ﮓﻧﺎﭘﻮﺗﺎﻤﯿﺳ .ﯽﺑ .ﯽﺗ"
+  INS_kartosoewirjo: "ﻮﺟﺮﯾﻮﺳﻮﺗﺭﺎﮐ"
+
+  # Releasable Leaders
+  INS_syarif_kasim: "ﻡﻭﺩ ﻢﺳﺎﻗ ﻒﯾﺮﺷ"
+  INS_iskandar_sjah: "ﻩﺎﺷ ﺮﺑﺎﺟ ﺪﻤﺤﻣ ﻥﺎﻄﻠﺳ"
+  INS_sultan_muhibuddin: "ﻦﯾﺪﻟﺍﺐﺤﻣ ﺮﻫﺎﻃ ﺪﻤﺤﻣ ﻥﺎﻄﻠﺳ"
+  INS_syarif_muhammad_alkadrie: "ﻡﻭﺩ ﺪﯿﻤﺣ ﻒﯾﺮﺷ"
+  INS_alauddin_syah: "ﻡﻭﺩ ﻩﺎﺷ ﺩﻭﻭﺍﺩ ﺪﻤﺤﻣ ﻦﯾﺪﻟﺎﺀﻼﻋ"
+  INS_dewa_geg: "ﮓﮔ ﺎﮐﻭﺍ ﻩﺪﮔ ﮓﻧﻮﮔﺁ ﺍﻮﯾﺩ ﯼﺍ ﺍﺪﯾﺍ"
+  CPS_ratsadanay: "ﯼﺎﻧﺍﺩﺎﺴﺗﺍﺭ ﻩﺎﺷﺩﺎﭘ"
+
+  # Malaysians 
+  MAL_onn_jaafar: "ﺮﻔﻌﺟ ﻥﻭﺍ"
+  MAL_shenton_thomas: "ﺱﺎﻣﻮﺗ ﻥﻮﺘﻨﺷ"
+  MAL_lai_teck: "ﮏﺗ ﯼﻻ"
+  MAL_ibrahim_hj_yaacob: "ﺏﻮﻘﻌﯾ ﯽﺟﺎﺣ ﻢﯿﻫﺍﺮﺑﺍ"
+  MAL_winston_tyron: "ﻥﻭﺮﯾﺎﺗ ﻥﻮﺘﺴﻨﯾﻭ"
+
+  ############
+  ### SIAM ###
+  ############
+
+  SIA_phraya_songsuradet: "ﺕﺩﺍﺭﻮﺳﮓﻧﻮﺳ ﺎﯾﺍﺮﭘ"
+  SIA_plaek_phibunsongkhram: "ﻡﺍﺮﮑﮕﻧﻮﺳﻥﻮﺒﯿﭘ ﮏﻠﭘ"
+  SIA_pridi_banomyong: "ﮓﻧﻮﯿﻣﻮﻧﺎﺑ ﯼﺪﯾﺮﭘ"
+  SIA_rangsit_prayurasakdi: "ﯼﺪﮐﺎﺳﺍﺭﻮﯾﺍﺮﭘ ﺖﯿﺴﮕﻧﺍﺭ"
+  SIA_luang_wichitwathakan: "ﻥﺎﮐﺎﺗﺍﻭﺖﯿﭽﯾﻭ ﮓﻧﺁﻮﻟ"
+  SIA_charun_rattanakun_seriroengrit: "ﺖﯾﺭﮓﻨﺋﻭﺭﯼﺮﺳ ﻥﻮﮐﺎﻧﺎﺗﺍﺭ ﻥﻭﺭﺎﭼ"
+  SIA_adul_aduldejajaras: "ﺱﺍﺭﺎﺟﺎﺟﺪﻟﻭﺩﺁ ﻝﻭﺩﺁ"
+  SIA_phichit_kriangsakphichit: "ﺖﯿﭽﯿﭘﮎﺎﺳﮓﻧﺁﯼﺮﮐ ﺖﯿﭽﯿﭘ"
+  SIA_luang_haansongkhram: "ﻡﺍﺮﮑﮕﻧﻮﺳﻥﺎﻫ ﮓﻧﺁﻮﻟ"
+  SIA_mangkorn_phromyothi: "ﯼﺎﺗﻮﯿﻣﻭﺮﭘ ﻥﺭﻮﮑﮕﻧﺎﻣ"
+  SIA_luang_chawengsaksongkhram: "ﻡﺍﺮﮑﮕﻧﻮﺳﮎﺎﺳﮓﻧﻭﺎﭼ ﮓﻧﺁﻮﻟ"
+  SIA_aditya_dibabha: "ﺎﻓﺎﺒﯾﺩ ﺎﯿﺘﯾﺩﺁ"
+  SIA_jira_wichitsongkhram: "ﻡﺍﺮﮑﮕﻧﻮﺳﺖﯿﭽﯾﻭ ﺍﺮﯿﺟ"
+  SIA_prince_subhasvasti: "ﯽﺘﺳﺍﻮﺳﺎﻬﺑﻮﺳ ﻩﺩﺍﺰﻫﺎﺷ"
+  SIA_prajadhipok: "ﮎﻮﭙﯾﺩﺎﺟﺍﺮﭘ"
+  SIA_rambai_barni: "ﯽﻧﺭﺎﺑ ﯼﺎﺒﻣﺍﺭ"
+  SIA_ananda_mahidol: "ﻝﻭﺪﯿﻫﺎﻣ ﺍﺪﻧﺎﻧﺁ"
+  SIA_bowardej: "ﺕﺩﺍﺭﻭﻮﺑ ﻩﺩﺍﺰﻫﺎﺷ"
+  SIA_josiah_crosby: "ﯽﺑﺯﺍﺮﮐ ﺎﯾﺍﺯﻮﺟ"
+  SIA_puey_ungpakorn: "ﻥﺭﻮﮐﺎﭘﮓﻧﻭﺍ ﯽﺋﻮﭘ"
+  SIA_seni_pramoj: "ﺝﻮﻣﺍﺮﭘ ﯽﻨﺳ"
+  SIA_prayoon_pamornmontri: "ﯼﺮﺘﻧﻮﻣﻥﺭﻮﻣﺎﭘ ﻥﻮﯾﺍﺮﭘ"
+  SIA_direk_jayanama: "ﺎﻣﺎﻧﺎﯾﺎﺟ ﮎﺮﯾﺩ"
+  SIA_phra_sitthi_ruang_dejpol: "ﻝﻮﭘﺝﺩ ﮓﻧﺁﻭﺭ ﯽﺘﯿﺳ ﺍﺮﭘ"
+  SIA_pao_pienlert_boripanyutakit: "ﺖﯿﮐﺎﺗﻮﯿﻧﺎﭘﯼﺭﻮﺑ ﺕﺮﻠﻨﯿﭘ ﻮﺋﺎﭘ"
+  SIA_sanguan_tularaksa: "ﺎﺴﮐﺍﺭﻻﻮﺗ ﻥﺁﻮﮕﻧﺎﺳ"
+  SIA_chao_phraya_sri_dharmathibhet: "ﺖﺒﯿﺗﺎﻣﺭﺍﺩ ﯼﺮﺳ"
+  SIA_vanich_pananont: "ﺖﻧﻮﻧﺎﻧﺎﭘ ﭻﯿﻧﺍﻭ"
+  SIA_manopakorn_nitithada: "ﺍﺩﺎﺘﯿﺘﯿﻧ ﻥﺭﻮﮐﺎﭘﻮﻧﺎﻣ"
+  SIA_damrong_rajanubhab: "ﺏﺎﺑﻮﻧﺎﺟﺍﺭ ﮓﻧﻭﺮﻣﺍﺩ"
+  SIA_paribatra_sukhumbandhu: "ﻭﺪﻧﺎﺒﻣﻮﺧﻮﺳ ﺍﺮﺗﺎﺒﯾﺭﺎﭘ"
+  SIA_wan_waithayakon: "ﻥﻮﮐﺎﯾﺎﺘﯾﺍﻭ ﻥﺍﻭ"
+  SIA_vilas_osathanondh: "ﺪﻧﻮﻧﺎﺗﺎﺳﻭﺍ ﺱﻼﯾﻭ"
+  SIA_dhani_nivat: "ﺕﺍﻮﯿﻧ ﯽﻧﺍﺩ"
+  SIA_chamkat_phalangkun: "ﻥﻮﮑﮕﻧﻻﺎﭘ ﺕﺎﮑﻣﺎﭼ"
+  SIA_phra_bisal_sukhumvit: "ﺖﯾﻭﻡﻮﺧﻮﺳ ﻝﺎﺴﯿﺑ ﺍﺮﭘ"
+  SIA_kukrit_pramoj: "ﺝﻮﻣﺍﺮﭘ ﺖﯾﺮﮐﻮﮐ"
+  SIA_khuang_aphaiwong: "ﮓﻧﻭﻮﯾﺎﭘﺁ ﮓﻧﺁﻮﺧ"
+  SIA_tiang_sirikhan: "ﻥﺎﺨﯾﺮﯿﺳ ﮓﻧﺎﯿﺗ"
+  SIA_phin_choonhavan: "ﻥﺍﻭﺎﻫﻥﻮﭼ ﻦﯿﭘ"
+  SIA_sindh_kamalanavin: "ﻦﯾﻭﺎﻧﻻﺎﻣﺎﮐ ﺪﻨﯿﺳ"
+  SIA_prayoon_yuthasastrkosol: "ﻝﻮﺳﻮﮐﺮﺘﺳﺎﺷﺎﺗﻮﯾ ﻥﻮﯾﺍﺮﭘ"
+  SIA_luang_subhachalasai: "ﯼﺎﺳﻻﺎﭼﺎﻬﺑﻮﺳ ﮓﻧﺁﻮﻟ"
+  SIA_kuang_abhayavongsa: "ﮓﻧﻭﻮﯾﺎﭘﺁ ﮓﻧﺁﻮﺧ"
+  ###################
+  #### Australia ####
+  ###################
+
+  AST_joseph_lyons: "ﺰﻧﻮﯿﻟ ﻑﺯﻮﺟ"
+  AST_billy_hughes: "ﺯﻮﯿﻫ ﯽﻠﯿﺑ"
+  AST_jack_miles: "ﺰﻠﯾﺎﻣ ﮏﺟ"
+  AST_fred_paterson: "ﻥﻮﺳﺮﺘﭘ ﺩﺮﻓ"
+  AST_percy_stephensen: "ﻦﺴﻨﻔﺘﺳﺍ .ﺭﺁ .ﯽﭘ"
+  AST_adela_walsh: "ﺶﻟﺍﻭ ﺖﺳﺮﻬﮑﻨﭘ ﻻﺩﺁ"
+  AST_essington_lewis: "ﺲﯿﺋﻮﻟ ﻥﻮﺘﮕﻨﯿﺳﺍ"
+  AST_jacob_vouza: "ﺍﺯﻭﻭ ﺏﻮﮑﯿﺟ"
+  AST_geoffrey_street: "ﺖﯾﺮﺘﺳﺍ ﯼﺮﻔﺟ"
+  AST_florence_v._mckenzie: "ﯼﺰﻨﮑﻣ .ﯼﻭ ﺲﻧﺭﻮﻠﻓ"
+  AST_eric_l._lloyd: "ﺪﯾﻮﻟ .ﻝﺍ ﮏﯾﺭﺍ"
+  AST_jack_lang: "ﮓﻧﻻ ﮏﺟ"
+  AST_dorothy_tangney: "ﯽﻨﮕﻧﺎﺗ ﯽﺗﻭﺭﻭﺩ"
+  AST_arthur_fadden: "ﻥﺩﺎﻓ ﺭﻮﺗﺭﺁ"
+  AST_james_scullin: "ﻦﯿﻟﻮﮑﺳﺍ ﺰﻤﯿﺟ"
+  AST_maurice_blackburn: "ﻥﺮﺑﮏﻠﺑ ﺲﯾﺭﻮﻣ"
+  AST_alexander_rud_mills: "ﺰﻠﯿﻣ ﺩﻭﺭ ﺭﺪﻧﺎﺴﮑﻟﺍ"
+  AST_rex_ingamells: "ﺰﻠﻣﺎﮕﻨﯾﺍ ﺲﮐﺭ"
+  AST_clare_stevenson: "ﻥﻮﺴﻧﻮﯿﺘﺳﺍ ﺮﻠﮐ"
+  AST_gordon_bennett: "ﺖﻨﺑ ﻥﻭﺩﺭﻮﮔ"
+  AST_kenneth_eather: "ﺮﺘﯾﺍ ﺖﻨﮐ"
+  AST_edward_milford: "ﺩﺭﻮﻔﻠﯿﻣ ﺩﺭﺍﻭﺩﺍ"
+  AST_herbert_lloyd: "ﺪﯾﻮﻟ ﺕﺮﺑﺮﻫ"
+  AST_stanley_savige: "ﺞﯾﻭﺎﺳ ﯽﻠﻨﺘﺳﺍ"
+  AST_ivan_dougherty: "ﯽﺗﺮﮔﻭﺩ ﻥﺍﻮﯾﺍ"
+  AST_frank_berryman: "ﻦﻤﯾﺮﺑ ﮏﻧﺍﺮﻓ"
+  AST_george_wootten: "ﻦﺗﻭﻭ ﺝﺭﻮﺟ"
+  AST_gwynydd_meredith: "ﺖﯾﺪﯾﺮﻣ ﺪﯿﻨﯾﻮﮔ"
+  AST_reginald_saunders: "ﺯﺭﺪﻧﺎﺳ ﺪﻟﺎﻨﯿﺟﺭ"
+  AST_joseph_burnett: "ﺖﻧﺮﺑ ﻑﺯﻮﺟ"
+  AST_eric_feldt: "ﺖﻠﻓ ﮏﯾﺭﺍ"
+  AST_james_mcmanus: "ﺱﻮﻨﻣﮏﻣ ﺰﻤﯿﺟ"
+  AST_leighton_bracegirdle: "ﻝِﺩﺮﯿﮔﺲﯾﺮﺑ ﻥﻮﺘﯿﻟ"
+  AST_brudenell_white: "ﺖﯾﺍﻭ ﻞﻧﺩﻭﺮﺑ"
+  AST_percival_mcneil: "ﻞﯿﻧﮏﻣ ﻝﺍﻮﯿﺳﺮﭘ"
+  AST_guy_royle: "ﻞﯾﻭﺭ ﯼﺎﮔ"
+  AST_george_jones: "ﺰﻧﻮﺟ ﺝﺭﻮﺟ"
+  AST_stanley_goble: "ﻞﺑﻮﮔ ﯽﻠﻨﺘﺳﺍ"
+  AST_george_mackinolty: "ﯽﺘﻟﻮﻨﯿﮑﻣ ﺝﺭﻮﺟ"
+  AST_james_cannan: "ﻥﺎﻨﮐ ﺰﻤﯿﺟ"
+  AST_peter_jeffrey: "ﯼﺮﻔﺟ ﺮﺘﯿﭘ"
+  AST_mark_oliphant: "ﺖﻧﺎﻔﯿﻟﻭﺍ ﮎﺭﺎﻣ"
+  AST_jack_piddington: "ﻥﻮﺘﮕﻨﯾﺪﯿﭘ ﮏﺟ"
+  AST_lawrence_wackett: "ﺖﮐﺍﻭ ﺲﻧﺭﻻ"
+
+  AST_uap_advisor_tt: ".ﺖﺳﺍ §YU.A.P§! ﯽﻧﻮﻨﮐ ﻢﮐﺎﺣ ﺏﺰﺣ"
+  AST_alp_advisor_tt: ".ﺖﺳﺍ §YA.L.P§! ﯽﻧﻮﻨﮐ ﻢﮐﺎﺣ ﺏﺰﺣ"
+
+  ###################
+  ### New Zealand ###
+  ###################
+
+  NZL_bob_semple: "ﻞﭙﻤﺳ ﺏﺎﺑ"
+  NZL_leslie_lefeaux: "ﻮﻓﻮﻟ ﯽﻠﺴﻟ"
+  NZL_thomas_leech: "ﭻﯿﻟ ﺱﺎﻣﻮﺗ"
+  NZL_william_polson: "ﻥﻮﺴﻠﭘ ﻡﺎﯿﻠﯾﻭ"
+  NZL_alexander_galbraith: "ﺚﯾﺮﺒﻟﺎﮔ ﺭﺪﻧﺎﺴﮑﻟﺍ"
+  NZL_john_a_lee: "ﯽﻟ .ﯼﺍ ﻥﺎﺟ"
+  NZL_bernard_ashwin: "ﻦﯾﻮﺷﺍ ﺩﺭﺎﻧﺮﺑ"
+  NZL_vic_wilcox: "ﺲﮐﺎﮑﻠﯾﻭ ﮏﯾﻭ"
+
+  ################################
+  ### Historical Ship Captains ###
+  ################################
+
+  GER_gunther_prien: "ﻦﯾﺮﭘ ﺮﺘﻧﻮﮔ"
+  USA_slade_cutter: "ﺮﺗﺎﮐ ﺪﯿﻠﺳﺍ"
+  ENG_frederic_john_walker: "ﺮﮐﺍﻭ ﻥﺎﺟ ﮏﯾﺭﺩﺮﻓ"
+  ITA_salvatore_todaro: "ﻭﺭﺍﺩﻮﺗ ﻩﺭﻮﺗﺍﻮﻟﺎﺳ"
+  JAP_kosaku_aruga: "ﺎﮔﻭﺭﺁ ﻮﮐﺎﺳﻮﮐ"
+  SOV_ivan_travkin: "ﻦﯿﮐﻭﺍﺮﺗ ﻥﺍﻮﯾﺍ"
+  AST_hector_waller: "ﺮﻟﺍﻭ ﺭﻮﺘﮑﻫ"
+  FRA_raymond_fenard: "ﺭﺎﻨﻓ ﻥﻮﻣﺭ"
+

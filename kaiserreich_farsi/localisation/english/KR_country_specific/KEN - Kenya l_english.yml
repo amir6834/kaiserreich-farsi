@@ -1,0 +1,24 @@
+﻿l_english:
+
+### KEN: Kenya
+ KEN: "ﺎﯿﻨﮐ"
+ KEN_ADJ: "ﻥﺎﯿﻨﮐ"
+ KEN_DEF: "ﺎﯿﻨﮐ"
+
+ KEN_KIK: "ﻮﯾﻮﮑﯿﮐ ﻦﯿﻣﺯﺮﺳ"
+ KEN_KIK_ADJ: "ﻮﯾﻮﮑﯿﮐ"
+ KEN_KIK_DEF: "ﻮﯾﻮﮑﯿﮐ ﻦﯿﻣﺯﺮﺳ"
+
+ ### Characters ###
+ KEN_Stanley_Mathenge: "ﻪﮕﻨﻬﺗﺎﻣ ﯽﻠﻨﺘﺳﺍ"
+ KEN_stanley_mathenge_leader_desc: "§Lﻥﺎﻤﻟﺁ ﯼﺰﮐﺮﻣ ﯼﺎﻘﯾﺮﻓﺁ ،ﺎﯿﻨﮐ ،ﺎﮕﯿﻫﺎﻣ ﺭﺩ ،1919§! §Y:ﺪﻟﻮﺘﻣ§!"
+ KEN_Thomas_Cholmondeley: "ﺮﻣﻻﺩ ﻡﺎﺗ"
+ KEN_thomas_cholmondeley_leader_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﺮﺷﺎﮑﻧﻻ ،ﻥﻮﺘﮕﻨﯿﺘﯾﻭ ﺭﺩ ،1900 ﺕﻭﺍ 19§! §Y:ﺪﻟﻮﺘﻣ§!"
+ KEN_Philip_Euen_Mitchell: "ﻞﭽﯿﻣ ﻦﺋﻮﯾ ﭗﯿﻠﯿﻓ"
+ KEN_philip_euen_mitchell_leader_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﻥﺪﻨﻟ ﺭﺩ ،1890 ﻪﻣ 1§! §Y:ﺪﻟﻮﺘﻣ§!"
+ KEN_Jomo_Kenyatta: "ﺎﺗﺎﯿﻨﮐ ﻮﻣﻮﺟ"
+ KEN_jomo_kenyatta_leader_desc: "§Lﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﺍﺪﻨﮕﻧ ﺭﺩ ،1897§! §Y:ﺪﻟﻮﺘﻣ§!"
+ KEN_Harry_Thuku: "ﻮﮐﻮﺗ ﯼﺮﻫ"
+ KEN_harry_thuku_leader_desc: "§Lﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﻮﺒﻣﺎﯿﮐ ﺭﺩ ،1895§! §Y:ﺪﻟﻮﺘﻣ§!"
+ KEN_Ewart_Grogan: "ﻥﺎﮔﻭﺮﮔ ﺕﺎﮑﺳﺍ ﺕﺭﺍﻭﺍ"
+ KEN_ewart_grogan_leader_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﻥﺪﻨﻟ ﺭﺩ ،1874 ﺮﺒﻣﺎﺳﺩ 12§! §Y:ﺪﻟﻮﺘﻣ§!"

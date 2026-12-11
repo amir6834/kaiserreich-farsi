@@ -1,0 +1,62 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#missing line breaks
+ EFFECT_ADD_VP: ".$PROVINCE|H$ ﻪﺑ ﺍﺭ $VALUE|H$£victory_points£\n.ﺪﯿﻨﮐ ﻪﻓﺎﺿﺍ "
+ EFFECT_SUBTRACT_VP: ".$PROVINCE|H$ ﺯﺍ ﺍﺭ $VALUE|H$£victory_points£\n.ﺪﯿﻨﮐ ﻢﮐ "
+ EFFECT_SET_VP: ".$VALUE|H$£victory_points ﯼﻭﺭ ﺍﺭ $PROVINCE|H$ ﯼﺯﻭﺮﯿﭘ ﺕﺍﺯﺎﯿﺘﻣﺍ\n.ﺪﯿﻨﮐ ﻢﯿﻈﻨﺗ "
+
+#changed to British spelling
+ EFFECT_EVERY_NEIGHBOR_STATE_STARTS: "ﻪﯾﺎﺴﻤﻫ ﺖﻟﺎﯾﺍ ﺮﻫ"
+ EFFECT_EVERY_NEIGHBOR_COUNTRY_STARTS: "ﻪﯾﺎﺴﻤﻫ ﺭﻮﺸﮐ ﺮﻫ"
+
+#rewritten for clarity
+ EFFECT_ADD_CLAIM_BY: ".ﺪﻨﮐﯽﻣ ﺍﺪﯿﭘ ﺎﻋﺩﺍ ﺖﻟﺎﯾﺍ ﺮﺑ $TAG$$COUNTRY|H$@"
+ EFFECT_REMOVE_CLAIM_BY: ".ﺪﻫﺩﯽﻣ ﺖﺳﺩ ﺯﺍ ﺍﺭ ﺖﻟﺎﯾﺍ ﺮﺑ ﺩﻮﺧ ﯼﺎﻋﺩﺍ $TAG$$COUNTRY|H$@"
+
+#changed to British spelling
+ EFFECT_DEMILITARIZED_ZONE: ".ﺩﻮﺷﯽﻣ ﻞﯾﺪﺒﺗ ﯽﻣﺎﻈﻧﺮﯿﻏ ﻪﻘﻄﻨﻣ ﻪﺑ"
+ EFFECT_NOT_DEMILITARIZED_ZONE: ".ﺩﻮﺑ ﺪﻫﺍﻮﺨﻧ ﯽﻣﺎﻈﻧﺮﯿﻏ ﻪﻘﻄﻨﻣ ﺮﮕﯾﺩ"
+ EFFECT_CHANGE_LAW_mobilization_laws: ".ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺍﺭ ($DESC$) ﻪﮐ ﺪﯿﻫﺩ ﺮﯿﯿﻐﺗ '$NAME|Y$' ﻪﺑ ﺍﺭ ﺞﯿﺴﺑ ﻥﻮﻧﺎﻗ"
+
+#removed references to character owner country
+ EFFECT_RETIRE_CHARACTER: "$NAME|H$ ﯽﮕﺘﺴﺸﻧﺯﺎﺑ"
+ EFFECT_CONTEXT_LEADER: "$LEADER|H$"
+
+#missing line breaks
+ EFFECT_CREATE_UNIT: ".$OWNER|H$ ﺪﺣﺍﻭ ﺩﺎﺠﯾﺍ\n"
+ EFFECT_CREATE_UNIT_LOCATION: ".$STATE|H$ ﺭﺩ $OWNER|H$ ﺪﺣﺍﻭ ﺩﺎﺠﯾﺍ\n"
+ EFFECT_CREATE_UNIT_WITH_COUNT: ".$OWNER|H$ ﺮﮑﺸﻟ $COUNT|H$ ﺩﺎﺠﯾﺍ\n"
+ EFFECT_CREATE_UNIT_LOCATION_WITH_COUNT: ".$STATE|H$ ﺭﺩ $OWNER|H$ ﺮﮑﺸﻟ $COUNT|H$ ﺩﺎﺠﯾﺍ\n"
+
+#shortened tooltip
+ EFFECT_SET_STATE_CATEGORY: ".ﺩﻮﺷﯽﻣ ﻞﯾﺪﺒﺗ $CATEGORY|Y$ ﻪﺑ ﺖﻟﺎﯾﺍ"
+ EFFECT_SET_LEADER_NATIONALITY: "ﺩﺪﻧﻮﯿﭘﯽﻣ $COUNTRYDEF|Y$ ﻪﺑ"
+
+#added texticon
+ EFFECT_UNLOCK_DECISION: "£decision_icon_small $NAME|H$$EFFECT$ :ﻢﯿﻤﺼﺗ ﻥﺩﺮﮐ ﺯﺎﺑ"
+ EFFECT_UNLOCK_DECISION_CATEGORY: ".$NAME|H$ ﻢﯿﻤﺼﺗ £decision_icon_small ﻥﺩﺮﮐ ﺯﺎﺑ"
+
+#rewritten to use the same pattern as EFFECT_UNLOCK_DECISION
+ EFFECT_ACTIVATE_TARGETED_DECISION: "£decision_icon_small $NAME|H$ :ﻢﯿﻤﺼﺗ ﻥﺩﺮﮐ ﻝﺎﻌﻓ"
+ EFFECT_REMOVE_TARGETED_DECISION: "£decision_icon_small $NAME|H$ :ﻢﯿﻤﺼﺗ ﻥﺩﺮﮐ ﻝﺎﻌﻓﺮﯿﻏ"
+
+#missing line breaks
+ EFFECT_ADD_DYMAMIC_MODIFIER: ":ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ $NAME|H$ ﻥﺩﻭﺰﻓﺍ\n$DESC$\n"
+ EFFECT_ADD_DYMAMIC_MODIFIER_WITH_DAYS: ":ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ (ﺯﻭﺭ $NAME|H$ ($NUM|H$ ﻥﺩﻭﺰﻓﺍ\n$DESC$\n"
+ EFFECT_REMOVE_DYMAMIC_MODIFIER: ":ﺩﺮﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ $NAME|H$ ﻑﺬﺣ\n$DESC$\n"
+ EFFECT_SET_COLLABORATION: "$TARGET|H$: $VALUE|+%0$ ﺭﺩ ﯼﺭﺎﮑﻤﻫ ﻢﯿﻈﻨﺗ\n"
+ EFFECT_ADD_COLLABORATION: "$TARGET|H$: $VALUE|+%0$ ﺭﺩ ﯼﺭﺎﮑﻤﻫ ﺶﯾﺍﺰﻓﺍ\n"
+ EFFECT_REMOVE_COLLABORATION: "$TARGET|H$: $VALUE|-%0$ ﺭﺩ ﯼﺭﺎﮑﻤﻫ ﺶﻫﺎﮐ\n"
+
+#changed to British spelling
+ EFFECT_INIT_RESISTANCE_BY_COUNTRY: "$COUNTRY|H$ ﻂﺳﻮﺗ ﺖﻣﻭﺎﻘﻣ ﺖﯿﻟﺎﻌﻓ ﺯﺎﻏﺁ\n"
+ EFFECT_INIT_RESISTANCE: "ﺖﻣﻭﺎﻘﻣ ﺖﯿﻟﺎﻌﻓ ﺯﺎﻏﺁ"
+
+#edited for clarity
+ CHANGE_DIV_TEMPLATE_EFFECT: "ﺪﻫﺩﯽﻣ ﺖﯿﻌﺿﻭ ﺮﯿﯿﻐﺗ $TEMPLATE|H$ ﺐﻟﺎﻗ ﻪﺑ ﺮﮑﺸﻟ"
+
+#changed to British spelling
+ EFFECT_SET_UNIT_ORGANIZATION: "$VAL|H%$ ﯼﻭﺭ ﺪﺣﺍﻭ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻢﯿﻈﻨﺗ"

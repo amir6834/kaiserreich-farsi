@@ -1,0 +1,72 @@
+﻿l_english:
+
+### Aliases ###
+ GTM: "ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﺭﺍﺩﻩﺭﺎﺟﺍ"
+ MSN: "ﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ ﺭﺍﺩﻩﺭﺎﺟﺍ"
+ SAM: "ﺎﻧﺎﻣﺎﺳ ﺭﺍﺩﻩﺭﺎﺟﺍ"
+
+### Ideas ###
+ holds_leases_idea: "ﮏﭼﻮﮐ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﯼﺍﺭﺍﺩ"
+ holds_leases_idea_desc: "ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﯽﮑﭼﻮﮐ ﺎﻣﺍ ﻢﻬﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﯾ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ\n.ﻢﯿﺘﺴﻫ ﺎﻬﻧﺁ ﮏﻟﺎﻣ ﺎﻤﯿﻘﺘﺴﻣ ﺎﯾ ﻢﯾﺍﻩﺩﺮﮐ ﻩﺭﺎﺟﺍ ﻥﺎﻬﺟ"
+ holds_leases_idea_modifier_tooltip: "[gitmo_active][mole_active][samana_active]"
+
+ gitmo_lease_idea: "ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﻩﺭﺎﺟﺍ"
+ gitmo_lease_idea_desc: "ﻪﺑ ﺍﺭ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﻢﻬﻣ ﯽﯾﺎﯾﺭﺩ ﻩﺎﮕﯾﺎﭘ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ\n.ﻢﯾﺍﻩﺩﺍﺩ ﻩﺭﺎﺟﺍ §Y[GTM.GetNameWithFlag]§!\n\nﯽﺸﺨﺑ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﺑﻮﮐ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ ﻥﺎﯾﺮﺟ ﺭﺩ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ\nﻝﺎﻐﺷﺍ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﻂﺳﻮﺗ ﺎﮑﯾﺮﻣﺁ ﻭ ﺎﯿﻧﺎﭙﺳﺍ ﺮﺗﮒﺭﺰﺑ ﮓﻨﺟ ﺯﺍ\nﺞﯿﻠﺧ ﺮﺑ ﺎﮑﯾﺮﻣﺁ ﻝﺮﺘﻨﮐ ،ﻥﺁ ﺯﺍ ﺲﭘ ﯼﺎﻫﻪﻫﺩ ﻭ ﺎﻫﻝﺎﺳ ﺭﺩ .ﺪﺷ\nﻩﺎﮕﯾﺎﭘ ﻭ ﺪﺷ ﺪﯿﯾﺄﺗ ﺍﺩﺪﺠﻣ ﺎﺑﻮﮐ ﯽﻤﺳﺍ ﺖﯿﻤﮐﺎﺣ ﺖﺤﺗ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ\nﺲﮐ ﺮﻫ .ﺖﻓﺎﯾ ﻪﻌﺳﻮﺗ ﯼﺮﯿﮕﻤﺸﭼ ﺭﻮﻃ ﻪﺑ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﯽﯾﺎﯾﺭﺩ\nﯽﺗﺭﺪﻗ ﻪﭼ ﻭ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﻪﭼ ،ﺪﻨﮐ ﻝﺮﺘﻨﮐ ﺍﺭ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ\nﺪﻫﺍﻮﺧ ﺪﻨﻣﻩﺮﻬﺑ ﯼﺮﯿﮕﻤﺸﭼ ﯼﺎﯾﺍﺰﻣ ﺯﺍ ﺎﻤﻠﺴﻣ ،ﺮﮕﯾﺩ ﯽﺘﺴﯿﻟﺎﯾﺮﭙﻣﺍ\n.ﺪﺷ"
+ mole_lease_idea: "ﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ ﻩﺭﺎﺟﺍ"
+ mole_lease_idea_desc: "ﻩﺭﺎﺟﺍ §Y[MSN.GetNameWithFlag]§! ﻪﺑ ﺍﺭ ﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ ﯽﻠﺣﺎﺳ ﺮﻬﺷ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ\n.ﻢﯾﺍﻩﺩﺍﺩ\n\nﻪﺑ ،ﺩﻮﺑ ﯽﮑﭼﻮﮐ ﯽﻠﺣﺎﺳ ﺮﻬﺷ ﺮﺧﺍﻭﺍ ﻦﯿﻤﻫ ﺎﺗ ﻪﮐ ﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ\nﯽﯾﺎﯾﺭﺩ ﻩﺎﮕﺘﺴﯾﺍ ﮏﯾ ﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﻝﺎﺣ ﺭﺩ ﺎﻨﺌﻤﻄﻣ ﺎﻣﺍ ﯽﻣﺍﺭﺁ\n.ﺖﺳﺍ ﯽﮑﯾﺩﺰﻧ ﻥﺎﻤﻫ ﺭﺩ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﺎﺑ ﺖﺑﺎﻗﺭ ﯼﺍﺮﺑ"
+ samana_lease_idea: "ﺎﻧﺎﻣﺎﺳ ﻩﺭﺎﺟﺍ"
+ samana_lease_idea_desc: "ﻪﺑ ﺍﺭ ﺎﻧﺎﻣﺎﺳ ﻩﺩ ﺍﺭﺎﺑﺭﺎﺑ ﺎﺘﻧﺎﺳ ﯽﻠﺣﺎﺳ ﺮﻬﺷ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺎﻣ\n.ﻢﯾﺍﻩﺩﺍﺩ ﻩﺭﺎﺟﺍ §Y[SAM.GetNameWithFlag]§!\n\nﻪﺟﻮﺗ ﺩﺭﻮﻣ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺯﺍ ﺶﯿﭘ ﻪﮐ ﺎﻧﺎﻣﺎﺳ\nﯼﺎﻫﺕﺭﺪﻗ ﻢﺸﭼ ﺭﺩ ﯽﺒﺴﻧ ﯽﻣﺎﻨﻤﮔ ﺎﻫﻪﻫﺩ ﺯﺍ ﺲﭘ ،ﺩﻮﺑ ﺎﻫﯽﯾﺎﮑﯾﺮﻣﺁ\nﯼﺍﺮﺑ ﯽﺒﻄﻗ ﻪﺑ ﻥﺪﺷ ﻞﯾﺪﺒﺗ ﻝﺎﺣ ﺭﺩ ﺖﻋﺮﺳ ﻪﺑ ﻥﻮﻨﮐﺍ ،ﯽﺟﺭﺎﺧ\n.ﺖﺳﺍ [SAM.GetAdjective] ﯼﺎﻫﻥﺎﮔﻭﺎﻧ"
+
+### Dynamic Loc ###
+ gitmo_active_yes: "§Yﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ§!\n[?0.05|+=%] §W:ﻑﺪﻫ ﺭﻮﺸﮐ ﺯﺍ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺖﻌﻨﺻ (§!§Y[820.owner.GetNameWithFlag]§!§W)§!"
+ mole_active_yes: "\n§Yﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ§!\n[?0.02|+=%] §W:ﻑﺪﻫ ﺭﻮﺸﮐ ﺯﺍ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺖﻌﻨﺻ (§!§Y[318.owner.GetNameWithFlag]§!§W)§!"
+ samana_active_yes: "\n§Yﺎﻧﺎﻣﺎﺳ§!\n[?0.02|+=%] §W:ﻑﺪﻫ ﺭﻮﺸﮐ ﺯﺍ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺖﻌﻨﺻ (§!§Y[319.owner.GetNameWithFlag]§!§W)§!"
+
+ treatyport_whichisit_gitmo: "ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ"
+ treatyport_whichisit_mole: "ﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ"
+ treatyport_whichisit_samana: "ﺎﻧﺎﻣﺎﺳ"
+ treatyport_whichisit_multiple: "ﯼﺍﻩﺭﺎﺟﺍ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺪﻨﭼ"
+ treatyport_whichisit2_gitmo: "ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ"
+ treatyport_whichisit2_mole: "ﺱﻼﮑﯿﻧ ﻦﺳ ﻝﻮﻣ"
+ treatyport_whichisit2_samana: "ﺎﻧﺎﻣﺎﺳ"
+
+### Tooltips ###
+ gitmo_ended_tt: "§Yﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﻩﺭﺎﺟﺍ§! ﻑﺬﺣ\n§W:ﺮﺛﺆﻣ ﺮﯿﯿﻐﺗ§!\n§R٪-5.00§!§W :ﻑﺪﻫ ﺭﻮﺸﮐ ﺯﺍ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺖﻌﻨﺻ (§!§Y[820.owner.GetNameWithFlag]§!§W)§!"
+ gitmo_ended2_tt: "§Yﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﻩﺭﺎﺟﺍ§! ﻑﺬﺣ\n§W:ﺮﺛﺆﻣ ﺮﯿﯿﻐﺗ§!\n§G٪-5.00§!§W :ﻑﺪﻫ ﺭﻮﺸﮐ ﻪﺑ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺖﻌﻨﺻ (§!§Y[PREV.GetNameWithFlag]§!§W)§!"
+
+### Events ###
+ treaty_territory_events.1.t: "[treatyport_whichisit] ﻑﺮﺼﺗ"
+ treaty_territory_events.1.d: "ﻡﺍﺪﻗﺍ [treatyport_whichisit] ﻝﺮﺘﻨﮐ ﯼﺍﺮﺑ ﻪﻠﺻﺎﻓﻼﺑ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ،ﮓﻨﺟ ﻉﻭﺮﺷ ﺎﺑ\n.ﺪﻧﺪﻣﺁ ﻥﻭﺮﯿﺑ ﺯﻭﺮﯿﭘ ﻩﺎﺗﻮﮐ ﯼﺮﯿﮔﺭﺩ ﮏﯾ ﺯﺍ ﺲﭘ ﻭ ﺪﻧﺩﺮﮐ"
+ treaty_territory_events.1.a: "!ﺖﺳﺍ ﻩﺪﺷ ﻪﭼﺭﺎﭙﮑﯾ ﻩﺭﺎﺑﻭﺩ ﺖﻠﻣ"
+
+ treaty_territory_events.2.t: "ﺪﻧﺪﺷ ﻑﺮﺼﺗ ﮏﭼﻮﮐ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+ treaty_territory_events.2.d: ".ﺪﻧﺍﻩﺪﺷ ﻑﺮﺼﺗ ﺎﻣ ﮏﭼﻮﮐ ﯽﻨﯿﻣﺯﺮﺳ ﯼﺎﻫﯽﯾﺍﺭﺍﺩ ،ﮓﻨﺟ ﻉﻭﺮﺷ ﺎﺑ\nﺎﺑ .ﺪﻧﺍﻩﺪﺷ ﻪﯿﻠﺨﺗ ﺎﻣ ﻞﻨﺳﺮﭘ ﻭ ﻩﺪﺷ ﻩﺭﺎﭘ ﻪﻃﻮﺑﺮﻣ ﺕﺍﺪﻫﺎﻌﻣ\n.ﻢﯾﺮﯿﮕﺑ ﺲﭘ ﺍﺭ ﺎﻬﻧﺁ ﺪﯾﺎﺷ ،ﮓﻨﺟ ﻦﯾﺍ ﺭﺩ ﯼﺯﻭﺮﯿﭘ"
+ treaty_territory_events.2.a: ".ﺖﻓﺮﮔ ﻢﯿﻫﺍﻮﺧ ﺲﭘ ﺍﺭ ﺎﻬﻧﺁ ﯼﺩﻭﺯ ﻪﺑ"
+
+ treaty_territory_events.3.t: "[treatyport_whichisit2] ﻑﺮﺼﺗ"
+ treaty_territory_events.3.d: "ﺖﺷﻮﻧﺮﺳ .ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [treatyport_whichisit2] ﺭﺩ ﺯﺎﯿﺘﻣﺍ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﺺﺨﺸﻣ ﮓﻨﺟ ﻥﺎﯾﺎﭘ ﺎﺑ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ"
+ treaty_territory_events.3.a: ".ﮏﭼﻮﮐ ﯼﺯﻭﺮﯿﭘ"
+
+ treaty_territory_events.4.t: "[treatyport_whichisit2] ﻑﺮﺼﺗ"
+ treaty_territory_events.4.d: "ﻞﻗﺍﺪﺣ .ﺪﻧﺍﻪﺘﺴﮑﺷ ﻢﻫﺭﺩ [treatyport_whichisit2] ﺭﺩ ﺍﺭ ﺎﻣ ﺮﻘﺘﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ [FROM.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ\n.ﺩﺭﺍﺩ ﺭﺍﺮﻗ ﻦﻤﺷﺩ ﺖﺳﺩ ﺭﺩ [treatyport_whichisit2] ،ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ"
+ treaty_territory_events.4.a: ".ﺖﻓﺮﮔ ﻢﯿﻫﺍﻮﺧ ﺲﭘ ﺍﺭ ﻥﺁ ﯼﺩﻭﺯ ﻪﺑ"
+
+ treaty_territory_events.5.t: "[treatyport_whichisit2] ﺖﺸﮔﺯﺎﺑ"
+ treaty_territory_events.5.d: "ﻩﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯽﺟﺭﺎﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ،[treatyport_whichisit2] ﯼﺮﯿﮔﺲﭘﺯﺎﺑ ﺎﺑ\n.ﺖﺳﺍ ﻩﺪﺷ"
+ treaty_territory_events.5.a: ".ﻩﻭﺪﻧﺍ ﻭ ﯼﺩﺎﺷ ﺎﺑ ﻡﺃﻮﺗ ﯼﺍﻪﻈﺤﻟ"
+
+ treaty_territory_events.6.t: "[treatyport_whichisit2] ﺖﺸﮔﺯﺎﺑ"
+ treaty_territory_events.6.d: ".ﺖﺳﺍ ﯽﺗﺎﯿﻠﻤﻋ ﺮﮕﯾﺩ ﺭﺎﺑ ﻭ ﻪﺘﺸﮔﺯﺎﺑ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ [treatyport_whichisit2]"
+ treaty_territory_events.6.a: "!ﺍﺭﻮﻫ"
+
+ treaty_territory_events.7.t: "[treatyport_whichisit2] ﻩﺭﺎﺟﺍ ﻮﻐﻟ"
+ treaty_territory_events.7.d: "ﯽﻧﻮﻨﮐ ﺖﯿﻌﺿﻭ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﻓﺮﮔﺲﭘ [treatyport_whichisit2]\nﻪﺑ ﻦﯿﻣﺯﺮﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺎﺟ ﻪﺑ ،ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻢﮐﺎﺣ ﺎﺑ ﮓﻨﺟ\nﻩﺪﺷ ﻪﻤﯿﻤﺿ ﻩﺭﺎﺑﻭﺩ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ،ﯽﺟﺭﺎﺧ ﻝﺮﺘﻨﮐ\n.ﺖﺳﺍ"
+ treaty_territory_events.7.a: ".ﻢﯾﻮﺷ ﺯﻭﺮﯿﭘ ﮒﺭﺰﺑ ﮓﻨﺟ ﻦﯾﺍ ﺭﺩ ﻪﮐ ﺪﺷﺎﺑ"
+
+ treaty_territory_events.8.t: "[treatyport_whichisit2] ﻩﺭﺎﺟﺍ ﻮﻐﻟ"
+ treaty_territory_events.8.d: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﻡﻼﻋﺍ [treatyport_whichisit2] ﺮﺑ ﺍﺭ ﺎﻣ ﻩﺭﺎﺟﺍ ﻮﻐﻟ [FROM.GetName]"
+ treaty_territory_events.8.a: ".ﺖﻓﺮﮔ ﻢﯿﻫﺍﻮﺧ ﺲﭘ ﺍﺭ ﻥﺁ"
+
+ treaty_territory_events.9.t: "[treatyport_whichisit2] ﺯﺎﯿﺘﻣﺍ ﻥﺎﯾﺎﭘ"
+ treaty_territory_events.9.d: "ﻪﺑ ﺪﻬﻌﺘﻣ ﺮﮕﯾﺩ ﺎﻣ ،ﻦﻤﺷﺩ ﯼﺎﻫﻭﺮﯿﻧ ﺮﺑﺍﺮﺑ ﺭﺩ [FROM.GetNameDef] ﻁﻮﻘﺳ ﺎﺑ\nﺎﻬﻧﺁ ﻑﺮﺼﺗ ﯼﺍﺮﺑ ﻞﺒﻗ ﺯﺍ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ - ﻢﯿﺘﺴﯿﻧ ﺕﺍﺯﺎﯿﺘﻣﺍ\n.ﺪﻧﺍﻩﺪﺷ ﻞﻤﻋ ﺩﺭﺍﻭ"
+ treaty_territory_events.9.a: ".ﮏﭼﻮﮐ ﯼﺯﻭﺮﯿﭘ"

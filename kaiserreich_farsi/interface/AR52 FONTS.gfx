@@ -1,0 +1,170 @@
+bitmapfonts = {
+	
+	bitmapfont = {
+		name = "DroidKufi_16" ##COLOR IS WHITE
+		path = "gfx/fonts/DroidKufi"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "DroidKufi_16_black" ##COLOR IS BLACK
+		path = "gfx/fonts/DroidKufi"
+		color = 0xff000000
+	}
+
+	bitmapfont = {
+		name = "SegoeUI_18_bold"
+		path = "gfx/fonts/SegoeUI_18_bold"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "SegoeUI_18_bold_black"
+		path = "gfx/fonts/SegoeUI_18_bold"
+		color = 0xff000000
+	}
+
+	bitmapfont = {
+		name = "SegoeUI_22"
+		path = "gfx/fonts/SegoeUI_22"
+		color = 0xffffffff	
+	}
+	
+	bitmapfont = {
+		name = "SegoeUI_22_black"
+		path = "gfx/fonts/SegoeUI_22"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "SegoeUI_36"
+		path = "gfx/fonts/SegoeUI_36"
+		color = 0xffffffff	
+	}
+	
+	bitmapfont = {
+		name = "SegoeUI_36_black"
+		path = "gfx/fonts/SegoeUI_36"
+		color = 0xff000000	
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_13"
+		path = "gfx/fonts/KacstOne_13"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_13_black"
+		path = "gfx/fonts/KacstOne_13"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_14"
+		path = "gfx/fonts/KacstOne_14"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_14_black"
+		path = "gfx/fonts/KacstOne_14"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_15"
+		path = "gfx/fonts/KacstOne_15"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_15_black"
+		path = "gfx/fonts/KacstOne_15"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_16"
+		path = "gfx/fonts/KacstOne_16"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_16_black"
+		path = "gfx/fonts/KacstOne_16"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_28"
+		path = "gfx/fonts/KacstOne_28"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_28_black"
+		path = "gfx/fonts/KacstOne_28"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_30_bold"
+		path = "gfx/fonts/KacstOne_30_bold"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_30_bold_black"
+		path = "gfx/fonts/KacstOne_30_bold"
+		color = 0xff000000
+	}
+
+	bitmapfont = {
+		name = "KacstOne_32"
+		path = "gfx/fonts/KacstOne_32"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_32_black"
+		path = "gfx/fonts/KacstOne_32"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_40_bold"
+		path = "gfx/fonts/KacstOne_40_bold"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_40_bold_black"
+		path = "gfx/fonts/KacstOne_40_bold"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_80"
+		path = "gfx/fonts/KacstOne_80"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_80_black"
+		path = "gfx/fonts/KacstOne_80"
+		color = 0xff000000
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_120"
+		path = "gfx/fonts/KacstOne_120"
+		color = 0xffffffff
+	}
+	
+	bitmapfont = {
+		name = "KacstOne_120_black"
+		path = "gfx/fonts/KacstOne_120"
+		color = 0xff000000
+	}
+}

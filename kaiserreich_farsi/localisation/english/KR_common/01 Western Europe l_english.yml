@@ -1,0 +1,36 @@
+﻿l_english:
+
+ BRI: "ﯽﻧﺎﺘﯾﺮﺑ"
+ BRI_ADJ: "ﻥﻮﺗﺮﺑ"
+ BRI_DEF: "ﯽﻧﺎﺘﯾﺮﺑ"
+
+ BRI_totalist: "ﯽﻧﺎﺘﯾﺮﺑ ﻥﻮﻤﮐ"
+ BRI_totalist_DEF: "ﯽﻧﺎﺘﯾﺮﺑ ﻥﻮﻤﮐ"
+ BRI_syndicalist: "ﯽﻧﺎﺘﯾﺮﺑ ﻥﻮﻤﮐ"
+ BRI_syndicalist_DEF: "ﯽﻧﺎﺘﯾﺮﺑ ﻥﻮﻤﮐ"
+ BRI_radical_socialist: "ﯽﻧﺎﺘﯾﺮﺑ ﻥﻮﻤﮐ"
+ BRI_radical_socialist_DEF: "ﯽﻧﺎﺘﯾﺮﺑ ﻥﻮﻤﮐ"
+
+ LIL: "ﻥﻮﻟﺍﻭ ﺭﺪﻧﻼﻓ"
+ LIL_ADJ: "ﺁﻮﻠﯿﻟ"
+ LIL_DEF: "ﻥﻮﻟﺍﻭ ﺭﺪﻧﻼﻓ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ"
+
+ LIL_authoritarian_democrat_party: "ﯼﺭﺍﺩﺍ ﻥﻮﯿﺴﯿﻤﮐ"
+ LIL_authoritarian_democrat_party_long: "ﺭﺪﻧﻼﻓ-ﯽﻧﻮﻟﺍﻭ ﯼﺭﺍﺩﺍ ﻥﻮﯿﺴﯿﻤﮐ"
+
+ LIL_social_democrat_party: "$LIL_authoritarian_democrat_party$"
+ LIL_social_democrat_party_long: "$LIL_authoritarian_democrat_party_long$"
+ LIL_social_liberal_party: "$LIL_authoritarian_democrat_party$"
+ LIL_social_liberal_party_long: "$LIL_authoritarian_democrat_party_long$"
+ LIL_market_liberal_party: "$LIL_authoritarian_democrat_party$"
+ LIL_market_liberal_party_long: "$LIL_authoritarian_democrat_party_long$"
+ LIL_social_conservative_party: "$LIL_authoritarian_democrat_party$"
+ LIL_social_conservative_party_long: "$LIL_authoritarian_democrat_party_long$"
+ LIL_paternal_autocrat_party: "$LIL_authoritarian_democrat_party$"
+ LIL_paternal_autocrat_party_long: "$LIL_authoritarian_democrat_party_long$"
+ LIL_national_populist_party: "$LIL_authoritarian_democrat_party$"
+ LIL_national_populist_party_long: "$LIL_authoritarian_democrat_party_long$"
+
+ GLC: "ﺎﯿﺴﯿﻟﺎﮔ"
+ GLC_ADJ: "ﯽﺴﯿﻟﺎﮔ"
+ GLC_DEF: "ﺎﯿﺴﯿﻟﺎﮔ"

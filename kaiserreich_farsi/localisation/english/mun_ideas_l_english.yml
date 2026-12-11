@@ -1,0 +1,281 @@
+﻿l_english:
+
+##CZECHOSLOVAKIA##
+
+#Army Spirits
+CZE_legacy_of_the_czechoslovak_legion_army_spirit: "ﻥﻮﯾﮋﻟ ﺙﺍﺮﯿﻣ"
+
+#CZE Concerns
+CZE_national_bank_of_czechoslovakia: "NBCS"
+CZE_national_bank_of_czechoslovakia_desc: ".ﺖﺳﺍ «ﯽﮐﺍﻮﻠﺴﮑﭼ ﯽﻠﻣ ﮏﻧﺎﺑ» ِﺖﺷﻮﻧﻪﺗﻮﮐ »،NBCS»"
+CZE_bata_corporation: "ﺎﺗﺎﺑ ﺖﮐﺮﺷ"
+CZE_bata_corporation_tt: ":ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﺍﺭ ﺮﯾﺯ ﺩﺭﺍﻮﻣ ﻪﮐ ،§Y$CZE_bata_corporation$§!\nﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﻥﺎﮕﯾ ﺶﻫﻭﮋﭘ ﺖﻋﺮﺳ: §G+5%§!\n§Y$armor_research$§!: §R-5%§!\n$consumer_goods_conglomerate$\n§Y$infantry_equipment$§!:\n   $production_cost_tt$ [?-5|%%-]\n§Y$support_equipment$§!\n   $production_cost_tt$ [?-5|%%-]\n:§Yﯽﺘﻌﻨﺻ ﻩﺎﮕﻨﺑ ﻥﺍﻮﻨﻋ ﻪﺑ ﺖﯿﻟﺎﻌﻓ ﻥﺎﻣﺯ ﺭﺩ§!\n§Y[75.GetName]§Y ﺭﺩ ۳|£resources_strip§!۶§! ﺪﯿﻟﻮﺗ ﻥﺩﻭﺰﻓﺍ   "
+consumer_goods_conglomerate: "ﯽﻓﺮﺼﻣ ﯼﺎﻫﻻﺎﮐ ﯼﺍﻪﺷﻮﺧ ﺖﮐﺮﺷ"
+energy_supply_company_zse: "$energy_supply_company$"
+generic_effect_on_selection_tt: ":§Yﺏﺎﺨﺘﻧﺍ ﺯﺍ ﺲﭘ ﺕﺍﺮﺛﺍ§!"
+CZE_muller_and_kapsa: "ﺎﺴﭘﺎﮐ ﻭ ﺮﻟﻮﻣ"
+CZE_walter_co: "ﺮﺘﻟﺍﻭ ﺖﮐﺮﺷ"
+CZE_skoda_plzen_tank_destroyer: "ﻥﺰﻠﭘ-ﯽﻫﺭﺯ ﺍﺩﻮﮑﺷﺍ"
+CZE_walter_co_desc: "ﺯﺍ ﻪﮐ ﺖﺳﺍ ﯽﻫﺎﺗﻮﮐ ﻭ ﯽﻤﺳﺭﺮﯿﻏ ﻡﺎﻧ ،ﺮﺘﻟﺍﻭ ﺖﮐﺮﺷ\nﺖﮐﺮﺷ» :ﺖﺳﺍ ﻩﺪﺷ ﺱﺎﺒﺘﻗﺍ ﺖﮐﺮﺷ ﻞﯾﻮﻃ ﻭ ﻞﻣﺎﮐ ﻥﺍﻮﻨﻋ\nﻭ ﯼﺯﺎﺳﻭﺭﺩﻮﺧ ﮥﻧﺎﺧﺭﺎﮐ ،ﺮﺘﻟﺍﻭ ﯽﻣﺎﻬﺳ\n».ﺎﻤﯿﭘﺍﻮﻫ ﺭﻮﺗﻮﻣ"
+CZE_zse: "ﺎﻧﺭﺍﺮﺘﮑﻟﺍ ﺎﮑﺴﻧﻭﻮﻠﺳﻭﺩﺎﭘﺍﺯ"
+CZE_apollo: "ﻮﻟﻮﭘﺁ"
+CZE_trinec_ironworks: "ﺲﺘﻨﯾﺮﺗ ﻦﻫﺁ ﻊﯾﺎﻨﺻ"
+CZE_anglo_czechoslovak_bank: "ﮒﺍﺮﭘ ﻭ ﯽﮐﺍﻮﻠﺴﮑﭼ-ﻮﻠﮕﻧﺁ ﺕﺍﺭﺎﺒﺘﻋﺍ ﮏﻧﺎﺑ"
+CZE_anglo_czechoslovak_bank_desc: "ﺭﺩ ﺮﻘﺘﺴﻣ ﮏﻧﺎﺑ ﻪﺳ ﻡﺎﻏﺩﺍ ﻞﺻﺎﺣ ﯽﻟﺎﻣ ﺩﺎﻬﻧ ﻦﯾﺍ\nﮏﻧﺎﺑ ﻦﯿﻣﻭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻭ ﺖﺳﺍ ۱۹۳۰ ﻝﺎﺳ ﺭﺩ ﮒﺍﺮﭘ\n.ﺩﻭﺭﯽﻣ ﺭﺎﻤﺷ ﻪﺑ ﺭﻮﺸﮐ ﮒﺭﺰﺑ"
+CZE_praga_aviation: "$CZE_praga_aviation_organization$"
+
+#Dynamic Modifiers National Spritits
+CZE_ceskoslovenska_armada_dynamic_modifier: "ﯽﮐﺍﻮﻠﺴﮑﭼ ﺶﺗﺭﺍ"
+CZE_ceskoslovenska_armada_dynamic_modifier_desc: "ﺶﺗﺭﺍ ﺭﺩ ﮏﭼ ﯼﺎﻫﻥﺎﮕﯾ ﺮﺘﺴﮐﺎﺧ ﺯﺍ ﯽﮐﺍﻮﻠﺴﮑﭼ ﺶﺗﺭﺍ\nﯽﮐﺍﻮﻠﺴﮑﭼ ﻥﻮﯾﮋﻟ ﻥﺍﺯﺎﺑﺮﺳﻪﻨﻬﮐ ﻭ ﻥﺎﺘﺳﺭﺎﺠﻣ-ﺶﯾﺮﺗﺍ\nﮤﺭﺍﺩﺍ ﮤﻮﺤﻧ ﺮﺑ ﺯﻮﻨﻫ ﻭﺩ ﺮﻫ ﺙﺍﺮﯿﻣ .ﺪﺷ ﻩﺩﺎﻬﻧ ﺎﻨﺑ\n.ﺖﺳﺍ ﺭﺍﺬﮔﺮﯿﺛﺄﺗ ﺶﺗﺭﺍ" 
+CZE_ceskoslovenske_letectvo_dynamic_modifier: "ﯽﮐﺍﻮﻠﺴﮑﭼ ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ"
+CZE_ceskoslovenske_letectvo_dynamic_modifier_desc: "ﺎﻣﺍ ،ﺪﻨﺷﺎﺒﻧ ﻩﺩﺎﻣﺁ ﻪﺸﯿﻤﻫ ﺎﻫﺎﻤﯿﭘﺍﻮﻫ ﺪﯾﺎﺷ\nﺕﺍﺪﯾﺪﻬﺗ ﺩﻮﺟﻭ ﺎﺑ .ﺪﻧﺍﻩﺩﺎﻣﺁ ﻩﺭﺍﻮﻤﻫ ﺎﻣ ﻥﺎﻧﺎﺒﻠﺧ\nﯼﺎﯾﺭﺩ ﺍﺭ ﻥﺎﻤﺳﺁ ﺪﯾﺎﺑ ﺎﻣ ،ﻮﺳ ﺮﻫ ﺯﺍ ﯽﻟﺎﻤﺘﺣﺍ ﯽﯾﺍﻮﻫ\nﺮﻔﻧ ﻪﺳ ﮤﺯﺍﺪﻧﺍ ﻪﺑ ﺪﯾﺎﺑ ﻥﺎﻧﺎﺒﻠﺧ ﮏﺗﮏﺗ .ﻢﯾﺯﺎﺳ ﺩﻮﺧ\n.ﺪﻨﯾﺁ ﺭﺎﻤﺷ ﻪﺑ"
+CZE_a_divided_nation_dynamic_modifier: "ﻩﺩﺯﻪﻗﺮﻔﺗ ﺖﻠﻣ" 
+CZE_a_divided_nation_dynamic_modifier_desc: "ﻥﺍﻮﻨﻋ ﻪﺑ ﯼﺰﮐﺮﻣ ﯼﺎﭘﻭﺭﺍ ﺭﺩ [CZE.GetAdjective] ﺭﻮﺸﮐ\nﺶﯾﺎﻫﺯﺮﻣ ﻥﻭﺭﺩ ﻥﺎﻨﮐﺎﺳ ﯽﻣﺎﻤﺗ ﺯﺍ ﻪﮐ ﺍﺮﮔﺕﺮﺜﮐ ﯼﺭﻮﺸﮐ\nﺎﺑ .ﺩﻮﺑ ﻩﺩﺎﺘﺴﯾﺍ ﺭﺍﻮﺘﺳﺍ ﻭ ﻪﻧﺎﮕﯾ ،ﺩﺮﮐﯽﻣ ﺖﻈﻓﺎﺤﻣ\n.ﺖﺧﺎﺳ ﻥﻮﮔﺮﮔﺩ ﺍﺭ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ﮒﺭﺰﺑ ﺩﻮﮐﺭ ،ﻝﺎﺣ ﻦﯾﺍ\nﻭ ﺎﻫﻪﻨﯿﮐ ﺎﺗ ﺪﺷ ﺐﺒﺳ ﯼﺩﺎﺼﺘﻗﺍ ﯼﺎﻫﯼﺭﺍﻮﺷﺩ\nﻪﯿﻠﻋ ﺭﻮﺸﮐ ﻥﻭﺭﺩ ﻥﻮﮔﺎﻧﻮﮔ ﯼﺎﻫﺶﺒﻨﺟ ﯼﺎﻫﯽﺘﯾﺎﺿﺭﺎﻧ\nﺖﻠﻣ ﻥﻮﻨﮐﺍ ﺎﻫﯽﺘﯾﺎﺿﺭﺎﻧ ﻦﯾﺍ .ﺩﻮﺷ ﻪﺘﺷﺎﺒﻧﺍ ﺖﻣﻮﮑﺣ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻖﯿﻤﻋ ﯼﺍﻪﻗﺮﻔﺗ ﺭﺎﭼﺩ ﺍﺭ"
+CZE_skoda_works_dynamic_modifier: "ﺍﺩﻮﮑﺷﺍ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+CZE_skoda_works_dynamic_modifier_desc: "ﻭ ﺯﺎﺳﻭﺖﺧﺎﺳ ،ﺪﯿﻟﻮﺗ ﯼﺎﻫﺶﺨﺑ ﺍﺩﻮﮑﺷﺍ ﺖﮐﺮﺷ\nﻦﯿﮕﻨﺳ ﻊﯾﺎﻨﺻ ﯼﺎﻫﻩﺯﻮﺣ ﯽﻣﺎﻤﺗ ﺭﺩ ﺍﺭ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ\nﻥﻭﺭﺩ ﺭﺩ ﻥﺁ ﺫﻮﻔﻧ ﮥﻨﻣﺍﺩ .ﺩﺮﯿﮔﯽﻣ ﺮﺑ ﺭﺩ ﺎﻣ\n.ﺪﺳﺎﻨﺷﯽﻤﻧ ﯼﺯﺮﻣ ﻭ ﺪﺣ ﻥﺎﻤﯾﺎﻫﺯﺮﻣ"
+CZE_ceskoslovenske_alecne_lodstvo_dynamic_modifier: "ﯽﮐﺍﻮﻠﺴﮑﭼ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ"
+
+#Dynamic State Modifiers
+CZE_sudetenland_german_state_modifier: "ﺪﻨﻠﻨﺗﺩﻮﺳ ﺭﺩ ﯽﺒﻠﻃﯽﯾﺍﺪﺟ"
+CZE_sudetenland_german_state_modifier_desc: "ﻊﯾﺎﻨﺻ ﺮﯿﮔﻥﺎﺒﯾﺮﮔ ﺮﯿﺧﺍ ﯼﺩﺎﺼﺘﻗﺍ ﯼﺎﻫﯼﺭﺍﻮﺷﺩ\nﻥﺎﻨﮐﺎﺳ ﺎﺗ ﻩﺪﺷ ﺐﺒﺳ ﺮﻣﺍ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﺷ ﺪﻨﻠﻨﺗﺩﻮﺳ\nﺮﺼﻘﻣ ﺍﺭ [ROOT.getname] ﺖﻟﻭﺩ ،ﻪﻘﻄﻨﻣ ﻦﯾﺍ\n.ﺪﻨﻧﺍﺪﺑ ﺩﻮﺧ ﺮﯿﺧﺍ ﯼﺎﻫﯼﺯﻭﺭﻩﺮﯿﺗ"
+CZE_tesinko_polish_state_modifier: "ﺎﻫﯽﻧﺎﺘﺴﻬﻟ ﯽﺒﻠﻃﯽﯾﺍﺪﺟ"
+CZE_czech_state_modifier: "ﮏﭼ ﺮﻫﺎﻣ ﻥﺍﺮﮔﺭﺎﮐ ﺩﻮﺒﻤﮐ"
+CZE_czech_state_modifier_desc: "ﯽﻨﯿﮕﻨﺳ ﺭﺎﺸﻓ ،ﻢﺘﺴﯿﺑ ﻥﺮﻗ ﺏﺎﺘﺷﺮﭘ ﯼﺩﺎﺼﺘﻗﺍ ﮥﻌﺳﻮﺗ\nﺮﭘ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺭﺍﻭ ﮏﭼ ﺯﺭﻭﺎﺸﮐ ًﺎﺗﺪﻤﻋ ﺖﯿﻌﻤﺟ ﺮﺑ\nﺺﺼﺨﺘﻣ ﻭ ﺮﻫﺎﻣ ﺭﺎﮐ ﯼﻭﺮﯿﻧ ﺎﺑ ﯽﻠﻐﺷ ﯼﺎﻫﻩﺎﮕﯾﺎﺟ ﻥﺩﺮﮐ\nﯽﯾﺎﻫﺵﻼﺗ ﺪﯾﺎﺑ .ﺖﺳﺍ ﺭﺍﻮﺷﺩ ﮏﭼ ﻥﺍﺮﮔﺭﺎﮐ ﻥﺎﯿﻣ ﺯﺍ\nﯼﺎﻫﺯﺎﯿﻧ ﯼﺍﺮﺑ ﮏﭼ ﻥﺍﻮﺟ ﻥﺍﺪﻧﻭﺮﻬﺷ ﺎﺗ ﺩﺮﯿﮔ ﺕﺭﻮﺻ\n.ﺪﻧﻮﺷ ﻩﺩﺎﻣﺁ ﻥﺭﺪﻣ ﺩﺎﺼﺘﻗﺍ ﮏﯾ ﺮﯿﻐﺘﻣ"
+CZE_slovakia_state_modifier: "ﻥﺯﺍﻮﺘﻣﺎﻧ ﯼﺩﺎﺼﺘﻗﺍ ﮥﻌﺳﻮﺗ"
+CZE_hungarian_state_modifier: "ﺎﻫﺭﺎﺠﻣ ﯽﺒﻠﻃﯽﯾﺍﺪﺟ"
+CZE_ukrainian_state_modifier: "ﻥﺯﺍﻮﺘﻣﺎﻧ ﯼﺩﺎﺼﺘﻗﺍ ﮥﻌﺳﻮﺗ"
+CZE_economic_investment_in_state_modifier: "ﯼﺩﺎﺼﺘﻗﺍ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﯼﺎﻫﺵﻼﺗ"
+CZE_central_bohemia_modifier: "ﯼﺰﮐﺮﻣ ﻢﻫﻮﺑ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ"
+CZE_balance_industrial_development: "ﻥﺯﺍﻮﺘﻣ ﯽﺘﻌﻨﺻ ﮥﻌﺳﻮﺗ"
+CZE_industrial_subsidies: "ﯽﺘﻌﻨﺻ ﯼﺎﻫﻪﻧﺍﺭﺎﯾ"
+CZE_czech_state_mines: "ﮏﭼ ﯽﺘﻟﻭﺩ ﻥﺩﺎﻌﻣ"
+CZE_merged_consumer_good_plants: "ﯽﻓﺮﺼﻣ ﯼﺎﻫﻻﺎﮐ ﮤﺪﺷﻡﺎﻏﺩﺍ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ"
+CZE_river_monitor_fleet: "ﯼﺍﻪﻧﺎﺧﺩﻭﺭ ﯼﺎﻫﺭﻮﺘﯿﻧﺎﻣ ﻥﺎﮔﻭﺎﻧ"
+CZE_enemy_intelligence_collaborators: "ﻦﻤﺷﺩ ﯽﺗﺎﻋﻼﻃﺍ ﻥﺍﺭﺎﮑﻤﻫ"
+CZE_enemy_intelligence_collaborators_no_lar: "ﻦﻤﺷﺩ ﯽﺗﺎﻋﻼﻃﺍ ﻥﺍﺭﺎﮑﻤﻫ"
+CZE_first_sudetenland_fortification_program: "ﺪﻨﻠﻨﺗﺩﻮﺳ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﮥﻣﺎﻧﺮﺑ ﻦﯿﺘﺴﺨﻧ"
+CZE_first_sudetenland_fortification_program_GD: "ﺪﻨﻠﻨﺗﺩﻮﺳ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﮥﻣﺎﻧﺮﺑ ﻦﯿﺘﺴﺨﻧ"
+CZE_sudetenland_paramilitaries_modifier: "ﺪﻨﻠﻨﺗﺩﻮﺳ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺖﯿﻟﺎﻌﻓ"
+CZE_sudetenland_paramilitaries_modifier_desc: "ﻝﺎﺣ ﺭﺩ ﺪﻨﻠﻨﺗﺩﻮﺳ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻭ ﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ\nﻒﯿﻌﻀﺗ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺭﺩ ﺍﺭ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻊﺿﺍﻮﻣ ﺮﺿﺎﺣ\nﻪﻠﻤﺣ ﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ ﻪﺑ ﻝﺎﻌﻓ ﻞﮑﺷ ﻪﺑ ﻥﺎﻧﺁ .ﺪﻨﻨﮐﯽﻣ\n.ﺪﻨﻨﮐﯽﻣ ﯼﺭﺎﮑﻤﻫ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﺎﺑ ﻭ ﻩﺩﺮﺑ"
+CZE_nationalist_protests: "ﻥﺎﯾﺍﺮﮔﯽﻠﻣ ﺕﺎﺿﺍﺮﺘﻋﺍ"
+CZE_rut_comprise_agreement_modifier: "ﻦﯾﺍﺮﮐﻭﺍ-ﻮﺗﺎﭘﺭﺎﮐ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﮤﺪﻫﺎﻌﻣ" #Can't use [RUT.Getname] in the context this is used in
+CZE_improve_cross_border_rail_connections_modifier: "ﯼﺯﺮﻣﺍﺮﻓ ﯽﻠﯾﺭ ﻁﻮﻄﺧ ﺩﻮﺒﻬﺑ"
+
+#National Spirits
+CZE_taticek_of_czechoslovakia: "ﮏﯾﺭﺎﺳﺎﻣ ﮏﭽﯿﺗﺎﺗ"
+CZE_taticek_of_czechoslovakia_desc: "ﻪﺑ «ﮏﯾﺭﺎﺳﺎﻣ ﮏﭽﯿﺗﺎﺗ» ﺐﻠﻏﺍ ﻪﮐ ،ﮏﯾﺭﺎﺳﺎﻣ ﺵﺎﻣﻮﺗ\nﺯﺍ ،ﺩﻮﺷﯽﻣ ﻩﺪﯿﻣﺎﻧ (ﺖﻠﻣ) «ﯼﺎﺑﺎﺑ» ﺎﯾ «ﺭﺪﭘ» ﯼﺎﻨﻌﻣ\n.ﺖﺳﺍ ﻩﺩﻮﺑ ﺖﻠﻣ ﻦﯾﺍ ﯼﺎﻨﺑﮓﻨﺳ ﯽﮐﺍﻮﻠﺴﮑﭼ ﺲﯿﺳﺄﺗ ﻥﺎﻣﺯ\nﻭ ﻦﮑﻤﻣﺎﻧ ﺎﻫﻑﻼﺘﺋﺍ ﻞﯿﮑﺸﺗ ﻪﮐ ﯼﺭﺎﮔﺯﻭﺭ ﺭﺩ\n،ﺪﻧﺪﺷﯽﻣ ﻪﺘﺷﺍﺪﻨﭘ ﺭﻮﺒﻋﻞﺑﺎﻗﺮﯿﻏ ﯽﺳﺎﯿﺳ ﯼﺎﻫﺖﺴﺑﻦﺑ\nﺕﺍﺰﺠﻌﻣ ﻖﻠﺧ ﺎﺑ ﺖﺴﻧﺍﻮﺗ ﺎﻫﺭﺎﺑ ﻭ ﺎﻫﺭﺎﺑ ﮏﯾﺭﺎﺳﺎﻣ\n.ﺪﻧﺎﺳﺭ ﯼﺭﺎﯾ ﯽﮐﺍﻮﻠﺴﮑﭼ ﯽﮔﺪﻨﻟﺎﺑ ﻭ ﺖﯾﻮﻘﺗ ﻪﺑ ،ﯽﺳﺎﯿﺳ\nﻭ ﺎﻫﻩﺎﮔﺪﯾﺩ ﺰﯿﻧ ﯽﮕﺘﺴﺸﻧﺯﺎﺑ ﻥﺍﺭﻭﺩ ﺭﺩ ﯽﺘﺣ\nﻥﺍﻮﻨﻋ ﻪﺑ ﺮﺘﺸﯿﺑ ،ﯽﺳﺎﯿﺳ ﯼﺮﺒﻫﺭ ﻪﺑ ﻭﺍ ﺕﺍﺩﺎﻬﻨﺸﯿﭘ\n.ﻪﯿﺻﻮﺗ ﮏﯾ ًﺎﻓﺮﺻ ﺎﺗ ﺪﻧﻮﺷﯽﻣ ﯽﻘﻠﺗ ﺭﻮﺘﺳﺩ"
+CZE_industrialists_veto: "ﻥﺍﺮﮔﺖﻌﻨﺻ ﯼﻮﺗﻭ ﻖﺣ"
+CZE_industrialists_veto_desc: "،ﺪﻧﺭﺍﺩ ﺭﻮﺸﮐ ﺖﺳﺎﯿﺳ ﺭﺩ ﯼﺮﯿﮕﻤﺸﭼ ﺫﻮﻔﻧ ﻥﺍﺮﮔﺖﻌﻨﺻ\nﯼﺎﻫﺖﮐﺮﺷ ﻦﯾﺮﺗﮒﺭﺰﺑ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﺱﺃﺭ ﺭﺩ ﺍﺮﯾﺯ\n.ﺪﻧﺍﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ [CZE.GetNameDef] ﯼﺍﻪﺷﻮﺧ\nﻪﺑ ﻁﻮﺑﺮﻣ ﻞﺋﺎﺴﻣ ﺭﺩ ﻥﺍﻮﺗﯽﻤﻧ ﺍﺭ ﻥﺎﻧﺁ ﯼﺎﻫﯽﻧﺍﺮﮕﻧ\nﯼﺩﺎﺼﺘﻗﺍ ﺞﯿﺴﺑ ﻭ ﺖﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ ﯼﺩﺎﺼﺘﻗﺍ ﯼﺭﺍﺬﮔﺖﺳﺎﯿﺳ\nﺖﻣﻭﺎﻘﻣ ﻦﯾﺮﺗﻪﻧﺎﺘﺨﺳﺮﺳ ﻪﮐ ﺖﺳﺍ ﯽﺗﺎﻣﺍﺪﻗﺍ ﻪﻠﻤﺟ ﺯﺍ\n.ﺩﺍﺩ ﺪﻨﻫﺍﻮﺧ ﻥﺎﺸﻧ ﻥﺁ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ"
+CZE_agrarian_politics_1: "ﻥﺎﮕﺸﯿﭘﺖﻋﺍﺭﺯ ﯼﺎﻫﺖﺳﺎﯿﺳ"
+CZE_agrarian_politics_1_desc: "ﻭ ﻥﺍﺯﺭﻭﺎﺸﮐ ،ﻥﺎﻣﺭﻮﺸﮐ ﯽﺘﻌﻨﺻ ﺖﯿﻫﺎﻣ ﻢﻏﺭﯽﻠﻋ\nﺭﺩ ﯽﻬﺟﻮﺗ ﺭﻮﺧﺭﺩ ﯽﺳﺎﯿﺳ ﺫﻮﻔﻧ ﺯﺍ ﯽﯾﺎﺘﺳﻭﺭ ﻥﺎﻧﺎﻘﻫﺩ\nﯼﺎﻫﻩﺎﮔﺪﯾﺩ .ﺪﻧﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﺳﺎﯿﺳ ﺏﺍﺰﺣﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ\nﯼﺩﺎﺼﺘﻗﺍ ﯼﺭﺍﺬﮔﺖﺳﺎﯿﺳ ﺕﺎﻤﯿﻤﺼﺗ ﺮﺑ ًﺎﺒﻟﺎﻏ ﻥﺎﻧﺁ\nﺖﻓﺮﺸﯿﭘ ﻩﺍﺭ ﺮﺳ ﺮﺑ ﯽﮕﺸﯿﻤﻫ ﯽﻌﻧﺎﻣ ﻭ ﺩﺭﺍﺬﮔﯽﻣ ﺮﯿﺛﺄﺗ\n.ﺩﻭﺭﯽﻣ ﺭﺎﻤﺷ ﻪﺑ ﺮﺘﺸﯿﺑ ﯽﺘﻌﻨﺻ"
+CZE_directorate_of_fortification_works_no_gd_idea: "ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﺭﻮﻣﺍ ﻞﮐ ﮤﺭﺍﺩﺍ"
+CZE_directorate_of_fortification_works_no_gd_idea_desc: "ﻪﺘﺧﺎﻨﺷ ROP ﻡﺎﻧ ﺎﺑ ﺮﺘﺸﯿﺑ ﻪﮐ ،$CZE_directorate_of_fortification_works_no_gd_idea$ ﺩﺎﻬﻧ\nﺕﺎﻣﺍﺪﻗﺍ ﺮﺑ ﺕﺭﺎﻈﻧ ﻝﻮﺌﺴﻣ ﯽﺘﯾﺮﯾﺪﻣ ﺩﺎﻬﻧ ،ﺩﻮﺷﯽﻣ\n.ﺖﺳﺍ ﺭﻮﺸﮐ ﺭﺩ ﯼﺯﺎﺳﻡﺎﮑﺤﺘﺳﺍ"
+CZE_czech_corporatism: "ﯽﮑﭼ ﻢﺴﯿﺗﺍﺭﻮﭘﺭﻮﮐ"
+CZE_broken_shield: "ﻪﺘﺴﮑﺷ ﺮﭙﺳ"
+CZE_redirected_fortification_council_funds: "ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﯼﺍﺭﻮﺷ ﮥﺟﺩﻮﺑ ﺮﯿﺴﻣ ﺮﯿﯿﻐﺗ"
+CZE_army_readiness_1: "ﻩﺩﺎﻣﺁﺎﻧ ﺶﺗﺭﺍ"
+CZE_army_readiness_1_desc: "ﺮﺿﺎﺣ ﺕﺍﺰﯿﻬﺠﺗ ﻭ ﺕﺍﺮﻔﻧ ﻪﺑ ًﺎﻓﺮﺻ ﺶﺗﺭﺍ ﮏﯾ ﯽﮔﺩﺎﻣﺁ\nﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﻡﺎﮕﻨﻫ .ﺩﻮﺷﯽﻤﻧ ﻪﺻﻼﺧ ﺩﺮﺒﻧ ﻥﺍﺪﯿﻣ ﺭﺩ\nﯼﺭﺍﺩﺭﻮﺧﺮﺑ ﻭ ﺩﻮﺧ ﯼﺎﻫﯽﮔﺩﺎﻣﺁ ﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ ،ﺎﻫﺪﯾﺪﻬﺗ\nﯽﺗﺎﯿﺣ ﯽﺸﻘﻧ ﺭﻮﺸﮐ ﯽﺘﻌﻨﺻ ﻭ ﯽﺳﺎﯿﺳ ﻥﺍﺮﺒﻫﺭ ﺖﯾﺎﻤﺣ ﺯﺍ\nﯽﯾﺎﻧﺍﻮﺗ ﻭ ،ﺖﺳﺍ ﺰﯿﭼ ﮏﯾ ﻥﺪﯿﮕﻨﺟ ﺭﺍﺰﺑﺍ ﻦﺘﺷﺍﺩ .ﺩﺭﺍﺩ\n.ﺮﮕﯾﺩ ﯼﺰﯿﭼ ﺮﺛﺆﻣ ِﻥﺪﯿﮕﻨﺟ"
+CZE_army_readiness_3: "ﻩﺩﺎﻣﺁ ﺶﺗﺭﺍ"
+CZE_army_readiness_3_desc: "ﺮﺿﺎﺣ ﺕﺍﺰﯿﻬﺠﺗ ﻭ ﺕﺍﺮﻔﻧ ﻪﺑ ًﺎﻓﺮﺻ ﺶﺗﺭﺍ ﮏﯾ ﯽﮔﺩﺎﻣﺁ\nﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﻡﺎﮕﻨﻫ .ﺩﻮﺷﯽﻤﻧ ﻪﺻﻼﺧ ﺩﺮﺒﻧ ﻥﺍﺪﯿﻣ ﺭﺩ\nﯼﺭﺍﺩﺭﻮﺧﺮﺑ ﻭ ﺩﻮﺧ ﯼﺎﻫﯽﮔﺩﺎﻣﺁ ﺯﺍ ﻥﺎﻨﯿﻤﻃﺍ ،ﺎﻫﺪﯾﺪﻬﺗ\nﯽﺗﺎﯿﺣ ﯽﺸﻘﻧ ﺭﻮﺸﮐ ﯽﺘﻌﻨﺻ ﻭ ﯽﺳﺎﯿﺳ ﻥﺍﺮﺒﻫﺭ ﺖﯾﺎﻤﺣ ﺯﺍ\nﯽﯾﺎﻧﺍﻮﺗ ﻭ ،ﺖﺳﺍ ﺰﯿﭼ ﮏﯾ ﻥﺪﯿﮕﻨﺟ ﺭﺍﺰﺑﺍ ﻦﺘﺷﺍﺩ .ﺩﺭﺍﺩ\n.ﺮﮕﯾﺩ ﯼﺰﯿﭼ ﺮﺛﺆﻣ ِﻥﺪﯿﮕﻨﺟ"
+CZE_ready_for_anything_idea: "ﯼﺪﻣﺎﺸﯿﭘ ﺮﻫ ﯼﺍﺮﺑ ﻩﺩﺎﻣﺁ"
+CZE_sudeten_german_quandary: "ﺪﻨﻠﻨﺗﺩﻮﺳ ﻞﻀﻌﻣ"
+CZE_sudeten_german_quandary_desc: "ًﺎﻓﺮﺻ ﺪﻨﻠﻨﺗﺩﻮﺳ ﻥﺎﻨﮐﺎﺳ ﺖﯾﺮﺜﮐﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﯽﻧﻮﻨﮐ ﺖﻣﻮﮑﺣ ﺏﻮﭼﺭﺎﭼ ﺭﺩ ﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻥﺎﻫﺍﻮﺧ\nﻭ ﻦﺗﺩﻮﺳ ﯽﺳﺎﯿﺳ ﺏﺍﺰﺣﺍ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ،ﺪﻨﺘﺴﻫ\nﯼﺍﺮﺑ ﯽﻧﺎﻤﻟﺁ ﺭﻮﺸﮐ ﮏﯾ ﺵﻼﺗ ﺕﺭﻮﺻ ﺭﺩ ﻥﺎﺸﻧﺍﺭﺍﺩﺍﻮﻫ\nﺖﻋﺮﺳﻪﺑ ﺪﻨﻧﺍﻮﺗﯽﻣ ،ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺯﺍ ﯽﺸﺨﺑ ﺮﻫ ﻕﺎﺤﻟﺍ\n.ﺪﻧﻮﺷ ﻞﯾﺪﺒﺗ ﻢﺠﻨﭘ ﻥﻮﺘﺳ ﻪﺑ"
+CZE_sudeten_german_quandary_modifier_tt: ":§Yﻝﺎﻌﻓﺮﯿﻏ ﺮﺛﺍ§!\n،§Y[AUS.GetNonIdeologyName][AUS.GetFlag]§! ﺮﮔﺍ\nﺮﻫ ﺎﯾ ،§Y[GER.GetNonIdeologyName][GER.GetFlag]§!\n،ﺎﻣ ﺎﺑ ﺯﺮﻣﻢﻫ ﺮﮕﯾﺩ §Yﯽﻧﺎﻤﻟﺁ ﺭﻮﺸﮐ§![BAY.GetFlag]\nﺭﺩ ،ﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺎﯾ ﺪﻨﮐ ﻪﯿﺟﻮﺗ §Rﯽﮕﻨﺟ ﻑﺪﻫ§! ﺎﻣ ﻪﯿﻠﻋ\nﺎﯾ §Y[972.GetName]§Y ،§![69.GetName]§! ﻪﮐ ﯽﻟﺎﺣ\n:ﺪﺷﺎﺑ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ §Y[74.GetName]§!\n):§Yﺪﻨﻠﻨﺗﺩﻮﺳ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺕﻻﺎﯾﺍ ﻡﺎﻤﺗ§!) - \nﺍﺭ ﺕﺍﺯﺎﯿﺘﻣﺍ ﻦﯾﺍ ﻪﮐ §Y$CZE_sudetenland_paramilitaries_modifier$§! ﻥﺩﻭﺰﻓﺍ\n:ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ\n       $MODIFIER_LOCAL_INTEL_TO_ENEMIES$: §R+10%§!\n       $MODIFIERS_ARMY_CORE_DEFENCE_FACTOR$: §R-10.0%§!\n       $modifier_state_repair_speed_bunker_factor$: §R-10.00%§!\n\nﺪﻫﺩ ﺥﺭ ﺪﻧﺍﻮﺗﯽﻣ ﺭﺎﺑ ﮏﯾ ﺎﻬﻨﺗ §Yﺮﺛﺍ§! ﻦﯾﺍ - "
+CZE_sudeten_challenge: "ﻦﺗﺩﻮﺳ ﺶﻟﺎﭼ"
+CZE_sudeten_challenge_desc: "ﻦﯾﺍ ﺭﺩ ﺪﻨﻠﻨﺗﺩﻮﺳ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺮﯿﺧﺍ ﯼﺎﻫﺖﯿﻟﺎﻌﻓ\nﻦﯾﺍ ﻪﺑ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﮥﻌﻣﺎﺟ ﺭﺩ ﺍﺭ ﯼﺭﺎﯿﺴﺑ ،ﻪﻘﻄﻨﻣ\nﻪﯿﻠﻋ ﯽﻧﻮﻨﮐ ﯽﻤﺟﺎﻬﺗ ﺕﺎﻣﺍﺪﻗﺍ ﻪﮐ ﺖﺳﺍ ﻩﺪﻧﺎﺳﺭ ﺭﻭﺎﺑ\nﻦﯾﺍ ﻑﻼﺧ ﻪﺑ ﻥﺎﯿﻧﺎﻬﺟ ﻥﺩﺮﮐ ﺪﻋﺎﻘﺘﻣ !ﺖﺳﺍ ﻪﺟﻮﻣ ﺎﻣ\n.ﺩﺮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﺯ ﻉﻮﺿﻮﻣ"
+CZE_sudeten_facde: "ﻦﺗﺩﻮﺳ ﺏﺎﻘﻧ"
+CZE_sudeten_facde_desc: "ﻥﻮﻨﮐﺍ ،ﯽﻠﺤﻣ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺯﺍ ﻥﺩﺮﮑﻧ ﺖﯾﺎﻤﺣ ﺎﺑ\n[CZE.getname] ﻪﯿﻠﻋ ﻥﺎﻤﺗﺎﻣﺍﺪﻗﺍ ﯼﺍﺮﺑ ﺎﻣ ﺕﺎﻬﯿﺟﻮﺗ\nﯽﯾﺎﻤﻧﺮﻫﺎﻇ ﮏﯾ ﻥﺍﻮﻨﻋﻪﺑ ﻥﺎﻬﺟ ﺮﺳﺍﺮﺳ ﺭﺩ\n.ﺩﻮﺷﯽﻣ ﯽﻘﻠﺗ"
+CZE_anti_rearmament_propaganda_idea: "$CZE_anti_rearmament_propaganda$" 
+CZE_anti_democratic_propaganda_idea: "$CZE_anti_democratic_propaganda$"
+CZE_revolutionary_brigades_idea: "ﯽﺑﻼﻘﻧﺍ ﯼﺎﻫﭗﯿﺗ"
+CZE_state_sponsored_recruitment_idea: "ﺖﻟﻭﺩ ﺖﯾﺎﻤﺣ ﺎﺑ ﻥﺎﺒﻠﻃﻭﺍﺩ ﺏﺬﺟ"
+CZE_trade_agreement: "[CZE.GetAdjective]-[ROOT.GetAdjective] ﯼﺭﺎﺠﺗ ﮥﻣﺎﻧﻖﻓﺍﻮﺗ"
+CZE_kickstart_rapid_rearmanent_aat_idea: "ﻊﯾﺮﺳ ﺩﺪﺠﻣ ﺢﯿﻠﺴﺗ"
+CZE_influx_of_industrial_funds: "ﯽﺘﻌﻨﺻ ﯼﺎﻫﻪﯾﺎﻣﺮﺳ ﻥﺪﺷ ﺮﯾﺯﺍﺮﺳ"
+CZE_devaluate_the_koruna_idea: "ﻥﻭﺮﮐ ﺵﺯﺭﺍ ﺶﻫﺎﮐ"
+CZE_the_freeway_project: "ﻩﺍﺮﮔﺭﺰﺑ ﮤﮊﻭﺮﭘ"
+CZE_double_tracking_efforts: "ﻦﻫﺁﻩﺍﺭ ﯼﺯﺎﺳﻪﻄﺧﻭﺩ ﺕﺎﻣﺍﺪﻗﺍ"
+CZE_railway_station_construction_effort: "ﻦﻫﺁﻩﺍﺭ ﯼﺎﻫﻩﺎﮕﺘﺴﯾﺍ ﺖﺧﺎﺳ ﺕﺎﻣﺍﺪﻗﺍ"
+CZE_religious_tolerance: "ﯽﺒﻫﺬﻣ ﯼﺍﺭﺍﺪﻣ"
+CZE_continue_industrial_relocation_schemes_idea: "ﻊﯾﺎﻨﺻ ﻡﻭﺍﺪﻣ ﻝﺎﻘﺘﻧﺍ"
+CZE_communist_officers_training: "ﯽﺳﺎﯿﺳ ﺵﺯﻮﻣﺁ"
+CZE_militarized_organizations: "ﻩﺪﺷﯽﻣﺎﻈﻧ ﯼﺎﻫﻦﻤﺠﻧﺍ"
+CZE_control_organizations: "ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﯼﻮﺴﻤﻫ ﯼﺎﻫﻞﮑﺸﺗ"
+CZE_bohemian_imperial_claims: "ﻢﻫﻮﺑ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺎﻫﺎﻋﺩﺍ"
+CZE_pro_rearmament_propaganda_idea: "$CZE_pro_rearmament_propaganda$"
+CZE_integration_efforts: "ﻡﺎﻏﺩﺍ ﺕﺎﻣﺍﺪﻗﺍ"
+CZE_working_with_exiles: "ﺎﻫﯼﺪﯿﻌﺒﺗ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+CZE_czech_state_oil: "ﮏﭼ ﯽﺘﻟﻭﺩ ﺖﻔﻧ"
+CZE_rural_education_efforts: "ﯽﯾﺎﺘﺳﻭﺭ ﺵﺯﻮﻣﺁ ﺕﺎﻣﺍﺪﻗﺍ"
+CZE_rural_education_efforts_modifier_tt: ":§Yﺩﻮﺷ ﻑﺬﺣ§Y §!ﯽﻠﻣ ﮥﯿﺣﻭﺭ§! ﻪﮐ ﯽﻣﺎﮕﻨﻫ\n.ﺶﻫﻭﮋﭘ ﻩﺎﮕﯾﺎﺟ §G1§! ﺖﻓﺎﯾﺭﺩ"
+CZE_vitkovice_mining_and_metallurgical_company: "ﻪﺴﺘﯾﻭﻮﮑﺘﯾﻭ ﯼﮊﺭﻮﻟﺎﺘﻣ ﻭ ﻥﺪﻌﻣ ﺖﮐﺮﺷ"
+CZE_joint_stock_schemes_idea_aat: "ﯽﻣﺎﻬﺳ ﯼﺎﻫﺖﮐﺮﺷ ﯼﺎﻫﺡﺮﻃ"
+CZE_joint_stock_schemes_idea_aat_desc: "ﻪﮐ ﺖﺳﺍ ﻝﻭﺍﺪﺘﻣ ﯽﺷﻭﺭ ﯽﻣﺎﻬﺳ ﯼﺎﻫﺖﮐﺮﺷ ﯼﺎﻫﺡﺮﻃ\nﺭﺩ ﺩﻮﺧ ﺪﺷﺭ ﻡﻭﺍﺪﺗ ﯼﺍﺮﺑ ﮏﭼ ﯼﺎﻫﺖﮐﺮﺷ ﺯﺍ ﯼﺭﺎﯿﺴﺑ\nﻥﺁ ﺯﺍ ﯽﻟﺎﻣ ﺎﯾ ﯽﺳﺎﯿﺳ ﯼﺎﻫﺎﻨﮕﻨﺗ ﺎﺑ ﻪﻬﺟﺍﻮﻣ\n.ﺪﻨﻨﮐﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ"
+CZE_powerhouse_of_europe_idea_desc: "$CZE_giant_of_central_europe_industry_desc$"
+CZE_national_defense_act_idea: "ﯽﻠﻣ ﻉﺎﻓﺩ ﻥﻮﻧﺎﻗ"
+CZE_mobilize_the_reserves_idea: "ﻩﺮﯿﺧﺫ ﯼﺎﻫﺮﮑﺸﻟ ﺞﯿﺴﺑ"
+CZE_rapid_response_divisions_idea: "ﻊﯾﺮﺳ ﺶﻨﮐﺍﻭ ﯼﺎﻫﺮﮑﺸﻟ"
+CZE_military_aeronautical_institute_idea: "ﯽﻣﺎﻈﻧ ﯼﺩﺭﻮﻧﺍﻮﻫ ﮥﺴﺳﺆﻣ"
+CZE_aristocratic_support: "ﻑﺍﺮﺷﺍ ﺖﯾﺎﻤﺣ"
+CZE_nationalized_key_industries: "ﻩﺪﺷﯽﻠﻣ ﯼﺪﯿﻠﮐ ﻊﯾﺎﻨﺻ"
+CZE_widespread_nationalization: "ﻩﺩﺮﺘﺴﮔ ﯼﺯﺎﺳﯽﻠﻣ"
+CZE_secret_police: "ﺭﻮﺸﮐ ﺖﯿﻨﻣﺍ ﮤﺭﺍﺩﺍ"
+CZE_kramer_and_lobel_research: "ﻞﺒﻟ ﻭ ﺮﻣﺍﺮﮐ ﮥﻌﺳﻮﺗ ﻭ ﻖﯿﻘﺤﺗ"
+CZE_vladimirs_rocket_program: "ﺮﯿﻤﯾﺩﻻﻭ ﯽﮑﺷﻮﻣ ﮥﻣﺎﻧﺮﺑ"
+CZE_invest_in_the_smaller_air_plants_idea: "ﯼﺯﺎﺳﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺭﺩ ﻉﻮﻨﺘﻣ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+CZE_vtlu_idea: "VTLU"
+CZE_bribery_investigations_idea: "ﯼﺭﺍﻮﺧﻩﻮﺷﺭ ﻥﺎﯾﺮﺟ ﺭﺩ ﺕﺎﻘﯿﻘﺤﺗ"
+CZE_elevate_the_vsv_idea_1: "ﮓﻨﺟ ﮤﺪﮑﺸﻧﺍﺩ"
+CZE_machine_tools: "ﯽﮐﺍﻮﻠﺴﮑﭼ ﯼﺎﻫﺭﺍﺰﺑﺍﻦﯿﺷﺎﻣ"
+CZE_aligned_church: "ﻮﺴﻤﻫ ﯼﺎﺴﯿﻠﮐ"
+CZE_army_questionable_loyalties: "ﺶﺗﺭﺍ ﺪﯾﺩﺮﺗ ﺩﺭﻮﻣ ﯼﺭﺍﺩﺎﻓﻭ"
+CZE_outsourced_weapons_production: "ﺡﻼﺳ ﺪﯿﻟﻮﺗ ﯼﺭﺎﭙﺳﻥﻭﺮﺑ"
+CZE_heighten_resistance: "ﺖﻣﻭﺎﻘﻣ ﺪﯾﺪﺸﺗ"
+CZE_department_2_idea_lar: "۲ ﺶﺨﺑ"
+CZE_adminstrative_chaos: "ﯼﺭﺍﺩﺍ ﺝﺮﻣﻭﺝﺮﻫ"
+CZE_semi_constitutional_constitution: "ﻩﺪﺷﺪﯾﺪﺠﺗ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ"
+CZE_semi_constitutional_constitution_desc: "ﺺﺨﺸﻣ ﯽﮑﯿﮑﻔﺗ ،[ROOT.GetNameDef] ﺪﯾﺪﺟ ﯽﺳﺎﺳﺍ ﻥﻮﻧﺎﻗ\n،ﻡﺩﺮﻣ ﺯﺍ ﯽﮔﺪﻨﯾﺎﻤﻧ ﻪﺑ ﺖﻣﻮﮑﺣ ﮏﯿﺗﺍﺮﮐﻮﻣﺩ ﺶﺨﺑ ﻥﺎﯿﻣ\nﺍﺭ ﺕﺎﺒﺛ ﻆﻔﺣ ﯼﺍﺮﺑ ﻩﺎﺷﺩﺎﭘ ﮥﻠﺧﺍﺪﻣ ﺕﺍﺭﺎﯿﺘﺧﺍ ﻭ\n.ﺪﯾﺎﻤﻧﯽﻣ ﻦﯿﻤﻀﺗ"
+CZE_emergency_measures_idea: "$CZE_emergency_measures$"
+CZE_a_modern_navy_idea: "ﻥﺭﺪﻣ ﯽﯾﺎﯾﺭﺩ ﯼﺎﻫﻭﺮﯿﻧ"
+CZE_bastion_of_liberty_idea: "ﯼﺩﺍﺯﺁ ﺮﮕﻨﺳ"
+CZE_wielding_the_hammer_idea: "ﻪﻨﻨﻘﻣ ﮤﻮﻗ ﺮﺑ ﻂﻠﺴﺗ"
+CZE_leveraged_sokol: "ﻝﻮﮐﻮﺳ ﺯﺍ ﯼﺮﯿﮔﻩﺮﻬﺑ"
+CZE_truth_prevails_idea: "ﺖﺳﺍ ﺯﻭﺮﯿﭘ ﺖﻘﯿﻘﺣ"
+CZE_standing_against_the_storm_idea: "ﻥﺎﻓﻮﺗ ﺮﺑﺍﺮﺑ ﺭﺩ ﯽﮔﺩﺎﺘﺴﯾﺍ"
+CZE_coalition_building_idea: "ﯼﺯﺎﺳﻑﻼﺘﺋﺍ"
+CZE_the_broad_coalition_idea_1: "ﺮﯿﮔﺍﺮﻓ ﻑﻼﺘﺋﺍ"
+CZE_widespread_protests: "ﻩﺩﺮﺘﺴﮔ ﺕﺎﺿﺍﺮﺘﻋﺍ"
+CZE_widespread_protests_desc: "،ﺪﻨﻠﻨﺗﺩﻮﺳ ﯼﺭﺍﺬﮔﺍﻭ ﺮﺑ ﯽﻨﺒﻣ ﺎﻣ ﻢﯿﻤﺼﺗ ﯽﭘ ﺭﺩ\nﻥﺎﺿﺮﺘﻌﻣ .ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﻩﺍﺭ ﻪﺑ ﯼﺍﻩﺩﺮﺘﺴﮔ ﺕﺎﺿﺍﺮﺘﻋﺍ\nﺎﻣ ﻪﺑ ﺍﺭ [ROOT.getleader] ﺎﯾ» :ﺪﻨﻫﺩﯽﻣ ﺭﺎﻌﺷ ﻦﯿﻨﭼ\n!»ﺪﯿﻫﺪﺑ ﺡﻼﺳ ﺎﻣ ﻪﺑ ﺎﯾ ﺪﯿﻫﺪﺑ"
+CZE_guardian_of_central_europe_idea: "ﯼﺰﮐﺮﻣ ﯼﺎﭘﻭﺭﺍ ﻥﺎﺒﻬﮕﻧ"
+CZE_federalization_agreement_1: "ﯼﺯﺎﺳﻝﺍﺭﺪﻓ ﯼﺎﻫﻖﻓﺍﻮﺗ"
+CZE_federalization_agreement_1_desc: "،ﺵﺭﺎﮑﺷﺁ ﺐﯾﺎﻌﻣ ﺭﺎﻨﮐ ﺭﺩ ﻥﺎﻣﺭﻮﺸﮐ ﯼﺯﺎﺳﻝﺍﺭﺪﻓ\n.ﺩﺭﺍﺩ ﺮﺑ ﺭﺩ ﺰﯿﻧ ﯽﯾﺎﯾﺍﺰﻣ"
+CZE_federalization_agreement_puppets: "ﯼﺯﺎﺳﻝﺍﺭﺪﻓ ﻖﻓﺍﻮﺗ"
+CZE_strike_at_the_heart_of_bolshevism_idea: "[THIS.GetAntiSovietFocusName]"
+CZE_form_the_government_army_idea: "ﯽﺘﻟﻭﺩ ﺶﺗﺭﺍ"
+CZE_forgive_trading_debts_idea: "ﯼﺭﺎﺠﺗ ﯼﺎﻫﯽﻫﺪﺑ ﺶﺸﺨﺑ"
+CZE_forgive_trading_debts_idea_desc: "$CZE_forgive_trading_debts_desc$"
+CZE_soviet_influence: "[SOV.GetAdjective] ﺫﻮﻔﻧ"
+CZE_mil_access_debuff_cancels_after_month_tt: "ﻮﻐﻟ ﯽﻣﺎﻈﻧ ﯽﺳﺮﺘﺳﺩ ﻥﺎﯾﺎﭘ ﺯﺍ ﺲﭘ ﺯﻭﺭ ۳۰ ﻪﯿﺣﻭﺭ ﻦﯾﺍ§Y\n.ﺪﺷ ﺪﻫﺍﻮﺧ§Y §!\n§!"
+CZE_state_catholicism: "$POL_state_catholicism$"
+CZE_exiles_idea_POL: "[CZE.GetAdjective] ﻥﺎﯾﺪﯿﻌﺒﺗ"
+
+##SLOVAKIA##
+
+#SLO Concerns
+SLO_CZE_skoda_works_2: "ﺍﻭﻼﺴﯿﺗﺍﺮﺑ-ﺍﺩﻮﮑﺷﺍ"
+SLO_CZE_elektra: "ﻮﮑﺴﻧﻮﻠﺳﺍ-ﺍﺮﺘﮑﻟﺍ"
+SLO_CZE_elektra_improved: "ﻮﮑﺴﻧﻮﻠﺳﺍ-ﺍﺮﺘﮑﻟﺍ"
+SLO_CZE_skoda_artillery: "$SLO_CZE_skoda_artillery_organization$"
+SLO_zbrojnica_roth: "ﺙﻭﺭ ﺎﺴﺘﯿﻨﯾﻭﺮﺑﺯ"
+SLO_naval_manufacturer: "ﺍﻭﻼﺴﯿﺗﺍﺮﺑ ﺭﺪﻨﺑ"
+SLO_CZE_letov: "ﺍﻭﻼﺴﯿﺗﺍﺮﺑ-ﻑﻮﺘﻟ"
+SLO_generic_light_aircraft_manufacturer: "ﻪﻧﺭﺎﯾﻭﺮﺘﺳﺍ ﻪﮑﺳﮊﺍﻮﭘ"
+SLO_generic_naval_manufacturer: "ﺍﻭﻼﺴﯿﺗﺍﺮﺑ ﺭﺪﻨﺑ"
+SLO_CZE_skoda_plzen_tank_destroyer: "ﺍﻮﺘﺳﺭﺎﯾﻭﺮﺘﺳﺍ ﻮﻬﮐﮊﺎﯿﺗ ﯼﺩﻭﻭﺍﺯ"
+SLO_CZE_skoda_armor: "ﻢﻫﺍﻭ ﺩﺎﻧ ﺎﺴﺘﯿﻨﺑﻭﺩ-ﺍﺩﻮﮑﺷﺍ"
+
+#SLO National Spirits
+SLO_slovak_army: "ﯽﮐﺍﻮﻠﺳﺍ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ"
+SLO_clerical_politics: "ﺍﺮﮔﺖﯿﻧﺎﺣﻭﺭ ﺖﺳﺎﯿﺳ"
+SLO_rapid_brigades: "ﻊﯾﺮﺳ ﯼﺎﻫﭗﯿﺗ"
+
+##CARPATHO-UKRAINIAN##
+
+#RUT National Spirits
+CZE_back_against_the_mountains_RUT: "ﻥﺎﺘﺴﻫﻮﮐ ﻪﺑ ﺖﺸﭘ"
+CZE_back_against_the_mountains_RUT_desc: "ﻪﺑ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﮥﻌﻣﺎﺟ ﺭﺩ ﺲﮐﭻﯿﻫ ،ﮓﻨﺟ ﻡﺎﮕﻨﻫ ﺭﺩ\n.ﺪﻣﺁ ﺪﻫﺍﻮﺨﻧ [ROOT.getname] ﯼﺭﺎﯾ"
+CZE_back_against_the_mountains_RUT_player: "$CZE_back_against_the_mountains_RUT$"
+
+##GERMANY##
+
+#GER National Spirits
+CZE_integrate_czech_manufacturers_GER_idea_aat: "ﻢﻫﻮﺑ ﻥﺎﮔﺪﻨﻨﮐﺪﯿﻟﻮﺗ ﻡﺎﻏﺩﺍ"
+CZE_integrate_czech_manufacturers_GER_idea_aat_desc: "ﺮﻘﺘﺴﻣ ﻢﻫﻮﺑ ﺭﺩ ﻪﮐ ﯽﻤﯿﻈﻋ ﻊﯾﺎﻨﺻ ﻦﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺎﺑ\nﻊﺑﺎﻨﻣ ﺯﺍ ﻥﺎﻤﻧﺎﮔﺪﻨﻨﮐﺪﯿﻟﻮﺗ ،ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺖﺳﺍ\nﻥﺎﻣﯽﺗﺎﺤﯿﻠﺴﺗ ﻊﯾﺎﻨﺻ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﻪﮐ ﯽﻔﻋﺎﻀﻣ ﯽﺘﻌﻨﺻ\n.ﺩﺮﺑ ﺪﻨﻫﺍﻮﺧ ﯽﻧﺍﻭﺍﺮﻓ ﮤﺮﻬﺑ ،ﺪﻨﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ"
+
+#BELGIUM##
+
+#BEL Concerns
+BEL_ateliers_metallurgiques_sambre: "ﺮﺒﻣﺎﺳ-ﮏﯾﮊﺭﻮﻟﺎﺘﻣ ﻪﯿﻠﺗﺁ"
+
+##GENERIC##
+
+#GEN National Spirits
+CZE_pfot_fortification_destruction_research: "ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﺐﯾﺮﺨﺗ ﺕﺎﻘﯿﻘﺤﺗ"
+CZE_pfot_fortification_destruction_research_desc: "ﺖﺳﺍ ﻩﺩﺍﺩ ﺖﺻﺮﻓ ﺎﻣ ﻪﺑ ،ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﻂﺧ ﻦﯾﺍ ﻥﺪﯿﭼﺮﺑ\nﻡﺍﺪﻬﻧﺍ ﻭ ﺫﻮﻔﻧ ﯼﺍﺮﺑ ﺍﺭ ﯽﻨﯾﻮﻧ ﯼﺎﻫﺵﻭﺭ ﺎﺗ\n.ﻢﯿﯾﺎﻣﺯﺎﯿﺑ ﻪﺘﻓﺮﺸﯿﭘ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ"
+
+#Weapons Sales
+CZE_skoda_weapon_sales_dummy_idea: "ﺡﻼﺳ ﺵﻭﺮﻓ ﺩﻮﺳ"
+CZE_skoda_offsite_factory_amount: "ﯼﺯﺮﻣﻥﻭﺮﺑ ﯽﻣﺎﻈﻧﺮﯿﻏ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ: [?weapon_sales_factory_var|+0]"
+CZE_skoda_weapons_buyer_idea: "ﺡﻼﺳ ﯼﺭﺍﺪﯾﺮﺧ"
+
+#Raid Ideas
+CZE_sokolov_raid_pfot_limited_success_ns: "ﻑﻮﻨﮑﻟﺎﻓ ﻪﺑ ﻖﻓﻮﻣ ﯼﺪﺣ ﺎﺗ ﺵﺭﻮﯾ"
+CZE_sokolov_raid_pfot_limited_success_ns_desc: "ﻂﺧ ﻪﺑ ﻩﺪﺷﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ ًﺎﻘﯿﻗﺩ ﯼﺍﻪﻠﻤﺣ\nﺍﺭ [CZE.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ ،ﻑﻮﻨﮑﻟﺎﻓ ﺭﺩ ﺕﺎﻣﺎﮑﺤﺘﺳﺍ\nﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺮﯾﺬﭘﺐﯿﺳﺁ ﺎﻣ ﺕﻼﻤﺣ ﺮﺑﺍﺮﺑ ﺭﺩ\nﮏﯾ ﻪﺑ ﺖﺳﺩ ﺎﺗ ﺖﺳﺎﻣ ﯼﺍﺮﺑ ﯽﺒﺳﺎﻨﻣ ﻥﺎﻣﺯ\n.ﻢﯿﻧﺰﺑ ﻢﺟﺎﻬﺗ"
+CZE_sokolov_raid_pfot_success_ns: "ﻑﻮﻨﮑﻟﺎﻓ ﻪﺑ ﻖﻓﻮﻣ ﺵﺭﻮﯾ"
+CZE_sokolov_raid_pfot_success_ns_desc: "$CZE_sokolov_raid_pfot_limited_success_ns_desc$"
+CZE_sokolov_raid_pfot_critical_success_ns: "ﻑﻮﻨﮑﻟﺎﻓ ﻪﺑ ﻊﻃﺎﻗ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺵﺭﻮﯾ"
+CZE_sokolov_raid_pfot_critical_success_ns_desc: "$CZE_sokolov_raid_pfot_limited_success_ns_desc$"
+
+##TOOLTIPS##
+
+#MISC Tooltips
+generic_has_happen_tt: ":§Yﺖﺳﺍ ﻩﺩﺍﺩ ﺥﺭ§!"
+generic_can_only_happen_once_tt: "ﺪﻫﺩ ﺥﺭ ﺪﻧﺍﻮﺗﯽﻣ ﺭﺎﺑ ﮏﯾ ﺎﻬﻨﺗ §Yﺮﺛﺍ§! ﻦﯾﺍ"
+CZE_skoda_texticon_ref: "£GFX_CZE_skoda_text_icon"
+CZE_the_fall_of_the_republic_warning_tt: "§R ﯼﺭﺎﺑﻪﻌﺟﺎﻓ ﯽﺳﺎﯿﺳ ﯼﺎﻫﺪﻣﺎﯿﭘ ،ﻢﯿﻤﺼﺗ ﻦﯾﺍ ﺫﺎﺨﺗﺍ§!\n§R ﯽﺘﺣ ﻪﮐ ﯽﯾﺎﻫﺪﻣﺎﯿﭘ ؛ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻥﺎﻣﺭﻮﺸﮐ ﯼﺍﺮﺑ§!\n§R.ﻢﯿﻨﮑﺑ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﻢﻫ ﺍﺭ ﺵﺭﻮﺼﺗ§!"
+CZE_the_fall_of_the_republic_warning_munich_tt: "§R ﯽﺳﺎﯿﺳ ﯼﺎﻫﺪﻣﺎﯿﭘ ،ﺪﻨﻠﻨﺗﺩﻮﺳ ﯼﺭﺍﺬﮔﺍﻭ ﻪﺑ ﻢﯿﻤﺼﺗ§!\n§R ﻪﭼ ﺮﮕﻣ ﺎﻣﺍ .ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻥﺎﻣﺭﻮﺸﮐ ﯼﺍﺮﺑ ﯼﺭﺎﺑﻪﻌﺟﺎﻓ§!\n§R؟ﻢﯾﺭﺍﺩ ﯼﺮﮕﯾﺩ ﮤﺭﺎﭼ§!"
+CZE_militias_officer_random_general_tt: "ﺩﻮﺷ ﺏﺎﺨﺘﻧﺍ ﯽﻓﺩﺎﺼﺗ ﺕﺭﻮﺻﻪﺑ ﻪﮐ ﺶﺗﺭﺍ ﻩﺪﻧﺎﻣﺮﻓ §Yﮏﯾ§!\n:ﺪﻨﮐﯽﻣ ﺖﻓﺎﯾﺭﺩ ﺍﺭ §Yﯽﻣﺎﻈﻧﻪﺒﺷ ﺮﺴﻓﺍ§! ﯽﮔﮋﯾﻭ\n-ﯽﻣﺎﻈﻧﻪﺒﺷ ﻉﺎﻓﺩ: §G+5%§!\n-ﯽﻣﺎﻈﻧﻪﺒﺷ ﺖﻋﺮﺳ: §G+5%§!\n-ﯽﻣﺎﻈﻧﻪﺒﺷ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ: §G+5%§!"
+CZE_winter_specialist_random_generals_tt: "ﺪﻧﻮﺷ ﺏﺎﺨﺘﻧﺍ ﯽﻓﺩﺎﺼﺗ ﺕﺭﻮﺻﻪﺑ ﻪﮐ ﺶﺗﺭﺍ ﻩﺪﻧﺎﻣﺮﻓ §Yﻭﺩ§!\n:ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﺍﺭ §Yﻥﺎﺘﺴﻣﺯ ﺺﺼﺨﺘﻣ§! ﯽﮔﮋﯾﻭ\n-ﯽﻧﺎﺘﺴﻣﺯ ﺶﯾﺎﺳﺮﻓ: §G-50%§!"
+CZE_trait_mountaineer_random_generals_tt: "ﺪﻧﻮﺷ ﺏﺎﺨﺘﻧﺍ ﯽﻓﺩﺎﺼﺗ ﺕﺭﻮﺻﻪﺑ ﻪﮐ ﺶﺗﺭﺍ ﻩﺪﻧﺎﻣﺮﻓ §Yﻭﺩ§!\n:ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﺍﺭ §Yﺩﺭﻮﻧﻩﻮﮐ§! ﯽﮔﮋﯾﻭ\n:§Yﻥﺎﺘﺴﻫﻮﮐ§!-  \n ﺖﮐﺮﺣ: §G+5.0%§!\n ﻪﻠﻤﺣ: §G+10.0%§!\n ﻉﺎﻓﺩ: §G+10.0%§!"
+CZE_trickster_random_general_tt: "ﺩﻮﺷ ﺏﺎﺨﺘﻧﺍ ﯽﻓﺩﺎﺼﺗ ﺕﺭﻮﺻﻪﺑ ﻪﮐ ﺶﺗﺭﺍ ﻩﺪﻧﺎﻣﺮﻓ §Yﮏﯾ§!\n:ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﺍﺭ §Yﺮﮔﻪﻠﯿﺣ§! ﯽﮔﮋﯾﻭ\n -ﯽﯾﺎﺳﺎﻨﺷ: §G+25.0%§!"
+
+#Custom Trigger Tooltips 
+CZE_has_a_skoda_planes_focus_tt: "ﺖﯾﻮﻟﻭﺍ§Y ،§Yﺎﻤﯿﭘﺍﻮﻫ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_skoda_texticon_ref$\nﺖﺳﺍ ﯽﻠﻌﻓ §!ﯼﺍﺩﻮﮑﺷﺍ"
+CZE_has_a_skoda_no_focus_tt: "ﺖﯾﻮﻟﻭﺍ§Y ،§Yﻦﯿﮕﻨﺳ ﻊﯾﺎﻨﺻ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_skoda_texticon_ref$\nﺖﺳﺍ ﯽﻠﻌﻓ §!ﯼﺍﺩﻮﮑﺷﺍ"
+CZE_has_a_skoda_no_focus_tt_NOT: "ﺖﯾﻮﻟﻭﺍ§Y ،§Yﻦﯿﮕﻨﺳ ﻊﯾﺎﻨﺻ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_skoda_texticon_ref$\nﺖﺴﯿﻧ ﯽﻠﻌﻓ §!ﯼﺍﺩﻮﮑﺷﺍ"
+CZE_has_a_skoda_infantry_focus_tt: "ﺖﯾﻮﻟﻭﺍ§Y ،§Yﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_skoda_texticon_ref$\nﺖﺳﺍ ﯽﻠﻌﻓ §!ﯼﺍﺩﻮﮑﺷﺍ"
+CZE_has_a_skoda_tank_focus_tt: "§Yﯼﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ§Y ،§!ﮏﻧﺎﺗ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_skoda_texticon_ref$\nﺖﺳﺍ ﯽﻠﻌﻓ"
+CZE_has_a_skoda_naval_focus_tt: "§Y ﺖﯾﻮﻟﻭﺍ§Y ،§!ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_skoda_texticon_ref$\nﺖﺳﺍ ﯽﻠﻌﻓ §Yﯼﺍﺩﻮﮑﺷﺍ§!"
+
+#Skoda Focus Effects Tooltips - NOTE: These are used on the Skoda Works in focus tree/event context and not the GUI!!!
+CZE_start_skoda_GUI_tt: "،ﺩﻮﺷﯽﻣ ﻝﺎﻌﻓ §Yﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ§! ﮥﻧﺎﻣﺎﺳ $CZE_skoda_texticon_ref$\n:ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ\n$CZE_skoda_works_dynamic_custom_modifier_tt$"
+CZE_start_skoda_GUI_event_tt: ".ﺩﻮﺷﯽﻣ ﻝﺎﻌﻓ §Yﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ§! $CZE_skoda_texticon_ref$"
+CZE_start_skoda_GUI_focus_tt: ".ﺪﺷ ﺪﻫﺍﻮﺧ ﻝﺎﻌﻓ §Yﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ§! £GFX_CZE_skoda_text_icon" 
+CZE_start_skoda_raise_more_industrial_funds_tt: " :ﺪﻨﮐﯽﻣ ﺎﻄﻋﺍ ﻪﮐ ،§Y$CZE_skoda_works_dynamic_modifier$§! ﻥﺩﻭﺰﻓﺍ\nﻪﻧﺎﺧﺭﺎﮐ ﻩﺩﺯﺎﺑ: §G+5%§!"
+
+#Dynamic modifier intro Tooltips
+CZE_modify_a_divided_nation_ns_intro_tt: "ﻥﺍﺰﯿﻣ ﻪﺑ§W §Y$CZE_a_divided_nation_dynamic_modifier$§W §!ﺡﻼﺻﺍ§!: §!"
+CZE_ceskoslovenska_armada_ns_intro_tt: "ﻥﺍﺰﯿﻣ ﻪﺑ§W §Y$CZE_ceskoslovenska_armada_dynamic_modifier$§W §!ﺡﻼﺻﺍ§!: §!"
+CZE_ceskoslovenske_letectvo_ns_intro_tt: "ﻥﺍﺰﯿﻣ ﻪﺑ§W §Y$CZE_ceskoslovenske_letectvo_dynamic_modifier$§W §!ﺡﻼﺻﺍ§!: §!"
+CZE_modify_skoda_works_ns_intro_tt: "£GFX_CZE_skoda_text_icon ﻥﺍﺰﯿﻣ ﻪﺑ§W §Y$CZE_skoda_works_dynamic_modifier$§W §!ﺡﻼﺻﺍ§!: §!\n"
+CZE_modify_ceskoslovenske_alecne_lodstvo_dynamic_modifier_tt: "ﻥﺍﺰﯿﻣ ﻪﺑ§W §Y$CZE_ceskoslovenske_alecne_lodstvo_dynamic_modifier$§!: §!\n"
+
+#Skoda Works Dynamic Local Tooltips - NOTE: These are used on the Skoda Works Dynamic Modifier and not the GUI!!!
+CZE_current_skoda_priority_dynamic_local: "[CZE_current_skoda_priority_dynamic_local]"
+CZE_current_skoda_priority_dynamic_local_start: ":ﯽﻧﻮﻨﮐ ﺖﯾﻮﻟﻭﺍ"
+CZE_current_skoda_priority_dynamic_local_no_focus: "§Yﻦﯿﮕﻨﺳ ﻊﯾﺎﻨﺻ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_current_skoda_priority_dynamic_local_start$"
+CZE_current_skoda_priority_dynamic_local_infantry_focus: "§Yﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_current_skoda_priority_dynamic_local_start$"
+CZE_current_skoda_priority_dynamic_local_tanks_focus: "§Yﮏﻧﺎﺗ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_current_skoda_priority_dynamic_local_start$"
+CZE_current_skoda_priority_dynamic_local_planes_focus: "§Yﺎﻤﯿﭘﺍﻮﻫ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_current_skoda_priority_dynamic_local_start$"
+CZE_current_skoda_priority_dynamic_local_naval_focus: "§Yﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺮﺑ ﺰﮐﺮﻤﺗ§! $CZE_current_skoda_priority_dynamic_local_start$"
+CZE_current_skoda_priority_dynamic_local_no_core: "§Yﺺﺨﺸﻣﺎﻧ§! $CZE_current_skoda_priority_dynamic_local_start$"
+CZE_current_skoda_priority_current_optimization_tier_tt: "ﯽﻧﻮﻨﮐ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ ﺢﻄﺳ: §Y$CZE_skoda_optimization_tier_var_text$§!" #$CZE_skoda_optimization_tier_var_text$ is in the 'mun_decisions_l_english' file
+CZE_skoda_fast_optimization_tt_dynamic_local: "[CZE_skoda_fast_optimization_tt_dynamic_local]"
+CZE_skoda_fast_optimization_tt_on_dynamic: "ﺭﺩ ﯼﺯﺎﺳﻪﻨﯿﻬﺑ ﺢﻄﺳ£GFX_prod_eff_cap ﺭﺩ §Yﺍﺩﻮﮑﺷﺍ ﺰﮐﺮﻤﺗ§! ﺶﯾﺍﺰﻓﺍ ﺥﺮﻧ\nﺢﻄﺳ ﺮﺜﮐﺍﺪﺣ ﺖﻤﺳ ﻪﺑ ﻥﺎﻣﺯ ﻝﻮﻃ: §G+100.0%§!\n\n" 
+CZE_skoda_fast_optimization_tt_off_dynamic: "\n"
+CZE_current_skoda_max_optimization_tier_start_tt: ":ﯼﺯﺎﺳﻪﻨﯿﻬﺑ ﺢﻄﺳ ﺮﺜﮐﺍﺪﺣ"
+CZE_current_skoda_max_optimization_tier_tt: "$CZE_current_skoda_max_optimization_tier_start_tt$ [?skoda_max_optimization_tier|G0]"
+CZE_skoda_works_dynamic_custom_modifier_space_tt: "\n"
+CZE_skoda_works_dynamic_custom_modifier_tt: "$CZE_current_skoda_priority_dynamic_local$ \n$CZE_current_skoda_priority_current_optimization_tier_tt$ \n$CZE_current_skoda_max_optimization_tier_tt$\n$CZE_skoda_fast_optimization_tt_dynamic_local$"
+skoda_optimization_tier_greater_than_three_tt: "§W ﺢﻄﺳ§Y £GFX_prod_eff_cap §!ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ§! ِﯽﻧﻮﻨﮐ ﺖﯿﻌﺿﻭ ﺭﺩ $CZE_skoda_texticon_ref$\nﺖﺳﺍ §G3§W ﺯﺍ ﺮﺗﮒﺭﺰﺑ §!ﯼﺯﺎﺳﻪﻨﯿﻬﺑ§!"
+skoda_optimization_tier_greater_than_four_tt: "§W ﺢﻄﺳ§Y £GFX_prod_eff_cap §!ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ§! ِﯽﻧﻮﻨﮐ ﺖﯿﻌﺿﻭ ﺭﺩ $CZE_skoda_texticon_ref$\nﺖﺳﺍ §G4§W ﺯﺍ ﺮﺗﮒﺭﺰﺑ §!ﯼﺯﺎﺳﻪﻨﯿﻬﺑ§!"
+
+#Skoda Works Scripted Effects Tooltips
+CZE_increase_skoda_max_optimization_tier_var_tt: "§Wﯼﺯﺎﺳﻪﻨﯿﻬﺑ ﺢﻄﺳ§! £GFX_prod_eff_cap ﺮﺜﮐﺍﺪﺣ $CZE_modify_skoda_works_ns_intro_tt$: §Y+1§!"
+
+#Hidden ideas of Skoda, localized for when shown in research/production bonus tab/tooltips
+CZE_skoda_no_focus_optimization_idea: "ﻦﯿﮕﻨﺳ ﻊﯾﺎﻨﺻ ﺮﺑ ﺰﮐﺮﻤﺗ :ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ"
+CZE_skoda_infantry_focus_optimization_idea: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺮﺑ ﺰﮐﺮﻤﺗ :ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ"
+CZE_skoda_tanks_focus_optimization_idea: "ﮏﻧﺎﺗ ﺮﺑ ﺰﮐﺮﻤﺗ :ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ"
+CZE_skoda_planes_focus_optimization_idea: "ﺎﻤﯿﭘﺍﻮﻫ ﺮﺑ ﺰﮐﺮﻤﺗ :ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ"
+CZE_skoda_naval_focus_optimization_idea: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺮﺑ ﺰﮐﺮﻤﺗ :ﺍﺩﻮﮑﺷﺍ ﺖﯾﻮﻟﻭﺍ"

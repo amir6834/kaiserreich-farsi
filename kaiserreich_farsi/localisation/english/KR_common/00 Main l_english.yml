@@ -1,0 +1,772 @@
+﻿l_english:
+
+###################
+### Please note ###
+###################
+# The splash screen credits are a list of all current contributors to the mod. It isn't a full list of everyone who helps out, or everyone who has ever helped
+# A more complete list can be found in \interface\credits.txt
+# When updating this list, please make sure to also update that credit list as well, as well as updating the other credit lists we keep (change notes, steam workshop descriptions etc.)
+# Some of those can only be updated by a Kaiserdev, so if you aren't one, please tell one when updating this list
+
+### Main Menu ###
+ play_in_english_tt: ""
+
+### Splash Screen ###
+ kr_intro_screen_tab_1: "ﺭﻮﺸﮐ"
+ kr_intro_screen_tab_2: "ﺎﻫﺮﯿﺴﻣ ﯼﺎﻤﻨﻫﺍﺭ"
+ kr_intro_screen_tab_3: "ﯼﺯﺎﺑ ﯼﺎﻤﻨﻫﺍﺭ"
+ kr_intro_screen_tab_4: "ﻥﺎﮔﺪﻧﺯﺎﺳ"
+ mod_options_button_text: "ﻪﻣﺍﺩﺍ"
+
+ ## TAB 1 - all needed to avoid starting errors ##
+ kr_intro_screen_tab_1_header: "[ROOT.GetCountryIntroHeader]"
+ kr_intro_screen_tab_1_content: "[ROOT.GetCountryIntroContent]"
+ country_intro_background: "GFX_KR_default_intro"
+ country_intro_header: "$KR_scenario_name$"
+ country_intro_header_1: "$KR_scenario_desc$"
+ country_intro_header_2: "$KR_scenario_desc$"
+ country_intro_header_3: "$KR_scenario_desc$"
+ country_intro_header_4: "$KR_scenario_desc$"
+ country_intro_header_5: "$KR_scenario_desc$"
+
+ country_intro_content: "$KR_scenario_desc$"
+ country_intro_content_1: "$KR_scenario_desc$"
+ country_intro_content_2: "$KR_scenario_desc$"
+ country_intro_content_3: "$KR_scenario_desc$"
+ country_intro_content_4: "$KR_scenario_desc$"
+ country_intro_content_5: "$KR_scenario_desc$"
+
+ country_intro_page_indicator: "[GetCurrPageCountryIntro]/[GetPageCountCountryIntro]"
+
+ guide: ""
+ guide_1: ""
+ guide_2: ""
+ guide_3: ""
+
+ ## TAB 2 ##
+ kr_intro_screen_tab_2_reveal_spoilers_button: "؟ﺎﻫﺮﻠﯾﻮﭙﺳﺍ ﺶﯾﺎﻤﻧ"
+ kr_intro_screen_tab_2_header: "[ROOT.GetNameDefCap]"
+ kr_intro_screen_tab_2_content: "[GetCountryGuide]"
+
+ country_guide_page_indicator: "[GetCurrPageCountryGuide]/[GetPageCountCountryGuide]"
+
+ ## TAB 3 ##
+ kr_intro_screen_tab_3_content: "§Y:ﺪﯿﻨﮐ ﻪﺟﻮﺗ ﺮﯾﺯ ﺩﺭﺍﻮﻣ ﻪﺑ ﺎﻔﻄﻟ§!\n £white_dot\n £white_dot\n £white_dot\n\n £white_dot\n\n £white_dot\n\n £white_dot\n\n§Y:ﺕﻼﮑﺸﻣ ﺵﺭﺍﺰﮔ§!\n.ﺖﺳﺍ ﺩﻮﺟﻮﻣ ﯼﺯﺎﺑ ﻒﻗﻮﺗ ﯼﻮﻨﻣ ﺭﺩ ﻪﻧﺎﻣﺎﺳ ﻦﯾﺍ ﮏﻨﯿﻟ .ﺪﯿﻨﮐ ﮏﻤﮐ ﺎﻫﻥﺁ ﻊﯾﺮﺳ ﻊﻓﺭ ﺭﺩ ﺎﻣ ﻪﺑ ﺎﺗ ﺪﯿﻫﺩ ﺵﺭﺍﺰﮔ ﺎﻣ §Yﺏﺎﻫﺖﯿﮔ ﺕﻼﮑﺸﻣ ﯼﺮﯿﮕﯿﭘ ﻪﻧﺎﻣﺎﺳ§! ﺭﺩ ﺍﺭ ﻥﺁ ﺎﻔﻄﻟ ،ﺪﯾﺪﺷ ﻪﺟﺍﻮﻣ ﯽﻠﮑﺸﻣ ﺎﺑ ﺮﮔﺍ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺵﺮﮐ ﻭ ﮒﺎﺑ ﺯﻭﺮﺑ ﻝﺎﻤﺘﺣﺍ ﻦﯾﺍﺮﺑﺎﻨﺑ ،ﺖﺳﺍ ﻪﻌﺳﻮﺗ ﻝﺎﺣ ﺭﺩ ﻥﺎﻨﭽﻤﻫ ﺩﺎﻣ ﻦﯾﺍ"
+ kr_intro_screen_tab_3_content_0: ".ﺪﻨﮐﯽﻣ ﻝﺎﻤﻋﺍ §Rﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺡﻮﻄﺳ§! ﻭ §Rﺎﻫﻑﻼﺘﺋﺍ§! ،§Rﻡﺎﮕﻨﻫﺩﻭﺯ ﯼﺎﻫﮓﻨﺟ§! ﺪﻨﻧﺎﻣ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺕﺎﻣﺍﺪﻗﺍ ﯼﺍﺮﺑ ﺍﺭ ﯽﯾﺎﻫﺖﯾﺩﻭﺪﺤﻣ ﺶﯾﺍﺭﺭﺰﯾﺎﮐ\n.ﺖﺳﺍ ﯽﻧﺎﯾﺎﭘ ﻞﺣﺍﺮﻣ ﺭﺩ ﯼﺯﺎﺑ ﺖﯿﻠﺑﺎﻗ ﺩﻮﺒﻬﺑ ﯼﺍﺮﺑ §Cﯼﺯﺎﺳﯽﻣﺎﻈﻧﺮﯿﻏ§! ﻢﺴﯿﻧﺎﮑﻣ ﻭ §Cﺮﮑﺸﻟ ﯼﺎﻫﺖﯾﺩﻭﺪﺤﻣ§! ﻞﻣﺎﺷ ﻦﯿﻨﭽﻤﻫ ﺶﯾﺍﺭﺭﺰﯾﺎﮐ\n.ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﻩﺪﺷ ﻪﻤﯿﻤﺿ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﺍﺭ ﺎﻫﺭﻮﺸﮐ ،§Cﺕﺎﻤﯿﻤﺼﺗ§! ﻖﯾﺮﻃ ﺯﺍ ﺍﺪﻌﺑ ﺪﯿﻧﺍﻮﺗﯽﻣ ﺎﻤﺷ .ﺪﯿﻨﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﻦﮑﻤﻣ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﺎﻤﺘﺣ ،§Yﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ§! ﻝﻮﻃ ﺭﺩ\n.ﺪﯿﻫﺩ ﺮﯿﯿﻐﺗ ﺍﺭ §Cﺭﻮﺸﮐ ﻭ ﺖﻟﺎﯾﺍ ﻝﺎﻘﺘﻧﺍ ﺭﺍﺰﺑﺍ§! ﻭ §Cﺢﻠﺻ ﯼﺎﻫﺲﻧﺍﺮﻔﻨﮐ ﺭﺩ ﻦﮑﯾﺯﺎﺑ ﺖﯾﻮﻟﻭﺍ§! ،§Cﺎﻫﺭﻮﺸﮐ ﯼﺎﻫﺮﯿﺴﻣ§! ﻪﻠﻤﺟ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﯼﺎﻫﻪﻨﯾﺰﮔ ﺪﻫﺩﯽﻣ ﻥﺎﮑﻣﺍ ﺎﻤﺷ ﻪﺑ §Yﯼﺯﺎﺑ ﯽﺷﺭﺎﻔﺳ ﻦﯿﻧﺍﻮﻗ§! ﺕﺎﻤﯿﻈﻨﺗ ﯼﻮﻨﻣ\n.ﺪﯿﻨﮐ ﻝﺎﻌﻓ ﺍﺭ ﯼﺯﻭﺮﯿﭘ ﻁﺎﻘﻧ ﻭ ﺎﻫﺖﻟﺎﯾﺍ §Cﺎﯾﻮﭘ ﻡﺎﻧ ﺮﯿﯿﻐﺗ§! ﻭ ﻩﺩﺮﮐ ﻢﯿﻈﻨﺗ ﺍﺭ §Cﯼﺮﺒﺧ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﺭﺍﺮﮑﺗ§! ﺪﻫﺩﯽﻣ ﻩﺯﺎﺟﺍ ﺎﻤﺷ ﻪﺑ §Yﺭﻮﺸﮐ§! ﺐﺗ ﺭﺩ §Yﺎﻫﻪﻨﯾﺰﮔ§! ﯼﻮﻨﻣ\n.ﺪﯿﻨﮐ ﮏﯿﻠﮐ ﺖﺳﺍﺭ ﺖﻤﺳ ﻻﺎﺑ ﻪﺷﻮﮔ ﺭﺩ £kr_intro_screen_icon ﻥﻮﮑﯾﺁ ﯼﻭﺭ ،ﻥﺎﻣﺯ ﺮﻫ ﺭﺩ §Yﯽﻓﺮﻌﻣ ﻪﺤﻔﺻ ﻦﯾﺍ ﯽﯾﺎﺸﮔﺯﺎﺑ§! ﯼﺍﺮﺑ"
+
+ ## TAB 4 ##
+ KR_CURRENT_VERSION: "1.6.3"
+ KR_CURRENT_VERSION_NAME: "ﺩﺎﺘﻓﺍ Ju ﺭﺩ ﯽﻗﺎﻔﺗﺍ ﻪﭼ"
+ KR_CURRENT_VERSION_COMBINED: "$KR_CURRENT_VERSION$ \"$KR_CURRENT_VERSION_NAME$\" ﺶﯾﺍﺭﺭﺰﯾﺎﮐ"
+ kr_intro_screen_tab_4_upper_header: "ﺪﯾﺪﻣﺁ ﺵﻮﺧ §Y$KR_CURRENT_VERSION_COMBINED$ ﻪﺑ§!"
+ kr_intro_screen_tab_4_lower_header: "§Y:ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺧﺎﺳ ﺶﯾﺍﺭﺭﺰﯾﺎﮐ ﻢﯿﺗ ﻂﺳﻮﺗ ﻖﺸﻋ ﺎﺑ§!"
+ kr_intro_screen_tab_4_content: "$kr_intro_screen_tab_4_content_1$\n$kr_intro_screen_tab_4_content_2$\n$kr_intro_screen_tab_4_content_3$\n$kr_intro_screen_tab_4_content_4$\n$kr_intro_screen_tab_4_content_5$\n$kr_intro_screen_tab_4_content_6$\n$kr_intro_screen_tab_4_content_7$\n$kr_intro_screen_tab_4_content_8$\n$kr_intro_screen_tab_4_content_9$"
+
+ kr_intro_screen_tab_4_content_0: ".ﺪﯾﺍﻪﺘﻓﺮﮔ ﻥﺁ ﻪﺑﺮﺠﺗ ﻪﺑ ﻢﯿﻤﺼﺗ ﺎﻤﺷ ﻪﮐ ﻢﯾﺮﺨﺘﻔﻣ ﺭﺎﯿﺴﺑ ﺎﻣ ﻭ ﺩﺭﻭﺎﯿﺑ ﻥﺎﻐﻣﺭﺍ ﻪﺑ ﺎﻤﺷ ﯼﺍﺮﺑ ﺍﺭ ﺪﯾﺪﺟ ﻪﺨﺴﻧ ﻦﯾﺍ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺵﻼﺗ ﺖﺨﺳ ﻥﺎﻬﺟ ﺭﺎﻨﮐ ﻭ ﻪﺷﻮﮔ ﺯﺍ ﺎﻣ ﻢﯿﺗ\n\n!ﺪﯾﺮﺒﺑ ﺕﺬﻟ ،ﻢﯾﺩﺮﺑ ﺕﺬﻟ ﻥﺁ ﺖﺧﺎﺳ ﺯﺍ ﺎﻣ ﻪﮐ ﯼﺍﻩﺯﺍﺪﻧﺍ ﻥﺎﻤﻫ ﻪﺑ ﺶﯾﺍﺭﺭﺰﯾﺎﮐ ﻥﺩﺮﮐ ﯼﺯﺎﺑ ﺯﺍ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ"
+ kr_intro_screen_tab_4_content_1: "501ﻥﻮﮑﻟﺎﻔﮑﻠﺑ · 49ﯼﺎﮔﻡﻮﺳﻭﺁ · ﺱﻭﺪﯾﻭﺭﺁ · ﻞﯿﭘﻮﯿﻟﻭﺍ ﯽﻧﻮﺘﻧﺍ · ﯼﺭﺪﻧﺁ · ﻞﺠﻧﺍ · ﺮﺒﻣﺍ"
+ kr_intro_screen_tab_4_content_2: "ﺵﺍﺩﻮﻠﮐ · 29ﻥﻭﺮﯿﭼ · ﮎﺮﺷ-ﯼﺎﮐ ﮓﻧﺎﯿﭼ · ﻥﺎﯾﺭﻭﺩﺍﺯﺎﮐ · ﺖﯿﺑﺮﺳﺎﮐ · ﻦﯾﺎﻣﺭﺎﮐ · ﻒﯿﻠﮑﻠﺑ"
+ kr_intro_screen_tab_4_content_3: "ﯼﺩﺍﺩ ﻝﺍ · ﺲﮐﺩﻭﻭﺩ · ﺲﻧﺍﻭﮓﻨﯿﺛﻡﺎﺳﺪﯾﺩ · ﻭﺮﺗﻮﺋﺩ · ﺮﺧﺍﺭﻦﻫﺍ ﺭﺩ · ﺱﻭﺮﺒﯿﻟﺩ · ﯼﺩﻮﮐ"
+ kr_intro_screen_tab_4_content_4: "ﺱﻮﮔ · ﯽﮔﺭﻮﺌﮔ · ﯽﻤﺋﻮﺑﺎﮔ · ﮎﺭﺎﺷ ﻞﯾﺮﻓ · ﮓﻨﻔﻤﯿﻠﻓ · ﺖﭙﺑﻮﯿﺘﺴﻓ · ﺲﮐﺪﻓ · ﻦﯿﺑﺍﺭﮓﻨﯿﻟﺎﻓ"
+ kr_intro_screen_tab_4_content_5: "ﻮﺋﺎﮐ · ﻝﺍﯽﺑ ﯽﻧﺎﺟ · ﻭﺮﺟ · ﻮﯿﻫﯼﺯﺎﺟ · 050301ﺭﻮﮕﯾﺍ · ﻭﺪﯾﺍ · ﻥﻭﺮﮑﺴﮑﻫ · ﻭﺯﺎﻫ · ﺖﺴﻔﻣﺎﻫ · ﺮﮔ"
+ kr_intro_screen_tab_4_content_6: "ﺎﺨﯿﻣ · ﻭﺭﻮﺗﺎﻣ · ﯼﺭﺎﻤﯾﺭﺎﻣ · ﻮﻤﻧﺎﻤﻬﻟ · ﻮﭼﺮﮐ · ﮓﻨﯿﮐ ﺭﺎﺘﻨﯿﻠﮐ · ﯽﻠﮔﺮﮐ · ﺎﮐﻮﻠﯿﺘﮐ · ﺍﺭﺎﮐ"
+ kr_intro_screen_tab_4_content_7: "ﻭﺮﯿﺷ · ﺎﺷﺎﺳ · ﮏﻧﺭ · ﺱﻮﯾﺮﯿﺳﯽﭘ · ﻦﻤﻠﭘ · ﺕﻮﻧ · ﯽﺴﺘﯾﺎﻧ · .ﻮﮐﺍﻮﯿﻣ // ~mw~ · ﻮﻧﺎﻣﺮﺘﺴﻣ"
+ kr_intro_screen_tab_4_content_8: "ﺎﺘﺴﯿﺘﻧﺩﺭﺭﺍ · ﻦﯿﻟﻮﮔ ﻥﻭﺩ · ﮒﺍﺪﻔﻟﺍ · ﺎﯾ.ﯽﻣﻥﺎﺗ · ﺰﻨﯿﺑﻦﯾﺮﮔﺮﭘﻮﺳ · ﺩﺎﮐﻭﺍ ﯽﻧﻮﺳ"
+ kr_intro_screen_tab_4_content_9: ".ﻩﻮﺑﺎﺒﻤﯾﺯ ﮏﻤﻧ ﺖﮐﺮﺷ · ﻥﻮﻤﻟﺮﯿﻤﯾﺩﻻﻭ · ﮒﺎﺳﺭﻭﺎﯾﺪﯾﻭ · ﺮﺘﺴﺗ · ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﯼﻮﺟﻮﺟ"
+
+### Career Profile ###
+ KAISERREICH_CAREER_PROFILE: "ﺶﯾﺍﺭﺭﺰﯾﺎﮐ"
+
+### Diplomacy Tooltips ###
+ REQUEST_EXP_FORCE_BLOCKED_GENERIC_TT: "§R.ﺪﯿﻨﮐ ﺖﺳﺍﻮﺧﺭﺩ ﺍﺭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﺪﻫﺩﯽﻤﻧ ﻩﺯﺎﺟﺍ ﺎﻤﺷ ﻪﺑ ﺭﻮﺸﮐ ﻦﯾﺍ§!"
+
+ REQUEST_EXP_FORCE_BLOCKED_CROWNLAND_HUNGARY_TT: "§R.ﺪﻫﺩﯽﻤﻧ ﺍﺭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﺖﺳﺍﻮﺧﺭﺩ ﻩﺯﺎﺟﺍ ﺎﻤﺷ ﻪﺑ ،ﺩﻮﺸﻧ ﻡﺎﺠﻧﺍ «1947 ﺶﯾﻼﮕﺳﻭﺁ ﺩﺪﺠﻣ ﺕﺍﺮﮐﺍﺬﻣ» ﺎﯾ «ﺎﻫﻥﺁ ﻩﺎﺷﺩﺎﭘ ﺯﻮﻨﻫ» ﯼﺎﻫﺰﮐﺮﻤﺗ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﻥﺎﺘﺳﺭﺎﺠﻣ ﯽﺘﻨﻄﻠﺳ ﻦﯿﻣﺯﺮﺳ§!"
+
+ REQUEST_EXP_FORCE_BLOCKED_CROWNLAND_OTHER_TT: "§R.ﺪﻨﻫﺩﯽﻤﻧ ﺍﺭ ﻥﺎﺸﯾﺎﻫﻭﺮﯿﻧ ﺖﺳﺍﻮﺧﺭﺩ ﻩﺯﺎﺟﺍ ﺎﻤﺷ ﻪﺑ ،ﺩﻮﺸﻧ ﻡﺎﺠﻧﺍ «ﺪﺤﺘﻣ ﯼﺎﯿﻧﺎﺘﻠﺴﯿﺳ» ﺎﯾ «ﺖﺨﺳ ﯼﺎﻫﻥﺎﻣﺯ ﺭﺩ ﺪﯾﺪﺷ ﺕﺎﻣﺍﺪﻗﺍ» ﯼﺎﻫﺰﮐﺮﻤﺗ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﺶﯾﺮﺗﺍ ﯽﺘﻨﻄﻠﺳ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ§!"
+
+ REQUEST_EXP_FORCE_BLOCKED_CHINA_TT: "§R.ﺪﻨﻫﺩﯽﻤﻧ ﺍﺭ ﻥﺎﺸﯾﺎﻫﻭﺮﯿﻧ ﺖﺳﺍﻮﺧﺭﺩ ﻩﺯﺎﺟﺍ ﺎﻤﺷ ﻪﺑ ،ﺪﻨﺷﺎﺑ ﻩﺪﺸﻧ ﻡﺎﻏﺩﺍ ﺢﻄﺳ ﮏﯾ ﻞﻗﺍﺪﺣ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ،ﺪﻨﺘﺴﻫ ﻪﺘﺴﺑﺍﻭ ﯼﺎﻫﯼﺭﺍﺪﻧﺎﻣﺮﻓ ﻪﮐ ﯽﻨﯿﭼ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ§!"
+
+ REQUEST_EXP_FORCE_BLOCKED_SHANXI_TT: "§R.ﺪﻫﺩﯽﻤﻧ ﺍﺭ ﺶﯾﺎﻫﻭﺮﯿﻧ ﺖﺳﺍﻮﺧﺭﺩ ﻩﺯﺎﺟﺍ ﺎﻤﺷ ﻪﺑ ،ﺪﺳﺮﻧ ﻥﺎﯾﺎﭘ ﻪﺑ ﮓﻧﺎﯾﮊﻮﯾ ﮓﻨﻓ ﻭ ﻥﺎﺸﯿﺷ ﻥﺎﯾ ﻥﺎﯿﻣ ﺕﺭﺪﻗ ﺶﮑﻤﺸﮐ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﯽﺸﻧﺎﺷ§!"
+
+ EMBARGO_THREAT_TT: "§R.ﺪﺷﺎﺑ §!§Y٪50§!§R ﯼﻻﺎﺑ ﺪﯾﺎﺑ ﯽﻧﺎﻬﺟ ﺶﻨﺗ§!"
+
+ REVOKE_EMBARGO_SCRIPTED_TT: "§R.ﺖﺴﯿﻧ ﻮﻐﻟ ﻞﺑﺎﻗ ﻢﯾﺮﺤﺗ ﻦﯾﺍ§!"
+ REVOKE_EMBARGO_SAME_ECONOMIC_SPHERE_TT: "§R.ﺪﻨﻨﮐ ﻢﯾﺮﺤﺗ ﺍﺭ ﺮﮕﯾﺪﮑﯾ ﺪﻨﻧﺍﻮﺗﯽﻤﻧ ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ ﮏﯾ ﻮﻀﻋ ﯼﺎﻫﺭﻮﺸﮐ§!"
+ REVOKE_MARKET_ACCESS_SAME_ECONOMIC_SPHERE_TT: "§R.ﺪﻨﻨﮐ ﻮﻐﻟ ﺮﮕﯾﺪﮑﯾ ﯼﺍﺮﺑ ﺍﺭ ﺭﺍﺯﺎﺑ ﯽﺳﺮﺘﺳﺩ ﺪﻨﻧﺍﻮﺗﯽﻤﻧ ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ ﮏﯾ ﻮﻀﻋ ﯼﺎﻫﺭﻮﺸﮐ§!"
+
+ RECALL_VOLUNTEERS_TITLE: "ﺐﻠﻃﻭﺍﺩ ﯼﺎﻫﻭﺮﯿﻧ ﯽﻧﺍﻮﺧﺍﺮﻓ"
+ RECALL_VOLUNTEERS_ACTION_DESC: ".ﺭﻮﺸﮐ ﻦﯾﺍ ﻪﺑ ﯽﻣﺍﺰﻋﺍ ﺐﻠﻃﻭﺍﺩ ﯼﺎﻫﻭﺮﯿﻧ ﻡﺎﻤﺗ ﯽﻧﺍﻮﺧﺍﺮﻓ"
+ RECALL_VOLUNTEERS_ACTION_SEND_DESC: "؟ﺪﻧﻮﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ §Y[FROM.GetNameDef]§! ﻪﺑ ﯽﻣﺍﺰﻋﺍ ﺐﻠﻃﻭﺍﺩ ﯼﺎﻫﻭﺮﯿﻧ ﻡﺎﻤﺗ ﺎﯾﺁ"
+
+### Regular Tooltips ###
+ puppet_but_keep_government_tt: ".ﺪﻨﮐﯽﻣ ﻆﻔﺣ ﺍﺭ ﺩﻮﺧ ﯽﻠﻌﻓ ﺏﺍﺰﺣﺍ ﺖﯿﺑﻮﺒﺤﻣ ﻭ ﺖﻟﻭﺩ ﺎﻣﺍ ،ﺩﻮﺷﯽﻣ §H[to_be_overlord.GetName]§! ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﻪﺑ ﻞﯾﺪﺒﺗ [to_be_overlord.GetFlag]§H[to_be_overlord.GetName]§!) §H[marked_country.GetName]§!)"
+
+ RULE_GUARANTEES_AFTER_WK2_TT: "§R.ﺪﻨﺘﺴﻫ ﻡﺎﺠﻧﺍ ﻞﺑﺎﻗ ﺕﺎﻤﯿﻤﺼﺗ ﻭ ﺎﻫﺩﺍﺪﯾﻭﺭ ،ﯽﻠﻣ ﯼﺎﻫﺰﮐﺮﻤﺗ ﻖﯾﺮﻃ ﺯﺍ ﺎﻬﻨﺗ ﺎﻫﻦﯿﻤﻀﺗ ،ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺎﻏﺁ ﺯﺍ ﺶﯿﭘ§!"
+ RULE_WARGOALS_AFTER_WK2_TT: "§R.ﺪﻨﺘﺴﻫ ﺐﺴﮐ ﻞﺑﺎﻗ ﺕﺎﻤﯿﻤﺼﺗ ﻭ ﺎﻫﺩﺍﺪﯾﻭﺭ ،ﯽﻠﻣ ﯼﺎﻫﺰﮐﺮﻤﺗ ﻖﯾﺮﻃ ﺯﺍ ﺎﻬﻨﺗ ﯽﮕﻨﺟ ﻑﺍﺪﻫﺍ ،ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺎﻏﺁ ﺯﺍ ﺶﯿﭘ§!"
+ RULE_NO_WARGOALS_ON_ALLIED_PUPPETS_TT: "§R$DIPLOMACY_DEM_NO_THREAT_ON_DEPENDENDY$§!"
+ RULE_DISABLED_IN_KR_TT: "§Rﺶﯾﺍﺭﺭﺰﯾﺎﮐ ﺭﺩ ﻝﺎﻌﻓﺮﯿﻏ§!"
+
+### Plurality Triggers ###
+ totalist_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §o[?token:totalist.GetTokenLocalizedKey]§!"
+ syndicalist_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §r[?token:syndicalist.GetTokenLocalizedKey]§!"
+ radical_socialist_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §R[?token:radical_socialist.GetTokenLocalizedKey]§!"
+ social_democrat_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §S[?token:social_democrat.GetTokenLocalizedKey]§!"
+ social_liberal_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §l[?token:social_liberal.GetTokenLocalizedKey]§!"
+ market_liberal_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §m[?token:market_liberal.GetTokenLocalizedKey]§!"
+ social_conservative_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §c[?token:social_conservative.GetTokenLocalizedKey]§!"
+ authoritarian_democrat_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §a[?token:authoritarian_democrat.GetTokenLocalizedKey]§!"
+ paternal_autocrat_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §P[?token:paternal_autocrat.GetTokenLocalizedKey]§!"
+ national_populist_plurality: "ﺪﻧﺭﺍﺩ ﺍﺭ ﺖﯿﺑﻮﺒﺤﻣ ﻦﯾﺮﺘﺸﯿﺑ §n[?token:national_populist.GetTokenLocalizedKey]§!"
+
+### Diplomacy Triggers ###
+ cannot_call_allies_or_join_wars: "ﺎﻫﮓﻨﺟ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﺎﯾ ﻥﺍﺪﺤﺘﻣ ﯽﻧﺍﻮﺧﺍﺮﻓ ﻥﺎﮑﻣﺍ ﻡﺪﻋ"
+ cannot_call_allies_or_join_wars_except_subjects: "(ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﯼﺎﻫﺖﻣﻮﮑﺣ ﺰﺟﻪﺑ) ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺎﻫﮓﻨﺟ ﻪﺑ ﺩﻭﺭﻭ ﺎﯾ ﻥﺍﺪﺤﺘﻣ ﻥﺍﻮﺧﺍﺮﻓ ﻥﺎﮑﻣﺍ"
+ cannot_call_allies_or_join_wars_warning: "§R.ﺩﺭﺍﺪﻧ ﺍﺭ ﺎﻫﮓﻨﺟ ﻪﺑ ﺩﻭﺭﻭ ﺎﯾ ﻥﺍﺪﺤﺘﻣ ﻥﺍﻮﺧﺍﺮﻓ ﻥﺎﮑﻣﺍ§! §Y[ROOT.GetNameWithFlag]§!"
+ cannot_call_allies_or_join_wars_warning_FROM: "§R.ﺩﺭﺍﺪﻧ ﺍﺭ ﺎﻫﮓﻨﺟ ﻪﺑ ﺩﻭﺭﻭ ﺎﯾ ﻥﺍﺪﺤﺘﻣ ﻥﺍﻮﺧﺍﺮﻓ ﻥﺎﮑﻣﺍ§! §Y[FROM.GetNameWithFlag]§!"
+
+ cannot_receive_volunteers: "ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺐﻠﻃﻭﺍﺩ ﯼﻭﺮﯿﻧ ﺖﻓﺎﯾﺭﺩ ﻥﺎﮑﻣﺍ"
+ cannot_receive_volunteers_warning: "§R.ﺩﺭﺍﺪﻧ ﺍﺭ ﺐﻠﻃﻭﺍﺩ ﯼﻭﺮﯿﻧ ﺖﻓﺎﯾﺭﺩ ﻥﺎﮑﻣﺍ§! §Y[FROM.GetNameWithFlag]§!"
+
+### Regional Triggers ###
+ is_in_asia: "ﺖﺳﺍ §Yﯽﯾﺎﯿﺳﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_india: "ﺖﺳﺍ §Yﯼﺪﻨﻫ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_europe: "ﺖﺳﺍ §Yﯽﯾﺎﭘﻭﺭﺍ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_africa: "ﺖﺳﺍ §Yﯽﯾﺎﻘﯾﺮﻓﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_north_africa: "ﺖﺳﺍ §Yﯽﻟﺎﻤﺷ ﯼﺎﻘﯾﺮﻓﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_north_america: "ﺖﺳﺍ §Yﯽﻟﺎﻤﺷ ﯼﺎﮑﯾﺮﻣﺁ ﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_central_america: "ﺖﺳﺍ §Yﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_caribbean: "ﺖﺳﺍ §Yﺐﯿﺋﺍﺭﺎﮐ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_south_america: "ﺖﺳﺍ §Yﯽﺑﻮﻨﺟ ﯼﺎﮑﯾﺮﻣﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_americas: "ﺖﺳﺍ §Yﯽﯾﺎﮑﯾﺮﻣﺁ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_middle_east: "ﺖﺳﺍ §Yﯼﺍﻪﻧﺎﯿﻣﺭﻭﺎﺧ§! ﺭﻮﺸﮐ ﮏﯾ"
+ is_in_oceania: "ﺖﺳﺍ §Yﯼﺍﻪﯿﺳﻮﻧﺎﯿﻗﺍ§! ﺭﻮﺸﮐ ﮏﯾ"
+
+ is_american_tag: "ﺖﺳﺍ ﯽﯾﺎﮑﯾﺮﻣﺁ ﺭﻮﺸﮐ ﮏﯾ"
+ is_arab_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﺑﺮﻋ ﺭﻮﺸﮐ ﮏﯾ"
+ is_arabian_tag: "ﺖﺳﺍ ﯽﻧﺎﺘﺴﺑﺮﻋ ﺭﻮﺸﮐ ﮏﯾ"
+ is_libya_tag: "ﺖﺳﺍ ﯽﯾﺎﯿﺒﯿﻟ ﺭﻮﺸﮐ ﮏﯾ"
+ is_portuguese_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﻟﺎﻐﺗﺮﭘ ﺭﻮﺸﮐ ﮏﯾ"
+ is_brazilian_tag: "ﺖﺳﺍ ﯽﻠﯾﺯﺮﺑ ﺭﻮﺸﮐ ﮏﯾ"
+ is_chinese_tag: "ﺖﺳﺍ ﯽﻨﯿﭼ ﺭﻮﺸﮐ ﮏﯾ"
+ is_chinese_tag_NOT: "§Rﺖﺴﯿﻧ§! ﯽﻨﯿﭼ ﺭﻮﺸﮐ ﮏﯾ"
+ is_dutch_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯼﺪﻨﻠﻫ ﺭﻮﺸﮐ ﮏﯾ"
+ is_english_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﺴﯿﻠﮕﻧﺍ ﺭﻮﺸﮐ ﮏﯾ"
+ is_commonwealth_tag: "ﺖﺳﺍ (ﺚﻟﻭﺖﻨﻣﺎﮐ) ﺩﻮﺴﻤﻫ ﯼﺎﻫﺭﻮﺸﮐ ﻮﻀﻋ ﺭﻮﺸﮐ ﮏﯾ"
+ is_british_tag: "ﺖﺳﺍ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ ﺭﻮﺸﮐ ﮏﯾ"
+ is_catholic_tag: "ﺖﺳﺍ ﮏﯿﻟﻮﺗﺎﮐ ﺭﻮﺸﮐ ﮏﯾ"
+ is_french_tag: "ﺖﺳﺍ ﯼﻮﺴﻧﺍﺮﻓ ﺭﻮﺸﮐ ﮏﯾ"
+ is_french_africa_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯼﻮﺴﻧﺍﺮﻓ ﯽﯾﺎﻘﯾﺮﻓﺁ ﺭﻮﺸﮐ ﮏﯾ"
+ is_french_speaking_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯼﻮﺴﻧﺍﺮﻓ ﺭﻮﺸﮐ ﮏﯾ"
+ is_german_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﻧﺎﻤﻟﺁ ﺭﻮﺸﮐ ﮏﯾ"
+ is_germany_or_splinter_tag: "ﺖﺳﺍ ﯽﻧﺎﻤﻟﺁ ﺭﻮﺸﮐ ﮏﯾ"
+ is_italian_tag: "ﺖﺳﺍ ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﺭﻮﺸﮐ ﮏﯾ"
+ is_polish_tag: "ﺖﺳﺍ ﯽﻧﺎﺘﺴﻬﻟ ﺭﻮﺸﮐ ﮏﯾ"
+ is_russian_tag: "ﺖﺳﺍ ﯽﺳﻭﺭ ﺭﻮﺸﮐ ﮏﯾ"
+ is_south_slav_tag: "ﺖﺳﺍ ﯽﺑﻮﻨﺟ ﻭﻼﺳﺍ ﺭﻮﺸﮐ ﮏﯾ"
+ is_central_asian_tag: "ﺖﺳﺍ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﺭﻮﺸﮐ ﮏﯾ"
+ is_spanish_speaking_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﯾﺎﯿﻧﺎﭙﺳﺍ ﺭﻮﺸﮐ ﮏﯾ"
+ is_central_american_tag: "ﺖﺳﺍ ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﺭﻮﺸﮐ ﮏﯾ"
+ is_spanish_south_american_tag: "ﺖﺳﺍ ﯽﯾﺎﮑﯾﺮﻣﺍﻮﻧﺎﭙﺴﯿﻫ ﺭﻮﺸﮐ ﮏﯾ"
+ is_quechua_speaking_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﺍﻮﭽﮐ ﺭﻮﺸﮐ ﮏﯾ"
+ is_indian_tag: "ﺖﺳﺍ ﯼﺪﻨﻫ ﺭﻮﺸﮐ ﮏﯾ"
+ is_farsi_speaking_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﺳﺭﺎﻓ ﺭﻮﺸﮐ ﮏﯾ"
+ is_malay_speaking_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﯾﻻﺎﻣ ﺭﻮﺸﮐ ﮏﯾ"
+ is_danubian_tag: "ﺖﺳﺍ ﯼﺏﻮﻧﺍﺩ ﺭﻮﺸﮐ ﮏﯾ"
+ is_federal_austria: "ﺖﺳﺍ ﻝﺍﺭﺪﻓ ﺶﯾﺮﺗﺍ ﮏﯾ"
+ is_balkan_tag: "ﺖﺳﺍ ﯽﻧﺎﮑﻟﺎﺑ ﺭﻮﺸﮐ ﮏﯾ"
+ is_belgian_tag: "ﺖﺳﺍ ﯽﮑﯾﮋﻠﺑ ﺭﻮﺸﮐ ﮏﯾ"
+ is_uighur_tag: "ﺖﺳﺍ ﯼﺭﻮﻐﯾﻭﺍ ﺭﻮﺸﮐ ﮏﯾ"
+ is_scandinavian_tag: "ﺖﺳﺍ ﯼﻭﺎﻨﯾﺪﻧﺎﮑﺳﺍ ﺭﻮﺸﮐ ﮏﯾ"
+ is_czechoslovak_tag: "ﺖﺳﺍ ﯽﮐﺍﻮﻠﺴﮑﭼ ﺭﻮﺸﮐ ﮏﯾ"
+ is_turkish_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﮎﺮﺗ ﺭﻮﺸﮐ ﮏﯾ"
+ is_romanian_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﯾﺎﯿﻧﺎﻣﻭﺭ ﺭﻮﺸﮐ ﮏﯾ"
+ is_greek_tag: "ﺖﺳﺍ ﻥﺎﺑﺯﯽﻧﺎﻧﻮﯾ ﺭﻮﺸﮐ ﮏﯾ"
+ is_baltic_tag: "ﺖﺳﺍ ﮏﯿﺘﻟﺎﺑ ﻩﺯﻮﺣ ﺭﻮﺸﮐ ﮏﯾ"
+
+### Actual Major Power Tooltip ###
+ is_actual_major_tooltip_base: ":ﺖﺳﺍ ﯽﻧﺎﻬﺟ ﮒﺭﺰﺑ ﺕﺭﺪﻗ ﮏﯾ"
+ is_actual_major_tooltip_major: "\n     [THIS.MajorWorldPower_MajorCheck] $TRIGGER_IS_MAJOR$"
+ is_actual_major_tooltip_OR: "\n     $TRIGGER_OR_STARTS$"
+ is_actual_major_tooltip_seven_largest: "\nﺩﺭﺍﺩ ﺍﺭ ﻥﺎﻬﺟ ﮒﺭﺰﺑ ﺩﺎﺼﺘﻗﺍ ﺖﻔﻫ ﺯﺍ ﯽﮑﯾ [THIS.MajorWorldPower_AmongSevenLargestIndustries] "
+ is_actual_major_tooltip_average: "\nﺩﺭﺍﺩ ﺍﺭ ﻥﺎﻬﺟ ﮒﺭﺰﺑ ﺩﺎﺼﺘﻗﺍ ﺖﻔﻫ ﯽﺘﻌﻨﺻ ﺖﯿﻓﺮﻇ ﻦﯿﮕﻧﺎﯿﻣ §H٪70§! ﺯﺍ ﺶﯿﺑ [THIS.MajorWorldPower_MoreThanSeventyPercentAverage] "
+ is_actual_major_tooltip_INT: "\nﺖﺳﺍ §Yﻡﻮﺳ ﻞﻠﻤﻟﺍﻦﯿﺑ§! ﺮﺒﻫﺭ [THIS.MajorWorldPower_IsINT] "
+ is_actual_major_tooltip_ENT: "\nﺖﺳﺍ §Yﺖﻧﺎﺘﻧﺁ§! ﺮﺒﻫﺭ [THIS.MajorWorldPower_IsENT] "
+ is_actual_major_tooltip_GEX: "\nﺖﺳﺍ [THIS.MajorWorldPower_IsGEX] §Y[GEX.GetNameWithFlag]§! "
+
+ is_actual_major: "$is_actual_major_without_exceptions$$is_actual_major_tooltip_INT$$is_actual_major_tooltip_ENT$$is_actual_major_tooltip_GEX$"
+ is_actual_major_without_exceptions: "$is_actual_major_tooltip_base$$is_actual_major_tooltip_major$$is_actual_major_tooltip_OR$$is_actual_major_tooltip_seven_largest$$is_actual_major_tooltip_average$"
+
+### Political Tab UI ###
+ power_balance_button_disabled: ".ﺩﺭﺍﺪﻧ ﯽﻟﺎﻌﻓ §Yﯽﺗﺭﺪﻗ ﻪﻧﺯﺍﻮﻣ§! ﭻﯿﻫ ﺎﻤﺷ ﺭﻮﺸﮐ"
+
+### Options GUI ###
+ kr_options_title: "—— ﺎﻫﻪﻨﯾﺰﮔ ——"
+
+ kr_intro_screen_button_title: "§Yﯽﻓﺮﻌﻣ ﻪﺤﻔﺻ§!"
+ kr_intro_screen_button_tooltip: ".ﺪﯿﻨﮐ ﮏﯿﻠﮐ §Yﯽﻓﺮﻌﻣ ﻪﺤﻔﺻ§! ﯽﯾﺎﺸﮔﺯﺎﺑ ﯼﺍﺮﺑ\n\n:ﺖﺳﺍ ﺮﯾﺯ ﺩﺭﺍﻮﻣ ﻞﻣﺎﺷ ﯽﻓﺮﻌﻣ ﻪﺤﻔﺻ\nﯼﺯﺎﺑ ﻪﺑﺮﺠﺗ ﯼﺯﺎﺳﯽﺼﺨﺷ ﯼﺍﺮﺑ §Yﺎﻫﻪﻨﯾﺰﮔ§! £white_dot\nﺎﻤﺷ ﺭﻮﺸﮐ ﯽﺨﯾﺭﺎﺗ ﻪﻨﯿﺸﯿﭘ £white_dot\nﺎﻤﺷ ﺭﻮﺸﮐ ﯽﺻﺎﺼﺘﺧﺍ §Yﯼﺎﻫﺮﯿﺴﻣ ﯼﺎﻤﻨﻫﺍﺭ§! £white_dot\nﺩﺎﻣ ﺹﺎﺧ ﯼﺎﻫﯽﮔﮋﯾﻭ ﻪﺑ ﻁﻮﺑﺮﻣ ﺕﺎﻋﻼﻃﺍ £white_dot"
+
+ custom_achievements_text: "ﯽﺷﺭﺎﻔﺳ ﯼﺎﻫﺩﺭﻭﺎﺘﺳﺩ"
+ custom_achievements_tooltip: ".ﺪﯿﻨﮐ ﻝﺎﻌﻓﺮﯿﻏ ﺎﯾ ﻝﺎﻌﻓ ﺍﺭ ﯽﺷﺭﺎﻔﺳ ﯼﺎﻫﺩﺭﻭﺎﺘﺳﺩ ﻥﺩﺮﮐ ﺯﺎﺑ ﺖﯿﻠﺑﺎﻗ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!"
+
+ rename_text: "ﯼﺯﻭﺮﯿﭘ ﻁﺎﻘﻧ/ﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻧ ﺮﯿﯿﻐﺗ"
+ rename_tooltip: ".ﺪﯿﻨﮐ ﻝﺎﻌﻓﺮﯿﻏ ﺎﯾ ﻝﺎﻌﻓ ﺍﺭ ﺎﻫﻥﺁ ﯽﻠﻌﻓ ﻩﺪﻨﻨﮐﻝﺮﺘﻨﮐ ﺱﺎﺳﺍ ﺮﺑ ﯼﺯﻭﺮﯿﭘ ﻁﺎﻘﻧ ﻭ ﺎﻫﺖﻟﺎﯾﺍ ﯼﺎﯾﻮﭘ ﻡﺎﻧ ﺮﯿﯿﻐﺗ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!"
+
+ sound_events_text: "ﯽﺗﻮﺻ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ"
+ sound_events_tooltip: ".ﺪﯿﻨﮐ ﻝﺎﻌﻓﺮﯿﻏ ﺎﯾ ﻝﺎﻌﻓ ﺍﺭ ﯽﺗﻮﺻ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!\n.ﺪﻨﻨﮐﯽﻣ ﺶﺨﭘ ﯼﺯﺎﺑ ﯼﺪﯿﻠﮐ ﺕﺎﻈﺤﻟ ﺎﺑ ﺐﺳﺎﻨﺘﻣ ﯼﺎﻫﯽﻘﯿﺳﻮﻣ ،ﺎﻫﺭﻮﺸﮐ ﯽﺧﺮﺑ ﯼﺍﺮﺑ ﯽﺗﻮﺻ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ\n\n.ﺪﯿﻨﮐﯽﻣ ﻩﺩﺎﻔﺘﺳﺍ Kaiserreich ﯽﻘﯿﺳﻮﻣ ﺩﺎﻣ ﺯﺍ ﻪﮐ ﺖﺳﺍ ﺱﺮﺘﺳﺩ ﺭﺩ ﺎﻤﺷ ﯼﺍﺮﺑ ﻞﯿﻟﺩ ﻦﯾﺍ ﻪﺑ ﺖﯿﻠﺑﺎﻗ ﻦﯾﺍ"
+
+ regional_news_text: "ﯼﺍﻪﻘﻄﻨﻣ ﯼﺮﺒﺧ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ"
+ regional_news_tooltip: ".ﺪﯿﻨﮐ ﻝﺎﻌﻓﺮﯿﻏ ﺎﯾ ﻝﺎﻌﻓ ﺍﺭ ﺪﻧﺭﺍﺬﮔﯽﻣ ﺮﯿﺛﺄﺗ ﻩﺪﻨﻨﮐﺖﻓﺎﯾﺭﺩ ﯼﺎﻫﺭﻮﺸﮐ ﺮﺑ ﺎﻤﯿﻘﺘﺴﻣ ﻪﮐ ﯽﻧﺎﻬﺟ ﻊﯾﺎﻗﻭ ﯼﺍﺮﺑ ﯼﺮﺒﺧ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﯼﺎﻫﻩﺮﺠﻨﭘ ﺶﯾﺎﻤﻧ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!"
+
+ world_news_text: "ﯽﻧﺎﻬﺟ ﯼﺮﺒﺧ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ"
+ world_news_tooltip: ".ﺪﯿﻨﮐ ﻝﺎﻌﻓﺮﯿﻏ ﺎﯾ ﻝﺎﻌﻓ ﺍﺭ ،ﻩﺪﻨﻨﮐﺖﻓﺎﯾﺭﺩ ﺭﻮﺸﮐ ﺎﺑ ﺎﻫﻥﺁ ﻁﺎﺒﺗﺭﺍ ﺯﺍ ﺮﻈﻧﻑﺮﺻ ،ﯽﻧﺎﻬﺟ ﻊﯾﺎﻗﻭ ﻡﺎﻤﺗ ﯼﺍﺮﺑ ﯼﺮﺒﺧ ﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﯼﺎﻫﻩﺮﺠﻨﭘ ﺶﯾﺎﻤﻧ ﺎﺗ §Gﺪﯿﻨﮐ ﮏﯿﻠﮐ§!"
+
+### Economic Spheres GUI ###
+ is_in_economic_sphere: "ﺖﺳﺍ §Yﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﮏﯾ ﺯﺍ ﯽﺸﺨﺑ"
+ is_in_economic_sphere_NOT: "§Yﺖﺴﯿﻧ§! §Rﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﮏﯾ ﺯﺍ ﯽﺸﺨﺑ"
+
+ is_economic_sphere_leader: "ﺖﺳﺍ §Yﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﮏﯾ ﺮﺒﻫﺭ"
+ is_economic_sphere_leader_NOT: "§Yﺖﺴﯿﻧ§! §Rﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﮏﯾ ﺮﺒﻫﺭ"
+
+ is_in_same_economic_sphere_as: "ﺩﺭﺍﺩ ﺭﺍﺮﻗ $COUNTRY|Y$ ﻥﺍﻮﻨﻋ ﻪﺑ §Yﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﻥﺎﻤﻫ ﺭﺩ"
+ is_in_same_economic_sphere_as_NOT: "$COUNTRY|Y$ﺩﺭﺍﺪﻧ ﺭﺍﺮﻗ§Y §! ﻥﺍﻮﻨﻋ ﻪﺑ §Rﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﻥﺎﻤﻫ ﺭﺩ"
+
+ is_in_economic_sphere_led_by: "ﺖﺳﺍ  ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ$COUNTRY|Y$ ﺯﺍ ﯽﺸﺨﺑ"
+ is_in_economic_sphere_led_by_NOT: "§Yﺖﺴﯿﻧ§! $COUNTRY|Y$§R ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﺯﺍ ﯽﺸﺨﺑ"
+
+ is_leader_of_economic_sphere_of: "ﺖﺳﺍ  ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ$COUNTRY|Y$ ﺮﺒﻫﺭ"
+ is_leader_of_economic_sphere_of_NOT: "§Yﺖﺴﯿﻧ§! $COUNTRY|Y$§R ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ§! ﺮﺒﻫﺭ"
+
+ economic_sphere_label_text: "[GetEconomicSphereName]"
+ economic_sphere_label_none: "ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ ﻥﻭﺪﺑ"
+
+ economic_sphere_label_tooltip: "[PoliticalTabEconomicSphereLabel_GetTooltip]"
+ economic_sphere_label_tooltip_leader: ".ﺖﺳﺍ §Y[GetEconomicSphereName]§! ﺮﺒﻫﺭ §Y[ROOT.GetNameWithFlag]§!"
+ economic_sphere_label_tooltip_member: ".ﺩﻮﺷﯽﻣ ﯼﺮﺒﻫﺭ §Y[?economic_sphere:members^0.GetNameWithFlag]§! ﻂﺳﻮﺗ ﻪﮐ ﺖﺳﺍ §Y[GetEconomicSphereName]§! ﻮﻀﻋ §Y[ROOT.GetNameWithFlag]§!"
+ economic_sphere_label_tooltip_none: ".ﺖﺴﯿﻧ ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ ﭻﯿﻫ ﻮﻀﻋ §Y[ROOT.GetNameWithFlag]§!"
+
+ economic_sphere_label_tooltip_delayed: "[PoliticalTabEconomicSphereLabel_GetTooltipDelayed]"
+ economic_sphere_label_tooltip_delayed_text: "§L[GetEconomicSphereDesc]§!"
+
+ economic_sphere_button_tooltip: "§Y[GetEconomicSphereName]§!"
+ economic_sphere_button_tooltip_delayed: "§L[GetEconomicSphereDesc]§!"
+
+ economic_sphere_default_name: "ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ [PREV.GetName]"
+ economic_sphere_default_icon: "GFX_goal_generic_positive_trade_relations_gold"
+ economic_sphere_default_desc: ""
+
+### International Market Triggers ###
+ trade_partners_at_peace: "ﺢﻠﺻ ﺭﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_at_war: "ﮓﻨﺟ ﺭﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_majors: "ﮒﺭﺰﺑ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_faction_leader: "ﺡﺎﻨﺟ ﺮﺒﻫﺭ"
+ trade_partners_faction_members: "ﺡﺎﻨﺟ ﯼﺎﻀﻋﺍ ﻡﺎﻤﺗ"
+ trade_partners_major_faction_members: "ﺡﺎﻨﺟ ﮒﺭﺰﺑ ﯼﺎﻀﻋﺍ"
+ trade_partners_minor_faction_members: "ﮏﭼﻮﮐ ﯼﺎﻫﺡﺎﻨﺟ ﯼﺎﻀﻋﺍ"
+ trade_partners_reichspakt: "[GER.GetFactionName] ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_internationale: "[INT.GetFactionName] ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_entente: "[ENT.GetFactionName] ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_moscow_accord: "[RUS.GetFactionName] ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_co_prosperity_sphere: "[JAP.GetFactionName] ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_overlord: "ﻉﻮﺒﺘﻣ ﺏﺎﺑﺭﺍ"
+ trade_partners_puppets_of_same_overlord: "ﺎﻣ ﻉﻮﺒﺘﻣ ﺏﺎﺑﺭﺍ ﯼﺎﻫﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ trade_partners_same_economic_sphere: "ﺎﻣ ﯼﺩﺎﺼﺘﻗﺍ ﻩﺯﻮﺣ ﯼﺎﻀﻋﺍ"
+ trade_partners_mitteleuropa: "$mitteleuropa_title$ ﯼﺎﻀﻋﺍ"
+ trade_partners_phalanstere: "$INT_phalanstere$ ﯼﺎﻀﻋﺍ"
+ trade_partners_iedc: "$CAN_iedc$ ﯼﺎﻀﻋﺍ"
+ trade_partners_geacps: "$JAP_asian_economic_sphere$ ﯼﺎﻀﻋﺍ"
+ trade_partners_non_aggression_pacts: "ﺽﺮﻌﺗ ﻡﺪﻋ ﻥﺎﻤﯿﭘ ﻥﺎﮔﺪﻨﻨﮐﺎﻀﻣﺍ"
+ trade_partners_guarantors: "ﺎﻫﻦﻣﺎﺿ"
+ trade_partners_same_government: "ﻥﺎﺴﮑﯾ ﺖﻣﻮﮑﺣ ﯼﺍﺭﺍﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_different_government: "ﺕﻭﺎﻔﺘﻣ ﺖﻣﻮﮑﺣ ﯼﺍﺭﺍﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_same_government_type: "ﻥﺎﺴﮑﯾ ﺖﻣﻮﮑﺣ ﻉﻮﻧ ﯼﺍﺭﺍﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_different_government_type: "ﺕﻭﺎﻔﺘﻣ ﺖﻣﻮﮑﺣ ﻉﻮﻧ ﯼﺍﺭﺍﺩ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_socialists: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_non_socialists: "ﺖﺴﯿﻟﺎﯿﺳﻮﺳﺮﯿﻏ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ trade_partners_totalists: "$totalist$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_syndicalists: "$syndicalist$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_radical_socialists: "$radical_socialist$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_is_elected: "$social_conservative$ ﺎﯾ $market_liberal$ ،$social_liberal$ ،$social_democrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_is_democratic: "$authoritarian_democrat$ ﺎﯾ $social_conservative$ ،$market_liberal$ ،$social_liberal$ ،$social_democrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_is_liberal: "$market_liberal$ ﺎﯾ $social_liberal$ ،$social_democrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_is_conservative: "$authoritarian_democrat$ ﺎﯾ $social_conservative$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_social_democrats: "$social_democrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_social_liberals: "$social_liberal$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_market_liberals: "$market_liberal$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_social_conservatives: "$social_conservative$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_is_authoritarian: "$national_populist$ ﺎﯾ $paternal_autocrat$ ،$authoritarian_democrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_is_dictatorship: "$national_populist$ ﺎﯾ $paternal_autocrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_authoritarian_democrats: "$authoritarian_democrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_paternal_autocrats: "$paternal_autocrat$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_national_populists: "$national_populist$ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_monarchies: "ﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﻡﺎﻤﺗ"
+ trade_partners_republics: "ﺎﻫﯼﺭﻮﻬﻤﺟ ﻡﺎﻤﺗ"
+ trade_partners_north_america: "ﯽﻟﺎﻤﺷ ﯼﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_central_america: "ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_caribbean: "ﺐﯿﺋﺍﺭﺎﮐ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_south_america: "ﯽﺑﻮﻨﺟ ﯼﺎﮑﯾﺮﻣﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_europe: "ﯽﯾﺎﭘﻭﺭﺍ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_africa: "ﯽﯾﺎﻘﯾﺮﻓﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_north_africa: "ﺎﻘﯾﺮﻓﺁ ﻝﺎﻤﺷ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_africa_except_north: "(ﺍﺮﺤﺻ ﺮﯾﺯ) ﻩﺎﯿﺳ ﯼﺎﻘﯾﺮﻓﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_asia: "ﯽﯾﺎﯿﺳﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_india: "ﺪﻨﻫ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_asia_except_india: "ﯽﻗﺮﺷ ﯼﺎﯿﺳﺁ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_middle_east: "ﻪﻧﺎﯿﻣﺭﻭﺎﺧ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_oceania: "ﻪﯿﺳﻮﻧﺎﯿﻗﺍ ﯼﺎﻫﺭﻮﺸﮐ"
+ trade_partners_neighbours: "ﻥﺎﮕﯾﺎﺴﻤﻫ"
+ trade_partners_same_continent_neighbours: "ﻩﺭﺎﻗﻢﻫ ﻥﺎﮕﯾﺎﺴﻤﻫ"
+ trade_partners_home_area_neighbours: "ﯽﻠﺻﺍ ﻪﻘﻄﻨﻣ ﻥﺎﮕﯾﺎﺴﻤﻫ"
+
+### Static Modifiers ###
+ volunteer_limit_plus_nine: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_nine_tt: "$MODIFIER_SEND_VOLUNTEER_SIZE$: [?9|+=0]"
+ volunteer_limit_plus_six: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_six_tt: "$MODIFIER_SEND_VOLUNTEER_SIZE$: [?6|+=0]"
+ volunteer_limit_plus_four: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_four_tt: "$MODIFIER_SEND_VOLUNTEER_SIZE$: [?4|+=0]"
+ volunteer_limit_plus_three: "ﻥﺎﺒﻠﻃﻭﺍﺩ ﻒﻘﺳ ﺶﯾﺍﺰﻓﺍ"
+ volunteer_limit_plus_three_tt: "$MODIFIER_SEND_VOLUNTEER_SIZE$: [?3|0+=]"
+ volunteer_limit_plus_two: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_two_tt: "$MODIFIER_SEND_VOLUNTEER_SIZE$: [?2|0+=]"
+ volunteer_limit_plus_one: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_one_tt: "$MODIFIER_SEND_VOLUNTEER_SIZE$: [?1|0+=]"
+ volunteer_limit_plus_fifty_percent: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_fifty_percent_tt: "$MODIFIER_SEND_VOLUNTEER_FACTOR$: [?0.5|+=%]"
+ volunteer_limit_plus_hundred_percent: "$volunteer_limit_plus_three$"
+ volunteer_limit_plus_hundred_percent_tt: "$MODIFIER_SEND_VOLUNTEER_FACTOR$: [?1|+=%]"
+
+### Continents ###
+ is_actually_an_island: "ﺖﺳﺍ ﯼﺍﻩﺮﯾﺰﺟ ﺭﻮﺸﮐ ﮏﯾ"
+
+### Intelligence Agency Blocker ###
+ INTELLIGENCE_AGENCY_BLOCK_TOOLTIP: "[!intelligence_agency_blocker_button_click_enabled]"
+
+### Autonomy Levels ###
+ integrated_puppet: "ﻪﭼﺭﺎﭙﮑﯾ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ occupied_puppet: "ﻩﺪﺷﻝﺎﻐﺷﺍ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ default_puppet: "ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ autonomous_puppet: "ﺭﺎﺘﺨﻣﺩﻮﺧ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ colonial_government: "ﯽﺗﺍﺮﻤﻌﺘﺴﻣ ﺖﻟﻭﺩ"
+ french_colonial_government: "ﯽﺗﺍﺮﻤﻌﺘﺴﻣ ﺖﻟﻭﺩ"
+ nominal_puppet: "ﯽﻤﺳﺍ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ"
+ special_autonomous_dependency: "ﺭﺎﺘﺨﻣﺩﻮﺧ ﻪﺘﺴﺑﺍﻭ"
+ federated_colony: "ﻝﺍﺭﺪﻓ ﻩﺮﻤﻌﺘﺴﻣ"
+ federated_dominion: "ﻝﺍﺭﺪﻓ ﻥﻮﯿﻨﯿﻣﻭﺩ"
+ ottoman_emirate: "ﯽﻧﺎﻤﺜﻋ ﺕﺭﺎﻣﺍ"
+ ottoman_international_zone: "ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﺖﯿﻣﻮﻤﯿﻗ"
+ federated_state: "ﻝﺍﺭﺪﻔﻨﮐ ﺖﻟﺎﯾﺍ"
+ crownland: "ﯽﺘﻨﻄﻠﺳ ﻦﯿﻣﺯﺮﺳ"
+ oststaat: "(ﯽﻗﺮﺷ ﺖﻟﻭﺩ) ﺕﺎﺘﺷﺍﺖﺳﻭﺍ"
+ oststaat_autonomous: "ﺭﺎﺘﺨﻣﺩﻮﺧ ﺕﺎﺘﺷﺍﺖﺳﻭﺍ"
+ kr_mitteleuropa_integrated_member: "ﺎﭘﻭﺮﯾﻭﺍﻞﺘﯿﻣ ﻪﭼﺭﺎﭙﮑﯾ ﻮﻀﻋ"
+ autonomous_territory: "ﺭﺎﺘﺨﻣﺩﻮﺧ ﻭﺮﻤﻠﻗ"
+
+### Autonomy Tooltips ###
+ can_lower_autonomy_level: "ﺪﻫﺩ ﺶﻫﺎﮐ ﺍﺭ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺢﻄﺳ ﺪﻧﺍﻮﺗﯽﻣ"
+ can_raise_autonomy_level: "ﺪﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺢﻄﺳ ﺪﻧﺍﻮﺗﯽﻣ"
+ puppet_can_become_free: "ﺩﻮﺷ ﻞﻘﺘﺴﻣ ﺖﺳﺍ ﻦﮑﻤﻣ"
+ puppet_can_be_annexed: "ﺩﻮﺷ ﻪﻤﯿﻤﺿ ﺏﺎﺑﺭﺍ ﻂﺳﻮﺗ ﺖﺳﺍ ﻦﮑﻤﻣ"
+ may_raise_autonomy: "ﺩﺮﺒﺑ ﻻﺎﺑ ﺍﺭ ﻥﺁ ﺢﻄﺳ ﺪﻧﺍﻮﺗﯽﻣ ،ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﯽﻓﺎﮐ ﺶﯾﺍﺰﻓﺍ ﺕﺭﻮﺻ ﺭﺩ §Y[Root.GetNameDefCap]§!"
+ may_become_free: "ﺪﻨﮐ ﺵﻼﺗ ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻥﻮﻨﮐﺍ §Y[Root.GetNameDefCap]§!"
+ cannot_change_autonomy_manually: "§Rﺩﺍﺩ ﺮﯿﯿﻐﺗ ﯽﺘﺳﺩ ﺕﺭﻮﺻ ﻪﺑ ﺍﺭ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺡﻮﻄﺳ ﻥﺍﻮﺗﯽﻤﻧ§!"
+ clamour_for_independence: "ﻝﻼﻘﺘﺳﺍ ﻪﺒﻟﺎﻄﻣ"
+ clamour_for_autonomy: "ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻪﺒﻟﺎﻄﻣ"
+
+### Opinion Modifiers ###
+ KR_friendly: "ﻪﻧﺎﺘﺳﻭﺩ"
+ KR_hostile: "ﻪﻧﺎﻤﺼﺧ"
+ KR_liberated_us: "ﺩﺮﮐ ﺩﺍﺯﺁ ﺍﺭ ﺎﻣ"
+ KR_loyal_subject: "ﺭﺍﺩﺎﻓﻭ ﻪﻌﺒﺗ"
+ KR_diplomatic_mission: "ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺖﺌﯿﻫ"
+ KR_rival: "ﺐﯿﻗﺭ"
+
+ KR_close_allies: "ﮏﯾﺩﺰﻧ ﻥﺍﺪﺤﺘﻣ"
+ KR_returned_land: "ﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﺍﺭ ﺎﻣ ﻦﯿﻣﺯﺮﺳ"
+ KR_approves_of_govt: "ﺪﻨﮐﯽﻣ ﺪﯿﯾﺎﺗ ﺍﺭ ﺖﻟﻭﺩ"
+ KR_pleased: "ﺖﺳﺍ ﯽﺿﺍﺭ ﺎﻣ ﺯﺍ"
+ KR_displeased: "ﺖﺳﺍ ﯽﺿﺍﺭﺎﻧ ﺎﻣ ﺕﺎﻣﺍﺪﻗﺍ ﺯﺍ"
+ KR_disapproves_of_govt: "ﺪﻨﮐﯽﻤﻧ ﺪﯿﯾﺎﺗ ﺍﺭ ﺖﻟﻭﺩ"
+ KR_diplomatic_row: "ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﻑﻼﺘﺧﺍ"
+ KR_hates_govt: "ﺖﺳﺍ ﻦﯿﮕﻤﺸﺧ ﺖﻟﻭﺩ ﺯﺍ"
+ KR_outraged: "ﻦﯿﮕﻤﺸﺧ ﺭﺎﯿﺴﺑ"
+ KR_supported_us: "ﺩﺮﮐ ﺖﯾﺎﻤﺣ ﺎﻣ ﺖﻟﻭﺩ ﺯﺍ"
+ KR_supported_our_enemies: "ﺩﺮﮐ ﺖﯾﺎﻤﺣ ﺎﻣ ﻥﺎﻨﻤﺷﺩ ﺯﺍ"
+
+ KR_trade_agreement: "ﯼﺭﺎﺠﺗ ﻖﻓﺍﻮﺗ"
+ KR_trade_sanctions: "ﯼﺭﺎﺠﺗ ﯼﺎﻫﻢﯾﺮﺤﺗ"
+
+ KR_different_ideology_close: "ﺕﻭﺎﻔﺘﻣ ﯼﮊﻮﻟﻮﺌﯾﺍ"
+ KR_different_ideology: "ﺕﻭﺎﻔﺘﻣ ﯼﮊﻮﻟﻮﺌﯾﺍ"
+ KR_similar_ideology_close: "ﻪﺑﺎﺸﻣ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ"
+ KR_similar_ideology: "ﻪﺑﺎﺸﻣ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ"
+ KR_similar_ideology_distant: "ﻪﺑﺎﺸﻣ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ"
+ KR_same_ideology: "ﻥﺎﺴﮑﯾ ﯼﮊﻮﻟﻮﺋﺪﯾﺍ"
+
+### Focus Filters ###
+ FOCUS_FILTER_PRODUCTION: "ﺪﯿﻟﻮﺗ"
+ FOCUS_FILTER_ARMY_BONUS: "ﺶﺗﺭﺍ"
+ FOCUS_FILTER_NAVY_BONUS: "ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ"
+ FOCUS_FILTER_AIRFORCE_BONUS: "ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ"
+ FOCUS_FILTER_RESISTANCE: "ﺖﻣﻭﺎﻘﻣ"
+ FOCUS_FILTER_LEC_CURRENCY: "ﯼﺯﺭﺍ ﺮﯾﺎﺧﺫ"
+ FOCUS_FILTER_GER_PREPAREDNESS: "ﯽﮕﻨﺟ ﯽﮔﺩﺎﻣﺁ"
+ FOCUS_FILTER_RUS_POWER_PROJECTION: "ﺕﺭﺪﻗ ﺪﺴﺠﺗ"
+
+### Autonomy Events ###
+ FROM_becomes_puppet: ".ﺖﺴﯿﻧ §Hﯽﻟﺎﻐﺷﺍ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ§! ﮏﯾ ﺮﮕﯾﺩ §H[From.GetNameDefCap]§!"
+ FROM_becomes_autonomous_puppet: ".ﺩﻮﺷﯽﻣ ﻞﯾﺪﺒﺗ §Hﺭﺎﺘﺨﻣﺩﻮﺧ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ§! ﮏﯾ ﻪﺑ §H[From.GetNameDefCap]§!"
+ FROM_becomes_nominal_puppet: ".ﺩﻮﺷﯽﻣ ﻞﯾﺪﺒﺗ §Hﯽﻤﺳﺍ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ§! ﮏﯾ ﻪﺑ §H[From.GetNameDefCap]§!"
+
+### Compliance ###
+ compliance_integration_50: "ﻡﺎﻏﺩﺍ"
+ compliance_integration_80: "ﻡﺎﻏﺩﺍ"
+ territorial_integration: "ﻡﺎﻏﺩﺍ"
+ territorial_integration_tt: ".ﺪﻨﮐﯽﻣ ﺩﺎﺠﯾﺍ ﺖﻟﺎﯾﺍ ﯼﻭﺭ ﻪﺘﺴﻫ ﮏﯾ ،(ﺩﺭﺍﺩ ﺖﻟﺎﯾﺍ ﻪﺑ ﯽﮕﺘﺴﺑ ﺭﺍﺪﻘﻣ) §Hﻖﺑﺎﻄﺗ ٪80 ﺎﯾ ٪50§! ﻪﺑ ﻥﺪﯿﺳﺭ ﺎﺑ"
+
+### World Tension ##
+ AL_avricourt_shelled: "ﺪﺷ ﻥﺍﺭﺎﺑﻪﻟﻮﻠﮔ §Y[GER.GetNonIdeologyNameDef]§! ﻂﺳﻮﺗ ﺭﻮﮑﯾﺭﻭﺁ ﯼﺎﺘﺳﻭﺭ"
+ AL_elfringen_shelled: "ﺪﺷ ﻥﺍﺭﺎﺑﻪﻟﻮﻠﮔ §Y[FRA.GetNonIdeologyNameDef]§! ﻂﺳﻮﺗ ﻦﮕﻨﯾﺮﻔﻟﺍ ﯼﺎﺘﺳﻭﺭ"
+ FRA_mobilizes_on_border: "ﺪﻨﮐﯽﻣ ﺞﯿﺴﺑ §Y[GER.GetAdjective]§! ﺯﺮﻣ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ §Y[FRA.GetNonIdeologyNameDefCap]§!"
+ GER_mobilizes_on_border: "ﺪﻨﮐﯽﻣ ﺞﯿﺴﺑ §Y[FRA.GetAdjective]§! ﺯﺮﻣ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ §Y[GER.GetNonIdeologyNameDefCap]§!"
+ AL_avricourt_apology: "ﺪﻨﮐﯽﻣ ﯽﻫﺍﻮﺧﺭﺬﻋ ﺭﻮﮑﯾﺭﻭﺁ ﻥﺍﺭﺎﺑﻪﻟﻮﻠﮔ ﺮﻃﺎﺧ ﻪﺑ §Y[GER.GetNonIdeologyNameDefCap]§!"
+ AL_elfringen_apology: "ﺪﻨﮐﯽﻣ ﯽﻫﺍﻮﺧﺭﺬﻋ ﻦﮕﻨﯾﺮﻔﻟﺍ ﻥﺍﺭﺎﺑﻪﻟﻮﻠﮔ ﺮﻃﺎﺧ ﻪﺑ §Y[FRA.GetNonIdeologyNameDefCap]§!"
+ AL_avricourt_compensation_sent: "ﺪﻨﮐﯽﻣ ﺖﺧﺍﺩﺮﭘ ﺭﻮﮑﯾﺭﻭﺁ ﯼﺍﺮﺑ ﺍﺭ §Y[FRA.GetNonIdeologyNameDef]§! ﺕﺭﺎﺴﺧ §Y[GER.GetNonIdeologyNameDefCap]§!"
+ AL_elfringen_compensation_sent: "ﺪﻨﮐﯽﻣ ﺖﺧﺍﺩﺮﭘ ﻦﮕﻨﯾﺮﻔﻟﺍ ﯼﺍﺮﺑ ﺍﺭ §Y[GER.GetNonIdeologyNameDef]§! ﺕﺭﺎﺴﺧ §Y[FRA.GetNonIdeologyNameDefCap]§!"
+ AL_uneasy_ceasefire: "§Yﻥﺎﻤﻟﺁ ﻭ ﻪﺴﻧﺍﺮﻓ§! ﺭﺍﺪﯾﺎﭘﺎﻧ ﺲﺑﺶﺗﺁ"
+ AL_rally_for_war: "ﺩﻮﺷﯽﻣ ﺞﯿﺴﺑ ﮓﻨﺟ ﯼﺍﺮﺑ §Y[THIS.GetNonIdeologyNameDefCap]§!"
+ country_joins_alliance_threat: "ﺩﺪﻧﻮﯿﭘﯽﻣ §Y[PREV.GetFactionName]§! ﻪﺑ §Y[THIS.GetNonIdeologyNameDefCap]§!"
+
+ second_weltkrieg_threat: "ﻡﻭﺩ ﮓﻨﺟﻥﺎﻬﺟ"
+ second_weltkrieg_has_started: "ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﻏﺁ ﻡﻭﺩ ﮓﻨﺟﻥﺎﻬﺟ"
+ second_weltkrieg_has_started_NOT: "§Rﺖﺳﺍ ﻩﺪﺸﻧ§! ﺯﺎﻏﺁ ﻡﻭﺩ ﮓﻨﺟﻥﺎﻬﺟ"
+ second_weltkrieg_has_ended: "ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﻡﻭﺩ ﮓﻨﺟﻥﺎﻬﺟ"
+
+### Operatives ###
+ operation_infiltrate_armed_forces_army_outcome: "$operation_infiltrate_armed_forces_army$ ﯽﯾﺍﺭﺎﮐ"
+ operation_infiltrate_armed_forces_army_risk: "$operation_infiltrate_armed_forces_army$ ﺮﻄﺧ"
+ operation_infiltrate_armed_forces_army_cost: "$operation_infiltrate_armed_forces_army$ ﻪﻨﯾﺰﻫ"
+
+ operation_infiltrate_armed_forces_navy_outcome: "$operation_infiltrate_armed_forces_navy$ ﯽﯾﺍﺭﺎﮐ"
+ operation_infiltrate_armed_forces_navy_risk: "$operation_infiltrate_armed_forces_navy$ ﺮﻄﺧ"
+ operation_infiltrate_armed_forces_navy_cost: "$operation_infiltrate_armed_forces_navy$ ﻪﻨﯾﺰﻫ"
+
+ operation_infiltrate_armed_forces_airforce_outcome: "$operation_infiltrate_armed_forces_airforce$ ﯽﯾﺍﺭﺎﮐ"
+ operation_infiltrate_armed_forces_airforce_risk: "$operation_infiltrate_armed_forces_airforce$ ﺮﻄﺧ"
+ operation_infiltrate_armed_forces_airforce_cost: "$operation_infiltrate_armed_forces_airforce$ ﻪﻨﯾﺰﻫ"
+
+ operation_infiltrate_civilian_outcome: "$operation_infiltrate_civilian$ ﯽﯾﺍﺭﺎﮐ"
+ operation_infiltrate_civilian_risk: "$operation_infiltrate_civilian$ ﺮﻄﺧ"
+ operation_infiltrate_civilian_cost: "$operation_infiltrate_civilian$ ﻪﻨﯾﺰﻫ"
+
+### Ship Name Lists ###
+ NAME_THEME_ISLANDS: "ﺮﯾﺍﺰﺟ"
+ NAME_THEME_ROYAL_BARGE: "ﯽﺘﻨﻄﻠﺳ ﺝﺭﺎﺑ"
+ NAME_THEME_ROYAL_HOUSES: "ﻑﺍﺮﺷﺍ ﻭ ﯽﺘﻨﻄﻠﺳ ﯼﺎﻫﻥﺍﺪﻧﺎﺧ"
+ NAME_THEME_MOUNTAINS: "ﺎﻫﻩﻮﮐ"
+ NAME_THEME_INSPIRATIONAL: "ﺶﺨﺑﻡﺎﻬﻟﺍ"
+ NAME_THEME_GENERALS: "ﺎﻫﻝﺍﺮﻧﮊ"
+ NAME_THEME_CALIPHS: "ﺎﻫﻪﻔﯿﻠﺧ"
+ NAME_THEME_MONARCHS: "ﻥﺎﻫﺎﺷﺩﺎﭘ"
+ NAME_THEME_FAMOUS_PEOPLE: "ﺭﻮﻬﺸﻣ ﺩﺍﺮﻓﺍ"
+
+### Second in Command ###
+ second_in_command_slot: "ﻦﯿﺸﻧﺎﺟ"
+ second_in_command: "ﻦﯿﺸﻧﺎﺟ"
+ second_in_command_cost_factor: "ﻦﯿﺸﻧﺎﺟ ﻪﻨﯾﺰﻫ"
+ second_in_command_cost_factor_tooltip: "$second_in_command_cost_factor$: $RIGHT|-=%0$"
+
+### Character Tooltips ###
+ is_dead: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺕﻮﻓ"
+ is_dead_NOT: "ﺖﺳﺍ ﻩﺩﺮﮑﻧ ﺕﻮﻓ"
+
+ is_second_in_command: "ﺖﺳﺍ ﻦﯿﺸﻧﺎﺟ"
+ is_second_in_command_NOT: "ﺖﺴﯿﻧ ﻦﯿﺸﻧﺎﺟ"
+
+ character_event_only: "ﺩﺍﺪﯾﻭﺭ ﻂﺳﻮﺗ ﻩﺪﺷ ﻪﻓﺎﺿﺍ"
+
+ is_monarch: "ﺖﺳﺍ ﻩﺎﺷﺩﺎﭘ"
+ is_monarch_NOT: "ﺖﺴﯿﻧ ﻩﺎﺷﺩﺎﭘ"
+
+ is_regent: "ﺖﺳﺍ ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﺶﻘﻧ ﯼﺎﻔﯾﺍ ﻝﺎﺣ ﺭﺩ"
+ is_regent_NOT: "ﺖﺴﯿﻧ ﻪﻨﻄﻠﺴﻟﺍﺐﯾﺎﻧ ﺶﻘﻧ ﯼﺎﻔﯾﺍ ﻝﺎﺣ ﺭﺩ"
+
+ is_monarchy: "ﺖﺳﺍ §Yﯽﻫﺎﺷﺩﺎﭘ§! ﮏﯾ §Y[THIS.GetNameWithFlag]§!"
+ is_monarchy_NOT: "§Yﺖﺴﯿﻧ§! §Rﯽﻫﺎﺷﺩﺎﭘ§! §Y[THIS.GetNameWithFlag]§!"
+
+### Mobilisation Effects ###
+ disband_ten_percent_units: ".ﺎﻫﻥﺁ ﺕﺍﺰﯿﻬﺠﺗ ﻆﻔﺣ ﺎﺑ ،ﺩﻮﺟﻮﻣ ﯼﺎﻫﺮﮑﺸﻟ ﻡﺎﻤﺗ ﺯﺍ §Y٪10§! ﻝﻼﺤﻧﺍ"
+ disband_twenty_percent_units: ".ﺎﻫﻥﺁ ﺕﺍﺰﯿﻬﺠﺗ ﻆﻔﺣ ﺎﺑ ،ﺩﻮﺟﻮﻣ ﯼﺎﻫﺮﮑﺸﻟ ﻡﺎﻤﺗ ﺯﺍ §Y٪20§! ﻝﻼﺤﻧﺍ"
+ disband_twenty_percent_units_delete_equipment: ".ﺩﻮﺟﻮﻣ ﯼﺎﻫﺮﮑﺸﻟ ﻡﺎﻤﺗ ﺯﺍ §Y٪20§! ﻝﻼﺤﻧﺍ"
+ disband_fifty_percent_units: ".ﺎﻫﻥﺁ ﺕﺍﺰﯿﻬﺠﺗ ﻆﻔﺣ ﺎﺑ ،ﺩﻮﺟﻮﻣ ﯼﺎﻫﺮﮑﺸﻟ ﻡﺎﻤﺗ ﺯﺍ §Y٪50§! ﻝﻼﺤﻧﺍ"
+
+### MIO Policies ###
+ mio_policy_general_industrial_self_sufficiency: "ﯽﺘﻌﻨﺻ ﯽﯾﺎﻔﮐﺩﻮﺧ"
+
+### Custom Triggers ###
+ is_in_faction_but_not_leader: "ﺖﺴﯿﻧ ﻥﺁ ﺮﺒﻫﺭ ﺎﻣﺍ ﺖﺳﺍ ﺡﺎﻨﺟ ﺭﺩ"
+ is_in_faction_but_not_leader_NOT: "ﺖﺴﯿﻧ ﯽﺣﺎﻨﺟ ﭻﯿﻫ ﺭﺩ ﺎﯾ ﺖﺳﺍ ﺡﺎﻨﺟ ﺮﺒﻫﺭ"
+
+ imminent_war: "ﺪﺷ ﺪﻫﺍﻮﺧ ﮓﻨﺟ ﺩﺭﺍﻭ ﯼﺩﻭﺯﻪﺑ ﻻﺎﻤﺘﺣﺍ §Y[THIS.GetNameWithFlag]§!"
+ imminent_war_NOT: "ﺩﻮﺷ ﮓﻨﺟ ﺩﺭﺍﻭ ﯼﺩﻭﺯﻪﺑ ﺖﺳﺍ ﺪﯿﻌﺑ §Y[THIS.GetNameWithFlag]§!"
+
+ has_guarantor: "ﺖﺳﺍ ﻩﺪﺷﻦﯿﻤﻀﺗ"
+ has_guarantor_NOT: "ﺖﺳﺍ ﻩﺪﺸﻧﻦﯿﻤﻀﺗ"
+
+### Events ###
+ generic_events.100.t: "ﺪﺷ ﺭﺍﺮﻗﺮﺑ [Root.GetNameDef] ﺭﺩ ﻢﻈﻧ"
+ generic_events.100.d: "ﯽﻓﺎﮐ ﻝﺮﺘﻨﮐ [Root.GetAdjective] ﺶﺗﺭﺍ ،ﺖﺳﺍ [Root.overlord.GetAdjective] ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻨﭽﻤﻫ [Root.GetNameDef] ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﺯﺍ ﯽﺗﺎﺟﺭﺩ ﻝﺎﻤﻋﺍ ﻥﺎﮑﻣﺍ ﻥﻮﻨﮐﺍ ﻪﮐ ﻩﺩﺮﮐ ﻝﺎﻤﻋﺍ ﺩﻮﺧ ﯼﺎﻫﺯﺮﻣ ﺮﺑ\nﭻﯿﻫ ﻪﺑ - ﺖﺴﯿﻧ ﻝﻼﻘﺘﺳﺍ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﺷ ﻢﻫﺍﺮﻓ ﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ\nﺖﯿﻨﻣﺍ ﻦﯿﻣﺄﺗ ﯼﺍﺮﺑ ﺮﮕﯾﺩ ﻪﮐ ﺖﺳﺍ ﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ﺎﻣﺍ - ﻪﺟﻭ\n.ﻢﯾﺭﺍﺪﻧ [Root.overlord.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ ﺮﺑ ﻪﯿﮑﺗ ﻪﺑ ﯼﺯﺎﯿﻧ ﻥﺎﻤﯾﺎﻫﺯﺮﻣ"
+ generic_events.100.a: "ﯽﻟﺎﻋ"
+
+ generic_events.101.t: "ﺪﺷ ﺭﺍﺮﻗﺮﺑ [From.GetNameDef] ﺭﺩ ﻢﻈﻧ"
+ generic_events.101.d: "ﯽﻓﺎﮐ ﻝﺮﺘﻨﮐ [From.GetAdjective] ﺶﺗﺭﺍ ،ﺖﺳﺍ [Root.GetAdjective] ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻨﭽﻤﻫ [From.GetNameDef] ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ\nﺯﺍ ﯽﺗﺎﺟﺭﺩ ﻥﺎﮑﻣﺍ ﻥﻮﻨﮐﺍ ﻪﮐ ﻩﺩﺮﮐ ﻝﺎﻤﻋﺍ ﺩﻮﺧ ﯼﺎﻫﺯﺮﻣ ﺮﺑ\n- ﻪﺟﻭ ﭻﯿﻫ ﻪﺑ - ﺖﺴﯿﻧ ﻝﻼﻘﺘﺳﺍ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﺷ ﻢﻫﺍﺮﻓ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ\nﺖﯿﻨﻣﺍ ﻦﯿﻣﺄﺗ ﯼﺍﺮﺑ ﺮﮕﯾﺩ ﺎﻫﻥﺁ ﻪﮐ ﺖﺳﺍ ﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ﺎﻣﺍ\nﻦﯾﺍﺮﺑﺎﻨﺑ ﻭ ﺪﻧﺭﺍﺪﻧ [Root.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ ﺮﺑ ﻪﯿﮑﺗ ﻪﺑ ﯼﺯﺎﯿﻧ ﻥﺎﺸﯾﺎﻫﺯﺮﻣ\n.ﺪﻨﺘﺴﯿﻧ ﺎﻣ ﺪﯾﺪﺷ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺮﮕﯾﺩ"
+ generic_events.101.a: ".ﺪﺷﺎﺑ ﺭﻮﻃﻦﯿﻤﻫ"
+
+ generic_events.102.t: "؟[Root.GetAdjective] ﯼﺍﺮﺑ ﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ"
+ generic_events.102.d: "ﯽﺑﺎﯾﺯﺎﺑ ﺎﺑ ﺎﻣﺍ ،ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ [Root.overlord.GetAdjective] ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻨﭽﻤﻫ [Root.GetNameDefCap]\n[Root.GetAdjective] ﺕﺭﺪﻗ .ﺖﺳﺍ ﺶﻫﺎﮐ ﻝﺎﺣ ﺭﺩ ﻊﻄﻗ ﺭﻮﻃﻪﺑ ﻝﺮﺘﻨﮐ ﻥﺁ ،ﺎﻣ ﺕﺭﺪﻗ\nﯼﺍﺮﺑ ﺎﻣ ﻥﺍﺮﺒﻫﺭ ﻻﺎﺣ ﻦﯿﻤﻫ ﻭ ﺩﻮﺷ ﺭﺎﻬﻣ ﯽﺘﺣﺍﺭﻪﺑ ﻪﮐ ﺖﺴﯿﻧ ﯼﺰﯿﭼ\nﺎﻣ [Root.overlord.GetAdjective] ﺏﺎﺑﺭﺍ ﺎﻌﻄﻗ .ﺪﻨﻧﺯﯽﻣ ﺩﺎﯾﺮﻓ ﺩﻮﺧ ﺭﻮﻣﺍ ﺮﺑ ﺮﺘﺸﯿﺑ ﻝﺮﺘﻨﮐ\n.ﺪﻨﮐ ﺖﻣﻭﺎﻘﻣ ﺎﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﯽﻧﻻﻮﻃ ﺕﺪﻣ ﯼﺍﺮﺑ ﺖﺴﻧﺍﻮﺗ ﺪﻫﺍﻮﺨﻧ"
+ generic_events.102.a: "![Root.GetNameDef] ﺩﺎﺑ ﻩﺪﻧﺯ"
+
+ generic_events.103.t: "[From.GetAdjective] ﯼﺍﺮﺑ ﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ"
+ generic_events.103.d: "ﯽﺑﺎﯾﺯﺎﺑ ﺎﺑ ﺎﻣﺍ ،ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ [Root.GetAdjective] ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻨﭽﻤﻫ [From.GetNameDefCap]\nﻪﮐ ﺖﺴﯿﻧ ﯼﺰﯿﭼ [From.GetAdjective] ﺕﺭﺪﻗ .ﺖﺳﺍ ﺶﻫﺎﮐ ﻝﺎﺣ ﺭﺩ ﻝﺮﺘﻨﮐ ﻥﺁ ،ﻥﺎﺸﺗﺭﺪﻗ\nﺮﺘﺸﯿﺑ ﻝﺮﺘﻨﮐ ﯼﺍﺮﺑ ﺎﻫﻥﺁ ﻥﺍﺮﺒﻫﺭ ﺩﺎﯾﺮﻓ ﻭ ﺩﻮﺷ ﺭﺎﻬﻣ ﯽﺘﺣﺍﺭﻪﺑ\n.ﺩﻮﺷﯽﻣ ﻩﺪﯿﻨﺷ ﺭﻮﺸﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ،ﺩﻮﺧ ﺭﻮﻣﺍ ﺮﺑ"
+ generic_events.103.a: "ﻢﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺮﻈﻧ ﺮﯾﺯ ﺖﻗﺩﻪﺑ ﺍﺭ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﺪﯾﺎﺑ"
+
+ generic_events.106.t: "ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﻩﺯﺭﺎﺒﻣ"
+ generic_events.106.d: "ﯼﺍﺮﺑ ﺎﻣ .ﺖﺳﺍ ﺵﺰﻐﻟ ﻝﺎﺣ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﯽﺗﺪﻣ [Root.GetAdjective] ﺖﻟﻭﺩ ﺮﺑ [Root.overlord.GetAdjective] ﻝﺮﺘﻨﮐ\nﺪﻨﻤﺗﺭﺪﻗ ﺪﺣ ﺯﺍ ﺶﯿﺑ ،ﺪﻨﻨﮐ ﺭﺎﻬﻣ ﺍﺭ ﺎﻣ ﺪﻨﻧﺍﻮﺘﺑ ﺎﻫﻥﺁ ﻪﮑﻨﯾﺍ\nﺩﻮﺟﻭ [Root.GetNameDef] ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ [Root.GetAdjective] ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﯽﻣﻮﻤﻋ ﺩﺎﯾﺮﻓ .ﻢﯿﺘﺴﻫ\n.ﺪﯿﺳﺭ ﺪﻫﺍﻮﺧ ﺍﺮﻓ ﺎﻣ ﻥﺎﻣﺯ ﯼﺩﻭﺯﻪﺑ ﻭ ﺩﺭﺍﺩ"
+ generic_events.106.a: "!ﺩﺍﺯﺁ [Root.GetName] ﺩﺎﺑ ﻩﺪﻧﺯ"
+ generic_events.106.b: "ﻢﯾﻮﺷ ﺩﻮﺧ ﻝﻼﻘﺘﺳﺍ ﺭﺎﺘﺳﺍﻮﺧ ﺪﯾﺎﺑ ﺎﻣ ،ﻪﻠﺑ"
+ generic_events.106.c: "ﻢﯿﻨﮑﻧ ﮏﯾﺮﺤﺗ ﺍﺭ ﺭﻮﺒﻧﺯ ﻪﻧﻻ ﺖﺳﺍ ﺮﺘﻬﺑ ،ﻪﻧ"
+
+ generic_events.107.t: "ﺪﺷ ﻝﻼﻘﺘﺳﺍ ﺭﺎﺘﺳﺍﻮﺧ [From.GetNameDefCap]"
+ generic_events.107.d: "ﺶﯿﺑ ﺎﻫﻥﺁ .ﺖﺳﺍ ﺵﺰﻐﻟ ﻝﺎﺣ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﯽﺗﺪﻣ [From.GetAdjective] ﺖﻟﻭﺩ ﺮﺑ [Root.GetAdjective] ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ ﻥﺎﺷﺭﺎﻬﻣ ﻞﻣﺎﮐ ﺭﻮﻃﻪﺑ ﻢﯿﻧﺍﻮﺘﺑ ﻪﮐ ﺪﻨﺘﺴﻫ ﺪﻨﻤﺗﺭﺪﻗ ﺪﺣ ﺯﺍ\nﻭ ﺩﺭﺍﺩ ﺩﻮﺟﻭ [From.GetNameDef] ﯼﺩﺍﺯﺁ ﯼﺍﺮﺑ [From.GetAdjective] ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﯽﻣﻮﻤﻋ ﺩﺎﯾﺮﻓ\nﻩﺩﺮﮐ ﻪﺋﺍﺭﺍ ﺍﺭ ﻞﻣﺎﮐ ﻝﻼﻘﺘﺳﺍ ﯼﺎﺿﺎﻘﺗ ﺎﻤﺳﺭ ﺎﻫﻥﺁ ﺖﻟﻭﺩ ﻥﻮﻨﮐﺍ\n.ﺖﺳﺍ"
+ generic_events.107.a: "ﻢﯿﺘﺴﻫ ﺖﺳﻭﺩ ﺯﻮﻨﻫ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ،ﺪﻧﻭﺮﺑ ﺭﺍﺬﮕﺑ"
+ generic_events.107.b: "ﻦﮐ ﺶﺷﻮﻣﺍﺮﻓ ؟ﺪﻨﻨﮐﯽﻣ ﯽﺧﻮﺷ ﺎﯾﺁ"
+
+ generic_events.108.t: "ﺪﺷ ﺩﺭ ﻝﻼﻘﺘﺳﺍ"
+ generic_events.108.d: "ﻝﺎﺣ ﺭﺩ ﺎﻣ ﻪﭼﺮﮔﺍ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺭ ﺍﺭ ﺎﻣ ﻝﻼﻘﺘﺳﺍ ﯼﺎﺿﺎﻘﺗ [From.GetAdjective] ﺖﻟﻭﺩ\nﻥﺎﻨﭽﻤﻫ ﺎﻣﺍ ،ﻢﯿﺘﺴﻫ ﺎﻫﻥﺁ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻤﺳﺍ ﻂﻘﻓ ﻢﻫ ﺮﺿﺎﺣ\n.ﺪﻫﺩﯽﻣ ﺭﺍﺯﺁ ﺍﺭ ﺎﻣ ﺎﻫﺖﯾﺩﻭﺪﺤﻣ"
+ generic_events.108.a: "ﺖﺴﯿﻧ ﺍﺮﺟﺎﻣ ﻥﺎﯾﺎﭘ ﻦﯾﺍ"
+
+ KR_fight_for_independence: "ﻝﻼﻘﺘﺳﺍ ﻡﻼﻋﺍ"
+ KR_fight_for_independence_desc: "ﺎﻣﺍ ،ﺪﺷﺎﺑ ﻩﺩﺮﮐ ﺩﺭ ﺍﺭ ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ ﺖﺳﺍ ﻦﮑﻤﻣ [From.GetNameDefCap]\nﺭﻮﺒﺠﻣ ﺮﮔﺍ ﯽﺘﺣ ،ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺩﺍﺯﺁ ﺎﻣ .ﺖﺴﯿﻧ ﺍﺮﺟﺎﻣ ﻥﺎﯾﺎﭘ ﻦﯾﺍ\n!ﻢﯿﮕﻨﺠﺑ ﻥﺁ ﯼﺍﺮﺑ ﻢﯾﻮﺷ"
+
+ generic_events.109.t: "ﺩﺮﮐ ﻝﻼﻘﺘﺳﺍ ﻡﻼﻋﺍ [From.GetNameDefCap]"
+ generic_events.109.d: "ﺎﻫﻥﺁ ﯼﺍﺮﺑ [From.GetNameDef] ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ ﺯﺍ ﺎﻣ ﯼﺭﺍﺩﺩﻮﺧ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ\nﺩﺍﺯﺁ [Root.GetAdjective] ﻝﺮﺘﻨﮐ ﺯﺍ ﺍﺭ ﺩﻮﺧ ﻝﺎﺣ ﺮﻫ ﻪﺑ ﺎﻫﻥﺁ .ﺖﺳﺍ ﻩﺩﻮﺒﻧ ﯽﻓﺎﮐ\n.ﺪﻧﺍﻩﺩﺮﮐ ﻡﻼﻋﺍ"
+ generic_events.109.a: "ﺪﻧﻭﺮﺑ ﺭﺍﺬﮕﺑ !ﻩﻭﺍ"
+ generic_events.109.b: "!ﺪﯾﺩ ﻢﯿﻫﺍﻮﺧ ﺩﺭﻮﻣ ﻦﯾﺍ ﺭﺩ"
+
+ generic_events.110.t: "ﻝﻼﻘﺘﺳﺍ ﯼﺍﺮﺑ ﮓﻨﺟ"
+ generic_events.110.d: "[Root.GetNameDef] ﺭﺩ ﯽﻤﮑﺤﻣ ﯼﺎﭘ ﯼﺎﺟ ﺪﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ ﻖﺑﺎﺳ ﺏﺎﺑﺭﺍ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ\nﺪﯾﺎﺷ .ﻢﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﺎﻫﻥﺁ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﻢﻫ ﺎﻣ ﺎﻣﺍ ...ﺪﻨﮐ ﺍﺪﯿﭘ\nﺖﯿﻌﺿﻭ ﻦﯾﺍ ﻪﺑ ﻭ ﻢﯿﻨﮐ ﺲﺑﺶﺗﺁ ﺖﺳﺍﻮﺧﺭﺩ ﻪﮐ ﻩﺪﯿﺳﺭ ﻥﺁ ﻥﺎﻣﺯ\n؟ﻢﯿﻫﺩ ﻥﺎﯾﺎﭘ"
+ generic_events.110.a: "ﻢﯿﻫﺩ ﻥﺎﯾﺎﭘ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ﻪﺑ ﺪﯿﯾﺎﯿﺑ ،ﻪﻠﺑ"
+ generic_events.110.b: "!ﺖﺳﺍ ﻝﻼﻘﺘﺳﺍ ﺯﺍ ﺮﺗﺍﺮﻓ ﻥﻮﻨﮐﺍ ﻉﻮﺿﻮﻣ ﻦﯾﺍ !ﻪﻧ"
+
+ generic_events.111.t: "[From.GetAdjective] ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ"
+ generic_events.111.d: "ﺎﻣ ﺯﺍ ﻡﺍﺪﮐﭻﯿﻫ ﻭ ﺩﺭﺍﺩ ﻪﻣﺍﺩﺍ ﻪﮐ ﺖﺳﺍ ﯽﺗﺪﻣ [From.GetNameDef] ﺎﺑ ﮓﻨﺟ\nﻥﺁ ﻥﺎﻣﺯ ﺪﯾﺎﺷ .ﻢﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯼﺭﺎﮑﺷﺁ ﯼﺮﺗﺮﺑ ﻢﯾﺍﻪﺘﺴﻧﺍﻮﺘﻧ\nﻭ ﻢﯿﺳﺎﻨﺸﺑ ﺖﯿﻤﺳﺭ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﻝﻼﻘﺘﺳﺍ ﯽﮔﺩﺎﺳ ﻪﺑ ﻪﮐ ﻩﺪﯿﺳﺭ\n.ﻢﯿﻨﮐ ﺶﻣﺎﻤﺗ"
+ generic_events.111.a: "ﻢﯿﻫﺩ ﻥﺎﯾﺎﭘ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ﻪﺑ ﺪﯿﯾﺎﯿﺑ ،ﻪﻠﺑ"
+ generic_events.111.b: "!ﺪﻧﺎﺳﺭ ﻢﯿﻫﺍﻮﺧ ﻥﺎﯾﺎﭘ ﻪﺑ ﺍﺭ ﻦﯾﺍ ﺎﻣ !ﻪﻧ"
+
+ generic_events.250.t: "؟ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻪﺑ [marked_country.GetNameDef] ﻞﯾﺪﺒﺗ"
+ generic_events.250.d: "ﺽﺮﻓﺶﯿﭘ ﺖﯿﻌﺿﻭ ﺯﺍ ﻭ ﺪﻨﮐﯽﻣ ﻞﯾﺪﺒﺗ [to_be_overlord.GetNameDef] ﻊﺑﺎﺗ ﮏﯾ ﻪﺑ ﺍﺭ [marked_country.GetNameDef] ﺭﺎﮐ ﻦﯾﺍ\nﺎﻫﻥﺁ ﺮﮔﺍ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻩﺩﺎﻔﺘﺳﺍ «ﻩﺪﺷﻝﺎﻐﺷﺍ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ»\nﺎﻣﺍ ،ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﮎﺮﺗ ﺍﺭ ﻥﺁ ،ﺪﻨﺷﺎﺑ ﯼﺮﮕﯾﺩ (ﻦﺸﮑﻓ) ﺡﺎﻨﺟ ﺭﺩ\nﺮﮔﺍ .ﺪﻫﺩﯽﻤﻧ ﻥﺎﯾﺎﭘ ﺎﻫﻥﺁ ﯽﻠﻌﻓ ﯼﺎﻫﮓﻨﺟ ﺯﺍ ﮏﯾﭻﯿﻫ ﻪﺑ ﺭﺎﮐ ﻦﯾﺍ\nﻡﺍﺪﻗﺍ ﻪﻧﺎﮔﺍﺪﺟ ﺪﯾﺎﺑ ،ﺪﯿﻫﺩ ﻡﺎﺠﻧﺍ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﺪﯿﻫﺍﻮﺧﯽﻣ\n.ﺪﯿﻨﮐ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+ generic_events.250.a: "ﻩﺪﺑ ﺶﻣﺎﺠﻧﺍ"
+ generic_events.250.b: "ﺪﻨﻨﮐ ﻆﻔﺣ ﺍﺭ ﻥﺎﺷﯽﻠﻌﻓ ﺖﻟﻭﺩ ﺭﺍﺬﮕﺑ ﺎﻣﺍ ،ﻩﺪﺑ ﺶﻣﺎﺠﻧﺍ"
+ generic_events.250.c: "...ﺮﺘﺸﯿﺑ ﺮﮑﻓ ﯽﻤﮐ ﺎﺑ"
+
+ generic_events.251.t: "؟[marked_country.GetNameDef] ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ generic_events.251.d: "ﺎﻫﻥﺁ ﯽﻠﻌﻓ ﺖﻟﻭﺩ ﻡﺍﺪﻗﺍ ﻦﯾﺍ .ﺪﻨﮐﯽﻣ ﻞﻘﺘﺴﻣ ﻼﻣﺎﮐ ﺍﺭ [marked_country.GetNameDef] ﺭﺎﮐ ﻦﯾﺍ\nﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ ﯽﯾﺍﻮﺘﺤﻣ ﺩﺎﻣ ﻪﮑﻨﯾﺍ ﺮﮕﻣ) ﺪﻫﺩﯽﻤﻧ ﺮﯿﯿﻐﺗ ﺍﺭ\nﯽﺣﺎﻨﺟ ﺭﺩ ﺮﮔﺍ) ﺎﻫﻥﺁ ﺡﺎﻨﺟ ﺯﺍ ﺍﺭ [marked_country.GetNameDef] ،(ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺭﺎﮐﺩﻮﺧ\n.ﺪﻨﮐﯽﻤﻧ ﺝﺭﺎﺧ ﯽﮕﻨﺟ ﭻﯿﻫ ﺯﺍ ﺍﺭ ﺎﻫﻥﺁ ﻭ ﺪﻨﮐﯽﻤﻧ ﻑﺬﺣ (ﺪﻨﺷﺎﺑ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+
+ generic_events.252.t: "؟[to_be_faction_leader.GetFactionName] ﻪﺑ ﻦﺘﺳﻮﯿﭘ"
+ generic_events.252.d: "ﺩﻮﺧ ﺡﺎﻨﺟ ﺮﺒﻫﺭ ﺮﮔﺍ ﻭ ﺩﺪﻧﻮﯿﭙﺑ [to_be_faction_leader.GetFactionName] ﻪﺑ [marked_country.GetNameDef] ﺩﻮﺷﯽﻣ ﺚﻋﺎﺑ ﺭﺎﮐ ﻦﯾﺍ\nﮎﺮﺗ ﺍﺭ ﻥﺁ ،ﺪﻨﺷﺎﺑ ﯽﺣﺎﻨﺟ ﺭﺩ ﺮﮔﺍ ﺎﯾ ﻩﺩﺮﮐ ﻞﺤﻨﻣ ﺍﺭ ﻥﺁ ،ﺪﻨﺷﺎﺑ\nﻥﺁ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻪﮐ ﯽﯾﺎﻫﮓﻨﺟ ﺯﺍ ﮏﯾﭻﯿﻫ ﺭﺎﮐ ﻦﯾﺍ .ﺪﻨﻨﮐ\n.ﺪﻫﺩﯽﻤﻧ ﺮﯿﯿﻐﺗ ﺍﺭ ﺪﻨﺘﺴﻫ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+
+ generic_events.253.t: "؟[marked_country.GetFactionName] ﯼﺮﺒﻫﺭ"
+ generic_events.253.d: ".ﺪﻨﮐﯽﻣ ﻞﯾﺪﺒﺗ [marked_country.GetFactionName] ﺡﺎﻨﺟ ﺮﺒﻫﺭ ﻪﺑ ﺍﺭ [marked_country.GetNameDef] ﺭﺎﮐ ﻦﯾﺍ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+
+ generic_events.254.t: "؟[marked_country.GetFactionName] ﮎﺮﺗ"
+ generic_events.254.d: "ﺡﺎﻨﺟ ﺮﺒﻫﺭ ﺮﮔﺍ ﻭ ﺩﻮﺷ ﺝﺭﺎﺧ [marked_country.GetFactionName] ﺯﺍ [marked_country.GetNameDef] ﺩﻮﺷﯽﻣ ﺚﻋﺎﺑ ﺭﺎﮐ ﻦﯾﺍ\nﻪﮐ ﯽﯾﺎﻫﮓﻨﺟ ﺯﺍ ﮏﯾﭻﯿﻫ ﺮﺑ ﻡﺍﺪﻗﺍ ﻦﯾﺍ .ﺪﻨﮐ ﻞﺤﻨﻣ ﺍﺭ ﻥﺁ ،ﺪﺷﺎﺑ\n.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺨﻧ ﯼﺮﯿﺛﺄﺗ ﺪﻨﺘﺴﻫ ﻥﺁ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+
+ generic_events.255.t: "؟[peace_target.GetNameDef] ﺎﺑ ﺢﻠﺻ"
+ generic_events.255.d: "ﺢﻠﺻ ﺎﻫﻥﺁ ﻥﺍﺪﺤﺘﻣ ﻡﺎﻤﺗ ﻭ [peace_target.GetNameDef] ﺎﺑ ،ﺶﻧﺍﺪﺤﺘﻣ ﻡﺎﻤﺗ ﻩﺍﺮﻤﻫ ﻪﺑ [marked_country.GetNameDefCap]\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺭﺍﺮﻗﺮﺑ (ﺯﺮﻣ ﺮﯿﯿﻐﺗ ﻥﻭﺪﺑ) ﺪﯿﻔﺳ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+ generic_events.255.b: "ﺢﻠﺻ ﯼﺭﺍﺮﻗﺮﺑ ﺲﭙﺳ ،ﺶﻧﺍﺪﺤﺘﻣ ﺯﺍ [marked_country.GetNameDef] ﻥﺩﺮﮐ ﺍﺪﺟ"
+
+ generic_events.256.t: "؟ﺢﻠﺻ ﺎﺑ ﺎﻫﮓﻨﺟ ﻡﺎﻤﺗ ﺯﺍ ﺝﻭﺮﺧ"
+ generic_events.256.d: "ﺭﺍﺮﻗﺮﺑ ﺩﻮﺧ ﯽﻠﻌﻓ ﯼﺎﻫﮓﻨﺟ ﻡﺎﻤﺗ ﯼﺍﺮﺑ ﻪﻧﺎﮔﺍﺪﺟ ﺪﯿﻔﺳ ﺢﻠﺻ ﮏﯾ [marked_country.GetNameDefCap]\nﺩﺍﺯﺁ ﺍﺪﺘﺑﺍ ،ﺪﺷﺎﺑ ﻊﺑﺎﺗ ﺖﻟﻭﺩ ﮏﯾ ﺭﻮﺸﮐ ﻦﯾﺍ ﺮﮔﺍ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ\nﺝﺭﺎﺧ ﻥﺁ ﺯﺍ ﺪﯾﺎﺑ ﺍﺪﺘﺑﺍ ،ﺪﺷﺎﺑ ﯽﺣﺎﻨﺟ ﺭﺩ ﺮﮔﺍ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ\n.ﺩﻮﺷ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+
+ generic_events.257.t: "؟[war_target.GetNameDef] ﺎﺑ ﮓﻨﺟ"
+ generic_events.257.d: "ﻥﺩﻮﺑ ﺮﺒﺘﻌﻣ ﯼﺍﺮﺑ ﯽﺳﺭﺮﺑ ﭻﯿﻫ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﮓﻨﺟ ﻥﻼﻋﺍ [war_target.GetNameDef] ﻪﺑ [marked_country.GetNameDefCap]\nﺭﺩ ﻭ ﺪﻨﺷﺎﺒﻧ ﺪﺤﺘﻣ ﺭﻮﺸﮐ ﻭﺩ ﻪﮑﻨﯾﺍ ﺰﺟ ،ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﻥﻼﻋﺍ ﻦﯾﺍ\n.ﺪﻨﺷﺎﺒﻧ ﮓﻨﺟ ﺭﺩ ﻢﻫ ﺎﺑ ﺮﺿﺎﺣ ﻝﺎﺣ\n\n§Rﺎﺑ !ﺪﻨﮐ ﺏﺍﺮﺧ ﺍﺭ Kaiserreich ﯼﺍﻮﺘﺤﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ﻦﯾﺍ :ﻪﺟﻮﺗ§!\n§R!!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﺖﯿﻟﻮﺌﺴﻣ§!"
+
+### Government in Exile Events ###
+ mtg_exile_leader_added.1.t: "ﺪﻫﺩﯽﻣ ﺖﻣﺪﺧ ﺩﺎﻬﻨﺸﯿﭘ [exile_nation.GetAdjective] ﯼﺪﯿﻌﺒﺗ ﺮﺒﻫﺭ"
+ mtg_exile_leader_added.1.desc: ".ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻣ ﮎﺮﺘﺸﻣ ﻩﺯﺭﺎﺒﻣ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ ﺕﺎﻣﺪﺧ ﻭﺍ ،ﺖﺣﺍﺮﺘﺳﺍ ﻩﺎﺗﻮﮐ ﻩﺭﻭﺩ ﮏﯾ ﺯﺍ ﺲﭘ .ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺖﺨﺘﯾﺎﭘ ﻪﺑ ﻡﺎﺠﻧﺍﺮﺳ ﺎﻣ ﻩﺩﺭﻮﺧﺖﺴﮑﺷ ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﯽﮑﯾ ﺯﺍ ﻪﺒﺗﺭﯽﻟﺎﻋ ﯽﻣﺎﻈﻧ ﺮﺴﻓﺍ ﮏﯾ ،ﻑﺮﻃﯽﺑ ﺭﻮﺸﮐ ﻦﯾﺪﻨﭼ ﻭ ﻦﻤﺷﺩ ﻝﺎﻐﺷﺍ ﺖﺤﺗ ﻭﺮﻤﻠﻗ ﻥﺎﯿﻣ ﺯﺍ ﺮﻄﺧﺮﭘ ﻭ ﯽﻧﻻﻮﻃ ﯼﺮﻔﺳ ﺯﺍ ﺲﭘ"
+ mtg_exile_leader_added.1.a: ".ﺖﺳﺍ ﻩﺪﺸﻧ ﻡﺎﻤﺗ ﺯﻮﻨﻫ ﺎﻤﺷ ﻩﺯﺭﺎﺒﻣ"
+
+ mtg_exile_government.2.title: "[From.GetAdjective] ﺪﯿﻌﺒﺗ ﺭﺩ ﺖﻟﻭﺩ"
+ mtg_exile_government.2.desc: ".ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﮓﻨﺟ ﺯﺍ ﺲﭘ ﺢﻠﺻ ﺖﻬﺟ ﯽﮔﺩﺎﻣﺁ ﯼﺍﺮﺑ ﺍﺭ [From.GetRulingParty] ﺖﻗﻮﻣ ﻪﻨﯿﺑﺎﮐ ﮏﯾ ﺩﺪﺠﻣ ﻞﯿﮑﺸﺗ ﻭ [From.GetNameDef] ﻪﺑ ﺖﺸﮔﺯﺎﺑ ﻩﺯﺎﺟﺍ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﺳﺍﻮﺧﺭﺩ [Root.GetAdjective] ﺖﻟﻭﺩ ﺯﺍ ﺎﻤﺳﺭ [From.GetLeader]"
+ mtg_exile_government.2.a: ".ﺪﻧﺩﺮﮔﺯﺎﺑ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﻪﺑ ﺎﻫﻥﺁ ﻪﮐ ﻩﺪﯿﺳﺭ ﻥﺁ ﻥﺎﻣﺯ"
+ mtg_exile_government.2.b: ".ﺖﺳﺍ ﻩﺪﯿﺳﺮﻧ ﺍﺮﻓ ﺶﻧﺎﻣﺯ ﺯﻮﻨﻫ"
+
+ mtg_exile_government.3.title: "ﺪﻨﮐﯽﻣ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻡﺎﻏﺩﺍ ﺖﺳﺍﻮﺧﺭﺩ [From.GetName]"
+ mtg_exile_government.3.desc: ".ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺶﯾﺍﺰﻓﺍ ﺕﺪﺷ ﻪﺑ ﻥﺎﺷﯽﻠﻌﻓ ﻞﻘﺘﺴﻣ ﺕﺎﻣﺍﺪﻗﺍ ﺎﺑ ﻪﺴﯾﺎﻘﻣ ﺭﺩ ﺎﻫﻥﺁ ﯽﺸﺨﺑﺮﺛﺍ ،ﺎﻣ ﯼﺎﻫﯽﺘﺸﮐ ﺮﺑ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ ﯼﺍﺮﺑ [From.GetAdjective] ﯽﯾﺎﯾﺭﺩ ﻥﺍﺰﯾﺭﻪﻣﺎﻧﺮﺑ ﻪﺑ ﻥﺩﺍﺩ ﻩﺯﺎﺟﺍ ﺎﺑ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﻝﻻﺪﺘﺳﺍ ﺎﻫﻥﺁ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻪﺋﺍﺭﺍ ﺎﻣ ﻪﺑ ﺩﻮﺧ ﻥﺎﮔﻭﺎﻧ ﺭﺩ ﺎﻣ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻡﺎﻏﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﯽﺣﺮﻃ [From.GetAdjective] ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﯽﻫﺪﻧﺎﻣﺮﻓ"
+ mtg_exile_government.3.a: ".ﻢﯿﻘﻓﺍﻮﻣ ﺎﻣ"
+ mtg_exile_government.3.b: ".ﺩﺮﮐ ﻢﯿﻫﺍﻮﺨﻧ ﺖﻣﺪﺧ ﺎﻫﻥﺁ ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﺎﻣ"
+
+ mtg_exile_government.4.title: "ﺩﺮﯾﺬﭘﯽﻣ ﺍﺭ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻡﺎﻏﺩﺍ [From.GetName]"
+ mtg_exile_government.4.desc: ".ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﻞﻤﻋ ﺎﻣ ﯽﻫﺪﻧﺎﻣﺮﻓ ﺖﺤﺗ ﺎﻫﻥﺁ ﯼﺎﻫﯽﺘﺸﮐ ﺲﭘ ﻦﯾﺍ ﺯﺍ ﻭ ﻩﺩﺮﮐ ﺖﻘﻓﺍﻮﻣ ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﻉﻼﻃﺍ ﺎﻣ ﻪﺑ [From.GetAdjective] ﺖﻟﻭﺩ"
+ mtg_exile_government.4.a: ".ﯽﻟﺎﻋ"
+
+ mtg_exile_government.5.title: "ﺪﻨﮐﯽﻣ ﺩﺭ ﺍﺭ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻡﺎﻏﺩﺍ [From.GetName]"
+ mtg_exile_government.5.desc: ".ﺩﺍﺩ ﺪﻨﻫﺍﻮﺧ ﻡﺎﺠﻧﺍ ﻞﻘﺘﺴﻣ ﺕﺭﻮﺻ ﻪﺑ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﺎﻣﺍ ،ﺪﻨﻨﮐ ﮏﻤﮐ ﺎﻣ ﻪﺑ ﺪﻧﺭﺍﺩ ﺪﺼﻗ ﺎﻫﻥﺁ .ﺩﺮﮐ ﺪﻫﺍﻮﺨﻧ ﺖﻣﺪﺧ ﯽﺟﺭﺎﺧ ﺕﺭﺪﻗ ﮏﯾ ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﺰﮔﺮﻫ ﺎﻫﻥﺁ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﻪﮐ ﺖﺳﺍ ﻩﺩﺍﺩ ﻉﻼﻃﺍ ﺎﻣ ﻪﺑ [From.GetAdjective] ﺖﻟﻭﺩ"
+ mtg_exile_government.5.a: ".ﺪﻨﻫﺩﯽﻣ ﺭﺍﺮﻗ ﺩﺎﺤﺗﺍ ﻊﻓﺎﻨﻣ ﺯﺍ ﺮﺗﻻﺎﺑ ﺍﺭ ﺩﻮﺧ ﺭﻭﺮﻏ ﺎﻫﻥﺁ"
+
+ mtg_generic.1.title: "ﺪﻨﮐﯽﻣ ﻝﺎﻤﻋﺍ ﺍﺭ ﺖﻟﻭﺩ ﺮﯿﯿﻐﺗ [From.GetName]"
+ mtg_generic.1.desc: ".ﺖﺳﺍ ﻩﺪﺷ ﺎﻫﺖﺳﺎﯿﺳ ﺭﺩ ﺮﯿﯿﻐﺗ ﺭﺎﺘﺳﺍﻮﺧ [From.GetNameDef] ،ﺎﻣ ﯽﻠﻌﻓ ﺖﻟﻭﺩ ﺯﺍ ﯽﺗﺎﺑﺎﺨﺘﻧﺍ ﺖﯾﺎﻤﺣ ﺭﺎﮑﺷﺁ ﻥﺍﺪﻘﻓ ﻪﺑ ﺩﺎﻨﺘﺳﺍ ﺎﺑ"
+ mtg_generic.1.a: ".ﻢﯾﺭﺍﺪﻧ ﺵﺮﯾﺬﭘ ﺰﺟ ﯼﺍﻩﺭﺎﭼ ﺎﻣ"
+
+### Sub-unit Modifiers ###
+ modifier_army_sub_unit_category_mobile_infantry_attack_factor: "ﻩﺰﯿﻧﺎﮑﻣ/ﻩﺰﯾﺭﻮﺗﻮﻣ/ﻡﺎﻈﻧﻩﺭﺍﻮﺳ ﻪﻠﻤﺣ"
+ modifier_army_sub_unit_category_mobile_infantry_defence_factor: "ﻩﺰﯿﻧﺎﮑﻣ/ﻩﺰﯾﺭﻮﺗﻮﻣ/ﻡﺎﻈﻧﻩﺭﺍﻮﺳ ﻉﺎﻓﺩ"
+ modifier_army_sub_unit_category_mobile_infantry_speed_factor: "ﻩﺰﯿﻧﺎﮑﻣ/ﻩﺰﯾﺭﻮﺗﻮﻣ/ﻡﺎﻈﻧﻩﺭﺍﻮﺳ ﺖﻋﺮﺳ"
+
+### Research Bonus Names ###
+ refinery_bonus: "ﻩﺎﮕﺸﯾﻻﺎﭘ ﺵﺍﺩﺎﭘ"
+
+### Custom Triggers ###
+ had_war: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﮐﺮﺷ ﮓﻨﺟ ﮏﯾ ﺭﺩ"
+ not_during_ceasefire: "ﺮﯿﺧ ،ﺖﺳﺍ ﺭﺍﺮﻗﺮﺑ ﺲﺑﺶﺗﺁ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ"
+
+### Other ###
+ asked_to_join: ".ﺖﺳﺍ ﻩﺪﺷ ﺖﺳﺍﻮﺧﺭﺩ ﯼﺮﮕﯾﺩ ﺭﻮﺸﮐ ﻂﺳﻮﺗ ﻪﻠﺧﺍﺪﻣ"
+ generic_research_advances: "ﯽﺗﺎﻘﯿﻘﺤﺗ ﯼﺎﻫﺖﻓﺮﺸﯿﭘ"
+
+ generic_neutral_foreign_policy: "ﻑﺮﻃﯽﺑ ﯽﺟﺭﺎﺧ ﺖﺳﺎﯿﺳ"
+ generic_neutral_foreign_policy_desc: "ﻑﺍﺪﻫﺍ ،ﯽﺼﺨﺷ ﻊﻓﺎﻨﻣ ﺎﻓﺮﺻ ﺎﯾ ،ﺕﺭﻭﺮﺿ ،ﯽﺒﻠﻃﺢﻠﺻ ﺮﺳ ﺯﺍ ﻩﺍﻮﺧ\nﺯﺍ ﺰﯿﻫﺮﭘ ﻪﺑ ﻞﯾﺎﻤﺗ ﺎﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺭﻮﺸﮐ ﻦﯾﺍ ﯽﺟﺭﺎﺧ ﺖﺳﺎﯿﺳ\nﺕﺎﻈﺣﻼﻣ ﺮﺑ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺖﯿﻟﺎﻌﻓ .ﺩﻮﺷﯽﻣ ﺺﺨﺸﻣ ﯽﺟﺭﺎﺧ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ\nﻪﺑ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﻪﻨﺤﺻ ﺭﺩ ﺕﺎﻣﺍﺪﻗﺍ ﻡﺎﻤﺗ ﻭ ﺖﺳﺍ ﺰﮐﺮﻤﺘﻣ ﯽﻋﺎﻓﺩ\n.ﺩﻮﺷ ﺩﺎﺠﯾﺍ ﻦﮑﻤﻣ ﻦﻤﺷﺩ ﻦﯾﺮﺘﻤﮐ ﻪﮐ ﺪﻧﺍﻩﺪﺷ ﯽﺣﺍﺮﻃ ﯼﺍﻪﻧﻮﮔ"
+ deterrence: "ﯽﮔﺪﻧﺭﺍﺩﺯﺎﺑ"
+
+ increase_state_category_by_one_level_tt: ".ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﯽﻓﺎﺿﺍ ﻪﯾﺎﭘ ﺯﺎﺳﻭﺖﺧﺎﺳ ﻩﺎﮕﯾﺎﺟ §G1§! ﺩﺭﻮﻣ ﻦﯾﺍ\n"
+ increase_state_category_by_two_levels_tt: ".ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﯽﻓﺎﺿﺍ ﻪﯾﺎﭘ ﺯﺎﺳﻭﺖﺧﺎﺳ ﻩﺎﮕﯾﺎﺟ §G2§! ﺩﺭﻮﻣ ﻦﯾﺍ\n"
+ decrease_state_category_by_one_level_tt: ".ﺪﻨﮐﯽﻣ §Rﻑﺬﺣ§! ﺭﻮﺸﮐ ﺯﺍ ﺍﺭ ﺯﺎﺳﻭﺖﺧﺎﺳ ﻩﺎﮕﯾﺎﺟ ﮏﯾ ﺩﺭﻮﻣ ﻦﯾﺍ\n"
+
+### General ###
+ fighter_techs: "ﻩﺪﻨﮕﻨﺟ ﯼﺭﻭﺎﻨﻓ"
+ cat_strategic_destruction: "ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﺐﯾﺮﺨﺗ ﯼﺭﻭﺎﻨﻓ"
+ maintenance_company_tech: "ﯼﺭﺍﺪﻬﮕﻧ ﻭ ﺮﯿﻤﻌﺗ ﻥﺎﻫﻭﺮﮔ"
+ cat_line_artillery: "ﻡﺪﻘﻣ ﻂﺧ ﻪﻧﺎﺨﭘﻮﺗ"
+ cat_light_spg: "ﮏﺒﺳ ﯽﺸﺸﮐﺩﻮﺧ ﯼﺎﻫﭖﻮﺗ"
+ cat_medium_spg: "ﻂﺳﻮﺘﻣ ﯽﺸﺸﮐﺩﻮﺧ ﯼﺎﻫﭖﻮﺗ"
+ cat_heavy_spg: "ﻦﯿﮕﻨﺳ ﯽﺸﺸﮐﺩﻮﺧ ﯼﺎﻫﭖﻮﺗ"
+ tank_destroyer_tech: "ﺎﻫﺏﻮﮐﻩﺭﺯ"
+ cat_gunnery: "ﯽﯾﺎﯾﺭﺩ ﻪﻧﺎﺨﭘﻮﺗ"
+ cr_tech: "ﻭﺎﻧﻡﺯﺭ ﯼﺎﻫﻝﺪﻣ"
+ acr_tech: "ﻭﺎﻧﺩﺮﺒﻧ ﯼﺎﻫﻝﺪﻣ"
+ cat_targeting: "ﺶﺗﺁ ﻝﺮﺘﻨﮐ ﯼﺎﻫﻪﻧﺎﯾﺍﺭ"
+ cat_torpedo: "ﺭﺩﮊﺍ ﯼﺭﻭﺎﻨﻓ"
+ carrier_ship_tree: "ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﻭﺎﻧ ﺕﺎﯿﻠﻤﻋ"
+ capital_ship_tree: "ﯽﻠﺻﺍ ﯼﺎﻫﯽﺘﺸﮐ ﺕﺎﯿﻠﻤﻋ"
+ cat_armored_car: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ"
+ cat_special_units: "ﻩﮋﯾﻭ ﯼﺎﻫﻥﺎﮕﯾ"
+ cat_air_engine: "ﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﺭﻮﺗﻮﻣ"
+ cat_air_bombs: "ﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﺐﻤﺑ"
+
+ fighter_techs_research: "ﻩﺪﻨﮕﻨﺟ ﻖﯿﻘﺤﺗ ﺖﻋﺮﺳ"
+ marine_tech_research: "ﯽﯾﺎﯾﺭﺩ ﻥﺍﺭﺍﺪﮕﻨﻔﺗ ﻖﯿﻘﺤﺗ ﺖﻋﺮﺳ"
+ cat_light_armor_research: "ﮏﺒﺳ ﻩﺭﺯ ﻖﯿﻘﺤﺗ ﺖﻋﺮﺳ"
+
+### Hidden Techs ###
+ tech_camel_corps: "ﺭﺍﻮﺳﺮﺘﺷ ﯼﺎﻫﻥﺎﮕﯾ"
+
+ tech_ski_infantry: "ﺯﺎﺑﯽﮑﺳﺍ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ"
+ tech_ski_infantry_terrain_effect: "  §Y$hills$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]\n  §Y$mountain$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.1|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]"
+
+ tech_marine_bonus: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﯾﺎﯾﺭﺩ ﻥﺍﺭﺍﺪﮕﻨﻔﺗ"
+ tech_marine_bonus_2: "ﻩﺪﯾﺩﺵﺯﻮﻣﺁ ﯽﯾﺎﯾﺭﺩ ﻥﺍﺭﺍﺪﮕﻨﻔﺗ"
+ tech_marine_bonus_combined: "ﺮﺗﺮﺑ ﯽﯾﺎﯾﺭﺩ ﻥﺍﺭﺍﺪﮕﻨﻔﺗ"
+
+ tech_jungle_warfare: "ﻞﮕﻨﺟ ﺭﺩ ﺩﺮﺒﻧ ﺵﺯﻮﻣﺁ"
+ tech_jungle_warfare_terrain_effect: "  §Y$jungle$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.03|=+1%]"
+
+ tech_forest_warfare: "ﺭﺍﺯﻪﺸﯿﺑ ﺭﺩ ﺩﺮﺒﻧ ﺵﺯﻮﻣﺁ"
+ tech_forest_warfare_terrain_effect: "  §Y$forest$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.03|=+1%]"
+
+ tech_improved_field_hospitals: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﯾﺍﺮﺤﺻ ﯼﺎﻫﻥﺎﺘﺳﺭﺎﻤﯿﺑ"
+
+ tech_expanded_engineer_corps: "ﯽﺳﺪﻨﻬﻣ ﻩﺎﭙﺳ ﺵﺮﺘﺴﮔ"
+
+ tech_mountain_warfare: "ﻥﺎﺘﺴﻫﻮﮐ ﺭﺩ ﺩﺮﺒﻧ ﺵﺯﻮﻣﺁ"
+ tech_mountain_warfare_terrain_effect: "  §Y$mountain$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.1|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]"
+
+ tech_improved_recon_units: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﯾﺎﺳﺎﻨﺷ ﯼﺎﻫﻥﺎﮕﯾ"
+
+ tech_urban_warfare: "ﯼﺮﻬﺷ ﺩﺮﺒﻧ ﺵﺯﻮﻣﺁ"
+ tech_urban_warfare_terrain_effect: "  §Y$urban$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.03|=+1%]"
+
+ tech_desert_warfare: "ﺍﺮﺤﺻ ﺭﺩ ﻡﺯﺭ ﺵﺯﻮﻣﺁ"
+ tech_desert_warfare_terrain_effect: "  §Y$desert$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.1|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]"
+
+ tech_marsh_warfare: "ﺏﺍﺩﺮﻣ ﺭﺩ ﻡﺯﺭ ﺵﺯﻮﻣﺁ"
+ tech_marsh_warfare_terrain_effect: "  §Y$marsh$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.1|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]"
+
+ tech_anti_fortification_artillery: "ﺕﺎﻣﺎﮑﺤﺘﺳﺍ ﺪﺿ ﻪﻧﺎﺨﭘﻮﺗ"
+ tech_anti_fortification_artillery_terrain_effect: "  §Y$fort$§!:\n    $STAT_ADJUSTER_ATTACK$[?0.2|=+1%]"
+
+ tech_integrated_specialists: "ﻪﭼﺭﺎﭙﮑﯾ ﻩﮋﯾﻭ ﯼﺎﻫﻭﺮﯿﻧ"
+
+ tech_at_cavalry: "ﻡﺎﻈﻧﻩﺭﺍﻮﺳ ﮏﻧﺎﺗ ﺪﺿ ﯼﺎﻫﮓﻨﻔﺗ"
+
+ tech_semi_motorised_cav: "ﻩﺰﯿﻧﺎﮑﻣﻪﻤﯿﻧ ﻡﺎﻈﻧﻩﺭﺍﻮﺳ"
+
+ tech_improved_encryption: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯼﺭﺎﮕﻧﺰﻣﺭ"
+
+ tech_mountain_artillery: "ﻥﺎﺘﺴﻫﻮﮐ ﻪﻧﺎﺨﭘﻮﺗ"
+ tech_mountain_artillery_terrain_effect: "  §Y$hills$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.1|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.1|=+1%]\n  §Y$mountain$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.1|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.1|=+1%]"
+
+ tech_arctic_commando: "ﯽﺒﻄﻗ ﻥﺍﺭﻭﺎﮑﺗ"
+ tech_arctic_commando_terrain_effect: "  §Y$hills$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n  §Y$mountain$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]"
+
+ tech_better_paratroopers: "ﻪﺒﺨﻧ ﻥﺍﺯﺎﺑﺮﺘﭼ"
+
+ tech_anti_partisan: "ﺵﺭﻮﺷ ﺪﺿ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ"
+
+ tech_improved_logistics: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﮏﯿﺘﺴﺠﻟ ﯼﺎﻫﻥﺎﻫﻭﺮﮔ"
+
+ modifier_army_sub_unit_long_range_patrol_support_attack_factor_tooltip: "$modifier_army_sub_unit_long_range_patrol_support_attack_factor$: $RIGHT|+=%2$"
+ modifier_army_sub_unit_long_range_patrol_support_defence_factor_tooltip: "$modifier_army_sub_unit_long_range_patrol_support_defence_factor$: $RIGHT|+=%2$"
+
+ tech_extensive_reconnaissance: "ﻩﺩﺮﺘﺴﮔ ﯽﯾﺎﺳﺎﻨﺷ"
+ tech_extensive_reconnaissance_terrain_effect: "  §Y$snow$§!: $STAT_ADJUSTER_MOVEMENT$[?0.1|=+1%]\n  §Y$forest$§!: $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n  §Y$hills$§!: $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n  §Y$mountain$§!: $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n  §Y$marsh$§!: $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n  §Y$plains$§!: $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n  §Y$river$§!: $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]"
+
+ tech_strengthened_support_companies: "ﯽﻧﺎﺒﯿﺘﺸﭘ ﯼﺎﻫﻥﺎﻫﻭﺮﮔ ﺖﯾﻮﻘﺗ"
+
+ tech_anti_armour_tactics: "ﻩﺭﺯ ﺪﺿ ﯼﺎﻫﮏﯿﺘﮐﺎﺗ"
+
+ tech_river_boats: "ﯼﺍﻪﻧﺎﺧﺩﻭﺭ ﯼﺎﻫﻖﯾﺎﻗ"
+ tech_river_boats_terrain_effect: "  §Y$river$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.1|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.1|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]"
+
+ tech_armored_car_spearhead: "ﯽﻫﺭﺯ ﯼﺎﻫﻭﺭﺩﻮﺧ ﻥﻻﻭﺍﺮﻗﺶﯿﭘ"
+
+ tech_improved_decryption: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﯾﺎﺸﮔﺰﻣﺭ"
+
+ tech_elephant_sappers: "ﺭﺍﻮﺳﻞﯿﻓ ﯽﻣﺯﺭ ﻥﺎﺳﺪﻨﻬﻣ"
+ tech_elephant_sappers_terrain_effect: "  §Y$jungle$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]\n  §Y$mountain$§!:\n    $STAT_ADJUSTER_MOVEMENT$[?0.05|=+1%]\n    $STAT_ADJUSTER_ATTACK$[?0.05|=+1%]\n    $STAT_ADJUSTER_DEFENCE$[?0.05|=+1%]"
+ 
+ tech_improved_assault_battalion: "ﻪﺘﻓﺎﯾﺩﻮﺒﻬﺑ ﯽﻤﺟﺎﻬﺗ ﻥﺍﺩﺮﮔ"
+
+ ### Units ###
+ assault_battalion: "$blackshirt_assault_battalion$"
+ assault_battalion_desc: "$blackshirt_assault_battalion_desc$"
+
+ modifier_army_sub_unit_assault_battalion_attack_factor: "$assault_battalion$ ﻪﻠﻤﺣ"
+ modifier_army_sub_unit_assault_battalion_defence_factor: "$assault_battalion$ ﻉﺎﻓﺩ"
+ modifier_army_sub_unit_assault_battalion_speed_factor: "$assault_battalion$ ﺖﻋﺮﺳ"
+ modifier_army_sub_unit_assault_battalion_max_org_factor: "$assault_battalion$ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+
+ ### Modules ###
+ tank_makeshift_armor: "ﺯﺎﺳﺖﺳﺩ ﻩﺭﺯ"
+ tank_makeshift_armor_desc: "ﺭﺩ ﯽﯾﻮﺟﻪﻓﺮﺻ ﯼﺍﺮﺑ ﺩﻻﻮﻓ ﯼﺎﺟ ﻪﺑ ﻦﻫﺁ ﯼﺎﻫﻕﺭﻭ ﺯﺍ ﻩﺪﺷ ﻪﺘﺧﺎﺳ\n.ﻻﺎﻤﺘﺣﺍ ...ﺖﺳﺍ ﻩﺭﺯ ﻦﺘﺷﺍﺪﻧ ﺯﺍ ﺮﺘﻬﺑ .ﻪﻨﯾﺰﻫ"
+
+ tank_improvised_turret: "ﻪﻫﺍﺪﺑ ﮏﺟﺮﺑ"
+ tank_improvised_turret_desc: "ﻪﺘﺒﻟﺍ .ﺪﺧﺮﭽﺑ ﺪﻧﺍﻮﺗﯽﻣ ﻭ ﺪﻫﺩﯽﻣ ﯼﺎﺟ ﺩﻮﺧ ﺭﺩ ﺍﺭ ﭖﻮﺗ ﺶﺨﺑ ﻦﯾﺍ\n.ﺪﻫﺍﻮﺨﺑ ﺶﻟﺩ ﻪﮐ ﺖﻗﻭ ﺮﻫ"
+
+ ### System Tag ###
+ AAA: "ﻡﺎﻏﺩﺍ ﻞﺑﺎﻗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+ AAA_ADJ: "ﻡﺎﻏﺩﺍ ﻞﺑﺎﻗ"
+ AAA_DEF: "ﻡﺎﻏﺩﺍ ﻞﺑﺎﻗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+
+ on_annex_workaround: " "
+ on_annex_workaround_ADJ: " "
+ on_annex_workaround_DEF: " "
+
+ system_placeholder_leader: "ﺭﺍﺪﻬﮕﻧﯼﺎﺟ"

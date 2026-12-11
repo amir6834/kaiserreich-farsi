@@ -1,0 +1,194 @@
+﻿l_english:
+
+### GNA: Guinea
+ GNA: "ﻪﻨﯿﮔ"
+ GNA_ADJ: "ﯼﺍﻪﻨﯿﮔ"
+ GNA_DEF: "ﻪﻨﯿﮔ"
+
+ GNA_totalist: "ﻪﻨﯿﮔ ﻪﯾﺩﺎﺤﺗﺍ"
+ GNA_totalist_DEF: "ﻪﻨﯿﮔ ﻪﯾﺩﺎﺤﺗﺍ"
+ GNA_syndicalist: "ﻪﻨﯿﮔ ﻪﯾﺩﺎﺤﺗﺍ"
+ GNA_syndicalist_DEF: "ﻪﻨﯿﮔ ﻪﯾﺩﺎﺤﺗﺍ"
+ GNA_radical_socialist: "ﻪﻨﯿﮔ ﻪﯾﺩﺎﺤﺗﺍ"
+ GNA_radical_socialist_DEF: "ﻪﻨﯿﮔ ﻪﯾﺩﺎﺤﺗﺍ"
+ GNA_national_populist: "ﻥﻮﻟﺎﺟ ﺎﺗﻮﻓ"
+ GNA_national_populist_ADJ: "ﻥﻮﻟﺎﺟ"
+ GNA_national_populist_DEF: "ﻥﻮﻟﺎﺟ ﺎﺗﻮﻓ"
+
+ ### Characters ###
+ GNA_elhadj_abdoulaye_diallo: "ﻮﻟﺎﯾﺩ ﯼﻪﻟﺍﺪﺒﻋ ﺝﺎﺤﻟﺍ"
+ GNA_elhadj_abdoulaye_diallo_leader_desc: "§Lﯼﺎﻘﯾﺮﻓﺁ ،ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﮔﻭﺪﻧﻮﺴﻨﮐ ﺭﺩ ،1916 ﺮﺒﻣﺍﻮﻧ§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ§!"
+
+ GNA_albert_liurette: "ﺕﺭﻮﯿﻟ ﺮﺒﻟﺁ"
+ GNA_albert_liurette_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ،ﺎﺗﻮﮐ ﺭﺩ ،1904 ﻪﯿﺋﻭﮊ 3§! §Y:ﺪﻟﻮﺗ§!"
+ GNA_koumandian_keita: "ﺎﺘﯿﮐ ﻥﺎﯾﺪﻧﺎﻣﻮﮐ"
+ GNA_koumandian_keita_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ﺭﺩ ،1916§! §Y:ﺪﻟﻮﺗ§!"
+ GNA_yacine_diallo: "ﻮﻟﺎﯾﺩ ﻦﯿﺳﺎﯾ"
+ GNA_yacine_diallo_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ،ﻪﺑﻻ ﺭﺩ ،1897 ﺮﺒﺘﮐﺍ 18§! §Y:ﺪﻟﻮﺗ§!"
+ GNA_georges_olivier: "ﻪﯾﻮﯿﻟﻭﺍ ﮊﺭﮊ"
+ GNA_georges_olivier_leader_desc: "§Lﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﻥﻭﺭ-ﻭﺩ-ﺵﻮﺑ ،ﯽﺳﺭﺎﻣ ﺭﺩ ،1870 ﺕﻭﺍ 30§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ§!"
+ GNA_louis_placide_blacher: "ﺮﺷﻼﺑ ﺪﯿﺳﻼﭘﯽﺋﻮﻟ"
+ GNA_louis_placide_blacher_leader_desc: "§Lﮏﯿﻨﯿﺗﺭﺎﻣ ﻩﺮﻤﻌﺘﺴﻣ ،ﺮﯿﭘ-ﻦﺳ ﺭﺩ ،1883 ﺮﺒﺘﮐﺍ 5§! §Y:ﺪﻟﻮﺗ§!"
+ GNA_elhadj_camara_baba: "ﺎﺑﺎﺑ ﺍﺭﺎﻣﺎﮐ ﺝﺎﺤﻟﺍ"
+ GNA_elhadj_camara_baba_leader_desc: "§Lﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﮔﻭﺪﯿﺴﯿﮐ ﺭﺩ ،1915§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ§!"
+ GNA_aguibou_mody: "ﯼﺩﻮﻣ ﻮﺒﯿﮔﺁ"
+ GNA_aguibou_mody_leader_desc: "§Lﻥﻮﻟﺎﺟ ﺎﺗﻮﻓ ﺖﻣﺎﻣﺍ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ GNA_barry_diawadou: "ﻭﺩﺎﺋﺎﯾﺩ ﯼﺮﺑ"
+ GNA_barry_diawadou_leader_desc: "§Lﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ،ﻻﻮﺑﺍﺩ ﺭﺩ ،1916 ﻪﻣ 10§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ§!"
+ GNA_tierno_abdourahmani: "ﯽﻨﻤﺣﺮﻟﺍﺪﺒﻋ ﻮﻧﺮﯿﺗ"
+ GNA_tierno_abdourahmani_commander_desc: "§Lﯼﺎﻘﯾﺮﻓﺁ ،ﻪﻨﯿﮔ ﻩﺮﻤﻌﺘﺴﻣ ،ﻪﯾﻮﻧﺮﯿﺗ ﻝﻮﻬﮕﻧﻭﺩ ﺭﺩ ،1916§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ§!"
+ GNA_karamoko_dalen: "ﻦﻟﺍﺩ ﻮﮐﻮﻣﺍﺭﺎﮐ"
+ GNA_karamoko_dalen_commander_desc: "§Lﻥﻮﻟﺎﺟ ﺎﺗﻮﻓ ﺖﻣﺎﻣﺍ ،ﺎﻨﯿﺗﺎﺳ ﺭﺩ ،1871§! §Y:ﺪﻟﻮﺗ§!"
+ GNA_reymond_sarif_easmon: "ﻥﻮﻤﺳﺍ ﻒﯾﺮﺷ ﺪﻧﻮﻤﯾﺭ"
+ GNA_reymond_sarif_easmon_admiral_desc: "§Lﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﻥﻭﺎﺗﯼﺮﻓ ﺭﺩ ،1913 ﻪﯾﻮﻧﺍﮊ 15§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﻮﺌﻟﺍﺮﯿﺳ§!"
+
+### IVO: Ivory Coast
+ IVO: "ﺝﺎﻋ ﻞﺣﺎﺳ"
+ IVO_ADJ: "ﯽﺟﺎﻋ ﻞﺣﺎﺳ"
+ IVO_DEF: "ﺝﺎﻋ ﻞﺣﺎﺳ"
+
+ ### Characters ###
+ IVO_Felix_Houphouet_Boigny: "ﯽﻧﺁﻮﺑ-ﻪﺋﻮﻓﻮﻫ ﺲﮑﯿﻠﻓ"
+ IVO_felix_houphouet_boigny_leader_desc: "§L،ﺝﺎﻋ ﻞﺣﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻭﺮﮐﻮﺳﻮﻣﺎﯾ ﺭﺩ ،1905 ﺮﺒﺘﮐﺍ 18§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ§!"
+
+### MLI: Mali
+ MLI: "ﯽﻟﺎﻣ"
+ MLI_ADJ: "ﯽﯾﺎﯿﻟﺎﻣ"
+ MLI_DEF: "ﯽﻟﺎﻣ"
+
+ MLI_totalist: "ﯽﻟﺎﻣ ﻥﻮﻤﮐ"
+ MLI_totalist_DEF: "ﯽﻟﺎﻣ ﻥﻮﻤﮐ"
+ MLI_syndicalist: "ﯽﻟﺎﻣ ﻥﻮﻤﮐ"
+ MLI_syndicalist_DEF: "ﯽﻟﺎﻣ ﻥﻮﻤﮐ"
+ MLI_radical_socialist: "ﯽﻟﺎﻣ ﻥﻮﻤﮐ"
+ MLI_radical_socialist_DEF: "ﯽﻟﺎﻣ ﻥﻮﻤﮐ"
+
+ ### Characters ###
+ MLI_modibo_keita: "ﺎﺘﯿﮐ ﻮﺒﯾﺩﻮﻣ"
+ MLI_modibo_keita_leader_desc: "§Lﺮﺠﯿﻧ ﻭ ﻝﺎﮕﻨﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﮐﺎﻣﺎﺑ ﺭﺩ ،1915 ﻦﺋﻭﮊ 4§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﺎﯿﻠﻋ§!"
+ MLI_mamadou_konate: "ﻪﺗﺎﻧﻮﮐ ﻭﺩﺎﻣﺎﻣ"
+ MLI_mamadou_konate_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﻥﺍﺩﻮﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﯽﺗﺎﮐ ﺭﺩ ،1897§! §Y:ﺪﻟﻮﺗ§!"
+ MLI_mamby_sidibe: "ﻪﺒﯾﺪﯿﺳ ﯽﺒﻣﺎﻣ"
+ MLI_mamby_sidibe_leader_desc: "§Lﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﻥﺍﺩﻮﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻭﺮﻔﻬﻣﺎﯿﻧ ﺭﺩ ،1891§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ§!"
+ MLI_emile_belime: "ﻢﯾﻼﺑ ﻞﯿﻣﺍ"
+ MLI_emile_belime_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﯼﺭﻮﻬﻤﺟ ،ﻥﻭﺭ ،ﻥﺎﺑﺭﻮﻠﯾﻭ ﺭﺩ ،1883 ﻪﯿﺋﻭﮊ 28§! §Y:ﺪﻟﻮﺗ§!"
+ MLI_hamallah_bin_muhammad_al_tishiti: "ﯽﺘﺸﯿﺘﻟﺍ ﺪﻤﺤﻣ ﻦﺑﺍ ﻪﻠﻤﺣ"
+ MLI_hamallah_bin_muhammad_al_tishiti_leader_desc: "§Lﻪﺴﻧﺍﺮﻓ ﻥﺍﺩﻮﺳ ﻩﺮﻤﻌﺘﺴﻣ ﺭﺩ ،1882§! §Y:ﺪﻟﻮﺗ§!"
+ MLI_noukoun_kone: "ﻪﻧﻮﮐ ﻥﻮﮐﻮﻧ"
+ MLI_noukoun_kone_commander_desc: "§Lﯼﺎﻘﯾﺮﻓﺁ ،ﻥﺍﺩﻮﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﮕﺳ ﺭﺩ ،1909 ﻪﯾﺭﻮﻓ 16§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ§!"
+
+### MRT: Mauritania
+ MRT: "ﯽﻧﺎﺘﯾﺭﻮﻣ"
+ MRT_ADJ: "ﯽﯾﺎﯿﻧﺎﺘﯾﺭﻮﻣ"
+ MRT_DEF: "ﯽﻧﺎﺘﯾﺭﻮﻣ"
+
+ MRT_paternal_autocrat: "ﺍﺯﺭﺍﺮﺗ"
+ MRT_paternal_autocrat_ADJ: "ﯽﯾﺍﺯﺭﺍﺮﺗ"
+ MRT_paternal_autocrat_DEF: "ﺍﺯﺭﺍﺮﺗ ﺕﺭﺎﻣﺍ"
+ MRT_national_populist: "ﺍﺯﺭﺍﺮﺗ"
+ MRT_national_populist_ADJ: "ﯽﯾﺍﺯﺭﺍﺮﺗ"
+ MRT_national_populist_DEF: "ﺍﺯﺭﺍﺮﺗ ﺕﺭﺎﻣﺍ"
+
+ ### Characters ###
+ MRT_horma_ould_babana: "ﺎﻧﺎﺑﺎﺑ ﺪﻟﻭﺍ ﺎﻣﺭﻮﻫ"
+ MRT_horma_ould_babana_leader_desc: "§Lﯽﻧﺎﺘﯾﺭﻮﻣ ﻩﺮﻤﻌﺘﺴﻣ ،ﻩﺭﺩﺭﺪﻣ ﺭﺩ ،1912 ﺱﺭﺎﻣ 1§! §Y:ﺪﻟﻮﺗ§!"
+ MRT_sidi_el_mokhtar_n_diaye: "ﻪﯾﺍﺪﻧ ﺭﺎﺘﺨﻤﻟﺍ ﯼﺪﯿﺳ"
+ MRT_sidi_el_mokhtar_n_diaye_leader_desc: "§Lﯽﻧﺎﺘﯾﺭﻮﻣ ﻩﺮﻤﻌﺘﺴﻣ ،ﺭﺎﻃﺁ ﺭﺩ ،1916 ﺮﺒﻣﺎﺘﭙﺳ 13§! §Y:ﺪﻟﻮﺗ§!"
+ MRT_merebbi_rebbu: "ﻮﺑﺭ ﯽﻌﺑﺮﻣ"
+ MRT_merebbi_rebbu_leader_desc: "§Lﻭﺭﻭﺍ ﻭﺩ ﻮﯾﺭ ﻩﺮﻤﻌﺘﺴﻣ ،ﺲﯾﺮﯿﺗ ﺭﺩ ،1881 ﻪﯾﺭﻮﻓ 13§! §Y:ﺪﻟﻮﺗ§!"
+ MRT_ahmed_ould_deid: "ﺪﯾﺩ ﺪﻟﻭﺍ ﺪﻤﺣﺍ"
+ MRT_ahmed_ould_deid_leader_desc: "§Lﯽﻧﺎﺘﯾﺭﻮﻣ ﻩﺮﻤﻌﺘﺴﻣ ،ﺍﺯﺭﺍﺮﺗ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!\n§Lﺪﯾﺩ ﺪﻟﻭﺍ ﺪﻤﺣﺍ ﯼﺍﺮﺑ ﺍﺯﺭﺍﺮﺗ ﺮﯿﻣﺍ ﻡﺎﻘﻣ ﻪﺑ ﻥﺪﯿﺳﺭ§! §Y:ﻪﻨﯿﺸﯿﭘ§!\n§Lﯽﺘﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﻢﻠﻇ ﺎﺑ ﺩﻮﺧ ﯽﮔﺪﻧﺯ ﻝﻮﻃ ﺭﺩ ﻭﺍ .ﺩﻮﺒﻧ ﯼﺍﻩﺩﺎﺳ ﺭﺎﮐ§!\n§Lﺖﻣﻭﺎﻘﻣ .ﺪﺷ ﺎﻨﺷﺁ ﯽﺑﻮﺧ ﻪﺑ ﻞﯾﺎﺒﻗ ﻦﯿﺑ ﺰﯿﻣﺁﺖﻧﻮﺸﺧ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ ﻭ§!\n§Lﻪﮐﻥﺎﻨﭼ ،ﺖﺷﺍﺩ ﻥﺎﯾﺮﺟ ﺰﯿﻧ ﺵﺍﻩﺩﺍﻮﻧﺎﺧ ﻥﻮﺧ ﺭﺩ ﻼﻤﻋ ﮓﻨﺟ ﻭ§!\n§Lﻭﺭ ﺕﺎﻣﺎﻘﻣ ﺖﺳﺩ ﺯﺍ ﺭﺍﺮﻓ ﯼﺍﺮﺑ ،ﻩﺯﺭﺎﺒﻣ ﺎﻫﻪﻫﺩ ﺯﺍ ﺲﭘ ﺵﺭﺩﺍﺮﺑ§!\n§Lﻪﺑ ﺖﯾﺎﻬﻧ ﺭﺩ ﺎﻣﺍ ؛ﺩﻮﺑ ﻪﺘﺨﯾﺮﮔ ﺶﮐﺍﺮﻣ ﻪﺑ ﯼﻮﺴﻧﺍﺮﻓ ﯼﻮﻠﺟ ﻪﺑ§!\n§L.ﺖﺳﻮﯿﭘ ﺏﻮﻨﺟ ﺭﺩ ﺶﮐﺍﺮﻣ ﺖﻣﻭﺎﻘﻣ ﻥﺍﺯﺭﺎﺒﻣ ﺭﺎﻤﺷﯽﺑ ﻑﻮﻔﺻ§!\n\n§Lﺪﯾﺩ ﺪﻟﻭﺍ ﺪﻤﺣﺍ ﯼﺍﺮﺑ ﺖﯿﻌﻗﺍﻭ ﻪﮐ ﺩﻮﺑ 1910 ﻝﺎﺳ ﺭﺩ ﺎﻬﻨﺗ ﻦﯾﺍ§!\n§Lﻞﺧﺍﺩ ﺭﺩ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﯼﺍﺯﺍ ﺭﺩ ﺖﻓﺮﯾﺬﭘ ﻭﺍ ﺍﺮﯾﺯ ،ﺪﺷ ﺭﺎﮑﺷﺁ§!\n§Lﻖﺒﻃ ﻪﮐ ﺪﺷ ﻖﻓﺍﻮﺗ .ﺪﻨﮐ ﺢﻠﺻ ﺎﻫﯼﻮﺴﻧﺍﺮﻓ ﺎﺑ ،ﯽﻧﺎﺘﯾﺭﻮﻣ ﻩﺮﻤﻌﺘﺴﻣ§!\n§Lﺪﻟﻭﺍ ﻢﻟﺎﺳ ﺪﻤﺣﺍ ﻭ ﻭﺍ ﻦﯿﺑ ﺕﺭﺎﻣﺍ ﻞﺧﺍﺩ ﺭﺩ ﺕﺭﺪﻗ ،ﻪﯿﻟﻭﺍ ﻁﺮﺷ§!\n§Lﺮﺑ ﻭ 1930 ﻝﺎﺳ ﺭﺩ ﯽﻣﻭﺩ ﮒﺮﻣ ﺯﺍ ﺲﭘ .ﺩﻮﺷ ﻢﯿﺴﻘﺗ ﻢﻟﺎﺳ ﻢﯿﻫﺍﺮﺑﺍ§!\n§Lﻞﯾﺪﺒﺗ ﺍﺯﺭﺍﺮﺗ ﺮﯿﻣﺍ ﺎﻬﻨﺗ ﻪﺑ ﺪﯾﺩ ﺪﻟﻭﺍ ﺪﻤﺣﺍ ،ﺢﻠﺻ ﻂﯾﺍﺮﺷ ﺱﺎﺳﺍ§!\n§L.ﺪﺷ§!\n\n§L،ﯽﻧﺎﺘﯾﺭﻮﻣ ﻩﺮﻤﻌﺘﺴﻣ ﻭ ﻪﺴﻧﺍﺮﻓ ﺭﺍﺪﺘﻗﺍ ﯽﺷﺎﭘﻭﺮﻓ ﺎﺑ ،ﻥﻮﻨﮐﺍ ﻭ§!\n§Lﺩﻼﺑ» ﻪﺘﺴﺟﺮﺑ ﻢﮐﺎﺣ ﻪﺑ ﺎﺗ ﺖﺳﺍ ﻪﺘﺳﺎﺧﺮﺑ ﺪﯾﺩ ﺪﻟﻭﺍ ﺪﻤﺣﺍ§!\n§L.ﺩﻮﺷ ﻞﯾﺪﺒﺗ ﯽﺘﯾﻮﮕﻧﺎﺷ ﻦﯿﻣﺯﺮﺳ ،«ﻂﯿﻘﻨﯿﭼ§!"
+
+### NGR: Niger
+ NGR: "ﺮﺠﯿﻧ"
+ NGR_ADJ: "ﯼﺮﺠﯿﻧ"
+ NGR_DEF: "ﺮﺠﯿﻧ"
+
+ ### Characters ###
+ NGR_boubou_hama: "ﺎﻣﺎﻫ ﻮﺑﻮﺑ"
+ NGR_boubou_hama_leader_desc: "§L،ﺎﯿﻠﻋ ﺮﺠﯿﻧ ﻭ ﻝﺎﮕﻨﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻮﺟﺪﺗ ﻮﮑﻧﻮﻓ ﺭﺩ ،1906§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ§!"
+ NGR_ibrahim_niasse: "ﺱﺎﯿﻧ ﻢﯿﻫﺍﺮﺑﺍ"
+ NGR_ibrahim_niasse_leader_desc: "§Lﻝﺎﮕﻨﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻦﯿﺳﺎﯿﻧ ﺎﺒﯾﺎﺗ ﺭﺩ ،1900 ﻪﯿﺋﻭﮊ 9§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ ،ﺎﯿﻠﻋ§!"
+ NGR_sultan_barma_mustapha: "ﯽﻔﻄﺼﻣ ﺎﻣﺭﺎﺑ ﻥﺎﻄﻠﺳ"
+ NGR_sultan_barma_mustapha_leader_desc: "§Lﻡﺍﺮﮔﺎﻣﺍﺩ ﺖﻨﻄﻠﺳ ﺭﺩ§! §Y:ﺪﻟﻮﺗ§!"
+ NGR_mohamadou_djibrilla_maiga: "ﺎﮕﯾﺎﻣ ﻼﯾﺮﺒﯿﺟ ﻭﺪﻤﺤﻣ"
+ NGR_mohamadou_djibrilla_maiga_leader_desc: "§L،ﺎﯿﻠﻋ ﻝﺎﮕﻨﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﻥﺎﻤﻟﻮﮐ ﺭﺩ ،1908 ﻪﯿﺋﻭﮊ 8§! §Y:ﺪﻟﻮﺗ§!\n§Lﻪﺴﻧﺍﺮﻓ ﯽﺑﺮﻏ ﯼﺎﻘﯾﺮﻓﺁ§!"
+
+### SEN: Senegambia
+ SEN: "ﺎﯿﺒﻣﺎﮕﻨﺳ"
+ SEN_ADJ: "ﯽﯾﺎﯿﺒﻣﺎﮕﻨﺳ"
+ SEN_DEF: "ﺎﯿﺒﻣﺎﮕﻨﺳ"
+
+ SEN_national_populist: "ﻑ ﻮﻟﻮﺟ ﺖﻟﺎﯾﺍ"
+ SEN_national_populist_ADJ: "ﯽﻓ ﻮﻟﻮﺟ"
+ SEN_national_populist_DEF: "ﻑ ﻮﻟﻮﺟ ﺖﻟﺎﯾﺍ"
+
+### SIE: Sierra Leone
+ SIE: "ﻥﻮﺌﻟﺍﺮﯿﺳ"
+ SIE_ADJ: "ﯽﻧﻮﺌﻟ ﺍﺮﯿﺳ"
+ SIE_DEF: "ﻥﻮﺌﻟﺍﺮﯿﺳ"
+
+ ### Characters ###
+ SIE_banja_tejan_sie: "ﯽﺳ-ﻥﺎﺠﯿﺗ ﺎﺠﻧﺎﺑ"
+ SIE_banja_tejan_sie_commander_desc: "§Lﺍﺮﯿﺳ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﺎﺒﻣﺎﯾﻮﻣ ﺭﺩ ،1917 ﺕﻭﺍ 7§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﻮﺌﻟ§!"
+ SIE_george_giffard: "ﺩﺭﺎﻔﯿﮔ ﺝﺭﻮﺟ"
+ SIE_george_giffard_commander_desc: "§Lﻥﺎﺘﺴﻠﮕﻧﺍ ،ﯼﺭﺎﺳ ،ﻦﯾﺮﮔ ﺪﻠﯿﻓﻞﮕﻧﺍ ﺭﺩ ،1886 ﺮﺒﻣﺎﺘﭙﺳ 27§! §Y:ﺪﻟﻮﺗ§!"
+ SIE_lashmer_whistler: "ﺮﻠﺘﺴﯾﻭ ﺮﻤﺷﻻ"
+ SIE_lashmer_whistler_commander_desc: "§Lﺪﻨﻫ ،ﺏﺎﺠﻨﭘ ﻥﺎﺘﺳﺍ ،ﯽﻟﻮﺋﺎﺳﺎﮐ ﺭﺩ ،1898 ﺮﺒﻣﺎﺘﭙﺳ 3§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ§!"
+ SIE_john_karefasmart: "ﺕﺭﺎﻤﺳﺍ-ﺎﻓﺭﺎﮐ ﻥﺎﺟ"
+ SIE_john_karefasmart_commander_desc: "§Lﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﮏﻧﺎﻔﯿﺗﻭﺭ ﺭﺩ ،1915 ﻦﺋﻭﮊ 17§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﻮﺌﻟ ﺍﺮﯿﺳ§!"
+ SIE_amadu_wurie: "ﯼﺭﻭﻭ ﻭﺩﺎﻣﺁ"
+ SIE_amadu_wurie_commander_desc: "§Lﺍﺮﯿﺳ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﯽﺘﻨﯿﺒﮔ ﺭﺩ ،1898 ﺕﻭﺍ 27§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﻮﺌﻟ§!"
+ SIE_mohammad_sanusi_mustapha: "ﯽﻔﻄﺼﻣ ﯽﺳﻮﻨﺳ ﺪﻤﺤﻣ"
+ SIE_mohammad_sanusi_mustapha_admiral_desc: "§Lﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﻥﻭﺎﺗﯼﺮﻓ ﺭﺩ ،1903 ﻦﺋﻭﮊ 1§! §Y:ﺪﻟﻮﺗ§!\n§Lﻥﻮﺌﻟ ﺍﺮﯿﺳ§!"
+
+ SIE_wallace_johnson: "ﻥﻮﺘﺴﻧﺎﺟ-ﺱﻻﺍﻭ ﮎﺍﺰﯾﺍ"
+ SIE_wallace_johnson_leader_desc: "§Lﻥﻮﺌﻟ ﺍﺮﯿﺳ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﻭ ﻩﺮﻤﻌﺘﺴﻣ ،ﻥﻭﺎﺗﯼﺮﻓ ﺭﺩ ،1894§! §Y:ﺪﻟﻮﺗ§!"
+
+### SUD: Sudan
+ SUD: "ﻥﺍﺩﻮﺳ"
+ SUD_ADJ: "ﯽﻧﺍﺩﻮﺳ"
+ SUD_DEF: "ﻥﺍﺩﻮﺳ"
+
+ SUD_social_conservative: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_social_conservative_DEF: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_authoritarian_democrat: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_authoritarian_democrat_DEF: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_paternal_autocrat: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_paternal_autocrat_DEF: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_national_populist: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+ SUD_national_populist_DEF: "ﻥﺍﺩﻮﺳ ﺖﻣﺎﻣﺍ"
+
+ ### Characters ###
+ SUD_abd_al_rahman_al_mahdi: "ﯼﺪﻬﻤﻟﺍ ﻦﻤﺣﺮﻟﺍﺪﺒﻋ"
+ SUD_abd_al_rahman_al_mahdi_leader_desc: "§Lﯽﯾﺪﻬﻣ ﻥﺍﺩﻮﺳ ،ﻥﺎﻣﺭﺩﻡﺍ ﺭﺩ ،1885 ﻦﺋﻭﮊ§! §Y:ﺪﻟﻮﺗ§!"
+ SUD_ali_abd_al_latif: "ﻒﯿﻄﻠﻟﺍﺪﺒﻋ ﯽﻠﻋ"
+ SUD_ali_abd_al_latif_commander_desc: "§Lﻭ ﺮﺼﻣ ﻥﺍﺩﻮﺳ ﮎﺮﺘﺸﻣ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﺎﻔﻠﺣ ﯼﺩﺍﻭ ﺭﺩ ،1896§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ§!"
+ SUD_el_ferik_ibrahim_abboud: "ﺩﻮﺒﻋ ﻢﯿﻫﺍﺮﺑﺍ ﻖﯾﺮﻔﻟﺍ"
+ SUD_el_ferik_ibrahim_abboud_commander_desc: "§Lﻥﺍﺩﻮﺳ ﮎﺮﺘﺸﻣ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ،ﻦﮐﺍﻮﺳ ﺭﺩ ،1900 ﺮﺒﺘﮐﺍ 26§! §Y:ﺪﻟﻮﺗ§!\n§Lﺎﯿﻧﺎﺘﯾﺮﺑ ﻭ ﺮﺼﻣ§!"
+
+### TOG: Togoland
+ TOG: "ﺪﻨﻟﻮﮔﻮﺗ"
+ TOG_ADJ: "ﯽﯾﻮﮔﻮﺗ"
+ TOG_DEF: "ﺪﻨﻟﻮﮔﻮﺗ"
+
+ TOG_totalist: "ﻮﮔﻮﺗ"
+ TOG_totalist_DEF: "ﻮﮔﻮﺗ ﯼﺭﻮﻬﻤﺟ"
+ TOG_syndicalist: "ﻮﮔﻮﺗ"
+ TOG_syndicalist_DEF: "ﻮﮔﻮﺗ ﯼﺭﻮﻬﻤﺟ"
+ TOG_radical_socialist: "ﻮﮔﻮﺗ"
+ TOG_radical_socialist_DEF: "ﻮﮔﻮﺗ ﯼﺭﻮﻬﻤﺟ"
+ TOG_national_populist: "ﻮﮔﻮﺗ"
+ TOG_national_populist_DEF: "ﻮﮔﻮﺗ"
+
+### TUN: Tunisia
+ TUN: "ﺲﻧﻮﺗ"
+ TUN_ADJ: "ﯽﺴﻧﻮﺗ"
+ TUN_DEF: "ﺲﻧﻮﺗ"
+
+ TUN_totalist: "ﺲﻧﻮﺗ ﻥﻮﻤﮐ"
+ TUN_totalist_DEF: "ﺲﻧﻮﺗ ﻥﻮﻤﮐ"
+ TUN_syndicalist: "ﺲﻧﻮﺗ ﻥﻮﻤﮐ"
+ TUN_syndicalist_DEF: "ﺲﻧﻮﺗ ﻥﻮﻤﮐ"
+ TUN_radical_socialist: "ﺲﻧﻮﺗ ﻥﻮﻤﮐ"
+ TUN_radical_socialist_DEF: "ﺲﻧﻮﺗ ﻥﻮﻤﮐ"

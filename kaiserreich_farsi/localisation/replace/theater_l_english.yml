@@ -1,0 +1,16 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#changed to British spelling
+ ORDER_AREA_DEFENSE: "ﯼﺍﻪﻘﻄﻨﻣ ﻉﺎﻓﺩ"
+ ORDER_AREA_DEFENSE_STATE_VALID: ".ﺪﯿﻨﮐ ﻪﻓﺎﺿﺍ ﯼﺍﻪﻘﻄﻨﻣ ﻉﺎﻓﺩ ﺭﻮﺘﺳﺩ ﻪﺑ ﺍﺭ §Yﺖﻟﺎﯾﺍ§! ﺎﺗ ﺪﯿﻨﮐ §Gﮏﯿﻠﮐ§!"
+ ORDER_AREA_DEFENSE_STATE_SELECTED: ".ﺪﯿﻨﮐ ﻑﺬﺣ ﯼﺍﻪﻘﻄﻨﻣ ﻉﺎﻓﺩ ﺭﻮﺘﺳﺩ ﺯﺍ ﺍﺭ §Yﺖﻟﺎﯾﺍ§! ﺎﺗ ﺪﯿﻨﮐ §Gﮏﯿﻠﮐ§!"
+ ORDER_AREA_DEFENSE_STATE_INVALID: "§R.ﺩﻮﺷ ﻪﻓﺎﺿﺍ ﯼﺍﻪﻘﻄﻨﻣ ﻉﺎﻓﺩ ﺭﻮﺘﺳﺩ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻤﻧ ﺖﻟﺎﯾﺍ§!"
+ THEATRE_PRIORITY_DESC: ".ﺪﻨﮐ ﺖﻓﺎﯾﺭﺩ ﺍﺭ ﻩﺪﺷ ﻝﺎﺳﺭﺍ ﯽﻧﺎﺴﻧﺍ ﯼﻭﺮﯿﻧ ﻭ ﻦﯾﺰﮕﯾﺎﺟ ﻊﺑﺎﻨﻣ ﺍﺪﺘﺑﺍ ﮏﯾ ﻡﺍﺪﮐ ﻪﮐ ﺪﻨﮐﯽﻣ ﻦﯿﯿﻌﺗ ﺮﺗﺎﺌﺗ ﺖﯾﻮﻟﻭﺍ"
+ THEATRE_PIN_AREA_DESC: ".ﺪﻧﺎﻣﯽﻣ ﯽﻗﺎﺑ ،ﺖﺳﺍ ﻩﺪﺸﻧ ﺏﺎﺨﺘﻧﺍ ﻊﯾﺮﺳ ﯽﺳﺮﺘﺳﺩ ﯼﺍﺮﺑ ﻪﮐ ﯽﻧﺎﻣﺯ ﯽﺘﺣ ﻪﮐ ﺖﺳﺍ ﯽﻨﻌﻣ ﻦﯾﺍ ﻪﺑ ﺮﺗﺎﺌﺗ ﺎﯾ ﻪﻘﻄﻨﻣ ﮏﯾ ﻥﺩﺮﮐ ﻕﺎﺠﻨﺳ"
+ THEATRE_DESC_DESC: ".ﺪﻫﺩﯽﻣ ﻥﺎﺸﻧ ﺍﺭ ﺮﺗﺎﺌﺗ ﻦﯾﺍ ﺭﺩ ﻝﺎﻌﻓ ﯽﻫﺪﻧﺎﻣﺮﻓ ﯼﺎﻫﻩﻭﺮﮔ ،ﺮﺗﺎﺌﺗ ﮏﯾ ﺏﺎﺨﺘﻧﺍ"
+ THEATRE_THEATRE: "§Y$NAME$§! :ﺮﺗﺎﺌﺗ"
+ THEATRE_UNIT: "ﺖﺳﺍ ﺮﮑﺸﻟ §Y1§! ﯼﺍﺭﺍﺩ ﺮﺗﺎﺌﺗ"
+ THEATRE_UNITS: "ﺖﺳﺍ ﺮﮑﺸﻟ $N|Y$ ﯼﺍﺭﺍﺩ ﺮﺗﺎﺌﺗ"

@@ -1,0 +1,1003 @@
+﻿l_english:
+
+
+ greater_mongolia_category: "ﮒﺭﺰﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﮤﺭﺎﺑﻭﺩ ﺩﺎﺤﺗﺍ"
+ greater_mongolia_category_desc: "ﻥﺎﻣﺯ ﺯﺍ ﻝﻮﻐﻣ ﮤﺪﻨﮐﺍﺮﭘ ﻡﺩﺮﻣ ﮤﺭﺎﺑﻭﺩ ﺩﺎﺤﺗﺍ ﮤﺪﯾﺍ\nﺩﻮﺟﻭ ﻦﯿﭼ ﻥﺁﻮﯾ ﮥﻠﺴﻠﺳ ﻭ ﻝﻮﻐﻣ ﮒﺭﺰﺑ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ\nﻞﯾﺎﺒﻗ ﻪﮐ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻪﺘﺷﺍﺩ\nﺮﮔﺯﺎﻏﺁ ﺎﺗ ﺪﻨﯾﺁ ﻢﻫﺩﺮﮔ ﺮﮕﯾﺩ ﺭﺎﺑ ﻩﺩﺎﺘﻓﺍﺍﺪﺟ\n.ﺪﻨﺷﺎﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﻡﺩﺮﻣ ﯼﺍﺮﺑ ﻮﻧ ﯽﻣﺩﻩﺪﯿﭙﺳ"
+ unite_greater_mongolia: "ﻥﺎﺘﺴﻟﻮﻐﻣ ﯼﺍﺮﺑ ﻮﻧ ﯽﯾﻼﻃ ﺮﺼﻋ ﻡﻼﻋﺍ"
+
+ MEN_core_state: "ﮒﺭﺰﺑ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺭﺩ §Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+ MEN_coring_state_in_progress: ".ﺖﺳﺍ ﻥﺎﯾﺮﺟ ﺭﺩ ﻥﺎﺘﺳﺍ ﮏﯾ ﻡﺎﻏﺩﺍ "
+
+ greater_hui_state_category: "ﯼﻮﻫ ﯼﺎﻫﺖﻟﺎﯾﺍ ﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ"
+ greater_hui_state_category_desc: "ﺮﺳﺍﺮﺳ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻦﯿﭼ ِﯼﻮﻫ ﻥﺎﻧﺎﻤﻠﺴﻣ\nﻥﺍﻮﯾﮓﻧﻭﮊ ﮥﻘﻄﻨﻣ ﻭ ﯽﺑﺮﻏﻝﺎﻤﺷ ﯼﺎﻫﻥﺎﺘﺳﺍ\nﯼﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ ﻥﺎﻫﺍﻮﺧ ﻥﺎﻧﺁ ﺯﺍ ﯼﺭﺎﯿﺴﺑ .ﺪﻧﺍﻩﺪﻨﮐﺍﺮﭘ\nﺮﺑﺍﺮﺑ ﺭﺩ ﺎﻫﻥﺁ ﺯﺍ ﺪﻧﺍﻮﺘﺑ ﻪﮐ ﺪﻧﺍﻪﭼﺭﺎﭙﮑﯾ\nﯽﺘﺣ ؛ﺪﻨﮐ ﺖﻈﻓﺎﺤﻣ ﯽﺟﺭﺎﺧ ﺯﻭﺎﺠﺗ ﻭ ﯼﺭﻻﺎﺳﮓﻨﺟ\nﺎﻣ ﺯﺍ ﺰﯿﻧ ﺎﻫﻮﻫﻦﯿﭼ ﻭ ﺎﻫﯼﺎﺘﻧﺎﭘ ،ﺎﻫﻥﺎﮕﻧﻭﺩ\nﻦﮑﻤﻣ ﻥﺎﻣﺯ ﻦﯾﺮﺗﻊﯾﺮﺳ ﺭﺩ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻨﯾﻮﺟﯽﻣ ﯼﺭﺎﯾ\n.ﻢﯿﻨﮐ ﺵﻼﺗ ﺩﻮﺧ ﻡﺩﺮﻣ ﺩﺎﺤﺗﺍ ﯼﺍﺮﺑ"
+ unite_hui_states: "ﯼﻮﻫ ﻡﺩﺮﻣ ﺩﺎﺤﺗﺍ"
+
+ rename_ulanbaatar_monarchist_decision: "ﺎﮔﺭﻭﺍ ﯼﺎﯿﺣﺍ"
+ rename_ulanbaatar_non_monarchist_decision: "ﻩﺭﻮﺧ ﺦﯾﺍ ﯼﺎﯿﺣﺍ"
+
+ RNG_core_state: "ﻦﯿﭼ ﻦﯾﻮﻧ ﮤﺭﺍﺩﺍ ﺭﺩ §Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+ RNG_coring_state_in_progress: ".ﺖﺳﺍ ﻥﺎﯾﺮﺟ ﺭﺩ ﻥﺎﺘﺳﺍ ﮏﯾ ﻡﺎﻏﺩﺍ "
+
+ KOR_regain_core_on_state_decision: "§Y[FROM.GetName]§! ﺭﺩ ﻢﻈﻧ ﮤﺭﺎﺑﻭﺩ ﯼﺭﺍﺮﻗﺮﺑ"
+ KOR_regaining_core_state_in_progress: "ﺭﺩ ﻥﺎﺘﺳﺍ ﮏﯾ ﺭﺩ ﻢﻈﻧ ﯼﺭﺍﺮﻗﺮﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\n.ﺖﺳﺍ ﻥﺎﯾﺮﺟ"
+
+ MEN_mongol_banner_category: "ﻝﻮﻐﻣ ﯼﺎﻫﻕﺮﯿﺑ"
+ MEN_mongol_banner_category_desc: "ﻡﺩﺮﻣ ﯽﻧﺍﺮﻤﮑﺣ ﮤﻮﯿﺷ ﺯﺍ ﯽﺸﺨﺑ ﺎﻫﻥﺮﻗ ﺎﻫﻕﺮﯿﺑ ﻡﺎﻈﻧ\nﻥﺍﺩﺮﻣ ﻪﮐ ﺪﻫﺩﯽﻣ ﺍﺭ ﻥﺎﮑﻣﺍ ﻦﯾﺍ ﺎﻣ ﻪﺑ ﻭ ﻩﺩﻮﺑ ﺎﻣ\nﺖﺤﺗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﻥﻮﮔﺎﻧﻮﮔ ﯼﺎﻫﻕﺮﯿﺑ\nﻭ ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺡﻼﺳ ﺎﺗ ﻢﯿﻧﺍﻮﺨﺑ ﺍﺮﻓ ﺩﻮﺧ ﮤﺭﺍﺩﺍ\n.ﺪﻨﻨﮐ ﻉﺎﻓﺩ ﻥﺎﺸﯾﺎﻫﺎﺘﺳﻭﺭ ﺯﺍ"
+ MEN_expand_banner_recruitment: "ﺎﻫﻕﺮﯿﺑ ﯼﺮﯿﮔﺯﺎﺑﺮﺳ ﺵﺮﺘﺴﮔ"
+ MEN_raise_the_banners: "ﺎﻫﻕﺮﯿﺑ ﻥﺪﻧﺍﻮﺧﺍﺮﻓ"
+ MEN_demobilize_the_banners: "ﺎﻫﻕﺮﯿﺑ ﺺﯿﺧﺮﺗ"
+ MEN_send_home_banners_tt: "ﻞﺤﻨﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺍﺭ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﻭﺮﯿﻧ ﻡﺎﻤﺗ\nﻩﺪﻨﯾﺁ ﺭﺩ ﻥﺍﻮﺗﯽﻣ ﺍﺭ ﺎﻫﻥﺁ .ﺪﻨﮐﯽﻣ\n.ﺪﻧﺍﻮﺧﺍﺮﻓ ﻩﺭﺎﺑﻭﺩ"
+ MEN_raise_banners_tt: "ﻒﻘﺳ ﺎﺗ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﺮﮑﺸﻟ ﻡﺎﻤﺗ ﺭﺍﺮﻘﺘﺳﺍ\n.ﺎﻣ ﯽﻧﻮﻨﮐ ﮤﺪﺷﻦﯿﯿﻌﺗ"
+ MEN_expand_banners_tt: "ﺮﮑﺸﻟ ۲۴ ﺯﺍ ﺮﺘﻤﮐ ﻪﺑ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﻭﺮﯿﻧ ﻒﻘﺳ\nﺪﺷﺎﺑ ﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ"
+ MEN_expand_banners_tt_2: "۱ ﻥﺍﺰﯿﻣ ﻪﺑ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﻭﺮﯿﻧ ﺏﺬﺟ ﻒﻘﺳ ﺶﯾﺍﺰﻓﺍ"
+ MEN_raise_banners_active: "ﺪﻧﺍﻩﺪﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻢﻈﻨﻣﺎﻧ ﯼﺎﻫﻭﺮﯿﻧ "
+
+ MEN_move_the_capital_to_zhangbei_decision: "ﯽﺑﮓﻧﺍﮊ ﻪﺑ ﺖﺨﺘﯾﺎﭘ ﻝﺎﻘﺘﻧﺍ"
+ MEN_move_the_capital_to_kalgan_decision: "ﻥﺎﮕﻟﺎﮐ ﻪﺑ ﺖﺨﺘﯾﺎﭘ ﻝﺎﻘﺘﻧﺍ"
+
+ MEN_army_reform: "ﺶﺗﺭﺍ ﺕﺎﺣﻼﺻﺍ"
+ MEN_army_reform_desc: "ﯽﻫﺪﻧﺎﻣﺮﻓ ﺡﻮﻄﺳ ﻡﺎﻤﺗ ﺭﺩ ﯽﻟﺩﺰﺑ ﻭ ﯽﺘﯾﺎﻔﮐﯽﺑ ،ﺩﺎﺴﻓ\nﯽﻫﺪﻧﺎﻣﺮﻓ ﺭﺎﺘﺧﺎﺳ ﭻﯿﻫ ﻭ ﺪﻨﮐﯽﻣ ﺩﺍﺪﯿﺑ ﺎﻣ ﺶﺗﺭﺍ\nﯼﺪﻧﻭﺭ ﻞﻀﻌﻣ ﻦﯾﺍ ﻞﺣ .ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﺒﺳﺎﻨﻣ ﯼﺰﮐﺮﻣ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯽﻧﻻﻮﻃ"
+ MEN_army_reform_decision: "ﺶﺗﺭﺍ ﺕﺎﺣﻼﺻﺍ ﺯﺎﻏﺁ"
+
+ PSR_core_state: "ﻡﻭﺩ ﯼﺭﻮﻬﻤﺟ ﺭﺩ §Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+ PSR_coring_state_in_progress: ".ﺖﺳﺍ ﻥﺎﯾﺮﺟ ﺭﺩ ﻥﺎﺘﺳﺍ ﮏﯾ ﻡﺎﻏﺩﺍ "
+
+ SOV_cancel_the_japanese_resource_rights_to_sakhalin_decision: "§Y[655.GetName]§! ﺭﺩ [JAP.GetAdjective] ﻊﺑﺎﻨﻣ ﻕﻮﻘﺣ ﻮﻐﻟ"
+
+ ###################
+ ###### JAPAN ######
+ ###################
+
+ JAP_kodoha_insurgency_decisions: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺍﺭ"
+ JAP_kodoha_insurgency_decisions_desc: "ﺭﺩ ،ﺎﻣ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ ﻥﻭﺭﺩ ﯽﺣﺎﻨﺟ ،ﺎﻫﻭﺩﻮﮐ ﺡﺎﻨﺟ\n؛ﺖﺳﺍ ﻩﺩﺯ ﻡﺍﺪﻗﺍ ﻪﺑ ﺖﺳﺩ ﺩﻮﺧ ﻥﺎﻨﻤﺷﺩ ﻪﯿﻠﻋ ﺮﺿﺎﺣ ﻝﺎﺣ\nﺭﺩ ،ﺎﺗﺎﮔﺎﻧ ﻥﺍﺯﻮﺴﺘﺗ ،ﯽﻣﺎﻈﻧ ﺮﺴﻓﺍ ﺭﻭﺮﺗ ﻪﮐﻥﺎﻨﭼ\nﻪﺑ ﻢﯿﻤﺼﺗ ﺎﻫﻥﺁ ﺮﮔﺍ .ﺖﺳﺍ ﻥﺁ ﻩﺍﻮﮔ ۱۹۳۵ ﺕﻭﺍ\nﺯﺍ ﺶﯿﭘ ﺎﺗ ،ﺪﻧﺮﯿﮕﺑ ﺮﺗﮒﺭﺰﺑ ﺱﺎﯿﻘﻣ ﺭﺩ ﯽﻣﺍﺪﻗﺍ\nﺪﻫﺍﻮﺨﻧ ﺍﻭﺍﺰﯾﺁ ﻥﺎﺸﻧﺎﻤﯿﭘﻢﻫ ﺮﺴﻓﺍ ﮥﻤﮐﺎﺤﻣ ﻥﺎﯾﺎﭘ\nﻑﺍﺮﻃﺍ ﺭﺩ ﺍﺭ ﯽﺘﯿﻨﻣﺍ ﺮﯿﺑﺍﺪﺗ ﺪﺷﺎﺑ ﺮﺘﻬﺑ ﺪﯾﺎﺷ .ﺩﻮﺑ\nﺪﻨﻨﮐﯽﻣ ﺎﻋﺩﺍ ﺎﻫﻥﺁ ﻪﮐ ﻢﯿﻫﺩ ﺶﯾﺍﺰﻓﺍ ﯽﺻﺎﺧ ﺩﺍﺮﻓﺍ\n.ﺪﻨﻨﮐﯽﻣ ﺪﯾﺪﻬﺗ ﺍﺭ ،ﺎﻣ ﺖﻠﻣ ﺡﻭﺭ ،ﯼﺎﺗﻮﮐﻮﮐ"
+
+ JAP_aizawa_trial_ongoing: "ﺖﺳﺍ ﻥﺎﯾﺮﺟ ﺭﺩ ﺍﻭﺍﺰﯾﺁ ﻭﺭﻮﺑﺎﺳ ﮥﻤﮐﺎﺤﻣ"
+ JAP_aizawa_trial_ongoing_desc: "ﺮﺴﻓﺍ ﻞﺘﻗ ﻞﯿﻟﺩ ﻪﺑ ﺍﻭﺍﺰﯾﺁ ﻭﺭﻮﺑﺎﺳ ﻡﻭﺩ ﮓﻨﻫﺮﺳ\nﺵﺍﻪﻤﮐﺎﺤﻣ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺎﺗﺎﮔﺎﻧ ﻥﺍﺯﻮﺴﺘﺗ ،ﯽﻣﺎﻈﻧ\nﯽﮕﻧﺎﺧ ﺖﺷﺍﺩﺯﺎﺑ ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ،ﺩﺭﺍﺩ ﻪﻣﺍﺩﺍ ﻥﺎﻨﭽﻤﻫ\nﻩﺎﮔﺩﺍﺩ ﻥﺪﺷ ﯽﻟﺎﺠﻨﺟ ﺎﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﺑﯽﻣ ﺮﺳ ﻪﺑ\nﻞﯾﺪﺒﺗ ﻭ ﻭﺍ ﺡﺎﻨﺟ ﺎﺑ ﺕﺎﻀﻗ ﯽﻧﺎﺒﺗ ﻭ ﺎﻫﻪﻧﺎﺳﺭ ﺭﺩ\n،ﻥﺎﺷﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﻎﯿﻠﺒﺗ ﯼﺍﺮﺑ ﯽﻧﻮﺒﯾﺮﺗ ﻪﺑ ﻩﺎﮔﺩﺍﺩ\nﺯﺍ .ﺪﯾﺩ ﺪﻫﺍﻮﺨﻧ ﯽﺳﻮﻤﻠﻣ ﺕﺍﺯﺎﺠﻣ ﻭﺍ ﻪﮐ ﺖﺳﺍ ﻦﺷﻭﺭ\nﺮﮔﺍ ،ﺖﺳﺍ ﺎﻫﻭﺩﻮﮐ ﯼﺪﯿﻠﮐ ﯼﺎﻀﻋﺍ ﺯﺍ ﯽﮑﯾ ﻭﺍ ﻪﮐ ﺎﺠﻧﺁ\nﺯﺍ ﺶﯿﭘ ﺎﺗ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﯽﻣﺍﺪﻗﺍ ﺪﺼﻗ ﻩﻭﺮﮔ ﻦﯾﺍ\nﯼﺭﺎﮐ ﻪﺑ ﺖﺳﺩ ﺍﻭﺍﺰﯾﺁ ﯽﮕﻧﺎﺧ ﺖﺷﺍﺩﺯﺎﺑ ﻥﺎﯾﺎﭘ\n.ﺩﺯ ﺪﻫﺍﻮﺨﻧ"
+ JAP_aizawas_trial_over_flag: "§Y ﮥﺛﺩﺎﺣ§! ﻭ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﺍﻭﺍﺰﯾﺁ ﻭﺭﻮﺑﺎﺳ ﮥﻤﮐﺎﺤﻣ\nﺖﺳﺍ ﻩﺩﺍﺩ ﺥﺭ §Yﻪﯾﺭﻮﻓ ۲۶§!"
+ JAP_takahashi_korekiyo_was_killed: "ﺪﺷ ﻪﺘﺸﮐ ﻥﺎﯿﺷﺭﻮﺷ ﻂﺳﻮﺗ ﯽﺷﺎﻫﺎﮐﺎﺗ ﻮﯿﮐﻩﺭﻮﮐ "
+ JAP_jotaro_watanabe_was_killed: "ﺪﺷ ﻪﺘﺸﮐ ﻥﺎﯿﺷﺭﻮﺷ ﻂﺳﻮﺗ ﻪﺑﺎﻧﺎﺗﺍﻭ ﻭﺭﺎﺗﻮﺟ "
+ JAP_aizawa_trial_ongoing_tt: "ﺮﯿﺴﻣ ﻡﺍﺪﮐ ﻪﮐ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻦﯿﯿﻌﺗ ﻪﺛﺩﺎﺣ ﻦﯾﺍ ﮥﺠﯿﺘﻧ\nﻢﯾﺮﯿﮕﺑ ﺶﯿﭘ ﺭﺩ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺍﺭ ﯽﺳﺎﯿﺳ"
+ 
+ JAP_increase_takahashi_korekiyo_security_decision: "$JAP_takahashi_korekiyo$ ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﺘﯿﻨﻣﺍ ﺮﯿﺑﺍﺪﺗ ﺶﯾﺍﺰﻓﺍ"
+ JAP_increase_takahashi_korekiyo_security_decision_tt: "ﯽﺷﺎﻫﺎﮐﺎﺗ ﻮﯿﮐﻩﺭﻮﮐ ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﺘﯿﻨﻣﺍ ﺮﯿﺑﺍﺪﺗ\nﺯﺍ ﻪﻠﻤﺣ ﻪﻧﻮﮔﺮﻫ ﺕﺭﻮﺻ ﺭﺩ ﺎﺗ ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﺶﯾﺍﺰﻓﺍ\nﺭﺩ ﺎﻣﺍ ،ﺩﻮﺷ ﺖﻈﻓﺎﺤﻣ ﻭﺍ ﺯﺍ ﺶﺗﺭﺍ ﯼﺎﻫﻭﺭﺪﻨﺗ ﯼﻮﺳ\nﺍﺭ ﺩﻮﺧ ﻑﺍﺪﻫﺍ ﺖﺳﺮﻬﻓ ﺎﻫﻥﺁ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﺠﯿﺘﻧ\nﺩﺮﻓ ﻑﺬﺣ ﯼﺍﺮﺑ ﺍﺭ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﺪﻨﻨﮐ ﯽﻨﯿﺑﺯﺎﺑ\nﺪﻧﺮﯿﮔ ﺭﺎﮐ ﻪﺑ ﯼﺮﮕﯾﺩ"
+ JAP_will_not_impact_focus_choices_tt: "ﺖﺷﺍﺬﮔ ﺪﻫﺍﻮﺨﻧ ﯼﺮﯿﺛﺄﺗ ﺎﻫﺰﮐﺮﻤﺗ ﺏﺎﺨﺘﻧﺍ ﺮﺑ ﺮﻣﺍ ﻦﯾﺍ"
+
+ JAP_increase_jotaro_watanabe_security_decision: "ﻪﺑﺎﻧﺎﺗﺍﻭ ﻭﺭﺎﺗﻮﺟ ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﺘﯿﻨﻣﺍ ﺮﯿﺑﺍﺪﺗ ﺶﯾﺍﺰﻓﺍ"
+ JAP_increase_jotaro_watanabe_security_decision_tt: "ﺶﯾﺍﺰﻓﺍ ﻪﺑﺎﻧﺎﺗﺍﻭ ﻭﺭﺎﺗﻮﺟ ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﺘﯿﻨﻣﺍ ﺮﯿﺑﺍﺪﺗ\nﯼﻮﺳ ﺯﺍ ﻪﻠﻤﺣ ﻪﻧﻮﮔﺮﻫ ﺕﺭﻮﺻ ﺭﺩ ﺎﺗ ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ\nﻪﺠﯿﺘﻧ ﺭﺩ ﺎﻣﺍ ،ﺩﻮﺷ ﺖﻈﻓﺎﺤﻣ ﻭﺍ ﺯﺍ ﺶﺗﺭﺍ ﯼﺎﻫﻭﺭﺪﻨﺗ\nﺪﻨﻨﮐ ﯽﻨﯿﺑﺯﺎﺑ ﺍﺭ ﺩﻮﺧ ﻑﺍﺪﻫﺍ ﺖﺳﺮﻬﻓ ﺎﻫﻥﺁ ﺖﺳﺍ ﻦﮑﻤﻣ\nﻪﺑ ﯼﺮﮕﯾﺩ ﺩﺮﻓ ﻑﺬﺣ ﯼﺍﺮﺑ ﺍﺭ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﻭﺮﯿﻧ ﻭ\nﺪﻧﺮﯿﮔ ﺭﺎﮐ"
+
+ JAP_kwantung_army_decisions: "ﮓﻧﻮﺘﻧﺍﻮﮐ ﺶﺗﺭﺍ"
+ JAP_kwantung_army_decisions_desc: "ﻪﺑ ﻡﻮﺳﻮﻣ ،ﻦﯿﭼ ﻭ ﯼﺭﻮﭽﻨﻣ ﺭﺩ ﺮﻘﺘﺴﻣ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﻞﻤﻋ ﺭﺎﺘﺨﻣﺩﻮﺧ ﺭﺎﯿﺴﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ،ﻥﻮﮔ-ﻮﺘﻧﺎﮐ\nﻕﻮﻓﺎﻣ ﺕﺎﻣﺎﻘﻣ ﺪﯿﯾﺄﺗ ﻥﻭﺪﺑ ﻡﺍﺪﻗﺍ ﻪﺑ ﻭ ﺪﻨﻨﮐﯽﻣ\nﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺪﺘﺑﺍ ﺭﺩ ﻪﮐ ﺎﻫﻭﺮﯿﻧ ﻦﯾﺍ .ﺪﻧﺭﺍﺩ ﺕﺮﻬﺷ\nﮓﻧﻮﺘﻧﺍﻮﮐ ﯼﺍﻩﺭﺎﺟﺍ ﮥﻘﻄﻨﻣ ﯼﺍﺮﺑ ﯽﺘﯿﻨﻣﺍ ﯼﻭﺮﯿﻧ\nﮤﺯﺍﺪﻧﺍ ﺯﺍ ﺮﺗﺍﺮﻓ ﺭﺎﯿﺴﺑ ﻥﻮﻨﮐﺍ ،ﺪﻧﺩﻮﺑ ﻩﺪﺷ ﻞﯿﮑﺸﺗ\nﺍﺭ ﻉﺎﺿﻭﺍ ﻝﺮﺘﻨﮐ ﺮﮔﺍ ﻭ ﺪﻧﺍﻪﺘﻓﺎﯾ ﺵﺮﺘﺴﮔ ﺩﻮﺧ ﮥﯿﻟﻭﺍ\nﯼﺮﯿﮔﺭﺩ ﻪﺑ ﺍﺭ ﺎﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﻢﯾﺮﯿﮕﻧ ﺖﺳﺩ ﺭﺩ ﻢﮑﺤﻣ\n.ﺪﻨﻧﺎﺸﮑﺑ ﯼﺍﻩﺩﺮﺘﺴﮔ"
+
+ JAP_kwantung_army_impatience: "ﮓﻧﻮﺘﻧﺍﻮﮐ ﺶﺗﺭﺍ ﮤﺪﻨﯾﺍﺰﻓ ﯽﯾﺎﺒﯿﮑﺷﺎﻧ"
+ JAP_kwantung_army_impatience_desc: "ﻦﯿﭼ ﺭﺩ ﺩﻮﺟﻮﻣ ﺖﯿﻌﺿﻭ ﺯﺍ ﺖﻋﺮﺳﻪﺑ ﮓﻧﻮﺘﻧﺍﻮﮐ ﺶﺗﺭﺍ\nﺶﯿﭘ ﻝﺍﻮﻨﻣ ﻦﯿﻤﻫ ﻪﺑ ﻉﺎﺿﻭﺍ ﺮﮔﺍ ﻭ ﺩﻮﺷﯽﻣ ﺎﺒﯿﮑﺷﺎﻧ\nﺵﻭﺮﻤﻠﻗ ﺵﺮﺘﺴﮔ ﯼﺍﺮﺑ ﺩﻮﺧ ﺮﯿﺴﻣ ﻪﺑ ًﻻﺎﻤﺘﺣﺍ ،ﺩﻭﺮﺑ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻪﻣﺍﺩﺍ ﺖﻟﻭﺩ ﺪﯿﯾﺄﺗ ﻥﻭﺪﺑ"
+
+ JAP_the_suiyuan_offensive_mission: "ﻥﺁﻮﯾﯽﺋﻮﺳ ﺭﺍﺯﺭﺎﮐ"
+ JAP_began_the_suiyuan_campaign: "ﺪﺷ ﺯﺎﻏﺁ ﻥﺁﻮﯾﯽﺋﻮﺳ ﺭﺍﺯﺭﺎﮐ"
+ JAP_the_suiyuan_offensive_mission_tt: "ﺶﯿﭘ ﺪﯾﺎﺑ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﮏﯾ ﺮﻫ ﺎﯾ §Y[ROOT.GetNameDefCap]§!\nﺎﯾ §Y[621.GetName]§! ،ﺭﺍﺯﺭﺎﮐ ﻥﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﺯﺍ\nﺪﻨﻨﮐ ﻑﺮﺼﺗ ﺍﺭ §Y[746.GetName]§!"
+
+ JAP_growing_unrest_in_the_shanghai_concession: "ﯼﺎﻬﮕﻧﺎﺷ ﺯﺎﯿﺘﻣﺍ ﺖﺤﺗ ﮥﻘﻄﻨﻣ ﺭﺩ ﻩﺪﻨﯾﺍﺰﻓ ﯽﻣﺍﺭﺁﺎﻧ"
+ JAP_growing_unrest_in_the_shanghai_concession_desc: "ﻪﺑ ﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﯽﻌﯿﺳﻭ ﯼﺎﻫﺶﺨﺑ ﯼﺭﺍﺬﮔﺍﻭ ﺯﺍ ﺲﭘ\nﺭﺩ ﻦﮐﺎﺳ [CHI.GetAdjective] ﻪﮐ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ ،ﺎﻣ\nﯽﻟﺩﺰﺑ ﺮﺑﺍﺮﺑ ﺭﺩ ﺯﺎﯿﺘﻣﺍ ﺖﺤﺗ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﮥﻘﻄﻨﻣ\nﺎﻫﻥﺁ ﺖﺳﺍ ﻦﮑﻤﻣ .ﺪﻧﺍﻩﺪﺷ ﺎﺒﯿﮑﺷﺎﻧ ﻭ ﺏﺎﺗﯽﺑ ﻢﯾﮊﺭ\n...ﺪﻨﻧﺰﺑ ﯽﻣﺍﺪﻗﺍ ﻪﺑ ﺖﺳﺩ ﯼﺩﻭﺯﻪﺑ"
+
+ JAP_strike_down_chinese_warlord_decision: "§Y[FROM.GetNameWithFlag]§! ﻦﺘﺴﮑﺷ ﻢﻫ ﺭﺩ"
+
+ JAP_state_shintoism_decisions: "ﯽﺘﻟﻭﺩ ﯼﻮﺘﻨﯿﺷ"
+ JAP_state_shintoism_decisions_desc: "ﺎﻫﯽﻨﭘﺍﮊ ﻦﯾﺩ ﯽﯾﻮﯾﺎﯾ ﮤﺭﻭﺩ ﺯﺍ ﻢﮐﺖﺳﺩ ﻮﺘﻨﯿﺷ ﻦﯿﯾﺁ\n.ﺖﺳﺍ ﻪﺘﺨﯿﻣﺁﺭﺩ ﻥﺫ ﻢﺴﯾﺩﻮﺑ ﺎﺑ ﻥﺎﻣﺯ ﺖﺷﺬﮔ ﺎﺑ ﻭ ﻩﺩﻮﺑ\nﻥﻭﺰﻓﺍﺯﻭﺭ ﺫﻮﻔﻧ ﺖﺤﺗ ﺎﻫﻩﺎﮕﺗﺭﺎﯾﺯ ،ﯽﺠﯿﻣ ﻥﺍﺭﻭﺩ ﺭﺩ\nﻪﮐ ﺪﻧﺪﺷ ﻖﯾﻮﺸﺗ ﻥﺍﺪﻧﻭﺮﻬﺷ ﻭ ﺪﻨﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺖﻟﻭﺩ\nﻪﺑ .ﺪﻨﻨﮐ ﺶﺘﺳﺮﭘ ﯽﻣﺎﮐ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺭﻮﺗﺍﺮﭙﻣﺍ\nﺮﺑ ﺍﺭ ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻥﻮﻨﮐﺍ ،ﻞﯿﻟﺩ ﻦﯿﻤﻫ\nﺎﺑ ﺍﺭ ﻡﺩﺮﻣ ﺖﺳﺍﻮﺧ ﻭ ﻢﯿﻫﺩ ﺶﯾﺍﺰﻓﺍ ﯽﺒﻫﺬﻣ ﯼﺎﻫﻦﯿﯾﺁ\n.ﻢﯾﺯﺎﺳ ﻮﺴﻤﻫ ﺩﻮﺧ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ"
+ JAP_incorporate_imperial_way_buddhism_decision: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺍﺭ ِﻢﺴﯾﺩﻮﺑ ﻡﺎﻏﺩﺍ"
+ JAP_one_people_united_under_shinto_decision: "ﻮﺘﻨﯿﺷ ﮥﯾﺎﺳ ﺮﯾﺯ ﺪﺤﺘﻣ ،ﺖﻠﻣ ﮏﯾ"
+ JAP_relentless_divine_nationalism_decision: "ﻥﺎﻣﺍﯽﺑ ﯽﻬﻟﺍ ﯽﯾﺍﺮﮔﯽﻠﻣ ﻦﺘﺨﯿﮕﻧﺍﺮﺑ"
+ JAP_state_shinto_in_education_decision: "ﺵﺯﻮﻣﺁ ﺭﺩ ﯽﺘﻟﻭﺩ ﯼﻮﺘﻨﯿﺷ"
+
+ JAP_the_co_prosperity_sphere_decisions: "ﮎﺮﺘﺸﻣ ﻩﺎﻓﺭ ﮤﺯﻮﺣ"
+ JAP_the_co_prosperity_sphere_decisions_desc: "ﻥﺎﻣﺯ ﺮﻫ ﺯﺍ ﺶﯿﺑ ﺎﯿﺳﺁ ﺮﺑ ﻂﻠﺴﺗ ﯼﺍﺮﺑ ﺎﻣ ﯽﯾﺎﻏ ﻑﺪﻫ\nﯼﺍﻪﯾﺩﺎﺤﺗﺍ ﻞﯿﮑﺸﺗ ﺎﺑ ﻭ ،ﺖﺳﺍ ﻩﺪﺷ ﮏﯾﺩﺰﻧ ﯼﺮﮕﯾﺩ\nﯼﺎﻫﺖﻠﻣ ﻥﺎﯿﻣ ﯼﺎﻫﺪﻧﻮﯿﭘ ﻢﯿﻧﺍﻮﺗﯽﻣ ﯽﯾﺎﯿﺳﺁﺮﺳﺍﺮﺳ\nﻝﺎﺑﻭﺮﭘ ﺮﯾﺯ ﻪﺑ ﻥﺎﺸﻧﺩﺭﻭﺁ ﯽﭘ ﺭﺩ ﻪﮐ ﺍﺭ ﯽﻧﻮﮔﺎﻧﻮﮔ\nﻢﯾﺭﺍﺩ ﻥﺍﻮﺗ ﺭﺩ ﻪﭼﺮﻫ ﺪﯾﺎﺑ .ﻢﯿﻨﮐ ﺖﯾﻮﻘﺗ ،ﻢﯿﺘﺴﻫ ﺩﻮﺧ\nﺖﯿﻌﻗﺍﻭ ﻪﺑ ﺍﺭ ﺎﯾﺅﺭ ﻦﯾﺍ ﺎﺗ ﻢﯾﺮﯿﮔ ﺭﺎﮐ ﻪﺑ\n.ﻢﯾﺯﺎﺳ ﻝﺪﺑ"
+ JAP_hand_mongol_states_to_mengkukuo_decision: "[MEN.GetAdjective] ﮤﺭﺍﺩﺍ ﻪﺑ ﻝﻮﻐﻣ ﯼﺎﻫﻥﺎﺘﺳﺍ ﯼﺭﺍﺬﮔﺍﻭ"
+ JAP_hand_chinese_states_to_the_reorganized_government_decision: "ﻪﺑ ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﯼﺎﻫﻥﺎﺘﺳﺍ ﯼﺭﺍﺬﮔﺍﻭ\n[RNG.GetAdjective] ﮤﺭﺍﺩﺍ"
+
+ JAP_spiritual_mobilization_decisions: "ﯼﻮﻨﻌﻣ ﺞﯿﺴﺑ"
+ JAP_spiritual_mobilization_decisions_desc: "ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﻭ ﺪﻧﺭﺍﻮﺘﺳﺍ [ROOT.GetAdjective] ﻡﺩﺮﻣ\nﺮﻫ ﺯﺍ ﺪﻧﺍﻩﺩﺎﻣﺁ ،ﺩﻮﺷ ﻩﺩﺍﺩ ﺎﻫﻥﺁ ﻪﺑ ﯽﻓﺎﮐ ﮤﺰﯿﮕﻧﺍ\nﺯﺍ ﺍﺭ ﻡﺩﺮﻣ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻨﻨﮐ ﺖﯾﺎﻤﺣ ﺎﻣ ﺖﻟﻭﺩ ﻢﯿﻤﺼﺗ\nﺭﺩ ﺍﺭ ﺩﻮﺧ ﻢﻬﺳ ﺎﺗ ﻢﯿﻨﮐ ﺞﯿﺴﺑ ﯽﻧﺎﻤﺴﺟ ﻭ ﯼﻮﻨﻌﻣ ﺮﻈﻧ\n.ﺪﻨﯾﺎﻤﻧ ﺍﺩﺍ ﯽﮕﻨﺟ ﯼﺎﻫﺵﻼﺗ"
+ JAP_luxury_is_the_enemy_decision: "!ﺖﺳﺍ ﻦﻤﺷﺩ ﻞﻤﺠﺗ"
+ JAP_form_a_labor_patriot_corps_decision: "ﺖﺳﺮﭘﻦﻬﯿﻣ ﻥﺍﺮﮔﺭﺎﮐ ﻩﺎﭙﺳ ﻞﯿﮑﺸﺗ"
+ JAP_produce_bullet_stamps_decision: "ﻪﻟﻮﻠﮔ ﯼﺎﻫﺮﺒﻤﺗ ﺪﯿﻟﻮﺗ"
+ JAP_distribute_rations_decision: "ﺎﻫﻩﺮﯿﺟ ﻊﯾﺯﻮﺗ"
+ JAP_develop_sufu_materials_decision: "ﻮﻓﻮﺳ ﺩﺍﻮﻣ ﮥﻌﺳﻮﺗ"
+ JAP_collect_civilian_donations_decision: "ﯽﻣﺩﺮﻣ ﯼﺎﻫﮏﻤﮐ ﯼﺭﻭﺁﻊﻤﺟ"
+ JAP_raise_military_moreale_decision: "ﺶﺗﺭﺍ ﮥﯿﺣﻭﺭ ﯼﺎﻘﺗﺭﺍ"
+ JAP_women_in_military_production_decision: "ﯽﻣﺎﻈﻧ ﺕﺍﺪﯿﻟﻮﺗ ﺭﺩ ﻥﺎﻧﺯ"
+
+ JAP_the_peoples_state_decisions: "ﯼﺮﮔﯽﻣﺎﻈﻧ ﺎﺑ ﻩﺯﺭﺎﺒﻣ"
+ JAP_the_peoples_state_decisions_desc: "ﻪﺘﺷﺬﮔ ﻪﺑ ﯼﺩﻭﺯﻪﺑ ﻢﺴﯿﻟﺍﺩﻮﺌﻓ ﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺖﯿﻤﮐﺎﺣ\nﯼﺎﻫﻩﺩﻮﺗ ﻪﮐ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ .ﺖﺳﻮﯿﭘ ﺪﻨﻫﺍﻮﺧ\nﻪﺑ ﺍﺭ ﺩﻮﺧ ﻭ ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺶﯾﻮﺧ ﺖﺷﻮﻧﺮﺳ ﻡﺩﺮﻣ\n.ﺪﻨﻨﮐ ﺖﯾﺍﺪﻫ ﻥﺎﺸﻣﺩﺮﻣ ﯽﯾﺎﻬﻧ ﯼﺭﺎﮕﺘﺳﺭ ﯼﻮﺳ"
+
+ JAP_sway_general_loyalty_decision: "ﺎﻫﻝﺍﺮﻧﮊ ﯼﺭﺍﺩﺎﻓﻭ ﺐﻠﺟ"
+ JAP_sway_admiral_loyalty_decision: "ﺎﻫﺭﻻﺎﺳﺎﯾﺭﺩ ﯼﺭﺍﺩﺎﻓﻭ ﺐﻠﺟ"
+ JAP_hold_speech_in_the_imperial_diet_decision: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺲﻠﺠﻣ ﺭﺩ ﯽﻧﺍﺮﻨﺨﺳ ﺩﺍﺮﯾﺍ"
+ JAP_publically_distance_from_sov_decision: "ﯼﻭﺭﻮﺷ ﻢﺴﯾﻮﺸﻠﺑ ﺯﺍ ﯽﻨﻠﻋ ﯼﺮﯿﮔﻪﻠﺻﺎﻓ"
+ JAP_publically_distance_from_sov_decision_tt: "ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ ﺍﺭ ﯼﺮﺘﺸﯿﺑ ﺕﺎﻤﯿﻤﺼﺗ ﺫﺎﺨﺗﺍ ﻥﺎﮑﻣﺍ\nﯼﺯﻭﺮﯿﭘ ﻝﺎﻤﺘﺣﺍ ﺎﺗ ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺺﺨﺸﻣ ﯼﺎﻫﺰﮐﺮﻤﺗ\nﺪﺑﺎﯾ ﺶﯾﺍﺰﻓﺍ ﺏﻼﻘﻧﺍ"
+ JAP_spread_socialist_pamphlets_decision: "ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﻫﻪﻣﺎﻧﺯﻭﺭ ﻭ ﺎﻫﻩﻭﺰﺟ ﻊﯾﺯﻮﺗ"
+ JAP_spread_socialist_propaganda_in_campuses_decision: "ﺎﻫﻩﺎﮕﺸﻧﺍﺩ ﺭﺩ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺕﺎﻐﯿﻠﺒﺗ ﺵﺮﺘﺴﮔ"
+
+ JAP_the_propaganda_department_decisions: "ﺕﺎﻐﯿﻠﺒﺗ ﮤﺭﺍﺩﺍ"
+ JAP_the_propaganda_department_decisions_desc: "ﺎﺑ ﺎﺗ ﺖﺳﺍ ﺵﻼﺗ ﺭﺩ ﺖﺨﺳ ﻪﺘﺳﻮﯿﭘ ﺕﺎﻐﯿﻠﺒﺗ ﮤﺭﺍﺩﺍ\nﺍﺭ ﻥﺎﻣﺩﻮﺧ ﺫﻮﻔﻧ ﻥﺎﻣﺯﻢﻫ ﻭ ﺪﻨﮐ ﻪﻠﺑﺎﻘﻣ ﻦﻤﺷﺩ ﺫﻮﻔﻧ\nﻥﺎﻣﺯﺎﺳ ﻦﯾﺍ ﻖﯾﺮﻃ ﺯﺍ .ﺪﻫﺩ ﺵﺮﺘﺴﮔ ﺝﺭﺎﺧ ﻭ ﻞﺧﺍﺩ ﺭﺩ\nﺞﯾﺎﺘﻧ ﺖﻤﺳ ﻪﺑ ﺎﯿﺳﺁ ﺮﯿﺴﻣ ﺖﯾﺍﺪﻫ ﻪﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ\n.ﻢﯿﻨﮐ ﮏﻤﮐ ﺩﻮﺧ ﺏﻮﻠﻄﻣ"
+ JAP_estabish_contact_with_thubten_kumphela_decision: "ﻼﭙﻧﻮﮐ ﻦﺘﺑﻮﺗ ﺎﺑ ﻁﺎﺒﺗﺭﺍ ﯼﺭﺍﺮﻗﺮﺑ"
+ JAP_influence_tibetan_people_decision: "[TIB.GetAdjective] ﻡﺩﺮﻣ ﺮﺑ ﺫﻮﻔﻧ"
+ JAP_approached_the_tibet_impr_party_flag: "ﺖﺒﺗ ﺖﻓﺮﺸﯿﭘ ﺏﺰﺣ ﺎﺑ ﻁﺎﺒﺗﺭﺍ ﯼﺭﺍﺮﻗﺮﺑ"
+ JAP_militarized_the_tibet_impr_party_flag: "ﺖﺒﺗ ﺖﻓﺮﺸﯿﭘ ﺏﺰﺣ ﯼﺯﺎﺳﯽﻣﺎﻈﻧ"
+ JAP_estabish_a_trongdra_regiment_in_exile: "ﺪﯿﻌﺒﺗ ﺭﺩ ﺍﺭﺪﮕﻧﻭﺮﺗ ﮓﻨﻫ ﻞﯿﮑﺸﺗ"
+ JAP_coup_the_tibetan_government_decision: "[TIB.GetAdjective] ﺖﻣﻮﮑﺣ ﻪﯿﻠﻋ ﺎﺗﺩﻮﮐ"
+ JAP_create_subject_tonarigumi: "§Y[FROM.GetNameDef]§! ﺭﺩ ﯽﻣﻮﮕﯾﺭﺎﻧﻮﺗ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+ JAP_organizing_tonarigumi_in_progress: ".ﺖﺳﺍ ﻥﺎﯾﺮﺟ ﺭﺩ ﯽﻣﻮﮕﯾﺭﺎﻧﻮﺗ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ "
+ war_propaganda_film_industry_2: "[ROOT.GetImportOrDomesticFilmIndustry]"
+ JAP_pull_back_on_fanatiscist_propaganda_decision: "ﻪﻧﺎﺒﺼﻌﺘﻣ ﺕﺎﻐﯿﻠﺒﺗ ﺶﻫﺎﮐ"
+ JAP_promote_pro_japanese_sentiment_decison: "§Y[FROM.GetNameDef]§! ﺭﺩ ﻪﻧﺎﺘﺳﻭﺩﻦﭘﺍﮊ ﺕﺎﯿﺣﻭﺭ ﺞﯾﻭﺮﺗ"
+ JAP_invest_in_colonial_resources_decison: "§Y[FROM.GetAdjective]§! ﯽﻌﯿﺒﻃ ﻊﺑﺎﻨﻣ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+
+ JAP_promote_hayao_tada_to_lieutenant_general_decision: "ﯼﺪﺒﻬﭙﺳ ﮥﺟﺭﺩ ﻪﺑ ﺍﺩﺎﺗ ﻮﺋﺎﯾﺎﻫ ﯼﺎﻘﺗﺭﺍ"
+ JAP_promote_hayao_tada_to_lieutenant_general_tt: "ﺩﻮﺷﯽﻣ ﻞﯾﺪﺒﺗ ﻝﺍﺮﻧﮊ ﮏﯾ ﻪﺑ §Yﺍﺩﺎﺗ ﻮﺋﺎﯾﺎﻫ§!"
+
+ JAP_GEACPS_economic_integration_decision: "§Y[FROM.GetAdjective]§! ﺩﺎﺼﺘﻗﺍ ﻡﺎﻏﺩﺍ ﺖﺳﺍﻮﺧﺭﺩ"
+
+ war_propaganda_manga_industry: "ﻪﻧﺎﯾﺍﺮﮔﯽﻣﺎﻈﻧ ﻭ ﻪﻧﺎﺘﺳﺮﭘﻦﻬﯿﻣ ﯼﺎﻫﺎﮕﻧﺎﻣ ﭖﺎﭼ"
+ war_propaganda_manga_industry_desc: "ﺭﺩ ﮓﻨﺟ ﯼﺍﺮﺑ ﻡﺩﺮﻣ ﺭﺩ ﻩﺰﯿﮕﻧﺍ ﺩﺎﺠﯾﺍ ﺭﻮﻈﻨﻣ ﻪﺑ\nﺪﻨﻧﺎﻣ ﯼﺭﻮﻬﻇﻮﻧ ﻭ ﺪﯾﺪﺟ ﯼﺎﻫﻩﮊﻭﺮﭘ ﺪﯾﺎﺑ ،ﻦﯿﭼ\n«ﻥﺎﭼ-ﯽﻫ ﻥﺎﻫﻭﺮﮔ :ﻦﯿﭼ ﻝﺎﻤﺷ ﻡﺪﻘﻣ ﻂﺧ» ﻭ «ﻭﺭﻮﮐﺍﺭﻮﻧ»\nﯼﺎﻫﺵﻼﺗ ﺭﺩ ﺖﮐﺭﺎﺸﻣ ﯼﺍﺮﺑ ﺎﺗ ﻢﯿﻨﮐ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ ﺍﺭ\n.ﺪﻧﺮﯿﮕﺑ ﻡﺎﻬﻟﺍ ﯽﮕﻨﺟ"
+
+ JAP_GEACPS_develop_member_industry_decision: "§Y[FROM.GetAdjective]§! ﻊﯾﺎﻨﺻ ﮥﻌﺳﻮﺗ"
+
+ JAP_annex_developed_puppet_decision: "§Y[FROM.GetAdjective]§! ﯽﻣﺎﻈﻧﺮﯿﻏ ﮤﺭﺍﺩﺍ ﻡﺎﻏﺩﺍ"
+ JAP_annex_developed_puppet_decision_tt: "ﻪﺑ §Yﯽﻫﺍﺮﻤﻫ§G §!۲۵٪§! ﺎﻫﻥﺁ ﯼﺎﻫﻥﺎﺘﺳﺍ ﻡﺎﻤﺗ ﺭﺩ ﺎﻣ\nﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ"
+
+ JAP_launch_an_offensive_in_chinese_state_decision: "[FROM.GetName] ﺭﺩ ﻢﺟﺎﻬﺗ ﺯﺎﻏﺁ"
+ is_controlled_by_ROOT_or_ally_NOT: "ﺖﺴﯿﻧ ﺎﻣ ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﯽﮑﯾ ﺎﯾ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ"
+ JAP_preparing_an_offensive_in_progress: "ﺖﺳﺍ ﻢﺟﺎﻬﺗ ﮏﯾ ﯼﺯﺎﺳﻩﺩﺎﻣﺁ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+
+ JAP_infiltrate_setsen_khanate_lands_decision: "ﻦﺴﺘﺳ ﻦﯿﺸﯿﭘ ﺕﺎﻧﺎﺧ ﯽﺿﺍﺭﺍ ﻪﺑ ﺫﻮﻔﻧ"
+ JAP_arm_anti_communist_mongol_dissidents_decision: "ﻥﺎﺘﺴﻟﻮﻐﻣ ﺭﺩ ﺖﺴﯿﻧﻮﻤﮐﺪﺿ ﻥﺎﻔﻟﺎﺨﻣ ﻥﺩﺮﮐ ﺢﻠﺴﻣ"
+ JAP_infiltrated_the_setsen_khanate_flag: "ﻦﺴﺘﺳ ﺕﺎﻧﺎﺧ ﻪﺑ ﺫﻮﻔﻧ"
+ JAP_influence_mongolian_people_decision: "[MON.GetAdjective] ﻡﺩﺮﻣ ﺮﺑ ﺫﻮﻔﻧ"
+ JAP_send_jodbajab_to_mongolia_decision: "ﻥﺎﺘﺴﻟﻮﻐﻣ ﻪﺑ ﺏﺎﺟﺎﺑﺩﻮﺟ ﻡﺍﺰﻋﺍ"
+ JAP_send_jonjurjab_to_mongolia_decision: "ﻥﺎﺘﺴﻟﻮﻐﻣ ﻪﺑ ﺏﺎﺟﺭﻮﺠﻧﻮﺟ ﻡﺍﺰﻋﺍ"
+ JAP_sent_jonjurjab_to_mongolia: "ﺪﺷ ﻡﺍﺰﻋﺍ ﻥﺎﺘﺴﻟﻮﻐﻣ ﻪﺑ ﺏﺎﺟﺭﻮﺠﻧﻮﺟ "
+ JAP_sent_jodbajab_to_mongolia: "ﺪﺷ ﻡﺍﺰﻋﺍ ﻥﺎﺘﺴﻟﻮﻐﻣ ﻪﺑ ﺏﺎﺟﺎﺑﺩﻮﺟ "
+ JAP_send_jodbajab_to_mongolia_decision_tt: "ﮏﯾ ﺎﺗ ﺪﺷ ﺪﻫﺍﻮﺧ ﻩﺩﺎﺘﺳﺮﻓ §Yﻥﺎﺘﺴﻟﻮﻐﻣ§Y ﻪﺑ §!ﺏﺎﺟﺎﺑﺩﻮﺟ§!\nﺩﺯﺎﺳ ﻩﺩﺎﻣﺁ ﺍﺭ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻣﻮﮑﺣ"
+ JAP_send_jonjurjab_to_mongolia_decision_tt: "ﮏﯾ ﺎﺗ ﺪﺷ ﺪﻫﺍﻮﺧ ﻩﺩﺎﺘﺳﺮﻓ §Yﻥﺎﺘﺴﻟﻮﻐﻣ§Y ﻪﺑ §!ﺏﺎﺟﺭﻮﺠﻧﻮﺟ§!\nﺩﺯﺎﺳ ﻩﺩﺎﻣﺁ ﺍﺭ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻣﻮﮑﺣ"
+ JAP_send_collabs_to_mongolia_trigger_tt: "ﺶﯿﺑ ﺖﺴﯿﺷﺎﻓ ﻭ ﺪﻬﻌﺘﻣﺮﯿﻏ ﯼﺎﻫﺡﺎﻨﺟ ﺯﺍ ﺖﯾﺎﻤﺣ ﻉﻮﻤﺠﻣ\nﺪﺷﺎﺑ 35% ﺯﺍ"
+ JAP_coup_the_mongolian_government_decision: "ﻥﺎﺘﺴﻟﻮﻐﻣ ﺖﻣﻮﮑﺣ ﻪﯿﻠﻋ ﺎﺗﺩﻮﮐ"
+ JAP_coup_mongolia_trigger_tt: "ﺶﯿﺑ ﺖﺴﯿﺷﺎﻓ ﻭ ﺪﻬﻌﺘﻣﺮﯿﻏ ﯼﺎﻫﺡﺎﻨﺟ ﺯﺍ ﺖﯾﺎﻤﺣ ﻉﻮﻤﺠﻣ\nﺪﺷﺎﺑ 40% ﺯﺍ"
+ JAP_coup_the_mongolian_government_decision_tt: "§R ﻭ [MON.GetNameDef] ﺎﺑ ﮓﻨﺟ ﻪﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﻡﺍﺪﻗﺍ ﻦﯾﺍ§!\n§R!ﺩﻮﺷ ﺮﺠﻨﻣ ﻥﺎﺸﻧﺍﺪﺤﺘﻣ§!"
+
+ JAP_establish_the_state_of_burma_decision: "ﻪﻣﺮﺑ ﺖﻟﻭﺩ ﺲﯿﺳﺄﺗ"
+ JAP_establish_the_provisional_government_of_free_india_decision: "ﺩﺍﺯﺁ ﺪﻨﻫ ﺖﻗﻮﻣ ﺖﻟﻭﺩ ﺲﯿﺳﺄﺗ"
+ JAP_establish_the_second_philippine_republic_decision: "ﻦﯿﭙﯿﻠﯿﻓ ﻡﻭﺩ ﯼﺭﻮﻬﻤﺟ ﺲﯿﺳﺄﺗ"
+ JAP_establish_kingdoms_of_annam_and_cambodia_decision: "ﮒﺭﺰﺑ ﺝﻮﺒﻣﺎﮐ ﻭ ﻡﺎﻧﺁ ﯼﺎﻫﯽﻫﺎﺷﺩﺎﭘ ﺲﯿﺳﺄﺗ"
+ kingdoms_of_annam_and_cambodia_tt: "§Y[1017.GetName]§Y ،§Y[671.GetName]§! ﺭﺩ ﺍﺭ §!ﻡﺎﻧﺁ ﯽﻫﺎﺷﺩﺎﭘ§!\n .ﺪﻨﮐﯽﻣ ﺲﯿﺳﺄﺗ §Y[670.GetName]§! ﻭ\nﻭ §Y[741.GetName]§Y ﺭﺩ ﺍﺭ §!ﺝﻮﺒﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ§!\n.ﺪﻨﮐﯽﻣ ﺲﯿﺳﺄﺗ §Y[286.GetName]§!"
+ empire_of_vietnam_tt: "،§Y[671.GetName]§Y ﺭﺩ ﺍﺭ §!ﻡﺎﻨﺘﯾﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ§!\n.ﺪﻨﮐﯽﻣ ﺲﯿﺳﺄﺗ §Y[286.GetName]§Y ﻭ §![1017.GetName]§!"
+ JAP_establish_empire_of_vietnam_decision: "ﻡﺎﻨﺘﯾﻭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺲﯿﺳﺄﺗ"
+ JAP_establish_kingdom_of_kampuchea_decision: "ﺎﯿﭼﻮﭙﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ ﺲﯿﺳﺄﺗ"
+ JAP_establish_kingdom_of_luang_prabang_decision: "ﮓﻧﺎﺑﺍﺮﭘ ﮓﻧﺍﻮﻟ ﯽﻫﺎﺷﺩﺎﭘ ﺲﯿﺳﺄﺗ"
+ kingdom_of_kampuchea_tt: "§Y[741.GetName]§Y ﺭﺩ ﺍﺭ §!ﺎﯿﭼﻮﭙﻣﺎﮐ ﯽﻫﺎﺷﺩﺎﭘ§!\n.ﺪﻨﮐﯽﻣ ﺲﯿﺳﺄﺗ"
+ kingdom_of_luang_prabang_tt: "ﺭﺩ ﺍﺭ §Yﮓﻧﺎﺑﺍﺮﭘ ﮓﻧﺍﻮﻟ ﯽﻫﺎﺷﺩﺎﭘ§!\n.ﺪﻨﮐﯽﻣ ﺲﯿﺳﺄﺗ §Y[670.GetName]§!"
+
+ JAP_merge_our_chinese_puppets_decision: "ﺪﺣﺍﻭ ﺩﺎﻬﻧ ﮏﯾ ﺭﺩ ﻦﯿﭼ ﮤﺪﻧﺎﺸﻧﺖﺳﺩ ﺕﻼﯿﮑﺸﺗ ﻡﺎﻏﺩﺍ"
+
+ JAP_demand_soviet_unions_surrender: "[FROM.GetNameDef] ﻢﯿﻠﺴﺗ ﺖﺳﺍﻮﺧﺭﺩ"
+ JAP_sue_for_peace_with_soviet_TT: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ §Yﯼﺮﺒﯿﺳ§! ﮤﺪﺷﺎﻋﺩﺍ ﯼﺎﻫﻥﺎﺘﺳﺍ ﺯﺍ ﮏﯾﭻﯿﻫ\nﻊﺑﺎﺗ ﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ ﮏﯾﭻﯿﻫ ﺎﯾ §Y[SOV.GetNameDef]§!\n.ﺖﺴﯿﻧ ﺎﻫﻥﺁ"
+
+ JAP_organize_timorese_black_columns_decision: "ﺭﻮﻤﯿﺗ ﻩﺎﯿﺳ ﯼﺎﻫﻥﻮﺘﺳ ﯽﻫﺩﻥﺎﻣﺯﺎﺳ"
+
+ JAP_establish_state_of_ceylon_decision: "ﻥﻼﯿﺳ ﺖﻟﻭﺩ ﺲﯿﺳﺄﺗ"
+ state_of_ceylon_tt: ".ﺪﻨﮐﯽﻣ ﺲﯿﺳﺄﺗ §Y[422.GetName]§Y ﺭﺩ ﺍﺭ §!ﻥﻼﯿﺳ ﺖﻟﻭﺩ§!"
+
+ JAP_integrate_northern_karafuto_decision: "ﯽﻟﺎﻤﺷ ﯼﻮﺗﻮﻓﺍﺭﺎﮐ ﻡﺎﻏﺩﺍ"
+
+ JAP_core_KOR_state: "ﮏﯾ ﺐﻟﺎﻗ ﺭﺩ §Y[FROM.GetName]§! ﯽﻫﺩﻥﺎﻣﺯﺎﺳﺯﺎﺑ\nﺪﯾﺪﺟ ﯼﺭﺍﺩﺍ ﺪﺣﺍﻭ"
+ JAP_coring_KOR_state_in_progress_flag: "ﺖﺳﺍ ﯼﺍﻩﺮﮐ ﻥﺎﺘﺳﺍ ﮏﯾ ﻡﺎﻏﺩﺍ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+
+ JAP_core_MAN_state: "ﮏﯾ ﺐﻟﺎﻗ ﺭﺩ §Y[FROM.GetName]§! ﯽﻫﺩﻥﺎﻣﺯﺎﺳﺯﺎﺑ\nﺪﯾﺪﺟ ﯼﺭﺍﺩﺍ ﺪﺣﺍﻭ"
+ JAP_coring_MAN_state_in_progress_flag: "ﺖﺳﺍ ﯼﺭﻮﭽﻨﻣ ﻥﺎﺘﺳﺍ ﮏﯾ ﻡﺎﻏﺩﺍ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+
+ JAP_open_factory_in_state_decision: "§Y[FROM.GetName]§! ﺭﺩ ﯽﺘﻟﻭﺩ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﯼﺯﺍﺪﻧﺍﻩﺍﺭ"
+
+ JAP_core_asian_state: "§Y[FROM.GetName]§! ﻡﺩﺮﻣ ﻡﺎﻏﺩﺍ"
+ JAP_coring_this_asian_state_in_progress_flag: "ﺖﺳﺍ ﻥﺎﺘﺳﺍ ﻦﯾﺍ ﻡﺎﻏﺩﺍ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+
+ JAP_jeweled_spear_claim_decision: "§Y[FROM.GetAdjective]§! ﯼﺎﻫﻥﺎﺘﺳﺍ ﺮﺑ ﺖﯿﮑﻟﺎﻣ ﯼﺎﻋﺩﺍ"
+ JAP_jeweled_spear_claim_availability_tt: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯽﻠﺒﻗ ﮤﺪﺷﺎﻋﺩﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻡﺎﻤﺗ\nﺪﻨﺷﺎﺑ ﺎﻣ"
+
+ JAP_conflict_between_faction_reaching_boiling_point_mission: "ﯽﻧﺍﺮﺤﺑ ﮥﻄﻘﻧ ﻪﺑ ﺎﻫﺡﺎﻨﺟ ﯼﺮﯿﮔﺭﺩ ﻥﺪﯿﺳﺭ"
+ JAP_conflict_between_faction_reaching_boiling_point_mission_desc: "ﻞﯿﻟﺩ ﻪﺑ ﺶﺗﺭﺍ ﻭ ﯽﻣﺎﻈﻧﺮﯿﻏ ﺖﻟﻭﺩ ﻥﺎﯿﻣ ﯼﺮﯿﮔﺭﺩ\nﻝﺎﺣ ﺭﺩ ﺖﻋﺮﺳﻪﺑ ،ﺕﺭﺪﻗ ﺮﺳ ﺮﺑ ﻑﺮﻃ ﻭﺩ ﺮﻫ ﺖﺑﺎﻗﺭ\nﻪﺑ ًﻻﺎﻤﺘﺣﺍ ﻪﮐ ﯼﺮﻣﺍ ؛ﺖﺳﺍ ﯽﻧﺍﺮﺤﺑ ﮥﻄﻘﻧ ﻪﺑ ﻥﺪﯿﺳﺭ\nﮤﺪﻨﯾﺁ ﺮﯿﺴﻣ ﻭ ﺩﺯ ﺪﻫﺍﻮﺧ ﻦﻣﺍﺩ ﯽﺳﺎﯿﺳ ﯼﺩﺍﺪﯾﻭﺭ\n.ﺖﺧﺎﺳ ﺪﻫﺍﻮﺧ ﻥﻮﮔﺮﮔﺩ ﺕﺪﺷﻪﺑ ﺍﺭ ﻥﺎﻣﺭﻮﺸﮐ"
+
+ JAP_secure_control_from_army_decision: "§Y[FROM.GetName]§! ﺮﺑ ﻝﺮﺘﻨﮐ ﺖﯿﺒﺜﺗ"
+ JAP_democratic_state_flipping_cost_cost_increase_tt: "ﺶﯾﺍﺰﻓﺍ ۱۵ ﻥﺍﺰﯿﻣ ﻪﺑ§R ﻢﯿﻤﺼﺗ ﻦﯾﺍ ﺫﺎﺨﺗﺍ ﮥﻨﯾﺰﻫ\n§Rﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ§! §!"
+
+ JAP_communist_infiltration_of_state_decision_decision: "§Y[FROM.GetName]§! ﺭﺩ ﯽﻔﺨﻣ ﯽﺘﺴﯿﻧﻮﻤﮐ ﮥﺘﺴﻫ ﺲﯿﺳﺄﺗ"
+ JAP_communist_state_infiltrating_cost_cost_increase_tt: "ﺶﯾﺍﺰﻓﺍ ۱۰ ﻥﺍﺰﯿﻣ ﻪﺑ§R ﻢﯿﻤﺼﺗ ﻦﯾﺍ ﺫﺎﺨﺗﺍ ﮥﻨﯾﺰﻫ\n§Rﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ§! §!"
+ JAP_establish_guerilla_units_in_state_decision: "§Y[FROM.GetName]§! ﺭﺩ ﯽﮑﯾﺮﭼ ﯼﺎﻫﻥﺎﮕﯾ ﻞﯿﮑﺸﺗ"
+ JAP_establish_guerilla_units_in_state_decision_tt: "ﺎﺑ ﻥﺎﻣﺯﻢﻫ ،ﻥﺎﺘﺳﺍ ﻦﯾﺍ ﺭﺩ §Yﯽﻣﺎﻈﻧﻪﺒﺷ ﻥﺎﮕﯾ§G §!۲§! ﺎﻣ\nﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﮏﯾ ﺯﺎﻏﺁ"
+
+ JAP_raid_an_infantry_weapons_depot_decision: "ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺕﺎﺤﯿﻠﺴﺗ ﺭﺎﺒﻧﺍ ﻪﺑ ﻥﻮﺨﯿﺒﺷ"
+ JAP_raid_an_infantry_weapons_depot_decision_tt: "§Y ﺕﺍﺰﯿﻬﺠﺗ§G §!۵۰۰§! ﺎﻣ ،ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺯﺎﻏﺁ ﻡﺎﮕﻨﻫ\nﺕﺪﻣ ﻪﺑ ﺎﻣ ﻒﯾﺮﺣ ﻭ ﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ §Yﻡﺎﻈﻧﻩﺩﺎﯿﭘ§!\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﮏﭼﻮﮐ ﯽﻔﻨﻣ ﺮﺛﺍ ﮏﯾ ﺯﻭﺭ ۱۸۰"
+
+ JAP_raid_an_artillery_depot_decision: "ﻪﻧﺎﺨﭘﻮﺗ ﺭﺎﺒﻧﺍ ﻪﺑ ﻥﻮﺨﯿﺒﺷ"
+ JAP_raid_an_artillery_depot_decision_tt: "§Yﻪﻧﺎﺨﭘﻮﺗ ﺕﺍﺰﯿﻬﺠﺗ§G §!۲۵۰§! ﺎﻣ ،ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺯﺎﻏﺁ ﻡﺎﮕﻨﻫ\nﮏﯾ ﺯﻭﺭ ۱۸۰ ﺕﺪﻣ ﻪﺑ ﺎﻣ ﻒﯾﺮﺣ ﻭ ﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﮏﭼﻮﮐ ﯽﻔﻨﻣ ﺮﺛﺍ"
+
+ JAP_raid_a_truck_depot_decision: "ﺎﻫﻥﻮﯿﻣﺎﮐ ﺭﺎﺒﻧﺍ ﻪﺑ ﻥﻮﺨﯿﺒﺷ"
+ JAP_raid_a_truck_depot_decision_tt: "ﺖﺳﺩ ﻪﺑ §Yﻥﻮﯿﻣﺎﮐ§G §!۲۵۰§! ﺎﻣ ،ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺯﺎﻏﺁ ﻡﺎﮕﻨﻫ\nﺮﺛﺍ ﮏﯾ ﺯﻭﺭ ۱۸۰ ﺕﺪﻣ ﻪﺑ ﺎﻣ ﻒﯾﺮﺣ ﻭ ﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ ﮏﭼﻮﮐ ﯽﻔﻨﻣ"
+
+ JAP_move_the_capital_back_to_tokyo_decision: "ﻮﯿﮐﻮﺗ ﻪﺑ ﺖﺨﺘﯾﺎﭘ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ JAP_investing_in_foreign_industries_cat: "ﯽﺘﻌﻨﺻ ﯼﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+ JAP_investing_in_foreign_industries_cat_desc: "ﯼﺎﻫﺭﻮﺸﮐ ﺮﯾﺎﺳ ﺭﺩ ﺎﻣ ﯽﺘﻌﻨﺻ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﮥﻣﺎﻧﺮﺑ\nﻥﺪﺷ ﺮﺗﮏﭼﻮﮐ ﻪﺑ ﺕﺪﻣﻩﺎﺗﻮﮐ ﺭﺩ ﺖﺳﺍ ﻦﮑﻤﻣ ﯽﯾﺎﯿﺳﺁ\nﻪﺑ ﻪﮐ ﯽﻣﺎﺧ ﻊﺑﺎﻨﻣ ﺎﻣﺍ ،ﺪﻣﺎﺠﻨﯿﺑ ﻥﺎﻣﯽﺘﻌﻨﺻ ﻩﺎﮕﯾﺎﭘ\nﻩﺩﺮﮐ ﻥﺍﺮﺒﺟ ًﻼﻣﺎﮐ ﺍﺭ ﺶﻫﺎﮐ ﻦﯾﺍ ،ﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﯾﻮﻘﺗ ﺍﺭ ﺎﻣ ﺪﯿﻟﻮﺗ ﻁﻮﻄﺧ ﻭ"
+ JAP_currently_investing_in_foreign_industry_flag: "ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﺖﺳﺍ ﯽﺟﺭﺎﺧ ﻊﯾﺎﻨﺻ"
+ JAP_industrial_investment_descision_tt: "§Y[ROOT.GetNameWithFlag]§G ﻪﺑ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻊﺑﺎﻨﻣ ﺯﺍ §!ﺪﺣﺍﻭ ۱۰§!\nﯽﻣﺎﻈﻧﺮﯿﻏ ﮥﻧﺎﺧﺭﺎﮐ §Y۱§! ،ﻥﺁ ﯼﺍﺯﺍ ﺭﺩ ؛ﺪﺷ ﺪﻫﺍﻮﺧ ﻩﺩﺍﺩ\nﺩﺩﺮﮔﯽﻣ ﺭﺍﺬﮔﺍﻭ §Y[FROM.OWNER.GetNameWithFlag]§! ﻪﺑ ﻭ ﻩﺪﺷ ﻩﺪﯿﭼﺮﺑ"
+ JAP_industrial_investment_for_oil_decision: "§Yﺖﻔﻧ§Y ﯼﺍﺯﺍ ﺭﺩ §![FROM.CONTROLLER.GetNameDef]§! ﻪﺑ ﺖﻌﻨﺻ ﻝﺎﻘﺘﻧﺍ\n§Y[FROM.GetName]§! ﺯﺍ"
+ JAP_industrial_investment_for_tungsten_decision: "§Yﻦﺘﺴﮕﻨﺗ§Y ﯼﺍﺯﺍ ﺭﺩ §![FROM.CONTROLLER.GetNameDef]§! ﻪﺑ ﺖﻌﻨﺻ ﻝﺎﻘﺘﻧﺍ\n§Y[FROM.GetName]§! ﺯﺍ"
+ JAP_industrial_investment_for_chromium_decision: "§Yﻡﻭﺮﮐ§Y ﯼﺍﺯﺍ ﺭﺩ §![FROM.CONTROLLER.GetNameDef]§! ﻪﺑ ﺖﻌﻨﺻ ﻝﺎﻘﺘﻧﺍ\n§Y[FROM.GetName]§! ﺯﺍ"
+ JAP_industrial_investment_for_rubber_decision: "§Yﮏﯿﺘﺳﻻ§Y ﯼﺍﺯﺍ ﺭﺩ §![FROM.CONTROLLER.GetNameDef]§! ﻪﺑ ﺖﻌﻨﺻ ﻝﺎﻘﺘﻧﺍ\n§Y[FROM.GetName]§! ﺯﺍ"
+
+ JAP_attract_foreign_investments_decision: "§Y[FROM.GetNameWithFlag]§! ﺯﺍ ﯽﺟﺭﺎﺧ ﯼﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺏﺬﺟ"
+ JAP_has_already_attracted_inestments_from_here_flag: "ﺭﻮﺸﮐ ﻦﯾﺍ ﺯﺍ ﯽﯾﺎﻫﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﻦﯾﺍ ﺯﺍ ﺶﯿﭘ\nﺖﺳﺍ ﻩﺪﺷ ﺏﺬﺟ"
+
+ JAP_west_pacific_treaty_org_allied_trade_cat: "ﻥﺍﺪﺤﺘﻣ ﯼﺭﺎﺠﺗ ﯼﺎﻫﻪﻣﺎﻧﻖﻓﺍﻮﺗ"
+ JAP_west_pacific_treaty_org_allied_trade_cat_desc: "ﻪﮐ ﺪﻧﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﯽﻧﺍﻭﺍﺮﻓ ﻊﺑﺎﻨﻣ ﺎﻣ ﻥﺍﺪﺤﺘﻣ\nﻖﯿﻤﻌﺗ ﺯﺍ ﺎﻣ ﻭ ،ﺪﻧﺎﺳﺭ ﯼﺭﺎﯾ ﺎﻣ ﺭﻮﺸﮐ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ\nﻢﯿﻫﺍﻮﺧ ﯼﺭﺎﺷﺮﺳ ﺩﻮﺳ ﺎﻫﺭﻮﺸﮐ ﻦﯾﺍ ﺎﺑ ﯼﺭﺎﺠﺗ ﻂﺑﺍﻭﺭ\nﺍﺭ ﯽﺗﺎﯿﺣ ﻊﺑﺎﻨﻣ ﺯﺍ ﯽﻣﻭﺍﺪﻣ ﻥﺎﯾﺮﺟ ﺮﻣﺍ ﻦﯾﺍ .ﺩﺮﺑ\nﻥﺎﻤﻫ ﺯﺍ ﺍﺭ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﻥﺎﻣﺯﻢﻫ ﻭ ﺪﻨﮐﯽﻣ ﻦﯿﻤﻀﺗ\nﻭ ﺮﺗﺪﻨﻤﺗﺭﺪﻗ ﺎﻣ ﺐﯿﺗﺮﺗ ﻦﯾﺪﺑ ؛ﺩﺯﺎﺳﯽﻣ ﻡﻭﺮﺤﻣ ﻊﺑﺎﻨﻣ\n.ﺪﻧﻮﺷﯽﻣ ﻒﯿﻌﻀﺗ ﺎﻫﻥﺁ"
+ JAP_west_pacific_treaty_org_trade_decision: "§Y[FROM.GetName]§! ﺎﺑ ﯼﺭﺎﺠﺗ ﺕﺍﺮﮐﺍﺬﻣ ﺯﺎﻏﺁ"
+
+ JAP_west_pacific_treaty_org_economic_integration_cat: "ﯼﺩﺎﺼﺘﻗﺍ ﻡﺎﻏﺩﺍ"
+ JAP_west_pacific_treaty_org_economic_integration_cat_desc: "ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﺎﻣ ﯽﻟﻮﭘ ﻭ ﯽﮐﺮﻤﮔ ﮥﯾﺩﺎﺤﺗﺍ\nﯼﺎﻫﺩﺮﮐﺭﺎﮐ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺩﻮﺑ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﻥﻮﻨﮐﺎﺗ\nﺎﺑ .ﺪﻧﺮﺒﺧﯽﺑ ﻥﺁ ﺯﺍ ﻥﺎﻤﻧﺍﺪﺤﺘﻣ ﻪﮐ ﺩﺭﺍﺩ ﺰﯿﻧ ﯼﺮﮕﯾﺩ\nﺩﺎﺼﺘﻗﺍ ﺎﺑ ﻥﺎﻧﺁ ﯼﺎﻫﺩﺎﺼﺘﻗﺍ ﺮﺘﺸﯿﺑ ﻪﭼﺮﻫ ﻡﺎﻏﺩﺍ\nﻪﺑ ًﻼﻣﺎﮐ ﺍﺭ ﺎﻫﻥﺁ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺖﯾﺎﻬﻧ ﺭﺩ ،ﻥﺎﻣﺩﻮﺧ\nﻊﺑﺎﺗ ﯼﺎﻫﺭﻮﺸﮐ ﻪﺑ ًﺎﺳﺎﺳﺍ ﻭ ﻢﯿﻨﮐ ﻪﺘﺴﺑﺍﻭ ﺩﻮﺧ\n.ﻢﯾﺯﺎﺳ ﻝﺪﺑ ﺩﻮﺧ"
+
+ JAP_west_pacific_treaty_org_currency_union_decision: "ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ §Y[FROM.GetNameDef]§! ﺯﺍ ﺕﻮﻋﺩ\nﯽﻟﻮﭘ ﮥﯾﺩﺎﺤﺗﺍ"
+
+ JAP_west_pacific_treaty_org_economic_integration_decision: "§Y[FROM.GetName]§! ﻪﺑ ﯼﺩﺎﺼﺘﻗﺍ ﻡﺎﻏﺩﺍ ﺩﺎﻬﻨﺸﯿﭘ"
+
+ JAP_further_increase_froms_dependency_decision: "§Y[FROM.GetAdjective]§! ﯼﺩﺎﺼﺘﻗﺍ ﯽﮕﺘﺴﺑﺍﻭ ﺮﺘﺸﯿﺑ ﺶﯾﺍﺰﻓﺍ"
+
+ JAP_annex_integrated_puppet_decision: "[FROM.GetAdjective] ﯽﻣﺎﻈﻧﺮﯿﻏ ﮤﺭﺍﺩﺍ ﻡﺎﻏﺩﺍ"
+
+ JAP_assume_guardianship_over_asian_subject_decison: "§Y[FROM.GetNameDef]§! ﺖﻣﻮﻤﯿﻗ ﻦﺘﻓﺮﮔ ﻩﺪﻬﻋ ﺮﺑ"
+ JAP_has_already_attempted_to_become_the_guardian_of_this_nation_flag: "ﻦﯾﺍ ﯼﺍﻭﺮﻧﺎﻣﺮﻓ ﻪﺑ ﺎﺗ ﺖﺳﺍ ﻩﺩﺮﮐ ﺵﻼﺗ ﻦﯾﺍ ﺯﺍ ﺶﯿﭘ \nﺩﻮﺷ ﻞﯾﺪﺒﺗ ﺭﻮﺸﮐ"
+ JAP_currently_trying_to_become_a_nations_guardian_flag: "ﺩﻮﺷ ﺭﻮﺸﮐ ﮏﯾ ﻢﯿﻗ ﺎﺗ ﺖﺳﺍ ﺵﻼﺗ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+
+ JAP_anti_colonialism_category: "ﯼﺰﯿﺘﺳﺭﺎﻤﻌﺘﺳﺍ"
+ JAP_anti_colonialism_category_desc: "ﺯﺍ ﺖﯾﺎﻤﺣ ﯼﺍﺮﺑ ﻢﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻥﺍﻮﺗ ﺭﺩ ﯼﺭﺎﮐ ﺮﻫ ﺎﻣ\nﻢﯿﻫﺍﻮﺧ ﻡﺎﺠﻧﺍ ﻪﻘﻄﻨﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﯼﺎﻫﺶﺒﻨﺟ\nﻢﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﻡﻮﺷ ﯼﻼﺑ ﻡﺎﺠﻧﺍﺮﺳ ﺎﺗ ﺩﺍﺩ\n.ﺩﻮﺷ ﻦﮐﻪﺸﯾﺭ ﯽﺑﺮﻏ"
+ JAP_anti_colonialism_map_category_name: "ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﺯﺍ ﻥﺍﻮﺗﯽﻣ ﻪﮐ ﯽﺗﺍﺮﻤﻌﺘﺴﻣ ﯼﺎﻫﻥﺎﺘﺳﺍ\nﺩﺮﮐ ﺖﯾﺎﻤﺣ ﺎﻫﻥﺁ"
+ JAP_support_resistance_decision: "[FROM.GetName] ﺭﺩ [FROM.OWNER.GetAdjective]ﺪﺿ ﺖﻣﻭﺎﻘﻣ ﺯﺍ ﺖﯾﺎﻤﺣ"
+ JAP_support_resistance_decision_desc: "ﯽﻧﻮﮕﻧﺮﺳ ﯼﺍﺮﺑ ﺖﻣﻭﺎﻘﻣ ﻥﺍﺯﺭﺎﺒﻣ ﺯﺍ ﺖﯾﺎﻤﺣ\n.[FROM.Owner.GetAdjective] ﺖﻣﻮﮑﺣ"
+ JAP_arm_resistance_decision: "[FROM.OWNER.GetAdjective]ﺪﺿ ﺖﻣﻭﺎﻘﻣ ﻥﺩﺮﮐ ﺢﻠﺴﻣ\n[FROM.GetName] ﺭﺩ"
+ JAP_arm_resistance_decision_desc: ".ﻥﺎﺘﺳﺍ ﻦﯾﺍ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﻥﺍﺯﺭﺎﺒﻣ ﻥﺩﺮﮐ ﺢﻠﺴﻣ"
+ JAP_independence_support_progress_flag: "ﺶﺒﻨﺟ ﺯﺍ ﺖﯾﺎﻤﺣ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ \nﺖﺳﺍ ﻪﻧﺎﺒﻠﻃﻝﻼﻘﺘﺳﺍ"
+ JAP_arm_resistance_flag: ".ﯽﺗﺍﺮﻤﻌﺘﺴﻣ ﻥﺎﺘﺳﺍ ﮏﯾ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﻥﺩﺮﮐ ﺢﻠﺴﻣ"
+
+ JAP_democratic_core_asian_state: "§Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+ JAP_communist_core_asian_state: "§Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+
+ JAP_invite_demo_or_na_asian_nation_to_faction_decison: "ﺎﻣ ﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ §Y[FROM.GetNameDef]§! ﺯﺍ ﺕﻮﻋﺩ"
+
+ JAP_securing_control_over_osaka_mission: "ﺎﮐﺍﺯﻭﺍ ﺮﺑ ﺶﺗﺭﺍ ﻝﺮﺘﻨﮐ ﺖﯿﺒﺜﺗ"
+ JAP_securing_control_over_osaka_mission_tt: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ ﻥﺍﺭﺍﺩﺎﻓﻭ ﻂﺳﻮﺗ §Y[531.GetName]§!\nﻉﻮﻗﻭ ﺕﺭﻮﺻ ﺭﺩ ﺎﻫﻥﺁ ﻪﺑ ﻥﺁ ﻕﺎﺤﻟﺍ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ ﻑﺮﺼﺗ\nﺩﺩﺮﮔﯽﻣ ﻦﯿﻤﻀﺗ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﮏﯾ"
+
+ JAP_army_politically_purging_disloyal_young_officers_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﻥﺎﻣﺮﻓﺎﻧ ِﻥﺍﻮﺟ ﻥﺍﺮﺴﻓﺍ ﯽﺳﺎﯿﺳ ﯼﺯﺎﺳﮎﺎﭘ"
+ JAP_army_politically_purging_disloyal_young_officers_mission_tt: "ﺕﺭﻮﺻ ﺭﺩ §Yﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ§! ﺯﺍ ﺮﺗﮒﺭﺰﺑ ﯽﮐﺪﻧﺍ ﺶﺨﺑ\nﻦﭘﺍﮊ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ ﺖﻤﺳ ﻪﺑ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﮏﯾ ﻉﻮﻗﻭ\nﺪﺷ ﺪﻫﺍﻮﺧ ﻞﯾﺎﻤﺘﻣ"
+ JAP_army_politically_purging_disloyal_young_officers_mission_2_tt: "ﻦﭘﺍﮊ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ ﻂﺳﻮﺗ §Yﻝﺍﺮﻧﮊ§R §!۱§! ﯼﺭﺍﺩﺎﻓﻭ\nﺪﺷ ﺪﻫﺍﻮﺧ ﻦﯿﻤﻀﺗ"
+ JAP_do_not_align_me_flag: "ﻥﺎﯿﻣ ﯼﺮﯿﮔﺭﺩ ﯼﺎﻫﻑﺮﻃ ﺯﺍ ﮏﯾﭻﯿﻫ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻤﻧ\nﺩﻮﺷ ﻞﯾﺎﻤﺘﻣ ﺶﺗﺭﺍ ﻭ ﺖﻟﻭﺩ"
+
+ JAP_army_recruiting_more_conscripts_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﺮﺘﺸﯿﺑ ﻥﻻﻮﻤﺸﻣ ﯼﺮﯿﮔﺯﺎﺑﺮﺳ"
+ JAP_army_recruiting_more_conscripts_mission_tt: "ﯽﻓﺎﺿﺍ §Yﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺮﮑﺸﻟ§R §!۴§! ﻦﭘﺍﮊ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﺯﺎﻏﺁ ﺭﺩ"
+
+ JAP_army_broadcasting_militarist_propaganda_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﻪﻧﺎﯾﺍﺮﮔﯽﻣﺎﻈﻧ ﺕﺎﻐﯿﻠﺒﺗ ﺶﺨﭘ"
+
+ JAP_army_smuggling_kwantung_army_units_to_the_home_islands_mission: "ﻪﺑ ﮓﻧﻮﺘﻧﺍﻮﮐ ﺶﺗﺭﺍ ﯼﺎﻫﻥﺎﮕﯾ ﮥﻧﺎﯿﻔﺨﻣ ﻝﺎﻘﺘﻧﺍ\nﺶﺗﺭﺍ ﻂﺳﻮﺗ ﯽﻠﺻﺍ ﺮﯾﺍﺰﺟ"
+ JAP_army_smuggling_kwantung_army_units_to_the_home_islands_mission_tt: "ﯽﻓﺎﺿﺍ §Yﻡﺎﻈﻧﻩﺭﺍﻮﺳ ﺮﮑﺸﻟ§R §!۳§! ﻦﭘﺍﮊ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ\nﺩﺭﻭﺁ ﺪﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﺯﺎﻏﺁ ﺭﺩ"
+
+ JAP_tokko_arresting_anti_army_disidents_mission: "ﻮﮐﻮﺗ ﻂﺳﻮﺗ ﺶﺗﺭﺍ ﻥﺎﻔﻟﺎﺨﻣ ﺖﺷﺍﺩﺯﺎﺑ"
+ JAP_tokko_arresting_anti_army_disidents_mission_tt: "ﺯﺎﻏﺁ ﻥﺎﻣﺯ ﺎﺗ ﻭ ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﺖﺷﺍﺩﺯﺎﺑ ﺮﯾﺯ ﻥﺍﺭﺍﻮﺸﻣ\n:ﺩﻮﺑ ﺪﻨﻫﺍﻮﺨﻧ ﻩﺩﺎﻔﺘﺳﺍ ﻞﺑﺎﻗ ﯽﻠﺧﺍﺩ ﮓﻨﺟ"
+ JAP_IJA_arrested_advisors_flag: "ﺖﺷﺍﺩﺯﺎﺑ ﺭﺩ ﺍﺭ ﻥﺎﻔﻟﺎﺨﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻮﮐﻮﺗ\nﺖﺳﺍ ﻪﺘﺷﺍﺩ ﻪﮕﻧ"
+
+ JAP_army_securing_navy_support_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﺖﯾﺎﻤﺣ ﺐﻠﺟ"
+ JAP_army_securing_navy_support_mission_tt: "ﺭﺩ §Yﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ§! ﺯﺍ ﯼﺮﺗﮒﺭﺰﺑ ﺶﺨﺑ\nﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ ﺖﻤﺳ ﻪﺑ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﮏﯾ ﻉﻮﻗﻭ ﺕﺭﻮﺻ\nﺪﺷ ﺪﻫﺍﻮﺧ ﻞﯾﺎﻤﺘﻣ ﻦﭘﺍﮊ"
+
+ JAP_army_ensuring_loyalty_within_the_regiments_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﯽﻣﺎﻈﻧ ﯼﺎﻫﮓﻨﻫ ﺭﺩ ﯼﺭﺍﺩﺎﻓﻭ ﻦﯿﻤﻀﺗ"
+ JAP_army_ensuring_loyalty_within_the_regiments_mission_tt: "ﻉﻮﻗﻭ ﺕﺭﻮﺻ ﺭﺩ §Yﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ§! ﺯﺍ ﯼﺮﺗﮒﺭﺰﺑ ﺶﺨﺑ\nﻦﭘﺍﮊ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺶﺗﺭﺍ ﺖﻤﺳ ﻪﺑ §Yﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﮏﯾ\nﺪﺷ ﺪﻫﺍﻮﺧ ﻞﯾﺎﻤﺘﻣ"
+
+ JAP_army_broadcasting_militarist_propaganda_2_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﯽﺘﻟﻭﺩ ﺪﺿ ﺕﺎﻐﯿﻠﺒﺗ ﺶﺨﭘ"
+
+ JAP_army_securing_army_arsenals_mission: "ﺶﺗﺭﺍ ﻂﺳﻮﺗ ﯽﺗﺎﯿﺣ ﯼﺎﻫﻪﻧﺎﺧﺩﺍﺭﺯ ﻑﺮﺼﺗ"
+ JAP_army_securing_army_arsenals_mission_tt: "§R۳۶۵§Y ﺕﺪﻣ ﻪﺑ ﺍﺭ ﺮﯾﺯ ﺩﺭﺍﻮﻣ ،§!ﯽﻠﺧﺍﺩ ﮓﻨﺟ§! ﺯﺎﻏﺁ ﻡﺎﮕﻨﻫ\nﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺖﺳﺩ ﻪﺑ ﺯﻭﺭ"
+
+ JAP_launch_an_offensive_in_core_state_decision: "[FROM.GetName] ﺭﺩ ﻢﺟﺎﻬﺗ ﺯﺎﻏﺁ"
+
+ JAP_improve_the_category_of_state_decision: "§Y[FROM.GetName]§! ﯼﺮﻬﺷ ﮥﻌﺳﻮﺗ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+
+ JAP_ashigaru_category: "ﻭﺭﺎﮕﯿﺷﺁ"
+ JAP_ashigaru_category_desc: "ﻡﺩﺮﻣ ﯼﺭﻭﺎﮕﻨﺟ ﮤﻮﯿﺷ ﺯﺍ ﯽﺸﺨﺑ ﺎﻫﻥﺮﻗ ﻭﺭﺎﮕﯿﺷﺁ ﻡﺎﻈﻧ\nﻥﺍﺩﺮﻣ ﻪﮐ ﺪﻫﺩﯽﻣ ﺍﺭ ﻥﺎﮑﻣﺍ ﻦﯾﺍ ﺎﻣ ﻪﺑ ﻭ ﻩﺩﻮﺑ ﺎﻣ\nﻢﯿﻧﺍﻮﺨﺑ ﺍﺮﻓ ﺭﻮﺸﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﻥﻮﮔﺎﻧﻮﮔ ﯼﺎﻫﺎﺘﺳﻭﺭ\nﻥﺎﺸﯾﺎﻫﻪﻧﺎﺧ ﺯﺍ ﻭ ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺡﻼﺳ ﺎﺗ\n.ﺪﻨﻨﮐ ﻉﺎﻓﺩ"
+ JAP_expand_banner_recruitment: "ﻭﺭﺎﮕﯿﺷﺁ ﯼﺮﯿﮔﺯﺎﺑﺮﺳ ﺵﺮﺘﺴﮔ"
+ JAP_raise_the_ashigaru: "ﻭﺭﺎﮕﯿﺷﺁ ﻥﺪﻧﺍﻮﺧﺍﺮﻓ"
+ JAP_demobilize_the_ashigaru: "ﻭﺭﺎﮕﯿﺷﺁ ﺺﯿﺧﺮﺗ"
+ JAP_send_home_ashigaru_tt: ".ﺪﻨﮐﯽﻣ ﻞﺤﻨﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﺍﺭ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻡﺎﻤﺗ\n.ﺪﻧﺍﻮﺧﺍﺮﻓ ﻩﺭﺎﺑﻭﺩ ﻩﺪﻨﯾﺁ ﺭﺩ ﻥﺍﻮﺗﯽﻣ ﺍﺭ ﺎﻫﻥﺁ"
+ JAP_raise_ashigaru_tt: "ﻒﻘﺳ ﺎﺗ ﯽﻣﺎﻈﻧﻪﺒﺷ ﯼﺎﻫﺮﮑﺸﻟ ﻡﺎﻤﺗ ﺭﺍﺮﻘﺘﺳﺍ\n.ﺎﻣ ﯽﻧﻮﻨﮐ ﮤﺪﺷﻦﯿﯿﻌﺗ"
+ JAP_expand_ashigaru_tt: "ﺮﮑﺸﻟ ۲۴ ﺯﺍ ﺮﺘﻤﮐ ﻪﺑ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻒﻘﺳ\nﺪﺷﺎﺑ ﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ"
+ JAP_expand_ashigaru_tt_2: "۱ ﻥﺍﺰﯿﻣ ﻪﺑ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺏﺬﺟ ﻒﻘﺳ ﺶﯾﺍﺰﻓﺍ"
+ JAP_raise_ashigaru_active: "ﺪﻧﺍﻩﺪﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ "
+
+ JAP_implementing_unos_economic_reforms_mission: "ﻮﻧﻭﺍ ﻭﺯﻮﮐ ﯼﺩﺎﺼﺘﻗﺍ ﺕﺎﺣﻼﺻﺍ ﯼﺍﺮﺟﺍ"
+
+ JAP_redistribute_wealth_and_collectivize_farms_decision: "ﻉﺭﺍﺰﻣ ﯼﺯﺎﺳﯽﮐﺍﺮﺘﺷﺍ ﻭ ﺕﻭﺮﺛ ﻊﯾﺯﻮﺗﺯﺎﺑ"
+ JAP_redistribute_wealth_tt: "ﺪﺷﺎﺑ ﻩﺪﺷ ﻊﯾﺯﻮﺗﺯﺎﺑ ﺮﺘﻤﮐ ﺎﯾ ﺭﺎﺑ §Y۶§! ﺕﻭﺮﺛ"
+
+ JAP_urban_investments_modifier: "ﯼﺮﻬﺷ ﮥﻌﺳﻮﺗ ﯼﺎﻫﺵﻼﺗ ﺶﯾﺍﺰﻓﺍ"
+
+ JAP_incite_increased_tensions_in_the_diet_decision: "ﺲﻠﺠﻣ ﺭﺩ ﺎﻫﺶﻨﺗ ﺪﯾﺪﺸﺗ"
+
+ JAP_empower_the_yi_dynasty_decision: "ﯽﯾ ﻥﺎﻣﺩﻭﺩ ﻪﺑ ﯽﺸﺨﺑﺕﺭﺪﻗ"
+
+ JAP_the_red_sun_over_asia_decisions: "ﺎﯿﺳﺁ ﺯﺍﺮﻓ ﺮﺑ ﺥﺮﺳ ﺪﯿﺷﺭﻮﺧ"
+ JAP_the_red_sun_over_asia_decisions_desc: "ﻢﺘﺳ ﺯﺍ ﺎﯿﺳﺁ ﻡﺩﺮﻣ ﯽﯾﺎﻫﺭ ﻥﺎﻣﺯ ﻡﺎﺠﻧﺍﺮﺳ\nﻩﺪﻧﺯ .ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻢﺴﯿﻟﺎﯾﺮﭙﻣﺍ ﻭ ﯼﺭﺍﺩﻪﯾﺎﻣﺮﺳ\n!ﯼﺮﮔﺭﺎﮐ ﺖﻟﻭﺩ ﺩﺎﺑ"
+
+ JAP_invite_com_south_ame_nation_to_faction_decison: "ﻦﺘﺳﻮﯿﭘ ﯼﺍﺮﺑ §Y[FROM.GetNameDef]§! ﺯﺍ ﺕﻮﻋﺩ\nﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻧﺍ ﻪﺑ"
+ JAP_invite_com_south_asian_nation_to_faction_decison: "ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻧﺍ ﻪﺑ §Y[FROM.GetNameDef]§! ﺯﺍ ﺕﻮﻋﺩ"
+ JAP_invite_com_middle_eastern_nation_to_faction_decison: "ﻝﺎﻧﻮﯿﺳﺎﻧﺮﺘﻧﺍ ﻪﺑ §Y[FROM.GetNameDef]§! ﺯﺍ ﺕﻮﻋﺩ"
+ JAP_stir_communist_sentiments_in_the_middle_east_decison: "§Y[FROM.GetNameDef]§! ﺭﺩ ﯽﺘﺴﯿﻧﻮﻤﮐ ﺕﺎﺳﺎﺴﺣﺍ ﻦﺘﺨﯿﮕﻧﺍﺮﺑ"
+ JAP_stir_communist_sentiments_in_south_asia_decison: "§Y[FROM.GetNameDef]§! ﺭﺩ ﯽﺘﺴﯿﻧﻮﻤﮐ ﺕﺎﺳﺎﺴﺣﺍ ﻦﺘﺨﯿﮕﻧﺍﺮﺑ"
+
+ JAP_PARF_develop_member_industry_decision: "§Y[FROM.GetAdjective]§! ﻊﯾﺎﻨﺻ ﮥﻌﺳﻮﺗ"
+
+ JAP_PARF_economic_integration_decision: "§Y[FROM.GetAdjective]§! ﺩﺎﺼﺘﻗﺍ ﻡﺎﻏﺩﺍ ﮥﺒﻟﺎﻄﻣ"
+
+ JAP_boeitai_category: "ﯼﺎﺘﯿﺋﻮﺑ"
+ JAP_boeitai_category_desc: "ﮎﺎﺧ ﺭﺩ ﯽﻌﻓﺍﺪﺗ ﮓﻨﺟ ﻝﺎﻤﺘﺣﺍ ﻥﺪﺷ ﺮﺗﯽﻌﻗﺍﻭ ﻪﭼﺮﻫ ﺎﺑ\nﻪﮐ ﻢﯿﻫﺩ ﻞﯿﮑﺸﺗ ﯽﻋﺎﻓﺩ ﻩﺎﭙﺳ ﯽﻋﻮﻧ ﺪﯾﺎﺑ ،ﻥﺎﻣﺭﻮﺸﮐ\nﺯﺍ ﻉﺎﻓﺩ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ،ﻦﻤﺷﺩ ﻢﺟﺎﻬﺗ ﺕﺭﻮﺻ ﺭﺩ ﻥﺍﻮﺘﺑ\nﻞﻣﺎﺷ ﺮﻣﺍ ﻦﯾﺍ .ﺩﺮﮐ ﺞﯿﺴﺑ ﺖﻋﺮﺳﻪﺑ ﯽﻠﺻﺍ ﺮﯾﺍﺰﺟ\nﻖﺒﻃ ﯼﺩﺎﻋ ﻂﯾﺍﺮﺷ ﺭﺩ ﻪﮐ ﺪﺷ ﺪﻫﺍﻮﺧ ﺰﯿﻧ ﯼﺩﺍﺮﻓﺍ\nﺖﻣﺪﺧ ﻝﻮﻤﺸﻣ ﻦﭘﺍﮊ ﮥﻔﯿﻇﻭﻡﺎﻈﻧ ﮥﻧﺎﻣﺎﺳ\n.ﺪﻧﺪﺷﯽﻤﻧ ﯼﺯﺎﺑﺮﺳ"
+ JAP_expand_boeitai_recruitment: "ﯼﺎﺘﯿﺋﻮﺑ ﺭﺩ ﻭﺮﯿﻧ ﺏﺬﺟ ﺵﺮﺘﺴﮔ"
+ JAP_raise_the_boeitai: "ﯼﺎﺘﯿﺋﻮﺑ ﯽﻧﺍﻮﺧﺍﺮﻓ"
+ JAP_demobilize_the_boeitai: "ﯼﺎﺘﯿﺋﻮﺑ ﺺﯿﺧﺮﺗ"
+ JAP_send_home_boeitai_tt: "ﻩﺪﻨﯾﺁ ﺭﺩ .ﺪﻧﻮﺷﯽﻣ ﻞﺤﻨﻣ ًﻼﻌﻓ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻡﺎﻤﺗ\n.ﺪﻧﺍﻮﺧﺍﺮﻓ ﺍﺭ ﺎﻫﻥﺁ ًﺍﺩﺪﺠﻣ ﻥﺍﻮﺗﯽﻣ"
+ JAP_raise_boeitai_tt: "ﻒﻘﺳ ﺎﺗ ﯽﻣﺎﻈﻧﻪﺒﺷ ﯼﺎﻫﺮﮑﺸﻟ ﯽﻣﺎﻤﺗ ﺭﺍﺮﻘﺘﺳﺍ\n.ﯽﻠﻌﻓ ﺯﺎﺠﻣ"
+ JAP_expand_boeitai_tt: "ﺮﮑﺸﻟ ۲۴ ﺯﺍ ﺮﺘﻤﮐ ﻪﺑ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻒﻘﺳ\nﺪﺷﺎﺑ ﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ"
+ JAP_expand_boeitai_tt_2: "۱ ﻥﺍﺰﯿﻣ ﻪﺑ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﺏﺬﺟ ﻒﻘﺳ ﺶﯾﺍﺰﻓﺍ"
+ JAP_raise_boeitai_active: "ﺪﻧﺍﻩﺪﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ"
+
+ JAP_organize_the_fifth_column_decision: "ﻦﻤﺷﺩ ﻁﻮﻄﺧ ﺖﺸﭘ ﺭﺩ ﯼﺭﺎﮑﺑﺍﺮﺧ"
+ JAP_organize_the_fifth_column_decision_desc: "ﺖﺸﭘ ﺭﺩ ﻪﮐ ﯼﺭﺍﺩﺎﻓﻭ ﯼﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ ﺯﺍ ﻥﺍﻮﺗﯽﻣ\nﺭﺩ ﻝﻼﺧﺍ ﯼﺍﺮﺑ ﺪﻨﻨﮐﯽﻣ ﺖﯿﻟﺎﻌﻓ ﻦﻤﺷﺩ ﻁﻮﻄﺧ\n.ﺩﺮﮐ ﻩﺩﺎﻔﺘﺳﺍ [FROM.GetNameDef] ﺭﺩ ﻦﻤﺷﺩ ﺕﺎﻃﺎﺒﺗﺭﺍ\nﻑﺍﺮﮕﻠﺗ ﯼﺎﻫﻢﯿﺳ ﻊﻄﻗ ،ﯽﻫﺪﻧﺎﻣﺮﻓ ﯼﺎﻫﺖﺴﭘ ﻪﺑ ﺕﻼﻤﺣ\nﺍﺭ ﻦﻤﺷﺩ ﯽﮔﺩﺎﻣﺁ ،ﻞﯾﺭ ﺯﺍ ﺎﻫﺭﺎﻄﻗ ﻥﺩﺮﮐ ﺝﺭﺎﺧ ﺎﯾ\nﺶﻫﺎﮐ ﺎﻣ ﯼﺎﻫﻥﺎﮕﯾ ﺕﻼﻤﺣ ﺮﺑﺍﺮﺑ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﯼﺍﺮﺑ\nﻦﭘﺍﮊ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ ﺲﻧﺎﺷ ﻭ ﺪﻫﺩﯽﻣ\n.ﺩﺮﺑﯽﻣ ﻻﺎﺑ ﺍﺭ"
+ JAP_organize_the_fifth_column_decision_tt: "ﺪﻧﻮﺷﯽﻣ §Yﯽﻫﺪﻧﺎﻣﺯﺎﺳ§Y ﻪﺑ ﺕﺭﺎﺴﺧ ﻞﻤﺤﺘﻣ §!ﻦﻤﺷﺩ ﯼﺎﻫﻥﺎﮕﯾ§!"
+ JAP_organize_the_fifth_column_flag: "ﻪﻧﺍﺭﺎﮑﺑﺍﺮﺧ ﻡﺍﺪﻗﺍ ﮏﯾ ﮎﺭﺍﺪﺗ ﻝﺎﺣ ﺭﺩ"
+
+
+
+
+ #### IMPERIAL INFLUENCE MISSIONS AND DECISIONS ####
+
+ JAP_imperial_influence_decision_cat: "ﯽﻠﺧﺍﺩ ﯼﺎﻫﻑﻼﺘﺋﺍ ﺕﺎﺒﻟﺎﻄﻣ"
+ JAP_imperial_influence_decision_cat_desc: "ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺯﺍ ﻥﺎﻣﺭﻮﺸﮐ ﻥﻭﺭﺩ ﯽﻠﺧﺍﺩ ﯼﺎﻫﻑﻼﺘﺋﺍ\nﯼﻮﺳ ﺯﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ﻭ ﺪﻧﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﻧﺍﻭﺍﺮﻓ\nﺪﻨﻫﺍﻮﺨﻧ ﺭﺎﮑﯿﺑ ،ﺪﻧﻮﺷ ﻪﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ [ROOT.GetLeader]\nﺪﺣ ﺎﺗ ﺎﻫﻥﺁ ﺫﻮﻔﻧ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺖﺴﺸﻧ\nﺯﺍ ﻩﺩﺮﺘﺴﮔ ﺕﺎﺒﻟﺎﻄﻣ ﺡﺮﻃ ﻪﺑ ،ﺩﻮﺸﻧ ﺩﻭﺪﺤﻣ ﯼﺩﺎﯾﺯ\n.ﺩﺍﺩ ﺪﻨﻫﺍﻮﺧ ﻪﻣﺍﺩﺍ ﺖﻟﻭﺩ"
+ #ARMY
+ JAP_army_faction_demands_military_factories: "ﺖﺳﺍ ﺮﺘﺸﯿﺑ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$"
+ JAP_army_faction_demands_military_factories_tt: "ﺩﺭﺍﺩ $arms_factory$ §Y[?JAP_desired_military_factories]§! ﺯﺍ ﺶﯿﺑ"
+ JAP_army_faction_demands_political_appointment: "ﺖﺳﺍ ﺶﺗﺭﺍ ﻩﺪﻧﺎﻣﺮﻓ ﺏﺎﺼﺘﻧﺍ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$"
+ JAP_army_faction_demands_conscription_law_change: "ﺖﺳﺍ ﻪﻔﯿﻇﻭﻡﺎﻈﻧ ﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$"
+ JAP_army_faction_demands_larger_army: "ﺖﺳﺍ ﺮﺗﮒﺭﺰﺑ ﯽﺸﺗﺭﺍ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$" 
+ JAP_army_faction_demands_more_trucks: "ﺖﺳﺍ ﺮﺘﺸﯿﺑ ﯼﺎﻫﻥﻮﯿﻣﺎﮐ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$"
+ JAP_army_faction_demands_more_tanks: "ﺖﺳﺍ ﺮﺘﺸﯿﺑ ﯼﺎﻫﮏﻧﺎﺗ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$"
+ JAP_army_faction_demands_more_artillery: "ﺖﺳﺍ ﺮﺘﺸﯿﺑ ﮥﻧﺎﺨﭘﻮﺗ ﺭﺎﺘﺳﺍﻮﺧ $JAP_army_faction$"
+
+ #NAVY
+ JAP_naval_faction_demands_dockyards: "ﯼﺯﺎﺳﯽﺘﺸﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$\nﺖﺳﺍ ﺮﺘﺸﯿﺑ"
+ JAP_naval_faction_demands_dockyards_tt: "ﺩﺭﺍﺩ $dockyard$ §Y[?JAP_desired_naval_factories]§! ﺯﺍ ﺶﯿﺑ"
+ JAP_naval_faction_demands_political_appointment: "ﯼﻭﺮﯿﻧ ﻩﺪﻧﺎﻣﺮﻓ ﺏﺎﺼﺘﻧﺍ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$\nﺖﺳﺍ ﯽﯾﺎﯾﺭﺩ"
+ JAP_naval_faction_demands_conscription_law_change: "ﺖﺳﺍ ﻪﻔﯿﻇﻭﻡﺎﻈﻧ ﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$"
+ JAP_naval_faction_demands_more_carriers: "ﺖﺳﺍ ﺮﺘﺸﯿﺑ ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$"
+ JAP_naval_faction_demands_more_carriers_and_battleships: "ﻭ ﺮﺑﺎﻤﯿﭘﺍﻮﻫ ﯼﺎﻫﻭﺎﻧ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$\nﺖﺳﺍ ﺮﺘﺸﯿﺑ ﯼﺎﻫﻭﺎﻧﺩﺮﺒﻧ"
+ JAP_naval_faction_demands_more_battleships: "ﺖﺳﺍ ﺮﺘﺸﯿﺑ ﯼﺎﻫﻭﺎﻧﺩﺮﺒﻧ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$"
+
+ JAP_naval_faction_demands_strike_south_happen_mission: "ﺖﺳﺍ ﺏﻮﻨﺟ ﻪﺑ ﻪﻠﻤﺣ ﺭﺎﺘﺳﺍﻮﺧ $JAP_naval_faction$"
+
+ #ZAIBATSU
+ JAP_zaibatsu_faction_demands_factories: "ﯽﻣﺎﻈﻧﺮﯿﻏ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺭﺎﺘﺳﺍﻮﺧ $JAP_zaibatsu_faction$\nﺖﺳﺍ ﺮﺘﺸﯿﺑ"
+ JAP_zaibatsu_faction_demands_factories_tt: "ﺩﺭﺍﺩ $industrial_complex$ §Y[?JAP_desired_civilian_factories]§! ﺯﺍ ﺶﯿﺑ"
+ JAP_zaibatsu_faction_demands_political_appointment: "ﺖﺳﺍ ﯽﺳﺎﯿﺳ ﺏﺎﺼﺘﻧﺍ ﺭﺎﺘﺳﺍﻮﺧ $JAP_zaibatsu_faction$"
+ JAP_zaibatsu_faction_demands_economy_law_change: "ﺖﺳﺍ ﺩﺎﺼﺘﻗﺍ ﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﺭﺎﺘﺳﺍﻮﺧ $JAP_zaibatsu_faction$"
+ JAP_zaibatsu_faction_demands_industrial_company_employment: "ﺖﮐﺮﺷ ﺎﺑ ﺩﺍﺩﺭﺍﺮﻗ ﺩﺎﻘﻌﻧﺍ ﺭﺎﺘﺳﺍﻮﺧ $JAP_zaibatsu_faction$\nﺖﺳﺍ ﯽﺘﻌﻨﺻ"
+
+ #GOVERNMENT
+ JAP_government_faction_demands_political_appointment: "ﺖﺳﺍ ﯽﺳﺎﯿﺳ ﺏﺎﺼﺘﻧﺍ ﺭﺎﺘﺳﺍﻮﺧ $JAP_government_faction$"
+ JAP_government_faction_demands_trade_law_change: "ﺖﺳﺍ ﺕﺭﺎﺠﺗ ﻥﻮﻧﺎﻗ ﺮﯿﯿﻐﺗ ﺭﺎﺘﺳﺍﻮﺧ $JAP_government_faction$"
+ JAP_government_faction_demands_limited_army_influence: "ﺖﺳﺍ ﺶﺗﺭﺍ ﺫﻮﻔﻧ ﯼﺯﺎﺳﺩﻭﺪﺤﻣ ﺭﺎﺘﺳﺍﻮﺧ $JAP_government_faction$"
+ JAP_government_faction_demands_limited_navy_influence: "ﯼﻭﺮﯿﻧ ﺫﻮﻔﻧ ﯼﺯﺎﺳﺩﻭﺪﺤﻣ ﺭﺎﺘﺳﺍﻮﺧ $JAP_government_faction$\nﺖﺳﺍ ﯽﯾﺎﯾﺭﺩ"
+ JAP_government_faction_demands_limited_zaibatsu_influence: "ﺖﺳﺍ ﻮﺴﺗﺎﺒﯾﺍﺯ ﺫﻮﻔﻧ ﯼﺯﺎﺳﺩﻭﺪﺤﻣ ﺭﺎﺘﺳﺍﻮﺧ $JAP_government_faction$"
+
+
+
+ ###############################
+ #### THE REPUBLIC OF CHINA ####
+ ###############################
+ 
+ CHI_the_political_tutelage_cat: "ﯽﺳﺎﯿﺳ ﺖﯿﻣﻮﻤﯿﻗ"
+ CHI_the_political_tutelage_cat_desc: "ﻥﻮﺳ ﯼﺎﻫﻪﺸﯾﺪﻧﺍ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ\n،ﻢﯾﺭﻭﺁﺭﺩ ﺍﺮﺟﺍ ﻪﺑ ﻞﮑﺷ ﻦﯾﺮﺗﻞﻣﺎﮐ ﻪﺑ ﺍﺭ ﻦﺳﺕﺎﯾ\nﯽﺳﺎﯿﺳ ﯽﻫﺎﮔﺁ ﻭ ﻢﯿﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﻦﯿﭼ ﻡﺩﺮﻣ ﺩﺍﻮﺳ\nﮏﯾ ﯼﺎﻘﺑ ﻭ ﺩﺎﺠﯾﺍ ﻥﺎﮑﻣﺍ ﺎﺗ ﻢﯿﻨﮐ ﺭﺍﺪﯿﺑ ﺍﺭ ﻥﺎﻧﺁ\n.ﺩﻮﺷ ﻢﻫﺍﺮﻓ ﻥﺎﻣﺭﻮﺸﮐ ﮎﺎﺧ ﺭﺩ ﯼﺭﻮﻬﻤﺟ"
+
+ CHI_core_asian_state: "§Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+ CHI_coring_this_asian_state_in_progress_flag: "ﺖﺳﺍ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻡﺎﻏﺩﺍ ﻝﺎﺣ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ"
+
+ CHI_accelerate_urban_tutelage_decision: "§Y[FROM.GetName]§! ﺭﺩ ﯽﺳﺎﯿﺳ ﺖﯿﻣﻮﻤﯿﻗ ﻊﯾﺮﺴﺗ"
+ CHI_accelerate_rural_tutelage_decision: "§Y[FROM.GetName]§! ﺭﺩ ﯽﺳﺎﯿﺳ ﺖﯿﻣﻮﻤﯿﻗ ﻊﯾﺮﺴﺗ"
+
+ CHI_develop_warlord_industry_decision: "ﯼﺎﻫﻩﮊﻭﺮﭘ ﻭ ﯽﻫﺎﻓﺭ ﯼﺎﻫﻪﻧﺎﻣﺎﺳ ﮥﻌﺳﻮﺗ\n§Y[FROM.GetNameDef]§! ﺭﺩ ﻪﻌﻔﻨﻤﻟﺍﻡﺎﻋ"
+ 
+ CHI_war_of_resistance_cat: "ﺖﻣﻭﺎﻘﻣ ﮓﻨﺟ"
+ CHI_war_of_resistance_cat_desc: "ﻥﺪﺷ ﺭﻭﻪﻠﻌﺷ ﻭ ﻥﺎﻤﮐﺎﺧ ﻪﺑ ﻦﻤﺷﺩ ﮤﺭﺎﺑﻭﺩ ﺖﺸﮔﺯﺎﺑ ﺎﺑ\nﻦﯾﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﺪﯾﺎﺑ ،ﺎﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺭﺩ ﮓﻨﺟ ﺶﺗﺁ\nﻦﯾﺮﺗﺰﻬﺠﻣ ﺎﯾ ﻥﺭﺪﻣ ﯽﺸﺗﺭﺍ ﻪﭼﺮﮔﺍ .ﻢﯿﻨﮐ ﻢﻠﻋ ﺪﻗ ﺶﻟﺎﭼ\nﯼﺍﺮﺑ ﻡﺯﻻ ﯼﺎﻫﺭﺍﺰﺑﺍ ﺎﻣﺍ ،ﻢﯾﺭﺍﺪﻧ ﺍﺭ ﻥﺎﻬﺟ ﺶﺗﺭﺍ\nﺎﻣ .ﻢﯾﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﺍﺭ ﯼﺯﻭﺮﯿﭘ ﻭ ﺎﻫﻥﺁ ﺎﺑ ﺩﺮﺒﻧ\nﻪﺑ ﻥﺎﻤﯾﺎﻫﻥﺎﺘﺴﻫﻮﮐ ﻭ ﺎﻫﻪﭙﺗ ،ﺎﻫﺖﺷﺩ ﺭﺩ ﺍﺭ ﺎﻫﻥﺁ\n.ﺪﻧﺍﺭ ﻢﯿﻫﺍﻮﺧ ﺐﻘﻋ"
+ CHI_demonstrate_our_resolve_decision: "§Y[FROM.GetName]§! ﺭﺩ ﺎﻣ ﻡﺰﻋ ﺶﯾﺎﻤﻧ"
+ CHI_demonstrate_our_resolve_decision_tt: "ﺺﺨﺸﻣ ﺕﺪﻣ ﻪﺑ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻆﻔﺣ ﯼﺍﺮﺑ ﺍﺭ ﯽﺘﯾﺭﻮﻣﺄﻣ\n:ﻢﯾﺭﻭﺁﯽﻣ ﺖﺳﺩ ﻪﺑ ،ﺖﯿﻘﻓﻮﻣ ﺕﺭﻮﺻ ﺭﺩ .ﺪﻨﮐﯽﻣ ﻝﺎﻌﻓ\n  -[?demonstrate_resolve_cic_reward] §Y$CIC_BANK_HEADER$§!\n§Yﻪﻧﺎﺨﭘﻮﺗ ﺕﺍﺰﯿﻬﺠﺗ§! [?demonstrate_resolve_art_reward]-  "
+ #if we have §Y$CHI_american_support$§! from the §Y$CHI_send_the_first_lady_abroad$§! focus
+ #if we have §Y$CHI_soviet_support$§! from the §Y$CHI_secure_the_soviet_border$§! focus
+ CHI_holding_state_mission_flag: "ﺯﺍ ﻉﺎﻓﺩ: [?CHI.CHI_declare_defence_name_var.GetName]"
+ CHI_holding_state_mission_trigger: "ﯽﮑﯾ ﻝﺮﺘﻨﮐ ﺭﺩ ﺎﯾ ﺎﻣ ﻝﺮﺘﻨﮐ ﺭﺩ ﺎﯾ [?CHI.CHI_declare_defence_name_var.GetName]\nﺪﺷﺎﺑ ﻥﺍﺪﺤﺘﻣ ﺯﺍ"
+ CHI_declared_defence: "ﺩﺮﮐ ﻡﻼﻋﺍ ﺍﺭ ﺖﻟﺎﯾﺍ ﺯﺍ ﻉﺎﻓﺩ [CHI.GetName]"
+ CHI_holding_state_mission: "[?CHI.CHI_declare_defence_name_var.GetName] ﺭﺩ ﻡﺪﻘﻣ ﻂﺧ ﻆﻔﺣ"
+ CHI_china_pledging_to_hold_state_mission: "ﻪﺑ [?CHI.CHI_declare_defence_name_var.GetName] ﺭﺩ ﺍﺭ ﺩﻮﺧ ﮤﺩﺍﺭﺍ [CHI.GetNameDefCap]\nﺩﺭﺍﺬﮔﯽﻣ ﺶﯾﺎﻤﻧ"
+ CHI_holding_state_mission_fake: "ﻡﺪﻘﻣ ﻂﺧ ﻆﻔﺣ"
+ CHI_declare_war_zone: "ﯽﮕﻨﺟ ﮥﻘﻄﻨﻣ ﻡﻼﻋﺍ"
+ CHI_declare_war_zone_flag_tt: " .ﺖﺳﺍ ﻩﺪﺷ ﻡﻼﻋﺍ ﯽﮕﻨﺟ ﮥﻘﻄﻨﻣ ًﻼﺒﻗ\nﺩﺪﺠﻣ ﯼﺯﺎﺳﻝﺎﻌﻓ ﺎﺗ ﺯﻭﺭ: [?CHI_declare_war_zone_flag:days_left|Y0]"
+ CHI_declared_war_zone: "ﻩﺪﺷﻡﻼﻋﺍ ِﯽﮕﻨﺟ ﮥﻘﻄﻨﻣ"
+ CHI_bog_them_down: "ﻉﺎﻓﺩ ﯼﺯﺎﺳﮓﻨﻫﺎﻤﻫ"
+ CHI_bog_them_down_flag_tt: " .ﺖﺳﺍ ﻩﺪﺷ ﮓﻨﻫﺎﻤﻫ ﻉﺎﻓﺩ ًﻼﺒﻗ\nﺩﺪﺠﻣ ﯼﺯﺎﺳﻝﺎﻌﻓ ﺎﺗ ﺯﻭﺭ: [?CHI_bog_them_down_flag:days_left|Y0]"
+ CHI_burma_campaign_mission: "ﻪﻣﺮﺑ ﺭﺍﺯﺭﺎﮐ"
+ CHI_indo_chinese_campaign_mission: "ﻦﯿﭼﻭﺪﻨﻫ ﺭﺍﺯﺭﺎﮐ"
+ CHI_internal_politics_cat: "ﯽﻠﺧﺍﺩ ﺖﺳﺎﯿﺳ"
+ CHI_internal_politics_cat_desc: "ﻥﺍﺭﻭﺩ ﺯﺍ ﻩﺪﻧﺎﻣﺎﺟﻪﺑ ﯽﮔﺪﻧﺎﻣﺐﻘﻋ ﻭ ﺖﻠﻔﻏ ﺮﺑ ﻪﺒﻠﻏ\nﯽﺸﮐﺮﮑﺸﻟ ﻥﺎﻣﺯ ﺯﺍ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺩﺮﺑ ﯼﺩﺎﯾﺯ ﻥﺎﻣﺯ ﮓﻨﯿﭼ\n،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﻢﯾﺍﻩﺩﺮﮐ ﺖﻓﺮﺸﯿﭘ ﻪﺘﺳﻮﯿﭘ ﯽﻟﺎﻤﺷ\nﺮﮔﺍ ﻭ ﺖﺳﺍ ﻪﺘﻓﺎﯿﻧ ﻥﺎﯾﺎﭘ ﺯﻮﻨﻫ ﺎﻣ ﯼﺯﺎﺳﻮﻧ ﯼﺎﻫﺵﻼﺗ\nﺮﺑ ﺪﯾﺎﺑ ،ﻢﯿﻧﺎﻤﺑ ﻡﺎﮕﻤﻫ ﻥﺎﻬﺟ ﮥﯿﻘﺑ ﺎﺑ ﻢﯿﻫﺍﻮﺨﺑ\n.ﻢﯿﯾﺍﺰﻔﯿﺑ ﺩﻮﺧ ﺖﻋﺮﺳ"
+ CHI_lend_lease_missions_cat: "ﻩﺭﺎﺟﺍ ﻭ ﻡﺍﻭ ﯼﺎﻫﺖﯾﺭﻮﻣﺄﻣ"
+ CHI_lend_lease_missions_cat_desc: "ﻩﺯﺎﺟﺍ ﺎﻣ ﻪﺑ ﻢﯿﻨﮐﯽﻣ ﺖﻓﺎﯾﺭﺩ ﺝﺭﺎﺧ ﺯﺍ ﻪﮐ ﯽﺘﯾﺎﻤﺣ\nﺎﻣﺍ ،ﻢﯿﻨﮐ ﯽﮔﺩﺎﺘﺴﯾﺍ ﻥﺍﺯﻭﺎﺠﺘﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﺖﺳﺍ ﻩﺩﺍﺩ\nﻪﺘﺳﻮﯿﭘ ﺪﯾﺎﺑ .ﺪﯾﺁﯽﻤﻧ ﺖﺳﺩ ﻪﺑ ﻥﺎﮕﯾﺍﺭ ﺰﯿﭼ ﭻﯿﻫ\nﯽﻧﻮﻨﮐ ﯼﺎﻫﺖﯾﺎﻤﺣ ﺖﻓﺎﯾﺭﺩ ﺭﺍﻭﺍﺰﺳ ﻪﮐ ﻢﯿﻫﺩ ﻥﺎﺸﻧ\nﻩﺮﻬﺑ ﺮﺘﺸﯿﺑ ﯼﺎﻫﮏﻤﮐ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ ﻭ ﻢﯿﺘﺴﻫ\n.ﻢﯿﺘﺴﻫ ﺰﯿﻧ ﻥﺁ ﮥﺘﺴﯾﺎﺷ ﻭ ﻢﯾﺮﺒﺑ"
+ CHI_improving_neglected_countryside_mission: "ﻡﻭﺮﺤﻣ ﯽﯾﺎﺘﺳﻭﺭ ﻖﻃﺎﻨﻣ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+ CHI_improving_inefficient_economy_mission: "ﺩﺎﺼﺘﻗﺍ ﺩﻮﺒﻬﺑ"
+ CHI_develop_hunan_tungsten_mines: "ﻥﺎﻧﻮﻫ ﻦﺘﺴﮕﻨﺗ ﻥﺩﺎﻌﻣ ﮥﻌﺳﻮﺗ"
+ CHI_develop_jiangxi_tungsten_mines: "ﯽﺸﮕﻧﺎﯿﺟ ﻦﺘﺴﮕﻨﺗ ﻥﺩﺎﻌﻣ ﮥﻌﺳﻮﺗ"
+ CHI_counter_infiltration_measures: "[PRC.GetRulingIdeology] ﺫﻮﻔﻧ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﺕﺎﻣﺍﺪﻗﺍ"
+ CHI_counter_infiltration_measures_level_3: "$CHI_counter_infiltration_measures$"
+ CHI_counter_infiltration_measures_flag: "ﺫﻮﻔﻧ ﯼﺍﺮﺑ ﺵﻼﺗ ﺎﺑ ﻪﻠﺑﺎﻘﻣ"
+ CHI_counter_fascist_infiltration_measures: "[CHI.GetRulingIdeology] ﺫﻮﻔﻧ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﺕﺎﻣﺍﺪﻗﺍ"
+ CHI_counter_fascist_infiltration_measures_level_3: "$CHI_counter_fascist_infiltration_measures$"
+ CHI_improve_opium_modifiers_output: "ﻕﺎﭼﺎﻗ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﯼﺎﻫﺕﺎﯿﻠﻤﻋ"
+ CHI_improve_opium_modifiers_output_trigger: "ﺖﺳﺍ ﯽﻔﻨﻣ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﺕﺭﺎﺠﺗ ﯽﺘﻌﻨﺻ ﻩﺩﺯﺎﺑ"
+ CHI_improve_opium_modifiers_cg: "ﺩﺎﺴﻓ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﯽﺘﻟﻭﺩ ﺭﺍﺯﺭﺎﮐ"
+ CHI_improve_opium_modifiers_cg_trigger: "ﺕﺭﺎﺠﺗ ﯽﻓﺮﺼﻣ ﯼﺎﻫﻻﺎﮐ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺐﯾﺮﺿ\nﺖﺳﺍ ﺖﺒﺜﻣ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ"
+ CHI_opium_cat: "ﮎﺎﯾﺮﺗ ﺎﺑ ﻩﺯﺭﺎﺒﻣ ﯼﺎﻫﺖﺳﺎﯿﺳ"
+ CHI_opium_cat_desc: "ﻢﻫ ﻪﮐ ﺖﺳﺎﻣ ﮥﻌﻣﺎﺟ ﯽﻫﺎﺒﺗ ﮥﯾﺎﻣ ﯽﻧﻮﻧﺎﻗﺮﯿﻏ ﺕﺭﺎﺠﺗ\nﺭﺎﺘﻓﺮﮔ ﺍﺭ ﺖﯿﻤﮐﺎﺣ ﺡﻮﻄﺳ ﻦﯾﺮﺗﻻﺎﺑ ﻢﻫ ﻭ ﯼﺩﺎﻋ ﻡﺩﺮﻣ\nﻭ ﻥﺁ ﻥﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺍ ﻩﺩﺮﮐ\n،ﺩﻮﺧ ﻊﻣﺍﻮﺟ ﻪﺑ ﯽﺘﺳﺩﮎﺎﭘ ﻭ ﺖﻣﻼﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ\n.ﻢﯿﻫﺩ ﻡﺎﺠﻧﺍ ﻪﻧﺎﻌﻃﺎﻗ ﯽﻣﺍﺪﻗﺍ"
+ CHI_develop_coal_mines: "[FROM.GetName] ﺭﺩ ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ CHI_integrate_the_warlords_sea_cat: "ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ"
+ CHI_press_warlord_to_become_puppet: "ﯼﺍﺮﺑ §Y[FROM.GetNameDef]§! ﻥﺩﺍﺩ ﺭﺍﺮﻗ ﺭﺎﺸﻓ ﺖﺤﺗ\nﺎﻣ ﺖﯿﻌﺑﺎﺗ ﺵﺮﯾﺬﭘ"
+ CHI_press_warlord_to_become_puppet_upgrade: "$CHI_press_warlord_to_become_puppet$"
+ CHI_press_warlord_to_become_puppet_upgrade_with_affirm_civilian_primacy: "$CHI_press_warlord_to_become_puppet$"
+ CHI_press_warlord_to_become_puppet_with_affirm_civilian_primacy: "$CHI_press_warlord_to_become_puppet$"
+ is_pressing_warlord: "ﺭﻻﺎﺳﮓﻨﺟ ﮏﯾ ﺮﺑ ﺭﺎﺸﻓ ﻝﺎﻤﻋﺍ ﻝﺎﺣ ﺭﺩ"
+ CHI_warlord_autonomy_drift_decision: "§Y[FROM.GetName]§! ِﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ ﯼﺎﻫﺵﻼﺗ"
+ CHI_warlord_autonomy_drift_decision_upgrade: "$CHI_warlord_autonomy_drift_decision$"
+ CHI_warlord_autonomy_allocate_lend_lease_decision: "§Y[FROM.GetName]§! ﻪﺑ ﻩﺭﺎﺟﺍ ﻭ ﻡﺍﻭ ﺺﯿﺼﺨﺗ"
+ CHI_warlord_autonomy_offer_economic_support_decision: "§Y[FROM.GetName]§Y ﻪﺑ §!ﯼﺩﺎﺼﺘﻗﺍ ﺖﯾﺎﻤﺣ§! ﺩﺎﻬﻨﺸﯿﭘ"
+ CHI_warlord_economic_support_reset_tt: "[?CHI_warlord_economic_support_flag:days_left|0] ﺭﺩ §Yﯼﺩﺎﺼﺘﻗﺍ ﺖﯾﺎﻤﺣ§! ﺩﺎﻬﻨﺸﯿﭘ\nﻪﺘﺷﺬﮔ ﺯﻭﺭ"
+ CHI_warlord_economic_support_flag: "§Yﯼﺩﺎﺼﺘﻗﺍ ﺖﯾﺎﻤﺣ§! ِﺮﯿﺧﺍ ﺩﺎﻬﻨﺸﯿﭘ "
+ CHI_warlord_autonomy_offer_industrial_support_decision: "§Y[FROM.GetName]§Y ﻪﺑ §!ﯽﺘﻌﻨﺻ ﺖﯾﺎﻤﺣ§! ﺩﺎﻬﻨﺸﯿﭘ"
+ CHI_warlord_industrial_support_flag: "§Yﯽﺘﻌﻨﺻ ﺖﯾﺎﻤﺣ§! ِﺮﯿﺧﺍ ﺩﺎﻬﻨﺸﯿﭘ "
+ CHI_warlord_industrial_support_reset_tt: "ﻪﺘﺷﺬﮔ ﺯﻭﺭ [?CHI_warlord_economic_support_flag:days_left|0] ﺭﺩ §Yﯽﺘﻌﻨﺻ ﺖﯾﺎﻤﺣ§! ﺩﺎﻬﻨﺸﯿﭘ "
+ CHI_warlord_annex: "§Y[FROM.GetName]§! ﻕﺎﺤﻟﺍ"
+ CHI_integrating_states: "[FROM.GetName] ﺭﺩ MTAC ﺕﺍﺭﺎﯿﺘﺧﺍ ﺵﺮﺘﺴﮔ"
+
+ CHI_integrate_the_warlords_democratic_sea_cat: "ﺩﺪﺠﻣ ﺩﺎﺤﺗﺍ ﺕﺍﺭﺎﮑﺘﺑﺍ"
+ CHI_press_warlord_to_become_puppet_democratic: "ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯿﻌﺒﺗ ﻪﺑ §Y[FROM.GetLeader]§! ﻡﺍﺰﻟﺍ"
+ CHI_warlord_autonomy_drift_demcoratic_decision: "§Y[FROM.GetNameWithFlag]§! ِﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ ﯼﺎﻫﺵﻼﺗ"
+ CHI_warlord_democratic_drift_minquan_decision: "ﻥﺍﻮﮑﻨﯿﻣ ﻞﺻﺍ ﯼﺍﺮﺟﺍ ﻪﺑ §Y[FROM.GetLeader]§! ﻡﺍﺰﻟﺍ"
+
+ CHI_highlight_northwestern_road_fake_decision: "ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﻩﺍﺮﮔﺭﺰﺑ"
+ CHI_highlight_the_hump_decision: "ﭗﻣﺎﻫ ﺮﯿﺴﻣ"
+ CHI_highlight_the_hump_decision_tt: " ِﻝﺮﺘﻨﮐ ﯽﻨﻤﺷﺩ ﭻﯿﻫ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ\n§Y-[601.GetName]\n-[434.GetName]\nﺪﺷﺎﺑ ﻪﺘﺷﺍﺪﻧ ﺖﺳﺩ ﺭﺩ ﺍﺭ §![747.GetName]-\nﺖﺳﺍ ﻦﻣﺍ ﭗﻣﺎﻫ ﺮﯿﺴﻣ"
+ CHI_highlight_the_hanoi_decision_tt: " ِﻝﺮﺘﻨﮐ ﯽﻨﻤﺷﺩ ﭻﯿﻫ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ\n§Y-[325.GetName]\nﺪﺷﺎﺑ ﻪﺘﺷﺍﺪﻧ ﺖﺳﺩ ﺭﺩ ﺍﺭ §![671.GetName]-\nﺖﺳﺍ ﻦﻣﺍ ﯼﻮﻧﺎﻫ ﺮﯿﺴﻣ"
+ CHI_highlight_burma_road_decision_tt: " ِﻝﺮﺘﻨﮐ ﯽﻨﻤﺷﺩ ﭻﯿﻫ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ\n§Y-[995.GetName]\n-[640.GetName]\n-[998.GetName]\n-[434.GetName]\n-[990.GetName]\n-[432.GetName]\n-[288.GetName]\n-[997.GetName]\nﺪﺷﺎﺑ ﻪﺘﺷﺍﺪﻧ ﺖﺳﺩ ﺭﺩ ﺍﺭ §![996.GetName]-\nﺖﺳﺍ ﻦﻣﺍ ﻪﻣﺮﺑ ﺮﯿﺴﻣ"
+ CHI_highlight_the_northwest_highway_decision_tt: "§Y ِﻝﺮﺘﻨﮐ ﯽﻨﻤﺷﺩ ﭻﯿﻫ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ\n-[617.GetName]\n-[759.GetName]\n-[755.GetName]\n-[754.GetName]\nﺪﺷﺎﺑ ﻪﺘﺷﺍﺪﻧ ﺖﺳﺩ ﺭﺩ ﺍﺭ §![283.GetName]-\nﺖﺳﺍ ﻦﻣﺍ ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﻩﺍﺮﮔﺭﺰﺑ ﺮﯿﺴﻣ"
+
+ CHI_lost_route_control: "ﯼﺍﺮﺑ .§Y[THIS.GetName]§! :ﺮﺑ ﻝﺮﺘﻨﮐ ﻦﺘﻓﺭ ﺖﺳﺩ ﺯﺍ\nﺍﺭ ﺖﻟﺎﯾﺍ ﻝﺮﺘﻨﮐ ،ﻩﺭﺎﺟﺍ ﻭ ﻡﺍﻭ ﺩﺪﺠﻣ ﺖﻓﺎﯾﺭﺩ\n.ﺪﯾﺮﯿﮕﺑ ﺲﭘﺯﺎﺑ"
+
+
+
+ CHI_route_safety_trigger: "ﺭﺩ ﺎﻣ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﯼﺭﻮﺸﮐ ﻝﺮﺘﻨﮐ ﺭﺩ ﺮﯿﺴﻣ ﻦﯾﺍ\n.ﺖﺴﯿﻧ ﮓﻨﺟ"
+ CHI_highlight_hanoi_route_decision: "ﯼﻮﻧﺎﻫ ﺮﯿﺴﻣ"
+ CHI_highlight_burma_road_decision: "ﻪﻣﺮﺑ ﮤﺩﺎﺟ"
+
+ CHI_use_expat_community_for_more_cic_decision: "ﯼﺩﺎﺼﺘﻗﺍ ﺖﯾﺎﻤﺣ ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ ﻩﺮﮐﺍﺬﻣ\n§Y[FROM.GetNameWithFlag]§! ﺯﺍ"
+
+ CHI_integrating_states_democratic: "[FROM.GetName] ﺭﺩ ﺩﺪﺠﻣ ﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ ﯼﺎﻫﺵﻼﺗ"
+
+ CHI_reeducate_bai_chonxi_decision: "$GXC_bai_chongxi$ [GXC.GetFlag] ِﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_yu_hanmou_decision: "$GND_yu_hanmou$ [GDC.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_sun_tongxuan_decision: "$CHI_sun_tongxuan$ [SND.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_song_zheyuan_decision: "$CHI_song_zheyuan$ [HBC.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_wang_jingguo_decision: "$SHX_wang_jingguo$ [SHX.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_hu_ruoyu_decision: "$YUN_hu_ruoyu$ [YUN.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_gu_zhutong_decision: "$CHI_gu_zhutong$ [SIC.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_zhang_xueliang_decision: "$CHI_zhang_xueliang$ [XIC.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_ma_bufang_decision: "$XSM_ma_bufang$ [XSM.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_ma_hongkui_decision: "$XSM_ma_hongkui$ [NXM.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_ma_buqing_decision: "$XSM_ma_buqing$ [GSM.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_ma_zhancang_decision: "$KHM_ma_zhancang$ [KHM.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_yulbars_khan_decision: "$KUM_yulbars_khan$ [KUM.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_sheng_shiqi_decision: "$SIK_sheng_shiqi$ [SIK.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_altanochir_decision: "$MEN_altanochir$ [MEN.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+ CHI_reeducate_yu_zhishan_decision: "$MAN_yu_zishan$ [MAN.GetFlag] ﯼﺯﻮﻣﺁﺯﺎﺑ"
+
+ # MIO moving
+ CHI_select_mios: "§Y[FROM.GetName]§! ﺯﺍ ﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻝﺎﻘﺘﻧﺍ"
+ CHI_select_mios_tt_no_aat: "ﺍﺭ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﺪﻫﺩﯽﻣ ﻥﺎﮑﻣﺍ ﺎﻤﺷ ﻪﺑ\n.ﺪﯿﻨﮐ ﻞﻘﺘﻨﻣ ﺮﮕﯾﺩ ﯽﺘﻟﺎﯾﺍ ﻪﺑ"
+ CHI_select_mios_tt_aat: "ﺮﻘﺘﺴﻣ ﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﻥﺎﻣﺯﺎﺳ ﺪﻫﺩﯽﻣ ﻥﺎﮑﻣﺍ ﺎﻤﺷ ﻪﺑ\nﯽﺘﻟﺎﯾﺍ ﻪﺑ ﺍﺭ ﻥﺁ ﯼﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻭ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﺭﺩ\n.ﺪﯿﻨﮐ ﻞﻘﺘﻨﻣ ﺮﮕﯾﺩ"
+ CHI_move_mios_cat: "ﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻝﺎﻘﺘﻧﺍ"
+ CHI_move_mios: "§Y[FROM.GetName]§! ﻪﺑ ﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻝﺎﻘﺘﻧﺍ"
+ CHI_move_mios_tt: "ﺯﺍ ﺍﺭ ﯽﻣﺎﻈﻧ ﻊﯾﺎﻨﺻ ﯼﺎﻫﻥﺎﻣﺯﺎﺳ ﻭ ﺎﻫﻪﻧﺎﺧﺭﺎﮐ\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻞﻘﺘﻨﻣ §Y[FROM.GetName]§Y ﻪﺑ §![?var:selected_mio.GetName]§!"
+ CHI_move_mios_tt_no_aat: "§Y[FROM.GetName]§Y ﻪﺑ §![?var:selected_mio.GetName]§! ﺯﺍ ﺍﺭ ﺎﻫﻪﻧﺎﺧﺭﺎﮐ\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻞﻘﺘﻨﻣ"
+ is_moving_mios: "ﺖﺳﺍ ﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻝﺎﻘﺘﻧﺍ ﻝﺎﺣ ﺭﺩ"
+ CHI_deselect_mios: "ﺎﻫﻪﻧﺎﺧﺭﺎﮐ ﻝﺎﻘﺘﻧﺍ ﺏﺎﺨﺘﻧﺍ ﻮﻐﻟ"
+ 
+ CHI_avoid_another_crisis_cat: "ﻉﻮﻗﻭ ﻑﺮﺷ ﺭﺩ ﺮﮕﯾﺩ ﯽﻧﺍﺮﺤﺑ"
+ CHI_avoid_another_crisis_cat_desc: "ﺍﺭ ﺩﻮﺧ ﮓﻧﻮﺘﻧﺍﻮﮐ ﺶﺗﺭﺍ ،ﻥﺪﮐﻮﻣ ﮥﺛﺩﺎﺣ ﻥﺎﻣﺯ ﺯﺍ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻩﺩﺎﻣﺁ ﻥﺎﻣﺭﻮﺸﮐ ﻪﺑ ﺩﺪﺠﻣ ﻢﺟﺎﻬﺗ ﯼﺍﺮﺑ\nﺶﯾﺍﺭﺁ ﺮﺘﺸﯿﺑ ﺯﻭﺭﻪﺑﺯﻭﺭ ﺎﻫﻥﺁ ﻪﮐ ﻢﯿﻨﯿﺑﯽﻣ ﻥﻮﻨﮐﺍ\nًﺎﻓﺮﺻ ﺎﻫﻥﺁ ﮥﻠﻤﺣ ﻭ ﺪﻧﺮﯿﮔﯽﻣ ﺩﻮﺧ ﻪﺑ ﯽﻤﺟﺎﻬﺗ\nﻪﺑ ﺯﺎﯿﺘﻣﺍ ﻥﺩﺍﺩ ﺎﺑ ﻥﺍﻮﺘﺑ ﺪﯾﺎﺷ .ﺖﺳﺍ ﻥﺎﻣﺯ ﮥﻠﺌﺴﻣ\nﯽﮐﺪﻧﺍ ﺖﺻﺮﻓ ﺎﺗ ﺩﺮﮐ ﻆﻔﺣ ﺍﺭ ﺢﻠﺻ [JAP.GetNameDef]\n.ﻢﯿﻨﮐ ﺍﺪﯿﭘ ﯼﺯﺎﺳﻩﺩﺎﻣﺁ ﯼﺍﺮﺑ ﺮﺘﺸﯿﺑ"
+ CHI_kwantung_army_impatience_dummy: "ﻉﻮﻗﻮﻟﺍﺐﯾﺮﻗ ﻥﺍﺮﺤﺑ"
+ CHI_concessions_docking_rights: "ﻥﺎﻣﺯ ﺪﯾﺮﺧ ﯼﺍﺮﺑ ﯼﺮﯿﮔﻮﻠﻬﭘ ﻖﺣ ﺩﺎﻬﻨﺸﯿﭘ"
+ CHI_concessions_airbase_rights: "ﻥﺎﻣﺯ ﺪﯾﺮﺧ ﯼﺍﺮﺑ ﯽﯾﺍﻮﻫ ﻩﺎﮕﯾﺎﭘ ﻪﺑ ﯽﺳﺮﺘﺳﺩ ﺩﺎﻬﻨﺸﯿﭘ"
+ CHI_concessions_give_resource_rights: "[FROM.GetName] ﺭﺩ ﻊﺑﺎﻨﻣ ﺯﺎﯿﺘﻣﺍ ﯼﺭﺍﺬﮔﺍﻭ\nﻥﺎﻣﺯ ﺪﯾﺮﺧ ﯼﺍﺮﺑ"
+ CHI_concessions_give_coastal_states: "ﻥﺎﻣﺯ ﺪﯾﺮﺧ ﯼﺍﺮﺑ [FROM.GetName] ﺮﺑ ﺖﯿﮑﻟﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ"
+ CHI_concessions_give_puppet: "ﯼﺍﺮﺑ [FROM.GetName] ﺮﺑ ﯽﯾﺍﻭﺮﻧﺎﻣﺮﻓ ﺩﺎﻬﻨﺸﯿﭘ\nﻥﺎﻣﺯ ﺪﯾﺮﺧ"
+
+ CHI_build_up_our_faction_cat: "ﻥﻭﺮﯿﺑ ﻪﺑ ﻩﺎﮕﻧ $faction_template_wang_front$"
+ CHI_build_up_our_faction_cat_desc: "ﻪﻗﺮﻔﺗ ﺭﺎﭼﺩ ﻩﺯﺍﺪﻧﺍ ﺯﺍ ﺶﯿﺑ ﺎﯿﺳﺁ ﯼﺎﻫﺖﻠﻣ\nﺮﺑﺍﺮﺑ ﺭﺩ ﻢﯿﻠﺴﺗ ﺵﺍﻪﺠﯿﺘﻧ ﺎﻬﻨﺗ ﻭ ﺪﻧﺍﻩﺩﻮﺑ\nﻢﯿﺘﺴﻫ ﯽﺘﯿﻌﻗﻮﻣ ﺭﺩ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺎﻫﺖﺴﯿﻟﺎﯾﺮﭙﻣﺍ\nﻭ ﻥﺍﺮﮔﺭﺎﻤﻌﺘﺳﺍ ﺖﺳﺩ ﺯﺍ ﻥﺎﻧﺁ ﯼﺯﺎﺳﺩﺍﺯﺁ ﯽﯾﺎﻧﺍﻮﺗ ﻪﮐ\n.ﻢﯾﺭﺍﺩ ﺍﺭ ﯽﮔﺪﻨﺑ ﻍﻮﯾ ﺯﺍ ﻥﺎﺷﯽﯾﺎﻫﺭ"
+ CHI_invite_free_countries: "$faction_template_wang_front$ ﻪﺑ [FROM.GetName] ﺯﺍ ﺕﻮﻋﺩ"
+ CHI_set_up_puppet: "[FROM.GetName] ﺭﺩ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﺩﺎﺠﯾﺍ"
+ CHI_set_up_puppet_tt: "[FROM.GetNameDef] ﺭﺩ §Y$autonomy_colony$§! ﮏﯾ ﺩﺎﺠﯾﺍ"
+
+ CHI_tsr_renegotiating_with_warlords_cat: "ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﺎﺑ ﺩﺪﺠﻣ ﮤﺮﮐﺍﺬﻣ"
+ CHI_renegotiate_with_warlord: "§Y[FROM.GetNameDef]§! ﺎﺑ ﺩﺪﺠﻣ ﮤﺮﮐﺍﺬﻣ"
+ CHI_asked_for_separate_peace: "ﺎﺑ ﻪﻧﺎﮔﺍﺪﺟ ﺢﻠﺻ ﺖﺳﺍﻮﺧﺭﺩ ًﻼﺒﻗ\nﺖﺳﺍ ﻩﺩﺍﺩ [FROM.GetNameDef]"
+
+ CHI_request_tank_aid_from_russia_decision: "ﻪﯿﺳﻭﺭ ﺯﺍ ﯽﻫﺭﺯ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺖﺳﺍﻮﺧﺭﺩ"
+ CHI_open_the_north_west_highway_decision: "ﯽﺑﺮﻏ ﻝﺎﻤﺷ ﻩﺍﺮﮔﺭﺰﺑ ﯽﯾﺎﺸﮔﺯﺎﺑ"
+
+ CHI_republican_interests_cat: "ﯽﻫﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻊﻓﺎﻨﻣ"
+
+ CHI_invite_demo_asian_nation_to_faction_decison: "ﻥﺎﻣﺩﺎﺤﺗﺍ ﻪﺑ §Y[FROM.GetNameDef]§! ﺯﺍ ﺕﻮﻋﺩ"
+ CHI_stir_democratic_sentiments_in_asia_decison: "§Y[FROM.GetNameDef]§! ﺭﺩ ﯽﻫﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺕﺎﺳﺎﺴﺣﺍ ﻦﺘﺨﯿﮕﻧﺍﺮﺑ"
+ CHI_oust_the_empires_decision: "§Y[FROM.Capital.OWNER.GetNameDef]§! ﻂﺳﻮﺗ [FROM.OWNER.GetNameDef] ﯼﺯﺎﺳﺩﺍﺯﺁ ﮥﺒﻟﺎﻄﻣ"
+
+ ####################################
+ #### PEOPLE'S REPUBLIC OF CHINA ####
+ ####################################
+
+ #BALANCE OF POWER
+ PRC_unlock_left_side_bop_decisions_tt: "ﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ §Y$PRC_communist_power_struggle$§!  £BoP_left_texticon ﺕﺎﻤﯿﻤﺼﺗ"
+ PRC_unlock_right_side_bop_decisions_tt: "ﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ §Y$PRC_communist_power_struggle$§!  £BoP_right_texticon ﺕﺎﻤﯿﻤﺼﺗ"
+ PRC_unlock_both_sides_bop_decisions_tt: "ﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ §Y$PRC_communist_power_struggle$§!  £BoP_right_texticon £BoP_left_texticon ﺕﺎﻤﯿﻤﺼﺗ"
+ #Left Side/Mao
+ PRC_hold_speech_questioning_tradition: "ﻦﻬﮐ ﯼﺎﻫﺖﻨﺳ ﻥﺩﺮﺑ ﻝﺍﺆﺳ ﺮﯾﺯ £BoP_left_texticon"
+ PRC_emphasize_rural_support: "ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ﺖﯾﺎﻤﺣ ﺮﺑ ﺪﯿﮐﺄﺗ £BoP_left_texticon"
+ PRC_criticize_dogmatism: "ﯽﺸﯾﺪﻧﺍﻡﺰﺟ ﺯﺍ ﺩﺎﻘﺘﻧﺍ £BoP_left_texticon"
+ PRC_purge_bo_gu: "$PRC_bo_gu$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_left_texticon"
+ PRC_purge_zhang_guotao: "$PRC_zhang_guotao$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_left_texticon"
+ PRC_purge_wang_ming: "$PRC_wang_ming$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_left_texticon"
+ PRC_send_wang_ming_to_soviet: "[SOV.GetName] ﻪﺑ §Y$PRC_wang_ming$§! ﺪﯿﻌﺒﺗ £BoP_left_texticon"
+ PRC_utilizie_political_connections_mao: "$PRC_mao_zedong$ ﯽﺳﺎﯿﺳ ﺕﺎﻃﺎﺒﺗﺭﺍ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ £BoP_left_texticon"
+ PRC_mao_lectures: "ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺩﺍﺮﯾﺍ ﯽﯾﺎﻫﯽﻧﺍﺮﻨﺨﺳ ﻪﻠﺴﻠﺳ ﻮﺋﺎﻣ £BoP_left_texticon"
+ PRC_purge_chen_changhao: "$PRC_chen_changhao$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_left_texticon"
+ PRC_purge_wang_shiwei: "$PRC_wang_shiwei$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_left_texticon"
+
+ #Right Side/28 Bolsheviks
+ PRC_reinforce_teachings_from_USSR: "ﯼﻭﺭﻮﺷ ﺩﺎﺤﺗﺍ ﯼﺎﻫﻩﺯﻮﻣﺁ ﺖﯾﻮﻘﺗ £BoP_right_texticon"
+ PRC_emphasize_urban_support: "ﯼﺮﻬﺷ ﺖﯾﺎﻤﺣ ﺮﺑ ﺪﯿﮐﺄﺗ £BoP_right_texticon"
+ PRC_emphasize_intellectual_support: "ﻥﺍﺮﮑﻔﻨﺷﻭﺭ ﺖﯾﺎﻤﺣ ﺮﺑ ﺪﯿﮐﺄﺗ £BoP_right_texticon"
+ PRC_convince_wang_jiaxiang: "ﻪﺑ ﻩﺭﺎﺑﻭﺩ ﻦﺘﺳﻮﯿﭘ ﻪﺑ §Y$PRC_wang_jiaxiang$§! ﻥﺩﺮﮐ ﺪﻋﺎﻘﺘﻣ £BoP_right_texticon\nﻢﯿﻧ ﻭ ۲۸"
+ PRC_convince_wang_jiaxiang_desc: "،ﺩﻮﺑ ﺮﻔﻧ ۲۸ ﯼﺎﻀﻋﺍ ﺯﺍ ﯽﮑﯾ ﯽﻧﺎﻣﺯ $PRC_wang_jiaxiang$ £BoP_right_texticon\nﺩﺪﻧﻮﯿﭙﺑ ﺎﻣ ﻪﺑ ﻩﺭﺎﺑﻭﺩ ﻢﯿﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ﻭﺍ ﺪﯿﯾﺎﯿﺑ"
+ PRC_utilizie_political_connections_bo_gu: "ﺎﻫﮏﯾﻮﺸﻠﺑ ﯽﺳﺎﯿﺳ ﺕﺎﻃﺎﺒﺗﺭﺍ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ £BoP_right_texticon"
+ PRC_bo_gu_review: "ﺪﯾﺩ ﺪﻫﺍﻮﺧ ﻥﺎﺳ ﺎﻣ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻭﺮﯿﻧ ﺯﺍ $PRC_bo_gu$ £BoP_right_texticon"
+ PRC_purge_ren_bishi: "$PRC_ren_bishi$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_right_texticon"
+ PRC_purge_liu_shaoqi: "$PRC_liu_shaoqi$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_right_texticon"
+ PRC_purge_mao_zedong: "$PRC_mao_zedong$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_right_texticon"
+ PRC_purge_deng_xiaoping: "$PRC_deng_xiaoping$ ﯼﺯﺎﺴﮐﺎﭘ £BoP_right_texticon"
+ PRC_utilizie_political_connections_otto_braun: "ﺪﻨﮐﯽﻣ ﯽﻧﺍﺮﻨﺨﺳ ﻥﻭﺍﺮﺑ ﻮﺗﺍ £BoP_right_texticon"
+ PRC_utilizie_political_connections_zhang_guotao: "ﯼﺰﮐﺮﻣ ﮥﺘﯿﻤﮐ ﯼﺎﻀﻋﺍ ﯼﺍﺮﺑ $PRC_zhang_guotao$ £BoP_right_texticon\nﺪﻨﮐﯽﻣ ﯽﻧﺍﺮﻨﺨﺳ"
+ PRC_guotao_supreme: "$PRC_zhang_guotao$ ﯽﻟﺎﻋ ﯼﺮﺒﻫﺭ ﯽﻨﻠﻋ ﻦﺘﺧﺎﻨﺷ ﺖﯿﻤﺳﺭﻪﺑ £BoP_right_texticon"
+ PRC_unwilling_diarchy_bop_decision: "ﻡﺮﮔ ﻥﻮﻧﺎﮐ ﻪﺑ ﻮﺋﺎﺗﻮﺋﻮﮔ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ £BoP_right_texticon"
+ PRC_criticize_leadership_decision: "ﻦﯿﺸﯿﭘ ﯼﺮﺒﻫﺭ ﺯﺍ ﺩﺎﻘﺘﻧﺍ £BoP_right_texticon"
+
+ PRC_wang_ming_exiled: "[SOV.GetName] ﺭﺩ ﻩﺪﺷﺪﯿﻌﺒﺗ"
+ PRC_dismissed_advisor: "ﻩﺪﺸﻧ ﺭﺎﻨﮐﺮﺑ"
+
+ #INFLITRATION & GUERILLA
+ PRC_guerilla_warfare_sea_cat: "ﯽﮑﯾﺮﭼ ﮓﻨﺟ"
+ PRC_guerilla_warfare_sea_cat_desc: "ﺮﺿﺎﺣ ﻥﺎﻣﺩﺮﻣ ﻪﺑ ﺰﯿﭼ ﺮﻫ ﺯﺍ ﺶﯿﺑ ﺎﻣ ﯽﮕﻨﺟ ﯼﺎﻫﺵﻼﺗ\nﺪﯾﺎﺑ ﺎﻣ .ﻥﺎﻤﺸﺗﺭﺍ ﻂﻘﻓ ﻪﻧ ،ﺖﺳﺍ ﻪﺘﺴﺑﺍﻭ ﻪﻨﺤﺻ ﺭﺩ\nﻥﺎﺸﯾﺎﻫﺵﻼﺗ ﻥﺎﮑﻣﺍ ﻭ ﻢﯿﻨﮐ ﺖﯾﻮﻘﺗ ﺍﺭ ﺎﻫﻥﺁ ﻥﺍﻮﺗ\nﺍﺭ ﻦﻤﺷﺩ ﻡﺪﻘﻣ ﻁﻮﻄﺧ ﺖﺸﭘ ﺭﺩ ﺖﯿﻟﺎﻌﻓ ﯼﺍﺮﺑ\n.ﻢﯾﺯﺎﺳ ﻢﻫﺍﺮﻓ"
+ PRC_establish_guerilla_cells_start: "[GetGuerillaWarfareName]"
+ PRC_establish_guerilla_cells_upgrade: "[GetGuerillaWarfareName]"
+ PRC_currently_establishing_guerillas_in_foreign_state: "ﺭﺩ ﯽﮑﯾﺮﭼ ﯼﺎﻫﻩﻭﺮﮔ ﻞﯿﮑﺸﺗ ﻝﺎﺣ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﺖﺳﺍ ﯽﺟﺭﺎﺧ ﯼﺎﻫﺖﻟﺎﯾﺍ"
+ PRC_guerilla_cells_etsablishing_flag: "ﺭﺩ [FROM.GetName] ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ﯽﮑﯾﺮﭼ ﯼﺎﻫﻪﺘﺴﻫ\nﺪﻨﺘﺴﻫ ﻞﯿﮑﺸﺗ ﻝﺎﺣ"
+ PRC_guerilla_cells_established_in_state_tt: "[FROM.GetName] ﺭﺩ ﯽﮑﯾﺮﭼ ﮥﺘﺴﻫ ﻞﯿﮑﺸﺗ"
+ PRC_guerilla_cells_activity_in_state_tt: "[FROM.GetName] ﺭﺩ ﯽﮑﯾﺮﭼ ﮥﺘﺴﻫ ﺖﯿﻟﺎﻌﻓ ﺶﯾﺍﺰﻓﺍ"
+ PRC_establish_guerilla_cells_tt: ".§Y$PRC_guerilla_cells_active_2$§Y ﺎﺑ §!$PRC_guerilla_cells_active_1$§! ﯽﻨﯾﺰﮕﯾﺎﺟ\n:ﻩﺪﺷﻝﺎﻤﻋﺍ ﺕﺍﺮﯿﯿﻐﺗ"
+ PRC_establish_sabotage_operations: "[FROM.GetName] ﺭﺩ $PRC_anti_japanese_base$ ﯼﺍﺮﺟﺍ"
+ PRC_currently_establishing_anti_japanese_base_state: "ﺖﺳﺍ $PRC_anti_japanese_base$ ﯽﯾﺎﭘﺮﺑ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+ PRC_guerilla_suppression_sea_cat: "ﺎﻫﮏﯾﺮﭼ ﺏﻮﮐﺮﺳ ﯼﺎﻫﺭﺍﺯﺭﺎﮐ"
+ PRC_root_out_guerilla_fighters: "[FROM.GetName] ﺭﺩ ﯽﮑﯾﺮﭼ ﻥﺍﺯﺭﺎﺒﻣ ﻥﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ"
+ PRC_root_out_guerilla_fighters_tt: ".§Y$PRC_guerilla_cells_active_1$§Y ﺎﺑ §!$PRC_guerilla_cells_active_2$§! ﯽﻨﯾﺰﮕﯾﺎﺟ\n:ﻩﺪﺷﻝﺎﻤﻋﺍ ﺕﺍﺮﯿﯿﻐﺗ"
+ PRC_currently_rooting_out_guerilla_sympathizers: "ﻥﺩﺮﮐ ﻦﮐﻪﺸﯾﺭ ﻝﻮﻐﺸﻣ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\nﯽﮑﯾﺮﭼ ﻥﺍﺯﺭﺎﺒﻣ ﻥﺍﺭﺍﺩﺍﻮﻫ"
+ PRC_infiltration_sea_cat: "ﺫﻮﻔﻧ - ﻦﯿﭼ ﯼﺎﻫﺖﻟﺎﯾﺍ ﺭﺩ ﺖﯾﺎﻤﺣ ﺐﻠﺟ"
+ PRC_infiltration_sea_cat_desc: "ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻦﯿﭼ ﯼﺎﻫﺖﻟﺎﯾﺍ ﺮﮕﯾﺩ ﻪﺑ ﺫﻮﻔﻧ ﺎﺑ\nﺭﺩ ﺯﻮﻨﻫ ﻪﮐ ﯽﻘﻃﺎﻨﻣ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺯﺍ ﺖﯾﺎﻤﺣ ﻥﺍﺰﯿﻣ\nﺎﺑ [GetCommieInfiltration].ﻢﯿﻫﺩ ﺶﯾﺍﺰﻓﺍ ﺪﻨﺘﺴﯿﻧ ﺎﻣ ﻝﺮﺘﻨﮐ\nﺎﻣ ﻥﺎﯿﻣﺎﺣ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺮﻄﺧ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ\nﺭﺩ ﺫﻮﻔﻧ ﺢﻄﺳ ،ﻥﺁ ﺎﺑ ﻪﻠﺑﺎﻘﻣ .ﺪﻧﻮﺷ ﻑﺬﺣ ﻭ ﯽﯾﺎﺳﺎﻨﺷ\n.ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﺶﻫﺎﮐ §Yﺢﻄﺳ ۱§! ﮤﺯﺍﺪﻧﺍ ﻪﺑ ﺍﺭ ﺖﻟﺎﯾﺍ ﻥﺁ"
+ PRC_infiltration_sea_commie: "ﮓﻨﺟ ﻉﻮﻗﻭ ﺕﺭﻮﺻ ﺭﺩ ،ﺪﺳﺮﺑ §Y۳ ﺢﻄﺳ§! ﻪﺑ ﺫﻮﻔﻧ ﺮﮔﺍ \nﺮﯿﯿﻐﺗ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻝﺮﺘﻨﮐ ،ﻑﺪﻫ ﺖﻟﺎﯾﺍ ﻪﯿﻠﻋ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ"
+ CHI_counter_infiltration_sea_cat: "$PRC_infiltration_sea_cat$"
+ PRC_infiltrate_state: "[FROM.GetName] ﻪﺑ ﺫﻮﻔﻧ"
+ PRC_currently_infiltrating_state: "ﺖﺳﺍ ﺮﮕﯾﺩ ﯽﺘﻟﺎﯾﺍ ﻪﺑ ﺫﻮﻔﻧ ﻝﺎﺣ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ"
+ CHI_currently_infiltrating_state: "$PRC_currently_infiltrating_state$"
+ PRC_root_out_guerilla_fighters_upgraded: "[FROM.GetName] ﺭﺩ ﯽﮑﯾﺮﭼ ﻥﺍﺯﺭﺎﺒﻣ ﻊﻤﻗﻭﻊﻠﻗ"
+ CHI_fascist_infiltrate_state: "[FROM.GetName] ﺭﺩ ﯽﻠﺤﻣ ﯼﺎﻫﻪﺧﺎﺷ ﺩﺎﺠﯾﺍ"
+
+ #BORDER WARS
+ PRC_border_wars_cat: "ﯼﺯﺮﻣ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ"
+ PRC_the_westward_expedition_decision: "$PRC_the_westward_expedition$"
+ PRC_assaulting_guyuan: "[1045.GetName] ﻪﺑ ﺵﺭﻮﯾ"
+ PRC_the_eastward_expedition_decision: "$PRC_the_eastward_expedition$"
+ PRC_assaulting_shanxi: "[615.GetName] ﻪﺑ ﺵﺭﻮﯾ"
+ PRC_usurp_control_over_yanan_decision: "$PRC_usurp_control_over_yanan$"
+ PRC_assaulting_yanan: "[1032.GetName] ﻪﺑ ﺵﺭﻮﯾ"
+
+ ## Five year plan
+ PRC_economic_planning_cat: "ﯼﺩﺎﺼﺘﻗﺍ ﯼﺰﯾﺭﻪﻣﺎﻧﺮﺑ"
+ PRC_initialize_five_year_plan_mission: "ﻪﻟﺎﺳﺞﻨﭘ ﮥﻣﺎﻧﺮﺑ ﺯﺎﻏﺁ"
+ PRC_initialize_shorter_market_plans_mission: "ﺭﺍﺯﺎﺑ ﺕﺪﻣﻩﺎﺗﻮﮐ ﯼﺎﻫﻪﻣﺎﻧﺮﺑ ﺯﺎﻏﺁ"
+
+ PRC_war_of_resistance_cat: "$CHI_war_of_resistance_cat$"
+ PRC_the_peoples_doubt: "ﻩﺪﻨﯾﺍﺰﻓ ﯼﺎﻫﺪﯾﺩﺮﺗ"
+ PRC_the_peoples_doubt_desc: "ﻥﺍﺯﻭﺎﺠﺘﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ ﺎﻣ ﻝﺎﻌﻔﻧﺍ ﻦﯿﭼ ﻡﺩﺮﻣ\nﻦﺘﺧﺎﺳ ﺪﺤﺘﻣ ﯼﺍﺮﺑ ﺎﻣ ﮤﺩﺍﺭﺍ ﺭﺩ ﻭ ﺪﻧﺍﻩﺪﯾﺩ ﻪﻧﺎﮕﯿﺑ\nﻥﺁ ﺯﺍ ﻪﺘﺴﯾﺎﺷ ﻉﺎﻓﺩ ﺭﺩ ﻥﺎﻣﯽﯾﺎﻧﺍﻮﺗ ﻭ ﻦﯿﭼ ﺮﺳﺍﺮﺳ\n.ﺪﻧﺍﻩﺪﺷ ﺪﯾﺩﺮﺗ ﺭﺎﭼﺩ"
+ PRC_the_peoples_doubt_tt: "ﻥﺍﺯﻭﺎﺠﺘﻣ ﻪﯿﻠﻋ ﺩﺮﺒﻧ ﻪﺑ §Y[PRC.GetNameWithFlag]§! ﻪﮐ ﯽﻣﺎﮕﻨﻫ\n.ﺪﻨﺷﺎﺑ ﺢﻠﺻ ﺭﺩ ﻦﯿﭼ ﻡﺎﻤﺗ ﺎﺑ ﻥﺍﺯﻭﺎﺠﺘﻣ ﺎﯾ ،ﺩﺪﻧﻮﯿﭙﺑ"
+
+ ## 28 Bolshevik Faction decisions
+ PRC_28_bolshevik_faction_cat: "ﻑﻼﺘﺋﺍ ﺭﺩ ﺫﻮﻔﻧ"
+ PRC_28_bolshevik_faction_decision_enlai_diplomatic_feelers: "ﯼﺍﺮﺑ [FROM.GetName] ﻪﺑ §Y$PRC_zhou_enlai$§! ﻡﺍﺰﻋﺍ\nﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﯽﺘﯾﺭﻮﻣﺄﻣ"
+ PRC_28_bolshevik_faction_decision_enlai_diplomatic_feelers_desc: "،[FROM.GetNameDef] ﻪﺑ ﮏﻤﮐ ﯼﺍﺮﺑ ﯼﻻﻥﺍ ﻥﺩﺎﺘﺳﺮﻓ ﺎﺑ\n[ROOT.GetFactionName] ﺭﺩ ﺍﺭ ﺩﻮﺧ ﻩﺎﮕﯾﺎﺟ ﻢﯿﻧﺍﻮﺗﯽﻣ\nﻢﯿﻫﺩ ﺎﻘﺗﺭﺍ"
+ PRC_28_bolshevik_faction_decision_ask_for_support: "ﺩﻮﺧ ﯼﺮﺒﻫﺭ ﻪﺑ ﺖﺒﺴﻧ [FROM.GetName] ﻦﺘﺧﺎﺳ ﺪﻋﺎﻘﺘﻣ"
+ PRC_28_bolshevik_faction_decision_ask_for_support_desc: "ﺎﻣ ﺶﻘﻧ ﺎﺗ ﺩﺭﻭﺁ ﻢﯿﻫﺍﻮﺧ ﺭﺎﺸﻓ [FROM.GetNameDef] ﺮﺑ ﺎﻣ\nﺪﺳﺎﻨﺸﺑ ﺖﯿﻤﺳﺭ ﻪﺑ ًﺎﻨﻠﻋ ﺍﺭ [ROOT.GetFactionName] ﺭﺩ"
+ PRC_28_bolshevik_faction_decision_backstab: "[FROM.GetName] ﻪﺑ ﺖﺸﭘ ﺯﺍ ﻥﺩﺯ ﺮﺠﻨﺧ"
+ PRC_28_bolshevik_faction_decision_backstab_desc: "ﻪﺑ ،ﻢﯿﺘﺴﻫ ﻑﻼﺘﺋﺍ ﮏﯾ ﺭﺩ [FROM.GetNameDef] ﺎﺑ ﻪﭼﺮﮔﺍ\nﻢﯿﺘﺳﺍﻮﺧ ﻪﭽﻧﺎﻨﭼ ﺎﺗ ﺩﺍﺩ ﻢﯿﻫﺍﻮﺧ ﻩﻮﺷﺭ ﺎﻫﻥﺁ ﺕﺎﻣﺎﻘﻣ\nﺪﻨﻨﮐ ﯽﺷﻮﭘﻢﺸﭼ ،ﻢﯾﺮﯿﮔ ﺭﺎﮐ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻥﺍﺭﻮﻣﺄﻣ"
+ PRC_28_bolshevik_faction_decision_backstab_tt: "§Y$PRC_infiltration_sea_cat$§G ﺕﺎﻤﯿﻤﺼﺗ ﮥﻨﯾﺰﻫ §!ﺶﻫﺎﮐ§!"
+ PRC_28_bolshevik_faction_decision_legitimize_faction_leader: "[FROM.GetName] ﯼﺮﺒﻫﺭ ﻦﺘﺧﺎﻨﺷ ﺖﯿﻤﺳﺭﻪﺑ\n[ROOT.GetFactionName] ﺭﺩ"
+ PRC_28_bolshevik_faction_decision_legitimize_faction_leader_desc: "ﻥﺎﻤﺗﺎﻓﻼﺘﺧﺍ ﺪﯾﺎﺑ ﺎﻣ .ﺖﺳﺎﻣ ﺖﺳﻭﺩ ،ﻦﻣ ﻦﻤﺷﺩ ِﻦﻤﺷﺩ\nﻢﯿﻨﮐ ﺰﮐﺮﻤﺗ ﺯﻭﺎﺠﺘﻣ ﺮﺑ ﺎﺗ ﻢﯾﺭﺍﺬﮕﺑ ﺭﺎﻨﮐ ﺍﺭ"
+ PRC_zhou_enlai_on_diplomatic_mission: "ﺖﺳﺍ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺖﯾﺭﻮﻣﺄﻣ ﺭﺩ §Y$PRC_zhou_enlai$§!"
+
+ ## Integration decisions
+
+ PRC_integration_decision_cat: "ﻡﺎﻏﺩﺍ ﺕﺎﻤﯿﻤﺼﺗ"
+ PRC_integration_decision_tibet: "[FROM.GetName] ﻡﺎﻏﺩﺍ ﻭ ﯽﻠﺻﺍ ﺖﻟﺎﯾﺍ ﻪﺑ ﻞﯾﺪﺒﺗ"
+ PRC_integration_decision_soviet_states: "[FROM.GetName] ﻡﺎﻏﺩﺍ ﻭ ﯽﻠﺻﺍ ﺖﻟﺎﯾﺍ ﻪﺑ ﻞﯾﺪﺒﺗ"
+ PRC_unlock_integration_decisions_tt: "§Yﻡﺎﻏﺩﺍ ﻭ ﯽﻠﺻﺍ ﺖﻟﺎﯾﺍ ﻪﺑ ﻞﯾﺪﺒﺗ§! ﻪﺑ ﻁﻮﺑﺮﻣ ﺕﺎﻤﯿﻤﺼﺗ\nﺪﻧﺮﯿﮔﯽﻣ ﺭﺍﺮﻗ ﺱﺮﺘﺳﺩ ﺭﺩ"
+ PRC_is_integrating_a_state: "ﺖﺳﺍ ﺖﻟﺎﯾﺍ ﮏﯾ ﻡﺎﻏﺩﺍ ﻝﺎﺣ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ"
+
+
+ ## Misc
+ PRC_rural_surveyer_decision_cat: "ﯽﯾﺎﺘﺳﻭﺭ ﯼﺎﻫﺶﯾﺎﻤﯿﭘ"
+ PRC_rural_surveys: "ﯽﯾﺎﺘﺳﻭﺭ ﺶﯾﺎﻤﯿﭘ ﮏﯾ ﻡﺎﺠﻧﺍ"
+ PRC_rural_surveyer_tt: "ﺖﺳﺍ ﻡﺎﺠﻧﺍ ﻞﺑﺎﻗ ﺭﺎﺑ ﺞﻨﭘ ﺎﻬﻨﺗ: [?PRC_amount_of_times_rural_survey] / ۵"
+ PRC_remove_yulin_garrison: "ﻦﯿﻟﻮﯾ ﻥﺎﮔﺩﺎﭘ ﯼﺭﺎﺒﺟﺍ ﺝﺍﺮﺧﺍ"
+ PRC_remove_yulin_garrison_desc: "،ﺎﻫﻥﺁ ﺏﻮﮐﺮﺳ ﯼﺍﺮﺑ ﺎﻣ ﯼﺎﻫﺵﻼﺗ ﻡﺎﻤﺗ ﻢﻏﺮﯿﻠﻋ\nﻭ ﻮﯿﺷﻪﺋﻮﯾ ﮓﻨﯿﺟ ﯽﻫﺪﻧﺎﻣﺮﻓ ﺖﺤﺗ ۸۴ ﻭ ۸۶ ﯼﺎﻫﺮﮑﺸﻟ\nﻭ ﺪﻨﻨﮐ ﻊﻓﺩ ﺍﺭ ﺎﻣ ﺕﻼﻤﺣ ﺪﻧﺍﻪﺘﺴﻧﺍﻮﺗ ﯼﺰﯿﺋﻮﮔ ﻮﺋﺎﮔ\nﻪﮕﻧ ﮓﻧﺎﺘﻨﯿﻣﻮﮐ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺍﺭ ﻥﺎﺘﺳﺍ ﻝﺎﻤﺷ ًﻼﻤﻋ\nﺎﺗ ﻢﯿﺘﺳﺮﻔﺑ ﺎﺠﻧﺁ ﻪﺑ ﺍﺭ ﯽﯾﺎﻫﻥﺎﮕﯾ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻧﺭﺍﺩ\n.ﺪﻨﻧﺍﺮﺑ ﻥﻭﺮﯿﺑ [1046.GetName] ﺯﺍ ﺍﺭ ﻦﯿﻟﻮﯾ ﻥﺎﮔﺩﺎﭘ"
+ PRC_second_thoughts_factions: "ﺮﻈﻧ ﺪﯾﺪﺠﺗ ﺎﺑ"
+ PRC_second_thoughts_factions_desc: "ﯽﻨﻤﺷﺩ ﻭ ﻢﯿﺘﺴﻫ ﮓﻨﺟ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﯼﻭﺩ ﺮﻫ ﻪﮐ ﻥﻮﻨﮐﺍ\nﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ ،ﻢﯾﺭﺍﺩ ﮎﺮﺘﺸﻣ\nﺡﻼﺻ ﺮﻃﺎﺧ ﻪﺑ ﻭ ﻢﯾﺭﺍﺬﮕﺑ ﺭﺎﻨﮐ ﺍﺭ ﻥﺎﻤﺗﺎﻓﻼﺘﺧﺍ\n.ﻢﯾﻮﺷ ﺪﺤﺘﻣ ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﻥﺍﺯﻭﺎﺠﺘﻣ ﻪﯿﻠﻋ ،ﺭﻮﺸﮐ"
+
+ PRC_appeal_for_foreign_aid_cat: "ﯽﺟﺭﺎﺧ ﮏﻤﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ PRC_appeal_for_foreign_aid_t34: "T-34 ﯼﺎﻫﮏﻧﺎﺗ ﺖﺳﺍﻮﺧﺭﺩ"
+ PRC_appeal_for_foreign_aid_bt7: "BT-7 ﯼﺎﻫﮏﻧﺎﺗ ﺖﺳﺍﻮﺧﺭﺩ"
+
+
+ #####################
+ #### PHILIPPINES ####
+ #####################
+
+# Prospecting
+ PHI_prospecting_decision_cat_unlock_tt: "§Yﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ ﻑﺎﺸﺘﮐﺍ ﺕﺎﻤﯿﻤﺼﺗ§!"
+ PHI_mineral_prospecting_chromium_small_decision: "ﻡﻭﺮﮐ ﻑﺎﺸﺘﮐﺍ"
+ PHI_mineral_prospecting_chromium_large_decision: "ﻡﻭﺮﮐ ﻑﺎﺸﺘﮐﺍ ﺵﺮﺘﺴﮔ"
+ PHI_mineral_prospecting_steel_repeatable_decision_1: "ﺩﻻﻮﻓ ﻑﺎﺸﺘﮐﺍ"
+ PHI_mineral_prospecting_steel_repeatable_decision_2: "ﺩﻻﻮﻓ ﻑﺎﺸﺘﮐﺍ ﺵﺮﺘﺴﮔ"
+
+ PHI_gold_prospecting_decision: "ﻼﻃ ﻑﺎﺸﺘﮐﺍ"
+
+ PHI_has_completed_decision_chromium_prospecting_flag: "ﺖﺳﺍ §Y$PHI_mineral_prospecting_chromium_small_decision$§! ﺪﻨﻣﺯﺎﯿﻧ"
+
+# Sugar barons
+PHI_sugar_barons_category: "ﺮﮑﺷ ﯼﺎﻫﻥﻭﺭﺎﺑ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+PHI_sugar_barons_category_desc: "ﻪﮐ ﺖﺳﺍ ﺭﻭﺁﺩﻮﺳ ﺭﺎﯿﺴﺑ ﯽﺸﺨﺑ ﺎﻣ ﺮﮑﺷ ﺪﯿﻟﻮﺗ\nﺶﻫﺎﮐ ﻪﺑ ﺯﺎﯿﻧ ﻥﻭﺪﺑ ،ﻥﺁ ﻖﯾﺮﻃ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ\nﺍﺭ ﻡﺯﻻ ﯽﻟﺎﻣ ﻊﺑﺎﻨﻣ ،ﺎﻫﺶﺨﺑ ﺮﯾﺎﺳ ﺭﺩ ﺎﻫﻪﻨﯾﺰﻫ\nﻪﺑ ﺩﻮﺧ ﺪﺷﺭ ﻪﺑ ﻭﺭ ﯽﻋﺎﻓﺩ ﮥﺟﺩﻮﺑ ﻦﯿﻣﺄﺗ ﯼﺍﺮﺑ\n.ﻢﯾﺭﻭﺁ ﺖﺳﺩ"
+PHI_sugar_excise_general: "ﺮﮑﺷ ﻕﻭﺪﻨﺻ ﻞﺤﻣ ﺯﺍ ﻥﺍﺮﺴﻓﺍ ﺵﺯﻮﻣﺁ ﮤﺭﻭﺩ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+PHI_sugar_excise_divisions: "ﺮﮑﺷ ﻕﻭﺪﻨﺻ ﻞﺤﻣ ﺯﺍ ﯽﺷﺯﻮﻣﺁ ﺶﯾﺎﻣﺯﺭ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ"
+
+# Convoys for Infrastructure
+
+ PHI_mindanao_transport_decision_unlock_tt: "ﺭﺩ ﺎﻫﻥﺍﻭﺭﺎﮐ ﺵﻭﺮﻓ ﯼﺍﺮﺑ §Yﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ ﯽﺗﺎﻤﯿﻤﺼﺗ§!\nﯽﻣﺎﻈﻧ ﺕﺍﺰﯿﻬﺠﺗ ﯼﺍﺯﺍ"
+
+ PHI_convoys_for_infrastructure_decision_cat: "ﺖﺧﺎﺳﺮﯾﺯ ﯼﺍﺯﺍ ﺭﺩ ﺎﻫﻥﺍﻭﺭﺎﮐ"
+ PHI_convoys_for_infrastructure_decision_cat_desc: "ﯼﺯﺎﺳﯽﺘﺸﮐ ،ﺮﯾﺍﺰﺟ ﺯﺍ ﻞﮑﺸﺘﻣ ﯼﺭﻮﺸﮐ ﻥﺍﻮﻨﻋ ﻪﺑ\nﮥﻠﺧﺍﺪﻣ ﻪﻧﻮﮔﺮﻫ ﺯﺍ ﺶﯿﭘ ﻪﺑ ﻥﺁ ﺖﻣﺪﻗ ﻪﮐ ﺖﺳﺍ ﯼﺍﻪﺸﯿﭘ\nﻦﯾﺍ ﺯﺍ ﺪﯾﺎﺑ ،ﺭﻮﺸﮐ ﯼﺯﺎﺳﻮﻧ ﺎﺑ .ﺩﺩﺮﮔﯽﻣﺯﺎﺑ ﯽﺘﻟﻭﺩ\n،ﻥﻮﻨﻓ ﯼﺮﯿﮔﺭﺎﮐﻪﺑ ﻭ ﻪﯾﺎﻣﺮﺳ ﺏﺬﺟ ﯼﺍﺮﺑ ﺺﺼﺨﺗ\nﻒﻠﺘﺨﻣ ﯼﺎﻫﺶﺨﺑ ﺭﺩ ﺩﻮﺧ ﺕﺍﺰﯿﻬﺠﺗ ﺮﯾﺎﺳ ﻭ ﺎﻫﯽﺘﺸﮐ\n.ﻢﯾﺮﺒﺑ ﻩﺮﻬﺑ ﺯﺎﺳﻭﺖﺧﺎﺳ ﺪﻨﻧﺎﻣ"
+ PHI_convoys_for_infastructure_decision: "ﯼﺮﺑﺮﻓﺎﺴﻣ ﯼﺎﻫﯽﺘﺸﮐ ﺪﯾﺪﺟ ﻁﻮﻄﺧ ﺩﺎﺠﯾﺍ"
+ PHI_convoys_for_consumer_goods: "ﯽﻣﺎﻈﻧﺮﯿﻏ ﺭﺍﺯﺎﺑ ﺭﺩ ﻥﺎﻤﯾﺎﻫﯽﺘﺸﮐ ﺵﻭﺮﻓ"
+
+ PHI_convoys_for_guns: "ﮥﻟﺩﺎﺒﻣ ﯼﺍﺮﺑ [FROM.GetNameDef] ﺎﺑ ﯽﻧﺰﯾﺍﺭ\nﺡﻼﺳ ﺎﺑ ﻥﺎﻤﯾﺎﻫﻥﺍﻭﺭﺎﮐ"
+ PHI_convoys_for_trucks: "ﮥﻟﺩﺎﺒﻣ ﯼﺍﺮﺑ [FROM.GetNameDef] ﺎﺑ ﯽﻧﺰﯾﺍﺭ\nﻥﻮﯿﻣﺎﮐ ﺎﺑ ﻥﺎﻤﯾﺎﻫﻥﺍﻭﺭﺎﮐ"
+ PHI_convoys_for_artillery: "ﮥﻟﺩﺎﺒﻣ ﯼﺍﺮﺑ [FROM.GetNameDef] ﺎﺑ ﯽﻧﺰﯾﺍﺭ\nﻪﻧﺎﺨﭘﻮﺗ ﺎﺑ ﻥﺎﻤﯾﺎﻫﻥﺍﻭﺭﺎﮐ"
+ PHI_convoys_for_light_tanks: "ﮥﻟﺩﺎﺒﻣ ﯼﺍﺮﺑ [FROM.GetNameDef] ﺎﺑ ﯽﻧﺰﯾﺍﺭ\nﻩﺪﺷ ﺝﺭﺎﺧ ﻩﺩﺭ ﺯﺍ ﮏﺒﺳ ﯼﺎﻫﮏﻧﺎﺗ ﺎﺑ ﻥﺎﻤﯾﺎﻫﻥﺍﻭﺭﺎﮐ"
+ PHI_purchasing_weapons: "ﺵﻭﺮﻓ ﺩﺎﻬﻨﺸﯿﭘ ﻪﺑ ﺦﺳﺎﭘ ﺭﺎﻈﺘﻧﺍ ﺭﺩ"
+ PHI_trucks: "ﺎﻫﻥﻮﯿﻣﺎﮐ"
+
+ PHI_decision_cost_convoys_icon_small: "[?PHI_convoy_vars_small_cost] £GFX_topbar_convoys"
+ PHI_decision_cost_convoys_icon_small_blocked: "[?PHI.PHI_convoy_vars_small_cost|0R] £GFX_topbar_convoys"
+ PHI_decision_cost_convoys_icon_medium: "[?PHI_convoy_vars_medium_cost] £GFX_topbar_convoys"
+ PHI_decision_cost_convoys_icon_medium_blocked: "[?PHI_convoy_vars_medium_cost|0R] £GFX_topbar_convoys"
+ PHI_decision_cost_convoys_icon_large: "[?PHI_convoy_vars_large_cost] £GFX_topbar_convoys"
+ PHI_decision_cost_convoys_icon_large_blocked: "[?PHI_convoy_vars_large_cost|0R] £GFX_topbar_convoys"
+
+ PHI_decision_cost_convoys_icon_very_small: "15 £GFX_topbar_convoys"
+ PHI_decision_cost_convoys_icon_very_small_blocked: "§R15§! £GFX_topbar_convoys"
+
+ PHI_decision_cost_icon_train: "15 £GFX_train_texticon"
+ PHI_decision_cost_icon_train_blocked: "§R15§! £GFX_train_texticon"
+
+ PHI_decision_cost_icon_truck: "100 £GFX_unit_motorized_icon_small"
+ PHI_decision_cost_icon_truck_blocked: "§R100§! £GFX_unit_motorized_icon_small"
+
+ PHI_add_one_infra_point: "§Y$PHI_investment_plan_3$§Y ﻞﯿﻤﮑﺗ ﯼﺍﺮﺑ §!ﺖﺧﺎﺳﺮﯾﺯ ﺯﺎﯿﺘﻣﺍ§! ۱ ﻥﺩﻭﺰﻓﺍ\nﯽﻧﻮﻨﮐ ﺕﺍﺯﺎﯿﺘﻣﺍ: [?PHI_infrastructure_points]"
+ PHI_infrastructure_points_requirement_tt: "ﻖﯾﺮﻃ ﺯﺍ ﻩﺪﻣﺁ ﺖﺳﺩ ﻪﺑ §Yﺖﺧﺎﺳﺮﯾﺯ ﺯﺎﯿﺘﻣﺍ§! ۵ ﺪﻨﻣﺯﺎﯿﻧ\nﯽﻧﻮﻨﮐ ﺕﺍﺯﺎﯿﺘﻣﺍ ،ﺖﺳﺍ ﺮﯾﺯ ﺕﺎﻤﯿﻤﺼﺗ: [?PHI_infrastructure_points]"
+ PHI_infrastructure_points_requirement_tt_NOT: "ﺖﺳﺍ ﻩﺩﺭﻭﺎﯿﻧ ﺖﺳﺩ ﻪﺑ §Yﺖﺧﺎﺳﺮﯾﺯ ﺯﺎﯿﺘﻣﺍ§! ۵ ﺯﻮﻨﻫ"
+
+ ## American Intervention
+
+ PHI_american_intervention_icon_value: "[?PHI.PHI_american_intervention_icon_value|0H]§Y%§!"
+ PHI_american_intervention_icon_description: "ﺪﯾﺪﻬﺗ ﺢﻄﺳ: [?PHI.PHI_american_intervention_icon_value|0H]§Y%§!\n\nﻩﺎﮕﻧﺁ ،ﺪﺳﺮﺑ §R۱۰۰٪§! ﻪﺑ ﺭﺍﺪﻘﻣ ﻦﯾﺍ ﺮﮔﺍ\n،ﺪﺳﺮﺑ §G۰٪§Y ﻪﺑ ﺮﮔﺍ .ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﻪﻠﻤﺣ §![USA.GetNameDefCap]§!\nﻭ ﺪﻨﮑﻧ ﻪﻠﺧﺍﺪﻣ ﻪﮐ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻘﻓﺍﻮﻣ [USA.GetNameDef]\n.ﺪﻧﻮﺷﯽﻣ ﺝﺭﺎﺧ ﺱﺮﺘﺳﺩ ﺯﺍ ﺮﯾﺯ ﺕﺎﻣﺍﺪﻗﺍ"
+ PHI_american_intervention_change_value_small_decrease_tt: "§G-10%§Y ﻥﺍﺰﯿﻣ ﻪﺑ §![USA.GetNameDefCap] ﺪﯾﺪﻬﺗ ﺢﻄﺳ§! ﺮﯿﯿﻐﺗ"
+ PHI_american_intervention_change_value_medium_decrease_tt: "§G-15%§Y ﻥﺍﺰﯿﻣ ﻪﺑ §![USA.GetNameDefCap] ﺪﯾﺪﻬﺗ ﺢﻄﺳ§! ﺮﯿﯿﻐﺗ"
+ PHI_american_intervention_change_value_large_decrease_tt: "§G-25%§Y ﻥﺍﺰﯿﻣ ﻪﺑ §![USA.GetNameDefCap] ﺪﯾﺪﻬﺗ ﺢﻄﺳ§! ﺮﯿﯿﻐﺗ"
+ PHI_american_intervention_change_value_small_increase_tt: "§R۵٪§Y ﻥﺍﺰﯿﻣ ﻪﺑ §![USA.GetNameDefCap] ﺪﯾﺪﻬﺗ ﺢﻄﺳ§! ﺮﯿﯿﻐﺗ"
+ PHI_american_intervention_change_value_medium_increase_tt: "§R۱۰٪§Y ﻥﺍﺰﯿﻣ ﻪﺑ §![USA.GetNameDefCap] ﺪﯾﺪﻬﺗ ﺢﻄﺳ§! ﺮﯿﯿﻐﺗ"
+ PHI_american_intervention_change_value_large_increase_tt: "§R۱۵٪§Y ﻥﺍﺰﯿﻣ ﻪﺑ §![USA.GetNameDefCap] ﺪﯾﺪﻬﺗ ﺢﻄﺳ§! ﺮﯿﯿﻐﺗ"
+
+ PHI_america_declare_war: "ﺪﻨﮐ ﮓﻨﺟ ﻥﻼﻋﺍ ﺖﺳﺍ ﻦﮑﻤﻣ [USA.GetNameDefCap]"
+
+ PHI_american_intervention_category: "[USA.GetAdjective] ﮥﻠﺧﺍﺪﻣ ﺪﯾﺪﻬﺗ"
+ PHI_american_intervention_category_desc: "ﻩﺩﺍﺩ ﻝﻼﻘﺘﺳﺍ ﮤﺪﻋﻭ ﺎﻣ ﻪﺑ [USA.GetNameDef] ﻪﭼﺮﮔﺍ\nﺪﻨﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ﺩﻮﺧ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﻥﺁ ﺖﻟﻭﺩ ﺎﻣﺍ ،ﺖﺳﺍ\nﺭﺍﺮﻗ ﻪﮐ ﺖﺳﺍ ﯽﻧﻮﻧﺎﻗ ﺎﺑ ﺮﯾﺎﻐﻣ ﺎﻣ ﯼﺮﺒﻫﺭ ﺮﯿﯿﻐﺗ ﻪﮐ\nﯽﻟﺎﺣ ﺭﺩ ﺪﯾﺎﺑ ﺎﻣ .ﺩﺯﺎﺳ ﻖﻘﺤﻣ ﺍﺭ ﻝﻼﻘﺘﺳﺍ ﻦﯾﺍ ﺖﺳﺍ\n،ﻢﯿﺘﺴﻫ [USA.GetAdjective] ﺕﺭﺎﻈﻧ ﺖﺤﺗ ﺯﻮﻨﻫ ﻪﮐ\nﻪﻠﺧﺍﺪﻣ ﺯﺍ ﺎﺗ ﻢﯾﺮﯿﮕﺑ ﺶﯿﭘ ﺭﺩ ﯼﻭﺭﻪﻧﺎﯿﻣ\n.ﺩﻮﺷ ﯼﺮﯿﮔﻮﻠﺟ"
+ PHI_american_intervention_declare_war_mission: "ﺎﮑﯾﺮﻣﺁ ﺮﺒﺻ"
+ PHI_american_intervention_donate_us_senate: "ﮥﺘﯿﻤﮐ ﺭﺩ [USA.GetAdjective] ﻥﺍﺭﺍﺪﻤﺘﺳﺎﯿﺳ ﻪﺑ ﯽﻟﺎﻣ ﮏﻤﮐ\nﺎﻨﺳ ﯽﺟﺭﺎﺧ ﻂﺑﺍﻭﺭ"
+ PHI_american_intervention_ban_communist_paper: "ﯽﺘﺴﯿﻧﻮﻤﮐ ﮥﻣﺎﻧﺯﻭﺭ ﮏﯾ ﻒﯿﻗﻮﺗ"
+ PHI_american_intervention_forbid_advisor: "ﺖﺴﯿﻧﻮﻤﮐ ﺭﻭﺎﺸﻣ ﮏﯾ ﺪﯿﻌﺒﺗ"
+ PHI_american_intervention_host_training_exercise: "ﯽﺷﺯﻮﻣﺁ ﺶﯾﺎﻣﺯﺭ ﯽﻧﺎﺑﺰﯿﻣ"
+ PHI_american_intervention_invite_us_communists: "[USA.GetAdjective] ﯼﺎﻫﺖﺴﯿﻧﻮﻤﮐ ﺯﺍ ﺕﻮﻋﺩ"
+ PHI_american_intervention_nationalize_railways: "ﻦﻫﺁﻩﺍﺭ ﻥﺩﺮﮐ ﯽﻠﻣ"
+ PHI_american_intervention_nationalize_industries: "ﻊﯾﺎﻨﺻ ﻥﺩﺮﮐ ﯽﻠﻣ"
+ PHI_american_intervention_recognize_unions: "ﺎﻫﻪﯾﺩﺎﺤﺗﺍ ﻦﺘﺧﺎﻨﺷ ﺖﯿﻤﺳﺭﻪﺑ"
+ PHI_american_intervention_promise_bases: "ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﺎﮕﯾﺎﭘ ﻪﺑ ﯽﺳﺮﺘﺳﺩ ﻡﻭﺍﺪﺗ ﮤﺪﻋﻭ"
+ PHI_american_intervention_unlock_more_decisions_tt: "ﺶﻫﺎﮐ ﯼﺍﺮﺑ ﺍﺭ ﯼﺮﺘﺸﯿﺑ §Yﺕﺎﻤﯿﻤﺼﺗ§! ،ﺰﮐﺮﻤﺗ ﻦﯾﺍ ﻞﯿﻤﮑﺗ\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺯﺎﺑ §Yﺎﮑﯾﺮﻣﺁ ﮥﻠﺧﺍﺪﻣ§! ﺮﻄﺧ"
+
+ USA_execute_war_plan_brown: "ﯼﺍﻩﻮﻬﻗ ﯽﮕﻨﺟ ﺡﺮﻃ ﯼﺍﺮﺟﺍ"
+ PHI_defend_against_USA: "[USA.GetAdjective] ﮥﻠﺧﺍﺪﻣ ﻊﻓﺩ"
+
+ decision_cost_CP_25_army_exp_35: "£command_power  §Y25§!  £army_experience §Y35§!"
+ decision_cost_CP_25_army_exp_35_blocked: "£command_power  §R25§!  £army_experience §R35§!"
+ decision_cost_CP_25_army_exp_35_tooltip: "ﺖﺳﺍ §Y۳۵§Y £army_experience ﻭ §!۲۵§! £command_power ﻢﯿﻤﺼﺗ ﻦﯾﺍ ﺫﺎﺨﺗﺍ ﮥﻨﯾﺰﻫ"
+
+ PHI_sent_away: "[USA.GetAdjective] ﺭﺎﺸﻓ ﺖﺤﺗ ﻩﺪﺷﺪﯿﻌﺒﺗ"
+ PHI_american_intervention_is_over: "ﺪﻨﮑﻧ ﻪﻠﺧﺍﺪﻣ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﻘﻓﺍﻮﻣ [USA.GetNameDefCap]"
+ PHI_repeatable_except_delay: "ﺎﻬﻨﺗ §Yﺎﮑﯾﺮﻣﺁ ﺮﺒﺻ§! ﺎﻣﺍ ،ﺖﺳﺍ ﺭﺍﺮﮑﺗ ﻞﺑﺎﻗ ﻢﯿﻤﺼﺗ ﻦﯾﺍ\n.ﺪﺷ ﺪﻫﺍﻮﺧ ﺪﯾﺪﻤﺗ ﺖﺴﺨﻧ ﺭﺎﺑ ﺭﺩ"
+
+ # Coring islands
+ PHI_integration_category: "ﻡﺍﺭﺁ ﻭ ﺪﻨﻫ ﺱﻮﻧﺎﯿﻗﺍ ﺮﯾﺍﺰﺟ ﻡﺎﻏﺩﺍ"
+ PHI_integrate_conquests: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+
+ # Political category decisions
+ PHI_request_indefinite_stay_for_macarthur: "ﺭﻮﺗﺭﺁﮏﻣ ﺩﻭﺪﺤﻣﺎﻧ ﻥﺪﻧﺎﻣ ﺖﺳﺍﻮﺧﺭﺩ"
+ PHI_peace_with_philippines: "[PHI.GetNameDef] ﺎﺑ ﺪﯿﻔﺳ ﺢﻠﺻ ﺎﺑ ﺖﻘﻓﺍﻮﻣ"
+ PHI_request_macarthur_stay_tt: "ﺩﻮﺷﯽﻣ ﺮﺘﻤﮐ $USA_douglas_macarthur$ ﻥﺪﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻝﺎﻤﺘﺣﺍ"
+ PHI_recall_eisenhower: "[PHI.GetNameDef] ﺯﺍ $USA_dwight_d_eisenhower$ ﯽﻧﺍﻮﺧﺍﺮﻓ"
+ PHI_recall_macarthur: "[PHI.GetNameDef] ﺯﺍ $USA_douglas_macarthur$ ﯽﻧﺍﻮﺧﺍﺮﻓ"
+
+ # Alliance decisions
+ PHI_department_of_foreign_affairs_category: "$PHI_department_of_foreign_affairs$"
+ PHI_asia_treaty_faction: "ﯽﻗﺮﺷ ﺏﻮﻨﺟ ﯼﺎﯿﺳﺁ ﻥﺎﻤﯿﭘ ﻥﺎﻣﺯﺎﺳ"
+ PHI_create_faction: "$PHI_asia_treaty_faction$ ﺲﯿﺳﺄﺗ"
+ PHI_join_other_faction: "[FROM.GetFactionName] ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﺖﺳﺍﻮﺧﺭﺩ"
+ PHI_decrease_japanese_ideological_influence: "[JAP.GetAdjective] ﮏﯾﮊﻮﻟﻮﺋﺪﯾﺍ ﺫﻮﻔﻧ ﺶﻫﺎﮐ"
+
+ # Exile
+ PHI_government_in_exile_cat: "ﺪﯿﻌﺒﺗ ﺭﺩ ﺖﻟﻭﺩ ﺎﺑ ﯼﺭﺎﮑﻤﻫ"
+ PHI_request_equipment_tt: "ﺯﺍ ﺕﺍﺰﯿﻬﺠﺗ ﺖﺳﺍﻮﺧﺭﺩ§Y :ﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ ﻢﯿﻤﺼﺗ\n§! §Y[temp_host.GetName]§!"
+ PHI_share_military_experience_tt: "§Y ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﺎﮔﺪﯾﺩ ﻝﺩﺎﺒﺗ§! :ﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ ﻢﯿﻤﺼﺗ\n§Y[temp_host.GetName] ﺎﺑ§!"
+
+ PHI_request_equipment: "[?host.GetName] ﺯﺍ ﺕﺍﺰﯿﻬﺠﺗ ﺖﺳﺍﻮﺧﺭﺩ"
+ PHI_share_military_experience: "[?host.GetName] ﺎﺑ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﺎﮔﺪﯾﺩ ﻝﺩﺎﺒﺗ"
+
+ # Economic investment plans
+ PHI_investment_plan_1: "ﺖﺧﺎﺳﺮﯾﺯ ﮥﻌﺳﻮﺗ :۱ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺡﺮﻃ"
+ PHI_investment_plan_2: "ﺪﯾﺪﺟ ﯼﺭﺎﺠﺗ ﻂﺑﺍﻭﺭ ﯼﺭﺍﺮﻗﺮﺑ :۲ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺡﺮﻃ"
+ PHI_investment_plan_3: "ﯽﺘﻌﻨﺻ ﯼﺭﻭﻩﺮﻬﺑ ﺶﯾﺍﺰﻓﺍ :۳ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ ﺡﺮﻃ"
+ PHI_investment_plan_1_tt: "ﯼﺎﻫﺵﺍﺩﺎﭘ ﻦﯿﻨﭽﻤﻫ ﻭ §Y$industrial_complex$§! ۲ ،ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ ﻪﮐ\nﻦﯾﺍ ﯽﻃ ﻪﮐ ﯽﺘﻟﺎﯾﺍ ﺮﻫ ﺭﺩ ﺍﺭ ﺯﺎﺳﻭﺖﺧﺎﺳ ﻭ ﻊﺑﺎﻨﻣ\n،ﺪﺷﺎﺑ ﻩﺪﺷ ﻞﺼﺘﻣ ﻥﺁ ﺭﺩ ﯼﺪﯾﺪﺟ ﻦﻫﺁﻩﺍﺭ ﻁﻮﻄﺧ ﺡﺮﻃ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺎﻄﻋﺍ"
+ PHI_investment_plan_2_tt: "ﯼﺎﻫﺵﺍﺩﺎﭘ ﻭ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺗﺭﻮﺻ ﺭﺩ\nﺕﺭﺪﻗ ۳ ﻢﮐﺖﺳﺩ ﺎﺑ ﻪﮐ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺎﻄﻋﺍ ﯼﺮﺘﻬﺑ\nﮏﯾ ،ﻢﯿﻨﮐ ﺭﺍﺮﻗﺮﺑ ﯽﺑﻮﺧ ﯼﺭﺎﺠﺗ ﻂﺑﺍﻭﺭ ﯼﺍﻪﻘﻄﻨﻣ\nﯼﺍﺮﺟﺍ ﻝﻮﻃ ﺭﺩ ﻭ ﻢﯿﻨﮐ ﻝﺮﺘﻨﮐ ﺍﺭ ۶ ﺢﻄﺳ §Y$naval_base$§!\nﻢﯿﺷﺎﺑ ﻪﺘﺧﺎﺳ ﺪﯾﺪﺟ §Y$dockyard$§! ۱ ﻞﻗﺍﺪﺣ ﺡﺮﻃ"
+ PHI_investment_plan_3_tt: "ﯼﺎﻫﺵﺍﺩﺎﭘ ﻭ ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺗﺭﻮﺻ ﺭﺩ\nﻭ [1027.GetName] ﺭﺩ ﻪﮐ ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺎﻄﻋﺍ ﯼﺮﺘﻬﺑ\nﯼﺍﺮﺟﺍ ﻝﻮﻃ ﺭﺩ ﻭ ﻢﯿﻨﮐ ﺙﺍﺪﺣﺍ ﺖﺧﺎﺳﺮﯾﺯ [624.GetName]\nﯼﺍﺮﺑ ﺍﺭ ﯽﯾﺎﻫﻥﺍﻭﺭﺎﮐ ﻭ ﺎﻫﻥﻮﯿﻣﺎﮐ ،ﺎﻫﺭﺎﻄﻗ ،ﺡﺮﻃ\n.ﻢﯿﯾﺎﻤﻧ ﻑﺮﺻ ﻥﺎﻤﯾﺎﻫﺖﺧﺎﺳﺮﯾﺯ ﺮﺘﺸﯿﺑ ﺩﻮﺒﻬﺑ"
+ PHI_every_state_with_new_railway_connection: "ﯼﺪﯾﺪﺟ ﻦﻫﺁﻩﺍﺭ ﻝﺎﺼﺗﺍ ﻪﮐ ﯽﺘﯿﮑﻟﺎﻣ ﺖﺤﺗ ﺖﻟﺎﯾﺍ ﺮﻫ\n:ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺮﮕﯾﺩ ﯽﺘﻟﺎﯾﺍ ﺎﺑ"
+ PHI_has_built_at_least_one_dockyard: "ﺪﺷﺎﺑ ﻪﺘﺧﺎﺳ $dockyard$ ﮏﯾ ﻢﮐﺖﺳﺩ"
+ PHI_has_built_at_least_one_infrastructure: "ﺪﺷﺎﺑ ﻪﺘﺧﺎﺳ $infrastructure$ ﮏﯾ ﻢﮐﺖﺳﺩ"
+ PHI_has_built_or_purchased_x_convoys: "ﻪﺑ ﺪﯾﺮﺧ ﺎﯾ ﺖﺧﺎﺳ ﻖﯾﺮﻃ ﺯﺍ ﺍﺭ ﺎﻫﻥﺍﻭﺭﺎﮐ ﻥﺎﮔﻭﺎﻧ\n.ﺪﺷﺎﺑ ﻩﺩﺍﺩ ﺵﺮﺘﺴﮔ [?PHI_convoys_investment_goal]"
+ PHI_establish_reserve_transport_fleet: "ﻩﺮﯿﺧﺫ ﯼﺮﺑﺍﺮﺗ ﻥﺎﮔﻭﺎﻧ ﻞﯿﮑﺸﺗ"
+ PHI_establish_new_train_connections: "ﻦﻫﺁﻩﺍﺭ ﺪﯾﺪﺟ ﯽﻋﺮﻓ ﻁﻮﻄﺧ ﺙﺍﺪﺣﺍ"
+ PHI_inspect_road_network: "ﯼﺍﻩﺩﺎﺟ ﮥﮑﺒﺷ ﯽﺳﺭﺯﺎﺑ"
+
+ # Formable
+ form_maphilindo_category: "ﯽﯾﻻﺎﻣ ﻥﺎﻣﺩﺮﻣ ﻦﺘﺧﺎﺳ ﺪﺤﺘﻣ"
+ form_maphilindo_category_desc: "ﯼﺰﻟﺎﻣ ﻭ ﯼﺰﻧﻭﺪﻧﺍ ﻡﺩﺮﻣ ﺎﺑ ﺎﻣ ﯽﻣﻮﻗ ﯼﺎﻫﺪﻧﻮﯿﭘ ﻪﭼﺮﮔ\nﺎﻣﺍ ،ﺖﺴﯿﻧ ﻢﮑﺤﻣ ﺭﻮﺸﮐ ﻭﺩ ﻥﺁ ﻥﺎﯿﻣ ﺪﻧﻮﯿﭘ ﮤﺯﺍﺪﻧﺍ ﻪﺑ\nﯼﺎﻫﺕﺭﺪﻗ ﻂﺳﻮﺗ ﯽﻧﻮﻨﮐ ﯼﺎﻫﺯﺮﻣ ﻪﮐ ﺩﺮﮐ ﻥﺎﻋﺫﺍ ﺪﯾﺎﺑ\nﺮﮕﯾﺪﮑﯾ ﺭﺎﻨﮐ ﺭﺩ ﺎﻬﻨﺗ ﻭ ﺪﻧﺍﻩﺪﺷ ﻢﯿﺳﺮﺗ ﯼﺭﺎﻤﻌﺘﺳﺍ\nﺮﺑﺍﺮﺑ ﺭﺩ ﯼﺩﺮﺒﻫﺍﺭ ﻭ ﻢﻬﻣ ﮥﻘﻄﻨﻣ ﻦﯾﺍ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ\n.ﻢﯿﻨﮐ ﺖﻈﻓﺎﺤﻣ ﻥﺎﮕﻧﺎﮕﯿﺑ ﺫﻮﻔﻧ"
+ form_maphilindo: "ﻭﺪﻨﯿﻠﯿﻓﺎﻣ ﻞﯿﮑﺸﺗ"
+ form_maphilindo_philippines_required_states_tt: "ﺖﺳﺩ ﺭﺩ ﺍﺭ §Yﻦﯿﭙﯿﻠﯿﻓ§! ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ﻝﺮﺘﻨﮐ\n.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ"
+ integrate_siam: "[SIA.GetNonIdeologyName] ﻡﺎﻏﺩﺍ"
+ integrate_indochina: "ﻦﯿﭼﻭﺪﻨﻫ ﻡﺎﻏﺩﺍ"
+ integrate_burma: "[BRM.GetNonIdeologyName] ﻡﺎﻏﺩﺍ"
+
+
+ PHI_relations_with_spanish_america: "ﺭﺎﺒﺗﯽﯾﺎﯿﻧﺎﭙﺳﺍ ﯼﺎﻫﺖﻠﻣ ﺎﺑ ﻂﺑﺍﻭﺭ"
+ PHI_relations_with_spanish_america_desc: "ﻭ ﺎﯿﻧﺎﭙﺳﺍ ﺎﺑ ﺎﻣ ﯽﮕﻨﻫﺮﻓ ﻭ ﯽﻧﺎﺑﺯ ﯼﺎﻫﺪﻧﻮﯿﭘ\nﺎﺑ ﯼﺭﺎﮑﻤﻫ ﯼﺭﺍﺮﻗﺮﺑ ﯼﺍﺮﺑ ﯽﻠﭘ ،ﻥﺁ ﻖﺑﺎﺳ ﺕﺍﺮﻤﻌﺘﺴﻣ\nﯽﻄﯾﺍﺮﺷ ﺭﺩ ﻩﮋﯾﻭﻪﺑ ،ﺩﻭﺭﯽﻣ ﺭﺎﻤﺷ ﻪﺑ ﺎﻫﺖﻠﻣ ﻦﯾﺍ\n.ﺖﺳﺍ ﻝﻮﻓﺍ ﻪﺑ ﻭﺭ [USA.GetAdjective] ﺫﻮﻔﻧ ﻪﮐ"
+ PHI_propose_treaty_of_mutual_assistance: "[FROM.GetNameDef] ﻪﺑ ﻞﺑﺎﻘﺘﻣ ﮏﻤﮐ ﻥﺎﻤﯿﭘ ﺩﺎﻬﻨﺸﯿﭘ"
+ PHI_propose_unification: "[FROM.GetNameDef] ﺎﺑ ﺩﺎﺤﺗﺍ ﺩﺎﻬﻨﺸﯿﭘ"
+ PHI_awaiting_response: "ﺖﺳﺍ ﺦﺳﺎﭘ ﺭﺎﻈﺘﻧﺍ ﺭﺩ"
+ PHI_force_unification: "ﻥﺍﻮﻨﻋ ﻪﺑ [FROM.GetNonIdeologyName] ﺮﺑ ﺖﯿﮑﻟﺎﻣ ﯼﺎﻋﺩﺍ\n[ROOT.GetAdjective] ﻭﺮﻤﻠﻗ"
+ PHI_force_unification_tt: "§Y$PHI_hispanic_empire_tag$§! ﻪﺑ ﺰﯿﻣﺁﺖﻤﻟﺎﺴﻣ ﺩﺎﺤﺗﺍ ﻖﯾﺮﻃ ﺯﺍ\nﺪﺷﺎﺑ ﻩﺪﺷ ﻞﯾﺪﺒﺗ"
+ SPR_has_eliminated_guerrillas_tt: "ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺭﺩ ﺍﺭ ﺎﻫﮏﯾﺮﭼ ﻡﺎﻤﺗ [SPR.GetNameDef]\nﺖﺳﺍ ﻩﺩﺮﮐ ﺩﻮﺑﺎﻧ"
+
+ ############
+ # WARLORDS #
+ ############
+
+ CHI_war_in_sinkiang: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﮓﻨﺟ"
+ CHI_war_in_sinkiang_desc: "ﺮﺑ ﺢﻠﺻ ﻞﯿﻤﺤﺗ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﻥﺎﺘﺳﺍ ﺭﺩ ﮓﻨﺟ ﺯﺎﻏﺁ ﺎﺑ\nﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﻭ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﯼﻮﺳ ﺯﺍ ﻪﻘﻄﻨﻣ\nﺎﻣ ﯼﺯﻭﺮﯿﭘ ﺮﺑ ﺎﻨﺑ ﺮﮔﺍ .ﺖﺳﺍ ﻥﺎﻣﺯ ﮥﻠﺌﺴﻣ ًﺎﻓﺮﺻ\n.ﻢﯿﻧﺰﺑ ﻪﺑﺮﺿ ﻪﻧﺎﻌﻃﺎﻗ ﻭ ﻊﯾﺮﺳ ﺪﯾﺎﺑ ،ﺪﺷﺎﺑ"
+ SIK_war_halting: "ﮓﻨﺟ ﺎﺑ ﻩﺪﻨﯾﺍﺰﻓ ﺖﻔﻟﺎﺨﻣ"
+ SIK_stalemate_tt: "ﻊﺿﺍﻮﻣ ﻪﺑ ﺎﻫﻭﺮﯿﻧ ﻭ ﺪﯿﻣﺎﺠﻧﺍ ﺪﻫﺍﻮﺧ ﺖﺴﺑﻦﺑ ﻪﺑ ﮓﻨﺟ\nﺖﺸﮔ ﺪﻨﻫﺍﻮﺧﺯﺎﺑ ﺩﻮﺧ ﮥﯿﻟﻭﺍ"
+ KHM_holding_out: "ﯼﺭﺍﺪﯾﺎﭘ"
+ KHM_survival_tt: "ﺩﻮﮐﺭ ﺭﺎﭼﺩ ﮓﻨﺟ ،ﻢﯿﻨﮐ ﺖﻣﻭﺎﻘﻣ ﻝﺎﺳ ﮏﯾ ﺕﺪﻣ ﻪﺑ ﺮﮔﺍ\nﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺎﻣ ﺖﯿﻌﻗﻮﻣ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ\nﺪﻧﺎﻣﯽﻣ ﺎﺟﺮﺑﺎﭘ"
+ SIC_xikang_offensive: "ﮓﻧﺎﮑﯿﺷ ﻢﺟﺎﻬﺗ"
+ SIC_xikang_offensive_desc: "،ﺯﺮﻣ ﺩﺍﺪﺘﻣﺍ ﺭﺩ ﺩﺪﻌﺘﻣ ﮤﺪﻨﮐﺍﺮﭘ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ ﺯﺍ ﺲﭘ\nﻦﺘﺧﺎﺳ ﺪﺤﺘﻣ ﯽﭘ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﻩﺩﺮﮐ ﻡﻼﻋﺍ ﯼﻮﻬﻧﻭ ﻮﯿﻟ\nﺎﺑ .ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺶﯾﻮﺧ ﺖﯿﻤﮐﺎﺣ ﯼﺍﻮﻟ ﺮﯾﺯ ﮓﻧﺎﮑﯿﺷ ﻡﺎﻤﺗ\nﻦﮑﻤﻣ ﯼﺮﻣﺍ ﻦﯿﻨﭼ ﺎﯾﺁ ﻪﮐ ﺖﺴﯿﻧ ﺺﺨﺸﻣ ﺯﻮﻨﻫ ،ﻝﺎﺣ ﻦﯾﺍ\n.ﺮﯿﺧ ﺎﯾ ﺩﻮﺑ ﺪﻫﺍﻮﺧ"
+ SIC_push_into_xikang: "ﮓﻧﺎﮑﯿﺷ ﺭﺩ ﺮﺘﺸﯿﺑ ﯼﻭﺮﺸﯿﭘ"
+ SIC_push_into_xikang_mission: "ﮓﻧﺎﮑﯿﺷ ﺮﺳ ﺮﺑ ﺩﺮﺒﻧ"
+
+ CHI_tsr_power_struggle_cat: "ﻦﯿﭼ ﺭﺩ ﺕﺭﺪﻗ ﺶﮑﻤﺸﮐ"
+ CHI_tsr_power_struggle_cat_desc: ".ﺖﺳﺍ ﻪﺘﻓﺮﮔﺭﺩ ﻦﯿﭼ ﯽﺳﺎﯿﺳ ﻝﺮﺘﻨﮐ ﺮﺳ ﺮﺑ ﯽﺸﮑﻤﺸﮐ\nﻭ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﺖﯾﺎﻤﺣ ﺪﯾﺎﺑ ،ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﻥﺪﯿﺳﺭ ﯼﺍﺮﺑ\n.ﻢﯿﻨﮐ ﺐﻠﺟ ﺍﺭ ﺏﺰﺣ ﻥﻭﺭﺩ"
+ CHI_seek_party_support: "ﺏﺰﺣ ﺖﯾﺎﻤﺣ ﺐﻠﺟ"
+ CHI_seek_party_support_tt: "§R۲۵§! ﮤﺯﺍﺪﻧﺍ ﻪﺑ ﺍﺭ ﻢﯿﻤﺼﺗ ﻦﯾﺍ ﺫﺎﺨﺗﺍ ﮥﻨﯾﺰﻫ\nﺪﻫﺩﯽﻣ ﺶﯾﺍﺰﻓﺍ"
+ CHI_tsr_seek_warlord_support: "[FROM.GetLeader] ﺖﯾﺎﻤﺣ ﺐﻠﺟ"
+ TSR_pay_for_support_from_warlord_PP: "[FROM.GetLeader] ﺯﺍ ﺖﯾﺎﻤﺣ ﺪﯾﺮﺧ"
+ TSR_pay_for_support_from_warlord_manpower: "[FROM.GetLeader] ﻪﺑ ﻭﺮﯿﻧ ﻡﺍﺰﻋﺍ"
+ TSR_pay_for_support_from_warlord_equipment: "[FROM.GetLeader] ﻪﺑ ﺡﻼﺳ ﻝﺎﺳﺭﺍ"
+ TSR_warlord_supports_us: "ﻦﯿﭼ ﺭﺩ ﺕﺭﺪﻗ ﺶﮑﻤﺸﮐ ﺭﺩ ﺎﻣ ﺯﺍ [FROM.GetNameDefCap]\nﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﯾﺎﻤﺣ"
+ CHI_tsr_take_national_leadership: "ﯽﻠﻣ ﯼﺮﺒﻫﺭ ﻦﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ"
+ CHI_warlord_propaganda_army: "ﺶﺗﺭﺍ ﯼﺎﻫﯼﺪﻨﻤﻧﺍﻮﺗ ﺶﯾﺎﻤﻧ"
+ CHI_warlord_propaganda_air: "ﻞﻘﺘﺴﻣ ﯽﯾﺍﻮﻫ ﯼﻭﺮﯿﻧ ﮏﯾ"
+ CHI_warlord_propaganda_navy: "ﺪﯾﺪﺟ ﯽﯾﺎﯾﺭﺩ ﯼﻭﺮﯿﻧ ﮏﯾ"
+ CHI_warlord_propaganda_stable: "ﺕﺎﺒﺛ ﺶﯾﺎﻤﻧ"
+ CHI_army_reform_tt: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﺶﺗﺭﺍ ﺕﺎﺣﻼﺻﺍ"
+ 
+ MAN_release_bandits_2: "ﻥﺎﻧﺰﻫﺍﺭ ﯼﺎﻫﺶﺗﺭﺍ ﻝﻼﺤﻧﺍ"
+ MAN_coring_decisions: "ﻪﺘﻓﺭﺖﺳﺩﺯﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺩﺪﺠﻣ ﻡﺎﻏﺩﺍ"
+ MAN_coring_outer_manchuria_states: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+ MAN_coring_mongolia_tuva: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+ MAN_coring_tibet: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+ MAN_coring_democratic: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+ MAN_coring_state_in_progress_flag: "ﺖﺳﺍ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻡﺎﻏﺩﺍ ﻝﺎﺣ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+ claim_outer_manchuria_tt: "ﺭﺩ ﺎﻋﺩﺍ ﺩﺭﻮﻣ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻏﺩﺍ ﻪﺑ ﻁﻮﺑﺮﻣ ﺕﺎﻤﯿﻤﺼﺗ\nﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ §Yﯽﻧﻭﺮﯿﺑ ﯼﺭﻮﭽﻨﻣ§!"
+ MAN_state_shintoism_decisions: "ﯽﺘﻟﻭﺩ ﯼﻮﺘﻨﯿﺷ"
+ MAN_state_shintoism_decisions_desc: "ﺯﻮﻨﻫ ،ﻥﺎﻣﺭﻮﺸﮐ ﻪﺑ ﻦﭘﺍﮊ ﺯﺍ ﻮﺘﻨﯿﺷ ﻦﯿﯾﺁ ﺩﻭﺭﻭ ﺎﺑ\nﯽﻤﮐ ﺎﺑ ﺎﻣﺍ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻥﺁ ﻥﻮﻣﺍﺮﯿﭘ ﯽﯾﺎﻫﯽﻧﺍﺮﮕﻧ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻮﺴﻤﻫ ﺪﯾﺩﺮﺗﯽﺑ ﯽﻣﻮﺑ ﻡﺩﺮﻣ ،ﯼﺯﺎﺳﺪﻋﺎﻘﺘﻣ\nﻦﯿﻣﺯﺮﺳ ﺭﺩ ﻩﺪﺷﻩﺩﻮﻣﺯﺁ ﯼﺎﻫﺵﻭﺭ ﯼﺮﯿﮔﺭﺎﮐﻪﺑ ﺎﺑ\nﺖﯾﻮﻘﺗ ﯼﺍﺮﺑ ﺖﺻﺮﻓ ﻦﯾﺍ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻦﭘﺍﮊ ﯼﺭﺩﺎﻣ\nﯼﺎﻘﺗﺭﺍ ،ﻪﺠﯿﺘﻧ ﺭﺩ ﻭ ﻥﺎﻤﯾﺎﯾﺎﻋﺭ ﺮﺑ ﺭﻮﺗﺍﺮﭙﻣﺍ ﺫﻮﻔﻧ\n.ﻢﯾﺮﺒﺑ ﻩﺮﻬﺑ ﻥﺎﻣﯽﻠﺧﺍﺩ ﺕﺎﺒﺛ"
+ MAN_import_imperial_way_buddhism_decision: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺍﺭ ﻢﺴﯾﺩﻮﺑ ﻥﺩﺮﮐ ﺩﺭﺍﻭ"
+ MAN_one_people_united_under_shinto_decision: "ﻮﺘﻨﯿﺷ ﯼﺍﻮﻟ ﺮﯾﺯ ﺪﺤﺘﻣ ﺖﻠﻣ ﮏﯾ"
+ MAN_incoporate_manchu_nationalism_decision: "ﻮﭽﻨﻣ ﯽﯾﺍﺮﮔﯽﻠﻣ ﻡﺎﻏﺩﺍ"
+ MAN_state_shinto_in_education_decision: "ﺵﺯﻮﻣﺁ ﺭﺩ ﯽﺘﻟﻭﺩ ﯼﻮﺘﻨﯿﺷ"
+ MAN_recruit_bandits_2_north: "ﯽﻟﺎﻤﺷ ﻥﺎﻧﺰﻫﺍﺭ ﺏﺬﺟ"
+ MAN_recruit_bandits_2_west: "ﯽﺑﺮﻏ ﻥﺎﻧﺰﻫﺍﺭ ﺏﺬﺟ"
+ MAN_recruit_bandits_2_east: "ﯽﻗﺮﺷ ﻥﺎﻧﺰﻫﺍﺭ ﺏﺬﺟ"
+ MAN_recruit_bandits_2_generic: "ﻦﯾﺮﮐ ﻥﺎﻧﺰﻫﺍﺭ ﺏﺬﺟ"
+ MAN_march_on_beijing_decisions: "ﻦﮑﭘ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_march_on_hebei_chahar: "ﺭﺎﻫﺎﭼ-ﯽﺌﺒﻫ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_march_on_hebei_chahar_mission: "ﺭﺎﻫﺎﭼ-ﯽﺌﺒﻫ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_march_on_beijing: "ﻦﮑﭘ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_march_on_beijing_mission: "ﻦﮑﭘ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_march_on_hebei: "ﯽﺌﺒﻫ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_march_on_hebei_mission: "ﯽﺌﺒﻫ ﯼﻮﺳ ﻪﺑ ﯼﻭﺮﺸﯿﭘ"
+ MAN_establish_the_erdaojiang_special_steel_experimental_plant: "ﮓﻧﺎﯿﺟﻮﺋﺍﺩﺭﺍ ﮤﮋﯾﻭ ﺩﻻﻮﻓ ﯽﺸﯾﺎﻣﺯﺁ ﮥﻧﺎﺧﺭﺎﮐ ﺲﯿﺳﺄﺗ"
+ CHI_overlordship_over_indochina_tsr: "ﻦﯿﭼﻭﺪﻨﻫ ﺮﺑ ﯽﯾﺍﻭﺮﻧﺎﻣﺮﻓ"
+ CHI_overlordship_over_indochina_tsr_desc: "ﻥﻭﺮﯿﺑ ﻦﯿﭼﻭﺪﻨﻫ ﺯﺍ ﺍﺭ ﻥﺍﺮﮔﺭﺎﻤﻌﺘﺳﺍ ﻪﮐﻥﺁ ﺾﺤﻣ ﻪﺑ\nﺰﯿﻣ ﯼﺎﭘ ﺍﺭ ﺎﻫﻥﺁ ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺭﺩﺎﻗ ،ﻢﯿﻧﺍﺮﺑ\n.ﻢﯿﻧﺎﺸﮑﺑ ﻩﺮﮐﺍﺬﻣ"
+ CHI_free_indochina_tsr: "ﻦﯿﭼﻭﺪﻨﻫ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ CHI_coring_state_in_progress_flag: "ﺖﺳﺍ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻡﺎﻏﺩﺍ ﻝﺎﺣ ﺭﺩ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ "
+ CHI_warlord_core_territories: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+ CHI_warlord_core_manchuria: "[FROM.GetName] ﻡﺎﻏﺩﺍ"
+ MAN_china_matters: "ﻦﯿﭼ ﺭﻮﻣﺍ"
+ MAN_request_full_control_over_china: "ﻦﯿﭼ ﺮﺑ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ ﺖﺳﺍﻮﺧﺭﺩ"
+ MAN_yong_ying_category: "ﮓﻨﯿﯾﮓﻧﻮﯾ"
+ MAN_yong_ying_category_desc: "ﺯﺍ ﯽﻠﮑﺷ ،ﻥﺍﺭﻭﻻﺩ ﯼﺎﻫﻩﺎﮔﻭﺩﺭﺍ ﺎﯾ «ﮓﻨﯿﯾﮓﻧﻮﯾ»\nﺭﺎﮐ ﻪﺑ ﮓﻨﯿﭼ ﮤﺭﻭﺩ ﺭﺩ ﻪﮐ ﺪﻧﺩﻮﺑ ﯽﻣﺎﻈﻧﻪﺒﺷ ﯼﺎﻫﻭﺮﯿﻧ\nﺯﺍ ﻪﮐ ﺪﻧﺩﻮﺑ ﯽﻧﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻥﺁ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﺪﻨﺘﻓﺭﯽﻣ\nﺎﻫﻥﺁ .ﺪﻧﺪﺷﯽﻣ ﻪﺘﻓﺮﮔ ﺖﻣﺪﺧ ﻪﺑ ﯽﻠﺤﻣ ﺖﯿﻌﻤﺟ ﻥﺎﯿﻣ\nﻞﺤﻣ ﺯﺍ ،ﺪﻨﺷﺎﺑ ﯽﻤﺋﺍﺩ ﺶﺗﺭﺍ ﺯﺍ ﯽﺸﺨﺑ ﻪﮐﻥﺁ ﯼﺎﺟ ﻪﺑ\nﻑﺪﻫ ﺎﺑ ﺐﻠﻏﺍ ﻭ ﺪﻧﺪﺷﯽﻣ ﯽﻟﺎﻣ ﻦﯿﻣﺄﺗ ﯽﻣﻮﻤﻋ ﮥﺟﺩﻮﺑ\nﺎﻣ .ﺪﻧﺩﺮﮐﯽﻣ ﺖﻣﺪﺧ ﻞﻘﺘﺴﻣ ﺭﻮﻃﻪﺑ ،ﺩﻮﺧ ﺯﺍ ﻉﺎﻓﺩ\nﺭﺩ ﺎﺗ ﻢﯿﻨﮐ ﻞﯿﻤﮑﺗ ﺍﺭ ﻪﻧﺎﻣﺎﺳ ﻦﯾﺍ ﺎﺗ ﻢﯿﺷﻮﮑﺑ ﺪﯾﺎﺑ\nﻥﺁ ﺯﺍ ﺪﻣﺁﺭﺎﮐ ﯽﻠﮑﺷ ﻪﺑ ﻭﺭﺶﯿﭘ ﯼﺎﻫﮓﻨﺟ\n.ﻢﯾﺮﺒﺑ ﻩﺮﻬﺑ"
+ MAN_expand_yong_ying_recruitment: "ﮓﻨﯿﯾﮓﻧﻮﯾ ﯼﻭﺮﯿﻧ ﺏﺬﺟ ﺵﺮﺘﺴﮔ"
+ MAN_raise_the_yong_ying: "ﮓﻨﯿﯾﮓﻧﻮﯾ ﯽﻧﺍﻮﺧﺍﺮﻓ"
+ MAN_demobilize_the_yong_ying: "ﮓﻨﯿﯾﮓﻧﻮﯾ ﺺﯿﺧﺮﺗ"
+ MAN_raise_yong_yingu_active: "ﺪﻧﺍﻩﺪﺷ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ "
+ CHI_the_lingguang_incident_cat: "ﮓﻧﺍﻮﮔﮓﻧﺎﯿﻟ ﮥﺛﺩﺎﺣ"
+ CHI_the_lingguang_incident_cat_desc: "ﯽﺷﺎﻧ ﻢﻫ ﻪﮐ—ﺰﯿﻣﺁﮏﯾﺮﺤﺗ ﺕﺎﻣﺍﺪﻗﺍ ﻪﺘﺷﺭ ﮏﯾ ﯽﭘ ﺭﺩ\nﺩﻮﺑ ﺏﻮﻨﺟ ﺮﺑ ﺕﺭﺪﻗ ﻝﺎﻤﻋﺍ ﯼﺍﺮﺑ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﺵﻼﺗ ﺯﺍ\nﯽﻗﺮﺷ ﺏﻮﻨﺟ ﻥﺎﺘﺳﺍ ﻭﺩ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻋﺩﺍ ﺯﺍ ﯽﺷﺎﻧ ﻢﻫ ﻭ\nﺫﺎﺨﺗﺍ ﺮﺑ ﺎﻫﻥﺁ ﺭﺍﺮﺻﺍ ﻭ ﯽﺷﮓﻧﺍﻮﮔ ﻭ ﮓﻧﻭﺩﮓﻧﺍﻮﮔ\nﺖﯿﻌﺿﻭ ﻦﯾﺍ—ﻦﭘﺍﮊ ﺮﺑﺍﺮﺑ ﺭﺩ ﺮﺗﻪﻧﺎﺘﺨﺳﺮﺳ ﯼﺩﺮﮑﯾﻭﺭ\n.ﺖﺳﺍ ﻩﺪﺷ ﻞﯾﺪﺒﺗ ﺭﺎﯿﻋﻡﺎﻤﺗ ﯽﻧﺍﺮﺤﺑ ﻪﺑ ﻥﻮﻨﮐﺍ"
+ CHI_intervene_in_guangdong: "ﮓﻧﻭﺩﮓﻧﺍﻮﮔ ﺭﺩ ﻪﻠﺧﺍﺪﻣ"
+ GDC_restore_order: "ﻢﻈﻧ ﯼﺭﺍﺮﻗﺮﺑ"
+ CHI_growing_impatience: "ﻩﺪﻨﯾﺍﺰﻓ ﯽﺑﺎﺗﯽﺑ"
+ GXC_fortify_our_borders: "ﻥﺎﻤﯾﺎﻫﺯﺮﻣ ﻪﺑ ﯽﺸﺨﺑﻡﺎﮑﺤﺘﺳﺍ"
+ GXC_anti_japanese_demonstration: "ﯽﻨﭘﺍﮊﺪﺿ ﺕﺍﺮﻫﺎﻈﺗ"
+ GXC_persuade_the_warlords: "ﻥﺍﺭﻻﺎﺳﮓﻨﺟ ﻦﺘﺧﺎﺳ ﺪﻋﺎﻘﺘﻣ"
+ GXC_further_negotiation: "ﺮﺘﺸﯿﺑ ﺕﺍﺮﮐﺍﺬﻣ"
+ GXC_fortify_the_border: "ﺩﺮﮐ ﻢﮑﺤﺘﺴﻣ ﺍﺭ ﺯﺮﻣ "
+ GXC_sent_out_the_japanese: "ﺩﺮﮐ ﺝﺍﺮﺧﺍ ﺍﺭ ﺎﻫﯽﻨﭘﺍﮊ "
+ GXC_persuaded_warlords: "ﺩﺮﮐ ﺪﻋﺎﻘﺘﻣ ﺍﺭ ﻥﺍﺭﻻﺎﺳﮓﻨﺟ "
+ GXC_negotiated_with_chiang: "ﺩﺮﮐ ﻩﺮﮐﺍﺬﻣ ﮏﺷﯼﺎﮐ ﮓﻧﺎﯿﭼ ﺎﺑ "
+ SND_unclear_loyalties_cat: "ﺩﻮﺟﻮﻓ ﻥﺎﻫ ﯽﺒﻠﻃﺖﺻﺮﻓ"
+ SND_show_support_for_government: "ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﺯﺍ ﺖﯾﺎﻤﺣ ﻡﻼﻋﺍ"
+ SND_expel_japanese: "ﯽﻨﭘﺍﮊ ﻥﺍﺭﺎﺸﺘﺴﻣ ﺝﺍﺮﺧﺍ"
+ SND_army_integration: "ﺶﺗﺭﺍ ﻡﺎﻏﺩﺍ"
+ SND_han_fuju_stays: "ﺩﻮﺟﻮﻓ ﻥﺎﻫ ﻥﺪﻧﺎﻣ"
+ han_will_flee_if_not_removed_tt: "§R ﻦﭘﺍﮊ ﻂﺳﻮﺗ ﻥﺎﻨﯿﺟ ﻑﺮﺼﺗ ﻥﺎﻣﺯ ﺎﺗ ﺩﺭﻮﻣ ﻦﯾﺍ ﺮﮔﺍ§!\nﺪﻫﺍﻮﺧ ﺎﻫﺭ ﺍﺭ ﺩﻮﺧ ﻥﺎﺘﺳﺍ ﺩﻮﺟﻮﻓ ﻥﺎﻫ ،ﺩﻮﺸﻧ ﻞﯿﻤﮑﺗ§R\n§Rﺩﺮﮐ§! §!"
+ SND_swear_fealty_to_the_emperor: "ﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺑ ﯼﺭﺍﺩﺎﻓﻭ ﺪﻨﮔﻮﺳ"
+ SND_shown_support: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺖﯾﺎﻤﺣ ﯼﺰﮐﺮﻣ ﺖﻟﻭﺩ ﺯﺍ "
+ SND_expelled_japanese: "ﺩﺮﮐ ﺝﺍﺮﺧﺍ ﺍﺭ ﯽﻨﭘﺍﮊ ﻥﺍﺭﺎﺸﺘﺴﻣ "
+ SND_army_integration_flag: "ﺩﺮﮐ ﻡﺎﻏﺩﺍ ﺍﺭ ﺶﺗﺭﺍ "
+ CHI_growing_impatience_dummy: "ﻩﺪﻨﯾﺍﺰﻓ ﯽﺑﺎﺗﯽﺑ"
+
+ CHI_war_in_liangguang: "ﮓﻧﺍﻮﮔﮓﻧﺎﯿﻟ ﺭﺩ ﮓﻨﺟ"
+ CHI_war_in_liangguang_desc: "ﻥﺪﺷ ﻪﺘﺴﺧ ،ﮓﻧﺍﻮﮔﮓﻧﺎﯿﻟ ﻥﺎﺘﺳﺍ ﺭﺩ ﮓﻨﺟ ﺯﺎﻏﺁ ﺎﺑ\nﻪﺑ ﺎﻫﻥﺁ ﻞﯾﺎﻤﺗ ﻭ ﺮﮕﯾﺪﮑﯾ ﺎﺑ ﺩﺮﺒﻧ ﺯﺍ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\nﺪﯾﺪﻬﺗ ﺎﺑ ﮎﺮﺘﺸﻣ ﮥﻠﺑﺎﻘﻣ ﻪﺑ ﻥﺩﺍﺩ ﺖﯾﻮﻟﻭﺍ\nﺮﺑ ﺎﻨﺑ ﺮﮔﺍ .ﺖﺳﺍ ﻥﺎﻣﺯ ﮥﻠﺌﺴﻣ ًﺎﻓﺮﺻ [JAP.GetAdjective]\nﻪﻧﺎﻌﻃﺎﻗ ﻭ ﻊﯾﺮﺳ ﺪﯾﺎﺑ ،ﺪﺷﺎﺑ ﺎﻣ ﯼﺯﻭﺮﯿﭘ\n.ﻢﯿﻧﺰﺑ ﻪﺑﺮﺿ"
+ CHI_war_in_south_halting: "ﮓﻨﺟ ﺎﺑ ﻩﺪﻨﯾﺍﺰﻓ ﺖﻔﻟﺎﺨﻣ"
+ CHI_stalemate_tt: "ﻊﺿﺍﻮﻣ ﻪﺑ ﺎﻫﻭﺮﯿﻧ ﻭ ﺪﯿﻣﺎﺠﻧﺍ ﺪﻫﺍﻮﺧ ﺖﺴﺑﻦﺑ ﻪﺑ ﮓﻨﺟ\nﺖﺸﮔ ﺪﻨﻫﺍﻮﺧﺯﺎﺑ ﺩﻮﺧ ﮥﯿﻟﻭﺍ"
+ GDC_holding_out: "ﯼﺭﺍﺪﯾﺎﭘ"
+ GDC_survival_tt: "ﺩﻮﮐﺭ ﺭﺎﭼﺩ ﮓﻨﺟ ،ﻢﯿﻨﮐ ﺖﻣﻭﺎﻘﻣ ﻝﺎﺳ ﮏﯾ ﺕﺪﻣ ﻪﺑ ﺮﮔﺍ\nﺎﺟﺮﺑﺎﭘ ﮓﻧﺍﻮﮔﮓﻧﺎﯿﻟ ﺭﺩ ﺎﻣ ﺖﯿﻌﻗﻮﻣ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ\nﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺖﻟﺎﯾﺍ ﺮﻫ ،ﺖﺴﺑﻦﺑ ﻉﻮﻗﻭ ﺎﺑ .ﺪﻧﺎﻣﯽﻣ\nﺯﺍ ﯽﺸﺨﺑ ،ﺪﺷﺎﺑ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻪﮐ ﯼﺭﺍﻮﺠﻤﻫ\nﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﺎﻣ ﮥﺘﺳﺩﻭﺭﺍﺩ"
+
+ XIC_war_in_yanan: "ﻩﺮﺻﺎﺤﻣ ﺭﺍﺯﺭﺎﮐ ﻦﯿﻤﺸﺷ"
+ XIC_war_in_yanan_desc: "ﻢﯿﻠﺴﺗ ،ﯽﺷﻥﺁﺎﺷ ﻥﺎﺘﺳﺍ ﺭﺩ ﮓﻨﺟ ﯼﺮﯿﮔﺮﺳﺯﺍ ﺯﺎﻏﺁ ﺎﺑ\nﮥﻠﺌﺴﻣ ًﺎﻓﺮﺻ ﻥﺎﻧﺰﻫﺍﺭ ﺏﻮﮐﺮﺳ ﺶﺗﺭﺍ ﯼﺎﻫﻭﺮﯿﻧ ﺭﺍﺮﻓ ﻭ\nﻊﯾﺮﺳ ﺪﯾﺎﺑ ،ﺪﺷﺎﺑ ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﺮﺑ ﺎﻨﺑ ﺮﮔﺍ .ﺖﺳﺍ ﻥﺎﻣﺯ\n.ﻢﯿﻧﺰﺑ ﻪﺑﺮﺿ ﻪﻧﺎﻌﻃﺎﻗ ﻭ"
+ XIC_war_halting: "ﻢﺟﺎﻬﺗ ﻥﺩﺎﺘﻓﺍ ﺲﻔﻧ ﺯﺍ"
+ XIC_stalemate_tt: "ﻊﺿﺍﻮﻣ ﻪﺑ ﺎﻫﻭﺮﯿﻧ ﻭ ﺪﯿﻣﺎﺠﻧﺍ ﺪﻫﺍﻮﺧ ﺖﺴﺑﻦﺑ ﻪﺑ ﮓﻨﺟ\nﻢﯿﻧﺍﻮﺘﺑ ﻪﮐﻦﯾﺍ ﺮﮕﻣ ،ﺖﺸﮔ ﺪﻨﻫﺍﻮﺧﺯﺎﺑ ﺩﻮﺧ ﮥﯿﻟﻭﺍ\n.ﻢﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ [PRC.GetNameWithFlag] ﻩﺪﺷﻦﯿﯿﻌﺗ ﺕﺪﻣ ﻑﺮﻇ"
+ PRC_holding_out: "ﯼﺭﺍﺪﯾﺎﭘ"
+ PRC_survival_tt: "ﺩﻮﮐﺭ ﺭﺎﭼﺩ ﮓﻨﺟ ،ﻢﯿﻨﮐ ﺖﻣﻭﺎﻘﻣ ﻝﺎﺳﻢﯿﻧ ﺕﺪﻣ ﻪﺑ ﺮﮔﺍ\nﺎﺟﺮﺑﺎﭘ ﯽﺷﻥﺁﺎﺷ ﺭﺩ ﺎﻣ ﺖﯿﻌﻗﻮﻣ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ\nﻢﺟﺎﻬﺗ ﻒﻗﻮﺗ ﺯﺍ ﺶﯿﭘ ﺎﺗ ﻢﯾﻮﺷ ﻖﻓﻮﻣ ﻪﭽﻧﺎﻨﭼ .ﺪﻧﺎﻣﯽﻣ\nﻆﻔﺣ ﻪﺑ ﺭﺩﺎﻗ ،ﻢﯾﺭﻭﺁﺭﺩ ﻑﺮﺼﺗ ﻪﺑ ﺍﺭ ﻥﺁﻥﺎﯾ\n.ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﻥﺁ"
+
+ RNG_state_shintoism_decisions: "ﯽﺘﻟﻭﺩ ﯼﻮﺘﻨﯿﺷ"
+ RNG_state_shintoism_decisions_desc: "ﺯﻮﻨﻫ ،ﻥﺎﻣﺭﻮﺸﮐ ﻪﺑ ﻦﭘﺍﮊ ﺯﺍ ﻮﺘﻨﯿﺷ ﻦﯿﯾﺁ ﺩﻭﺭﻭ ﺎﺑ\nﯽﻤﮐ ﺎﺑ ﺎﻣﺍ ،ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻥﺁ ﻥﻮﻣﺍﺮﯿﭘ ﯽﯾﺎﻫﯽﻧﺍﺮﮕﻧ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻮﺴﻤﻫ ﺪﯾﺩﺮﺗﯽﺑ ﯽﻣﻮﺑ ﻡﺩﺮﻣ ،ﯼﺯﺎﺳﺪﻋﺎﻘﺘﻣ\nﻦﯿﻣﺯﺮﺳ ﺭﺩ ﻩﺪﺷﻩﺩﻮﻣﺯﺁ ﯼﺎﻫﺵﻭﺭ ﯼﺮﯿﮔﺭﺎﮐﻪﺑ ﺎﺑ\nﺖﯾﻮﻘﺗ ﯼﺍﺮﺑ ﺖﺻﺮﻓ ﻦﯾﺍ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﻦﭘﺍﮊ ﯼﺭﺩﺎﻣ\nﯼﺎﻘﺗﺭﺍ ،ﻪﺠﯿﺘﻧ ﺭﺩ ﻭ ﻥﺎﻤﯾﺎﯾﺎﻋﺭ ﺮﺑ ﺭﻮﺗﺍﺮﭙﻣﺍ ﺫﻮﻔﻧ\n.ﻢﯾﺮﺒﺑ ﻩﺮﻬﺑ ﻥﺎﻣﯽﻠﺧﺍﺩ ﺕﺎﺒﺛ"
+ RNG_import_imperial_way_buddhism_decision: "ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻩﺍﺭ ﻢﺴﯾﺩﻮﺑ ﻥﺩﺮﮐ ﺩﺭﺍﻭ"
+ RNG_one_people_united_under_shinto_decision: "ﻮﺘﻨﯿﺷ ﯼﺍﻮﻟ ﺮﯾﺯ ﺪﺤﺘﻣ ﺖﻠﻣ ﮏﯾ"
+ RNG_state_shinto_in_education_decision: "ﺵﺯﻮﻣﺁ ﺭﺩ ﯽﺘﻟﻭﺩ ﯼﻮﺘﻨﯿﺷ"
+
+ 
+ CHI_x_y_force_cat: "[ROOT.GetAdjective] ﯽﻣﺍﺰﻋﺍ ﯼﻭﺮﯿﻧ"
+ CHI_form_x_force: "ﺲﮑﯾﺍ ﯼﻭﺮﯿﻧ ﻞﯿﮑﺸﺗ"
+ CHI_form_x_force_tt: "[435.GetName] ﺭﺩ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺮﮑﺸﻟ ۶ ﺩﺎﺠﯾﺍ"
+ CHI_form_y_force: "ﯼﺍﻭ ﯼﻭﺮﯿﻧ ﻞﯿﮑﺸﺗ"
+ CHI_form_y_force_tt: "[325.GetName] ﺭﺩ ﻡﺎﻈﻧﻩﺩﺎﯿﭘ ﺮﮑﺸﻟ ۱۵ ﺩﺎﺠﯾﺍ"
+
+# Coal prospecting
+ develop_rio_grande_sul_coal_mines: "[502.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ develop_la_libertad_coal_mines: "[493.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ develop_western_visayas_coal_mines: "[628.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺙﺍﺪﺣﺍ"
+ expand_tomsk_coal_mines: "[578.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_sofia_coal_mines: "[48.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_north_transdanubia_coal_mines: "[155.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_bosnia_coal_mines: "[104.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_lima_coal_mines: "[303.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_antofagasta_coal_mines: "[506.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ develop_mendoza_coal_mines: "[511.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺙﺍﺪﺣﺍ"
+ develop_western_slovakia_coal_mines: "[70.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺙﺍﺪﺣﺍ"
+ expand_tesinsko_coal_mines: "[72.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_german_coal_mines: "[FROM.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_german_coal_mines_tt: "§Yﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ§! :ﺪﻨﮐﯽﻣ ﺯﺎﺑ ﺍﺭ ﻢﯿﻤﺼﺗ"
+ expand_transvaal_coal_mines: "[275.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+ expand_bihar_coal_mines: "[435.GetName] ﮓﻨﺳﻝﺎﻏﺯ ﻥﺩﺎﻌﻣ ﺵﺮﺘﺴﮔ"
+
+ reorganize_manchuria_decision: "ﯼﺭﻮﭽﻨﻣ ﻥﺎﻣﺯﺎﺳ ﺪﯾﺪﺠﺗ"
+ MEN_request_initiation_of_the_suiyuan_campaign_decision: "ﻥﺍﻮﯾﺉﻮﺳ ﺭﺍﺯﺭﺎﮐ ﺯﺎﻏﺁ ﺖﺳﺍﻮﺧﺭﺩ"
+ JAP_assault_tauran_decision: "[MON.GetAdjective] ﻊﺿﺍﻮﻣ ﻪﺑ ﻪﻠﻤﺣ ﯼﺍﺮﺑ ﯼﺯﺎﺳﻩﺩﺎﻣﺁ"
+ JAP_assault_tauran_decision_desc: "ﻭ ﺎﻫ[MON.GetAdjective] ﺮﯿﺧﺍ ﺕﺎﮑﯾﺮﺤﺗ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ\nﻂﺳﻮﺗ ﺮﯾﻮﺑ ﮥﭼﺎﯾﺭﺩ ﯽﮑﯾﺩﺰﻧ ﺭﺩ ﻥﺍﺭﻮﺗ ﯼﺎﺘﺳﻭﺭ ﻝﺎﻐﺷﺍ\nﺯﺍ ﺶﯿﭘ ﺎﺗ ﻢﯿﻨﮐ ﻩﺩﺎﻣﺁ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ ﺪﯾﺎﺑ ،ﻥﺎﻧﺁ\nﺖﯿﻋﻭﺮﺸﻣ ﺎﻣ ﻖﺣﺮﺑ ﻦﯿﻣﺯﺮﺳ ﺮﺑ ﺎﻫﻥﺁ ﯼﺎﻋﺩﺍ ﻪﮑﻧﺁ\n.ﻢﯿﻧﺍﺮﺑ ﻥﻭﺮﯿﺑ ﺍﺭ ﺎﻫﻥﺁ ،ﺪﺑﺎﯾ"
+ JAP_tauran_border_incident_forgotten_1: "ﺎﻫﻭﺮﯿﻧ ﮥﯿﺣﻭﺭ ﺖﻓﺍ"
+ JAP_tauran_border_incident_forgotten_1_desc: "ﺲﭘﺯﺎﺑ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﺯﺍ ﺍﺭ ﺎﺘﺳﻭﺭ ﻦﯾﺍ ﻢﯿﻫﺍﻮﺧﯽﻣ ﺮﮔﺍ\n.ﻢﯿﻧﺰﺑ ﻪﺑﺮﺿ ﻊﯾﺮﺳ ﺪﯾﺎﺑ ،ﻢﯾﺮﯿﮔ"
+ JAP_tauran_border_conflict_warning_MON: "[MAN.GetAdjective] ﺯﺮﻣ ﺭﺩ ﯼﺯﺮﻣ ﮏﯾﺮﺤﺗ"
+ JAP_tauran_border_conflict_warning_MON_desc: "ﺩﺭﺍﻭ ًﺍﺮﯿﺧﺍ ﻪﮐ ﺎﻣ ﺶﺗﺭﺍ ﻥﺎﮕﯾ ﻥﺎﯿﻣ ﯼﺍﯼﺮﯿﮔﺭﺩ\nﺯﺮﻣ ﺭﺩ [MAN.GetAdjective] ﻥﺍﺯﺎﺑﺮﺳ ﻭ ﺩﻮﺑ ﻩﺪﺷ ﻥﺍﺭﻮﺗ\nﻊﺑﺎﻨﻣ .ﺖﺳﺍ ﻩﺩﺍﺩ ﺥﺭ [761.GetName] ﺭﺩ ﻥﺎﻤﮐﺮﺘﺸﻣ\nﻦﯾﺍ ﻪﮐ ﺪﻨﻫﺩﯽﻣ ﺵﺭﺍﺰﮔ [MAN.GetNameDef] ﺭﺩ ﯽﺗﺎﻋﻼﻃﺍ\nﯽﯾﻭﺭﺎﯾﻭﺭ ﮏﯾ ﺯﺍ ﻡﺎﮔ ﻦﯿﺘﺴﺨﻧ ًﺎﻓﺮﺻ ﺪﯾﺎﺷ ﺩﺍﺪﯾﻭﺭ\n[MAN.GetNameDef] ﺎﺑ ﺯﺮﻣ ًﺍﺭﻮﻓ ﺪﯾﺎﺑ .ﺪﺷﺎﺑ ﺮﺗﮒﺭﺰﺑ\n.ﻢﯿﻨﮐ ﺖﯾﻮﻘﺗ ﺍﺭ"
+ JAP_border_conflict_escalation_warning_MON: "[JAP.GetAdjective] ﺕﺎﮐﺭﺍﺪﺗ"
+ JAP_border_conflict_escalation_warning_MON_desc: "ﺭﺩ ﺍﺭ ﺎﻫﻭﺮﯿﻧ ﮤﺪﻤﻋ ﯽﯾﺎﺟﻪﺑﺎﺟ ،ﯽﯾﺍﻮﻫ ﯽﯾﺎﺳﺎﻨﺷ\nﻢﯿﻧﺍﺩﯽﻤﻧ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺪﯿﯾﺄﺗ ﺯﺮﻣ [JAP.GetAdjective] ﺖﻤﺳ\nﻪﭼ ﺎﯾ ﺪﻧﺍﻪﺘﻓﺮﮔ ﻪﻠﻤﺣ ﻪﺑ ﻢﯿﻤﺼﺗ [JAP.GetAdjective] ﺎﯾﺁ\n.ﻢﯿﺷﺎﺑ ﻩﺩﺎﻣﺁ ﺪﯾﺎﺑ ﺎﻣﺍ ،ﺩﺮﮐ ﺪﻨﻫﺍﻮﺧ ﻪﻠﻤﺣ ﯽﻧﺎﻣﺯ"
+ JAP_tauran_border_incident_forgotten: "ﺖﺻﺮﻓ ﮥﻧﺯﻭﺭ"
+ JAP_tauran_border_incident_forgotten_desc: "ﮎﺎﺧ ﺯﺍ ﺍﺭ [MON.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ ﻢﯿﻫﺍﻮﺧﯽﻣ ﺮﮔﺍ\n[761.GetName] ﺎﺑ ﻥﺎﺷﺯﺮﻣ ﺯﺍ ﻭ ﻢﯿﻧﺍﺮﺑ ﻥﻭﺮﯿﺑ ﺩﻮﺧ\n.ﻢﯿﻧﺰﺑ ﻪﺑﺮﺿ ﻊﯾﺮﺳ ﺪﯾﺎﺑ ،ﻢﯿﻨﮐ ﺭﻭﺩ"
+ JAP_escalate_incident_to_border_conflict_MON: "ﻪﺛﺩﺎﺣ ﺪﯾﺪﺸﺗ"
+ JAP_escalate_incident_to_border_conflict_MON_desc: "ﯼﺮﯿﮔﺭﺩ ﺯﺍ ﺎﻫ[MON.GetAdjective] ﻪﮐ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ\nﻪﺑ ﺪﯾﺎﺑ ﺎﯾ ،ﻪﻠﺣﺮﻣ ﻦﯾﺍ ﺭﺩ .ﺪﻨﻨﮐﯽﻤﻧ ﯽﻨﯿﺸﻧﺐﻘﻋ\nﻥﺎﻣﺩﻮﺧ ﺎﯾ ﻢﯿﻧﺰﺑ ﻦﻣﺍﺩ ﻪﻧﺎﺤﻠﺴﻣ ﯽﯾﻭﺭﺎﯾﻭﺭ ﮏﯾ\n.ﻢﯿﻨﯿﺸﻨﺑ ﺐﻘﻋ"
+ JAP_tauran_border_conflict_time_until_cancelled: "ﯼﺮﯿﮔﺭﺩ ﻪﺑ ﻥﺩﺍﺩ ﻥﺎﯾﺎﭘ"
+ JAP_tauran_border_conflict_time_until_cancelled_desc: "ﺕﺪﻣ ﺎﺗ ﺎﻬﻨﺗ ﺍﺭ ﯽﻣﺯﺭ ﺕﺎﯿﻠﻤﻋ ،ﯽﻧﻮﻨﮐ ﺪﻧﻭﺭ ﺎﺑ\nﺭﺎﭼﺎﻧ ﻥﺁ ﺯﺍ ﺲﭘ ﻭ ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﯼﺩﻭﺪﺤﻣ\n.ﺩﻮﺑ ﻢﯿﻫﺍﻮﺧ ﺩﺮﺒﻧ ﻒﻗﻮﺗ ﻪﺑ"
+ initial_tauran_decision_taken_flag: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﻥﺍﺭﻮﺗ ﻪﺑ ﻪﻠﻤﺣ ﯼﺍﺮﺑ ﯼﺯﺎﺳﻩﺩﺎﻣﺁ"
+ MAN_we_must_assault_to_not_have_negatives_tt: "ﻑﺍﺮﻃﺍ ﺭﺩ §Y[MON.GetAdjective]§! ﯼﺎﻫﻭﺮﯿﻧ ﻪﺑ ﺪﯾﺎﺑ\nﺍﺭ ﻪﻘﻄﻨﻣ ﺮﺑ ﺩﻮﺧ ﻂﻠﺴﺗ ﺎﺗ ﻢﯿﻨﮐ ﻪﻠﻤﺣ §Y[761.GetName]§!\nﻢﯿﻫﺪﻧ ﺖﺳﺩ ﺯﺍ"
+ CHI_core_asian_state_cat_name: "ﻡﺎﻏﺩﺍ ﻞﺑﺎﻗ ﯼﺎﻫﻥﺎﺘﺳﺍ"
+ CHI_invest_in_officer_training: "ﻥﺍﺮﺴﻓﺍ ﺵﺯﻮﻣﺁ ﺭﺩ ﯼﺭﺍﺬﮔﻪﯾﺎﻣﺮﺳ"
+ CHI_invest_in_officer_training_tt: "ﺪﯾﺪﺟ ﻥﺍﺮﺴﻓﺍ ﻖﯾﺮﻃ ﺯﺍ ﻪﮐ §Y$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$§! ﻥﺍﺰﯿﻣ ﺶﯾﺍﺰﻓﺍ\nﻥﺍﺰﯿﻣ ﻪﺑ ﺩﻮﺷﯽﻣ ﻞﺻﺎﺣ: $RIGHT|+=%1$"
+ CHI_corruption_in_the_armed_forces_conscription_factor_improvement_tt: "ﯽﻧﻮﻨﮐ ﺶﻫﺎﮐ): §G[?CHI_corruption_in_the_armed_forces_conscription_factor_improvement]%§! §Y$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$§!)"
+ CHI_warlord_autonomy_allocate_lend_lease_decision_tt: "ﺕﺎﻤﯿﻤﺼﺗ ﻖﯾﺮﻃ ﺯﺍ ﻩﺭﺎﺟﺍ ﻭ ﻡﺍﻭ ﺺﯿﺼﺨﺗ"
+ MAN_unify_with_specific_japanese_puppet_decision: "[FROM.GetName] ﻞﻣﺎﮐ ﻡﺎﻏﺩﺍ ﺖﺳﺍﻮﺧﺭﺩ"
+ MAN_is_currently_seeking_to_merge_a_puppet_government_into_them_flag: "ﺖﻟﻭﺩ ﻕﺎﺤﻟﺍ ﻝﺎﺒﻧﺩ ﻪﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ [MAN.GetNameDefCap] \nﺖﺳﺍ ﯼﺮﮕﯾﺩ [JAP.GetAdjective] ﮤﺪﻧﺎﺸﻧﺖﺳﺩ"
+ MAN_warlord_autonomy_drift_decision: "§Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ ﯼﺍﺮﺑ ﺎﻫﺵﻼﺗ"
+ YUN_core_state: "ﺎﻣ ﻥﺎﺘﺳﺍ ﺭﺩ §Y[FROM.GetName]§! ﻡﺎﻏﺩﺍ"
+ BRM_burmah_oils_oil_fields: "ﻪﻣﺮﺑ ﺖﻔﻧ ﺖﮐﺮﺷ ﯽﺘﻔﻧ ﯼﺎﻫﻥﺍﺪﯿﻣ"
+ BRM_blow_up_the_oil_fields: "ﻪﻣﺮﺑ ﯽﺘﻔﻧ ﯼﺎﻫﻥﺍﺪﯿﻣ ﻥﺩﺮﮐ ﺮﺠﻔﻨﻣ"
+ BRM_blown_up_oil_fields: "ﻩﺪﺷﺐﯾﺮﺨﺗ ﻥﺩﺎﻌﻣ ﻭ ﯽﺘﻔﻧ ﯼﺎﻫﻥﺍﺪﯿﻣ"
+ BRM_repair_the_oil_fields: "ﯽﺘﻔﻧ ﯼﺎﻫﻥﺍﺪﯿﻣ ﯼﺯﺎﺳﺯﺎﺑ"
+ develop_guapore_casserite_deposits: "[942.GetName] ﺖﯾﺮﺘﯿﺳﺎﮐ ﺮﯾﺎﺧﺫ ﮥﻌﺳﻮﺗ"
+ rename_guapore_to_rondonia_decision: "ﺎﯿﻧﻭﺪﻧﻭﺭ ﻝﺍﺭﺪﻓ ﻭﺮﻤﻠﻗ ﺲﯿﺳﺄﺗ"

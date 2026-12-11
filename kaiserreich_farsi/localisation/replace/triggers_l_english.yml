@@ -1,0 +1,52 @@
+﻿l_english:
+########################################################
+### KEEP THESE IN THE SAME ORDER AS THE VANILLA FILE ###
+########################################################
+
+#fixed spelling of materiel
+ TRIGGER_HAS_NOT_IDEA_MATERIEL_MANUFACTURER: "ﺩﺭﺍﺪﻧ ﺍﺭ $IDEA|H$ ﺕﺍﺰﯿﻬﺠﺗ ﺡﺍﺮﻃ"
+ TRIGGER_HAS_IDEA_MATERIEL_MANUFACTURER: "ﺩﺭﺍﺩ ﺍﺭ $IDEA|H$ ﺕﺍﺰﯿﻬﺠﺗ ﺡﺍﺮﻃ"
+
+#changed to British spelling
+ TRIGGER_ESTIMATED_MAX_ARMOR_INTEL_MORE_THAN: "ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺮﺘﺸﯿﺑ ﺎﯾ $VALUE|H$ ﻩﺭﺯ ﺮﺜﮐﺍﺪﺣ ﻪﮐ ﺩﻮﺷﯽﻣ ﻩﺩﺯ ﻦﯿﻤﺨﺗ ﺕﺎﻋﻼﻃﺍ ﺱﺎﺳﺍ ﺮﺑ $COUNTRY2|H$"
+ TRIGGER_ESTIMATED_MAX_ARMOR_INTEL_LESS_THAN: "ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺮﺘﻤﮐ ﺎﯾ $VALUE|H$ ﻩﺭﺯ ﺮﺜﮐﺍﺪﺣ ﻪﮐ ﺩﻮﺷﯽﻣ ﻩﺩﺯ ﻦﯿﻤﺨﺗ ﺕﺎﻋﻼﻃﺍ ﺱﺎﺳﺍ ﺮﺑ $COUNTRY2|H$"
+
+#added space after colon
+ TRIGGER_STATE_FLAG_NOT_SET: ":ﻪﻧ"
+ TRIGGER_COUNTRY_FLAG_NOT_SET: ":ﻪﻧ"
+ TRIGGER_GLOBAL_FLAG_NOT_SET: ":ﻪﻧ"
+ TRIGGER_CHARACTER_FLAG_NOT_SET: ":ﻪﻧ"
+ TRIGGER_CHARACTER_FLAG_SET: ""
+
+#changed to British spelling
+ TRIGGER_IS_NOT_NEIGHBOR_OF: "ﺖﺴﯿﻧ $COUNTRY|H$ ﻪﯾﺎﺴﻤﻫ"
+ TRIGGER_IS_NEIGHBOR_OF: "ﺖﺳﺍ $COUNTRY|H$ ﻪﯾﺎﺴﻤﻫ"
+ TRIGGER_ANY_NEIGHBOR_STATE_STARTS: "ﻪﯾﺎﺴﻤﻫ ﺖﻟﺎﯾﺍ ﺮﻫ"
+ TRIGGER_ALL_NEIGHBOR_STATE_STARTS: "ﻪﯾﺎﺴﻤﻫ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ"
+ TRIGGER_ANY_NEIGHBOR_COUNTRY_STARTS: "ﻪﯾﺎﺴﻤﻫ ﺭﻮﺸﮐ ﺮﻫ"
+ TRIGGER_ANY_HOME_AREA_NEIGHBOR_COUNTRY_STARTS: "ﯽﻠﺻﺍ ﻪﻘﻄﻨﻣ ﺭﺩ ﻪﯾﺎﺴﻤﻫ ﺭﻮﺸﮐ ﺮﻫ"
+ TRIGGER_ALL_NEIGHBOR_COUNTRY_STARTS: "ﻪﯾﺎﺴﻤﻫ ﯼﺎﻫﺭﻮﺸﮐ ﻡﺎﻤﺗ"
+ TRIGGER_IS_DEMILITARIZED: ".ﺖﺳﺍ ﻩﺪﺷ ﯽﻣﺎﻈﻧﺮﯿﻏ $STATE|H$"
+ TRIGGER_IS_NOT_DEMILITARIZED: ".ﺖﺳﺍ ﻩﺪﺸﻧ ﯽﻣﺎﻈﻧﺮﯿﻏ $STATE|H$"
+ TRIGGER_MORE_THAN_NUM_OWNED_NEIGHBOUR_STATES: "ﺩﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﺍﺭ $STATE|Y$ ﻪﯾﺎﺴﻤﻫ ﺖﻟﺎﯾﺍ $NUM|Y$ ﺯﺍ ﺶﯿﺑ $COUNTRY|Y$"
+ TRIGGER_LESS_THAN_NUM_OWNED_NEIGHBOUR_STATES: "ﺩﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﺍﺭ $STATE|Y$ ﻪﯾﺎﺴﻤﻫ ﺖﻟﺎﯾﺍ $NUM|Y$ ﺯﺍ ﺮﺘﻤﮐ $COUNTRY|Y$"
+ TRIGGER_MORE_THAN_NUM_CLAIMED_NEIGHBOUR_STATES: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺎﻋﺩﺍ ﺍﺭ $STATE|Y$ ﻪﯾﺎﺴﻤﻫ ﺖﻟﺎﯾﺍ $NUM|Y$ ﺯﺍ ﺶﯿﺑ $COUNTRY|Y$"
+ TRIGGER_LESS_THAN_NUM_CLAIMED_NEIGHBOUR_STATES: "ﺖﺳﺍ ﻩﺩﺮﮐ ﺎﻋﺩﺍ ﺍﺭ $STATE|Y$ ﻪﯾﺎﺴﻤﻫ ﺖﻟﺎﯾﺍ $NUM|Y$ ﺯﺍ ﺮﺘﻤﮐ $COUNTRY|Y$"
+
+#fixed typo
+ TRIGGER_AUTONOMY_STATE_RATIO_LESS_THAN: "$VALUE|H%$ ﺖﺤﺗ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺖﻓﺮﺸﯿﭘ"
+
+#changed to British spelling
+ TRIGGER_HAS_ANY_LICENSE: "ﺖﺳﺍ ﯽﺟﺭﺎﺧ ﺪﯿﻟﻮﺗ ﺯﻮﺠﻣ ﯼﺍﺭﺍﺩ"
+ TRIGGER_HAS_NOT_ANY_LICENSE: "ﺩﺭﺍﺪﻧ ﯽﺟﺭﺎﺧ ﺪﯿﻟﻮﺗ ﺯﻮﺠﻣ"
+
+#fixed typo
+ TRIGGER_IS_FIELD_MARSHALL: "ﺖﺳﺍ §Hﻝﺎﺷﺭﺎﻣﺪﻠﯿﻓ§! ﮏﯾ"
+ TRIGGER_IS_NOT_FIELD_MARSHALL: "ﺖﺴﯿﻧ §Hﻝﺎﺷﺭﺎﻣﺪﻠﯿﻓ§! ﮏﯾ"
+
+#removed broken $COUNTRY$
+ TRIGGER_HAS_RESOURCES_RIGHT: "ﺩﺭﺍﺩ ﺍﺭ $RESOURCES|H$ ﻊﺑﺎﻨﻣ ﻕﻮﻘﺣ"
+ TRIGGER_HAS_NOT_RESOURCES_RIGHT: "ﺩﺭﺍﺪﻧ ﺍﺭ $RESOURCES|H$ ﻊﺑﺎﻨﻣ ﻕﻮﻘﺣ"
+
+#added space after colon
+ TRIGGER_MIO_FLAG_NOT_SET: ":ﻪﻧ"

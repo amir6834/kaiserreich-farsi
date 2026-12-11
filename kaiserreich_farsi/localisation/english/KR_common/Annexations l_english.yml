@@ -1,0 +1,2074 @@
+﻿l_english:
+
+### Tooltips ###
+ KR_is_an_ally: "ﺖﺳﺍ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺎﯾ ﺪﺤﺘﻣ"
+ KR_owned_by_ROOT_or_subject: "ﺖﺳﺍ ﺎﻣ ﻉﻮﺒﺘﻣ ﺖﻟﻭﺩ ﺎﯾ §Y[Root.GetNameDef]§! ﺖﯿﮑﻟﺎﻣ ﺭﺩ"
+ KR_owned_by_ROOT_or_subject_NOT: "§Yﺖﺴﯿﻧ[Root.GetNameDef] ﺎﻣ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺖﻟﻭﺩ ﺎﯾ §! ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ"
+ KR_controlled_by_ROOT_or_subject: "ﺩﻮﺷﯽﻣ ﻝﺮﺘﻨﮐ ﺎﻣ ﻉﻮﺒﺘﻣ ﺖﻟﻭﺩ ﺎﯾ §Y[Root.GetNameDef]§! ﻂﺳﻮﺗ"
+ KR_controlled_by_ROOT_or_subject_NOT: "§Yﺖﺴﯿﻧ[Root.GetNameDef] ﺎﻣ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺖﻟﻭﺩ ﺎﯾ §! ﻝﺮﺘﻨﮐ ﺖﺤﺗ"
+ KR_owned_and_controlled_by_ROOT_or_subject: "ﺖﺳﺍ ﺎﻣ ﻉﻮﺒﺘﻣ ﺖﻟﻭﺩ ﺎﯾ §Y[Root.GetNameDef]§! ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻭ ﺖﯿﮑﻟﺎﻣ ﺭﺩ"
+ KR_owned_and_controlled_by_ROOT_or_subject_NOT: "§Yﺖﺴﯿﻧ[Root.GetNameDef] ﺎﻣ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ ﺖﻟﻭﺩ ﺎﯾ §! ﻝﺮﺘﻨﮐ ﻭ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ"
+ KR_owned_by_ROOT_or_ally: "ﺖﺳﺍ ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ §Y[Root.GetNameDef]§! ﺖﯿﮑﻟﺎﻣ ﺭﺩ"
+ KR_owned_by_ROOT_or_ally_NOT: "§Yﺖﺴﯿﻧ[Root.GetNameDef] ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ §! ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ"
+ KR_controlled_by_ROOT_or_ally: "ﺩﻮﺷﯽﻣ ﻝﺮﺘﻨﮐ ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ §Y[Root.GetNameDef]§! ﻂﺳﻮﺗ"
+ KR_controlled_by_ROOT_or_ally_NOT: "§Yﺖﺴﯿﻧ[Root.GetNameDef] ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ §! ﻝﺮﺘﻨﮐ ﺖﺤﺗ"
+ KR_owned_and_controlled_by_ROOT_or_ally: "ﺖﺳﺍ ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ §Y[Root.GetNameDef]§! ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻭ ﺖﯿﮑﻟﺎﻣ ﺭﺩ"
+ KR_owned_and_controlled_by_ROOT_or_ally_NOT: "§Yﺖﺴﯿﻧ[Root.GetNameDef] ﺪﺤﺘﻣ ﮏﯾ ﺎﯾ §! ﻝﺮﺘﻨﮐ ﻭ ﺖﯿﮑﻟﺎﻣ ﺖﺤﺗ"
+ annexation_resistance_target: "ﯽﻣﺎﻈﻧ ﻝﺎﻐﺷﺍ ﺖﺤﺗ"
+
+ is_valid_annexation_state: "§Rﺖﺴﯿﻧ§! ﺎﻋﺩﺍ ﯼﺍﺭﺍﺩ ﺎﯾ ﯽﻠﺻﺍ ﺖﻟﺎﯾﺍ ﮏﯾ ﻭ ﺖﺳﺍ §Y[ROOT.GetNameWithFlag]§! ﺖﯿﮑﻟﺎﻣ ﺭﺩ"
+
+ generic_annexation_resistance: "$VALUE|=-%0$ :ﻕﺎﺤﻟﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﺖﻣﻭﺎﻘﻣ"
+
+### Events and Decisions ###
+ annexation_decisions: "ﻕﺎﺤﻟﺍ ﺕﺎﻤﯿﻤﺼﺗ"
+ annexation_decisions_desc: "ﻥﻮﻨﮐﺍ ،ﻦﯿﻣﺯ ﺯﺍ ﯼﺪﯾﺪﺟ ﯼﺎﻫﺖﻌﺳﻭ ﺮﺑ ﻝﺮﺘﻨﮐ ﻥﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺎﺑ\nﺪﻧﺍﻮﺗﯽﻣ ﯽﻠﻌﻓ ﻝﺎﻐﺷﺍ ﻆﻔﺣ .ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﻢﯿﺑﺎﯾﺭﺩ ﺪﯾﺎﺑ\nﻪﺑ ﻢﯿﻘﺘﺴﻣ ﯽﺳﺮﺘﺳﺩ ﺎﻣﺍ ،ﺪﺷﺎﺑ ﻩﺪﻨﻨﮐﺕﺎﺒﺛﯽﺑ ﻭ ﻪﻨﯾﺰﻫﺮﭘ\n،ﺮﮕﯾﺩ ﯼﻮﺳ ﺯﺍ .ﺪﻫﺩﯽﻣ ﺎﻣ ﻪﺑ ﺍﺭ ﺪﯾﺪﺟ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﯼﺎﻫﺕﻭﺮﺛ\nﻪﮐ ﺪﻨﭼﺮﻫ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺮﺗﻥﺍﺯﺭﺍ ﺎﻨﺌﻤﻄﻣ ﺖﺳﻭﺩ ﯼﺎﻫﺖﻠﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ\nﻞﺑﺎﻗ ﻢﯿﻨﮐﯽﻣ ﺮﮑﻓ ﻪﮐ ﺎﻫﺭﺪﻗﻥﺁ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻣ ﺪﯾﺪﺟ ﻥﺍﺪﺤﺘﻣ\n.ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﺎﻫﺖﻠﻣ ﺖﺷﻮﻧﺮﺳ ،ﺕﺭﻮﺻ ﺮﻫ ﺭﺩ .ﺪﻨﺷﺎﺒﻧ ﺩﺎﻤﺘﻋﺍ\n\n§Cﻪﮐ ﯽﯾﺎﻫﺖﻟﺎﯾﺍ ﻡﺎﻤﺗ ،ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﺎﻫﻥﺁ ﻝﺎﻐﺷﺍ ﻪﺑ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ§!\n§Rﻑﺪﻫ§!§C ﯼﺍﺭﺍﺩ ،ﺪﻨﯾﺁﺭﺩ ﻪﺘﺴﻫ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﯾ ﺪﻧﻮﺷ ﺎﻋﺩﺍ ﺪﻨﻧﺍﻮﺗﯽﻤﻧ§!\n§C.ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ §!§R+40% ﺖﻣﻭﺎﻘﻣ§!"
+
+ annexation_events.give_to_ally: ".ﺪﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ ﺩﻮﺧ [?target.GetAdjective] ﻥﺍﺪﺤﺘﻣ ﻪﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.give_to_neutral: ".ﻢﯾﺭﺍﺪﻧ ﻥﺁ ﻪﺑ ﯼﺯﺎﯿﻧ ﺎﻣ - ﺪﯿﻫﺪﺑ [?target.GetNonIdeologyNameDef] ﻪﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.give_to_overlord: ".ﺪﯿﻫﺩ ﻞﯾﻮﺤﺗ ﺩﻮﺧ [ROOT.overlord.GetAdjective] ﺏﺎﺑﺭﺍ ﻪﺑ ﺍﺭ ﻥﺁ"
+
+ annexation_events.integration: ".ﺪﯿﻨﮐ ﻡﺎﻏﺩﺍ ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺭﺩ"
+ annexation_events.cancel: ".ﺪﯿﻨﮑﻧ ﯼﺭﺎﮐ ﭻﯿﻫ ﻼﻌﻓ"
+
+ annexation_events.give_to_britain: "[britain.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_france: "[france.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_belgium: "[belgium.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_portugal: "[portugal.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_spain: "[spain.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_japan: "[japan.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_russia: "[russia.GetGrantTerritoryEventOption]"
+
+ annexation_events.give_to_italy: "[ROOT.annexations_give_to_italy_single_or_multiple]"
+ annexation_events.give_to_italy_single: "[italy.GetGrantTerritoryEventOption]"
+ annexation_events.give_to_italy_multiple: ".ﺪﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ ﺎﻫﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﻪﺑ ﺍﺭ ﻥﺁ"
+
+# Americas
+ annexation_events.americas.release_united_central_america: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﯼﺰﮐﺮﻣ ﯼﺎﮑﯾﺮﻣﺁ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ"
+ annexation_events.americas.release_brazil: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻠﯾﺯﺮﺑ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.americas.release_brazilian_splinter: ".ﺪﯿﻨﮐ ﺩﺪﺠﻣ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻞﻘﺘﺴﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺎﻫﺖﻟﺎﯾﺍ"
+
+ annexation_events.americas.give_to_united_states: "[united_states.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_canada: "[canada.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_mexico: "[mexico.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_centroamerica: "[centroamerica.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_guatemala: "[guatemala.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_panama: "[panama.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_west_indies: "[west_indies.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_curacao: "[curacao.GetGrantTerritoryEventOption]"
+
+ annexation_events.americas.give_to_colombia: "[colombia.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_venezuela: "[venezuela.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_guyana: "[guyana.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_ecuador: "[ecuador.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_peru: "[peru.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_bolivia: "[bolivia.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_paraguay: "[paraguay.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_argentina: "[argentina.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_chile: "[chile.GetGrantTerritoryEventOption]"
+
+ annexation_events.americas.give_to_brazil: "[brazil.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_brazil_splinter_one: "[brazil_one.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_brazil_splinter_two: "[brazil_two.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_brazil_splinter_three: "[brazil_three.GetGrantTerritoryEventOption]"
+
+ annexation_events.americas.give_to_owner_of_buenos_aires: "[buenos_aires.GetGrantTerritoryEventOption]"
+ annexation_events.americas.give_to_owner_of_santa_cruz: "[santa_cruz.GetGrantTerritoryEventOption]"
+
+# Europe
+ annexation_events.europe.release_germany_republic: "!ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﯽﻧﺎﻤﻟﺁ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+ annexation_events.europe.release_germany_socialist: "!ﺪﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺩﺍﺯﺁ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻥﺎﻤﻟﺁ ﮏﯾ"
+ annexation_events.europe.release_germany_hohenzollern: "!ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻥﺎﻤﻟﺁ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ"
+
+ annexation_events.europe.release_danubia_republic: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺏﻮﻧﺍﺩ ﺪﺤﺘﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+ annexation_events.europe.release_danubia_habsburg: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺏﻮﻧﺍﺩ ﺮﺑ ﺍﺭ ﮒﺭﻮﺒﺴﺑﺎﻫ ﺖﻣﻮﮑﺣ"
+
+ annexation_events.europe.give_to_ireland: "[ireland.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_england: "[england.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_scotland: "[scotland.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_denmark: "[denmark.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_norway: "[norway.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_netherlands: "[netherlands.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_germany: "[germany.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_prussia: "[prussia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_east_prussia: "[east_prussia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_switzerland: "[switzerland.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_austria: "[austria.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_hungary: "[hungary.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_bohemia: "[bohemia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_slovakia: "[slovakia.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_croatia: "[croatia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_serbia: "[serbia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_romania: "[romania.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_transylvania: "[transylvania.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_bulgaria: "[bulgaria.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_greece: "[greece.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_turkey: "[turkey.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_galicia: "[galicia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_poland: "[poland.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_baltic: "[baltic.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_lithuania: "[lithuania.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_belarus: "[belarus.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.release_italy_republic: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ﯼﺭﻮﻬﻤﺟ"
+ annexation_events.europe.release_italy_federation: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ annexation_events.europe.release_italy_socialist: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ [SRI.GetNameDef]"
+ annexation_events.europe.release_italy_kingdom: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﯼﻭﻭﺎﺳ ﺖﻨﺳ"
+
+ annexation_events.europe.offer_to_italy: "[ROOT.annexations_offer_to_italy_single_or_multiple]"
+ annexation_events.europe.offer_to_italy_single: ".ﺪﯿﻫﺩ ﺩﺎﻬﻨﺸﯿﭘ [?valid_italian_targets_offer^0.GetNonIdeologyNameDef] ﻪﺑ ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ ﺍﺭ ﻥﺁ"
+ annexation_events.europe.offer_to_italy_multiple: ".ﺪﯿﻫﺩ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻫﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﻪﺑ ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ ﺍﺭ ﻥﺁ"
+
+ annexation_events.europe.give_to_british_exiles: "[british_exiles.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_nfa: "[france_exile.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_frp: "[france_puppet.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_owner_of_hanover: "[hanover.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_lower_austria: "[lower_austria.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_tyrol: "[tyrol.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_venetia: "[venetia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_lombardy: "[lombardy.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_piedmont: "[piedmont.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_pyrenees: "[pyrenees.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_owner_of_carniola: "[carniola.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_carinthia: "[carinthia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_central_hungary: "[central_hungary.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_transdanubia: "[transdanubia.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_owner_of_belgrade: "[belgrade.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_kraljevo: "[kraljevo.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_central_croatia: "[central_croatia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_muntenia: "[muntenia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_varna: "[varna.GetGrantTerritoryEventOption]"
+
+ annexation_events.europe.give_to_owner_of_masuria: "[masuria.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_kalisz: "[kalisz.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_lower_silesia: "[lower_silesia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_krakow: "[krakow.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_lwow: "[lwow.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_volhynia: "[volhynia.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_pinsk: "[pinsk.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_chelm: "[chelm.GetGrantTerritoryEventOption]"
+ annexation_events.europe.give_to_owner_of_stavropol: "[stavropol.GetGrantTerritoryEventOption]"
+
+# Middle East
+ annexation_events.middle_east.give_to_georgia: "[georgia.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_armenia: "[armenia.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_azerbaijan: "[azerbaijan.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_mountain_republic: "[mountain_republic.GetGrantTerritoryEventOption]"
+
+ annexation_events.middle_east.give_to_ottomans: "[ottomans.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_kurdistan: "[kurdistan.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_persia: "[persia.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_syria: "[syria.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_iraq: "[iraq.GetGrantTerritoryEventOption]"
+
+ annexation_events.middle_east.give_to_arabia: "[arabia.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_hejaz: "[hejaz.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_trucial_states: "[trucial_states.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_muscat: "[muscat.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_yemen: "[yemen.GetGrantTerritoryEventOption]"
+
+ annexation_events.middle_east.give_to_egypt: "[egypt.GetGrantTerritoryEventOption]"
+ annexation_events.middle_east.give_to_cyrenaica: "[cyrenaica.GetGrantTerritoryEventOption]"
+
+ annexation_events.middle_east.give_to_owner_of_fars: "[fars.GetGrantTerritoryEventOption]"
+
+# Africa
+ annexation_events.africa.give_to_morocco: "[morocco.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_mauritania: "[mauritania.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_senegal: "[senegal.GetGrantTerritoryEventOption]"
+
+ annexation_events.africa.give_to_somalia: "[somalia.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_ethiopia: "[ethiopia.GetGrantTerritoryEventOption]"
+
+ annexation_events.africa.give_to_mittelafrika: "[mittelafrika.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_cameroon: "[cameroon.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_azania: "[azania.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_kenya: "[kenya.GetGrantTerritoryEventOption]"
+
+ annexation_events.africa.give_to_mozambique: "[mozambique.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_zimbabwe: "[zimbabwe.GetGrantTerritoryEventOption]"
+ annexation_events.africa.give_to_south_africa: "[south_africa.GetGrantTerritoryEventOption]"
+
+# Asia
+ annexation_events.asia.release_united_central_asia: ".ﺪﯿﻨﮐ ﺲﯿﺳﺄﺗ ﯼﺰﮐﺮﻣ ﯼﺎﯿﺳﺁ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ"
+ annexation_events.asia.give_to_alash: "[alash.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_turkestan: "[turkestan.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_bukhara: "[bukhara.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_khiva: "[khiva.GetGrantTerritoryEventOption]"
+
+ annexation_events.asia.give_to_far_eastern_republic: "[far_eastern_republic.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_manchuria: "[manchuria.GetGrantTerritoryEventOption]"
+
+ annexation_events.asia.release_republican_india: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺪﻨﻫ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+ annexation_events.asia.release_princely_india: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻥﺎﮔﺩﺍﺰﻫﺎﺷ ﻥﻮﯿﺳﺍﺭﺪﻓ"
+ annexation_events.asia.release_british_india: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﺪﻨﻫ ﯽﻨﯿﻨﯿﻣﻭﺩ"
+
+ annexation_events.asia.give_to_india: "[india.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_princely_india: "[india_princely.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_british_india: "[india_british.GetGrantTerritoryEventOption]"
+
+ annexation_events.asia.give_to_afghanistan: "[afghanistan.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_punjab: "[punjab.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_khalistan: "[khalistan.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_hyderabad: "[hyderabad.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_madras: "[madras.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_mysore: "[mysore.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_travancore: "[travancore.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_orissa: "[orissa.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_bengal: "[bengal.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_assam: "[assam.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_nepal: "[nepal.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_bhutan: "[bhutan.GetGrantTerritoryEventOption]"
+
+ annexation_events.asia.give_to_burma: "[burma.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_siam: "[siam.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_cambodia: "[cambodia.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_inc: "[indochina.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_german_east_asia: "[german_east_asia.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_indonesia: "[indonesia.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_malaysia: "[malaysia.GetGrantTerritoryEventOption]"
+
+ annexation_events.asia.give_to_owner_of_sind: "[sind.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_owner_of_bihar: "[bihar.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_owner_of_bombay: "[bombay.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_owner_of_madura: "[madura.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_owner_of_andhra: "[andhra.GetGrantTerritoryEventOption]"
+ annexation_events.asia.give_to_owner_of_sikkim: "[sikkim.GetGrantTerritoryEventOption]"
+
+# Oceania
+ annexation_events.oceania.give_to_australia: "[australia.GetGrantTerritoryEventOption]"
+ annexation_events.oceania.give_to_new_zealand: "[new_zealand.GetGrantTerritoryEventOption]"
+ annexation_events.oceania.give_to_philippines: "[philippines.GetGrantTerritoryEventOption]"
+ annexation_events.oceania.give_to_hawaii: "[hawaii.GetGrantTerritoryEventOption]"
+
+# China
+ annexation_events.china.release_china: ".ﻢﯿﻨﮐ ﯽﺳﺭﺮﺑ ﯽﻠﺤﻣ ﯼﺎﻫﺡﺎﻨﺟ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻪﻨﯾﺰﮔ ﺪﯿﯾﺎﯿﺑ"
+ annexation_events.china.release_china_take_coastline: "[ROOT.china_annexation_release_event_option_take_coast]"
+ annexation_events.china.give_to_china: ".ﺪﯿﻫﺪﺑ [china.GetNameDef] ﻪﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.china.fading_sun_return_to_china: ".ﺪﯿﻫﺩ ﻞﯾﻮﺤﺗ [japan_forced_return.GetNameDef] ﻪﺑ ﺍﺭ ﻥﺁ ،ﺎﻣ ﺢﻠﺻ ﻥﺎﻤﯿﭘ ﻂﯾﺍﺮﺷ ﻖﺒﻃ"
+
+ annexation_events.china.give_to_lec: ".ﺪﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ ﻥﺎﮔﺪﻨﯾﺎﻤﻧ ﺖﺌﯿﻫ ﯼﺍﺭﻮﺷ ﻪﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.china.give_to_mongolia: "[mongolia.GetGrantTerritoryEventOption]"
+ annexation_events.china.give_to_tibet: "[tibet.GetGrantTerritoryEventOption]"
+ annexation_events.china.give_to_xinjiang: "[xinjiang.GetGrantTerritoryEventOption]"
+
+ annexation_events.china.give_to_chinese_splinter_one: "[china_one.GetGrantTerritoryEventOption]"
+ annexation_events.china.give_to_chinese_splinter_two: "[china_two.GetGrantTerritoryEventOption]"
+ annexation_events.china.give_to_chinese_splinter_three: "[china_three.GetGrantTerritoryEventOption]"
+
+ release_china_csp: ".ﺪﯿﻨﮐ ﺮﻘﺘﺴﻣ ﻦﯿﭼ ﺭﺩ ﺖﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﺖﻟﻭﺩ ﮏﯾ"
+ release_china_lkmt: ".ﺪﯿﻫﺪﺑ ﺕﺭﺪﻗ ﭗﭼ ﮓﻧﺎﺗﻦﯿﻣﻮﮐ ﻪﺑ"
+ release_china_rngroc: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻦﯿﭼ ﻩﺪﺷﺡﻼﺻﺍ ﺖﻟﻭﺩ"
+ release_china_lep: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻥﺎﺘﺳﺍ ﺖﺸﻫ ﻪﯾﺩﺎﺤﺗﺍ"
+ release_china_qing_empire: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻦﯿﭼ ﺖﻨﻄﻠﺳ"
+ release_china_zhili: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﮓﻧﺎﯾﯽﺑ ﯼﺭﻮﻬﻤﺟ"
+ release_china_rkmt: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺖﺳﺍﺭ ﮓﻧﺎﺗﻦﯿﻣﻮﮐ"
+ release_china_federalist: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺖﺴﯿﻟﺍﺭﺪﻓ ﻦﯿﭼ ﮏﯾ"
+
+ release_china_take_coastline_fengtian: "!ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻥﺎﯿﺘﮕﻨﻓ ﺖﻣﻮﮑﺣ ﻭ ﻩﺩﺮﮐ ﻑﺮﺼﺗ ﺍﺭ ﯼﺭﺪﻨﺑ ﯼﺎﻫﺮﻬﺷ"
+ release_china_take_coastline_rngroc: "!ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻦﯿﭼ ﻩﺪﺷﺡﻼﺻﺍ ﺖﻟﻭﺩ ﻭ ﻩﺩﺮﮐ ﻑﺮﺼﺗ ﺍﺭ ﯼﺭﺪﻨﺑ ﯼﺎﻫﺮﻬﺷ"
+
+ annexation_events.2.t: "!ﺪﺷ ﻪﺘﻓﺮﮔ ﺲﭘ [granted_land.GetName]"
+ annexation_events.2.d: "ﻪﺑ ﯽﻃﺮﺷ ﻭ ﺪﯿﻗ ﭻﯿﻫ ﻥﻭﺪﺑ ﺍﺭ [granted_land.GetName] ﺎﺗ ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﻢﯿﻤﺼﺗ [From.GetAdjective] ﺖﻟﻭﺩ\n.ﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﺎﻣ"
+ annexation_events.2.a: "!ﺍﺭﻮﻫ"
+
+#Generic Land Exchange Events
+ annexation_events.5.t_romania: "ﺪﻨﮐﯽﻣ ﺩﺎﻬﻨﺸﯿﭘ ﺍﺭ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ [FROM.GetNameDefCap]"
+ annexation_events.5.t_generic: "[From.GetNameDef] ﯼﻮﺳ ﺯﺍ ﯼﺩﺎﻬﻨﺸﯿﭘ"
+ annexation_events.5.desc_italy: ".ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﯽﻠﻌﻓ ﮓﻨﺟ ﻭ ﺩﺎﺤﺗﺍ ﻪﻧﻮﮔﺮﻫ ﻥﺩﺮﮐ ﺎﻫﺭ ﯼﺎﻨﻌﻣ ﻪﺑ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﺰﯿﮕﻧﺍﻪﺳﻮﺳﻭ ﺩﺎﻬﻨﺸﯿﭘ ﮏﯾ ﻦﯾﺍ .ﺩﺪﻧﻮﯿﭙﺑ [From.GetFactionName] ﻪﺑ [Root.GetNameDef] ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺖﺳﺍﻮﺧﺭﺩ ﺎﻫﻥﺁ ،ﻢﯾﺮﯿﮕﺑ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺖﺳﺍ [From.GetAdjective] ﻑﺮﺼﺗ ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ﻪﮐ ﯽﯾﺎﻫﻦﯿﻣﺯﺮﺳ ﯽﻨﻌﯾ ،ﺎﯿﻟﺎﺘﯾﺍ ﻖﻃﺎﻨﻣ ﺮﺘﺸﯿﺑ ﻝﺮﺘﻨﮐ ﺎﻣ ﻪﮑﻨﯾﺍ ﯼﺍﺯﺍ ﺭﺩ :ﺖﺳﺍ ﻩﺪﯿﺳﺭﺍﺮﻓ ﯼﺩﺎﻬﻨﺸﯿﭘ ﺎﺑ [From.GetNameDef] ﯼﻮﺳ ﺯﺍ ﯽﺘﺌﯿﻫ"
+ annexation_events.5.desc_papacy: ".ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﯽﻠﻌﻓ ﮓﻨﺟ ﻭ ﺩﺎﺤﺗﺍ ﻪﻧﻮﮔﺮﻫ ﻥﺩﺮﮐ ﺎﻫﺭ ﯼﺎﻨﻌﻣ ﻪﺑ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﺰﯿﮕﻧﺍﻪﺳﻮﺳﻭ ﺩﺎﻬﻨﺸﯿﭘ ﮏﯾ ﻦﯾﺍ .ﺩﺪﻧﻮﯿﭙﺑ [From.GetFactionName] ﻪﺑ [Root.GetNameDef] ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺖﺳﺍﻮﺧﺭﺩ ﺎﻫﻥﺁ ،ﻢﯾﺮﯿﮕﺑ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺖﺳﺍ [From.GetAdjective] ﻑﺮﺼﺗ ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ﻪﮐ ﯽﯾﺎﻫﻦﯿﻣﺯﺮﺳ ﯽﻨﻌﯾ ،ﺎﯿﻟﺎﺘﯾﺍ ﺰﮐﺮﻣ ﺯﺍ ﯼﺍﻩﺪﻤﻋ ﺶﺨﺑ ﻝﺮﺘﻨﮐ ﺎﻣ ﻪﮑﻨﯾﺍ ﯼﺍﺯﺍ ﺭﺩ :ﺖﺳﺍ ﻩﺪﯿﺳﺭﺍﺮﻓ ﯼﺩﺎﻬﻨﺸﯿﭘ ﺎﺑ [From.GetNameDef] ﯼﻮﺳ ﺯﺍ ﯽﺘﺌﯿﻫ"
+ annexation_events.5.desc_romania: ".ﺩﻮﺷ ﻖﻘﺤﻣ ﻡﺎﺠﻧﺍﺮﺳ ﮒﺭﺰﺑ ﺩﺎﺤﺗﺍ ﺪﯾﺎﺷ ﻪﮐ ﺖﺳﺍ ﻪﺘﺨﯿﮕﻧﺍﺮﺑ ﺍﺭ ﯽﻧﺍﻭﺍﺮﻓ ﯼﺎﻫﺪﯿﻣﺍ ﺶﯾﺮﺗﺍ ﺖﻟﻭﺩ ﯽﺷﺎﭘﻭﺮﻓ ،ﮒﺭﺰﺑ ﮓﻨﺟ ﺭﺩ ﮏﯾﮊﺍﺮﺗ ﺖﺴﮑﺷ ﺯﺍ ﺲﭘ — ﺖﺳﺍ [FROM.GetFactionName] ﺫﻮﻔﻧ ﻩﺯﻮﺣ ﻪﺑ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﺩﻭﺭﻭ ،ﻪﺘﺷﺍﺩ ﺍﺭ ﺏﺎﺗﺯﺎﺑ ﻦﯾﺮﺘﺸﯿﺑ ﻪﮐ ﯼﺩﺍﺪﯾﻭﺭ ،ﺎﻫﯽﯾﺎﯿﻧﺎﻣﻭﺭ ﯼﺍﺮﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺩﺎﺠﯾﺍ ﺍﺭ ﯽﻟﻮﻤﻌﻣﺮﯿﻏ ﯼﺎﻫﺖﯿﻌﺿﻭ ،ﻝﻮﻤﻌﻣ ﻖﺒﻃ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ ﺭﺩ ﮏﯿﺘﯿﻠﭘﻮﺋﮊ ﺪﻧﻭﺭ\n\n؟ﻢﯿﻨﮐ ﮏﺴﯾﺭ ﺎﻫﯽﯾﺎﯿﻧﺎﻣﻭﺭ ﻪﻤﻫ ﺩﺎﺤﺗﺍ ﯼﺍﺮﺑ ﻢﯾﺮﺿﺎﺣ ﺭﺪﻘﭼ :ﺖﺳﺍ ﻦﯾﺍ ﺶﺳﺮﭘ ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﻢﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻥﻮﻨﮐﺍﻢﻫ ﺖﺳﺍ ﻦﮑﻤﻣ ﻪﮐ ﺖﺳﺍ ﯽﺘﺳﻭﺩ ﺮﻫ ﻭ ﺎﻣ ﻥﺎﯿﻣ ﻦﺘﺧﺍﺪﻧﺍ ﻪﻠﺻﺎﻓ ﯼﺍﺮﺑ ﯼﺪﯾﺪﻬﺗ ﻪﮐ ﺖﺳﺍ ﺩﺪﺠﻣ ﯽﯾﺍﺮﮕﻤﻫ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﯽﺗﺍﺫ ﺕﺍﺮﻄﺧ ﺯﺍ ﺍﺪﺟ ﻦﯾﺍ .ﺮﯿﺧ ﺎﯾ ﺖﺳﺍ ﻮﺴﻤﻫ ﯽﻧﺎﻣﻭﺭ ﻊﻓﺎﻨﻣ ﺎﺑ ﺎﯾﺁ ﻪﮑﻨﯾﺍ ﺯﺍ ﺮﻈﻧ ﻑﺮﺻ ،ﺪﺸﮐﯽﻣ ﺪﻧﻮﺷ ﺩﺭﺍﻭ ﺎﻫﻥﺁ ﻪﮐ ﯼﺮﯿﮔﺭﺩ ﺮﻫ ﻥﻭﺭﺩ ﻪﺑ ﺍﺭ ﺎﻣ ﺎﻤﻠﺴﻣ [FROM.GetFactionName] ﺎﺑ ﻥﺪﺷ ﺮﯿﮔﺭﺩ .ﺖﺴﯿﻧ ﻢﻫ ﺮﻄﺧ ﻥﻭﺪﺑ ﺎﻣﺍ — ﺖﺳﺍ ﺰﯿﮕﻧﺍﻪﺳﻮﺳﻭ ﺭﺎﯿﺴﺑ ،ﺪﻧﺍﻪﺘﺷﺍﺩ ﺮﺳ ﺭﺩ ﻪﺘﺷﺬﮔ ﻪﻫﺩ ﺪﻨﭼ ﺭﺩ ﺎﻫﯽﯾﺎﯿﻧﺎﻣﻭﺭ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﯽﻓﺪﻫ ﻪﺑ ﯽﺑﺎﯿﺘﺳﺩ ﺖﺻﺮﻓ ﻪﮐ ﺖﺴﯿﻧ ﻦﺘﻔﮔ ﻪﺑ ﯼﺯﺎﯿﻧ .ﻢﯾﺪﻧﻮﯿﭙﺑ ﺎﻫﻥﺁ ﺩﺎﺤﺗﺍ ﻪﺑ ﺖﻋﺮﺳ ﻪﺑ ﺰﯿﻧ ﺎﻣ ﻪﮐ ﻁﺮﺷ ﻦﯾﺍ ﻪﺑ — ﺪﻨﻨﮐ ﺭﺍﺬﮔﺍﻭ ﺎﻣ ﻪﺑ ﺍﺭ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﺪﻧﺍﻩﺩﺎﻣﺁ ﻼﻣﺎﮐ ﺎﻫﻥﺁ ﻩﺪﺷ ﻩﺩﺍﺩ ﺢﯿﺿﻮﺗ ﻥﺁ ﺭﺩ ﻪﮐ ﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﯽﺘﺷﺍﺩﺩﺎﯾ ﺯﻭﺮﻣﺍ ﺖﻟﻭﺩ .ﺪﻨﮐﯽﻣ ﮎﺭﺩ ﺍﺭ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ [FROM.GetNameDef]"
+ annexation_events.5.desc_serbia: ".ﺩﺭﺍﺩ ﯼﺩﺎﯾﺯ ﺖﯿﺑﺍﺬﺟ ﻥﺎﻨﭽﻤﻫ ﯼﻭﻼﺴﮔﻮﯾ ﻩﺪﯾﺍ ﻪﮐ ﺖﺴﯿﻧ ﯽﮑﺷ ﭻﯿﻫ ﻪﮑﻨﯾﺍ ﺩﻮﺟﻭ ﺎﺑ ،ﺪﻨﻫﺎﮔﺁ ﻪﻨﯿﻣﺯ ﻦﯾﺍ ﺭﺩ ﺎﻫﻥﺁ ﻡﻭﺍﺪﻣ ﯼﺎﻫﺖﺴﮑﺷ ﺯﺍ ﻦﯿﻨﭽﻤﻫ ﻭ ﺪﺣﺍﻭ ﻩﺮﮑﯿﭘ ﮏﯾ ﺐﻟﺎﻗ ﺭﺩ ﯽﺑﻮﻨﺟ ﯼﺎﻫﻭﻼﺳﺍ ﺩﺎﺤﺗﺍ ﻩﺭﺎﺑﺭﺩ ﺎﻫﺏﺮﺻ ﻪﻨﯾﺮﯾﺩ ﯼﺎﻫﻪﺘﺧﻮﻣﺁ ﺯﺍ ﺎﻫﻥﺁ .ﺪﻧﺮﺑﯽﻤﻧ ﯽﻧﺍﺪﻨﭼ ﺩﻮﺳ ﻪﻨﯾﺰﻫﺮﭘ ﻝﺎﻐﺷﺍ ﮏﯾ ﺯﺍ ﺎﻫﻥﺁ ﻭ ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺮﺗﺕﺪﻣﺪﻨﻠﺑ ﻞﺣ ﻩﺍﺭ ﮏﯾ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﯽﺘﯿﻌﺿﻭ ﻥﺎﮑﻟﺎﺑ ﺭﺩ ﻊﻗﺍﻭ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺮﺑ [FROM.GetAdjective] ﺖﻟﻭﺩ ﺪﯾﺪﺟ ﺖﯿﮑﻟﺎﻣ ﺪﻨﯾﻮﮔﯽﻣ ﺎﻫﻥﺁ .ﺖﺳﺍ ﻩﺪﺷ ﮏﯾﺩﺰﻧ ﻥﺎﺘﺴﺑﺮﺻ ﯼﺮﺒﻫﺭ ﻪﺑ [FROM.GetNameDef] ﯼﻮﺳ ﺯﺍ ﯼﺍﻩﺪﻨﯾﺎﻤﻧ\n\n.[FROM.GetFactionName] ﺭﺩ ﻥﺎﺘﺴﺑﺮﺻ ﻞﻣﺎﮐ ﺖﮐﺭﺎﺸﻣ ﯼﺍﺯﺍ ﺭﺩ ،ﺪﻨﻫﺩﯽﻣ ﻞﯿﮑﺸﺗ ﺍﺭ ﯼﻭﻼﺴﮔﻮﯾ ﯼﺩﺎﻬﻨﺸﯿﭘ ﺖﻟﻭﺩ ﻪﮐ ﯽﯾﺎﻫﻦﯿﻣﺯﺮﺳ :ﺖﺳﺍ ﻩﺩﺎﺳ ﻩﺪﺷ ﻪﺋﺍﺭﺍ ﺩﺎﻬﻨﺸﯿﭘ\n\n.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﺍﺭ ﺶﺷﺯﺭﺍ ﺎﻨﺌﻤﻄﻣ ﺎﺒﯾﺮﻘﺗ ﺎﻣﺍ ،ﺪﻨﻧﺍﺩﯽﻣ ﻪﻧﺍﺪﻨﺴﭘﺩﻮﺧ ﺍﺭ ﻥﺁ ﻒﻟﺎﺨﻣ ﯼﺎﻫﺍﺪﺻ ﻥﺎﻤﻫ ﻪﮐ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﯽﻠﻌﻓ ﻥﺍﺪﺤﺘﻣ ﺯﺍ ﯽﯾﺍﺪﺟ ﯼﺎﻨﻌﻣ ﻪﺑ ﻪﺘﺒﻟﺍ ﺭﺎﮐ ﻦﯾﺍ .ﺪﻨﺘﺴﻫ ﺮﺘﺸﯿﺑ ﻪﺘﺳﺍﻮﺧﺎﻧ ﯼﺎﻫﯼﺰﯾﺮﻧﻮﺧ ﻪﺑ ﻥﺪﺷ ﻩﺪﯿﺸﮐ ﻩﺭﺎﺑﺭﺩ ﻥﺩﺮﮐ ﻪﻣﺰﻣﺯ ﻝﺎﺣ ﺭﺩ ﯽﮕﺸﯿﻤﻫ ﻒﻟﺎﺨﻣ ﯼﺎﻫﺍﺪﺻ ﺪﻨﭼﺮﻫ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺖﯿﻌﻗﺍﻭ ﻪﮐ ﺪﻨﻧﺍﺩﯽﻣ ﺏﻮﺧ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺍﺭ ﺩﺎﻬﻨﺸﯿﭘ ﻦﯾﺍ ﺖﻟﻭﺩ ﯼﺎﻀﻋﺍ ﺮﺘﺸﯿﺑ"
+ annexation_events.5.desc_generic: ".ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﯽﻠﻌﻓ ﮓﻨﺟ ﻭ ﺩﺎﺤﺗﺍ ﻪﻧﻮﮔﺮﻫ ﻥﺩﺮﮐ ﺎﻫﺭ ﯼﺎﻨﻌﻣ ﻪﺑ ﺪﻨﭼﺮﻫ ،ﺖﺳﺍ ﺰﯿﮕﻧﺍﻪﺳﻮﺳﻭ ﺩﺎﻬﻨﺸﯿﭘ ﮏﯾ ﻦﯾﺍ .ﺩﺪﻧﻮﯿﭙﺑ [From.GetFactionName] ﻪﺑ [Root.GetNameDef] ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺖﺳﺍﻮﺧﺭﺩ ﺎﻫﻥﺁ ،ﻢﯾﺮﯿﮕﺑ ﺖﺳﺩ ﻪﺑ ﺖﺳﺍ [From.GetAdjective] ﻑﺮﺼﺗ ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ﻪﮐ ﺍﺭ ﺩﻮﺧ ﯽﯾﺎﻋﺩﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺯﺍ ﯼﺩﺍﺪﻌﺗ ﻝﺮﺘﻨﮐ ﺎﻣ ﻪﮑﻨﯾﺍ ﯼﺍﺯﺍ ﺭﺩ :ﺖﺳﺍ ﻩﺪﯿﺳﺭﺍﺮﻓ ﯼﺩﺎﻬﻨﺸﯿﭘ ﺎﺑ [From.GetNameDef] ﯼﻮﺳ ﺯﺍ ﯽﺘﺌﯿﻫ"
+ annexation_events.5.a_romania: ".ﺖﺴﯿﻧ ﻻﺎﺑ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﯼﺭﺎﮕﺘﺳﺭ ﯼﺍﺮﺑ ﯽﯾﺎﻬﺑ ﭻﯿﻫ"
+ annexation_events.5.a_generic: "!ﻢﯿﻨﮐﯽﻣ ﺖﻘﻓﺍﻮﻣ ﺎﻫﻥﺁ ﺩﺎﺤﺗﺍ ﺎﺑ ﺎﻣ"
+ annexation_events.5.b_romania: ".ﻦﻣ ﻥﺎﺘﺳﻭﺩ ،ﻪﻧ ﺯﻭﺮﻣﺍ"
+ annexation_events.5.b_generic: ".ﻪﺟﻭ ﭻﯿﻫ ﻪﺑ"
+
+ annexation_events.6.t_generic: "ﺪﻨﮐﯽﻣ ﺖﻘﻓﺍﻮﻣ [From.GetNameDefCap]"
+ annexation_events.6.desc_romania: ".ﺪﻨﮐﯽﻣ ﻞﻣﺎﮐ ﺎﻣ ﯼﺍﺮﺑ ﺍﺭ ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﮒﺭﺰﺑ ﯼﺎﺗﺩﻮﮐ ﮏﯾ ﻭ — ﺪﺷ ﺪﻫﺍﻮﺧ ﺭﺍﺬﮔﺍﻭ ﺖﻗﻭ ﻉﺮﺳﺍ ﺭﺩ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻝﺎﺳﺭﺍ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﺩﺎﻬﻨﺸﯿﭘ ﺹﻮﺼﺧ ﺭﺩ ﺍﺭ ﺎﻣ ﻂﯾﺍﺮﺷ ﺵﺮﯾﺬﭘ ﯽﮔﺯﺎﺗ ﻪﺑ [FROM.GetName] ،ﺖﻓﺭﯽﻣ ﺭﺎﻈﺘﻧﺍ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ"
+ annexation_events.6.desc_serbia: ".ﺪﻧﺍﻪﺘﻓﺮﯾﺬﭘ ﺪﻨﺘﺴﻫ ﻥﺎﺸﻗﺎﺘﺸﻣ ﺭﺪﻗﻦﯾﺍ ﻪﮐ ﯽﯾﺎﻫﻦﯿﻣﺯﺮﺳ ﯼﺍﺯﺍ ﺭﺩ ﺍﺭ ﺩﺎﺤﺗﺍ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻫﺏﺮﺻ ﻪﮐ ﺖﺳﺍ ﯼﺩﻭﺪﻌﻣ ﯽﺘﻔﮕﺷ ﻪﯾﺎﻣ\n\n!ﺩﻮﺷﯽﻣ ﺮﺗﮒﺭﺰﺑ [ROOT.GetFactionName] ﻭ ﺩﺭﻭﺁﯽﻣ ﺖﺳﺩ ﻪﺑ ﻥﺎﮑﻟﺎﺑ ﺭﺩ ﯼﺪﺤﺘﻣ [ROOT.GetNameDef] ،ﺩﻮﺷ ﺩﺎﺠﯾﺍ ﺪﻧﺍﻮﺗﯽﻣ ﻥﻮﻨﮐﺍ ﺎﻫﻥﺁ ﻪﻨﯾﺮﯾﺩ ﯼﻭﻼﺴﮔﻮﯾ"
+ annexation_events.6.desc_generic: ".ﺪﻨﮐ ﻪﻟﺩﺎﺒﻣ ﺎﻣ ﺎﺑ ﺩﺎﺤﺗﺍ ﺎﺑ ﺍﺭ ﺩﻮﺧ ﻦﯿﻣﺯﺮﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﻪﮐ ﺩﻮﺑ ﻝﺎﺤﺷﻮﺧ ﺪﺣ ﺯﺍ ﺶﯿﺑ [From.GetAdjective] ﺖﻟﻭﺩ"
+ annexation_events.6.a_romania: ".ﻢﯿﻨﮐﯽﻣ ﺩﻮﺑﺎﻧ ﻥﺎﺸﻧﺩﺮﮐ ﺖﺳﻭﺩ ﺎﺑ ﺍﺭ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﺎﻣ"
+ annexation_events.6.a_serbia: "!ﺎﻫﻭﻼﺳﺍ ،ﯽﻫ"
+ annexation_events.6.a_generic: "!ﺖﺳﺍ ﯽﻟﺎﻋ"
+
+ annexation_events.7.t_generic: "ﺖﺳﺍ ﻩﺩﺮﮐ ﻉﺎﻨﺘﻣﺍ [From.GetNameDefCap]"
+ annexation_events.7.desc_romania: ".ﺖﺳﺍ ﻩﺪﺷ ﻪﮐﻮﺷ ﯽﻠﮐ ﻪﺑ ﺮﺒﺧ ﻦﯾﺍ ﺯﺍ ﻪﺟﺭﺎﺧ ﺭﻮﻣﺍ ﺕﺭﺍﺯﻭ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﻨﮐﯽﻣ ﺩﺭ ﺩﺮﺳ ﺎﻣﺍ ﻪﻧﺎﺑﺩﺆﻣ ﯽﻠﮑﺷ ﻪﺑ ﺍﺭ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﻝﺎﻘﺘﻧﺍ ﯼﺍﺮﺑ ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ ﻪﮐ ﺪﻧﺍﻩﺩﺎﺘﺳﺮﻓ ﯽﻣﺎﯿﭘ ﯽﮔﺯﺎﺗ ﻪﺑ ﺎﻫﻥﺁ — ﻢﯾﺍﻩﺩﺮﮑﻧ ﮎﺭﺩ ﻢﯾﺩﺮﮐﯽﻣ ﺮﮑﻓ ﻪﮐ ﺭﻮﻃﻥﺁ ﺍﺭ [FROM.GetName] ﺎﻣ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ"
+ annexation_events.7.desc_serbia: ".ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﻪﻘﻄﻨﻣ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺍﺭ ﺕﺭﺎﻈﻧ ﺖﺤﺗ ﯽﻠﺤﻣ ﯼﺎﻫﺖﻟﻭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ .ﺪﻧﺩﺮﮐ ﻪﮐﻮﺷ ﺍﺭ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺖﺌﯿﻫ ،ﻪﻧﺍﺪﻨﻤﺗﻭﺎﺨﺳ ﺩﺎﻬﻨﺸﯿﭘ ﻦﯾﺍ ﺩﺭ ﺎﺑ ،ﺮﺘﺸﯿﺑ ﯼﺎﻫﯼﺮﯿﮔﺭﺩ ﻪﺑ ﻥﺪﺷ ﻩﺪﯿﺸﮐ ﺯﺍ ﻩﺍﺮﮐﺍ ﻪﺑ ﻪﺘﻔﮔﺎﻧ ﯼﺍﻩﺭﺎﺷﺍ ﻭ ﻦﯿﻣﺯﺮﺳ ﻝﺎﻘﺘﻧﺍ ﺖﯾﺮﯾﺪﻣ ﺭﺩ ﻥﺎﺸﺘﻟﻭﺩ ﯽﯾﺎﻧﺍﻮﺗ ﻪﺑ ﺖﺒﺴﻧ ﻥﺎﻨﯿﻤﻃﺍ ﻡﺪﻋ ﻪﺑ ﺩﺎﻨﺘﺳﺍ ﺎﺑ ﺎﻫﺏﺮﺻ"
+ annexation_events.7.desc_generic: ".ﺪﻧﺍﻩﺩﺮﮐ ﯼﺭﺍﺩﺩﻮﺧ ﺎﻣ ﺩﺎﺤﺗﺍ ﻪﺑ ﻦﺘﺳﻮﯿﭘ ﺯﺍ ﺎﻫﻥﺁ ،ﺕﺭﻮﺻ ﺮﻫ ﺭﺩ .ﺩﺭﺍﺪﻧ ﺩﺎﻤﺘﻋﺍ ﺎﻣ ﺩﺎﻬﻨﺸﯿﭘ ﻪﺑ ﺎﯾ ﺖﺴﯿﻧ ﺩﻮﺧ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﯼﺮﯿﮔﺲﭘﺯﺎﺑ ﻥﺎﻫﺍﻮﺧ ﯽﻓﺎﮐ ﻩﺯﺍﺪﻧﺍ ﻪﺑ [From.GetAdjective] ﺖﻟﻭﺩ ﺍﺮﻫﺎﻇ"
+ annexation_events.7.a_generic: ".ﺖﺳﺎﻫﻥﺁ ﻥﺁ ﺯﺍ ﻥﺎﯾﺯ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ"
+
+ annexation_events.8.t_romania: "!ﺪﻨﮐﯽﻣ ﺖﻧﺎﯿﺧ ﺎﻣ ﻪﺑ [former_faction_member.GetNameDefCap]"
+ annexation_events.8.t_generic: "ﺪﻨﮐﯽﻣ ﺎﻫﺭ ﺍﺭ [Root.GetFactionName] ،[former_faction_member.GetNameDefCap]"
+ annexation_events.8.desc_romania: ".ﻢﯾﺪﺷﯽﻤﻧ ﺮﺒﺧﺎﺑ - [former_faction_member.GetNameDef] ﺯﺍ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﺝﺍﺮﺧﺍ ﻥﺁ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ - ﻪﻠﻣﺎﻌﻣ ﻦﯾﺍ ﻞﯿﻤﮑﺗ ﺮﺒﺧ ﻡﻼﻋﺍ ﺯﺍ ﺮﮔﺍ ﺩﻮﺒﻧ ﮎﺎﻧﺩﺭﺩ ﻥﺍﺪﻨﭼ ﺪﯾﺎﺷ ﻪﺑﺮﺿ ﻦﯾﺍ .ﺪﻨﺑﺎﯾ ﺖﺳﺩ ﯽﻘﻓﺍﻮﺗ ﻪﺑ ،ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ ﯽﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﻪﺑ ﺖﺒﺴﻧ ﻥﺎﺸﯾﺎﻫﺎﻋﺩﺍ ﻦﺘﺧﺎﺳ ﻩﺩﺭﻭﺁﺮﺑ ﯼﺍﺮﺑ ﻪﮐ ﺖﯿﻧ ﻦﯾﺍ ﺎﺑ ،ﺖﺳﺍ ﻩﺩﻮﺑ [FROM.GetNameDef] ﺎﺑ ﯼﺍﻪﻧﺎﻣﺮﺤﻣ ﺕﺍﺮﮐﺍﺬﻣ ﺮﯿﮔﺭﺩ [former_faction_member.GetNameDef] ﻪﮐ ﺪﺷ ﻼﻣﺮﺑ ﺯﻭﺮﻣﺍ .ﺖﺳﺍ ﻩﺪﻨﻨﮑﺷ ﺭﺎﯿﺴﺑ ﯼﺮﻣﺍ ﺖﺳﺎﯿﺳ ﺭﺩ ﯽﺘﺳﻭﺩ ﺍﺮﻫﺎﻇ ﺎﻣﺍ ،ﺖﺳﺍ ﺭﺍﻮﺘﺳﺍ ﯽﻧﺎﻤﯿﭘﻢﻫ ﻭ ﻖﻔﺘﻣ ﻪﺘﻔﺷﺁ ﻥﺍﺭﻭﺩ ﻦﯾﺍ ﺭﺩ [former_faction_member.GetNameDef] ﺪﻧﺩﺮﮐﯽﻣ ﺮﮑﻓ ﻪﻤﻫ ،ﻦﯾﺍ ﺯﺍ ﺶﯿﭘ ﺎﺗ !ﺖﺳﺍ ﻩﺪﺷ ﺭﺍﻭﺁ ﺎﻣ ﺮﺳ ﺮﺑ ﺖﻧﺎﯿﺧ\n\n.ﺖﺳﺍ ﺮﯿﻐﺘﻣ ﻥﺎﺷﯽﯾﻭﺭﻭﺩ ﺮﻃﺎﺧ ﻪﺑ [former_faction_member.GetNameDef] ﺕﺍﺯﺎﺠﻣ ﻥﺪﺷ ﺭﺎﺘﺳﺍﻮﺧ ﺎﺗ ﯼﺪﯿﻣﺍﺎﻧ ﻭ ﮎﻮﺷ ﺯﺍ ﺖﻟﻭﺩ ﻥﻭﺮﯿﺑ ﻭ ﻥﻭﺭﺩ ﺭﺩ ﺎﻫﺶﻨﮐﺍﻭ ﻭ ،ﻢﯾﺍﻩﺪﺷ ﺮﯿﮕﻠﻓﺎﻏ ﻼﻣﺎﮐ ﺭﺎﺒﺧﺍ ﻦﯾﺍ ﺯﺍ ﺎﻣ"
+ annexation_events.8.desc_generic: ".ﺖﺳﺍ ﻥﺩﺍﺩ ﻭﺮﻓ ﯼﺍﺮﺑ ﺦﻠﺗ ﯽﺻﺮﻗ — ﺩﻮﺟﻭ ﻦﯾﺍ ﺎﺑ ﺎﻣﺍ ،ﻢﯿﻫﺩ ﻞﯾﻮﺤﺗ ﺎﻫﻥﺁ ﻪﺑ ﻢﯿﺘﺴﻧﺍﻮﺗﯽﻤﻧ ﺰﮔﺮﻫ ﺎﻣ ﻪﮐ ﺩﻮﺑ ﯽﻨﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺪﯾﺎﺷ .ﺪﻧﺍﻪﺘﺳﻮﯿﭘ [FROM.GetFactionName] ﻪﺑ ﻭ ﻩﺩﺮﮐ ﺎﻫﺭ ﺍﺭ ﺎﻣ ﺩﺎﺤﺗﺍ ﺎﻫﻥﺁ .ﺪﻨﮐ ﺩﺭ ﺍﺭ ﻥﺁ ﺖﺴﻧﺍﻮﺘﻧ [former_faction_member.GetNameDef] ﻪﮐ ﺩﻮﺑ ﮒﺭﺰﺑ ﺭﺪﻗﻥﺁ ،ﯽﯾﺎﻋﺩﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ [FROM.GetNameDef] ﻂﺳﻮﺗ ﻩﺪﺷ ﻪﺋﺍﺭﺍ ﺩﺎﻬﻨﺸﯿﭘ ﺪﺳﺭﯽﻣ ﺮﻈﻧ ﻪﺑ"
+ annexation_events.8.a_romania: "!ﻢﯾﺍﻩﺪﻧﺍﺭﺬﮔ ﺮﺳ ﺯﺍ ﻢﻫ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﯽﯾﺎﻫﺰﯿﭼ ﻡﺎﻤﺗ ﺯﺍ ﺲﭘ ﻦﯾﺍ ﻭ"
+ annexation_events.8.a_generic: "...ﻢﯾﺮﯿﮕﻧ ﺭﺍﺮﻗ ﻞﺑﺎﻘﺘﻣ ﻦﯿﻓﺮﻃ ﺭﺩ ﻢﯾﺭﺍﻭﺪﯿﻣﺍ"
+
+ annexation_events.184.t: "؟ﻞﯿﻧﻭﺍ ﻥﺍﺪﻧﺎﺧ ﯼﺎﯿﺣﺍ"
+ annexation_events.184.d: "ﯽﺧﺮﺑ ،ﻢﯾﺍﻩﺩﺮﮐ ﯽﻨﯾﺮﻓﺁﺯﺎﺑ ﺍﺭ ﯼﺪﻨﻟﺮﯾﺍ ﺖﻟﻭﺩ ﮏﯾ ﻪﮐ ﻥﻮﻨﮐﺍ\n،ﻪﻨﯾﺰﮔ ﻦﯾﺮﺗﺢﺿﺍﻭ .ﺪﻧﺍﻩﺩﺍﺩ ﺍﺭ ﺪﻨﻟﺮﯾﺍ ﺖﻨﻄﻠﺳ ﯼﺎﯿﺣﺍ ﺩﺎﻬﻨﺸﯿﭘ\n،ﺪﻨﻟﺮﯾﺍ ﻡﺎﻘﻣﯽﻟﺎﻋ ﻩﺎﺷ ﻦﯾﺮﺧﺁ ﻥﺎﮔﺩﺍﻮﻧ ؛ﺖﺳﺍ ﻞﯿﻧﻭﺍ ﻥﺍﺪﻧﺎﺧ\nﺭﺩ ﻢﻫ ﻭ ﻪﻟﺎﺳ ﻪﻧ ﮓﻨﺟ ﺭﺩ ﻢﻫ ﯼﺍﻩﺪﻤﻋ ﺶﻘﻧ ﻪﮐ ،ﻞﯿﻧﻭﺍ ﻥﺎﯾﺍﺮﺑ\nﻦﺋﻭﺍ ﻭ ﻞﯿﻧﻭﺍ ﻮﯿﻫ ﻭ ﺪﻧﺩﺮﮐ ﺎﻔﯾﺍ ﺪﻨﻟﺮﯾﺍ ﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ ﯼﺎﻫﮓﻨﺟ\nﻭ ﺎﻫﯽﺴﯿﻠﮕﻧﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ ﯼﺭﺎﯿﺴﺑ ﮒﺭﺰﺑ ﯼﺎﻫﯼﺯﻭﺮﯿﭘ ﻞﯿﻧﻭﺍ ﻭﺭ\nﺯﺍ ﯼﻮﺑﺎﻧﻼﮐ ﻪﺧﺎﺷ ﯽﻠﻌﻓ ﺮﺒﻫﺭ .ﺪﻧﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺎﻫﯼﺪﻨﻠﺗﺎﮑﺳﺍ\nﻭ ﺩﺭﺍﺩ ﺖﻣﺎﻗﺍ ﻝﺎﻐﺗﺮﭘ ﺭﺩ ،ﻞﯿﻧﻭﺍ ﺎﯾﺭﺎﻣ ﻪﺧﺭﻮﺧ ،ﻞﯿﻧﻭﺍ ﻥﺎﻣﺩﻭﺩ\nﯽﻠﻐﺷ ؛ﺖﺳﺍ ﺭﺎﮐ ﻪﺑ ﻝﻮﻐﺸﻣ ﻕﺮﺑ ﺱﺪﻨﻬﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ\n.ﺖﺳﻭﺍ ﻩﺎﮕﯾﺎﺟ ﺯﺍ ﺮﺗﻦﯿﯾﺎﭘ ﺭﺎﯿﺴﺑ ﻪﮐ"
+ annexation_events.184.a: "!ﺪﻧﺩﺮﮔﺯﺎﺑ ﺪﻨﻟﺮﯾﺍ ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ ﺪﯾﺎﺑ ﻞﯿﻧﻭﺍ ﻥﺍﺪﻧﺎﺧ"
+ annexation_events.184.b: ".ﺪﯿﻨﮐ ﻆﻔﺣ ﺍﺭ ﯼﺪﻨﻟﺮﯾﺍ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+
+ annexation_events.185.t: "!ﺪﺳﺭﯽﻣ ﺍﺮﻓ ﻞﯿﻧﻭﺍ ﻪﺧﺭﻮﺧ"
+ annexation_events.185.d: "ﻡﺎﻘﻣﯽﻟﺎﻋ ﻩﺎﺷ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻪﺘﻓﺮﯾﺬﭘ ﻞﯿﻧﻭﺍ ﺎﯾﺭﺎﻣ ﻪﺧﺭﻮﺧ\nﺩﺭﺍﻭ ﺯﻭﺮﻣﺍ ﺢﺒﺻ ﻪﮐ ﻭﺍ .ﺪﻨﯾﺰﮔ ﺖﻣﺎﻗﺍ ﻦﯿﻠﺑﻭﺩ ﻪﻌﻠﻗ ﺭﺩ ﺪﻨﻟﺮﯾﺍ\nﻭ ﯼﻮﻗ ﯽﻤﮐﺎﺣ ﻪﮐ ﺩﻮﻤﻧ ﺪﯿﮐﺄﺗ ﻭ ﺩﺮﮐ ﯽﻧﺍﺮﻨﺨﺳ ﺍﺭﺎﺗ ﻪﭙﺗ ﺭﺩ ،ﺪﺷ\nﻭ ﻞﯿﻧﻭﺍ ﻮﯿﻫ ﯼﺎﻫﯼﺯﻭﺮﯿﭘ ﻭ ﺎﻫﺩﺭﻭﺎﺘﺳﺩ ﺮﺑ ﻭ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻝﺩﺎﻋ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺩﺮﮐ ﺪﯿﮐﺄﺗ ﺎﻫﯽﺴﯿﻠﮕﻧﺍ ﺮﺑ ﻞﯿﻧﻭﺍ ﻭﺭ ﻦﺋﻭﺍ\n،ﯼﺭﺎﯿﺴﺑ ،ﺪﻨﺘﺴﻫ ﻦﯿﮕﻤﺸﺧ ﺎﯿﺣﺍ ﻦﯾﺍ ﺯﺍ ﺖﺨﺳﺮﺳ ﻥﺎﻫﺍﻮﺧﯼﺭﻮﻬﻤﺟ\nﺪﻨﻟﺮﯾﺍ ﻖﺣﺮﺑ ﺭﻮﺸﮐ ﺲﯿﺋﺭ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺪﯾﺪﺟ ﻡﺎﻘﻣﯽﻟﺎﻋ ﻩﺎﺷ\n.ﺪﻧﺍﻪﺘﻓﺮﯾﺬﭘ"
+ annexation_events.185.a: "!ﻞﯿﻧﻭﺍ ﺩﺎﺑ ﻩﺪﻧﺯ"
+
+ annexation_events.200.t: "؟ﻢﯿﻫﺪﺑ ﯽﺴﮐ ﻪﭼ ﻪﺑ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ"
+ annexation_events.200.desc: ".ﺩﻮﺷ ﺫﺎﺨﺗﺍ ﻥﺁ ﺐﻗﺍﻮﻋ ﺯﺍ ﻞﻣﺎﮐ ﯽﻫﺎﮔﺁ ﺎﺑ ﺪﯾﺎﺑ ﯽﯾﺎﻬﻧ ﻢﯿﻤﺼﺗ ﺎﻣﺍ ،ﻢﯿﻧﺍﺪﺑ ﺪﺷ ﺮﺠﻨﻣ ﻥﺁ ﻪﺑ ﻪﮐ ﯽﮕﻨﺟ ﺯﺍ ﺮﺗﺖﯿﻤﻫﺍﻢﮐ ﺭﺎﯿﺴﺑ ﺍﺭ ﺢﻠﺻ ﻦﯾﺍ ﻪﮐ ﺖﺳﺍ ﻥﺎﺳﺁ .ﺪﺷﺎﺑ ﺮﮕﻧﻑﺭﮊ ﺪﯾﺎﺑ [ROOT.GetLeader] ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺩﻮﺷ ﻡﺪﻗ ﺶﯿﭘ ﺎﯿﻟﺎﺘﯾﺍ ﻥﺩﺮﮐ ﺪﺤﺘﻣ ﯼﺍﺮﺑ ﺖﻋﺮﺳ ﻪﺑ ﺲﭙﺳ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ ﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﻤﯿﻈﻋ ﺖﯿﻋﻭﺮﺸﻣ ﺯﺍ ﯼﺍﻩﺮﻘﻧ ﯽﻨﯿﺳ ﮏﯾ ﺭﺩ ،ﺩﻮﺷ ﻞﻘﺘﻨﻣ ﻥﺁ ﻪﺑ ﺭﺎﯿﺘﺧﺍ ﻢﯿﻨﮐﯽﻣ ﺏﺎﺨﺘﻧﺍ ﻪﮐ ﯽﺘﻟﻭﺩ ﺎﻣﺍ ،ﺪﻨﮐ ﻥﺍﺮﺒﺟ ﺍﺭ ﺎﻣ ﻒﻄﻟ ﻪﮐ ﺪﺷﺎﺑ ﯽﺘﯿﻌﻗﻮﻣ ﺭﺩ ﯼﺯﻭﺭ ﻢﯾﺭﺎﭙﺳﯽﻣ ﻭﺍ ﻪﺑ ﺍﺭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻪﮐ ﯽﺴﮐﺮﻫ ﻪﮐ ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻨﯿﻤﻀﺗ ﭻﯿﻫ .ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﺩﻮﺟﻮﻣ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﺍﺭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺪﯾﺎﺑ ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ﻊﻗﺍﻭ ﺭﺩ .ﻢﯾﺭﺍﺪﻧ ،ﺩﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﻥﺎﻣﺭﻮﺸﮐ ﻪﮐ ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻝﺎﻐﺷﺍ ﻪﻣﺍﺩﺍ ﯼﺍﺮﺑ ﯽﻧﺍﻮﺗ ﺎﯾ ﻞﯾﺎﻤﺗ ﭻﯿﻫ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻦﺷﻭﺭ [ROOT.Capital.GetName] ﺭﺩ ﻪﻤﻫ ﯼﺍﺮﺑ ﺎﻣﺍ ،ﻢﯾﺍﻩﺪﺷ ﺯﻭﺮﯿﭘ ﺎﯿﻟﺎﺘﯾﺍ ﻝﺎﻤﺷ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻢﯾﮊﺭ ﺮﺑ ﺎﻣ ﻪﭼﺮﮔﺍ"
+ annexation_events.200.a: "[?valid_italian_targets_grant^0.GetNonIdeologyNameDefCap]"
+ annexation_events.200.b: "[?valid_italian_targets_grant^1.GetNonIdeologyNameDefCap]"
+ annexation_events.200.c: "[?valid_italian_targets_grant^2.GetNonIdeologyNameDefCap]"
+ annexation_events.200.d: "[?valid_italian_targets_grant^3.GetNonIdeologyNameDefCap]"
+ annexation_events.200.e: "[?valid_italian_targets_grant^4.GetNonIdeologyNameDefCap]"
+ annexation_events.200.f: "[?valid_italian_targets_grant^5.GetNonIdeologyNameDefCap]"
+ annexation_events.200.g: "[?valid_italian_targets_grant^6.GetNonIdeologyNameDefCap]"
+ annexation_events.200.h: "[?valid_italian_targets_grant^7.GetNonIdeologyNameDefCap]"
+ annexation_events.200.i: "[?valid_italian_targets_grant^8.GetNonIdeologyNameDefCap]"
+
+ annexation_events.201.t: "؟ﻢﯿﻨﮐ ﺩﺎﻬﻨﺸﯿﭘ ﯽﺴﮐ ﻪﭼ ﻪﺑ ﺍﺭ ﺎﯿﻟﺎﺘﯾﺍ"
+ annexation_events.201.desc: ".ﺩﻮﺷ ﺫﺎﺨﺗﺍ ﻥﺁ ﺐﻗﺍﻮﻋ ﺯﺍ ﻞﻣﺎﮐ ﯽﻫﺎﮔﺁ ﺎﺑ ﺪﯾﺎﺑ ﯽﯾﺎﻬﻧ ﻢﯿﻤﺼﺗ ﺎﻣﺍ ،ﻢﯿﻧﺍﺪﺑ ﺪﺷ ﺮﺠﻨﻣ ﻥﺁ ﻪﺑ ﻪﮐ ﯽﮕﻨﺟ ﺯﺍ ﺮﺗﺖﯿﻤﻫﺍﻢﮐ ﺭﺎﯿﺴﺑ ﺍﺭ ﺢﻠﺻ ﻦﯾﺍ ﻪﮐ ﺖﺳﺍ ﻥﺎﺳﺁ .ﺪﺷﺎﺑ ﺮﮕﻧﻑﺭﮊ ﺪﯾﺎﺑ [ROOT.GetLeader] ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺩﻮﺷ ﻡﺪﻗ ﺶﯿﭘ ﺎﯿﻟﺎﺘﯾﺍ ﻥﺩﺮﮐ ﺪﺤﺘﻣ ﯼﺍﺮﺑ ﺖﻋﺮﺳ ﻪﺑ ﺲﭙﺳ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﺪﺷ ﺪﻫﺍﻮﺧ ﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﻤﯿﻈﻋ ﺖﯿﻋﻭﺮﺸﻣ ﺯﺍ ﯼﺍﻩﺮﻘﻧ ﯽﻨﯿﺳ ﮏﯾ ﺭﺩ ،ﺩﻮﺷ ﻞﻘﺘﻨﻣ ﻥﺁ ﻪﺑ ﺭﺎﯿﺘﺧﺍ ﻢﯿﻨﮐﯽﻣ ﺏﺎﺨﺘﻧﺍ ﻪﮐ ﯽﺘﻟﻭﺩ ﺎﻣﺍ ،ﺪﻨﮐ ﻥﺍﺮﺒﺟ ﺍﺭ ﺎﻣ ﻒﻄﻟ ﻪﮐ ﺪﺷﺎﺑ ﯽﺘﯿﻌﻗﻮﻣ ﺭﺩ ﯼﺯﻭﺭ ﻢﯾﺭﺎﭙﺳﯽﻣ ﻭﺍ ﻪﺑ ﺍﺭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻪﮐ ﯽﺴﮐﺮﻫ ﻪﮐ ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻨﯿﻤﻀﺗ ﭻﯿﻫ .ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﺩﻮﺟﻮﻣ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﺍﺭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺪﯾﺎﺑ ﻪﮐ ﺖﺳﺍ ﺢﺿﺍﻭ ﻊﻗﺍﻭ ﺭﺩ .ﻢﯾﺭﺍﺪﻧ ،ﺩﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ ﻥﺎﻣﺭﻮﺸﮐ ﻪﮐ ﯽﯾﺎﯿﻟﺎﺘﯾﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻝﺎﻐﺷﺍ ﻪﻣﺍﺩﺍ ﯼﺍﺮﺑ ﯽﻧﺍﻮﺗ ﺎﯾ ﻞﯾﺎﻤﺗ ﭻﯿﻫ ﺎﻣ ﻪﮐ ﺖﺳﺍ ﻦﺷﻭﺭ [ROOT.Capital.GetName] ﺭﺩ ﻪﻤﻫ ﯼﺍﺮﺑ ﺎﻣﺍ ،ﻢﯾﺍﻩﺪﺷ ﺯﻭﺮﯿﭘ ﺎﯿﻟﺎﺘﯾﺍ ﻝﺎﻤﺷ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﻢﯾﮊﺭ ﺮﺑ ﺎﻣ ﻪﭼﺮﮔﺍ"
+ annexation_events.201.a: "[?valid_italian_targets_offer^0.GetNonIdeologyNameDefCap]"
+ annexation_events.201.b: "[?valid_italian_targets_offer^1.GetNonIdeologyNameDefCap]"
+ annexation_events.201.c: "[?valid_italian_targets_offer^2.GetNonIdeologyNameDefCap]"
+ annexation_events.201.d: "[?valid_italian_targets_offer^3.GetNonIdeologyNameDefCap]"
+ annexation_events.201.e: "[?valid_italian_targets_offer^4.GetNonIdeologyNameDefCap]"
+ annexation_events.201.f: "[?valid_italian_targets_offer^5.GetNonIdeologyNameDefCap]"
+ annexation_events.201.g: "[?valid_italian_targets_offer^6.GetNonIdeologyNameDefCap]"
+ annexation_events.201.h: "[?valid_italian_targets_offer^7.GetNonIdeologyNameDefCap]"
+ annexation_events.201.i: "[?valid_italian_targets_offer^8.GetNonIdeologyNameDefCap]"
+
+#Event for Chinese tag to notify return of concessions from Japan
+ annexation_events.300.t: "ﺪﻫﺩﯽﻣ ﺲﭘ ﺍﺭ ﻦﯿﭼ ﺭﺩ ﺩﻮﺧ ﺕﺍﺯﺎﯿﺘﻣﺍ ﻦﭘﺍﮊ"
+ annexation_events.300.d: "ﺖﻘﻓﺍﻮﻣ ﺎﻫﻥﺁ ،ﻦﭘﺍﮊ ﺮﺑ ﺎﻣ ﯼﺯﻭﺮﯿﭘ ﺯﺍ ﺲﭘ ﺢﻠﺻ ﺕﺍﺮﮐﺍﺬﻣ ﺭﺩ\nﻑﺮﺼﺗ ﺢﻠﺻ ﻥﺎﻤﯿﭘ ﺯﺍ ﺲﭘ ﻪﮐ ﺍﺭ ﯽﻨﯿﭼ ﺯﺎﯿﺘﻣﺍ ﻪﻧﻮﮔﺮﻫ ﻪﮐ ﺪﻧﺩﺮﮐ\nﻖﺣ ﻪﺑ ﻪﮐ ﺍﺭ ﻪﭽﻧﺁ ﺎﻫﻥﺁ ،ﻦﯾﺍﺮﺑﺎﻨﺑ .ﺪﻨﻧﺍﺩﺮﮔﺯﺎﺑ ،ﺩﻮﺑ ﻩﺪﺷ\nﺮﯿﻘﺤﺗ ﻭ ﻦﯿﭼ ﯼﺍﺮﺑ ﯼﺮﮕﯾﺩ ﯼﺯﻭﺮﯿﭘ .ﺪﻧﺍﻩﺩﺍﺩ ﺲﭘ ﺖﺳﺎﻣ ﻪﺑ ﻖﻠﻌﺘﻣ\nﻪﺑ ﺮﮕﯾﺩ ﻡﺎﮔ ﮏﯾ ﺮﯿﻘﺤﺗ ﻥﺮﻗ .ﻕﺮﺷ ﺭﺩ ﺎﻣ ﯼﺎﺒﻗﺭ ﯼﺍﺮﺑ ﯼﺮﮕﯾﺩ\n.ﺖﺳﺍ ﻩﺪﺷ ﺮﺗﮏﯾﺩﺰﻧ ﺩﻮﺧ ﻥﺎﯾﺎﭘ"
+ annexation_events.300.a: ".ﺪﺷﺎﺑ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﻼﻤﻋ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻦﯿﭼ ﯽﻠﺻﺍ ﻦﯿﻣﺯﺮﺳ ﺭﺩ ﻦﭘﺍﮊ ﺫﻮﻔﻧ"
+
+### Annexation Events ###
+
+ annexation_decision: "[FROM.GetAnnexationDecisionName]"
+ annexation_decision_desc: "[FROM.GetAnnexationDecisionDesc]"
+
+ # Table of Contents
+ # Europe Events
+ # Americas Events
+ # Asia and Oceania Events
+ # Middle East Events
+ # Africa Events
+
+### Europe Events ###
+
+ #annexation_germany_desc: "For the last fifty years, the German Empire has stood united in the centre of Europe. From the once-Polish lands of Prussia to the Francophone Catholic west, from Lower Saxony in the north to Bavaria in the south, the conservative Kaiserreich created one nation where before there had been many. However, with our victory, we have a chance to radically restructure the German state structure. Our total conquest has shattered the spirit of German civil resistance, and we essentially have unlimited license to choose whichever government, or governments, serve our interests in Central Europe."
+
+ annexation_28: "ﻥﺭﻮﻟ-ﺱﺍﺰﻟﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_28_desc: "ﻩﺭﺍﺩﺍ ،ﺎﭘﻭﺭﺍ ﺭﺩ ﻥﺎﻣﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﻥﺎﻨﻤﺷﺩ ﻦﯾﺮﺧﺁ ﻢﯿﻠﺴﺗ ﻥﺎﻣﺯ ﺯﺍ\nﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﺎﻫﺕﺪﻣ ﻪﮐ ﺍﺭ ﻥﺭﻮﻟ ﻭ ﺱﺍﺰﻟﺁ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﻣ ﯽﻣﺎﻈﻧ\n.ﺖﺳﺍ ﻩﺩﺮﮐ ﻩﺭﺍﺩﺍ ﯽﻣﺎﻈﻧ ﺖﻣﻮﮑﺣ ﺎﺑ ،ﺖﺳﺍ ﻩﺩﻮﺑ ﻪﺴﻧﺍﺮﻓ ﻭ ﻥﺎﻤﻟﺁ\nﻭ ﺪﯾﺁﯽﻣ ﺩﻮﺟﻭ ﻪﺑ ﺮﯿﯿﻐﺗ ﯼﺍﺮﺑ ﯽﺗﺍﺭﺎﻈﺘﻧﺍ ﺢﻠﺻ ﺎﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\nﺪﺒﺘﺴﻣ ﻥﺍﺮﯿﻔﺳ ﺎﺑ ﺐﻠﻏﺍ ﻪﮐ ﮒﺭﻮﺒﺳﺍﺮﺘﺳﺍ ﺯﺍ ﯽﻧﺎﮔﺩﺎﺘﺳﺮﻓ\nﻩﺪﯾﺩ [ROOT.Capital.GetName] ﺭﺩ ﺕﺭﺪﻗ ﯼﺎﻫﻭﺮﻫﺍﺭ ﺭﺩ ،ﺪﻧﻮﺷﯽﻣ ﯽﻫﺍﺮﻤﻫ ﯼﻮﺴﻧﺍﺮﻓ\nﺭﺎﺸﻓ ﺖﺤﺗ ﺍﺭ ﺭﺎﺸﻓ ﺖﺤﺗ ﯼﺎﻫﺕﺍﺮﮐﻭﺭﻮﺑ ﺪﻧﺭﺍﻭﺪﯿﻣﺍ ﻭ ﺪﻧﺍﻩﺪﺷ\nﯼﺍﺮﺑ ﯽﺘﺻﺮﻓ ﺎﻣ ﺖﻟﻭﺩ ﺭﺩ ﯽﺴﮐ ﻪﮑﻧﺁ ﺯﺍ ﺶﯿﭘ ﺎﺗ ﺪﻨﻫﺩ ﺭﺍﺮﻗ\nﺎﺗﺪﻤﻋ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻉﻮﺿﻮﻣ ﻞﻣﺎﮐ ﯽﺳﺭﺮﺑ ﻭ ﻦﺘﺴﺸﻧ\nﻪﺑ ﻦﺗ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺪﻨﻧﺍﺩﺮﮔﺯﺎﺑ ﻪﺴﻧﺍﺮﻓ ﻪﺑ ﺍﺭ ﻥﺎﺑﺯﯽﻧﺎﻤﻟﺁ\nﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺭﺎﺑ ﮏﯾ ﺱﺍﺰﻟﺁ ﺎﯾﺁ ؟ﻢﯿﻫﺪﺑ ﺎﻫﻥﺁ ﯼﺎﻫﻪﺘﺳﺍﻮﺧ\nﻪﮐ ﯽﻧﺎﻣﺯ ،ﻉﻮﺿﻮﻣ ﺖﺳﺭﺩ ﯽﺳﺭﺮﺑ ﺯﺍ ﺶﯿﭘ ﺪﯾﺎﺑ ﺎﯾ ؟ﺖﺳﺍ ﯽﻧﺎﻤﻟﺁ\nﻝﺎﻐﺷﺍ ﺯﺍ ﺏﻮﺧ ﻝﺎﺳ ﺪﻨﭼ ،ﺪﻫﺩﯽﻣ ﺍﺭ ﻩﺯﺎﺟﺍ ﻦﯾﺮﺘﻬﺑ ﯽﻧﺎﻬﺟ ﺖﯿﻌﺿﻭ\n؟ﻢﯿﻫﺩ ﻪﯾﺪﻫ ﺎﻫﯽﺳﺍﺰﻟﺁ ﻪﺑ ﺍﺭ [ROOT.GetAdjective]"
+ annexation_events.1001.a: "[german_palatinate.GetGrantTerritoryEventOption]"
+ annexation_events.1001.b: "[german_baden.GetGrantTerritoryEventOption]"
+
+ annexation_8: "ﮒﺭﻮﺒﻣﺍﺰﮐﻮﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_8_desc: "ﺭﺍﺯﺁ ﺍﺭ ﮒﺭﺰﺑ ﯼﺎﻫﺕﺭﺪﻗ ﮒﺭﻮﺒﻣﺍﺰﮐﻮﻟ ﻪﻠﺌﺴﻣ ،ﺎﻫﻥﺮﻗ ﯼﺍﺮﺑ\n،ﻥﺎﻤﻟﺁ ﺖﻣﻮﮑﺣ ﻝﺎﺳ ﺞﻨﭘ ﻭ ﺖﺴﯿﺑ ﻭ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺯﺍ ﺲﭘ .ﺩﺍﺩﯽﻣ\nﻭ ﺪﻧﺭﺍﺩ ﻝﻼﻘﺘﺳﺍ ﻥﺎﻣﺭﺁ ﮒﺭﻮﺒﻣﺍﺰﮐﻮﻟ ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﯽﻤﮐ ﺩﺍﺮﻓﺍ\nﯽﯾﺎﺸﮔﺰﻣﺭ ﻭ ﮏﯾﺩﺰﻧ ﯽﯾﺍﻮﻫ ﯽﻧﺎﺒﯿﺘﺸﭘ ،ﻢﺴﯿﻟﺎﮑﯾﺪﻨﺳ ﺮﺼﻋ ﺭﺩ\nﻪﮑﻠﺑ ،ﺮﯿﻘﺤﺗ ﺎﺑ ﻪﻧ ﮏﯿﻟﺎﺳ ﻥﻮﻧﺎﻗ ﻪﺑ ﻩﺭﺎﺷﺍ ﻪﻧﻮﮔﺮﻫ ،ﯼﺭﺎﮕﻧﺰﻣﺭ\nﻪﺸﻘﻧ ﻪﺑ ﮒﺭﻮﺒﻣﺍﺰﮐﻮﻟ ﮒﺭﺰﺑ ﻦﯿﺸﻧﮎﻭﺩ .ﺖﺳﺍ ﻩﺪﺷ ﻪﺟﺍﻮﻣ ﺕﺮﯿﺣ ﺎﺑ\nﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﻪﺑ ﯼﺯﺎﯿﻧ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺸﮔ ﺪﻫﺍﻮﺨﻧ ﺯﺎﺑ ﺎﭘﻭﺭﺍ\nﮏﯾ ﺯﺍ ﺶﯿﺑ ﯽﻤﮐ ﮒﺭﻮﺒﻣﺍﺰﮐﻮﻟ .ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺰﯿﻧ ﻥﺎﻤﻟﺁ ﻪﺑ ﻥﺁ\nﺩﻮﺑ ﮏﯾﮋﻠﺑ ﺲﭙﺳ ﻭ ﻪﺴﻧﺍﺮﻓ ﺯﺍ ﯽﺸﺨﺑ ﯽﺘﯾﺎﮑﺷ ﭻﯿﻫ ﻥﻭﺪﺑ ﺶﯿﭘ ﻥﺮﻗ\nﻪﮐ ﺖﺴﯿﻧ ﯽﮑﺷ ،ﺪﺷﺎﺑ ﺎﻣ ﯽﺟﺭﺎﺧ ﺖﺳﺎﯿﺳ ﺖﻣﺪﺧ ﺭﺩ ﯽﻤﯿﻤﺼﺗ ﺮﮔﺍ ﻭ\n.ﺩﺮﮐ ﺪﻫﺍﻮﺨﻧ ﺩﺎﺠﯾﺍ ﯽﻠﮑﺸﻣ ﭻﯿﻫ ﮒﺭﻮﺒﻣﺍﺰﮐﻮﻟ ﺰﯿﻧ ﺭﺎﺑ ﻦﯾﺍ"
+
+ annexation_781: "ﺪﻧﻼﻨﯾﺍﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_781_desc: "ﻭ ﻥﺎﻤﻟﺁ ﺮﺑ ﺱﻭﺮﭘ ﻂﻠﺴﺗ ﺱﺎﺳﺍ ﻭ ﻪﯾﺎﭘ ،ﻥﺎﻤﻟﺁ ﺖﻌﻨﺻ ﻩﺪﻨﭙﺗ ﺐﻠﻗ\nﺕﺎﻬﺟ ﯽﺧﺮﺑ ﺯﺍ ﺪﻧﻼﻨﯾﺍﺭ — ﻡﻭﺩ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﻪﻧﺎﯿﺸﺣﻭ ﻪﻨﺤﺻ\n،ﻪﺠﯿﺘﻧ ﺭﺩ .ﺖﺳﺍ ﻢﺘﺴﯿﺑ ﻥﺮﻗ ﯼﺎﻫﺖﺸﺣﻭ ﯼﺍﺮﺑ ﻥﺎﮑﻣ ﻦﯾﺮﺗﻝﻮﺌﺴﻣ\nﺯﺍ ﺪﻧﻼﻨﯾﺍﺭ ﯼﺯﺎﺳﺍﺪﺟ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻣ ﺖﻟﻭﺩ ﻥﺍﺭﻭﺎﺸﻣ ﺯﺍ ﯽﺧﺮﺑ\nﺍﺭ ﻪﻘﻄﻨﻣ ﻥﺩﺮﮐ ﺞﻠﻓ ﯼﺍﺮﺑ ﻥﻼﮐ ﯼﺎﻫﺖﻣﺍﺮﻏ ﻞﯿﻤﺤﺗ ﯽﺘﺣ ﻭ ﻥﺎﻤﻟﺁ\nﻩﺭﺎﺑﻭﺩ ﺎﻫﯼﺩﻭﺯ ﻦﯾﺍ ﻪﺑ ﺪﻧﺍﻮﺘﺑ ﻥﺎﻤﻟﺁ ﻪﮐ ﺖﺳﺍ ﺪﯿﻌﺑ ﺪﻧﺍﻩﺩﺍﺩ\nﯼﺮﮔﻪﺘﺨﯾﺭ ﺕﺎﺠﻧﺎﺧﺭﺎﮐ ﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﻥﺁ ﻭ ﺪﻨﮐ ﺪﯾﺪﻬﺗ ﺍﺭ ﺎﻣ\nﺭﺎﯿﺴﺑ ﯼﺩﺎﺼﺘﻗﺍ ﮏﯾﺮﺷ ﻭ ﺪﺤﺘﻣ ،ﺎﻫﻥﺁ ﻥﻭﺪﺑ ﯼﺎﺟ ﻪﺑ ،ﺭﻭﺭ\nﻪﺑ ﻪﮐ ﺖﺳﺍ ﻪﻧﻼﻗﺎﻋ ،ﻢﯾﺮﯿﮕﺑ ﻪﮐ ﯽﻤﯿﻤﺼﺗ ﺮﻫ .ﺪﻨﺷﺎﺑ ﯼﺮﺗﺎﻧﺍﻮﺗ\nﻝﺎﻐﺷﺍ ﺍﺭ ﺪﻧﻼﻨﯾﺍﺭ ﺮﺘﺸﯿﺑ ﻪﭼﺮﻫ ﺍﺮﯾﺯ ،ﻢﯿﻨﮐ ﺫﺎﺨﺗﺍ ﺍﺭ ﻥﺁ ﺖﻋﺮﺳ\n.ﺪﯿﻌﻠﺑ ﺪﻫﺍﻮﺧ ﺍﺭ ﺎﻣ ﺯﺍ ﯼﺮﺘﺸﯿﺑ ﻊﺑﺎﻨﻣ ،ﺪﯿﻟﻮﺗ ﯼﺎﺟ ﻪﺑ ،ﻢﯿﻨﮐ"
+ annexation_events.1003.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻨﯾﺍﺭ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1003.b: ".ﺪﯿﻨﮐ ﻝﺎﻤﻋﺍ ﺍﺭ ﯽﻨﯿﮕﻨﺳ ﯼﺎﻫﺖﻣﺍﺮﻏ ﻭ ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻨﯾﺍﺭ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1003.c: "[hesse.GetGrantTerritoryEventOption]"
+ annexation_events.1003.d: "[westphalia.GetGrantTerritoryEventOption]"
+ annexation_events.1003.e: ".ﺪﯿﻫﺪﺑ [germany.GetNonIdeologyNameDef] ﻪﺑ ﺍﺭ ﻪﯿﻘﺑ ﻭ ﻩﺩﺮﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﻦﯾﺍﺭ ﺩﻭﺭ ﯽﺑﺮﻏ ﻪﻧﺍﺮﮐ"
+ annexation_events.1003.f: ".ﺪﯿﻫﺪﺑ [hesse.GetNonIdeologyNameDef] ﻪﺑ ﺍﺭ ﻪﯿﻘﺑ ﻭ ﻩﺩﺮﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﻦﯾﺍﺭ ﺩﻭﺭ ﯽﺑﺮﻏ ﻪﻧﺍﺮﮐ"
+ annexation_events.1003.g: ".ﺪﯿﻫﺪﺑ [westphalia.GetNonIdeologyNameDef] ﻪﺑ ﺍﺭ ﻪﯿﻘﺑ ﻭ ﻩﺩﺮﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﻦﯾﺍﺭ ﺩﻭﺭ ﯽﺑﺮﻏ ﻪﻧﺍﺮﮐ"
+ annexation_events.1003.h: ".ﺪﯿﻨﮐ ﻪﻤﯿﻤﺿ ﺍﺭ ﻦﯾﺍﺭ ﺩﻭﺭ ﯽﺑﺮﻏ ﻪﻧﺍﺮﮐ"
+
+ annexation_59: "ﻥﺎﻤﻟﺁ ﻝﺎﻤﺷ ﺖﺷﻮﻧﺮﺳ"
+ annexation_59_desc: "ﺏﻮﻠﻐﻣ ﺍﺭ ﻥﺎﻤﻟﺁ ،ﺪﺑﺎﯾ ﻂﻠﺴﺗ ﺎﭘﻭﺭﺍ ﺮﺑ ﺱﻭﺮﭘ ﻪﮑﻧﺁ ﺯﺍ ﺶﯿﭘ\nﻥﻮﯿﺳﺍﺭﺪﻔﻨﮐ ﺎﺑ ،ﺩﺯﺎﺳ ﺏﻮﻠﻐﻣ ﺍﺭ ﻥﺎﻤﻟﺁ ﻪﮑﻧﺁ ﺯﺍ ﺶﯿﭘ ﻭ ﺖﺧﺎﺳ\nﺍﺪﺟ ﺰﯿﻧ ﺍﺭ ﻥﺎﻤﻟﺁ ﻝﺎﻤﺷ ﯽﺘﺣ [Root.GetNameDef] ﻥﻮﻨﮐﺍ .ﺩﺮﮐ ﺯﺎﻏﺁ ﯽﻟﺎﻤﺷ ﻥﺎﻤﻟﺁ\nﺭﺩ ﯽﺘﺷﻮﻧﺮﺳ ﻪﭼ ﺪﻨﮐ ﺺﺨﺸﻣ ﻪﮐ ﺖﺳﺍ [Root.GetNameDef] ﻩﺪﻬﻋ ﺮﺑ ﻦﯾﺍ ﻭ ﺖﺳﺍ ﻩﺩﺮﮐ\nﺖﻟﻭﺩ ﮏﯾ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ .ﺖﺳﺍ ﯽﻠﻔﺳ ﯽﻧﻮﺴﮐﺎﺳ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺭﺎﻈﺘﻧﺍ\nﻭ ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﮓﯾﺍﻮﺷﻥﻭﺍﺮﺑ ﺎﯾ ﮒﺭﻮﺒﻣﺎﻫ ﺭﺩ ﺮﻘﺘﺴﻣ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ\nﻥﺎﻤﻟﺁ ﯽﺳﺎﯿﺳ ﯽﮔﺪﻧﺯ ﺰﮐﺮﻣ ،ﺮﯿﺧﺍ ﯼﺎﻫﻥﺮﻗ ﺭﺩ ﺭﺎﺑ ﻦﯿﺘﺴﺨﻧ ﯼﺍﺮﺑ\nﻢﯿﻤﺼﺗ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺮﮕﯾﺩ ﻑﺮﻃ ﺯﺍ .ﻢﯿﻨﮐ ﻞﻘﺘﻨﻣ ﺏﺮﻏ ﺖﻤﺳ ﻪﺑ ﺍﺭ\nﺎﻬﺑ ﺩﻮﺧ ﯽﻧﺎﻤﻟﺁ ﺪﺤﺘﻣ ﯼﺎﻫﺖﻟﻭﺩ ﺯﺍ ﺮﮕﯾﺩ ﯽﮑﯾ ﻪﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ\nﺩﺪﺠﻣ ﺩﺎﺤﺗﺍ ﯼﺍﺮﺑ ﺍﺭ ﺎﻫﻥﺁ ﺕﺭﺪﻗ ﻭ ﺖﯿﻋﻭﺮﺸﻣ ﻻﺎﻤﺘﺣﺍ ﻭ ﻢﯿﻫﺩ\nﻩﺪﻬﻋ ﺯﺍ ﺎﯾﺁ .ﻢﯿﻨﮐ ﺖﯾﻮﻘﺗ ﺮﮕﯾﺩ ﯼﺯﻭﺭ ﺭﺩ ﻥﺎﺷﺩﻮﺧ ﻂﺳﻮﺗ ﻥﺎﻤﻟﺁ\nﺎﻣ ﻥﺍﺯﺎﺑﺮﺳ ﺎﯾﺁ ،ﺎﭘﻭﺭﺍ ﺖﯿﻨﻣﺍ ﯼﺍﺮﺑ ﺎﯾ ؟ﻢﯾﺁﯽﻣﺮﺑ ﻥﺁ ﮏﺴﯾﺭ\nﻝﺎﻐﺷﺍ ﺍﺭ ﻥﺎﻤﻟﺁ ﻝﺎﻤﺷ ﯽﻨﯿﺑﺶﯿﭘ ﻞﺑﺎﻗ ﯼﺍﻩﺪﻨﯾﺁ ﯼﺍﺮﺑ ﺪﯾﺎﺑ\n؟ﺪﻨﻨﮐ"
+ annexation_events.1004.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻟﺎﻤﺷ ﻥﺎﻤﻟﺁ ﺖﻟﻭﺩ ﮏﯾ"
+
+ annexation_782: "[782.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_782_desc: "ﻥﺎﺑﺯﯽﻧﺎﻤﻟﺁ ﻥﺎﺘﺳﺍ ،ﺱﻭﺮﭘ ﻢﺴﯿﻟﺎﯾﺮﻣﺍ ﻥﺎﯿﻧﺎﺑﺮﻗ ﻦﯿﺘﺴﺨﻧ ﺯﺍ ﯽﮑﯾ\nﺱﻭﺮﭘ ﻪﮐ ﺩﻮﺑ 1860 ﻪﻫﺩ ﺭﺩ ﮓﯾﻮﺴﻠﺷ ﻡﻭﺩ ﮓﻨﺟ ﯽﭘ ﺭﺩ .ﺩﻮﺑ [782.GetName]\nﻩﺪﺷ ﺯﺎﻏﺁ ﻪﻘﻄﻨﻣ ﺭﺩ ﻥﺎﺸﻫﺎﮕﯾﺎﭘ ﻥﻮﻣﺍﺮﯿﭘ ﻪﮐ ﯽﮕﻨﺟ ﺯﺍ ﺖﺴﻧﺍﻮﺗ\nﻥﺮﻗ ﺭﺩ ﻥﺎﻤﻟﺁ ﻭ ﮎﺭﺎﻤﻧﺍﺩ ﻪﭼﺮﮔﺍ ﻭ ﺪﺑﺎﯾ ﻂﻠﺴﺗ ﻥﺎﻤﻟﺁ ﺮﺑ ،ﺩﻮﺑ\nﻪﻄﻘﻧ ﻥﺎﻨﭽﻤﻫ ﯽﻠﺤﻣ ﺖﯿﻌﻤﺟ ﯼﺍﺮﺑ ﺎﻣﺍ ،ﺪﻧﺍﻩﺩﻮﺑ ﺪﺤﺘﻣ ﻥﺁ ﺯﺍ ﺲﭘ\nﺎﺑ .ﺪﻧﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﻥﺎﮕﻧﺎﮕﯿﺑ ﻂﺳﻮﺗ ﻪﮐ ﺖﺳﺍ ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﯽﻔﻌﺿ\nﻢﻬﺒﻣ ﻞﺋﺎﺴﻣ ﺮﺑ ﯽﻣﺎﻈﻧ ﻭ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﯼﺎﻫﺕﺭﻭﺮﺿ ﯽﻫﺎﮔ ،ﻝﺎﺣ ﻦﯾﺍ\nﻥﺎﺘﺳﺩ ﺭﺩ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﻪﮐ ﺖﺴﯿﻧ ﯽﮑﺷ ﻭ ﺪﻨﮐﯽﻣ ﻪﺒﻠﻏ ﯽﻧﺎﺑﺯ ﺦﯾﺭﺎﺗ\nﻩﺪﻧﺎﻣﺮﻓ .ﺖﺳﺍ ﯽﮐﺭﺎﻤﻧﺍﺩ ﻦﻤﺷﺩ ﮏﯾ ﺯﺍ ﺮﺗﻦﻣﺍ ﯽﻧﺎﻤﻟﺁ ﺪﺤﺘﻣ ﮏﯾ\nﺎﻫﯽﻣﺍﺭﺁﺎﻧ ﯼﺪﻣﺁﺭﺎﮐ ﺭﻮﻃ ﻪﺑ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻪﻘﻄﻨﻣ ﺭﺩ ﺎﻣ ﯽﻣﺎﻈﻧ\nﻢﯿﻤﺼﺗ [782.GetName] ﻩﺪﻨﯾﺁ ﺩﺭﻮﻣ ﺭﺩ ﺪﯾﺎﺑ ﺎﯾﺁ ﺎﻣﺍ ،ﺪﻨﮐﯽﻣ ﺖﯾﺮﯾﺪﻣ ﺍﺭ\n؟ﻢﯿﻫﺩ ﺕﺎﺠﻧ ﺮﺳﺩﺭﺩ ﺯﺍ ﺍﺭ ﻭﺍ ﻭ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_64: "ﺱﻭﺮﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_64_desc: "ﻥﺎﻤﻟﺁ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺠﯿﺘﻧ ﺭﺩ ﻭ ﺱﻭﺮﭘ ﻞﻘﺛ ﺰﮐﺮﻣ ﮒﺭﻮﺒﻧﺪﻧﺍﺮﺑ\nﻭ ﻮﻫﺎﯿﻫ ﺯﺍ ﺮﭘ ﻦﯿﻟﺮﺑ ،ﺎﻫﻪﻫﺩ ﯼﺍﺮﺑ .ﺩﻮﺑ ﺱﻭﺮﭘ ﻂﺳﻮﺗ ﻩﺪﺷﻪﺘﺧﺎﺳ\nﯼﺎﻫﺕﺎﻤﻠﭙﯾﺩ ﻭ ﻥﺍﺭﺍﺪﻤﺘﺳﺎﯿﺳ ﻞﻣﺎﺷ ﺮﺘﺸﯿﺑ ﻪﮐ ﺩﻮﺑ ﺖﯿﻟﺎﻌﻓ\nﺕﺍﺭﻮﺘﺳﺩ ﻭ ﺎﻫﺩﺎﯾﺮﻓ ﺎﺑ [GetYear] ﻥﺎﻣﺯ ﺯﺍ ﺎﻣﺍ ،ﺪﺷﯽﻣ ﮒﺭﺰﺑ ﯼﺎﻫﺕﺭﺪﻗ\nﻩﺍﺮﻤﻫ [Root.GetAdjective] ﯽﻣﺎﻈﻧ ﺖﻣﻮﮑﺣ ﺖﺤﺗ ﻩﺪﺷﻞﯿﻤﺤﺗ ﺕﻮﮑﺳ ،ﻥﻮﻨﮐﺍ ﻭ ﻥﺎﯿﻣﺎﻈﻧ\nﺭﺎﭼﺎﻧ ﻪﺑ ﺎﺒﯾﺮﻘﺗ ،ﻥﺎﻤﻟﺁ ﻦﯿﺸﯿﭘ ﺖﻟﻭﺩ ﻦﺘﻓﺎﯾ ﻥﺎﯾﺎﭘ ﺎﺑ .ﺖﺳﺍ\n.ﺪﺳﺭﯽﻣ ﺍﺮﻓ ﺪﯾﺪﺟ ﺖﻟﻭﺩ ﮏﯾ ﺯﺎﻏﺁ\n\nﺩﺎﺤﺗﺍ ﯼﺍﺮﺑ ﯼﺪﻨﻤﺗﺭﺪﻗ ﯽﻋﺪﻣ ﻦﯿﻟﺮﺑ ﺭﺩ ﺮﻘﺘﺴﻣ ﯽﻧﺎﻤﻟﺁ ﺖﻟﻭﺩ ﮏﯾ\nﺭﺩ ﯽﺧﺮﺑ ﻭﺭ ﻦﯾﺍ ﺯﺍ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺮﮕﯾﺩ ﯼﺯﻭﺭ ﺭﺩ ﻥﺎﻤﻟﺁ ﺩﺪﺠﻣ\nﮏﯾ ﻪﺑ ﻦﯿﻟﺮﺑ ﻭ ﮒﺭﻮﺒﻧﺪﻧﺍﺮﺑ ﻪﮐ ﺪﻧﺍﻩﺩﺍﺩ ﺩﺎﻬﻨﺸﯿﭘ ﺎﻣ ﺖﻟﻭﺩ\nﺎﺗ ﺪﻧﻮﺷ ﺭﺍﺬﮔﺍﻭ ﯽﺑﺮﻏ ﯼﺮﻬﺷ ﺭﺩ ﺮﻘﺘﺴﻣ ﯽﻧﺎﻤﻟﺁ ﮏﭼﻮﮐ ﺮﻬﺷﺖﻟﻭﺩ\nﮏﯾ ﻪﺑ ﺯﺎﯿﻧ ﻪﺑ ﺮﮕﯾﺩ ﯽﺧﺮﺑ .ﺩﺭﻭﺎﯿﻧ ﺮﺑ ﺮﺳ ﻩﺭﺎﺑﻭﺩ ﺰﮔﺮﻫ ﺱﻭﺮﭘ\nﻥﺎﺸﯾﺎﻫﺯﺮﻣ ﺭﺩ ﻥﺎﻤﻧﺎﻨﻤﺷﺩ ﺎﺑ ﻪﻠﺑﺎﻘﻣ ﯼﺍﺮﺑ ﯽﺳﻭﺮﭘ ﯼﻮﻗ ﺪﺤﺘﻣ\nﺮﺑ ﺎﻣ ﯽﻣﺎﻈﻧ ﯼﺮﺗﺮﺑ ﺎﺑ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺎﻋﺩﺍ ﻭ ﺪﻨﻨﮐﯽﻣ ﻩﺭﺎﺷﺍ\nﻪﺑ ﺍﺭ ﺎﻣ ﻩﺭﺎﺑﻭﺩ ﻪﮐ ﺪﯾﺩﯽﻤﻧ ﻢﻫ ﺏﺍﻮﺧ ﺭﺩ ﺰﮔﺮﻫ ﺱﻭﺮﭘ ،ﺎﭘﻭﺭﺍ\nﻝﺎﻐﺷﺍ ﮏﯾ ﺰﻨﻃ ﺪﻨﻧﺍﻮﺗﯽﻣ ﺎﻫﯽﺳﻭﺮﭘ ،ﮏﺷ ﻥﻭﺪﺑ .ﺪﺒﻠﻄﺑ ﻩﺯﺭﺎﺒﻣ\n.ﺪﻨﻨﮐ ﮎﺭﺩ ﺍﺭ ﯽﻧﻻﻮﻃ ﻭ ﺏﻮﺧ «ﺖﻗﻮﻣ» ﯽﻣﺎﻈﻧ"
+ annexation_events.1006.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﺳﻭﺮﭘ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1006.c: "[north_germany.GetGrantTerritoryEventOption]"
+
+ annexation_776: "[776.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_776_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [776.GetName] ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1007.a: "[poznan.GetGrantTerritoryEventOption]"
+ annexation_events.1007.b: "[pomerania.GetGrantTerritoryEventOption]"
+
+ annexation_5: "[5.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_5_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [5.GetName] ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1008.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻗﺮﺷ ﺱﻭﺮﭘ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1008.b: "[hither_pomerania.GetGrantTerritoryEventOption]"
+ annexation_events.1008.c: "[farther_pomerania.GetGrantTerritoryEventOption]"
+
+ annexation_86: "[86.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_86_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [86.GetName] ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1009.a: "[neumark.GetGrantTerritoryEventOption]"
+
+ annexation_777: "[777.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_777_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [777.GetName] ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1010.a: "[plock.GetGrantTerritoryEventOption]"
+ annexation_events.1010.b: "[west_prussia.GetGrantTerritoryEventOption]"
+
+ annexation_188: "[188.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_188_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [188.GetName] ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1011.a: "[samogitia.GetGrantTerritoryEventOption]"
+
+ annexation_67: "[67.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_67_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [67.GetName] ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_52: "ﻥﺎﻤﻟﺁ ﺏﻮﻨﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_52_desc: "ﻝﺎﺣ ﺭﺩ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﻟﺁ ﺏﻮﻨﺟ ﻪﻘﻄﻨﻣ ﻡﺎﻤﺗ\nﯽﻠﺤﻣ ﻡﺩﺮﻣ ﯼﻮﺳ ﺯﺍ ﯽﯾﺎﻫﺖﻣﻭﺎﻘﻣ ﺎﺑ ﺎﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ،ﺮﺿﺎﺣ\nﯽﻠﺤﻣ ﯼﺎﻫﺖﻟﻭﺩ ﻪﺑ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ .ﺪﻨﺘﺴﻫ ﻪﺟﺍﻮﻣ\n.ﺪﻨﻨﮐ ﯽﮔﺪﯿﺳﺭ ﯽﺘﻔﻟﺎﺨﻣ ﻪﻧﻮﮔﺮﻫ ﻪﺑ ﺎﺗ ﻢﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ ﻪﻘﻄﻨﻣ"
+ annexation_events.1013.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻥﺎﻤﻟﺁ ﺏﻮﻨﺟ ﺖﻟﻭﺩ ﮏﯾ"
+
+ annexation_10: "ﻥﺎﺘﺴﻬﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_10_desc: "ﺎﭘﻭﺭﺍ ﻪﺸﻘﻧ ﯼﻭﺭ ﺯﺍ ﻥﺪﺷ ﮎﺎﭘ ﻪﻧﺎﺘﺳﺁ ﺭﺩ ﻥﺎﺘﺴﻬﻟ ،ﺮﮕﯾﺩ ﺭﺎﺑ\nﺭﺩ ﺪﻨﻤﺗﺭﺪﻗ ﯼﺮﮕﯾﺯﺎﺑ ﯼﺭﺎﮔﺯﻭﺭ ﻪﮐ ﻥﺎﺘﺴﻬﻟ .ﺩﺭﺍﺩ ﺭﺍﺮﻗ\nﺭﺩ ﻥﺎﺘﺴﻬﻟ ﯼﺪﻨﺑﻢﯿﺴﻘﺗ ﻪﺳ ﻥﺎﯾﺮﺟ ﺭﺩ ،ﺩﻮﺑ ﺎﭘﻭﺭﺍ ﮏﯿﺘﯿﻠﭘﻮﺋﮊ\nﻪﺳ ﻪﺑ ﺍﺭ ﯽﻧﺍﻮﺘﯿﻟ-ﻥﺎﺘﺴﻬﻟ ﻊﻓﺎﻨﻤﻟﺍﮎﺮﺘﺸﻣ ،ﻢﻫﺪﺠﻫ ﻥﺮﻗ ﺮﺧﺍﻭﺍ\nﺮﺑﺍﺮﺑ ﺭﺩ ﻥﺎﻤﻟﺁ ﯼﺯﻭﺮﯿﭘ ﺎﻬﻨﺗ ﻭ ﺩﺮﮐ ﺭﺍﺬﮔﺍﻭ ﺩﻮﺧ ﻪﯾﺎﺴﻤﻫ\nﻞﮑﺷ ﻪﺑ ﻪﺘﺒﻟﺍ ،ﺩﺮﮐ ﺎﯿﺣﺍ ﺍﺭ ﻥﺁ ﻝﻭﺍ ﯽﻧﺎﻬﺟ ﮓﻨﺟ ﺭﺩ ﻪﯿﺳﻭﺭ\nﺮﺑﺍﺮﺑ ﺭﺩ ﻮﺷﺭﻭ ﺭﺩ ﺕﺎﻣﺎﻘﻣ ﻢﯿﻠﺴﺗ ﺎﺑ .ﺶﯾﻮﺧ ﻪﺘﺷﺬﮔ ﺯﺍ ﯼﺍﻪﺘﺳﻮﭘ\nﻭ ﻢﯾﺭﺍﺩ ﺖﺳﺩ ﺭﺩ ﺍﺭ ﺭﻮﺸﮐ ﺖﯾﺮﺜﮐﺍ ﻝﺮﺘﻨﮐ ﻥﻮﻨﮐﺍ ﺎﻣ ،[ROOT.GetAdjective] ﯼﺎﻫﻭﺮﯿﻧ\nﻥﺎﺘﺴﻬﻟ ﻪﺑ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﺱﺎﺳﺍ ﻦﯾﺍ ﺮﺑ\nﻥﺮﻗ ﺩﻭﺪﺤﻣ ﯽﻫﺎﺷﺩﺎﭘ ﻩﺩﻭﺪﺤﻣ ﺭﺩ ﻢﮐﺖﺳﺩ ،ﻢﯿﻨﮐ ﺎﻄﻋﺍ ﺍﺭ ﺵﺍﯼﺩﺍﺯﺁ\nﺰﯿﭼﭻﯿﻫ ،ﻢﯿﺘﺷﺍﺩﺮﺑ ﺍﺭ ﻡﺎﮔ ﻦﯾﺍ ﻪﮐ ﯽﻣﺎﮕﻨﻫ ،ﻪﺘﺒﻟﺍ ؟ﻪﺘﺷﺬﮔ\nﻪﺑ ﻪﮐ ﻢﯿﻨﮐ ﻞﯿﻤﺤﺗ ﺍﺭ ﯽﺘﻟﻭﺩ ﻪﮐ ﺩﻮﺷ ﻥﺁ ﺯﺍ ﻊﻧﺎﻣ ﺪﻧﺍﻮﺗﯽﻤﻧ\nﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﻪﻧﺎﺘﺳﻭﺩ ﺖﻟﻭﺩ ﻦﯾﺍ ﻪﺑ ﺎﯾ ،ﺩﺭﺍﺩ ﻞﯾﺎﻤﺗ ﺎﻣ ﻊﻓﺎﻨﻣ\nﯼﻮﺳ ﺯﺍ .ﺪﻨﮐ ﻖﻘﺤﻣ ﺍﺭ ﮒﺭﺰﺑ ﻥﺎﺘﺴﻬﻟ ﮏﯾ ﯽﺘﺴﯾﻭﻼﺳﺍﻥﺎﭘ ﯼﺎﻫﺎﯾﻭﺭ\nﯼﺎﻫﺕﺭﺪﻗ ﻪﻧﻮﻤﻧ ﺯﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺪﻨﮐ ﺎﻀﺘﻗﺍ ﺎﻣ ﻊﻓﺎﻨﻣ ﺮﮔﺍ ،ﺮﮕﯾﺩ\nﺪﯿﻔﺳ ﻭ ﺥﺮﺳ ﮓﻧﺭ ﻭﺩ ﻢﭼﺮﭘ ﻭ ﻢﯿﻨﮐ ﯼﻭﺮﯿﭘ ﺩﻮﺧ ﺯﺍ ﺶﯿﭘ ﺭﺎﯿﺴﺑ\n.ﻢﯿﺸﮑﺑ ﻦﯿﯾﺎﭘ ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﺍﺭ ﻥﺎﺘﺴﻬﻟ"
+ annexation_events.1014.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻧﺎﺘﺴﻬﻟ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+ annexation_events.1014.b: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻥﺮﻟﻮﺴﺗﻦﻫﻮﻫ ﺖﻨﻄﻠﺳ"
+ annexation_events.1014.c: ".ﺪﯿﻨﮐ ﺮﻘﺘﺴﻣ ﺍﺭ ﮒﺭﻮﺒﺴﺑﺎﻫ ﺖﻨﻄﻠﺳ"
+ annexation_events.1014.d: ".ﺪﯿﻨﮐ ﺮﻘﺘﺴﻣ ﺍﺭ ﻥﺎﻤﻟﺁ ﯽﻣﺎﻈﻧ ﺖﻣﻮﮑﺣ"
+
+ annexation_97: "[97.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_97_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [97.GetName] ﻥﻮﻣﺍﺮﯿﭘ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_13: "ﯽﻧﻮﺘﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_13_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻧﻮﺘﺳﺍ ﺯﺍ ﯼﺍﻩﺪﻤﻋ ﺶﺨﺑ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+ annexation_events.1016.a: "!ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻧﻮﺘﺳﺍ"
+
+ annexation_842: "[annexation_latvia_title]"
+ annexation_842_desc: "[annexation_latvia_description]"
+ annexation_latvia_latvia: "ﯽﻧﻮﺘﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_latvia_latvia_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻧﻮﺘﻟ ﺯﺍ ﯼﺍﻩﺪﻤﻋ ﺶﺨﺑ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+ annexation_latvia_baltic: "ﮏﯿﺘﻟﺎﺑ ﯼﺎﻫﺭﻮﺸﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_latvia_baltic_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﮏﯿﺘﻟﺎﺑ ﯼﺎﻫﺭﻮﺸﮐ ﺯﺍ ﯽﮔﺭﺰﺑ ﺶﺨﺑ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1017.a: "!ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻧﻮﺘﻟ"
+ annexation_events.1017.b: "!ﺪﯿﻨﮐ ﺩﺎﺠﯾﺍ ﮏﯿﺘﻟﺎﺑ ﻪﯾﺩﺎﺤﺗﺍ ﮏﯾ"
+ annexation_events.1017.c: "!ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﮏﯿﺘﻟﺎﺑ ﻦﯿﺸﻧﮎﻭﺩ"
+
+ annexation_11: "ﯽﻧﺍﻮﺘﯿﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_11_desc: "ﻝﺎﻐﺷﺍ ﺍﺭ ﻪﻘﻄﻨﻣ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻭ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﯼﺮﺒﻫﺭ ﺖﺤﺗ ﯽﻧﺍﻮﺘﯿﻟ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺩﺮﮐ"
+ annexation_events.1018.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻧﺍﻮﺘﯿﻟ"
+
+ annexation_96: "ﺱﻮﯿﻨﻠﯾﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_96_desc: "ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺱﻮﯿﻨﻠﯾﻭ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﺮﻬﺷ\nﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ\n.ﻢﯿﻨﮐ ﻪﭼ"
+
+ annexation_4: "ﺶﯾﺮﺗﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_4_desc: "ﺭﺩ ﯽﻧﺯﺖﺸﮔ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﻪﺑ ﺭﻮﺒﺠﻣ ﺶﯾﺮﺗﺍ\nﺪﻧﺍﻮﺗﯽﻣ ﻪﮐ ﯼﺰﯿﭼ ﺮﻫ ﺎﯾ ﺵﺭﻮﺷ ﺯﺍ ﺎﺗ ﺪﻨﺘﺴﻫ ﻦﯾﻭ ﯼﺎﻫﻥﺎﺑﺎﯿﺧ\nﯽﺧﺮﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﺩﻮﺷ ﺮﺘﺸﯿﺑ ﯽﺗﺎﺒﺛﯽﺑ ﺚﻋﺎﺑ\nﺮﺗﺪﯿﻔﻣ ﯽﺸﯾﺮﺗﺍ ﯽﻠﺤﻣ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ"
+ annexation_events.1020.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﺸﯾﺮﺗﺍ ﯼﺭﻮﻬﻤﺟ ﮏﯾ"
+ annexation_events.1020.b: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺶﯾﺮﺗﺍ ﺮﺑ ﺍﺭ ﮒﺭﻮﺒﺴﺑﺎﻫ ﺖﻣﻮﮑﺣ"
+ annexation_events.1020.e: "[bavaria.GetGrantTerritoryEventOption]"
+
+ annexation_9: "ﻢﻫﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_9_desc: ".ﺖﺳﺍ ﻩﺪﺷ ﺢﺘﻓ ﺎﻣ ﺯﻭﺮﯿﭘ ﯼﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﺎﻫﮏﭼ ﯽﻧﺎﺘﺳﺎﺑ ﺐﻠﻗ\nﻩﺪﺷ ﻝﺎﻐﺷﺍ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ،ﮒﺍﺮﭘ ،ﺍﻭﺎﺘﻟﻭ ﺩﻭﺭ ﻦﻬﮐ ﺮﻫﻮﮔ\nﺎﯾﺁ .ﺪﻧﻭﺭﯽﻣ ﻩﮊﺭ ﻭﻼﺳﺍﻭ ﻥﺍﺪﯿﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﻢﻈﻨﻣ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺖﺳﺍ\nﻢﯿﻨﮐ ﺖﯾﺎﻤﺣ ﺩﻮﺧ ﺖﻟﻭﺩ ﯼﺎﻫﺡﺮﻃ ﻪﺑ ﺭﺍﺩﺎﻓﻭ ﮏﭼ ﺖﻟﻭﺩ ﮏﯾ ﺯﺍ ﺪﯾﺎﺑ\n؟ﻢﯿﯾﺎﻤﻧ ﻆﻔﺣ ﺍﺭ ﻩﻮﮑﺷﺎﺑ ﯽﻣﺎﻈﻧ ﻝﺎﻐﺷﺍ ﻦﯾﺍ ﺎﯾ"
+ annexation_events.1021.a: "!ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﮏﭼ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1021.b: "!ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﮐﺍﻮﻠﺴﮑﭼ ﺖﻟﻭﺩ ﮏﯾ"
+
+ annexation_88: "[88.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_88_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [88.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.1022.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺎﯿﺴﯿﻟﺎﮔ"
+ annexation_events.1022.b: "[danubia.GetGrantTerritoryEventOption]"
+
+ annexation_80: "[80.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_80_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [80.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+
+ annexation_43: "ﻥﺎﺘﺳﺭﺎﺠﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_43_desc: "ﺭﺩ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ .ﺖﺳﺍ ﻩﺩﺭﻮﺧ ﺖﺴﮑﺷ ﻞﻣﺎﮐ ﺭﻮﻃ ﻪﺑ ﻥﺎﺘﺳﺭﺎﺠﻣ ﺖﻠﻣ\nﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ ﻭ ﺪﻨﺘﺴﻫ ﺖﺴﭘﺍﺩﻮﺑ ﯼﺎﻫﻥﺎﺑﺎﯿﺧ ﺭﺩ ﻢﻈﻧ ﯼﺭﺍﺮﻗﺮﺑ ﻝﺎﺣ\nﺖﯿﻌﺿﻭ ﻦﯾﺍ ﺎﯾﺁ ﺎﻣﺍ ،ﺪﻧﻮﺷﯽﻣ ﺖﺷﺍﺩﺯﺎﺑ ﺮﻬﺷ ﻪﻣﻮﺣ ﺮﺳﺍﺮﺳ ﺭﺩ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﻥﺎﺘﺳﺭﺎﺠﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﺑ ؟ﺪﻧﺎﻤﺑ ﯽﻤﺋﺍﺩ ﺪﯾﺎﺑ"
+ annexation_events.1024.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻥﺎﺘﺳﺭﺎﺠﻣ"
+ annexation_events.1024.b: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﻥﺎﺘﺳﺭﺎﺠﻣ ﺮﺑ ﺍﺭ ﮒﺭﻮﺒﺴﺑﺎﻫ ﺖﻣﻮﮑﺣ"
+
+ annexation_70: "ﯽﮐﺍﻮﻠﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_70_desc: "ﻖﻓﻮﻣ ،ﯽﮐﺍﻮﻠﺳﺍ ﯼﺎﻫﻩﻮﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﺭﺩ ﻥﻮﻨﮐﺍ ﯽﮐﺍﻮﻠﺳﺍ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺭﻮﺸﮐ ﻦﯾﺍ ﻉﺎﻓﺩ ﻢﯾﺪﺷ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻥﺁ ﻩﺪﻨﯾﺁ ﺩﺭﻮﻣ ﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ"
+ annexation_events.1025.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﮐﺍﻮﻠﺳﺍ"
+
+ annexation_73: "[73.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_73_desc: "ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [73.GetName] ﮏﭼﻮﮐ ﺖﻟﻭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ"
+ annexation_events.1026.a: "[miskolc.GetGrantTerritoryEventOption]"
+
+ annexation_84: "ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_84_desc: "ﻢﯾﺪﺷ ﻖﻓﻮﻣ ،ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﻧﻻﻮﻃ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﻪﻘﻄﻨﻣ .ﻢﯾﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﻝﺮﺘﻨﮐ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻥﺁ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ"
+ annexation_events.1027.a: "!ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﺍﺭ ﺎﯿﻧﺍﻮﻠﯿﺴﻧﺍﺮﺗ"
+ annexation_events.1027.b: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [central_hungary.GetNonIdeologyNameDef] ﻭ [muntenia.GetNonIdeologyNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.1027.c: ".ﺪﯿﻫﺩ ﺩﺎﻬﻨﺸﯿﭘ [can_offer_transylvania_to_romania.GetNonIdeologyNameDef] ﻪﺑ ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ ﺍﺭ ﻥﺁ"
+
+ annexation_875: "ﯽﺑﺮﻏ ﺕﺎﻨﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_875_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﯽﺑﺮﻏ ﺕﺎﻨﺑ ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1028.a: "[vojvodina.GetGrantTerritoryEventOption]"
+ annexation_events.1028.b: "[banat.GetGrantTerritoryEventOption]"
+
+ annexation_45: "ﺎﻨﯾﺩﻭﻮﯾﻭﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_45_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﻨﯾﺩﻭﻮﯾﻭﻭ ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1029.a: "[syrmia.GetGrantTerritoryEventOption]"
+
+ annexation_784: "ﺪﻧﻼﻨﮔﺭﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_784_desc: "ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺪﻧﻼﻨﮔﺭﻮﺑ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_109: "ﯽﺳﺍﻭﺮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_109_desc: "ﯼﺍﻪﺟﺭﺩ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﯽﺳﺍﻭﺮﮐ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻝﺮﺘﻨﮐ ﺎﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻥﺎﯿﻣ ﺭﺩ ﺖﻣﻭﺎﻘﻣ ﺯﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1031.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﺳﺍﻭﺮﮐ"
+ annexation_events.1031.b: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺪﺤﺘﻣ ﯼﻭﻼﺴﮔﻮﯾ ﮏﯾ"
+ annexation_events.1031.c: ".ﺪﯿﻫﺩ ﺩﺎﻬﻨﺸﯿﭘ [can_offer_croatia_to_serbia.GetNonIdeologyNameDef] ﻪﺑ ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ ﺍﺭ ﻥﺁ"
+
+ annexation_163: "ﯽﺳﺎﻤﻟﺍﺩ ﺖﺷﻮﻧﺮﺳ"
+ annexation_163_desc: "ﺪﯾﺎﺑ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﯽﺳﺎﻤﻟﺍﺩ ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1032.a: "[bosnia.GetGrantTerritoryEventOption]"
+
+ annexation_102: "ﯽﻧﻭﻮﻠﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_102_desc: "ﺪﯾﺎﺑ ﻭ ﺪﻧﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﯽﻧﻭﻮﻠﺳﺍ ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1033.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻧﻭﻮﻠﺳﺍ"
+
+ annexation_736: "[736.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_736_desc: "ﺎﯾﺮﺘﺴﯾﺍ ﻦﯿﺸﻧﻑﺍﺮﮔﺭﺎﻣ ﺭﺩ ﯽﺸﯾﺮﺗﺍ ﺎﻘﺑﺎﺳ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ"
+
+ annexation_488: "[488.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_488_desc: ".ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [488.GetName] ﯽﺸﯾﺮﺗﺍ ﺎﻘﺑﺎﺳ ﯼﺭﺪﻨﺑ ﺮﻬﺷ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+
+ annexation_783: "ﻮﻨﯿﺘﻧﺮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_783_desc: "ﺖﻧﻮﮑﺳ ﻞﺤﻣ ﺎﺗﺪﻤﻋ ﻝﻭﺮﯿﺗ ﻖﺑﺎﺳ ﻥﺎﺘﺳﺮﻬﺷ ﯽﺑﻮﻨﺟ ﯼﺎﻫﺶﺨﺑ\nﺖﺳﺩ ﻪﺑ ﺍﺭ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﻝﺮﺘﻨﮐ ﻪﮐ ﻥﻮﻨﮐﺍ .ﺖﺳﺎﻫﯽﯾﺎﯿﻟﺎﺘﯾﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﻢﯾﺍﻪﺘﻓﺮﮔ"
+
+ annexation_3: "ﺲﯿﯾﻮﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_3_desc: "ﺢﺘﻓ ﺍﺭ ﺲﯿﯾﻮﺳ ﻡﺎﺠﻧﺍﺮﺳ ،ﭗﻟﺁ ﯼﺎﻫﻩﻮﮐ ﺭﺩ ﻦﯿﮕﻨﺳ ﯼﺎﻫﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻫﻥﺁ ﻭﺮﻤﻠﻗ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﺲﯿﯾﻮﺳ ﺶﺗﺭﺍ .ﻢﯾﺩﺮﮐ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﻥﻮﻨﮐﺍ ﻪﮐ ﯽﻨﯿﻣﺯﺮﺳ ﺎﺑ .ﺖﺳﺎﻣ"
+ annexation_events.1037.a: ".ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﺲﯿﯾﻮﺳ ﺖﻟﻭﺩ"
+
+ annexation_760: "ﯼﺪﻧﺎﻣﻭﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_760_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺪﻧﺎﻣﻭﺭ ﻪﻘﻄﻨﻣ ﻪﮐ ﻥﻮﻨﮐﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_761: "ﻮﻨﯿﭽﯿﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_761_desc: "ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻮﻨﯿﭽﯿﺗ ﻪﻘﻄﻨﻣ ﻪﮐ ﻥﻮﻨﮐﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_16: "ﻪﺴﻧﺍﺮﻓ ﺖﺷﻮﻧﺮﺳ"
+ annexation_16_desc: "،ﺩﺮﮐ ﻁﻮﻘﺳ ﯼﺍﻩﺭﺎﻗ ﻑﻼﺘﺋﺍ ﮏﯾ ﺮﺑﺍﺮﺑ ﺭﺩ ﻪﺴﻧﺍﺮﻓ ﻝﻭﺍ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ\nﻁﻮﻘﺳ ﯽﻧﺎﻤﻟﺁ ﯼﺎﻫﺡﻼﺳ ﺮﺑﺍﺮﺑ ﺭﺩ ﻡﻮﺳ ﯼﺭﻮﻬﻤﺟ ﻭ ﻡﻭﺩ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ\nﻩﺩﺮﮐ ﻁﻮﻘﺳ [Root.GetNameDef] ﺶﺗﺭﺍ ﺖﺳﺩ ﻪﺑ ﺰﯿﻧ ﻪﺴﻧﺍﺮﻓ ﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﻭ ﺪﻧﺩﺮﮐ\nﻪﺘﺨﯾﺮﮔ ﺭﻮﺸﮐ ﺯﺍ ﺝﺭﺎﺧ ﻪﺑ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﻼﻣﺎﮐ ﺎﻫﻥﺁ ﺖﻟﻭﺩ .ﺖﺳﺍ\n.ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﺖﻬﺟ ﺮﻫ ﺯﺍ ﻩﺭﺎﻗ ﺭﺩ ﮓﻨﺟ .ﺖﺳﺍ\nﺮﯿﯿﻐﺗ ﻩﺩﺎﻣﺁ ﻭ ﻩﺩﺭﻮﺧﺖﺴﮑﺷ ﻪﺴﻧﺍﺮﻓ ﺖﻠﻣ ﺮﮕﯾﺩ ﺭﺎﺑ ،ﻦﯾﺍﺮﺑﺎﻨﺑ\nﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﺭﻮﺸﮐ ﻞﮐ ﻼﻤﻋ ﺎﻣ ﺶﺗﺭﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ ﻢﯾﮊﺭ\nﺎﯾﺁ .ﻢﯾﺭﺍﺩ ﻢﯾﮊﺭ ﺮﯿﯿﻐﺗ ﻥﺁ ﯼﺮﯿﮔﺖﻬﺟ ﺮﺑ ﯽﻠﻣﺎﮐ ﻝﺮﺘﻨﮐ ﺎﻣ ،ﺖﺳﺍ\n؟ﻢﯿﻨﮐ ﺲﯿﺳﺄﺗ ﺩﻮﺧ ﺶﺗﺭﺍ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺎﺑ ،ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺪﯾﺎﺑ\nﺮﯿﺧﺍ ﮓﻨﺟ ﻦﯾﺍ ﻂﺳﻮﺗ ﺖﯾﺎﻬﻧ ﺭﺩ ﻪﺴﻧﺍﺮﻓ ﻡﺩﺮﻣ ﻪﯿﺣﻭﺭ ﺖﺳﺍ ﻦﮑﻤﻣ\nﻝﺎﺳ ﺖﺴﯿﺑ ﻪﮐ ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻨﯿﻤﻀﺗ ﭻﯿﻫ ﺎﻣﺍ ،ﺪﺷﺎﺑ ﻩﺪﺷ ﻪﺘﺴﮑﺷ\nﺭﺩ ﺖﻟﻭﺩ ﺎﺑ ﺪﺷﺎﺑ ﺮﺘﻬﺑ ﺪﯾﺎﺷ .ﻢﯿﮕﻨﺠﻧ ﺎﻫﻥﺁ ﺎﺑ ﻩﺭﺎﺑﻭﺩ ﺮﮕﯾﺩ\nﺕﺎﺒﯿﺗﺮﺗ ﻥﺎﻫﺍﻮﺧ ﺲﯾﺭﺎﭘ ﻁﻮﻘﺳ ﻥﺎﻣﺯ ﺯﺍ ﺶﻧﺎﮔﺩﺎﺘﺳﺮﻓ ﻪﮐ ﺪﯿﻌﺒﺗ\n.ﻢﯿﺳﺮﺑ ﻖﻓﺍﻮﺗ ﻪﺑ ،ﺪﻧﺍﻩﺩﻮﺑ ﯼﺭﺍﺬﮔﺍﻭ"
+ annexation_events.1041.a: "!ﻢﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﻪﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ ﺪﯿﻌﺒﺗ ﺭﺩ ﺖﻟﻭﺩ ﺪﯿﯾﺎﯿﺑ"
+ annexation_events.1041.b: "!ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ ﺩﻮﺧ ﻩﺪﯿﺸﮐﺞﻧﺭ ﻥﺍﺪﺤﺘﻣ ﻪﺑ ﺍﺭ ﻪﺴﻧﺍﺮﻓ ﺪﯿﯾﺎﯿﺑ"
+ annexation_events.1041.c: ".ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺲﯾﺭﺎﭘ ﺭﺩ ﯼﻮﺴﻧﺍﺮﻓ ﺖﻟﻭﺩ ﮏﯾ ﺪﯾﺎﺑ ﺎﻣ"
+ annexation_events.1041.d: "ﮏﯾ ﺯﺍ ﻢﯿﻨﮐ ﺵﻼﺗ ﻭ ﻢﯿﻨﮐ ﺭﺍﺪﯾﺩ ﻩﺮﯾﺰﺠﻟﺍ ﺖﻟﻭﺩ ﺎﺑ ﺪﯿﯾﺎﯿﺑ\n.ﻢﯿﻨﮐ ﯼﺮﯿﮔﻮﻠﺟ ﺕﺪﻣﯽﻧﻻﻮﻃ ﻝﺎﻐﺷﺍ"
+
+ annexation_14: "ﯽﻧﺎﺘﯾﺮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_14_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻧﺎﺘﯾﺮﺑ ﻩﺮﯾﺰﺟﻪﺒﺷ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+ annexation_events.1042.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﯽﻧﺎﺘﯾﺮﺑ"
+
+ annexation_17: "[17.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_17_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [17.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+
+ annexation_126: "[annexation_britain_title]"
+ annexation_126_desc: "[annexation_britain_description]"
+ annexation_britain_britain: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_britain_desc_britain: ".ﻢﯾﺯﺎﺴﺑ ﺪﺤﺘﻣ ﺮﯿﺒﮐ ﯼﺎﯿﻧﺎﺘﯾﺮﺑ ﮏﯾ ﺎﯾ ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺭﺍﺩﺎﻓﻭ ﯼﺎﻫﺖﻟﻭﺩ ﺎﺑ ﯼﺪﯾﺪﺟ ﯼﺎﻫﺭﻮﺸﮐ ﻭ ﻩﺩﺮﮐ ﻪﯾﺰﺠﺗ ﺍﺭ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ .ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﺮﯿﺒﮐ ﯼﺎﯿﻧﺎﺘﯾﺮﺑ ﻥﻮﻨﮐﺍ ،ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ ﻥﺩﺍﺩ ﺖﺴﮑﺷ ﺯﺍ ﺲﭘ"
+ annexation_britain_desc_britain_GER: ".ﻢﯿﻨﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﻩﺮﯾﺰﺟ ﻞﮐ ﻢﯿﻧﺍﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ ﺎﻣ ،ﻪﺘﺒﻟﺍ .ﻢﯿﻨﮐ ﺞﻠﻓ ﺍﺭ ﻥﺁ ،ﻩﺪﻨﻫﺩﻞﯿﮑﺸﺗ ﺮﺗﮏﭼﻮﮐ ﯼﺎﻫﺖﻟﺎﯾﺍ ﻪﺑ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺰﺠﺗ ﺎﺑ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﺩﺎﻬﻨﺸﯿﭘ ﻞﮐ ﺩﺎﺘﺳ ﯼﺎﻀﻋﺍ ﺯﺍ ﯽﺧﺮﺑ ،ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻥﺎﻣﺩﻮﺧ ﯼﺎﯿﻧﺎﺘﯾﺮﺑ ﯽﻨﯾﺮﻓﺁﺯﺎﺑ ﺢﺿﺍﻭ ﻪﻨﯾﺰﮔ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﺮﯿﺒﮐ ﯼﺎﯿﻧﺎﺘﯾﺮﺑ ﻥﻮﻨﮐﺍ ،ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ ﻥﺩﺍﺩ ﺖﺴﮑﺷ ﺯﺍ ﺲﭘ"
+ annexation_britain_england: "ﻥﺎﺘﺴﻠﮕﻧﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_britain_desc_england: ".ﻢﯿﻨﮐ ﻪﭼ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻭﺮﻤﻠﻗ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﻢﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻥﺎﺘﺴﻠﮕﻧﺍ ﺐﻠﻗ ﻪﺠﯿﺘﻧ ﺭﺩ ﻭ ﻥﺪﻨﻟ ﻝﺮﺘﻨﮐ ﺎﻣ"
+ annexation_events.1044.a: ".ﺪﯿﻨﮐ ﺩﺎﺠﯾﺍ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1044.b: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ ﺪﻨﻠﺗﺎﮑﺳﺍ ﻭ ﻥﺎﺘﺴﻠﮕﻧﺍ ﻦﯿﺑ ﺍﺭ ﻩﺮﯾﺰﺟ"
+ annexation_events.1044.c: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ ﺪﻨﻠﺗﺎﮑﺳﺍ ﻭ ﺰﻟﻭ ،ﻥﺎﺘﺴﻠﮕﻧﺍ ﻦﯿﺑ ﺍﺭ ﻩﺮﯾﺰﺟ"
+ annexation_events.1044.d: ".ﺪﯿﻨﮐ ﺩﺎﺠﯾﺍ ﯽﺴﯿﻠﮕﻧﺍ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ"
+ annexation_events.1044.e: "!ﺪﯿﻨﮐ ﺎﯿﺣﺍ ﺍﺭ ﺩﺍﺯﺁ ﻩﺪﺤﺘﻣ ﯽﻫﺎﺷﺩﺎﭘ ﮏﯾ"
+
+ annexation_121: "ﺪﻨﻠﺗﺎﮑﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_121_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺪﻨﻠﺗﺎﮑﺳﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1045.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻞﻘﺘﺴﻣ ﺪﻨﻠﺗﺎﮑﺳﺍ ﮏﯾ"
+
+ annexation_122: "ﺰﻟﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_122_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺰﻟﻭ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.1046.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻞﻘﺘﺴﻣ ﺰﻟﻭ ﮏﯾ"
+
+ annexation_113: "ﺪﻨﻟﺮﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_113_desc: "[annexation_ireland_description]"
+ annexation_ireland_desc_other: ".ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺪﻨﻟﺮﯾﺍ ﺖﻠﻣ ﺖﺷﻮﻧﺮﺳ .ﻢﯾﺍﻩﺩﺮﮐ ﻦﻣﺍ ﺍﺭ ﺪﻨﻟﺮﯾﺍ ﻩﺮﯾﺰﺟ ﺎﻣ"
+ annexation_ireland_desc_GBR: "؟ﻢﯾﺩﺮﮔﺯﺎﺑ ﻢﯾﺩﻮﺑ ﻩﺩﺮﮐ ﺖﻘﻓﺍﻮﻣ ﻥﺁ ﺎﺑ ﻝﻼﻘﺘﺳﺍ ﮓﻨﺟ ﻦﯾﺮﺧﺁ ﺯﺍ ﺲﭘ ﻪﮐ (ﻝﻭﺭﻡﻮﻫ) ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻩﺪﯾﺍ ﻪﺑ ﺎﯾ ،ﻢﯿﻨﮐ ﺖﻣﻮﮑﺣ ﺪﻨﻟﺮﯾﺍ ﺮﺑ ﺎﻤﯿﻘﺘﺴﻣ ﺎﯾﺁ .ﺖﺳﺍ ﻩﺩﺮﮐ ﺮﯿﯿﻐﺗ ﻪﻧﺎﻣﺯ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺭﺍﺪﻧ ﻩﺍﺮﻤﻫ ﻪﺑ ﺎﻣ ﯼﺍﺮﺑ ﯽﻧﺍﺪﻨﭼ ﯼﺩﺎﺷ ﺪﻨﻟﺮﯾﺍ ﺮﺑ ﺖﻣﻮﮑﺣ ﯼﺍﺮﺑ ﺵﻼﺗ ﻪﮐ ﻢﯿﺘﺧﻮﻣﺁ ﺶﯿﭘ ﺎﻫﺕﺪﻣ ﺎﻣ ﻭ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺎﻣ ﻡﺩﺮﻣ ﻦﯿﺑ ﻩﺪﺷﻪﺘﺷﺎﺒﻧﺍ ﻢﺸﺧ ﺯﺍ ﯽﻧﻻﻮﻃ ﯼﺎﻫﻝﺎﺳ .ﺖﺳﺍ ﻩﺩﻮﺑ ﺭﺍﻮﺷﺩ ﺎﯿﻧﺎﺘﯾﺮﺑ ﺖﻟﻭﺩ ﯼﺍﺮﺑ ﻪﺸﯿﻤﻫ ﺪﻨﻟﺮﯾﺍ ﺮﺑ ﻝﺮﺘﻨﮐ"
+ annexation_ireland_desc_ENG: ".ﺪﻨﮐﯽﻣ ﻦﯿﻧﻮﺧ ﯽﮑﯾﺮﭼ ﮓﻨﺟ ﮏﯾ ﺩﺭﺍﻭ ﺍﺭ ﺎﻣ ﻭ ﺪﺷ ﺪﻫﺍﻮﺨﻧ ﺖﯾﺎﻤﺣ ﺪﻨﻟﺮﯾﺍ ﻡﺩﺮﻣ ﻂﺳﻮﺗ ﺭﺎﮐ ﻦﯾﺍ ﻡﺎﺠﻧﺍ ﻭ ﺖﺳﺍ ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﺖﻠﻣ ﮏﯾ ﺎﺑ ﺐﺳﺎﻨﺘﻣﺎﻧ ﻭ ﯽﺘﺴﯿﻟﺎﯾﺮﻣﺍ ﻡﺍﺪﻗﺍ ﮏﯾ ﻦﯾﺍ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﻝﻻﺪﺘﺳﺍ ﺮﮕﯾﺩ ﯽﺧﺮﺑ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ،ﺩﻮﺷ ﻕﺎﺤﻟﺍ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﯾﺩﺎﺤﺗﺍ ﻪﺑ ﺪﯾﺎﺑ ﺪﻨﻟﺮﯾﺍ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﻝﻻﺪﺘﺳﺍ ﯽﺧﺮﺑ .ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﻨﻟﺮﯾﺍ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﻝﺎﺣ ﻦﯿﻤﻫ ﺭﺩ .ﺖﺳﺍ ﻪﺘﺴﮑﺷ ﻢﻫﺭﺩ ﺎﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﺮﺑﺍﺮﺑ ﺭﺩ ﺪﻨﻟﺮﯾﺍ ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﺶﺗﺭﺍ ﻭ ﺪﻨﺘﺴﻫ ﻦﯿﻠﺑﻭﺩ ﺭﺩ ﻦﺘﻓﺭ ﻩﮊﺭ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﻥﺍﺩﺮﻣ"
+ annexation_events.1047.a: ".ﺪﯿﻨﮐ ﺎﻄﻋﺍ ﺩﻭﺪﺤﻣ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺎﻫﻥﺁ ﻪﺑ"
+ annexation_events.1047.b: ".ﺪﯿﻫﺩ ﻩﺯﺎﺟﺍ ﻮﺴﻤﻫ ﻞﻘﺘﺴﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﺡﻼﺻﺍ ﻪﺑ"
+ annexation_events.1047.c: ".ﺪﺷ ﺪﻫﺍﻮﺧ ﺎﻄﻋﺍ ﺩﻭﺪﺤﻣ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺪﻨﻟﺮﯾﺍ ﻪﺑ"
+ annexation_events.1047.d: "ﻪﺑﺎﺴﺤﻟﺍﺖﺤﺗ ﻭﺮﻤﻠﻗ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﯾﺎﺑ ﻥﺎﺘﺳﺮﻬﺷ 32 ﻡﺎﻤﺗ\n.ﺪﻨﯾﺁﺭﺩ ﺖﺨﺗ ﻭ ﺝﺎﺗ (ﻦﯿﻨﯿﻣﻭﺩ)"
+ annexation_events.1047.e: ".ﺩﻮﺑ ﺪﻨﻫﺍﻮﺧ ﯼﺩﻭﺪﺤﻣ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﯼﺍﺭﺍﺩ ﯽﻘﺑﺎﻣ ﻭ ،ﺪﻧﺎﻣ ﺪﻫﺍﻮﺧ ﯽﻗﺎﺑ ﻪﯾﺩﺎﺤﺗﺍ ﺭﺩ ﯽﻟﺎﻤﺷ ﺪﻨﻟﺮﯾﺍ"
+
+ annexation_7: "ﺪﻨﻠﻫ ﺖﺷﻮﻧﺮﺳ"
+ annexation_7_desc: "ﯼﺮﻬﺷ ﺰﮐﺍﺮﻣ ﻭ ﺎﻫﻕﻼﺗﺎﺑ ﻥﺎﯿﻣ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﺪﻨﻠﻫ .ﻢﯾﺭﻭﺁﺭﺩ ﻮﻧﺍﺯ ﻪﺑ ﺍﺭ ﺭﻭﺮﻐﻣ ﺖﻠﻣ ﻦﯾﺍ ﻢﯿﺘﺴﻧﺍﻮﺗ ،ﺪﻨﻠﻫ\nﻢﯿﻤﺼﺗ ﻥﺁ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1048.a: ".ﯼﺪﻨﻠﻫ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯽﯾﺎﭘﺮﺑ"
+ annexation_events.1048.b: ".ﻮﺋﺎﺳﺎﻧ-ﮋﻧﺍﺭﻭﺍ ﻥﺍﺪﻧﺎﺧ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.1048.c: ".ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ ﯼﺪﻨﻠﻫ ﻥﺎﯾﺪﯿﻌﺒﺗ ﻪﺑ ﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ"
+ annexation_events.1048.d: ".ﺪﯿﻌﺒﺗ ﺭﺩ ﺖﻟﻭﺩ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_925: "ﺭﺪﻧﻼﻓ ﺖﺷﻮﻧﺮﺳ"
+ annexation_925_desc: "ﻪﺑ ﻖﻠﻌﺘﻣ ﯼﺯﻭﺭ ﻪﮐ ﺍﺭ ﺭﺪﻧﻼﻓ ﻥﺎﺑﺯﯼﺪﻨﻠﻫ ﻥﺎﺘﺳﺍ ﻥﻮﻨﮐﺍ ﺎﻣ\nﺏﺎﺨﺘﻧﺍ ﺪﯾﺎﺑ .ﻢﯾﺭﺍﺩ ﻝﺮﺘﻨﮐ ﺭﺩ ،ﺩﻮﺑ ﯽﻧﻮﻟﺍﻭ-ﺭﺪﻧﻼﻓ ﻭ ﮏﯾﮋﻠﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﮏﯾﮋﻠﺑ ﺯﺍ ﺩﻮﺧ ﺪﯾﺪﺟ ﺶﺨﺑ ﺎﺑ ﻪﮐ ﻢﯿﻨﮐ"
+ annexation_events.1050.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮏﯾﮋﻠﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1050.b: ".ﯽﻫﺎﺷﺩﺎﭘ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮏﯾﮋﻠﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1050.c: ".ﺭﺪﻧﻼﻓ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1050.d: ".ﺭﺪﻧﻼﻓ ﻦﯿﺸﻧﮎﻭﺩ ﯼﺯﺎﺳﺯﺎﺑ"
+ annexation_events.1050.e: "[wallonia.GetGrantTerritoryEventOption]"
+
+ annexation_34: "ﯽﻧﻮﻟﺍﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_34_desc: "ﻪﺑ ﻖﻠﻌﺘﻣ ﯼﺯﻭﺭ ﻪﮐ ﺍﺭ ﯽﻧﻮﻟﺍﻭ ﻥﺎﺑﺯﯼﻮﺴﻧﺍﺮﻓ ﻥﺎﺘﺳﺍ ﻥﻮﻨﮐﺍ ﺎﻣ\nﺏﺎﺨﺘﻧﺍ ﺪﯾﺎﺑ .ﻢﯾﺭﺍﺩ ﻝﺮﺘﻨﮐ ﺭﺩ ،ﺩﻮﺑ ﯽﻧﻮﻟﺍﻭ-ﺭﺪﻧﻼﻓ ﻭ ﮏﯾﮋﻠﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﮏﯾﮋﻠﺑ ﺯﺍ ﺩﻮﺧ ﺪﯾﺪﺟ ﺶﺨﺑ ﺎﺑ ﻪﮐ ﻢﯿﻨﮐ"
+ annexation_events.1051.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮏﯾﮋﻠﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1051.b: ".ﯽﻫﺎﺷﺩﺎﭘ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮏﯾﮋﻠﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1051.c: ".ﯽﻧﻮﻟﺍﻭ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1051.d: "[flanders.GetGrantTerritoryEventOption]"
+
+ annexation_37: "ﮎﺭﺎﻤﻧﺍﺩ ﺖﺷﻮﻧﺮﺳ"
+ annexation_37_desc: "ﻑﺮﺼﺗ ﻭ ﮎﺭﺎﻤﻧﺍﺩ ﺩﺪﻌﺘﻣ ﺮﯾﺍﺰﺟ ﻥﺎﯿﻣ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﻥﻮﻨﮐﺍ ﮒﺎﻬﻨﭙﮐ .ﻢﯿﻫﺩ ﺖﺴﮑﺷ ﺍﺭ ﺭﻮﺸﮐ ﻦﯾﺍ ﻢﯿﺘﺴﻧﺍﻮﺗ ،ﻥﺁ ﺖﺨﺘﯾﺎﭘ\nﺩﺭﻮﻣ ﮎﺭﺎﻤﻧﺍﺩ ﺲﻠﻃﺍ ﺱﻮﻧﺎﯿﻗﺍ ﺮﯾﺍﺰﺟ ﺖﯿﻌﺿﻭ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ\nﺪﯾﺎﺑ ﻝﺎﺣ ﺮﻫ ﻪﺑ ﺎﻣﺍ ،ﺖﺳﺍ ﯽﮔﺪﯿﺳﺭ ﯼﺍﺮﺑ ﯽﻬﺟﻮﺗ ﺐﻟﺎﺟ ﺭﺎﯿﺴﺑ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﮎﺭﺎﻤﻧﺍﺩ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ"
+ annexation_events.1052.a: ".ﯽﻫﺎﺷﺩﺎﭘ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮎﺭﺎﻤﻧﺍﺩ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1052.b: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮎﺭﺎﻤﻧﺍﺩ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_100: "ﺪﻨﻠﺴﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_100_desc: "ﻪﺑ ﺪﻨﻠﺴﯾﺍ :ﺩﺍﺩ ﻪﺠﯿﺘﻧ ﯽﻟﺎﻤﺷ ﺲﻠﻃﺍ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ\nﻦﯾﺍ ﺎﺑ ﻪﮐ ﺖﺳﺍ ﺡﺮﻄﻣ ﺶﺳﺮﭘ ﻦﯾﺍ ﻥﻮﻨﮐﺍ ﻭ ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﺎﻣ ﻥﺎﺘﺳﺩ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﯽﻟﺎﻤﺷ ﺲﻠﻃﺍ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﺮﯾﺎﺑ ﻩﺮﯾﺰﺟ"
+ annexation_events.1053.a: ".ﺪﻨﻠﺴﯾﺍ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_101: "ﺪﻨﻠﻨﯾﺮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_101_desc: "ﺪﻨﻠﻨﯾﺮﮔ .ﺖﺳﺍ ﻩﺩﺍﺩ ﻪﺠﯿﺘﻧ ﯽﻟﺎﻤﺷ ﺲﻠﻃﺍ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ\nﺎﺑ ﻪﮐ ﺖﺳﺍ ﺡﺮﻄﻣ ﺶﺳﺮﭘ ﻦﯾﺍ ﻥﻮﻨﮐﺍ ﻭ ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﺎﻣ ﻥﺎﺘﺳﺩ ﻪﺑ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﯽﻟﺎﻤﺷ ﺲﻠﻃﺍ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﺮﯾﺎﺑ ﻩﺮﯾﺰﺟ ﻦﯾﺍ"
+
+ annexation_110: "ﮊﻭﺮﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_110_desc: ".ﺖﺳﺍ ﻩﺪﯾﺩﺮﮔ ﻢﯿﻠﺴﺗ ﻼﻣﺎﮐ ﮊﻭﺮﻧ ﺖﻟﻭﺩ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﮊﻭﺮﻧ ﺶﺗﺭﺍ\nﺯﺍﺮﻓ ﺮﺑ ﺎﻣ ﻢﭼﺮﭘ ،ﻥﺎﻣﯽﻣﺎﻈﻧ ﯽﺸﮐﺮﮑﺸﻟ ﻦﺘﻓﺎﯾ ﻥﺎﯾﺎﭘ ﺎﺑ\nﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺯﺍﺰﺘﻫﺍ ﻪﺑ ﻮﻠﺳﺍ ﺭﺩ ﺲﻠﺠﻣ ﻦﯿﺸﯿﭘ ﻥﺎﻤﺘﺧﺎﺳ\nﺯﺎﻏﺁ ﺍﺭ ﯼﮊﻭﺮﻧ ﯼﺎﻫﻥﺍﺰﯿﺗﺭﺎﭘ ﯼﺩﻮﺑﺎﻧ ﯼﺍﺮﺑ ﯽﺸﮐﺮﮑﺸﻟ ﺪﯾﺎﺑ\nﯼﺍﺮﺑ ﯼﮊﻭﺮﻧ ﻥﺍﺭﺍﺩﺍﻮﻫ ﻥﺎﯿﻣ ﺯﺍ ﯼﺮﯿﮔﺭﺎﯾ ﺪﯾﺎﺷ ﺎﻣﺍ ،ﻢﯿﻨﮐ\n؟ﺪﻧﺎﺳﺭ ﯼﺭﺎﯾ ﺎﻣ ﻪﺑ ﺖﻟﻭﺩ ﮏﯾ ﻞﯿﮑﺸﺗ"
+ annexation_events.1055.a: ".ﮊﻭﺮﻧ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.1055.b: ".ﯼﮊﻭﺮﻧ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯽﯾﺎﭘﺮﺑ"
+ annexation_events.1055.c: ".ﮊﻭﺮﻧ ﻭ ﺪﺋﻮﺳ ﻥﺎﯿﻣ ﻪﯾﺩﺎﺤﺗﺍ ﯽﻨﯾﺮﻓﺁﺯﺎﺑ"
+
+ annexation_141: "ﺪﺋﻮﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_141_desc: ".ﺩﺮﮐ ﻡﻼﻋﺍ ﺍﺭ ﺶﺗﺭﺍ ﻢﯿﻠﺴﺗ ﺪﺋﻮﺳ ﺶﺗﺭﺍ ﺩﺎﺘﺳ ﺲﯿﺋﺭ ،ﺯﻭﺮﻣﺍ\nﻥﺎﻣﺭﻮﺸﮐ ﻪﺑ ﻭ ﺪﻧﺪﻣﺁ ﮓﻨﭼ ﻪﺑ ﻢﯿﻠﺴﺗ ﺯﺍ ﺲﭘ ﺕﺍﺰﯿﻬﺠﺗ ﻭ ﺕﺎﮐﺭﺍﺪﺗ\nﻦﯾﺍ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺪﻣﺁ ﺖﺳﺩ ﻪﺑ ﻞﻣﺎﮐ ﯼﺯﻭﺮﯿﭘ .ﺪﻧﺪﺷ ﻩﺪﻧﺍﺩﺮﮔﺯﺎﺑ\n.ﻪﺘﻓﺎﯿﻧ ﺦﺳﺎﭘ ﺯﻮﻨﻫ ﻪﮐ ﺖﺳﺍ ﯽﺸﺳﺮﭘ ،ﻢﯿﻨﮐ ﻪﭼ ﺪﺋﻮﺳ ﺎﺑ ﻪﮐ"
+ annexation_events.1056.a: ".ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ ﺪﺋﻮﺳ ﻩﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.1056.b: ".ﯼﺪﺋﻮﺳ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯽﯾﺎﭘﺮﺑ"
+
+ annexation_145: "ﺪﻨﻟﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_145_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺪﻨﻟﺍ ﯽﮑﯿﺘﻟﺎﺑ ﻩﺮﯾﺰﺟ ﻪﮐ ﻥﻮﻨﮐﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1057.a: "[svealand.GetGrantTerritoryEventOption]"
+ annexation_events.1057.b: "[southwest_finland.GetGrantTerritoryEventOption]"
+
+ annexation_840: "ﺪﻧﻼﻨﻓ ﺖﺷﻮﻧﺮﺳ"
+ annexation_840_desc: "ﺭﺩ ﻩﮊﺭ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﺶﺗﺭﺍ ﻭ ﺪﻧﺍﻩﺩﺭﻮﺧ ﺖﺴﮑﺷ ﯼﺪﻧﻼﻨﻓ ﻥﺍﺯﺎﺑﺮﺳ\nﻪﻧﻮﮕﭼ ﻪﮐ ﻢﯾﺯﺍﺩﺮﭙﺑ ﺶﺳﺮﭘ ﻦﯾﺍ ﻪﺑ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﯽﮑﻨﯿﺴﻠﻫ\n.ﻢﯿﻨﮐ ﺖﻣﻮﮑﺣ ﺎﻫﯼﺪﻧﻼﻨﻓ ﺮﺑ ﻮﺤﻧ ﻦﯾﺮﺘﻬﺑ ﻪﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ"
+ annexation_events.1058.a: ".ﯼﺪﻧﻼﻨﻓ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1058.b: ".ﺪﻧﻼﻨﻓ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_146: "ﺎﯿﻟﺭﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_146_desc: "ﺖﺤﺗ ﺎﯿﻟﺭﺎﮐ ﻩﺮﯾﺰﺟﻪﺒﺷ ،ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+ annexation_events.1059.a: "[archangelsk.GetGrantTerritoryEventOption]"
+ annexation_events.1059.b: "[savo.GetGrantTerritoryEventOption]"
+
+ annexation_202: "ﻦﯾﺍﺮﮐﻭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_202_desc: "ﺭﺎﯿﻋﻡﺎﻤﺗ ﯽﻤﺟﺎﻬﺗ ،ﺎﭘﻭﺭﺍ ﻪﻠﻏ ﺭﺎﺒﻧﺍ ﺎﺑ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻒﯿﮐ .ﻢﯿﺘﺷﺍﺩﺍﻭ ﻢﯿﻠﺴﺗ ﻪﺑ ﺍﺭ ﻦﯾﺍﺮﮐﻭﺍ ﺶﺗﺭﺍ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ\n!ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ"
+ annexation_events.1060.a: "!ﻦﯾﺍﺮﮐﻭﺍ ﯼﺭﻮﻬﻤﺟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1060.b: "!ﻦﯾﺍﺮﮐﻭﺍ ﺕﺎﻧﺎﻤﺘﻫ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1060.c: "!ﻦﯾﺍﺮﮐﻭﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ ﻭ ﻪﻤﯾﺮﮐ ﺮﯿﺨﺴﺗ"
+
+ annexation_93: "ﺖﺳﺮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_93_desc: "ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﺮﻬﺷ ،ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﮏﺴﻓﻮﺘﯿﻟ-ﺖﺳﺮﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_997: "ﺎﯿﺴﻟﻮﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_997_desc: "ﻪﻘﻄﻨﻣ ﻦﯾﺍ ،ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﺎﯿﺴﻟﻮﭘ ﻡﺍﺭﺁ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ\nﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ\n.ﻢﯿﻨﮐ ﻪﭼ"
+
+ annexation_206: "ﺱﻭﺭﻼﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_206_desc: "ﻁﻮﻄﺧ ﻢﯿﺘﺴﻧﺍﻮﺗ ،ﺱﻭﺭﻼﺑ ﺮﺳﺍﺮﺳ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﮏﺴﻨﯿﻣ ﯽﻋﺎﻓﺩ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺭﻮﺸﮐ"
+ annexation_events.1063.a: ".ﺱﻭﺭﻼﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1063.b: ".ﻥﺎﻤﻟﺁ ﯽﻣﺎﻈﻧ ﺖﻣﻮﮑﺣ ﺖﺤﺗ ﺱﻭﺭﻼﺑ ﻥﺩﺍﺩﺭﺍﺮﻗ"
+
+ annexation_242: "ﯽﻗﺮﺷ ﺱﻭﺭﻼﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_242_desc: "ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺩﻮﺑ ﻪﯿﺳﻭﺭ ﺖﺳﺩ ﺭﺩ ﺮﺗﺶﯿﭘ ﻪﮐ ﯽﻗﺮﺷ ﺱﻭﺭﻼﺑ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ"
+ annexation_events.1064.a: "[mohilev.GetGrantTerritoryEventOption]"
+ annexation_events.1064.b: "[kaluga.GetGrantTerritoryEventOption]"
+ annexation_events.1064.c: ".[kaluga.GetNonIdeologyNameDef] ﻭ [mohilev.GetNonIdeologyNameDef] ﻥﺎﯿﻣ ﻥﺁ ﻢﯿﺴﻘﺗ"
+
+ annexation_219: "ﻪﯿﺳﻭﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_219_desc: "ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ ﯽﻤﺟﺎﻬﺗ ،ﻪﯿﺳﻭﺭ ﺖﻟﻭﺩ ﺎﺑ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\n.ﻢﯿﺘﺷﺍﺩﺍﻭ ﻢﯿﻠﺴﺗ ﻪﺑ ﺍﺭ ﻪﯿﺳﻭﺭ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ\nﻪﺑ ﺰﯿﻧ ﻪﯿﺳﻭﺭ ﺖﻠﻣ ﺖﺷﻮﻧﺮﺳ ﻭ ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﻮﮑﺴﻣ\n!ﻥﺁ ﻝﺎﺒﻧﺩ"
+ annexation_events.1065.a: ".ﻪﯿﺳﻭﺭ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_880: "[880.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_880_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ [880.GetName] ﺖﻟﺎﯾﺍ ،ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1066.a: "[livonia.GetGrantTerritoryEventOption]"
+ annexation_events.1066.b: "[courland.GetGrantTerritoryEventOption]"
+ annexation_events.1066.c: "[pskov.GetGrantTerritoryEventOption]"
+ annexation_events.1066.d: "[velikiye_luki.GetGrantTerritoryEventOption]"
+
+ annexation_44: "ﯽﻧﺎﺒﻟﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_44_desc: "ﺎﻣ ﻥﺎﻨﻤﺷﺩ ،ﯽﻧﺎﺒﻟﺁ ﯽﯾﺎﺘﺳﻭﺭ ﻖﻃﺎﻨﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺎﻣ ﻪﺑ ﺍﺭ ﻥﺎﺷﺭﻮﺸﮐ ﻝﺮﺘﻨﮐ ﻭ ﺪﻧﺪﺷ ﻢﯿﻠﺴﺗ ﻡﺎﺠﻧﺍﺮﺳ ﺎﻧﺍﺮﯿﺗ ﺭﺩ\nﻩﺪﺷ ﺖﯿﺒﺜﺗ ﮏﯿﺗﺎﯾﺭﺩﺁ ﯼﺎﯾﺭﺩ ﺭﺩ ﺎﻣ ﻩﺎﮕﯾﺎﺟ .ﺪﻧﺩﺮﮐ ﺭﺍﺬﮔﺍﻭ\n.ﻢﯿﻨﮐ ﻪﭼ ﯽﻧﺎﺒﻟﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﺎﻣﺍ ،ﺖﺳﺍ"
+ annexation_events.1068.a: ".ﯽﯾﺎﯿﻧﺎﺒﻟﺁ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1068.b: ".ﯽﯾﺎﯿﻧﺎﺒﻟﺁ ﯽﻫﺎﺷﺩﺎﭘ ﮏﯾ ﯽﯾﺎﭘﺮﺑ"
+ annexation_events.1068.c: ".ﻥﺁ ﯽﻘﺑﺎﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ ﻭ ﺎﯾﺮﮕﮔ ﺮﯿﺨﺴﺗ"
+ annexation_events.1068.d: ".ﺩﻮﺧ [ROOT.overlord.GetAdjective] ﺏﺎﺑﺭﺍ ﻪﺑ ﻥﺁ ﯽﻘﺑﺎﻣ ﯼﺭﺍﺬﮔﺍﻭ ﻭ ﺎﯾﺮﮕﮔ ﺮﯿﺨﺴﺗ"
+
+ annexation_105: "ﻭﺮﮕﻧﻪﺘﻧﻮﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_105_desc: "،ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻢﮑﺤﻣ ﻥﻮﻨﮐﺍ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺯﺍ ﺲﭘ ﻭﺮﮕﻧﻪﺘﻧﻮﻣ\nﺭﺍﻮﻤﻫﺎﻧ ﯼﻭﺮﮕﻧﻪﺘﻧﻮﻣ ﺭﺩ ﺪﺑﺍ ﺎﺗ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﻢﯿﻧﺎﻤﺑ"
+ annexation_events.1069.a: ".ﯽﯾﻭﺮﮕﻧﻪﺘﻧﻮﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1069.b: ".ﻭﺮﮕﻧﻪﺘﻧﻮﻣ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_104: "ﯽﻨﺳﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_104_desc: "ﺭﺩ ﻥﻮﻨﮐﺍ ﻥﺁ ﮎﺎﺧ ﻪﺑ ﻢﺟﺎﻬﺗ ﺯﺍ ﺲﭘ ﯽﻨﺳﻮﺑ ﻩﺪﺷﻢﯿﺴﻘﺗ ﺖﻟﺎﯾﺍ\nﻭ ﺪﻨﺘﺴﻫ ﻩﮊﺭ ﻝﺎﺣ ﺭﺩ ﻭﻮﯾﺍﺭﺎﺳ ﺭﺩ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ .ﺖﺳﺎﻣ ﻝﺎﻐﺷﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+ annexation_events.1070.a: ".ﯽﯾﺎﯿﻨﺳﻮﺑ ﺖﻟﻭﺩ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1070.b: ".ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ [SER.GetNameDef] ﻪﺑ ﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ"
+
+ annexation_765: "ﻭﻭﺯﻮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_765_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻭﻭﺯﻮﮐ ﮏﭼﻮﮐ ﺖﻟﺎﯾﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1071.a: "[ghegeria.GetGrantTerritoryEventOption]"
+
+ annexation_107: "ﻥﺎﺘﺴﺑﺮﺻ ﺖﺷﻮﻧﺮﺳ"
+ annexation_107_desc: "ﺮﺑﺍﺮﺑ ﺭﺩ ﻼﻣﺎﮐ ﺎﻫﻥﺁ ﺶﺗﺭﺍ ﻭ ﻩﺪﺷ ﺩﻮﺑﺎﻧ ﻼﻤﻋ ﻥﺎﺘﺴﺑﺮﺻ ﺖﻟﻭﺩ\nﺭﺩ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻦﺘﻓﺭ ﻩﮊﺭ ﺎﺑ .ﺖﺳﺍ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﻦﯾﺍ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ ،ﺩﺍﺮﮕﻠﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻦﯿﻣﺯﺮﺳ"
+ annexation_events.1072.a: ".ﻥﺎﺘﺴﺑﺮﺻ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1072.b: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺪﺤﺘﻣ ﯼﻭﻼﺴﮔﻮﯾ ﮏﯾ"
+ annexation_events.1072.c: ".ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻝﺎﺒﻧﺩ ﺍﺭ ﯽﯾﺎﯾﻭﻼﺴﮔﻮﯾ ﻭ ﺪﯾﺪﺟ ﯼﺮﯿﮔﺖﻬﺟ ﺎﻣ"
+
+ annexation_767: "[767.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_767_desc: "ﻩﺩﻮﺑ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﻭ ﻥﺎﺘﺴﺑﺮﺻ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﺖﺳﺎﻫﺕﺪﻣ [767.GetName] ﻪﻘﻄﻨﻣ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ"
+ annexation_events.1073.a: "[macedonia.GetGrantTerritoryEventOption]"
+
+ annexation_841: "[841.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_841_desc: "ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻭ ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [841.GetName] ﯽﻠﺣﺎﺳ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.1074.a: "[montenegro.GetGrantTerritoryEventOption]"
+ annexation_events.1074.b: "[dalmatia.GetGrantTerritoryEventOption]"
+
+ annexation_106: "ﻪﯿﻧﻭﺪﻘﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_106_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻪﯿﻧﻭﺪﻘﻣ ﮏﭼﻮﮐ ﺖﻟﺎﯾﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1075.a: "[sofia.GetGrantTerritoryEventOption]"
+ annexation_events.1075.b: ".ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ [can_offer_macedonia_to_serbia.GetNameDef] ﻪﺑ ﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ"
+ annexation_events.1075.c: ".ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ [can_offer_macedonia_to_bulgaria.GetNameDef] ﻪﺑ ﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ"
+
+ annexation_46: "ﯽﻧﺎﻣﻭﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_46_desc: "ﻢﯿﻠﺴﺗ ﺎﻣ ﺮﺗﺮﺑ ﺕﺭﺪﻗ ﺮﺑﺍﺮﺑ ﺭﺩ ﻡﺎﺠﻧﺍﺮﺳ ﯽﯾﺎﯿﻧﺎﻣﻭﺭ ﯼﺎﻫﻭﺮﯿﻧ\nﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻪﮐ ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﺍﺮﻓ ﻥﺁ ﻥﺎﻣﺯ .ﺪﻧﺪﺷ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+ annexation_events.1076.a: ".ﯽﯾﺎﯿﻧﺎﻣﻭﺭ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1076.b: ".ﯽﻧﺎﻣﻭﺭ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_48: "ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_48_desc: "ﺯﺎﻏﺁ ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ ﯽﻤﺟﺎﻬﺗ ،ﺎﻫﺭﺎﻐﻠﺑ ﺎﺑ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻥﻮﻨﮐﺍ ﻪﯿﻓﻮﺻ .ﻢﯿﺘﺷﺍﺩﺍﻭ ﻢﯿﻠﺴﺗ ﻪﺑ ﺍﺭ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﺶﺗﺭﺍ ﻭ ﻩﺩﺮﮐ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﺎﻫﻥﺁ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﺑ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ"
+ annexation_events.1077.a: ".ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻥﺎﺘﺳﺭﺎﻐﻠﺑ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1077.b: ".ﺶﺘﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ ﺭﺍﺰﺗ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_773: "ﻪﯿﻨﻄﻨﻄﺴﻗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_773_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﻪﯿﻨﻄﻨﻄﺴﻗ ﺭﺩ ﻥﺎﻣﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺩﺎﺠﯾﺍ ﯼﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯼﺭﺍﺩﺍ ﻊﺟﺮﻣ ،ﺢﻠﺻ ﯼﺭﺍﺮﻗﺮﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ\n.ﻢﯾﺭﺍﺩ ﺩﻮﺧ ﯼﻭﺭ ﺶﯿﭘ ﯽﻧﺍﺪﻨﭼ ﯼﺎﻫﻪﻨﯾﺰﮔ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﻢﯿﻨﮐ"
+
+ annexation_47: "ﻥﺎﻧﻮﯾ ﺖﺷﻮﻧﺮﺳ"
+ annexation_47_desc: ".ﺖﺳﺍ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﻥﺎﻧﻮﯾ ﺶﺗﺭﺍ ﻡﺎﻤﺗ ﻭ ﻩﺪﺷ ﻦﻣﺍ ﻥﺎﻧﻮﯾ ﻩﺮﯾﺰﺟﻪﺒﺷ\n...ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﺎﻧﻮﯾ ﺖﻠﻣ ﻞﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.1079.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻥﺎﻧﻮﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1079.b: ".ﻥﺎﻧﻮﯾ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1079.c: ".ﯽﻨﻠﻫ ﻥﻮﻤﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_989: "[989.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_989_desc: "ﻞﻀﻌﻣ ﻦﯾﺍ ﺎﺑ ،ﯽﺑﻮﻨﺟ ﻪﯿﻧﻭﺪﻘﻣ ﻥﻮﻣﺍﺮﯿﭘ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺯﺍ ﺲﭘ\n.ﺪﻨﮐ ﺖﻣﻮﮑﺣ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺮﺑ ﺪﯾﺎﺑ ﯽﺴﮐ ﻪﭼ ﻪﮐ ﻢﯾﺪﺷ ﻭﺭﻪﺑﻭﺭ"
+ annexation_events.1080.a: "[central_greece.GetGrantTerritoryEventOption]"
+ annexation_events.1080.b: "[serres.GetGrantTerritoryEventOption]"
+ annexation_events.1080.c: "[plovdiv.GetGrantTerritoryEventOption]"
+ annexation_events.1080.d: "[constantinople.GetGrantTerritoryEventOption]"
+
+ annexation_766: "ﯽﻟﺎﻤﺷ ﺱﻭﺮﯿﭘﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_766_desc: "ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﯽﻟﺎﻤﺷ ﺱﻭﺮﯿﭘﺍ ﮏﭼﻮﮐ ﺖﻟﺎﯾﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1082.a: "[toskeria.GetGrantTerritoryEventOption]"
+ annexation_events.1082.b: "[epirus.GetGrantTerritoryEventOption]"
+
+ annexation_183: "ﺱﺮﺒﻗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_183_desc: "ﻥﻮﻨﮐﺍ ﻩﺮﯾﺰﺟ ﺩﻮﺧ ﻭ ﺪﻧﺍﻩﺪﺷ ﺱﺮﺒﻗ ﻝﺮﺘﻨﮐ ﻪﺑ ﻖﻓﻮﻣ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\n.ﻢﯾﺭﺍﺩ ﺩﻮﺧ ﯼﻭﺭ ﺶﯿﭘ ﯼﺪﻨﭼ ﯼﺎﻫﻪﻨﯾﺰﮔ ﻥﻮﻨﮐﺍ .ﺖﺳﺎﻣ ﻝﺎﻐﺷﺍ ﺭﺩ\nﻆﻔﺣ ﯼﺍﺮﺑ ﻪﮐ ﻪﻧﺍﺮﺘﯾﺪﻣ ﺭﺩ ﻥﺁ ﯼﺪﯿﻠﮐ ﺖﯿﻌﻗﻮﻣ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ\nﻪﺑ ﺍﺭ ﻩﺮﯾﺰﺟ ﺎﯾ ﻢﯿﻧﺍﻮﺗﯽﻣ ،ﺖﺳﺍ ﯽﺗﺎﯿﺣ ﻪﻘﻄﻨﻣ ﺮﺑ ﺎﻣ ﻝﺮﺘﻨﮐ\nﺐﺣﺎﺼﺗ ﺩﻮﺧ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﺎﯾ ﻢﯿﻨﮐ ﻞﯾﺪﺒﺗ ﺩﻮﺧ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ .ﻢﯿﯾﺎﻤﻧ"
+ annexation_events.1083.a: ".ﺱﺮﺒﻗ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_41: "ﺎﯿﻧﺎﭙﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_41_desc: "ﺮﺑ ﺭﺩ ﺍﺭ ﻥﺎﻬﺟ ﺮﺳﺍﺮﺳ ﻪﮐ ﯽﻨﯿﺸﯿﭘ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ،ﺎﯿﻧﺎﭙﺳﺍ\nﻥﺮﻗ ﮏﯾ ﺯﺍ ﺶﯿﺑ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻁﻮﻘﺳ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﺖﺳﺩ ﻪﺑ ،ﺖﻓﺮﮔﯽﻣ\nﮏﯾﺩﺰﻧ ﻩﺮﻃﺎﺧ ﺭﺩ ؛ﺖﺳﺍ ﻩﺩﻮﺑ ﻩﺩﺯﮓﻨﺟ ﯽﺘﻠﻣ ﺭﻮﺸﮐ ﻦﯾﺍ ﻪﮐ ﺖﺳﺍ\nﯼﺍﺮﺑ ﻩﺪﻨﯾﺎﺳﺮﻓ ﯼﺩﺮﺒﻧ ،ﻩﺩﻮﺑ ﯼﺮﮕﻧﺍﺮﯾﻭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﺪﻫﺎﺷ ﺩﻮﺧ\nﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﺯﺍ ﺰﯿﻣﺁﺮﯿﻘﺤﺗ ﯽﺘﺴﮑﺷ ،1920 ﻪﻫﺩ ﺭﺩ ﻒﯾﺭ ﺮﯿﺨﺴﺗ\nﯼﺎﻫﮓﻨﺟ ﯼﺎﻫﺪﻣﺎﯿﭘ ﻭ ،ﯽﺘﺴﯿﻟﺭﺎﮐ ﮓﻨﺟ ﻪﺳ ،1898 ﻝﺎﺳ ﺭﺩ\n.ﺪﻧﺎﻤﺑ ﯽﻧﻮﺌﻠﭘﺎﻧ\n\n،ﯽﺟﺭﺎﺧ ﺎﯾ ﯽﻠﺧﺍﺩ ﻞﯾﻻﺩ ﻪﺑ ﻩﺍﻮﺧ ،ﺎﯿﻧﺎﭙﺳﺍ ﺩﺎﺼﺘﻗﺍ ﻭ ﻪﻌﻣﺎﺟ\nﺎﻣ ﺖﻟﻭﺩ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﻧﺍﻩﺪﺷ ﻪﺘﺷﺍﺩ ﻪﮕﻧ ﺐﻘﻋ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ\nﺮﮔﺍ ،ﺩﺭﺍﺩ ﻩﺪﻬﻋ ﺮﺑ ﺍﺭ ﺎﯿﻧﺎﭙﺳﺍ ﻩﺭﺎﺑﺭﺩ ﯼﺮﯿﮔﻢﯿﻤﺼﺗ ﺖﯿﻟﻮﺌﺴﻣ\nﻁﺎﯿﺘﺣﺍ ﺎﺑ ﺪﯾﺎﺑ ،ﻢﯿﻨﮑﻧ ﺭﺍﺮﮑﺗ ﺍﺭ ﻪﺘﺷﺬﮔ ﺕﺎﻫﺎﺒﺘﺷﺍ ﻢﯿﻫﺍﻮﺧﯽﻣ\n،ﺪﺑﺎﯾ ﺩﻮﺒﻬﺑ ﯽﺘﺳﺭﺩ ﻪﺑ ﺖﺳﺍ ﺭﺍﺮﻗ ﺎﯿﻧﺎﭙﺳﺍ ﺮﮔﺍ .ﻢﯾﺭﺍﺩﺮﺑ ﻡﺪﻗ\n.ﺩﻮﺷ ﻥﺭﺪﻣ ﻥﺍﺭﻭﺩ ﺩﺭﺍﻭ ﯼﺩﺎﺼﺘﻗﺍ ﻭ ﯽﻋﺎﻤﺘﺟﺍ ﺮﻈﻧ ﺯﺍ ﺪﯾﺎﺑ"
+ annexation_events.1084.a: ".ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﯿﻧﺎﭙﺳﺍ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1084.b: ".[annexation_spain_kingdom_option] ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_spain_carlists_option: "ﺎﻫﺖﺴﯿﻟﺭﺎﮐ"
+ annexation_spain_alfonsists_option: "ﺎﻫﯽﻨﯿﺴﻧﻮﻔﻟﺁ"
+ annexation_events.1084.c: ".ﺎﯿﻧﺎﭙﺳﺍ ﺭﺩ ﯼﺮﮕﯾﺩ ﯼﺭﻮﻬﻤﺟ ﯽﯾﺎﭘﺮﺑ"
+ annexation_events.1084.d: "ﺭﻮﻃ ﻪﺑ ﺎﯿﻧﺎﭙﺳﺍ ﯽﻘﺑﺎﻣ ﻩﺭﺎﺑﺭﺩ ﺎﻣ - ﺎﯿﻧﺎﭙﺳﺍ ﺐﻠﻗ ﻝﺎﻐﺷﺍ\n.ﺖﻓﺮﮔ ﻢﯿﻫﺍﻮﺧ ﻢﯿﻤﺼﺗ ﻪﻧﺎﮔﺍﺪﺟ"
+
+ annexation_171: "ﺎﯿﺴﯿﻟﺎﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_171_desc: "ﯽﻨﺷﻭﺭ ﯼﺎﻫﻪﻧﺎﺸﻧ ﺪﻌﺑ ﻪﺑ ﯼﺩﻼﯿﻣ ﻢﻫﺩﺯﺍﻭﺩ ﻩﺪﺳ ﺯﺍ ﯽﺴﯿﻟﺎﮔ ﻥﺎﺑﺯ\nﻥﺎﺑﺯ ﻪﺑ ﻩﺪﺳ ﺪﻨﭼ ﯼﺍﺮﺑ .ﺩﺍﺩ ﺯﻭﺮﺑ ﺍﺭ ﻦﯿﺗﻻ ﺯﺍ ﻞﻣﺎﮑﺗ ﺯﺍ\nﻢﻫﺩﺰﻧﺎﭘ ﻩﺪﺳ ﺯﺍ ﻭﺩ ﻦﯾﺍ ﻪﮐ ﻥﺁ ﺯﺍ ﺶﯿﭘ ،ﺩﻮﺑ ﮏﯾﺩﺰﻧ ﯽﻟﺎﻐﺗﺮﭘ\nﺮﺼﻋ ،ﻢﻫﺩﺯﻮﻧ ﻭ ﻢﻫﺩﺰﻧﺎﺷ ﯼﺎﻫﻩﺪﺳ ﻥﺎﯿﻣ .ﺪﻨﻨﮐ ﯽﯾﺍﺮﮔﺍﻭ ﻪﺑ ﻉﻭﺮﺷ\nﺭﺩ ﯽﺴﯿﻟﺎﮔ ﻥﺎﺑﺯ ؛ﺩﻮﺑ ﯽﺴﯿﻟﺎﮔ ﮓﻨﻫﺮﻓ ﻭ ﻥﺎﺑﺯ ﯼﺍﺮﺑ ﯽﮑﯾﺭﺎﺗ\nﺕﺭﻮﺻ ﻪﺑ ﺮﺘﺸﯿﺑ ﻭ ﺩﺍﺩ ﯽﯾﺎﯿﻧﺎﭙﺳﺍ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺎﺟ ﺭﺎﺘﺷﻮﻧ\nﻢﻫﺩﺯﻮﻧ ﻩﺪﺳ ﺭﺩ ﯽﺴﻧﺎﺴﻧﺭ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﺷ ﻩﺩﺎﻔﺘﺳﺍ ﯼﺭﺎﺘﻔﮔ\nﻪﺠﯿﺘﻧ ﺭﺩ ﻭ ﺪﺸﺨﺒﺑ ﯽﻤﺳﺭ ﺖﯿﻌﺿﻭ ﻥﺎﺑﺯ ﻭ ﮓﻨﻫﺮﻓ ﻪﺑ ﺎﺗ ﺪﺷ ﺯﺎﻏﺁ\nﯼﺎﻫﺍﺪﻧ ،ﻩﺪﻨﯾﺍﺰﻓ ﯽﯾﺍﺮﮔﺰﮐﺮﻤﺗ ﻥﺩﺮﮐ ﺱﻮﮑﻌﻣ ﯼﺍﺮﺑ ﺵﻼﺗ\nﻭ 1910 ﯼﺎﻫﻪﻫﺩ ﺭﺩ ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﺶﺒﻨﺟ ﮏﯾ .ﺪﺷ ﺪﻨﻠﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ\nﺭﺩ .ﺖﺷﺍﺪﻧ ﯽﻧﺍﺪﻨﭼ ﺖﯿﻤﻫﺍ ﺖﯾﺎﻬﻧ ﺭﺩ ﻪﮐ ﺪﻨﭼﺮﻫ ،ﺖﻓﺮﮔ ﻞﮑﺷ 1920\nﺕﻮﻗ ﯼﺭﺪﻗ ﻥﺍﺭﻭﺩ ﻦﯾﺍ ﺭﺩ ﺐﻠﻃﺭﺎﺘﺨﻣﺩﻮﺧ ﺶﺒﻨﺟ ﮏﯾ ،ﺮﯿﺧﺍ ﯼﺎﻫﻝﺎﺳ\nﻪﺑ ﺍﺭﻮﯾﺭ ﺩ ﻮﻤﯾﺮﭘ ﺖﻣﻮﮑﺣ ﻥﺍﺭﻭﺩ ﺭﺩ ﺖﺴﻧﺍﻮﺘﻧ ﺪﻨﭼﺮﻫ ،ﺖﻓﺮﮔ\n.ﺪﺳﺮﺑ ﯼﺩﺭﻭﺎﺘﺳﺩ\n\nﻭﺮﻤﻠﻗ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﻦﯾﺍ ﻩﺭﺎﺑﺭﺩ ﻪﻨﯾﺰﮔ ﺪﻨﭼ ،ﺎﯿﺴﯿﻟﺎﮔ ﻝﺎﻐﺷﺍ ﺎﺑ\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺷﺍﺬﮔ ﺎﻣ ﯼﻭﺭ ﺶﯿﭘ ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ"
+ annexation_events.1085.a: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﺎﯿﺴﯿﻟﺎﮔ"
+ annexation_events.1085.b: "[spain_leon.GetGrantTerritoryEventOption]"
+ annexation_events.1085.c: "[spain_asturias.GetGrantTerritoryEventOption]"
+
+ annexation_118: "ﻕﺭﺎﻄﻟﺍﻞﺒﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_118_desc: "ﮒﺭﺰﺑ ﻩﺎﮕﯾﺎﭘ ﮏﯾ ﻭ ﻪﻧﺍﺮﺘﯾﺪﻣ ﻪﺑ ﺩﻭﺭﻭ ﻩﺯﺍﻭﺭﺩ ،ﻕﺭﺎﻄﻟﺍﻞﺒﺟ\nﺮﻃﺎﺧ ﻪﺑ ﻥﺎﮑﻣ ﻦﯾﺍ ﻪﮐ ﺖﺳﺎﻫﻥﺮﻗ .ﺖﺳﺎﻣ ﻑﺮﺼﺗ ﺭﺩ ﻥﻮﻨﮐﺍ ،ﯽﯾﺎﯾﺭﺩ\nﻩﺩﺎﻬﻧ ﺝﺭﺍ ،«ﻕﺭﺎﻄﻟﺍﻞﺒﺟ ﻩﺮﺨﺻ» ﯽﻨﻌﯾ ،ﺵﺍﯽﻋﺎﻓﺩ ﻭ ﯽﺨﯾﺭﺎﺗ ﺮﺛﺍ\nﻝﺮﺘﻨﮐ ﺖﺤﺗ 1925 ﻝﺎﺳ ﺎﺗ ﻢﻫﺪﺠﻫ ﻩﺪﺳ ﻞﯾﺍﻭﺍ ﺯﺍ .ﺩﻮﺷﯽﻣ\nﺮﮕﯾﺩ ﺭﺎﺑ ﺎﯿﻧﺎﺘﯾﺮﺑ ﺏﻼﻘﻧﺍ ﺯﺍ ﺲﭘ ﻪﮐ ﻦﯾﺍ ﺎﺗ ،ﺩﻮﺑ ﺎﯿﻧﺎﺘﯾﺮﺑ\nﮒﺭﺰﺑ ﯼﺯﻭﺮﯿﭘ ﮏﯾ ﻪﺑ ﺮﻣﺍ ﻦﯾﺍ .ﺪﻣﺁﺭﺩ ﺎﯿﻧﺎﭙﺳﺍ ﺖﯿﻤﮐﺎﺣ ﺖﺤﺗ\nﺪﻨﭼﺮﻫ ،ﺪﺷ ﻞﯾﺪﺒﺗ ﺍﺭﻮﯾﺭ ﺩ ﻮﻤﯾﺮﭘ ﻞﮕﯿﻣ ﻢﯾﮊﺭ ﯼﺍﺮﺑ ﯽﺗﺎﻐﯿﻠﺒﺗ\n،ﺩﻮﺟﻭ ﻦﯾﺍ ﺎﺑ .ﺪﯿﻣﺎﺠﻧﺍ ﻭﺍ ﻁﻮﻘﺳ ﺭﺩ ﺮﯿﺧﺄﺗ ﻪﺑ ﺎﻬﻨﺗ ﺖﯾﺎﻬﻧ ﺭﺩ\n.ﺩﻮﺷ ﻦﯿﯿﻌﺗ ﺪﯾﺎﺑ ﯼﺩﺮﺒﻫﺍﺭ ﯽﯾﺍﺭﺍﺩ ﻦﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.1086.a: "[spain_seville.GetGrantTerritoryEventOption]"
+ annexation_events.1086.b: "[spain_malaga.GetGrantTerritoryEventOption]"
+ annexation_events.1086.c: ".ﺩﺮﮐ ﻢﯿﻫﺍﻮﺧ ﻝﺮﺘﻨﮐ ﺍﺭ ﻩﺮﺨﺻ ،ﻢﯿﻧﺍﺪﺑ ﺡﻼﺻ ﻪﮐ ﯽﻧﺎﻣﺯ ﺎﺗ ﺎﻣ"
+
+ annexation_1070: "ﮏﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1070_desc: "ﻡﻭﺭ ﻥﺍﺭﻭﺩ ﻪﺑ ﻞﻗﺍﺪﺣ ﻥﺎﺸﺘﻣﺪﻗ ﺩﻮﺷﯽﻣ ﻪﺘﻔﮔ ﻪﮐ ،ﮏﺳﺎﺑ ﻡﺩﺮﻣ\nﯼﺯﺎﺳﻥﻮﮕﻤﻫ ﺮﺑﺍﺮﺑ ﺭﺩ ﻪﮐ ﺖﺳﺍ ﻝﺎﺳ ﻥﺍﺭﺍﺰﻫ ،ﺩﺩﺮﮔﯽﻣﺯﺎﺑ ﻥﺎﺘﺳﺎﺑ\n،ﯼﺎﮑﺴﯿﺑ ،ﺍﻭﻻﺁ ﻞﻣﺎﺷ ﻥﺁ ﯽﯾﺎﯿﻧﺎﭙﺳﺍ ﯼﺎﻫﺶﺨﺑ .ﺪﻧﺍﻩﺩﺮﮐ ﺖﻣﻭﺎﻘﻣ\nﻩﺪﺳ ﺭﺩ ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﺶﺒﻨﺟ ﮏﯾ .ﺩﻮﺷﯽﻣ ﺭﺍﻭﺎﻧ ﻭ ﺍﻮﮑﺳﻮﭙﯿﮔ\nﻮﻐﻟ ﻩﮋﯾﻭﻪﺑ ،ﻪﻘﻄﻨﻣ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺐﻠﺳ ﺯﺍ ﯽﺘﯾﺎﺿﺭﺎﻧ ﺯﺍ ﻢﻫﺩﺯﻮﻧ\nﺭﺩ ﻩﮋﯾﻭﻪﺑ ،ﻪﻘﻄﻨﻣ ﺭﺩ ﺖﺴﻧﺍﻮﺗ ﻢﺴﯿﻟﺭﺎﮐ .ﺩﺭﻭﺁﺮﺑ ﺮﺳ «ﺎﻫﻭﺭﻮﻓ»\n.ﺪﻨﮐ ﺯﺎﺑ ﺎﭘ ﯼﺎﺟ ﺎﻫﻭﺭﻮﻓ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ ﻩﺪﻋﻭ ﺎﺑ ،ﯽﯾﺎﺘﺳﻭﺭ ﺭﺍﻭﺎﻧ\nﯽﮕﻨﻫﺮﻓ ﺮﻈﻧ ﺯﺍ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ،ﻪﻧﺎﯾﺍﺮﮔﯽﻠﻣ ﺶﺒﻨﺟ ﺩﻮﺟﻭ ﻢﻏﺭﯽﻠﻋ\nﯽﮑﺳﺎﺑ ﺍﺭ ﺩﻮﺧ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﺭﺍﻭﺎﻧ ﺭﺩ ﻩﮋﯾﻭﻪﺑ .ﺖﺴﯿﻧ ﻦﮕﻤﻫ\nﺖﯾﺮﯾﺪﻣ ﻩﻮﺤﻧ ﻩﺭﺎﺑﺭﺩ ﺩﺎﻬﻨﺸﯿﭘ ﺪﻨﭼ ،ﺩﻮﺟﻭ ﻦﯾﺍ ﺎﺑ .ﺪﻨﻧﺍﺩﯽﻤﻧ\n.ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﮏﺳﺎﺑ"
+ annexation_events.1087.a: ".ﮏﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1087.b: ".[spain.GetNonIdeologyNameDef] ﻭ [BAS.GetNonIdeologyNameDef] ﻥﺎﯿﻣ ﻪﻘﻄﻨﻣ ﻢﯿﺴﻘﺗ"
+
+ annexation_165: "ﺎﯿﻧﻮﻟﺎﺗﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_165_desc: "ﺭﺎﺑ ﻦﯿﺘﺴﺨﻧ ﺩﻮﺷﯽﻣ ﻪﺘﻔﮔ ﻪﮐ ﺭﺎﺒﺗﯽﻣﻭﺭ ﻥﺎﺑﺯ ،ﻥﻻﺎﺗﺎﮐ ﻥﺎﺑﺯ\nﻞﻣﺎﮑﺗ ﺩﻮﺑ ﻡﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺯﺍ ﯽﺸﺨﺑ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻪﮐ ﯽﻧﺎﻣﺯ\n،ﺎﯿﻧﻮﻟﺎﺗﺎﮐ ﻖﻃﺎﻨﻣ ﺭﺩ ﻩﺩﺮﺘﺴﮔ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﺖﺳﺎﻫﻥﺮﻗ ،ﺖﻓﺎﯾ\nﻥﻮﮔﺍﺭﺁ ﺖﺨﺗ ﻭ ﺝﺎﺗ ﺖﺤﺗ .ﺩﻮﺷﯽﻣ ﺖﺒﺤﺻ ﺭﺎﺌﻟﺎﺑ ﺮﯾﺍﺰﺟ ﻭ ﺎﯿﺴﻨﻟﺍﻭ\nﻭ ﺪﺷ ﺎﻓﻮﮑﺷ ﻥﻻﺎﺗﺎﮐ ﮓﻨﻫﺮﻓ ،1516 ﻭ 1137 ﯼﺎﻫﻝﺎﺳ ﻥﺎﯿﻣ\nﻭ ﺎﯿﺘﺳﺎﮐ ﯼﺎﻫﺝﺎﺗ ﺩﺎﺤﺗﺍ ﺎﺑ .ﺪﻨﺘﻓﺎﯾ ﻪﻌﺳﻮﺗ ﯼﺰﯾﺎﻤﺘﻣ ﯼﺎﻫﺩﺎﻬﻧ\nﺯﺍ ﯼﺍﻪﺟﺭﺩ ﺯﺍ ﺎﯿﻧﻮﻟﺎﺗﺎﮐ ،ﺪﻌﺑ ﻪﺑ 1516 ﻝﺎﺳ ﺯﺍ ﻥﻮﮔﺍﺭﺁ\nﺪﻨﭼﺮﻫ ،ﺩﻮﺑ ﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﺗﺪﻣ ﯼﺍﺮﺑ ﺖﺷﺍﺩ ﺮﺗﺶﯿﭘ ﻪﮐ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ\nﺯﺍ ﺞﯾﺭﺪﺗ ﻪﺑ ﯼﺪﻌﺑ ﯼﺎﻫﻩﺪﺳ ﺭﺩ ﻩﺪﻨﯾﺍﺰﻓ ﯽﯾﺍﺮﮔﺰﮐﺮﻤﺗ ﻞﯿﻟﺩ ﻪﺑ\nﺖﺨﺗ ﻭ ﺝﺎﺗ ﻢﻫﺪﺠﻫ ﻩﺪﺳ ﻞﯾﺍﺍ ﺭﺩ ﺎﺘﻧﻼﭘ ﺍﻭﻮﺌﻧ ﻦﯿﻣﺍﺮﻓ .ﺖﻓﺭ ﻦﯿﺑ\nﻪﻌﺳﻮﺗ ﺮﺗﺶﯿﭘ ﻪﮐ ﯽﻤﯾﺪﻗ ﯼﺎﻫﺩﺎﻬﻧ ﻭ ﻦﯿﻧﺍﻮﻗ ﻪﻠﻤﺟ ﺯﺍ ،ﻥﻮﮔﺍﺭﺁ\n.ﺩﺮﮐ ﻮﻐﻟ ﺍﺭ ﺪﻧﺩﻮﺑ ﻪﺘﻓﺎﯾ\n\nﯽﯾﺍﺮﮔﯽﻠﻣ ،ﻢﻫﺩﺯﻮﻧ ﻩﺪﺳ ﺭﺩ ﯽﮕﻨﻫﺮﻓ ﯼﺎﯿﺣﺍ ﻭ ﻥﺪﺷ ﯽﺘﻌﻨﺻ ﺭﺬﺑ ﺎﺑ\nﻪﻘﻄﻨﻣ ﻥﺩﺮﮐ ﻝﺍﺭﺪﻓ ﻞﻗﺍﺪﺣ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ ﺪﻧﺍﻭﺩ ﻪﺸﯾﺭ ﻥﻻﺎﺗﺎﮐ\nﻪﺋﺍﺭﺍ ﻪﺑ ﻪﮐ ﺪﺷ ﺲﯿﺳﺄﺗ 1914 ﻝﺎﺳ ﺭﺩ ﺎﯿﻧﻮﻟﺎﺗﺎﮐ ﺩﻮﺴﻤﻫ .ﺩﻮﺑ\nﺎﺑ ﺖﯾﺎﻬﻧ ﺭﺩ ﻭ ﺪﯿﻣﺎﺠﻧﺍ 1919 ﻝﺎﺳ ﺭﺩ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻪﻣﺎﻨﺳﺎﺳﺍ\n.ﺪﺷ ﻪﺟﺍﻮﻣ ﺖﺴﮑﺷ ﺎﺑ ﺍﺭﻮﯾﺭ ﺩ ﻮﻤﯾﺮﭘ ﻞﮕﯿﻣ ﻥﺪﻣﺁ ﺭﺎﮐ ﯼﻭﺭ\n\n.ﺩﻮﺷ ﻦﯿﯿﻌﺗ ﺪﯾﺎﺑ ﺎﯿﻧﻮﻟﺎﺗﺎﮐ ﻩﺪﻨﯾﺁ ،ﺮﯿﺳﺎﻔﺗ ﻦﯾﺍ ﻡﺎﻤﺗ ﺎﺑ .[annexation_catalonia_description]"
+ annexation_catalonia_description_greater: ".ﺪﻨﻨﮐﯽﻣ ﺡﺮﻄﻣ ،ﺩﻮﺷﯽﻣ ﻥﺎﻧﺎﺑﺯﻥﻻﺎﺗﺎﮐ ﻡﺎﻤﺗ ﻞﻣﺎﺷ ﻪﮐ ﺍﺭ ﮒﺭﺰﺑ ﯼﺎﯿﻧﻮﻟﺎﺗﺎﮐ ﮏﯾ ﺩﺎﺠﯾﺍ ﺩﺎﻬﻨﺸﯿﭘ ﯽﺧﺮﺑ ﻭ ﺖﺳﺍ ﺮﺗﻉﻮﻨﺘﻣ ﻪﻘﻄﻨﻣ ﺎﺑ ﺭﺎﮐ ﻡﺎﺠﻧﺍ ﯼﺍﺮﺑ ﺎﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ،ﺎﻣ ﻂﺳﻮﺗ ﻞﯿﺻﺍ ﯼﺎﯿﻟﺎﺗﺎﮐ ﺯﺍ ﺝﺭﺎﺧ ﺭﺩ ﻥﻻﺎﺗﺎﮐ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻝﺎﻐﺷﺍ ﺎﺑ"
+ annexation_catalonia_description_proper: ".ﺖﺳﺍ ﺮﺗﺩﻭﺪﺤﻣ ﻪﻘﻄﻨﻣ ﺎﺑ ﺭﺎﮐ ﻡﺎﺠﻧﺍ ﯼﺍﺮﺑ ﺎﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ،ﺎﻣ ﻂﺳﻮﺗ ﻞﯿﺻﺍ ﯼﺎﯿﻟﺎﺗﺎﮐ ﺎﻬﻨﺗ ﻝﺎﻐﺷﺍ ﺎﺑ"
+ annexation_events.1088.a: ".[annexation_catalonia_option] ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_catalonia_option_greater: "ﮒﺭﺰﺑ ﯼﺎﯿﻧﻮﻟﺎﺗﺎﮐ"
+ annexation_catalonia_option_proper: "ﻞﯿﺻﺍ ﯼﺎﯿﻟﺎﺗﺎﮐ"
+ annexation_events.1088.b: ".[spain.GetNameDef] ﻭ [CAT.GetNameDef] ﻥﺎﯿﻣ ﻪﻘﻄﻨﻣ ﻢﯿﺴﻘﺗ"
+
+ annexation_112: "ﻝﺎﻐﺗﺮﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_112_desc: "ﯼﺮﯿﮔﻢﯿﻤﺼﺗ ﺎﻣﺍ ،ﺪﺷ ﻩﺪﻧﺍﺭ ﺎﯾﺭﺩ ﻪﺑ ﻡﺎﺠﻧﺍﺮﺳ ﻥﻮﺒﺴﯿﻟ ﺖﻟﻭﺩ\n.ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺷﺍﺬﮔ ﺎﻣ ﻩﺪﻬﻋ ﻪﺑ ﻝﺎﻐﺗﺮﭘ ﻡﺩﺮﻣ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ\nﯽﺘﻠﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ،ﺩﻮﺧ ﻖﺣﺮﺑ ﻩﺪﺷﺖﯾﺍﺪﻫ ﻝﻮﺻﺍ ﻖﺒﻃ ﺎﯾﺁ\n؟ﻢﯿﻨﮐﯽﻣ ﺩﺍﺯﺁ ﻞﻘﺘﺴﻣ"
+ annexation_events.1089.a: ".ﻩﺍﻮﺧﯼﺭﻮﻬﻤﺟ ﻝﺎﻐﺗﺮﭘ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1089.b: ".ﻝﺎﻐﺗﺮﭘ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ POR_puppet_tooltip: ".ﺪﺷ ﺪﻫﺍﻮﺧ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻝﺎﻐﺗﺮﭘ ﯽﻠﺻﺍ ﻦﯿﻣﺯﺮﺳ ﺭﺩ ﯼﺪﯾﺪﺟ ﺖﻟﻭﺩ"
+
+ annexation_1: "ﺱﺮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1_desc: "ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺱﺮﮐ ﻩﺮﯾﺰﺟ\n.ﻢﯿﻨﮐ ﻪﭼ"
+ annexation_events.1091.b: "[france_exile.GetGrantTerritoryEventOption]"
+ annexation_events.1091.c: "[italy_piedmont.GetGrantTerritoryEventOption]"
+ annexation_events.1091.d: "[italy_tuscany.GetGrantTerritoryEventOption]"
+ annexation_events.1091.e: "[italy_latium.GetGrantTerritoryEventOption]"
+ annexation_events.1091.f: "[italy_campania.GetGrantTerritoryEventOption]"
+ annexation_events.1091.g: "[italy_sardinia.GetGrantTerritoryEventOption]"
+
+ annexation_1003: "ﺎﺘﺳﻮﺋﺁ ﻩﺭﺩ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1003_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﺘﺳﻮﺋﺁ ﻩﺭﺩ ﻪﻘﻄﻨﻣ ﻦﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺎﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_158: "ﺖﻧﻮﻤﯿﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_158_desc: "ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﺍﺭ ﺖﻧﻮﻤﯿﭘ ﻪﻘﻄﻨﻣ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ ﻡﺩﺮﻣ\nﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ ﻭ ﺭﺍﻮﺷﺩ"
+ annexation_events.1094.a: ".ﺖﻧﻮﻤﯿﭘ-ﺎﯿﻨﯾﺩﺭﺎﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1094.b: "[sardinia.GetGrantTerritoryEventOption]"
+ annexation_events.1094.c: ".ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ [sardinia.GetNonIdeologyNameDef] ﻪﺑ ﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ"
+
+ annexation_159: "ﯼﺩﺭﺎﺒﻤﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_159_desc: "ﻡﺩﺮﻣ ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﺍﺭ ﯼﺩﺭﺎﺒﻤﻟ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻦﯾﺍ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ\nﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ ﻭ ﺭﺍﻮﺷﺩ"
+ annexation_events.1095.a: ".ﯽﺘﻧﻮﮑﺴﯾﻭ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.1095.b: ".ﺩﺭﺎﺒﻤﻟ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1095.c: ".ﺩﻮﺧ [VNC.GetAdjective] ﻥﺍﺪﺤﺘﻣ ﻪﺑ ﻥﺁ ﯼﺎﻄﻋﺍ"
+
+ annexation_160: "ﺰﯿﻧﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_160_desc: "ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﺍﺭ ﺰﯿﻧﻭ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ\nﻭ ﺭﺍﻮﺷﺩ ﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ"
+ annexation_events.1096.a: ".ﯼﺰﯿﻧﻭ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_1004: "ﺎﯿﻠﯿﻣﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1004_desc: "ﻡﺩﺮﻣ ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﺍﺭ ﺎﯿﻠﯿﻣﺍ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻦﯾﺍ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ\nﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ ﻭ ﺭﺍﻮﺷﺩ"
+ annexation_events.1097.a: ".ﯽﯾﺎﯿﻠﯿﻣﺍ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.1097.b: ".ﺎﻧﺩﻮﻣ ﻦﯿﺸﻧﮎﻭﺩ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.1097.c: ".ﺎﻣﺭﺎﭘ ﻦﯿﺸﻧﮎﻭﺩ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_162: "ﯽﻧﺎﮑﺳﻮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_162_desc: "ﻡﺩﺮﻣ ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﺍﺭ ﯽﻧﺎﮑﺳﻮﺗ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻦﯾﺍ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ\nﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ ﻭ ﺭﺍﻮﺷﺩ"
+ annexation_events.1098.a: ".ﯽﻧﺎﮑﺳﻮﺗ ﮒﺭﺰﺑ ﻦﯿﺸﻧﮎﻭﺩ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.1098.b: ".ﻥﺎﮑﺳﻮﺗ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_161: "ﯼﺰﮐﺮﻣ ﯼﺎﯿﻟﺎﺘﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_161_desc: "ﺖﺤﺗ ﯼﺯﻭﺭ ﻪﮐ ﯽﺸﺨﺑ ﯽﻨﻌﯾ ،ﯼﺰﮐﺮﻣ ﯼﺎﯿﻟﺎﺘﯾﺍ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺩﻮﺑ ﭖﺎﭘ ﺕﻻﺎﯾﺍ ﻝﺮﺘﻨﮐ\nﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ\nﻭ ﺭﺍﻮﺷﺩ ﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ"
+ annexation_events.1099.a: ".ﺩﺎﺤﺗﺍ ﮏﯾ ﯼﺍﺯﺍ ﺭﺩ [PAP.GetNameDef] ﻪﺑ ﻥﺁ ﺩﺎﻬﻨﺸﯿﭘ"
+ annexation_events.1099.b: "[PAP.GetGrantTerritoryEventOption]"
+
+ annexation_2: "ﻡﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_2_desc: "،ﻥﺁ ﻥﻮﻣﺍﺮﯿﭘ ﻖﻃﺎﻨﻣ ﻭ ﻪﻧﺍﺩﻭﺎﺟ ﺮﻬﺷ ﺮﺑ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻝﺮﺘﻨﮐ ﺎﺑ\nﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺪﺷ ﺡﺮﻄﻣ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﻪﻠﺌﺴﻣ\nﺎﻣﺍ ،ﺪﻫﺪﺑ ﯽﯾﺍﺪﺻ ﻩﺮﯾﺰﺟﻪﺒﺷ ﺭﺩ ﺎﻣ ﻪﺑ ﺪﻧﺍﻮﺗﯽﻣ ﯽﯾﺎﯿﻟﺎﺘﯾﺍ\nﯽﻧﺎﺣﻭﺭ ﻥﺎﯾﻻﺎﺑﻩﺩﺭ ﻭ ﺱﺪﻘﻣ ﯼﺍﺮﺳﺮﻫ ﻂﺳﻮﺗ ﭖﺎﭘ ﺕﻻﺎﯾﺍ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ\n.ﺩﻮﺷﯽﻣ ﻪﺒﻟﺎﻄﻣ"
+ annexation_events.1100.a: ".ﭖﺎﭘ ﺕﻻﺎﯾﺍ ﯽﻨﯾﺮﻓﺁﺯﺎﺑ"
+
+ annexation_117: "ﯽﺑﻮﻨﺟ ﯼﺎﯿﻟﺎﺘﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_117_desc: "ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁﺭﺩ ﺩﻮﺧ ﻝﺮﺘﻨﮐ ﻪﺑ ﺍﺭ ﯽﺑﻮﻨﺟ ﯼﺎﯿﻟﺎﺘﯾﺍ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ ﻡﺩﺮﻣ\nﻥﺁ ﯼﺭﺍﺪﻬﮕﻧ ﺕﺭﻮﺻ ﻦﯾﺍ ﺮﯿﻏ ﺭﺩ ﺍﺮﯾﺯ ،ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﻨﯾﺰﻫﺮﭘ ﻭ ﺭﺍﻮﺷﺩ"
+ annexation_events.1101.a: ".ﻞﯿﺴﯿﺳ ﻭﺩ ﯽﻫﺎﺷﺩﺎﭘ ﯽﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_114: "ﺎﯿﻨﯾﺩﺭﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_114_desc: "ﺩﺮﺒﻧ ،ﺩﻮﺑ ﻩﺪﺷ ﯽﺸﺨﺑﻡﺎﮑﺤﺘﺳﺍ ﯼﺪﯿﻌﺒﺗ ﻩﺎﺷﺩﺎﭘ ﻂﺳﻮﺗ ﻪﮐ ﯼﺍﻩﺮﯾﺰﺟ\nﻪﭼ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺎﻣﺍ ﺩﺯ ﻢﻗﺭ ﺍﺭ ﯽﺘﺨﺳ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ"
+ annexation_events.1102.a: ".ﺎﯿﻨﯾﺩﺭﺎﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_116: "ﺖﻟﺎﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_116_desc: "ﻝﺎﻐﺷﺍ ﺍﺭ ﻩﺮﯾﺰﺟ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻭ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﯼﺮﺒﻫﺭ ﺖﺤﺗ ﺖﻟﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺩﺮﮐ"
+ annexation_events.1103.a: ".ﺖﻟﺎﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_741: "[741.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_741_desc: "ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﮏﯾﮋﻠﺑ ﺭﺩ ﻪﯾﻭﺭﻭ ﯼﺯﺮﻣ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_924: "[924.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_924_desc: "ﻩﺎﮔﺩﺍﺯ ،ﺩﻮﺑ ﺶﯾﺮﺗﺍ ﺖﺨﺗ ﻭ ﺝﺎﺗ ﺯﺍ ﯽﻨﯿﺸﻧﮎﻭﺩ ﺮﺗﺶﯿﭘ ﻪﮐ [924.GetName]\nﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺎﻫﯽﻧﺎﻤﻟﺁ ﻭ ﺎﻫﮏﭼ ،ﺎﻫﯽﻧﺎﺘﺴﻬﻟ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.1105.a: "[moravia.GetGrantTerritoryEventOption]"
+
+ annexation_71: "ﺏﻮﻧﺍﺩ ﺖﺷﺩ ﺖﺷﻮﻧﺮﺳ"
+ annexation_71_desc: "ﻩﺎﮔﺩﺍﺯ ،ﺩﻮﺑ ﻥﺎﺘﺳﺭﺎﺠﻣ ﯽﻫﺎﺷﺩﺎﭘ ﺯﺍ ﯽﺸﺨﺑ ﺮﺗﺶﯿﭘ ﻪﮐ ﺏﻮﻧﺍﺩ ﺖﺷﺩ\nﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺎﻫﺭﺎﺠﻣ ﻭ ﺎﻫﯽﻧﺎﻤﻟﺁ ،ﺎﻫﮎﺍﻭﻼﺳﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_94: "[94.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_94_desc: "ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [94.GetName] ﻥﻮﻣﺍﺮﯿﭘ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_241: "[241.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_241_desc: "ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [241.GetName] ﻥﻮﻣﺍﺮﯿﭘ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.1108.a: "[chernihiv.GetGrantTerritoryEventOption]"
+ annexation_events.1108.b: "[mozyr.GetGrantTerritoryEventOption]"
+ annexation_events.1108.c: "[starodub.GetGrantTerritoryEventOption]"
+ annexation_events.1108.d: "[mohilev.GetGrantTerritoryEventOption]"
+
+ annexation_683: "[683.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_683_desc: "ﻪﺑ ﺍﺭ ﺎﮑﺴﯾﺩﺍﺮﮔ ﻭ ﺎﯿﺴﺘﯾﺭﻮﮔ ﯽﺸﯾﺮﺗﺍ ﻦﯿﺸﯿﭘ ﻖﻃﺎﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ"
+
+ annexation_103: "[103.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_103_desc: ".ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [103.GetName] ﯽﺸﯾﺮﺗﺍ ﻦﯿﺸﯿﭘ ﯼﺭﺪﻨﺑ ﺮﻬﺷ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+
+ annexation_1090: "[1090.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1090_desc: "ﻩﺎﮔﺩﺍﺯ ،ﺩﻮﺑ ﻥﺎﺘﺳﺭﺎﺠﻣ ﯽﻫﺎﺷﺩﺎﭘ ﺯﺍ ﯽﺸﺨﺑ ﺮﺗﺶﯿﭘ ﻪﮐ [1090.GetName] ﺮﻬﺷ\nﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺎﻫﺭﺎﺠﻣ ﻭ ﺎﻫﯽﻧﺎﻤﻟﺁ ،ﺎﻫﮎﺍﻭﻼﺳﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.1111.a: "[danubian_plain.GetGrantTerritoryEventOption]"
+
+ annexation_817: "[817.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_817_desc: "ﻪﮐ ﻪﻘﻄﻨﻣ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻑﺮﺼﺗ ﻪﺑ [817.GetName] ﻪﻘﻄﻨﻣ\nﯼﺎﻫﺝﺎﺗ ﺩﺎﺤﺗﺍ ﺯﺍ ﺲﭘ ،ﺩﻮﺑ ﻥﻮﮔﺍﺭﺁ ﺝﺎﺗ ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﯼﺭﺎﮔﺯﻭﺭ\nﺎﺑ .ﺪﺷ ﻖﺤﻠﻣ ﺎﯿﻧﺎﭙﺳﺍ ﻪﺑ ﺎﻤﺳﺭ 1516 ﻝﺎﺳ ﺭﺩ ﺎﯿﺘﺳﺎﮐ ﻭ ﻥﻮﮔﺍﺭﺁ\nﮓﻨﺟ ﻪﺑ ﻪﮐ 1659 ﻝﺎﺳ ﺭﺩ ﻪﻧﺮﯿﭘ ﻥﺎﻤﯿﭘ ﻝﺎﺒﻧﺩ ﻪﺑ ،ﻝﺎﺣ ﻦﯾﺍ\nﻪﺴﻧﺍﺮﻓ ﯽﻫﺎﺷﺩﺎﭘ ﻪﺑ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ،ﺩﺍﺩ ﻥﺎﯾﺎﭘ ﺎﯿﻧﺎﭙﺳﺍ ﻭ ﻪﺴﻧﺍﺮﻓ\nﯽﻗﺎﺑ ﻪﺴﻧﺍﺮﻓ ﺖﯿﻤﮐﺎﺣ ﺖﺤﺗ ﻥﻮﻨﮐﺎﺗ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ ﻭ ﺪﺷ ﺭﺍﺬﮔﺍﻭ\n.ﺖﺳﺍ ﻩﺪﻧﺎﻣ\n\nﺍﺭ ﻥﺎﻧﺎﺑﺯﻥﻻﺎﺗﺎﮐ ﺯﺍ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ ﺖﯿﻌﻤﺟ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ﻪﻘﻄﻨﻣ ﻦﯾﺍ\nﻢﻫﺪﺠﻫ ﻥﺮﻗ ﻍﺎﺒﯿﺘﺷﺍ ﺯﺍ .ﺖﺳﺍ ﻩﺩﺍﺩ ﯼﺎﺟ ﺩﻮﺧ ﯼﺎﻫﺯﺮﻣ ﺭﺩ\nﻭ ﺪﻧﺍﻩﺪﺷ ﺏﻮﮐﺮﺳ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﺎﻫﻥﺁ ﻥﺎﺑﺯ ﻭ ﺎﻫﻥﻻﺎﺗﺎﮐ ،ﻥﻮﻨﮐﺎﺗ\nﻦﯾﺍ ﺭﺩ ﺎﻫﻥﻻﺎﺗﺎﮐ ﯽﮔﺪﻨﯾﺎﻤﻧ ﺭﺎﺘﺳﺍﻮﺧ ﺍﺮﮔﯽﻠﻣ ﯼﺎﻫﺍﺪﺻ ﯽﺧﺮﺑ\nﻩﻮﺤﻧ ﻩﺭﺎﺑﺭﺩ ﻪﻨﯾﺰﮔ ﺪﻨﭼ ﺎﺑ ﺍﺭ ﺎﻣ ﺮﻣﺍ ﻦﯾﺍ .ﺪﻨﺘﺴﻫ ﻪﻘﻄﻨﻣ\n.ﺪﻨﮐﯽﻣ ﻪﺟﺍﻮﻣ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﺩﺭﻮﺧﺮﺑ"
+ annexation_events.1112.a: "[languedoc.GetGrantTerritoryEventOption]"
+ annexation_events.1112.b: "[catalonia.GetGrantTerritoryEventOption]"
+
+ annexation_1088: "[1088.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1088_desc: "ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [1088.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1113.a: "[lublin.GetGrantTerritoryEventOption]"
+
+ annexation_779: "[779.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_779_desc: "ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ،ﮏﺳﺎﺑ ﻪﻌﻣﺎﺟ ﻩﺎﮔﺩﺍﺯ ،[779.GetName] ﻪﻘﻄﻨﻣ\nﻖﺤﻠﻣ ﻪﺴﻧﺍﺮﻓ ﻪﺑ ﻞﻣﺎﮐ ﺭﻮﻃﻪﺑ ﻢﻫﺩﺰﻧﺎﭘ ﻥﺮﻗ ﺯﺍ ﻞﻗﺍﺪﺣ ﻪﻘﻄﻨﻣ\nﻥﺮﻗ ﺮﺧﺍﻭﺍ ﺭﺩ ﻪﺴﻧﺍﺮﻓ ﺏﻼﻘﻧﺍ ﻥﺎﻣﺯ ﺎﺗ ﮏﺳﺎﺑ ﻡﺩﺮﻣ ﻭ ﺩﻮﺑ ﻩﺪﺷ\nﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺯﺍ ،ﺩﺮﮐ ﻮﻐﻟ ﺍﺭ ﺎﻫﻥﺁ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﻪﮐ ﻢﻫﺪﺠﻫ\nﺖﯿﻤﺳﺭ ﻪﺑ ،ﺪﻌﺑ ﻪﺑ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ .ﺪﻧﺩﻮﺑ ﺭﺍﺩﺭﻮﺧﺮﺑ ﯽﻬﺟﻮﺗﻞﺑﺎﻗ\nﻩﮋﯾﻭﻪﺑ ،ﺖﺳﺍ ﻩﺩﻮﺑ ﺩﻭﺪﺤﻣ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺭﺩ ﺎﻫﮏﺳﺎﺑ ﻥﺪﺷ ﻪﺘﺧﺎﻨﺷ\nﯽﺧﺮﺑ .ﺪﻧﻭﺭﯽﻣ ﺭﺎﻤﺷ ﻪﺑ ﺖﯿﻠﻗﺍ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺭﺩ ﺎﻫﻥﺁ ﻪﮐ ﺎﺠﻧﺁ ﺯﺍ\nﻪﺑ ﺪﻧﺍﻩﺩﺭﻭﺁﺮﺑ ﺮﺳ ﺎﯿﻧﺎﭙﺳﺍ ﮏﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ ﺭﺩ ﺍﺮﮔﯽﻠﻣ ﯼﺎﻫﺶﺒﻨﺟ\nﮏﺳﺎﺑ ﻞﻘﺘﺴﻣ ﺭﻮﺸﮐ ﮏﯾ ﺯﺍ ﯽﺸﺨﺑ ﺍﺭ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻪﮐ ﺪﯿﻣﺍ ﻦﯾﺍ\nﻪﮐ ﺩﺭﺍﺬﮔﯽﻣ ﺎﻣ ﯼﻭﺭ ﺶﯿﭘ ﯼﺩﺎﯾﺯ ﯼﺎﻫﺏﺎﺨﺘﻧﺍ ﺮﻣﺍ ﻦﯾﺍ .ﺪﻧﺯﺎﺳ\n.ﻢﯾﺯﺍﺩﺮﭙﺑ ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﻪﺑ ﻪﻧﻮﮕﭼ"
+ annexation_events.1114.a: "[aquitaine.GetGrantTerritoryEventOption]"
+ annexation_events.1114.b: "[navarre.GetGrantTerritoryEventOption]"
+ annexation_events.1114.c: "[basque_country.GetGrantTerritoryEventOption]"
+
+ annexation_65: "ﻦﺴﮐﺍﺯ ﺖﺷﻮﻧﺮﺳ"
+ annexation_65_desc: "ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻦﺴﮐﺍﺯ ﺯﺍ ﯽﮔﺭﺰﺑ ﺶﺨﺑ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+ annexation_events.1115.a: "[brandenburg.GetGrantTerritoryEventOption]"
+
+ annexation_58: "[58.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_58_desc: "ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [58.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1116.a: "[mecklenburg.GetGrantTerritoryEventOption]"
+
+ annexation_234: "ﻥﺎﺑﻮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_234_desc: "ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻥﺎﺑﻮﮐ ﭗﺘﺳﺍ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1118.a: "[yuzivka.GetGrantTerritoryEventOption]"
+
+ annexation_232: "ﯽﻟﺎﻤﺷ ﺯﺎﻘﻔﻗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_232_desc: "ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﯽﻟﺎﻤﺷ ﺯﺎﻘﻔﻗ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1119.a: ".ﻥﺎﺘﺴﻫﻮﮐ ﯼﺭﻮﻬﻤﺟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_943: "ﯼﻭﻭﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_943_desc: "ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﯼﻭﻭﺎﺳ ﻪﻘﻄﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.1121.a: "[burgundy.GetGrantTerritoryEventOption]"
+ annexation_events.1121.b: "[alpes.GetGrantTerritoryEventOption]"
+
+ annexation_762: "[762.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_762_desc: "ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻥﺁ ﻪﻣﻮﺣ ﻭ [762.GetName] ﺮﻬﺷ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻥﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.1122.a: "[provence.GetGrantTerritoryEventOption]"
+ annexation_events.1122.b: "[liguria.GetGrantTerritoryEventOption]"
+
+ annexation_794: "[794.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_794_desc: "ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ [794.GetName] ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺎﻫﻥﺁ"
+
+ annexation_1107: "ﺲﮑﻧﺁﻭﺍﺭﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1107_desc: "ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﻧﻭﻮﻠﺳﺍ and ﺶﯾﺮﺗﺍ ﻦﯿﺑ ﯼﺯﺮﻣ ﯽﻧﺎﺘﺴﻫﻮﮐ ﻖﻃﺎﻨﻣ\nﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺲﮑﻧﺁﻭﺍﺭﺎﮐ ﯼﺎﻫﻪﻠﻗ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺎﻫﻥﺁ ﺖﺷﻮﻧﺮﺳ"
+
+ annexation_772: "[772.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_772_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [772.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_731: "[731.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_731_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [731.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_184: "[184.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_184_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [184.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1127.a: "[serres.GetGrantTerritoryEventOption]"
+ annexation_events.1127.b: "[adrianople.GetGrantTerritoryEventOption]"
+ annexation_events.1127.c: "[plovdiv.GetGrantTerritoryEventOption]"
+
+ annexation_980: "[980.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_980_desc: "ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [980.GetName] ﯼﺮﻬﺷﻥﻼﮐ ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+
+ annexation_29: "[29.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_29_desc: "ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [29.GetName] ﮏﭼﻮﮐ ﯼﺭﺪﻨﺑ ﺮﻬﺷ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+
+ annexation_978: "[978.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_978_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [978.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_979: "[979.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_979_desc: "ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻩﺪﻠﺨﺳﺍ ﮏﭼﻮﮐ ﺞﯿﻠﺧ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+
+ annexation_131: "ﯽﻟﺎﻤﺷ ﻥﺎﺘﺴﻠﮕﻧﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_131_desc: "ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻟﺎﻤﺷ ﻥﺎﺘﺴﻠﮕﻧﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ"
+ annexation_events.1133.a: ".ﺎﯾﺮﺒﻣﺭﻮﻧ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_78: "ﺎﯿﺑﺍﺭﺎﺴﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_78_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺎﯿﺑﺍﺭﺎﺴﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.1134.a: "[moldavia.GetGrantTerritoryEventOption]"
+ annexation_events.1134.b: "[odessa.GetGrantTerritoryEventOption]"
+
+ annexation_769: "[769.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_769_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [769.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.1135.a: "[chalcidice.GetGrantTerritoryEventOption]"
+ annexation_events.1135.b: "[plovdiv.GetGrantTerritoryEventOption]"
+ annexation_events.1135.c: "[komotini.GetGrantTerritoryEventOption]"
+
+ annexation_1089: "[1089.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1089_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1089.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+
+ annexation_713: "[713.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_713_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [713.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+
+ annexation_91: "[91.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_91_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [91.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.1138.a: "[stanislawow.GetGrantTerritoryEventOption]"
+
+ annexation_89: "[89.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_89_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [89.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.1139.a: "[cernauti.GetGrantTerritoryEventOption]"
+
+ annexation_39: "[39.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_39_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [39.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.1140.a: "[trentino.GetGrantTerritoryEventOption]"
+
+ annexation_77: "[77.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_77_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [77.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1141.a: "[constantza.GetGrantTerritoryEventOption]"
+
+ annexation_341: "[341.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_341_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [341.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.1142.a: "[constantinople.GetGrantTerritoryEventOption]"
+ annexation_events.1142.b: "[komotini.GetGrantTerritoryEventOption]"
+ annexation_events.1142.c: "[florina.GetGrantTerritoryEventOption]"
+
+ annexation_119: "[119.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_119_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [119.GetName] ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_942: "[942.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_942_desc: "ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [942.GetName] ﯽﻧﺎﺘﺴﻫﻮﮐ ﻪﻘﻄﻨﻣ ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+
+ annexation_1124: "[1124.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1124_desc: "ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ [1124.GetName] ﻝﺮﺘﻨﮐ ﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+### Americas Events ###
+
+ annexation_361: "ﺎﮑﯾﺮﻣﺁ ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_361_desc: "ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺍ ﻩﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﮓﻨﺟ ﻪﮐ ﻥﻮﻨﮐﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﮑﯾﺮﻣﺁ ﺭﺩ ﺩﻮﺧ ﯽﻟﺎﻐﺷﺍ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+ annexation_events.2000.a: "!ﻩﺪﺤﺘﻣ ﺕﻻﺎﯾﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2000.b: "!ﯽﺘﺴﯿﻟﺎﯿﺳﻮﺳ ﯼﺎﮑﯾﺮﻣﺁ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_463: "ﺎﮑﺳﻻﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_463_desc: "ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﮑﺳﻻﺁ ﻪﻘﻄﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_932: "ﺪﻨﻠﮕﻧﺍﻮﯿﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_932_desc: "ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺪﻨﻠﮕﻧﺍﻮﯿﻧ ﻪﻘﻄﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻥﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.2002.a: ".ﺪﻨﻠﮕﻧﺍﻮﯿﻧ ﯼﺭﻮﻬﻤﺟ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_739: "ﺍﺩﺎﻧﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_739_desc: "ﻥﺎﯾﺪﯿﻌﺒﺗ ﻩﺎﮕﺘﻣﺎﻗﺍ - ﺍﺩﺎﻧﺎﮐ ﺪﺳﺎﻓ ﻭﺮﻤﻠﻗ ،ﻡﺎﺠﻧﺍﺮﺳ\n.ﺪﺷ ﻢﯿﻠﺴﺗ ﺎﻣ ﻩﻮﮑﺷﺎﺑ ﯼﺎﻫﺶﺗﺭﺍ ﺮﺑﺍﺮﺑ ﺭﺩ - ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ\nﺯﺍ ﺶﻧﺎﮑﯾﺩﺰﻧ ﻪﻘﻠﺣ ﻭ ﻩﺎﺷﺩﺎﭘ ﻪﮐ ﺖﺳﺍ ﻥﺁ ﺯﺍ ﯽﮐﺎﺣ ﺎﻫﺵﺭﺍﺰﮔ\nﯽﻧﺍﺪﻨﭼ ﺖﯿﻤﻫﺍ ﻥﻮﻨﮐﺍ 2ﻉﻮﺿﻮﻣ ﻦﯾﺍ ﺎﻣﺍ ،ﺪﻧﺍﻪﺘﺨﯾﺮﮔ ﺭﻮﺸﮐ\nﻂﻠﺴﺗ ﻦﯿﻣﺯﺮﺳ ﺯﺍ ﻊﯿﺳﻭ ﯼﺎﻫﺶﺨﺑ ﻦﯾﺍ ﺮﺑ ﻥﻮﻨﮐﺍ ﺎﻣ .ﺩﺭﺍﺪﻧ\n؟ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ؛ﻢﯾﺭﺍﺩ"
+ annexation_events.2003.a: "!ﺭﺍﺩﺎﻓﻭ ﯼﺍﺩﺎﻧﺎﮐ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2003.b: "!ﮏﺒﮐ ﻭ ﺍﺩﺎﻧﺎﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2003.d: "!ﻢﯿﻨﮐ ﺩﻮﺧ ﮎﺎﺧ ﻪﻤﯿﻤﺿ ﺍﺭ ﺍﺩﺎﻧﺎﮐ ﻪﮐ ﺖﺳﺎﻣ ﺭﺎﮑﺷﺁ ﺖﺷﻮﻧﺮﺳ ﻦﯾﺍ"
+ annexation_events.2003.e: ".ﺪﯿﻨﮐ ﺩﻮﺧ ﮎﺎﺧ ﻪﻤﯿﻤﺿ ﺍﺭ ﺍﺩﺎﻧﺎﮐ ﻭ ﻩﺩﺮﮐ ﺩﺍﺯﺁ ﺍﺭ ﮏﺒﮐ ،ﺩﻮﺷﯽﻤﻧ ﺎﻫﯼﻮﺴﻧﺍﺮﻓ ﻝﺎﺣ ﻞﻣﺎﺷ ﺎﻣ ﺭﺎﮑﺷﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.2003.g: "!ﺪﻨﻟﺪﻧﺎﻓﻮﯿﻧ ﻕﺎﺤﻟﺍ ﻭ ﺍﺩﺎﻧﺎﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_277: "ﮏﯾﺰﮑﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_277_desc: "ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﮏﯾﺰﮑﻣ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﻧﻻﻮﻃ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﯽﺘﯿﺳﻮﮑﯾﺰﮑﻣ ﺮﻬﺷ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ\nﺎﻫﻥﺁ ﺭﻮﺸﮐ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.2004.a: ".ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﮏﯾﺰﮑﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_313: "ﻻﺎﻤﺗﺍﻮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_313_desc: "ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﻪﺑ ﺭﻮﺒﺠﻣ ﻻﺎﻤﺗﺍﻮﮔ ﺖﻟﻭﺩ\nﻪﭼ ﺎﻫﻥﺁ ﺖﻟﻭﺩ ﯼﺎﯾﺎﻘﺑ ﺎﺑ .ﺪﻧﻭﺭﯽﻣ ﻩﮊﺭ ،ﯽﺘﯿﺳﻻﺎﻤﺗﺍﻮﮔ ،ﻥﺁ\n؟ﻢﯿﻨﮐ"
+ annexation_events.2006.a: ".ﺭﺍﺩﺎﻓﻭ ﯼﻻﺎﻤﺗﺍﻮﮔ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_314: "ﺭﻭﺩﺍﻮﻟﺎﺴﻟﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_314_desc: "ﻭ ﻩﺪﺷ ﻪﻤﯿﻤﺿ ﺎﻣ ﺯﺍﺮﻓﺍﺮﺳ ﯼﺎﻫﺶﺗﺭﺍ ﻂﺳﻮﺗ ﺭﻭﺩﺍﻮﻟﺎﺴﻟﺍ\nﺖﻟﻭﺩ ﺭﺎﺘﺧﺎﺳ .ﺪﻧﻭﺭﯽﻣ ﻩﮊﺭ ﺭﻭﺩﺍﻮﻟﺎﺳ ﻥﺎﺳ ﺭﺩ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n؟ﺩﻮﺷ ﯼﺭﺍﺬﮔﻪﯾﺎﭘ ﺪﯾﺎﺑ ﻪﻧﻮﮕﭼ"
+ annexation_events.2007.a: ".ﺭﺍﺩﺎﻓﻭ ﺭﻭﺩﺍﻮﻟﺎﺴﻟﺍ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_312: "ﺱﺍﺭﻭﺪﻨﻫ ﺖﺷﻮﻧﺮﺳ"
+ annexation_312_desc: "،ﻥﺁ ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﻭ ﻩﺩﺮﮐ ﻥﻮﮕﻧﺮﺳ ﺍﺭ ﺱﺍﺭﻭﺪﻨﻫ ﺖﻟﻭﺩ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻪﺑ ﺪﯾﺎﺑ ﯽﺘﻟﻭﺩ ﻉﻮﻧ ﻪﭼ .ﺪﻨﺘﺴﻫ ﯽﻧﺯﺖﺸﮔ ﻝﺎﺣ ﺭﺩ ،ﺎﭙﻟﺎﮕﯿﺳﻮﮕﺗ\n؟ﺩﻮﺷ ﺮﻘﺘﺴﻣ ﻥﺁ ﯼﺎﺟ"
+ annexation_events.2008.a: ".ﯽﺳﺍﺭﻭﺪﻨﻫ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ ﯼﺎﯿﺣﺍ"
+
+ annexation_317: "ﻪﺋﻮﮔﺍﺭﺎﮑﯿﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_317_desc: "ﺭﺩ ﺍﺭ ﻪﺋﻮﮔﺍﺭﺎﮑﯿﻧ ﻝﺮﺘﻨﮐ ﻥﻮﻨﮐﺍ ،ﺎﻣ ﺖﺳﺩ ﻪﺑ ﺁﻮﮔﺎﻧﺎﻣ ﻁﻮﻘﺳ ﺎﺑ\nﻢﯿﻤﺼﺗ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﻢﯾﺭﺩﺎﻗ ﻭ ﻢﯾﺭﺍﺩ ﺖﺳﺩ\n.ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.2009.a: ".ﯼﺍﻪﺋﻮﮔﺍﺭﺎﮑﯿﻧ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ ﯼﺎﯿﺣﺍ"
+
+ annexation_316: "ﺎﮑﯾﺭﺎﺘﺳﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_316_desc: "ﻥﻮﻨﮐﺍ ﻭ ﺩﺮﮐ ﯼﻭﺮﺸﯿﭘ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺭﺩ ﺎﻣ ﻩﻮﮑﺷﺎﺑ ﺶﺗﺭﺍ ﻩﺎﭙﺳ\nﻦﯾﺍ ﺎﺑ .ﺩﺭﺍﺩ ﺩﻮﺧ ﻑﺮﺼﺗ ﺭﺩ ﺍﺭ ﺎﮑﯾﺭﺎﺘﺳﺎﮐ ﻖﺑﺎﺳ ﺖﻟﻭﺩ ﺖﺨﺘﯾﺎﭘ\nﯽﻧﻻﻮﻃ ﺕﺪﻣ ﯼﺍﺮﺑ ﺖﯿﻌﺿﻭ ﻦﯾﺍ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ ،ﻝﺎﺣ\n؟ﻢﯿﻨﮐ ﻪﭼ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ؛ﺪﺑﺎﯾ ﻪﻣﺍﺩﺍ"
+ annexation_events.2010.a: ".ﯽﯾﺎﮑﯾﺭﺎﺘﺳﺎﮐ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ ﯼﺎﯿﺣﺍ"
+
+ annexation_304: "ﺎﻣﺎﻧﺎﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_304_desc: "ﻡﺎﺠﻧﺍﺮﺳ ،ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ ﻑﺍﺮﻃﺍ ﺭﺩ ﻊﯾﺮﺳ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﺎﻣﺎﻧﺎﭘ ﺮﻬﺷ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺎﻣﺎﻧﺎﭘ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ\nﺎﻣﺎﻧﺎﭘ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.2011.a: "!ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﺎﻣﺎﻧﺎﭘ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_315: "ﺎﺑﻮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_315_desc: "[annexation_cuba_description]"
+ annexation_cuba_desc_other: ".ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺎﺑﻮﮐ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺎﻧﺍﻭﺎﻫ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺎﺑﻮﮐ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﺎﺑﻮﮐ ﻩﺮﯾﺰﺟ ﺮﺳﺍﺮﺳ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ"
+ annexation_cuba_desc_USA: "؟ﻢﯿﻨﮐ ﻪﭼ «ﻩﺪﺷﺩﺍﺯﺁ» ﻩﺮﯾﺰﺟ ﻦﯾﺍ ﺎﺑ .ﻢﯾﺍﻩﺩﺮﮐ ﺖﯿﺒﺜﺗ ﺐﯿﺋﺍﺭﺎﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ﺍﺭ ﺎﮑﯾﺮﻣﺁ ﯽﻧﻮﻣﮋﻫ ﻭ ﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺎﺑﻮﮐ ﻝﺮﺘﻨﮐ ﺎﻣ"
+ annexation_events.2012.a: ".ﺖﺳﻭﺩ ﯼﺎﺑﻮﮐ ﮏﯾ ﻪﭼﺭﺎﭙﮑﯾ ﻭ ﻞﻣﺎﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2012.b: ".ﻩﺎﮕﯾﺎﭘ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻮﻣﺎﻧﺎﺘﻧﺍﻮﮔ ﺞﯿﻠﺧ ﻆﻔﺣ ﺎﻣﺍ ،ﺎﺑﻮﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_318: "ﯽﺘﯿﺋﺎﻫ ﺖﺷﻮﻧﺮﺳ"
+ annexation_318_desc: "ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﻻﻮﯿﻧﺎﭙﺴﯿﻫ ﻩﺮﯾﺰﺟ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﺲﻧﺮﭘ-ﻭﺍ-ﺕﺭﻮﭘ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﯽﺘﯿﺋﺎﻫ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ\nﯽﺘﯿﺋﺎﻫ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.2013.a: ".ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﯽﺘﯿﺋﺎﻫ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2013.b: ".ﻩﺎﮕﯾﺎﭘ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻻﻮﮑﯿﻧ-ﻦﺳ ﻝﻮﻣ ﻆﻔﺣ ﺎﻣﺍ ،ﯽﺘﯿﺋﺎﻫ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_319: "ﻦﮑﯿﻨﯿﻣﻭﺩ ﯼﺭﻮﻬﻤﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_319_desc: "ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﻻﻮﯿﻧﺎﭙﺴﯿﻫ ﻩﺮﯾﺰﺟ ﺭﺩ ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﻮﮕﻨﯿﻣﻭﺩ ﻮﺘﻧﺎﺳ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﻦﮑﯿﻨﯿﻣﻭﺩ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ\nﯼﺭﻮﻬﻤﺟ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻦﮑﯿﻨﯿﻣﻭﺩ"
+ annexation_events.2014.a: ".ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﻦﮑﯿﻨﯿﻣﻭﺩ ﯼﺭﻮﻬﻤﺟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2014.b: ".ﻩﺎﮕﯾﺎﭘ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﻧﺎﻣﺎﺳ ﻆﻔﺣ ﺎﻣﺍ ،ﻦﮑﯿﻨﯿﻣﻭﺩ ﯼﺭﻮﻬﻤﺟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_686: "ﻮﮑﯾﺭﻮﺗﺭﻮﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_686_desc: "ﻡﺎﻤﺗ ﻥﺁ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ ﻥﺍﻮﺧ ﻦﺳ ،ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﻝﺎﺒﻧﺩ ﻪﺑ\n؟ﺩﺮﮐ ﻩﺮﯾﺰﺟ ﻦﯾﺍ ﺎﺑ ﺪﯾﺎﺑ ﻪﭼ .ﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻮﮑﯾﺭﻮﺗﺭﻮﭘ"
+ annexation_events.2015.a: ".ﻮﮑﯾﺭﻮﺗﺭﻮﭘ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.2015.b: "[america_usa.GetGrantTerritoryEventOption]"
+ annexation_events.2015.c: "[america_wca.GetGrantTerritoryEventOption]"
+ annexation_events.2015.d: "[america_acc.GetGrantTerritoryEventOption]"
+ annexation_events.2015.e: "[america_nee.GetGrantTerritoryEventOption]"
+ annexation_events.2015.f: "[america_apg.GetGrantTerritoryEventOption]"
+
+ annexation_692: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﺐﯿﺋﺍﺭﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_692_desc: "ﺐﯿﺋﺍﺭﺎﮐ ﻩﺪﻨﻫﺩﻞﯿﮑﺸﺗ ﺮﯾﺍﺰﺟ ،ﯽﻧﻻﻮﻃ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﯿﻧﺎﺘﯾﺮﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻩﺪﻨﮐﺍﺮﭘ ﺮﯾﺍﺰﺟ ﻦﯾﺍ"
+ annexation_events.2016.a: ".ﯽﺑﺮﻏ ﺪﻨﻫ ﺯﺍ ﯽﻧﻮﯿﺳﺍﺭﺪﻓ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_689: "ﺎﮑﯿﺋﺎﻣﺎﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_689_desc: "ﻡﺎﻤﺗ ﻥﺁ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ ﻥﻮﺘﺴﮕﻨﯿﮐ ،ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﻝﺎﺒﻧﺩ ﻪﺑ\n؟ﺩﺮﮐ ﻩﺮﯾﺰﺟ ﻦﯾﺍ ﺎﺑ ﺪﯾﺎﺑ ﻪﭼ .ﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﮑﯿﺋﺎﻣﺎﺟ"
+ annexation_events.2017.a: ".ﺎﮑﯿﺋﺎﻣﺎﺟ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_695: "[695.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_695_desc: "ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺁ ﻊﺑﺍﻮﺗ ﻭ [695.GetName] ﻩﺮﯾﺰﺟ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+ annexation_events.2018.a: ".ﻞﻘﺘﺴﻣ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ ﻪﺑ ﺪﻨﻠﻫ ﺮﯾﺍﺰﺟ ﻞﯾﺪﺒﺗ"
+
+ annexation_691: "ﺩﺍﺪﯿﻧﺮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_691_desc: "(ﻦﯿﭙﺳﺍ ﻭﺁ ﺕﺭﻮﭘ) ﺎﯿﻧﺎﭙﺳﺍ ﺭﺪﻨﺑ ،ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﻝﺎﺒﻧﺩ ﻪﺑ\nﺪﯾﺎﺑ ﻪﭼ .ﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺩﺍﺪﻨﯾﺮﺗ ﻡﺎﻤﺗ ﻥﺁ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ\n؟ﺩﺮﮐ ﻩﺮﯾﺰﺟ ﻦﯾﺍ ﺎﺑ"
+ annexation_events.2019.a: ".ﺩﺍﺪﻨﯾﺮﺗ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_302: "ﯼﻮﯿﻟﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_302_desc: "،ﯼﻮﯿﻟﻮﺑ ﯼﺎﻫﻥﺎﺑﺎﯿﺑ ﻭ ﺎﻫﻞﮕﻨﺟ ﻥﺎﯿﻣ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺭﺩ ﻥﻮﻨﮐﺍ ﺯﺎﭘﻻ .ﻢﯿﺳﺮﺑ ﺪﻧﺁ ﯼﺎﻫﻩﺯﺍﻭﺭﺩ ﻪﺑ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ\nﻢﯿﻤﺼﺗ ﯼﻮﯿﻟﻮﺑ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ\n.ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.2020.a: ".ﯼﻮﯿﻟﻮﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_303: "ﻭﺮﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_303_desc: "،ﻭﺮﭘ ﺭﺩ ﺪﻧﺁ ﺭﺍﻮﻤﻫﺎﻧ ﻩﻮﮐﻪﺘﺷﺭ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺎﻤﯿﻟ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﻭﺮﭘ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ\nﻢﯿﻤﺼﺗ ﻭﺮﭘ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.2022.a: ".ﻭﺮﭘ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2022.b: ".ﯼﻮﯿﻟﻮﺑ-ﻭﺮﭘ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_490: "[490.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_490_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [490.GetName] ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_305: "ﺭﻭﺩﺍﻮﮐﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_305_desc: "[annexation_ecuador_description]"
+ annexation_ecuador_galapagos: ".ﻢﯿﻫﺍﻮﺨﺑ ﻥﺎﻣﺩﻮﺧ ﺮﮔﺍ ...ﻢﯿﻨﮐ ﺎﯿﺣﺍ ﺱﻮﮔﺎﭘﻻﺎﮔ ﺮﯾﺍﺰﺟ ﺭﺩ ﺍﺭ ﻥﺁ ﺖﻟﻭﺩ ﻪﮐ ﻢﯾﺭﺍﺩ ﺍﺭ ﻪﻨﯾﺰﮔ ﻦﯾﺍ ﺎﻣ - ﺖﺴﯿﻧ ﻥﺁ ﻥﺎﻤﺟﺎﻬﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺭﻮﺸﮐ ﻡﺎﻤﺗ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺭﺍﺪﻧ ﯽﺟﺭﺎﺧ ﺩﻮﺟﻭ ﺮﮕﯾﺩ ﺭﻭﺩﺍﻮﮐﺍ ﻭ ﻩﺩﺮﮐ ﻁﻮﻘﺳ ﻮﺘﯿﮐ"
+ annexation_ecuador_normal: ".ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺭﻭﺩﺍﻮﮐﺍ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﻮﺘﯿﮐ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺭﻭﺩﺍﻮﮐﺍ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﺭﻭﺩﺍﻮﮐﺍ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ"
+ annexation_events.2024.a: "!ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﺭﻭﺩﺍﻮﮐﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_306: "ﺎﯿﺒﻤﻠﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_306_desc: "ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﺎﯿﺒﻤﻠﮐ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺎﺗﻮﮔﻮﺑ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺎﯿﺒﻤﻠﮐ ﯽﻋﺎﻓﺩ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺎﯿﺒﻤﻠﮐ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ"
+ annexation_events.2025.a: ".ﺎﯿﺒﻤﻠﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2025.b: "!ﺭﺍﻮﯿﻟﻮﺑ ﯼﺎﯾﻭﺭ ﯼﺎﯿﺣﺍ"
+
+ annexation_849: "ﻼﺋﻭﺰﻧﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_849_desc: "ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﻼﺋﻭﺰﻧﻭ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺱﺎﮐﺍﺭﺎﮐ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﻼﺋﻭﺰﻧﻭ ﯽﻋﺎﻓﺩ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻼﺋﻭﺰﻧﻭ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ"
+ annexation_events.2026.a: ".ﻼﺋﻭﺰﻧﻭ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_687: "ﺎﻧﺎﯾﻮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_687_desc: "ﻡﺎﻤﺗ ﻥﺁ ﻝﺎﺒﻧﺩ ﻪﺑ ﻭ ﻥﻭﺎﺗﺝﺭﻮﺟ ،ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﻝﺎﺒﻧﺩ ﻪﺑ\n؟ﺩﺮﮐ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﺪﯾﺎﺑ ﻪﭼ .ﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻧﺎﯾﻮﮔ"
+ annexation_events.2027.a: ".ﺎﻧﺎﯾﻮﮔ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_309: "ﺪﻨﻠﻫ ﯼﺎﯾﻮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_309_desc: "ﯼﺎﯾﻮﮔ ﺭﺩ ﺖﯿﻌﻤﺟﺮﭘ ﯽﻠﺻﺍ ﻖﻃﺎﻨﻣ ،ﻩﺎﺗﻮﮐ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﻝﺎﺒﻧﺩ ﻪﺑ\nﺎﻣ ﺖﺳﺩ ﻪﺑ ،ﻡﺎﻨﯾﺭﻮﺳ ﺩﻮﺷﯽﻣ ﻪﺘﺧﺎﻨﺷ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ ﺎﯾ ﺪﻨﻠﻫ\n:ﺪﻨﮐﯽﻣ ﺡﺮﻄﻣ ﺍﺭ ﯽﺸﺳﺮﭘ ﺮﻣﺍ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ\nﺩﺎﺠﯾﺍ ﻪﺘﻓﺎﯿﻧﻪﻌﺳﻮﺗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺭﺩ ﺪﯾﺪﺟ ﺖﻠﻣ ﮏﯾ ﺪﯾﺎﺑ ﺎﯾﺁ\nﻪﺸﯿﻤﻫ ﻪﮐ ﺖﺳﺎﮑﯾﺮﻣﺁ ﻩﺭﺎﻗ ﺭﺩ ﯼﺍﻩﺮﻤﻌﺘﺴﻣ ﻥﺎﻤﻫ ﻦﯾﺍ ﺎﯾ ،ﻢﯿﻨﮐ\n؟ﻢﯿﺘﺳﺍﻮﺧﯽﻣ"
+ annexation_events.2028.a: ".ﻡﺎﻨﯾﺭﻮﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_898: "ﻥﻭﺯﺎﻣﺁ ﻪﺿﻮﺣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_898_desc: "ﻡﺎﻤﺗ ﻭ ﺪﻧﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﯽﮔﺭﺰﺑ ﯼﺯﻭﺮﯿﭘ ﺎﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﻪﺿﻮﺣ ﺭﻭﺎﻨﻬﭘ ﯼﺎﻫﻪﻧﺎﺧﺩﻭﺭ ﺮﺳﺍﺮﺳ ﺭﺩ ﺎﻫﮊﺩ ﻭ ﮒﺭﺰﺑ ﯼﺎﻫﺮﻬﺷ\nﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ،ﻞﯾﺯﺮﺑ ﻭﺮﻤﻠﻗ ﻭ ﺖﻟﺎﯾﺍ ﻦﯾﺪﻨﭼ ﺭﺩ ،ﻥﻭﺯﺎﻣﺁ\nﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﭼ"
+
+ annexation_505: "ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﻖﻃﺎﻨﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_505_desc: "ﻪﮐ ﺍﺮﭼ ،ﺪﻨﺘﺴﻫ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻞﯾﺯﺮﺑ ﯽﻠﺧﺍﺩ ﺭﻭﺎﻨﻬﭘ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ\nﯼﺍﺮﺑ ﯽﻧﺍﺪﻨﭼ ﻥﺍﻮﺗ ﺎﻫﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻩﺪﻨﮐﺍﺮﭘ ﯽﺘﯿﻌﻤﺟ ﺰﮐﺍﺮﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻨﺘﺷﺍﺪﻧ ﺎﻣ ﻢﺟﺎﻬﻣ ﯼﺎﻫﻭﺮﯿﻧ ﺎﺑ ﻪﻠﺑﺎﻘﻣ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_498: "ﻞﯾﺯﺮﺑ ﯽﻗﺮﺷ ﻝﺎﻤﺷ ﺖﺷﻮﻧﺮﺳ"
+ annexation_498_desc: "ﻥﺮﻗ ﺯﺍ ﺭﺎﺑ ﻦﯿﺘﺴﺨﻧ ﯼﺍﺮﺑ ،ﻥﺁ ﻕﺮﺷ ﻝﺎﻤﺷ ﯽﻨﻌﯾ ﻞﯾﺯﺮﺑ ﻩﺎﮔﺩﺍﺯ\n.ﺖﺳﺍ ﻩﺪﺷ ﻢﺟﺎﻬﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻢﯿﻠﺴﺗ ﺮﮕﯾﺩ ﺭﺎﺑ ﻥﻮﻨﮐﺎﺗ ﻢﻫﺪﺠﻫ\nﻝﺎﻐﺷﺍ ﺭﺩ ﺍﺭ ﯽﺘﻟﺎﯾﺍ ﺖﺨﺘﯾﺎﭘ ﻩﺩﺯﺍﻭﺩ ﺩﻭﺪﺣ ﻥﻮﻨﮐﺍ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﺪﻫﺍﻮﺧ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ؛ﺪﻧﺭﺍﺩ ﺩﻮﺧ\n.ﺩﻮﺑ"
+
+ annexation_499: "ﺎﯿﻫﺎﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_499_desc: "ﯼﺎﻫﺖﻣﻭﺎﻘﻣ ﺎﻬﻨﺗ ﻥﺪﻧﺎﻣ ﯽﻗﺎﺑ ﻭ ﺎﻫﯼﺮﯿﮔﺭﺩ ﻥﺩﺮﮐ ﺶﮐﻭﺮﻓ ﺎﺑ\nﺖﻟﺎﯾﺍ ﻞﻣﺎﮐ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ،ﯽﻠﺧﺍﺩ ﮏﺸﺧ ﻖﻃﺎﻨﻣ ﺭﺩ ﻩﺪﻨﮐﺍﺮﭘ\nﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺎﯿﻫﺎﺑ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﭼ ﺖﻟﺎﯾﺍ ﻦﯾﺍ"
+
+ annexation_500: "ﻞﯾﺯﺮﺑ ﯽﻗﺮﺷ ﺏﻮﻨﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_500_desc: "ﻭﺩ ﻮﯾﺭ ،ﺲﻠﻃﺍ ﻞﮕﻨﺟ ﺮﺳﺍﺮﺳ ﺭﺩ ﺎﻫﺖﻣﻭﺎﻘﻣ ﻥﺩﺮﮐ ﺶﮐﻭﺮﻓ ﺎﺑ\nﻦﯾﺍ ﯼﺎﻫﺮﻬﺷ ﺮﯾﺎﺳ ﻭ ،1808 ﻝﺎﺳ ﺯﺍ ﻞﯾﺯﺮﺑ ﺖﺨﺘﯾﺎﭘ ،ﻭﺮﯿﻧﺍﮊ\nﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻨﺘﺴﻫ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻪﻧﺎﻌﻃﺎﻗ ﻥﻮﻨﮐﺍ ﻪﻘﻄﻨﻣ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_501: "ﻮﻟﻮﺋﺎﭘ ﻮﺋﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_501_desc: "ﻭ ﻦﯾﺮﺗﺪﻨﻤﺗﻭﺮﺛ ،ﻮﻟﻮﺋﺎﭘ ﻮﺋﺎﺳ ،ﻦﯿﮕﻨﺳ ﯼﺎﻫﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﺩﻮﺧ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻞﻣﺎﮐ ﺭﻮﻃﻪﺑ ﺍﺭ ﻞﯾﺯﺮﺑ ﺖﻟﺎﯾﺍ ﻦﯾﺮﺗﺖﯿﻌﻤﺟﺮﭘ\nﺪﻫﺍﻮﺧ ﻪﭼ ﺖﻟﺎﯾﺍ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﻢﯾﺭﺍﺩ\n.ﺩﻮﺑ"
+
+ annexation_502: "ﻞﯾﺯﺮﺑ ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_502_desc: "،ﻩﺩﻮﺑ ﺵﺭﻮﺷ ﺪﻌﺘﺴﻣ ﯽﺨﯾﺭﺎﺗ ﺮﻈﻧ ﺯﺍ ﻪﮐ ﻞﯾﺯﺮﺑ ﯽﻋﺎﻓﺩ ﻡﺪﻘﻣ ﻂﺧ\nﺎﻣ ﻞﻣﺎﮐ ﮏﯾﮋﺗﺍﺮﺘﺳﺍ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﯽﺑﻮﻨﺟ ﺖﻟﺎﯾﺍ ﻪﺳ ﯽﻨﻌﯾ\nﻪﭼ ﺖﻟﺎﯾﺍ ﻪﺳ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻨﺘﺴﻫ\n.ﺩﻮﺑ ﺪﻫﺍﻮﺧ"
+
+ annexation_855: "ﯼﺮﮐﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_855_desc: "ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯼﺮﮐﺁ ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ"
+
+ annexation_1043: "[1043.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1043_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1043.GetName] ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_1041: "[1041.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1041_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1041.GetName] ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_301: "ﻪﺋﻮﮔﺍﺭﺎﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_301_desc: "ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﺋﻮﮔﺍﺭﺎﭘ ﺖﺨﺘﯾﺎﭘ ﻝﺮﺘﻨﮐ ﻡﺎﺠﻧﺍﺮﺳ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\n.ﺪﻧﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﻪﺋﻮﮔﺍﺭﺎﭘ ﻖﺑﺎﺳ ﺖﻟﻭﺩ ﻭﺮﻤﻠﻗ ﻭ ﻪﺘﻓﺮﮔ\nﻦﯾﺍ ﺭﺩ ﺪﻣﺁﺭﺎﮐ ﺖﻟﻭﺩ ﮏﯾ ﻪﻧﻮﮕﭼ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ\n.ﻢﯿﻨﮐ ﺎﭘﺮﺑ ﻪﻘﻄﻨﻣ"
+ annexation_events.2040.a: ".ﺭﺍﺩﺎﻓﻭ ﻪﺋﻮﮔﺍﺭﺎﭘ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_688: "[688.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_688_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [688.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.2041.a: "[bolivia.GetNonIdeologyNameDef] ﻭ [paraguay.GetNonIdeologyNameDef] ﻦﯿﺑ ﻥﺁ ﻢﯿﺴﻘﺗ"
+
+ annexation_901: "[901.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_901_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [901.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_1074: "[1074.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1074_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1074.GetName] ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_300: "ﻪﺋﻮﮔﻭﺭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_300_desc: "ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﻪﺋﻮﮔﻭﺭﺍ ﺭﺩ ﯽﻧﻻﻮﻃ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻪﺋﻮﮔﻭﺭﺍ"
+ annexation_events.2044.a: "!ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﻪﺋﻮﮔﻭﺭﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_278: "ﻦﯿﺘﻧﺍﮊﺭﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_278_desc: "ﺍﺭ ﯼﺪﻣﺁﺭﺎﮐ ﯼﺎﻫﺖﻟﻭﺩ ﺪﯾﺎﺑ ،ﻦﯿﺘﻧﺍﮊﺭﺁ ﺭﻭﺎﻨﻬﭘ ﺭﻮﺸﮐ ﺢﺘﻓ ﺯﺍ ﺲﭘ\nﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﻢﯿﻨﮐ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻝﺮﺘﻨﮐ ﯼﺍﺮﺑ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.2045.a: ".ﻦﯿﺘﻧﺍﮊﺭﺁ ﻪﭼﺭﺎﭙﮑﯾ ﻭ ﻞﻣﺎﮐ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2045.b: ".ﺎﯿﻧﻮﮔﺎﺗﺎﭘ ﻭ ﻦﯿﺘﻧﺍﮊﺭﺁ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.2045.c: "[patagonia.GetGrantTerritoryEventOption]"
+
+ annexation_279: "ﯽﻠﯿﺷ ﺖﺷﻮﻧﺮﺳ"
+ annexation_279_desc: "ﺭﺩ ﺪﻧﺁ ﺭﺍﻮﻤﻫﺎﻧ ﻩﻮﮐﻪﺘﺷﺭ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﻧﻻﻮﻃ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\n.ﻢﯿﻨﮑﺸﺑ ﻢﻫﺭﺩ ﺍﺭ ﯽﻠﯿﺷ ﯽﻋﺎﻓﺩ ﻁﻮﻄﺧ ﻢﯾﺪﺷ ﻖﻓﻮﻣ ﻡﺎﺠﻧﺍﺮﺳ ،ﯽﻠﯿﺷ\nﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ !ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﻮﮔﺎﯿﺘﻧﺎﺳ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﯽﻠﯿﺷ"
+ annexation_events.2046.a: "!ﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﺖﺤﺗ ﯽﻠﯿﺷ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_506: "[506.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_506_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [506.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_1078: "ﻮﺒﯿﮑﺴﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1078_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻮﺒﯿﮑﺴﺳﺍ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﻪﻘﻄﻨﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_854: "[854.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_854_desc: "ﻪﺑ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [854.GetName] ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﻪﻘﻄﻨﻣ\nﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+
+ annexation_694: "ﻪﺴﻧﺍﺮﻓ ﺐﯿﺋﺍﺭﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_694_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻪﺴﻧﺍﺮﻓ ﺐﯿﺋﺍﺭﺎﮐ ﺮﯾﺍﺰﺟ\nﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ ﻪﭼ"
+ annexation_events.2050.a: ".ﻥﺎﯾﻮﮔ ﻭ ﻞﯿﺘﻧﺁ ﻪﯾﺩﺎﺤﺗﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_1077: "[1077.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1077_desc: "ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺱﻮﯿﺗﺎﺘﺳﻮﯾ ﺖﻨﯿﺳ ﻭ ﺎﺑﺎﺻ ﻩﺍﺮﻤﻫ ﻪﺑ [1077.GetName] ﻩﺮﯾﺰﺟ\nﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_events.2051.a: ".ﻞﻘﺘﺴﻣ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ ﻪﺑ ﺪﻨﻠﻫ ﺮﯾﺍﺰﺟ ﻞﯾﺪﺒﺗ"
+
+ annexation_310: "ﯽﻗﺮﺷ ﻥﺎﯾﻮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_310_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ،ﯽﻗﺮﺷ ﻥﺎﯾﻮﮔ ،ﻪﺴﻧﺍﺮﻓ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.2052.a: ".ﻥﺎﯾﻮﮔ ﻭ ﻞﯿﺘﻧﺁ ﻪﯾﺩﺎﺤﺗﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_311: "[311.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_311_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ،[311.GetName] ،ﺎﯿﻧﺎﺘﯾﺮﺑ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_474: "ﻥﺎﺗﺎﮐﻮﯾ ﺖﺷﻮﻧﺮﺳ"
+ annexation_474_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺎﺗﺎﮐﻮﯾ ﻩﺮﯾﺰﺟﻪﺒﺷ\nﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ ﻪﭼ"
+ annexation_events.2054.a: ".ﻥﺎﺗﺎﮐﻮﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_685: "ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_685_desc: "ﺪﯾﺎﺑ .ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﻣﺎﻧﺎﭘ ﻝﺎﻧﺎﮐ ﯽﺗﺎﯿﺣ ﻩﺎﮔﺭﺬﮔ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_1028: "ﻮﮔﻮﺋﻮﻓ ﻝﺩ ﺍﺮﯿﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1028_desc: ".ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻮﮔﻮﺋﻮﻓ ﻝﺩ ﺍﺮﯿﺗ ﻩﺩﺎﺘﻓﺍﺭﻭﺩ ﻩﺮﯾﺰﺟ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ"
+ annexation_events.2056.a: "[magallanes.GetGrantTerritoryEventOption]"
+
+ annexation_falklands: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_falklands_desc: "ﺎﯿﻧﺎﺘﯾﺮﺑ ﻭ ﻦﯿﺘﻧﺍﮊﺭﺁ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﻪﮐ [FROM.FROM.GetName] ﻩﺩﺎﺘﻓﺍﺭﻭﺩ ﻪﻘﻄﻨﻣ\nﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﺩﻮﺑ\n.ﻢﯿﻨﮐ ﻪﭼ"
+ annexation_299: "$annexation_falklands$"
+ annexation_299_desc: "$annexation_falklands_desc$"
+ annexation_720: "$annexation_falklands$"
+ annexation_720_desc: "$annexation_falklands_desc$"
+
+ annexation_873: "[873.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_873_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [873.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_872: "[872.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_872_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [872.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_1027: "[1027.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1027_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1027.GetName] ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+### Asia and Oceania Events ###
+
+ annexation_810: "ﻥﺎﺘﺴﻗﺍﺰﻗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_810_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺎﺘﺴﻗﺍﺰﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3001.a: ".ﻥﺎﺘﺴﻗﺍﺰﻗ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_407: "ﻥﺎﺘﺴﮐﺮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_407_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺎﺘﺴﮐﺮﺗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3002.a: ".ﻥﺎﺘﺴﮐﺮﺗ ﯼﺭﻮﻬﻤﺟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_405: "ﺍﺭﺎﺨﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_405_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺍﺭﺎﺨﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3003.a: ".ﺍﺭﺎﺨﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_861: "ﻩﻮﯿﺧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_861_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻩﻮﯿﺧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.3004.a: ".ﻩﻮﯿﺧ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_267: "ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_267_desc: "ﺎﻣ ﯼﻭﺮﺸﯿﭘ ،ﺎﻫﻥﺎﺘﺴﻫﻮﮐ ﺭﺩ ﺮﯿﮔﺲﻔﻧ ﻭ ﺖﺨﺳ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﻥﺎﺘﺴﻫﻮﮐ ﺭﺩ ﯽﮔﺪﻨﮐﺍﺮﭘ ﻭ ﺖﺴﮑﺷ ﻪﺑ ﺭﺍﺩﺍﻭ ﺍﺭ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﺶﺗﺭﺍ\nﺎﺑ ،ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﯽﻃﺎﺒﺗﺭﺍ ﯽﻠﺻﺍ ﻁﻮﻄﺧ ﻭ ﻞﺑﺎﮐ .ﺩﺮﮐ\nﻢﯿﻫﺍﻮﺨﺑ ﺮﮔﺍ .ﺪﻨﺷﻭﺮﺧ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﻪﯿﻠﻋ ﯽﻠﺧﺍﺩ ﻖﻃﺎﻨﻣ ﻝﺎﺣ ﻦﯾﺍ\nﻭ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺮﯿﮔﺭﺩ ﺍﺭ ﺩﻮﺧ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﻢﯿﻨﮐ ﻆﻔﺣ ﺍﺭ ﺭﻮﺸﮐ\nﺎﻣ ﺯﺍ ﺶﯿﭘ ﯼﺎﻫﺕﺭﺪﻗ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻪﮐ ﺭﻮﻃﻥﺎﻤﻫ ،ﻢﯿﺑﺎﯿﺑ ﯽﺸﯾﺎﺳﺮﻓ\n.ﺪﻧﺍﻪﺘﻓﺎﯾﺭﺩ"
+ annexation_events.3007.a: ".ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯼﺭﻮﻬﻤﺟ ﺲﯿﺳﺄﺗ"
+ annexation_events.3007.b: ".ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺎﯿﺣﺍ"
+
+ annexation_570: "ﯼﺮﺒﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_570_desc: "ﻢﯾﺭﺩﺎﻗ ﻭ ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﯼﺮﺒﯿﺳ ﻥﻮﻨﮐﺍ ،[570.GetCapitalVictoryPointName] ﻦﺘﺷﺍﺩ ﺖﺳﺩ ﺭﺩ ﺎﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_408: "ﻪﯿﺳﻭﺭ ﺭﻭﺩ ﺭﻭﺎﺧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_408_desc: "ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻪﯿﺳﻭﺭ ﺭﻭﺩ ﺭﻭﺎﺧ ﻝﺮﺘﻨﮐ ﺪﻧﺍﻪﺘﺴﻧﺍﻮﺗ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻪﻨﯾﺰﮔ ﺪﻨﭼ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﺷ ﻝﺎﻐﺷﺍ ﺎﻣ ﻂﺳﻮﺗ ﻥﻮﻨﮐﺍ ﻭ ﺪﻧﺮﯿﮔ\nﻪﻘﻄﻨﻣ ﺭﺩ ﺭﺍﺩﺎﻓﻭ ۀﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﯾ ؛ﻢﯾﺭﺍﺩ\nﻪﮑﻨﯾﺍ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ ،ﻢﯾﺭﺍﺩﺮﺑ ﺩﻮﺧ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﺎﯾ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ .ﺩﺭﺍﺩ ﺎﯿﺳﺁ ﻕﺮﺷ ﺭﺩ ﯼﺪﯿﻠﮐ ﯼﺩﺮﺒﻫﺍﺭ ﻩﺎﮕﯾﺎﺟ"
+ annexation_events.3009.a: ".ﺭﻭﺩ ﺭﻭﺎﺧ ﯼﺭﻮﻬﻤﺟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3009.b: ".ﺰﺒﺳ ﻦﯾﺍﺮﮐﻭﺍ ﯼﺭﻮﻬﻤﺟ ﻞﯿﮑﺸﺗ"
+ annexation_events.3009.c: "[annexation_fate_of_far_east_manchuria_option]"
+ annexation_events.3009.c.split: ".[?transfer_target.GetNonIdeologyNameDef] ﻭ [manchuria.GetNonIdeologyNameDef] ﻦﯿﺑ ﻥﺁ ﻢﯿﺴﻘﺗ"
+ annexation_events.3009.d: ".ﻥﻮﮕﯾﺁ ﻪﻣﺎﻧﺪﻬﻋ ﻮﻐﻟ"
+ annexation_events.3009.e: ".ﺎﻣ ﯼﺍﺭﻭﺎﻣ ﺖﻣﻮﮑﺣ ﻪﺑ ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﻭﺮﻤﻠﻗ ﯼﺭﺍﺬﮔﺍﻭ ﻭ ﻥﻮﮕﯾﺁ ﻪﻣﺎﻧﺪﻬﻋ ﻮﻐﻟ"
+
+ annexation_613: "ﻦﯿﭼ ﺖﺷﻮﻧﺮﺳ"
+ annexation_613_desc: "ﻡﺎﺠﻧﺍﺮﺳ ،ﻦﯿﭼ ﻊﯿﺳﻭ ﻩﺮﺘﺴﮔ ﺭﺩ ﺖﺨﺳ ﻭ ﯽﻧﻻﻮﻃ ﯽﺸﮐﺮﮑﺸﻟ ﮏﯾ ﺯﺍ ﺲﭘ\nﺍﺭ ﮓﻨﺟ ﻪﮐ ﻥﻮﻨﮐﺍ .ﻢﯾﺍﻪﺘﻓﺎﯾ ﺖﺳﺩ ﯽﺨﯾﺭﺎﺗ ﯼﺯﻭﺮﯿﭘ ﮏﯾ ﻪﺑ\nﻦﯾﺮﺘﻬﺑ ﻪﺑ ﺍﺭ ﺢﻠﺻ ﻪﻧﻮﮕﭼ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﻢﯾﺍﻩﺩﺮﺑ\nﻪﮑﻨﯾﺍ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ ،ﺖﺴﯿﻧ ﯽﮑﭼﻮﮐ ﺭﺎﮐ ﻦﯾﺍ .ﻢﯿﻨﮐ ﻦﯿﻤﻀﺗ ﻞﮑﺷ\nﺭﺍﺯﺁ ﯼﺭﻻﺎﺳﮓﻨﺟ ﻭ ﯽﻠﺧﺍﺩ ﮓﻨﺟ ﻂﺳﻮﺗ ﻪﺘﺷﺬﮔ ﻪﻫﺩ ﺪﻨﭼ ﺭﺩ ﻦﯿﭼ\nﺩﻮﺧ ﺭﺍﺪﺘﻗﺍ ﻡﺍﻪﺘﺴﻧﺍﻮﺘﻧ ﯼﺩﺎﯾﺯ ﺪﺣ ﺎﺗ ﺐﯿﻗﺭ ﯼﺎﻫﺖﻟﻭﺩ ﻭ ﻩﺪﯾﺩ\nﺐﯿﻗﺭ ﯼﺎﻫﯼﮊﻮﻟﻮﺋﺪﯾﺍ ﻭ ﺎﻫﺡﺎﻨﺟ .ﺪﻨﻨﮐ ﻝﺎﻤﻋﺍ ﺎﻫﻥﺎﺘﺳﺍ ﺮﺑ ﺍﺭ\nﻞﺣ ﻩﺪﻋﻭ ﻡﺍﺪﮐ ﺮﻫ ﻭ ﺪﻧﺍﻪﺘﻓﺭ ﻭ ﻩﺪﻣﺁ ﺎﻫﻝﺎﺳ ﻝﻮﻃ ﺭﺩ ﯼﺩﺎﯾﺯ\nﺭﺩ ﺖﯿﺑﻮﺒﺤﻣ ﺐﺴﮐ ﺭﺩ ﺐﻠﻏﺍ ﺎﻣﺍ ،ﺪﻧﺍﻩﺩﺍﺩ ﺍﺭ ﻦﯿﭼ ﯽﻠﺻﺍ ﺕﻼﮑﺸﻣ\nﻪﻧﻮﮕﭼ .ﺪﻧﺍﻩﺪﺷ ﻪﺟﺍﻮﻣ ﻞﮑﺸﻣ ﺎﺑ ﺩﻮﺧ ﯽﻠﺻﺍ ﯼﺎﻫﻩﺎﮕﯾﺎﭘ ﺯﺍ ﺝﺭﺎﺧ\n؟ﻢﯿﻨﮐ ﻩﺭﺍﺩﺍ ﺍﺭ ﻦﯿﭼ ﻩﺪﺷ ﺢﺘﻓ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺪﯾﺎﺑ"
+ annexation_events.3010.a: ".ﺮﯾﺬﭘﺎﻨﻤﻟﺍﺖﺤﺗ ﻪﻘﻄﻨﻣ ﻪﺑ ﻦﯿﭼ ﻕﺎﺤﻟﺍ"
+
+ annexation_322: "ﺖﺒﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_322_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﺖﺒﺗ ﺕﻼﻓ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﻡﺎﻘﻣ ﮏﯾ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ\nﺮﺒﻫﺭ ،ﺎﻣﻻ ﯽﯾﻻﺍﺩ ﯽﻤﺳﺍ ﺖﻣﻮﮑﺣ ﺖﺤﺗ ﺎﻫﺕﺪﻣ ﺖﺒﺗ .ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ\nﻦﯾﺍ ﺎﺑ .ﺖﺳﺍ ﻩﺩﻮﺑ ﯽﺘﺒﺗ ﯽﯾﺍﺩﻮﺑ ﻂﻠﺴﻣ ﺐﺘﮑﻣ ﻪﺘﺴﺟﺮﺑ ﯼﻮﻨﻌﻣ\nﻝﺎﻤﻋﺍ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺮﺑ ﯽﻤﯿﻈﻋ ﺕﺭﺪﻗ ﺎﻫﻪﻌﻣﻮﺻ ،ﻞﻤﻋ ﺭﺩ ،ﻝﺎﺣ\nﺶﻟﺎﭼ ﻪﺑ ﯽﺑﻼﻘﻧﺍ ﻢﻫ ﻭ ﺐﻠﻃﺡﻼﺻﺍ ﯼﺎﻫﻩﻭﺮﮔ ﻂﺳﻮﺗ ﻢﻫ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ\nﺶﻧﺎﮕﯾﺎﺴﻤﻫ ﺎﺑ ﮓﻨﺟ ﺎﺑ ﻦﯿﻨﭽﻤﻫ ﺖﺒﺗ ﺕﺎﺒﺛ .ﺖﺳﺍ ﻩﺪﺷ ﻩﺪﯿﺸﮐ\nﯼﺍﺮﺑ ﯼﺭﺍﺪﯾﺎﭘ ﺢﻠﺻ ﻪﮐ ﺖﺳﺎﻣ ﻩﺪﻬﻋ ﻪﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﺷ ﻝﺰﻟﺰﺘﻣ\n.ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﻪﻘﻄﻨﻣ"
+ annexation_events.3011.a: ".ﺖﺒﺗ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_617: "ﮓﻧﺎﯿﮐﻦﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_617_desc: "ﯼﺎﻫﻡﺎﻧ ﺎﻫﻝﺎﺳ ﻝﻮﻃ ﺭﺩ ﻭ ﺖﺳﺍ «ﺪﯾﺪﺟ ﺯﺮﻣ» ﯼﺎﻨﻌﻣ ﻪﺑ ﮓﻧﺎﯿﮐﻦﯿﺳ\nﻥﺎﻫ ﻥﺎﻣﺩﻭﺩ ﻪﺑ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺮﺑ ﻦﯿﭼ ﻝﺮﺘﻨﮐ .ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﯼﺩﺎﯾﺯ\nﺵﺯﺭﺍﺎﺑ ﺕﺭﺎﺠﺗ ﺯﺍ ﺖﻈﻓﺎﺤﻣ ﯼﺍﺮﺑ ﯽﯾﺎﻫﻩﺎﮕﺳﺎﭘ ﻪﮐ ﺩﺩﺮﮔﯽﻣﺯﺎﺑ\nﻪﻘﻄﻨﻣ ﺮﺑ ﻦﯿﭼ ﻝﺮﺘﻨﮐ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺩﺮﮐ ﺲﯿﺳﺄﺗ ﻢﺸﯾﺮﺑﺍ ﻩﺩﺎﺟ\nﻪﮐ ﯽﮑﯾ ﻪﻠﻤﺟ ﺯﺍ ،ﺖﺳﺍ ﻩﺪﺷ ﻩﺪﯿﺸﮐ ﺶﻟﺎﭼ ﻪﺑ ﯽﻠﺤﻣ ﯼﺎﻫﻡﺎﯿﻗ ﻂﺳﻮﺗ\nﺭﻮﻐﯾﻭﺍ ﻥﺎﯿﺷﺭﻮﺷ ﻭ ﻝﺎﻤﺷ ﺭﺩ ﻝﻮﻣﻮﮐ ﺕﺎﻧﺎﺧ ﻪﺑ ﻥﺍﺭﺍﺩﺎﻓﻭ ﻂﺳﻮﺗ\nﻩﺍﺭ ﻪﺑ ،ﺪﻧﺩﻮﺑ ﻞﻘﺘﺴﻣ ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﻝﺎﺒﻧﺩ ﻪﺑ ﻪﮐ ﺏﻮﻨﺟ ﺭﺩ\nﻥﻮﻨﮐﺍ ،ﮓﻧﺎﯿﮐﻦﯿﺳ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ .ﺩﺎﺘﻓﺍ\nﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﻡﺎﻘﻣ ﮏﯾ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ ﻪﻔﯿﻇﻭ\nﯼﺍﺮﺑ ﯼﺩﺪﻌﺘﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺪﯾﺪﺟ\n.ﻢﯾﺭﺍﺩ ﻭﺭ ﺶﯿﭘ ﺏﺎﺨﺘﻧﺍ"
+ annexation_events.3012.a: ".ﯽﻗﺮﺷ ﻥﺎﺘﺴﮐﺮﺗ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_330: "ﻥﺎﺘﺴﻟﻮﻐﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_330_desc: "ﻥﻮﻨﮐﺍ ،ﻥﺎﺘﺴﻟﻮﻐﻣ ﯼﺎﻫﭗﺘﺳﺍ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﻡﺎﻘﻣ ﮏﯾ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ ﻪﻔﯿﻇﻭ\nﻪﮐ ﺎﺠﻧﺁ ﺯﺍ ﻩﮋﯾﻭﻪﺑ ،ﺖﺴﯿﻧ ﯽﻧﺎﺳﺁ ﺭﺎﮐ ﻦﯾﺍ .ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺪﯾﺪﺟ\nﺐﯾﺮﻗ ﺖﯾﺮﺜﮐﺍ ﻭ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﻥﺎﺘﺴﻟﻮﻐﻣ ﺭﺩ ﯽﻤﺋﺍﺩ ﺮﻬﺷ ﮏﯾ ﺎﻬﻨﺗ\n.ﺪﻧﺭﺍﺩ ﯽﻨﯿﺸﻧﭺﻮﮐﻪﻤﯿﻧ ﯽﮔﺪﻧﺯ ﮏﺒﺳ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻕﺎﻔﺗﺍ ﻪﺑ\nﺪﺷﯽﻣ ﻩﺭﺍﺩﺍ «ﮒﺮﺒﻧﺮﯿﺘﺷﺍ-ﻥﺮﮕﻧﻭﺍ ﻥﻮﻓ ﻥﺎﻣﻭﺭ» ﻂﺳﻮﺗ ﻥﺎﺘﺴﻟﻮﻐﻣ\n«ﻥﺎﺧ ﺪﮔﻮﺑ» ﻪﺑ ﻭ ﺪﻧﺍﺭ ﻥﻭﺮﯿﺑ ﻪﻘﻄﻨﻣ ﺯﺍ ﺍﺭ ﯽﻨﯿﭼ ﯼﺎﻫﻭﺮﯿﻧ ﻪﮐ\nﻂﺳﻮﺗ ﻭﺍ ﺖﻣﻮﮑﺣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ ﮏﻤﮐ ﻝﻼﻘﺘﺳﺍ ﻡﻼﻋﺍ ﺭﺩ\nﺍﺮﮔﭗﭼ ﻥﻮﯿﺑﻼﻘﻧﺍ ﻦﯿﻨﭽﻤﻫ ﻭ ﯽﻠﺤﻣ ﻥﻮﯿﻧﺎﺣﻭﺭ ﻭ ﺖﯿﻓﺍﺮﺷﺍ ﺖﻣﻭﺎﻘﻣ\nﻦﯾﺍ ﺎﺑ .ﺪﺷ ﻒﯿﻌﻀﺗ «ﺎﻣ ﯽﺋﻮﻫ» ﻪﯾﺎﺴﻤﻫ ﻒﯾﺍﻮﻃ ﺎﺑ ﺎﻫﺶﻨﺗ ﻭ\nﺭﺩ ﻥﺎﺘﺴﻟﻮﻐﻣ ﻩﺪﻨﯾﺁ ﺏﺎﺨﺘﻧﺍ ﻭ ﻢﯾﺪﺷ ﺯﻭﺮﯿﭘ ﺎﻣ ﺖﯾﺎﻬﻧ ﺭﺩ ،ﺩﻮﺟﻭ\n.ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ"
+ annexation_events.3013.a: ".ﻥﺎﺘﺴﻟﻮﻐﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_329: "[329.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_329_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [329.GetName] ﺖﻟﺎﯾﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_716: "ﯼﺭﻮﭽﻨﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_716_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﯼﺭﻮﭽﻨﻣ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﻡﺎﻘﻣ ﮏﯾ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ\n«ﯽﺑﮓﻧﻭﺩ» ﻡﺎﻧ ﺎﺑ ﯽﻨﯿﭼ ﻥﺎﺑﺯ ﺭﺩ ﻪﮐ ﯼﺭﻮﭽﻨﻣ .ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ\nﯽﻌﯿﺒﻃ ﻊﺑﺎﻨﻣ ﺯﺍ ﯽﻨﻏ ﯼﺍﻪﻘﻄﻨﻣ ،ﺩﻮﺷﯽﻣ ﻪﺘﺧﺎﻨﺷ ﺰﯿﻧ (ﻕﺮﺷ ﻝﺎﻤﺷ)\nﺮﺑ ﯽﻧﺎﻣﺯ ﻪﮐ ﻮﭽﻨﻣ ﻞﯾﺎﺒﻗ ﻡﺎﻧ ﻪﺑ ﻪﮐ ﻪﻘﻄﻨﻣ ﻦﯾﺍ .ﺖﺳﺍ ﺖﻌﻨﺻ ﻭ\nﻭ ﺎﻫﻥﺁ ﻂﺳﻮﺗ ﻦﯿﭼ ﺮﯿﺨﺴﺗ ،ﻩﺪﺷ ﯼﺭﺍﺬﮔﻡﺎﻧ ﺪﻧﺩﺮﮐﯽﻣ ﺖﻣﻮﮑﺣ ﻥﺁ\nﻩﺪﺷ ﺚﻋﺎﺑ ﯼﺍﻪﻨﻌﻃ ﻪﺑ ﺎﻫﻥﺎﻫ ﺕﺮﺟﺎﻬﻣ ﯼﻭﺭ ﻪﺑ ﻪﻘﻄﻨﻣ ﯼﺪﻌﺑ ﺶﯾﺎﺸﮔ\nﻥﺁ ﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻭ ﺪﻧﻮﺷ ﻞﯾﺪﺒﺗ ﺖﯿﻠﻗﺍ ﻪﺑ ﯽﻣﻮﻗ ﯼﺎﻫﻮﭽﻨﻣ ﻪﮐ ﺖﺳﺍ\nﮏﯿﻠﮐ» ،ﯼﺎﻬﻨﯿﺷ ﺏﻼﻘﻧﺍ ﯽﭘ ﺭﺩ .ﺪﻧﺍﻩﺪﺷ ﺏﺬﺟ ﻥﻮﻨﮐﺎﺗ ﻥﺎﻣﺯ\nﻩﺎﮕﯾﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺯﺍ ﻦﭘﺍﮊ ﯽﻧﺎﺒﯿﺘﺸﭘ ﺎﺑ «ﻥﺎﯿﺘﮕﻨﻓ\nﻩﺩﺎﻔﺘﺳﺍ ﺩﻮﺧ ﻢﭼﺮﭘ ﺖﺤﺗ ﻦﯿﭼ ﻥﺩﺮﮐ ﺪﺤﺘﻣ ﯼﺍﺮﺑ ﺵﻼﺗ ﺭﺩ ﺩﻮﺧ ﯽﻠﺻﺍ\nﺎﻣ ﻭ ﺖﺳﺎﻣ ﺖﻣﻮﮑﺣ ﯼﺍﺮﺑ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺯﻭﺮﻣﺍ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﺮﮐ\nﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﻢﯾﺭﺍﺩ ﺭﺎﮐ ﻪﻣﺍﺩﺍ ﻩﻮﺤﻧ ﯼﺍﺮﺑ ﯽﻔﻠﺘﺨﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ\nﻪﻘﻄﻨﻣ ﺭﺩ ﻊﯿﻄﻣ ﯽﻨﯿﭼ ﻢﯾﮊﺭ ﮏﯾ ﺩﺎﺠﯾﺍ ﻝﺎﺒﻧﺩ ﻪﺑ ﺩﺍﺮﻓﺍ ﺮﺘﺸﯿﺑ\nﺮﺻﺎﻨﻋ ،ﺪﻨﺘﺴﻫ ﻦﯿﭼ ﺭﺍﺩﺖﺳﻭﺩ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﻥﺁ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﺎﯾ\nﺎﺑ .ﺪﻨﻨﮐﯽﻣ ﺩﺎﻬﻨﺸﯿﭘ ﺍﺭ ﯼﺭﻮﭽﻨﻣ ﺪﯾﺪﺟ ﺖﻠﻣ ﮏﯾ ﺲﯿﺳﺄﺗ ﻭﺭﺪﻨﺗ\nﯽﻨﯿﭼ ﯼﺎﻫﯽﺘﺑﺎﯿﻧ ﺏﺎﯿﻏ ﺭﺩ ﺎﻬﻨﺗ ﻪﻧﺎﺒﻠﻃﻩﺎﺟ ﻩﺪﯾﺍ ﻦﯾﺍ ،ﻝﺎﺣ ﻦﯾﺍ\nﺎﻣ ﻂﺑﺍﻭﺭ ﻡﺍﺪﻗﺍ ﻦﯾﺍ ﺍﺮﯾﺯ ،ﺖﺳﺍ ﯽﺳﺭﺮﺑ ﻞﺑﺎﻗ ﺎﻌﻗﺍﻭ ﻪﻘﻄﻨﻣ ﺭﺩ\n.ﺪﻨﮐﯽﻣ ﺭﺎﺗ ﻭ ﻩﺮﯿﺗ ﻪﺸﯿﻤﻫ ﯼﺍﺮﺑ ﻦﯿﭼ ﺎﺑ ﺍﺭ"
+ annexation_events.3015.a: ".ﻞﻘﺘﺴﻣ ﯼﺭﻮﭽﻨﻣ ﺩﺎﺠﯾﺍ"
+
+ annexation_743: "ﯼﺎﻬﮕﻧﺎﺷ ﺖﺷﻮﻧﺮﺳ"
+ annexation_743_desc: "ﯽﻤﺳﺭ ﺭﺍﺪﺘﻗﺍ ﺖﺤﺗ ﺮﺗﺶﯿﭘ ﻪﮐ ،ﻦﯿﭼ ﯼﺎﻬﮕﻧﺎﺷ ﯼﺭﺪﻨﺑ ﮒﺭﺰﺑ ﺮﻬﺷ\nﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﺩﻮﺑ «ﻦﯿﭼ ﺕﺍﺯﺎﯿﺘﻣﺍ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﻪﻘﻄﻨﻣ»\nﺖﻣﻮﮑﺣ ﻪﺑ ﺍﺭ ﺎﻫﻥﺁ ﺎﯾﺁ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺎﻣ\nﻥﺁ ﻮﻀﻋ ﻥﺎﻣﺩﻮﺧ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ) ﻢﯿﻧﺍﺩﺮﮔﺯﺎﺑ «ﺎﻫﮋﻟ ﯼﺍﺭﻮﺷ»\nﺩﻮﺧ ﯼﺍﺮﺑ ﺍﺭ ﺎﻫﻥﺁ ﺎﯾ ،ﻢﯿﻫﺩ ﻞﯾﻮﺤﺗ ﻦﯿﭼ ﻪﺑ ﺍﺭ ﺎﻫﺮﻬﺷ ،(ﻢﯿﺘﺴﻫ\n.ﻢﯾﺭﺍﺩ ﻪﮕﻧ"
+ annexation_events.3016.a: ".ﺎﻫﮋﻟ ﯼﺍﺭﻮﺷ ﯼﺎﯿﺣﺍ"
+ annexation_events.3016.b: "[china_hangzhou.GetGrantTerritoryEventOption]"
+ annexation_events.3016.c: "[china_nanjing.GetGrantTerritoryEventOption]"
+
+ annexation_525: "ﻩﺮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_525_desc: "ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﺖﯿﻟﻮﺌﺴﻣ ،ﻩﺮﮐ ﺯﺍﺮﻓﺍﺮﺳ ﺖﻠﻣ ﯽﯾﺎﻬﻧ ﯼﺩﺍﺯﺁ ﺯﺍ ﺲﭘ\nﻪﭼ ،ﺪﺷ ﻪﺘﺷﺍﺬﮔ ﺎﻣ ﺵﻭﺩ ﺮﺑ ﻩﺪﺷﺢﺘﻓ ﻩﺯﺎﺗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺖﯾﺮﯾﺪﻣ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ"
+ annexation_events.3017.a: ".ﻩﺮﮐ ﯼﺭﻮﻬﻤﺟ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3017.b: ".ﻩﺮﮐ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺎﯿﺣﺍ"
+
+ annexation_282: "ﻦﭘﺍﮊ ﺖﺷﻮﻧﺮﺳ"
+ annexation_282_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﻦﭘﺍﮊ ﺮﯾﺍﺰﺟ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﯼﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﺕﺎﻣﺎﻘﻣ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ\nﺶﯿﭘ ﺏﺎﺨﺘﻧﺍ ﯼﺍﺮﺑ ﯼﺩﺪﻌﺘﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ\n...ﻢﯾﺭﺍﺩ ﻭﺭ"
+ annexation_events.3018.a: ".ﻦﭘﺍﮊ ﻪﺑ ﯽﻟﺎﻘﺘﻧﺍ ﺖﻟﻭﺩ ﮏﯾ ﯼﺎﻄﻋﺍ"
+
+ annexation_537: "ﻦﯿﻟﺎﺧﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_537_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻦﯿﻟﺎﺧﺎﺳ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3019.a: "[russia_vladivostok.GetGrantTerritoryEventOption]"
+ annexation_events.3019.b: "[russia_nikolayevsk.GetGrantTerritoryEventOption]"
+
+ annexation_524: "ﻥﺍﻮﯾﺎﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_524_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺍﻮﯾﺎﺗ ﻩﺮﯾﺰﺟ\nﻪﺘﺧﺎﻨﺷ ﺰﯿﻧ ﺯﻮﻣﺮﻓ ﻡﺎﻧ ﺎﺑ ﻪﮐ ﻩﺮﯾﺰﺟ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ\nﺍﺭ ﻥﺎﺑﺎﺑﺭﺍ ﻭ ﺕﺮﺟﺎﻬﻣ ﺯﺍ ﯼﺩﺪﻌﺘﻣ ﺝﺍﻮﻣﺍ ﺎﻫﻥﺮﻗ ﻝﻮﻃ ﺭﺩ ،ﺩﻮﺷﯽﻣ\nﺯﺍ ﻢﻫﺪﻔﻫ ﻥﺮﻗ ﺭﺩ ﺍﺭ ﻥﺁ ﻪﮐ ﮓﻨﯿﭼ ﻥﺎﻣﺩﻭﺩ .ﺖﺳﺍ ﻩﺪﯾﺩ ﺩﻮﺧ ﻪﺑ\nﻦﭘﺍﮊ ﻭ ﻦﯿﭼ ﮓﻨﺟ ﻦﯿﺘﺴﺨﻧ ﺯﺍ ﺲﭘ ،ﺩﺮﮐ ﺢﺘﻓ ﮓﻨﯿﻣ ﻥﺍﺭﺍﺩﺎﻓﻭ\nﺭﺍﺬﮔﺍﻭ ﻦﭘﺍﮊ ﺪﺷﺭ ﻪﺑ ﻭﺭ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺑ ﺍﺭ ﺮﯾﺍﺰﺟ ﺪﺷ ﺭﻮﺒﺠﻣ\nﺎﺑ ﺎﻣﺍ ،ﺪﻧﺍﻩﺩﺮﮐ ﺵﻼﺗ ﻩﺮﯾﺰﺟ ﯼﺯﺎﺳﻪﭼﺭﺎﭙﮑﯾ ﯼﺍﺮﺑ ﺎﻫﯽﻨﭘﺍﮊ .ﺪﻨﮐ\nﻦﯿﭼ ﻪﺑ ﺩﺪﺠﻣ ﻦﺘﺳﻮﯿﭘ ﺭﺎﺘﺳﺍﻮﺧ ﻪﮐ ﯽﻠﺤﻣ ﻒﻠﺘﺨﻣ ﯼﺎﻫﺡﺎﻨﺟ ﺖﻣﻭﺎﻘﻣ\nﻪﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﺷ ﻪﺟﺍﻮﻣ ﺰﯿﻧ ﺪﻧﺍﻩﺩﻮﺑ ﯽﻠﺤﻣ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺎﯾ\n.ﻢﯿﻨﮐ ﻦﯿﯿﻌﺗ ﺍﺭ ﻥﺁ ﻩﺪﻨﯾﺁ ﻪﮐ ﺖﺳﺎﻣ ﻩﺪﻬﻋ"
+ annexation_events.3020.a: ".ﻥﺍﻮﯾﺎﺗ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_289: "ﻡﺎﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_289_desc: "ﺍﺭ ﺩﻮﺧ ﻂﻠﺴﺗ ﻭ ﻢﯾﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺪﻨﻠﯾﺎﺗ ﺖﻟﻭﺩ ﻝﺮﺘﻨﮐ ﺎﻣ\nﻪﻠﺌﺴﻣ ﻥﻮﻨﮐﺍ .ﻢﯾﺍﻩﺩﺮﮐ ﻦﯿﻤﻀﺗ ﺎﯾﻻﺎﻣ ﻩﺮﯾﺰﺟﻪﺒﺷ ﯽﯾﻻﺎﺑ ﺶﺨﺑ ﺮﺑ\nﻩﺯﺎﺗ ﯼﺎﻫﻥﺎﺘﺳﺍ ﺎﺑ ﻢﯿﻤﻬﻔﺑ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺎﻣ ﺖﻟﻭﺩ ﯼﺍﺮﺑ ﻡﺮﺒﻣ\n.ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﺪﻨﻠﯾﺎﺗ «ﻩﺪﺷﺩﺍﺯﺁ»"
+ annexation_events.3021.a: "!ﻝﻭﺪﯿﻫﺎﻣ ﻥﺍﺪﻧﺎﺧ ﺯﺍ ﻩﺎﺷﺩﺎﭘ ﮏﯾ ﺐﺼﻧ"
+ annexation_events.3021.b: "!ﻪﺴﮕﻧﻮﺑﺍﺮﮐﺎﭼ ﻥﺍﺪﻧﺎﺧ ﺯﺍ ﻩﺎﺷﺩﺎﭘ ﮏﯾ ﺐﺼﻧ"
+ annexation_events.3021.c: "!ﺍﺮﺗﺎﺒﯾﺭﺎﭘ ﻥﺍﺪﻧﺎﺧ ﺯﺍ ﻩﺎﺷﺩﺎﭘ ﮏﯾ ﺐﺼﻧ"
+ annexation_events.3021.e: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻪﺑ ﺎﻫﻥﺁ ﻞﯾﺪﺒﺗ"
+
+ annexation_827: "ﻡﺎﻨﺘﯾﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_827_desc: "ﯼﺎﻫﯽﻣﺎﻨﺘﯾﻭ ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻡﺎﻧﺁ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ\n.ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ"
+ annexation_events.3023.a: ".ﻡﺎﻨﺘﯾﻭ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3023.b: ".ﺪﺤﺘﻣ ﻦﯿﭼﺪﻨﻫ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3023.c: ".ﻪﯿﻘﺑ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ ﻭ ﻡﻭﺮﮐ ﻪﭼﻮﭙﻣﺎﮐ ﻝﺎﻐﺷﺍ"
+ annexation_events.3023.d: ".ﺎﻣ ﯼﺍﺭﻭﺎﻣ ﺖﻣﻮﮑﺣ ﻪﺑ ﻪﯿﻘﺑ ﯼﺭﺍﺬﮔﺍﻭ ﻭ ﻡﻭﺮﮐ ﻪﭼﻮﭙﻣﺎﮐ ﻝﺎﻐﺷﺍ"
+
+ annexation_670: "ﺱﻮﺋﻻ ﺖﺷﻮﻧﺮﺳ"
+ annexation_670_desc: "ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺱﻮﺋﻻ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻪﻘﻄﻨﻣ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ\n.ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ"
+ annexation_events.3024.a: ".ﯽﺳﻮﺋﻻ ۀﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﯽﯾﺎﭘﺮﺑ"
+
+ annexation_750: "ﺝﻮﺒﻣﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_750_desc: "ﯼﺎﻫﯽﺟﻮﺒﻣﺎﮐ ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻦﭘﻡﻮﻨﭘ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﯽﻠﺤﻣ\n.ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ"
+ annexation_events.3025.a: ".ﺝﻮﺒﻣﺎﮐ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﺩﺎﺠﯾﺍ"
+ annexation_events.3025.b: ".ﺕﺍﻭﻮﺴﯿﺳ ﯽﺘﻨﻄﻠﺳ ﻥﺍﺪﻧﺎﺧ ﻪﺑ ﻥﺪﯿﺸﺨﺑ ﺕﺭﺪﻗ"
+ annexation_events.3025.c: ".ﻡﻭﺩﻭﺭﻮﻧ ﯽﺘﻨﻄﻠﺳ ﻥﺍﺪﻧﺎﺧ ﻪﺑ ﻥﺪﯿﺸﺨﺑ ﺕﺭﺪﻗ"
+
+ annexation_327: "ﻦﯿﭙﯿﻠﯿﻓ ﺖﺷﻮﻧﺮﺳ"
+ annexation_327_desc: "ﻭ ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻦﯿﭙﯿﻠﯿﻓ ﻝﺮﺘﻨﮐ ﺪﻧﺍﻩﺪﺷ ﻖﻓﻮﻣ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﮏﯾ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺖﺳﺍ ﻩﺪﺷ ﻝﺎﻐﺷﺍ ﺎﻣ ﻂﺳﻮﺗ ﻥﻮﻨﮐﺍ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ\n؟ﻢﯿﻨﮐ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ۀﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ"
+ annexation_events.3026.a: ".ﯽﻨﯿﭙﯿﻠﯿﻓ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_335: "ﯼﺰﻧﻭﺪﻧﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_335_desc: "ﻭ ﺪﻧﺮﯿﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﯼﺰﻧﻭﺪﻧﺍ ﻝﺮﺘﻨﮐ ﺪﻧﺍﻩﺪﺷ ﻖﻓﻮﻣ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻪﻨﯾﺰﮔ ﺪﻨﭼ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﺷ ﻝﺎﻐﺷﺍ ﺎﻣ ﻂﺳﻮﺗ ﻥﻮﻨﮐﺍ ﺮﯾﺍﺰﺟ ﺩﻮﺧ\nﻢﯾﺭﻭﺁﺭﺩ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻩﺮﯾﺰﺟ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﯾ .ﻢﯾﺭﺍﺩ\nﻩﺎﮕﯾﺎﺟ ﻪﮑﻨﯾﺍ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ ،ﻢﯾﺭﺍﺩﺮﺑ ﺩﻮﺧ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﺎﯾ\nﯼﺩﺮﺒﻫﺍﺭ ﺪﻨﻤﺷﺯﺭﺍ ﻊﺑﺎﻨﻣ ﻭ ﺩﺭﺍﺩ ﯽﻗﺮﺷ ﺏﻮﻨﺟ ﯼﺎﯿﺳﺁ ﺭﺩ ﯼﺪﯿﻠﮐ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ .ﺩﺭﺍﺩ ﯽﻧﺍﻭﺍﺮﻓ"
+ annexation_events.3027.a: ".ﯼﺰﻧﻭﺪﻧﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3027.b: ".ﺪﻨﻠﻫ ﯽﻗﺮﺷ ﺪﻨﻫ ﯼﺎﯿﺣﺍ"
+ annexation_events.3027.c: ".[DEI.GetNameDef] ﻪﺑ ﻥﺁ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+ annexation_events.3027.d: ".[HOL.GetNameDef] ﻪﺑ ﻥﺁ ﻝﺎﻘﺘﻧﺍ"
+
+ annexation_523: "ﺁﻮﭘﺎﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_523_desc: "ﻝﺎﻐﺷﺍ ﺍﺭ ﻩﺮﯾﺰﺟ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻭ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﯼﺮﺒﻫﺭ ﺖﺤﺗ ﺁﻮﭘﺎﭘ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺩﺮﮐ"
+ annexation_events.3028.a: ".ﻮﻧ ﻪﻨﯿﮔ ﺁﻮﭘﺎﭘ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3028.b: "[papua.GetGrantTerritoryEventOption]"
+
+ annexation_846: "ﺎﯾﻻﺎﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_846_desc: "ﻊﻃﺎﻗ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﯾﻻﺎﻣ ﻩﺮﯾﺰﺟﻪﺒﺷ ﯼﺎﻫﻩﺎﮕﯾﺎﭘ ﻦﺘﻓﺮﮔ ﺭﺍﺮﻗ ﺎﺑ\nﻦﯾﺍ .ﺩﻮﺷ ﺫﺎﺨﺗﺍ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﺩﺭﻮﻣ ﺭﺩ ﯽﻤﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺎﻣ\nﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﯼﺎﻫﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺮﯾﺬﭘﺎﻨﻤﻟﺍﺖﺤﺗ ﯽﻧﺎﻣﺯ ﻪﮐ ﺎﻫﻦﯿﻣﺯﺮﺳ\nﺭﺩ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ،ﮎﺮﺘﺸﻣ ﺖﯾﻮﻫ ﻭ ﺦﯾﺭﺎﺗ ﻢﻏﺮﯿﻠﻋ ،ﺪﻧﺩﻮﺑ ﻥﺎﻤﻟﺁ\nﻪﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺩﻮﺑ ﻪﻗﺮﻔﺗ ﺭﺎﭼﺩ ﻥﻭﺭﺩ ﺯﺍ ﯼﺭﺍﺩﺖﻣﻮﮑﺣ ﻪﻨﯿﻣﺯ\nﯼﺎﻫﺖﻟﻭﺩ ﻦﯾﺍ ﯼﺭﺍﺩﺖﻣﻮﮑﺣ ﻩﺪﻨﯾﺁ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺷﺍﺬﮔ ﺎﻣ ﻩﺪﻬﻋ\n.ﺩﻮﺷ ﻩﺭﺍﺩﺍ ﻪﻧﻮﮕﭼ ﻥﻮﮔﺎﻧﻮﮔ"
+ annexation_events.3029.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﺎﯾﻻﺎﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3029.b: ".ﺎﻫﻥﺎﻄﻠﺳ ﺖﻣﻮﮑﺣ ﺖﺤﺗ ﺎﯾﻻﺎﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3029.c: ".ﻥﺎﻤﻟﺁ ﯼﺎﯿﺳﺁ ﻕﺮﺷ ﯼﺎﯿﺣﺍ"
+
+ annexation_333: "ﯽﻟﺎﻤﺷ ﯼﻮﺌﻧﺭﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_333_desc: "ﻪﻠﻤﺟ ﺯﺍ ،ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﻮﺌﻧﺭﻮﺑ ﻝﺎﻤﺷ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ\n«ﮎﺍﻭﺍﺭﺎﺳ ﺪﯿﻔﺳ ﯼﺎﻫﺎﺟﺍﺭ» ﻪﺑ ﻖﻠﻌﺘﻣ ﯽﺨﯾﺭﺎﺗ ﺭﻮﻃﻪﺑ ﻪﮐ ﯽﯾﺎﻫﻥﺁ\nﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯽﺷﺎﭘﻭﺮﻓ ﺎﺑ .ﺪﻧﺍﻩﺩﻮﺑ «ﯽﺌﻧﻭﺮﺑ ﯼﺎﻫﻥﺎﻄﻠﺳ» ﻭ\nﯼﺭﺍﺩﺎﻓﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﯽﺨﯾﺭﺎﺗ ﯼﺎﻫﺮﯾﺬﭘﺎﻨﻤﻟﺍﺖﺤﺗ ﻦﯾﺍ ،ﺎﯿﻧﺎﺘﯾﺮﺑ\nﺮﯿﯿﻐﺗ ﻼﻤﻋ ﺎﻫﻥﺁ ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﻪﮐ ﺪﻧﺩﺍﺩ ﺮﯿﯿﻐﺗ ﻥﺎﻤﻟﺁ ﻪﺑ ﺍﺭ ﺩﻮﺧ\nﺎﺗ ﺖﺳﺍ ﻩﺪﺷ ﻢﻫﺍﺮﻓ ﺎﻣ ﯼﺍﺮﺑ ﯽﺘﺻﺮﻓ ﻥﻮﻨﮐﺍ ﺎﻣﺍ ،ﺩﺮﮑﻧ ﯽﻧﺍﺪﻨﭼ\n.ﻢﯿﻫﺩ ﻞﮑﺷ ﺩﻮﺧ ﻊﻓﺎﻨﻣ ﯼﺎﺘﺳﺍﺭ ﺭﺩ ﺍﺭ ﻪﻘﻄﻨﻣ ﻩﺪﻨﯾﺁ"
+ annexation_events.3030.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﮎﺍﻭﺍﺭﺎﺳ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3030.b: ".ﮎﺍﻭﺍﺭﺎﺳ ﺝﺍﺭ ﯼﺎﯿﺣﺍ"
+
+ annexation_439: "ﯼﺰﮐﺮﻣ ﺪﻨﻫ ﺖﺷﻮﻧﺮﺳ"
+ annexation_439_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯼﺰﮐﺮﻣ ﺪﻨﻫ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3032.a: ".ﮓﻨﮔ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ ﻥﺩﺮﮐ ﺍﺪﺟ"
+
+ annexation_429: "ﺍﺮﺘﺷﺍﺭﺎﻫﺎﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_429_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﺌﺒﻤﺑ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3033.a: ".ﮒﺭﺰﺑ ﯼﺍﺮﺘﺷﺍﺭﺎﻫﺎﻣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3033.b: ".ﺍﺮﺘﺷﺍﺭﺎﻫﺎﻣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_428: "ﺕﺍﺮﺠﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_428_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺕﺍﺮﺠﮔ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3034.a: "ﯽﺗﺍﺮﺠﮔ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_433: "ﺎﻧﺎﺗﻮﺒﺟﺍﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_433_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺎﻧﺎﺗﻮﺒﺟﺍﺭ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3035.a: ".ﺕﻮﭙﺟﺍﺭ ﻥﻮﯿﺳﺍﺭﺪﻓ ﮏﯾ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3035.b: ".ﺏﺎﺠﻨﭘ ﻭ ﺪﻨﻫ ﻦﯿﺑ ﻥﺁ ﻢﯿﺴﻘﺗ"
+
+ annexation_440: "ﯽﻗﺮﺷ ﺏﺎﺠﻨﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_440_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻗﺮﺷ ﺏﺎﺠﻨﭘ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3036.a: ".ﻥﺎﺘﺴﯿﻟﺎﺧ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_441: "ﺮﯿﻤﺸﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_441_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺮﯿﻤﺸﮐ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3037.a: ".ﺮﯿﻤﺸﮐ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_888: "ﻢﯿﮑﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_888_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﯾﺎﺘﺳﻭﺭ ﻭ ﮏﭼﻮﮐ ﻢﯿﮑﯿﺳ\nﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ ﻪﭼ"
+ annexation_events.3038.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻢﯿﮑﯿﺳ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3038.b: ".ﻢﯿﮑﯿﺳ ﯽﻫﺎﺷﺩﺎﭘ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_432: "ﻡﺎﺳﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_432_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻡﺎﺳﺁ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.3039.a: ".ﻡﺎﺳﺁ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_430: "ﻝﺎﮕﻨﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_430_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻝﺎﮕﻨﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3040.a: ".ﮒﺭﺰﺑ ﻝﺎﮕﻨﺑ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3040.b: ".ﻝﺎﮕﻨﺑ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3040.c: ".ﺪﻨﻫ ﻭ ﻝﺎﮕﻨﺑ ﻦﯿﺑ ﻥﺁ ﻢﯿﺴﻘﺗ"
+
+ annexation_426: "ﺎﺴﯾﺭﻭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_426_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺎﺴﯾﺭﻭﺍ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3041.a: ".ﮒﺭﺰﺑ ﯼﺎﺴﯾﺭﻭﺍ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3041.b: ".ﺎﺴﯾﺭﻭﺍ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_966: "ﺮﮕﺴﯿﺗﺎﭼ ﺖﺷﻮﻧﺮﺳ"
+ annexation_966_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺮﮕﺴﯿﺗﺎﭼ ﺖﻟﺎﯾﺍ\nﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ\n.ﻢﯿﻨﮐ"
+ annexation_events.3042.a: "[raipur.GetGrantTerritoryEventOption]"
+ annexation_events.3042.b: "[central_provinces.GetGrantTerritoryEventOption]"
+
+ annexation_889: "ﻡﺎﻨﺗﺎﭘﺎﮔﺎﺴﯾﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_889_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻡﺎﻨﺗﺎﭘﺎﮔﺎﺴﯾﻭ ﯽﻠﺣﺎﺳ ﻪﮑﯾﺭﺎﺑ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_427: "ﺩﺎﺑﺁﺭﺪﯿﺣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_427_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺩﺎﺑﺁﺭﺪﯿﺣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3044.a: ".ﮒﺭﺰﺑ ﺩﺎﺑﺁﺭﺪﯿﺣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3044.b: ".ﺩﺎﺑﺁﺭﺪﯿﺣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_424: "ﺍﺭﺪﻧﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_424_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺍﺭﺪﻧﺁ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3045.a: "[kolhapur.GetGrantTerritoryEventOption]"
+ annexation_events.3045.b: "[vizagapatnam.GetGrantTerritoryEventOption]"
+
+ annexation_320: "ﯼﺭﺩﺎﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_320_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺱﺍﺭﺩﺎﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3046.a: ".ﻭﺩﺎﻧ ﺍﺪﯾﻭﺍﺭﺩ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3046.b: ".ﺱﺍﺭﺩﺎﻣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_425: "ﺭﻮﺴﯿﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_425_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺭﻮﺴﯿﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3047.a: ".ﮒﺭﺰﺑ ﺭﻮﺴﯿﻣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3047.b: ".ﺭﻮﺴﯿﻣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_891: "ﺏﺎﺠﻨﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_891_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺏﺎﺠﻨﭘ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3048.b: ".ﮒﺭﺰﺑ ﻥﺎﺘﺴﯿﻟﺎﺧ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3048.c: ".ﺏﺎﺠﻨﭘ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_444: "ﻥﺎﺘﺴﭼﻮﻠﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_444_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺎﺘﺴﭼﻮﻠﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3049.a: "[quetta.GetGrantTerritoryEventOption]"
+
+ annexation_445: "ﻪﺘﯾﻮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_445_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻪﺘﯾﻮﮐ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3050.a: "[peshawar.GetGrantTerritoryEventOption]"
+
+ annexation_442: "ﺭﻭﺎﺸﯿﭘ ﺖﺷﻮﻧﺮﺳ"
+ annexation_442_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺭﻭﺎﺸﯿﭘ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_443: "ﺪﻨﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_443_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺪﻨﺳ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.3051.a: "[gujarat.GetGrantTerritoryEventOption]"
+ annexation_events.3051.b: "[rajputana.GetGrantTerritoryEventOption]"
+
+ annexation_323: "ﻝﺎﭙﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_323_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﺎﯿﻟﺎﻤﯿﻫ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﺭﻮﻈﻨﻣ ﻪﺑ ﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﻡﺎﻘﻣ ﮏﯾ ﺩﺎﺠﯾﺍ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ .ﻢﯾﺭﺍﺩ ﻩﺪﻬﻋ ﺮﺑ ﺍﺭ ﻭﺪﻧﺎﻤﺗﺎﮐ ﺭﺩ"
+ annexation_events.3052.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﻝﺎﭙﻧ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3052.b: ".ﻩﺎﺷ ﻥﺎﻣﺩﻭﺩ ﯼﺎﯿﺣﺍ"
+ annexation_events.3052.c: ".ﺎﻧﺍﺭ ﻥﺎﻣﺩﻭﺩ ﻪﺑ ﻥﺪﯿﺸﺨﺑ ﺕﺭﺪﻗ"
+ annexation_events.3052.d: "[oudh.GetGrantTerritoryEventOption]"
+
+ annexation_324: "ﻥﺎﺗﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_324_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﺎﯿﻟﺎﻤﯿﻫ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﺭﻮﻈﻨﻣ ﻪﺑ ﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯽﯾﺍﺮﺟﺍ ﺕﺎﻣﺎﻘﻣ ﺩﺎﺠﯾﺍ\nﯼﺍﺮﺑ ﯼﺩﺪﻌﺘﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﻢﯾﺭﺍﺩ ﻩﺪﻬﻋ ﺮﺑ ﺍﺭ\n...ﻢﯾﺭﺍﺩ ﻭﺭ ﺶﯿﭘ ﺏﺎﺨﺘﻧﺍ"
+ annexation_events.3053.a: ".ﺭﺍﺩﺎﻓﻭ ﻥﺎﺗﻮﺑ ﮏﯾ ﺩﺎﺠﯾﺍ"
+
+ annexation_288: "ﻪﻣﺮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_288_desc: "ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ ﺪﻨﺘﺴﻫ ﻥﻮﮕﻧﺍﺭ ﺭﺩ ﻦﺘﻓﺭ ﻩﮊﺭ ﻝﺎﺣ ﺭﺩ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻥ\nﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ .ﻥﺍﺪﻧﺯ ﺭﺩ ﺎﯾ ﺖﺳﺍ ﺪﯿﻌﺒﺗ ﺭﺩ ﺎﯾ ﻪﻣﺮﺑ ﯼﺮﺒﻫﺭ\n؟ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ"
+ annexation_events.3054.a: ".ﯼﺍﻪﻣﺮﺑ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3054.b: ".ﮓﻧﻭﺎﺒﻧﻮﮐ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺎﯿﺣﺍ"
+
+ annexation_701: "ﻦﯿﭼﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_701_desc: "ﻦﯾﺍ ﺎﺑ .ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻼﻣﺎﮐ ﻥﻮﻨﮐﺍ ﻦﯿﭼﺎﮐ ﯽﯾﺎﺘﺳﻭﺭ ﻪﻘﻄﻨﻣ\n؟ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﺖﺨﺳﺮﺳ ﻦﯿﻣﺯﺮﺳ"
+ annexation_events.3055.a: ".ﻦﯿﭼﺎﮐ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_72: "ﻥﺎﺷ ﯼﺎﻫﻪﭙﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_72_desc: "ﻝﺎﺒﻧﺩ ﻪﺑ ﻪﮐ ﻩﺩﻮﺑ ﯽﻧﺎﺴﮐ ﻢﺸﭼ ﺭﺎﺧ ﻪﮐ ﺖﺳﺎﻫﺕﺪﻣ ﻥﺎﺷ ﯼﺎﻫﻪﭙﺗ\nﺭﺩ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﯼﻭﺮﺸﯿﭘ ﺎﺑ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺍﻩﺩﻮﺑ ﺎﻫﻥﺁ ﻝﺮﺘﻨﮐ\nﻪﺑ ﻡﺎﺠﻧﺍﺮﺳ ﻥﺎﺷ ﻖﻃﺎﻨﻣ ﻪﮐ ﺖﺳﺍ ﻦﺷﻭﺭ ،ﻥﺎﺸﯾﺎﻫﮎﺮﻬﺷ ﻭ ﺎﻫﺮﻬﺷ\nﻩﺪﻣﺁ ﺖﺳﺩ ﻪﺑ ﻩﺯﺎﺗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ .ﺪﻧﺍﻩﺪﺷ ﺭﺎﻬﻣ ﻞﻣﺎﮐ ﺭﻮﻃ\n؟ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ"
+ annexation_events.3056.a: ".ﻥﺎﺷ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3056.b: "[shan.GetGrantTerritoryEventOption]"
+ annexation_events.3056.c: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [siam.GetNonIdeologyNameDef] ﻭ [burma.GetNonIdeologyNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+
+ annexation_422: "ﻥﻼﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_422_desc: "ﻮﺒﻤﻠﮐ ﺖﺨﺘﯾﺎﭘ ﻭ ﻩﺪﻧﺍﺭ ﻥﻭﺮﯿﺑ ﻥﻼﯿﺳ ﻩﺮﯾﺰﺟ ﺯﺍ ﺍﺭ ﺎﻫﯽﻧﺎﻤﻟﺁ ﺎﻣ\nﻦﯾﺍ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ ﺎﻣﺍ .ﻢﯾﺍﻩﺩﺮﮐ ﻦﻣﺍ ﺍﺭ\n.ﻢﯿﻨﮐ ﻪﭼ ﯼﺩﺮﺒﻫﺍﺭ ﻩﺮﯾﺰﺟ"
+ annexation_events.3057.a: ".ﻥﻼﯿﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_285: "[annexation_australia_title]"
+ annexation_285_desc: "[annexation_australia_description]"
+
+ annexation_australia_australasia: "ﯼﺰﻟﺍﺮﺘﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_australia_australia: "ﺎﯿﻟﺍﺮﺘﺳﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_australia_entente_desc: ".ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ ﻭ ﻩﺩﺭﻮﺧ ﺖﺴﮑﺷ ﯼﺰﻟﺍﺮﺘﺳﺍ ﺖﻟﻭﺩ\nﻥﺁ ﻝﻼﻘﺘﺳﺍ ﺎﯾﺁ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ ﺩﺭﺍﺩ ﺭﺍﺮﻗ ﺎﻣ ﺮﺑﺍﺮﺑ ﺭﺩ ﻪﮐ ﯽﺸﺳﺮﭘ\nﺕﻼﯾﺎﻤﺗ ﻢﻏﺮﯿﻠﻋ — «ﯼﺰﻟﺍﺮﺘﺳﺍ ﺭﺍﺩﺎﻓﻭ ﺩﺭﺎﮔ» ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺍﺭ\nﺍﺭ ﻢﻈﻧ ﺪﻨﻧﺍﻮﺘﺑ ﻪﮐ ﻢﯿﺷﺎﺑ ﺭﺍﻭﺪﯿﻣﺍ ﻭ ﻢﯿﻨﮐ ﺎﯿﺣﺍ — ﻥﺎﺷﯽﻃﺍﺮﻓﺍ\nﺍﺭ ﯼﺭﺍﺮﻄﺿﺍ ﯼﺎﻫﻞﮑﺗﻭﺮﭘ ﺮﮕﯾﺩ ﺭﺎﺑ ﺪﯾﺎﺑ ﻪﮑﻨﯾﺍ ﺎﯾ ،ﺪﻨﻨﮐ ﻆﻔﺣ\nﻢﯿﻘﺘﺴﻣ ﺖﻣﻮﮑﺣ ،ﺩﻮﺧ ﻞﮐ ﺭﺍﺪﻧﺎﻣﺮﻓ ﻖﯾﺮﻃ ﺯﺍ ﻭ ﻪﺘﺷﺍﺬﮔ ﺍﺮﺟﺍ ﻪﺑ\n.ﻢﯾﺯﺎﺳ ﺭﺍﺮﻗﺮﺑ ﺍﺭ"
+ annexation_australia_australasia_desc: "ﻡﺎﺠﻧﺍﺮﺳ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ،ﯼﺰﻟﺍﺮﺘﺳﺍ ﺩﻮﺴﻤﻫ ﻪﯿﻠﻋ ﺖﺨﺳ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﯼﺰﻟﺍﺮﺘﺳﺍ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﺎﺑ ﻭ ﺪﻧﺪﯿﺳﺭ ﺍﺮﺒﻧﺎﮐ ﻪﺑ\n.ﻢﯿﻨﮐ ﻩﺭﺍﺩﺍ ﺍﺭ ﻥﺁ ﻢﯿﻫﺍﻮﺧﯽﻣ ﻪﻧﻮﮕﭼ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+ annexation_australia_australia_desc: "ﻪﺑ ﻡﺎﺠﻧﺍﺮﺳ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ،ﺎﯿﻟﺍﺮﺘﺳﺍ ﻪﯿﻠﻋ ﺖﺨﺳ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺎﯿﻟﺍﺮﺘﺳﺍ ﻥﺪﺷ ﻢﯿﻠﺴﺗ ﺎﺑ ﻭ ﺪﻧﺪﯿﺳﺭ ﺍﺮﺒﻧﺎﮐ\n.ﻢﯿﻨﮐ ﻩﺭﺍﺩﺍ ﺍﺭ ﻥﺁ ﻢﯿﻫﺍﻮﺧﯽﻣ ﻪﻧﻮﮕﭼ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.3058.a: ".[annexation_australia_release_option] ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3058.b: ".ﺪﻨﻠﯾﺯﻮﯿﻧ ﻭ ﺎﯿﻟﺍﺮﺘﺳﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3058.c: ".ﺎﻫﻥﺁ ﻪﺑ ﻡﺍﺭﺁ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﺩﻮﺧ ﻪﻘﻄﻨﻣ ﻩﺭﺍﺩﺍ ﯼﺭﺍﺬﮔﺍﻭ ﻭ ﯼﺰﻟﺍﺮﺘﺳﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.3058.d: ".ﺩﺭﺍﺩ ﺍﺭ ﻢﻈﻧ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯽﯾﺎﻧﺍﻮﺗ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﺩﺭﺎﮔ"
+ annexation_events.3058.e: ".ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺖﻣﻮﮑﺣ ﺎﻣ ﻡﺎﻧ ﻪﺑ ﻞﮐ ﺭﺍﺪﻧﺎﻣﺮﻓ"
+
+ annexation_284: "ﺪﻨﻠﯾﺯﻮﯿﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_284_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺪﻨﻠﯾﺯﻮﯿﻧ ﺮﯾﺍﺰﺟ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﺎﻣ"
+ annexation_events.3060.a: ".ﺪﻨﻠﯾﺯﻮﯿﻧ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_629: "ﯽﯾﺍﻭﺎﻫ ﺖﺷﻮﻧﺮﺳ"
+ annexation_629_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﯾﺍﻭﺎﻫ ﺮﯾﺍﺰﺟ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﺎﻣ"
+ annexation_events.3061.a: ".ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻥﺍﻮﻨﻋ ﻪﺑ ﯽﯾﺍﻭﺎﻫ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.3061.b: ".ﯽﯾﺍﻭﺎﻫ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺎﯿﺣﺍ"
+
+ annexation_826: "[826.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_826_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [826.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3062.a: "[vietnam.GetGrantTerritoryEventOption]"
+
+ annexation_831: "[831.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_831_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [831.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_749: "[749.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_749_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [749.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+ annexation_882: "[882.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_882_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [882.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3065.a: "[laos.GetGrantTerritoryEventOption]"
+
+ annexation_825: "[825.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_825_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [825.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3066.a: "[siam_isan.GetGrantTerritoryEventOption]"
+ annexation_events.3066.b: "[siam_rayong.GetGrantTerritoryEventOption]"
+
+ annexation_northern_malaya: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_northern_malaya_desc: "ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺎﯾﻻﺎﻣ ﻩﺮﯾﺰﺟﻪﺒﺷ ﯽﻟﺎﻤﺷ ﯼﺎﻫﺶﺨﺑ ﺭﺩ [FROM.FROM.GetName] ﻭﺮﻤﻠﻗ\nﻪﮐ ﻪﻘﻄﻨﻣ ﻦﯾﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ\n،ﻩﺩﻮﺑ ﻡﺎﯿﺳ ﻭ ﯽﯾﻻﺎﻣ ﯼﺎﻫﻦﯿﺸﻧﻥﺎﻄﻠﺳ ﻥﺎﯿﻣ ﻑﻼﺘﺧﺍ ﻪﯾﺎﻣ ﺎﻫﺕﺪﻣ\nﻥﺁ ﻩﺭﺎﺑﺭﺩ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ ﺎﻬﻨﺗ ﻪﮐ ﺖﺳﺍ ﯼﺰﯿﭼ ﺵﺍﻩﺪﻨﯾﺁ ﻥﻮﻨﮐﺍ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+ annexation_751: "$annexation_northern_malaya$"
+ annexation_751_desc: "$annexation_northern_malaya_desc$"
+ annexation_830: "$annexation_northern_malaya$"
+ annexation_830_desc: "$annexation_northern_malaya_desc$"
+ annexation_999: "$annexation_northern_malaya$"
+ annexation_999_desc: "$annexation_northern_malaya_desc$"
+
+ annexation_336: "ﺭﻮﭘﺎﮕﻨﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_336_desc: "ﺖﺨﺘﯾﺎﭘ ﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻦﯿﺸﯿﭘ ﯼﻻﺎﮐ ﺭﺎﺒﻧﺍ ،ﺭﻮﭘﺎﮕﻨﺳ ﮒﺭﺰﺑ ﺮﻬﺷ\nﻩﺪﻣﺁﺭﺩ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻝﺮﺘﻨﮐ ﻪﺑ ،ﻥﺎﻤﻟﺁ ﯽﻗﺮﺷ ﯼﺎﻫﻭﺮﻤﻠﻗ ﯼﺭﺍﺩﺍ\nﺯﺍ ﯽﮐﺪﻧﺍ ﺖﯿﻌﻤﺟ ﺎﯿﻧﺎﺘﯾﺮﺑ ﺖﻣﻮﮑﺣ ﺯﺍ ﺶﯿﭘ ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ .ﺖﺳﺍ\nﺖﯿﻌﻤﺟ ﻪﮐ ﺪﯿﯾﺎﭙﻧ ﯼﺮﯾﺩ ،ﺪﻨﺘﺷﺍﺩ ﺖﻧﻮﮑﺳ ﻥﺁ ﺭﺩ ﯽﻣﻮﺑ ﯼﺎﻫﯽﯾﻻﺎﻣ\nﻥﺍﺮﺟﺎﻬﻣ ﺯﺍ ﻥﺁ ﺖﯿﻌﻤﺟ ﺮﺘﺸﯿﺑ ﻥﻮﻨﮐﺍ ﻭ ﺩﺮﮐ ﺪﺷﺭ ﺖﻋﺮﺳ ﻪﺑ ﻥﺁ\nﺭﺩ ﻥﺁ ﺪﻨﻤﺷﺯﺭﺍ ﺖﯿﻌﻗﻮﻣ .ﺪﻧﺍﻪﺘﻓﺮﮔﻞﺴﻧ ﻩﺮﯾﺰﺟ ﻦﯾﺍ ﻪﺑ ﯽﻨﯿﭼ\n«ﻕﺮﺷ ﻕﺭﺎﻄﻟﺍﻞﺒﺟ» ﺐﻘﻟ ﻥﺁ ﻪﺑ ﻪﮐ ﻩﺪﺷ ﺚﻋﺎﺑ ﺭﻮﭘﺎﮕﻨﺳ ﻪﮕﻨﺗ\nﺪﯾﺎﺑ ،ﺮﻬﺷﺖﻟﻭﺩ ﻦﯾﺍ ﻩﺪﻨﯾﺁ ﻩﺭﺎﺑﺭﺩ ﯼﺮﯿﮔﻢﯿﻤﺼﺗ ﻡﺎﮕﻨﻫ ﻭ ﺪﻨﻫﺪﺑ\n.ﺖﺷﺍﺩ ﺮﻈﻧ ﺪﻣ ﺍﺭ ﺵﺯﺭﺍ ﻦﯾﺍ"
+
+ annexation_721: "[721.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_721_desc: "ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [721.GetName] ﯽﻟﺎﻐﺗﺮﭘ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ\nﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ"
+
+ annexation_858: "[858.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_858_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [858.GetName] ﯼﺯﺮﻣ ﻪﻘﻄﻨﻣ\nﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ\n.ﻢﯿﻨﮐ"
+
+ annexation_pacific_islands: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_pacific_islands_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_633: "$annexation_pacific_islands$"
+ annexation_633_desc: "$annexation_pacific_islands_desc$"
+ annexation_634: "$annexation_pacific_islands$"
+ annexation_634_desc: "$annexation_pacific_islands_desc$"
+ annexation_635: "$annexation_pacific_islands$"
+ annexation_635_desc: "$annexation_pacific_islands_desc$"
+ annexation_636: "$annexation_pacific_islands$"
+ annexation_636_desc: "$annexation_pacific_islands_desc$"
+ annexation_638: "$annexation_pacific_islands$"
+ annexation_638_desc: "$annexation_pacific_islands_desc$"
+ annexation_639: "$annexation_pacific_islands$"
+ annexation_639_desc: "$annexation_pacific_islands_desc$"
+ annexation_641: "$annexation_pacific_islands$"
+ annexation_641_desc: "$annexation_pacific_islands_desc$"
+ annexation_643: "$annexation_pacific_islands$"
+ annexation_643_desc: "$annexation_pacific_islands_desc$"
+ annexation_646: "$annexation_pacific_islands$"
+ annexation_646_desc: "$annexation_pacific_islands_desc$"
+ annexation_647: "$annexation_pacific_islands$"
+ annexation_647_desc: "$annexation_pacific_islands_desc$"
+ annexation_684: "$annexation_pacific_islands$"
+ annexation_684_desc: "$annexation_pacific_islands_desc$"
+ annexation_725: "$annexation_pacific_islands$"
+ annexation_725_desc: "$annexation_pacific_islands_desc$"
+ annexation_726: "$annexation_pacific_islands$"
+ annexation_726_desc: "$annexation_pacific_islands_desc$"
+ annexation_734: "$annexation_pacific_islands$"
+ annexation_734_desc: "$annexation_pacific_islands_desc$"
+ annexation_941: "$annexation_pacific_islands$"
+ annexation_941_desc: "$annexation_pacific_islands_desc$"
+
+ annexation_733: "ﺭﺎﺑﻮﮑﯿﻧ ﻭ ﻥﺎﻣﺍﺪﻧﺁ ﺮﯾﺍﺰﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_733_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺭﺎﺑﻮﮑﯿﻧ ﻭ ﻥﺎﻣﺍﺪﻧﺁ ﺮﯾﺍﺰﺠﻟﺍﻊﻤﺠﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_897: "[897.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_897_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [897.GetName] ﯼﺯﺮﻣ ﻪﻘﻄﻨﻣ\nﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ\n.ﻢﯿﻨﮐ"
+
+ annexation_legation_ports: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_legation_ports_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_326: "$annexation_legation_ports$"
+ annexation_326_desc: "$annexation_legation_ports_desc$"
+ annexation_592: "$annexation_legation_ports$"
+ annexation_592_desc: "$annexation_legation_ports_desc$"
+ annexation_609: "$annexation_legation_ports$"
+ annexation_609_desc: "$annexation_legation_ports_desc$"
+ annexation_728: "$annexation_legation_ports$"
+ annexation_728_desc: "$annexation_legation_ports_desc$"
+ annexation_729: "$annexation_legation_ports$"
+ annexation_729_desc: "$annexation_legation_ports_desc$"
+ annexation_744: "$annexation_legation_ports$"
+ annexation_744_desc: "$annexation_legation_ports_desc$"
+ annexation_745: "$annexation_legation_ports$"
+ annexation_745_desc: "$annexation_legation_ports_desc$"
+ annexation_746: "$annexation_legation_ports$"
+ annexation_746_desc: "$annexation_legation_ports_desc$"
+ annexation_747: "$annexation_legation_ports$"
+ annexation_747_desc: "$annexation_legation_ports_desc$"
+ annexation_801: "$annexation_legation_ports$"
+ annexation_801_desc: "$annexation_legation_ports_desc$"
+ annexation_802: "$annexation_legation_ports$"
+ annexation_802_desc: "$annexation_legation_ports_desc$"
+ annexation_803: "$annexation_legation_ports$"
+ annexation_803_desc: "$annexation_legation_ports_desc$"
+ annexation_996: "$annexation_legation_ports$"
+ annexation_996_desc: "$annexation_legation_ports_desc$"
+ annexation_1075: "$annexation_legation_ports$"
+ annexation_1075_desc: "$annexation_legation_ports_desc$"
+
+ annexation_inner_mongolia: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_inner_mongolia_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_348: "$annexation_inner_mongolia$"
+ annexation_348_desc: "$annexation_inner_mongolia_desc$"
+ annexation_612: "$annexation_inner_mongolia$"
+ annexation_612_desc: "$annexation_inner_mongolia_desc$"
+ annexation_616: "$annexation_inner_mongolia$"
+ annexation_616_desc: "$annexation_inner_mongolia_desc$"
+ annexation_621: "$annexation_inner_mongolia$"
+ annexation_621_desc: "$annexation_inner_mongolia_desc$"
+
+ annexation_tibetan_borderlands: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_tibetan_borderlands_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_353: "$annexation_tibetan_borderlands$"
+ annexation_353_desc: "$annexation_tibetan_borderlands_desc$"
+ annexation_601: "$annexation_tibetan_borderlands$"
+ annexation_601_desc: "$annexation_tibetan_borderlands_desc$"
+ annexation_604: "$annexation_tibetan_borderlands$"
+ annexation_604_desc: "$annexation_tibetan_borderlands_desc$"
+
+ annexation_867: "ﺭﻮﮑﻧﺍﻭﺍﺮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_867_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺭﻮﮑﻧﺍﻭﺍﺮﺗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3077.a: ".ﺭﻮﮑﻧﺍﻭﺍﺮﺗ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_indian_treaty_ports: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_indian_treaty_ports_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName] ﻭﺮﻤﻠﻗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.3078.a: "[india_splinter.GetGrantTerritoryEventOption]"
+ annexation_321: "$annexation_indian_treaty_ports$"
+ annexation_321_desc: "$annexation_indian_treaty_ports_desc$"
+ annexation_818: "$annexation_indian_treaty_ports$"
+ annexation_818_desc: "$annexation_indian_treaty_ports_desc$"
+
+ annexation_814: "[814.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_814_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [814.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.3079.a: "[delhi.GetGrantTerritoryEventOption]"
+ annexation_events.3079.b: "[simla.GetGrantTerritoryEventOption]"
+
+ annexation_887: "[887.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_887_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [887.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+
+ annexation_1111: "[1111.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1111_desc: "ﯽﻨﻌﯾ ،1910 ﻪﻫﺩ ﺭﺩ ﻮﺋﺎﻤﯿﭙﻫ/ﺎﻤﻧﺎﯿﭘ ﻪﺛﺩﺎﺣ ﻥﺎﻣﺯ ﺎﺗ ﺮﺗﺶﯿﭘ [1111.GetName]\nﺎﯿﻧﺎﺘﯾﺮﺑ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﯼﺭﺍﺩﺎﻓﻭ ﯽﺳﻮﺗ ﯽﻠﺤﻣ ﻥﺍﺮﺒﻫﺭ ﻪﮐ ﯽﻧﺎﻣﺯ\n،ﺪﻧﺪﺷ ﻞﯾﺪﺒﺗ ﻪﻣﺮﺑ ﺯﺍ ﯽﺸﺨﺑ ﻪﺑ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ ﻭ ﺪﻧﺩﺍﺩ ﺮﯿﯿﻐﺗ\nﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻪﮐ ﻥﻮﻨﮐﺍ .ﺪﺷﯽﻣ ﻩﺭﺍﺩﺍ ﮓﻨﯿﭼ ﻦﯿﭼ ﻂﺳﻮﺗ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ"
+
+ annexation_1042: "[1042.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1042_desc: "ﺭﺩ ،ﮓﻨﭽﺗﺎﺗ ﯼﺯﺮﻣ ﺮﺑﺍﺮﺑﺎﻧ ﻪﻣﺎﻧﺪﻬﻋ ﯼﺎﻀﻣﺍ ﺎﺑ 1864 ﻝﺎﺳ ﺯﺍ [1042.GetName]\nﻦﯾﺍ .ﺪﺷﯽﻣ ﻩﺭﺍﺩﺍ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﻦﯿﭼ ،ﻪﯿﺳﻭﺭ ﻥﺎﯿﻣ ﯼﺍﻪﺸﻗﺎﻨﻣ\nﻭ ﺮﯿﻣﺎﭘ ﯼﺎﻫﻩﻮﮐ ﺎﺗ ﺍﺭ ﻦﯿﭼ ﻭ ﻪﯿﺳﻭﺭ ﻦﯿﺑ ﺯﺮﻣ ﻪﮐ ﻪﻣﺎﻧﺪﻬﻋ\nﻭ ﺩﺮﮑﻧ ﺺﺨﺸﻣ ﺍﺭ ﻥﺎﺸﺧﺪﺑ ﺯﺮﻣ ،ﺩﺮﮐﯽﻣ ﻦﯿﯿﻌﺗ ﺪﻨﺠﺧ ﻪﺑ ﺩﻭﺪﺤﻣ\nﻪﻣﺎﻧﺪﻬﻋ ﯽﻨﻌﯾ ﯼﺮﮕﯾﺩ ﺮﺑﺍﺮﺑﺎﻧ ﻪﻣﺎﻧﺪﻬﻋ ﯼﺎﻀﻣﺍ ﺎﺑ ﺮﻣﺍ ﻦﯾﺍ\nﺮﺑ» ﻦﯿﭼ ﻭ ﻪﯿﺳﻭﺭ ﺯﺮﻣ ﺖﺷﺍﺩﯽﻣ ﺭﺮﻘﻣ ﻪﮐ ﻦﯿﭼ ﻭ ﻪﯿﺳﻭﺭ ﯽﻠﯾﺍ\n.ﺪﺷ ﺮﺗﻩﺪﯿﭽﯿﭘ «ﺪﺷ ﺪﻫﺍﻮﺧ ﻦﯿﯿﻌﺗ ﺭﻮﺸﮐ ﻭﺩ ﺩﻮﺟﻮﻣ ﯼﺎﻫﺯﺮﻣ ﺱﺎﺳﺍ\n\nﻩﺪﻫﺎﻌﻣ ﻭ ﯼﺯﺮﻣ ﯼﺭﺍﺩﺮﺑﻪﻘﻧ ﮏﯾ ،1884 ﻝﺎﺳ ﺭﺩ ﻦﯾﺍ ﺮﺑ ﻩﻭﻼﻋ\n،ﻦﯿﭼ ﻭ ﻪﯿﺳﻭﺭ ﺮﻐﺷﺎﮐ ﯼﺯﺮﻣ ﻪﻣﺎﻧﺪﻬﻋ ﻡﺎﻧ ﻪﺑ ﯼﺮﮕﯾﺩ ﺮﺑﺍﺮﺑﺎﻧ\nﯼﺭﻮﺗﺍﺮﭙﻣﺍ .ﺩﺮﮐ ﻪﻓﺎﺿﺍ ﺯﺮﻣ ﻪﺑ ﺍﺭ ﻑﻼﺘﺧﺍ ﺩﺭﻮﻣ ﻪﻘﻄﻨﻣ ﮏﯾ ﺎﻓﺮﺻ\nﻭ ﺩﺮﮐ ﻡﺍﺰﻋﺍ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻪﺑ ﺍﺭ ﯽﻧﺍﺯﺎﺑﺮﺳ 1891 ﻝﺎﺳ ﺭﺩ ﻪﯿﺳﻭﺭ\nﺩﻮﺟﻭ ﺎﺑ ،1895 ﻝﺎﺳ ﺭﺩ .ﺪﺷ ﻦﯿﭼ ﻭﺮﻤﻠﻗ ﺩﺭﺍﻭ 1892 ﻝﺎﺳ ﺭﺩ ﺲﭙﺳ\nﻦﯿﺑ ﺍﺭ ﺮﯿﻣﺎﭘ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻭ ﻪﯿﺳﻭﺭ ،ﮓﻨﯿﭼ ﮏﯿﺗﺎﻤﻠﭙﯾﺩ ﺕﺎﺿﺍﺮﺘﻋﺍ\n.ﺪﻧﺩﺮﮐ ﻢﯿﺴﻘﺗ ﺩﻮﺧ\n\nﺭﻮﻃ ﻪﺑ ﻪﮐ ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﺰﯿﻧ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯼﺎﻋﺩﺍ ،ﻦﯾﺍ ﺮﺑ ﻩﻭﻼﻋ\nﺢﺘﻓ ﺯﺍ ﺲﭘ .ﺖﺳﺍ ﻩﺩﺮﮐ ﻝﺮﺘﻨﮐ ﺍﺭ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺎﻫﻥﺮﻗ ﯽﺨﯾﺭﺎﺗ\nﺭﻮﻃ ﻪﺑ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﻭ ﻪﯿﺳﻭﺭ ﻦﯿﺑ ﺯﺮﻣ ،ﻪﯿﺳﻭﺭ ﻂﺳﻮﺗ ﻥﺎﺘﺴﮐﺮﺗ\nﻥﻮﯿﺴﯿﻤﮐ ﻞﯿﮑﺸﺗ ﺎﺑ ﻪﯿﺳﻭﺭ ﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ .ﺩﻮﺑ ﻩﺪﺷ ﻒﯾﺮﻌﺗ ﻢﻬﺒﻣ\nﺍﺭ ﻪﻠﺌﺴﻣ ﻦﯾﺍ ﺪﻧﺩﻮﺑ ﺭﺍﻭﺪﯿﻣﺍ 1884 ﻝﺎﺳ ﺭﺩ ﻥﺎﺘﺴﻧﺎﻐﻓﺍ ﯼﺯﺮﻣ\nﻪﺑ ﺪﻧﺍﻮﺘﺑ ﻥﻮﯿﺴﯿﻤﮐ ﻪﮑﻨﯾﺍ ﺯﺍ ﺶﯿﭘ ﺎﻣﺍ ،ﺪﻨﻨﮐ ﻞﺼﻓ ﻭ ﻞﺣ\nﺪﺣ ﺎﺗ ﺯﺮﻣ ﻥﺩﺍﺩ ﻞﻫ ﯼﺍﺮﺑ ﺍﺭ ﯽﻤﺟﺎﻬﺗ ﻪﯿﺳﻭﺭ ،ﺪﺳﺮﺑ ﯽﻘﻓﺍﻮﺗ\n؛ﺪﺷ ﻩﺩﺞﻨﭘ ﻪﺛﺩﺎﺣ ﻪﺑ ﺮﺠﻨﻣ ﻪﮐ ﺩﺮﮐ ﺯﺎﻏﺁ ﺏﻮﻨﺟ ﺖﻤﺳ ﻪﺑ ﻥﺎﮑﻣﺍ\nﻪﺑ ﮓﻨﺟ ﻭﺩﻦﯿﺑ ﻥﺍﺭﻭﺩ ﺎﺗ ﺪﻌﺑ ﻪﺑ ﻥﺎﻣﺯ ﻥﺁ ﺯﺍ ﻪﮐ ﯼﺍﻪﻠﺌﺴﻣ\nﯼﺎﻫﻑﺮﻃ ﺩﻮﺟﻭ ﺎﺑ .ﺪﺷ ﻞﯾﺪﺒﺗ ﻡﻭﺍﺪﻣ ﻪﺸﻗﺎﻨﻣ ﯼﺍﺮﺑ ﯼﺍﻪﻄﻘﻧ ﻥﺍﻮﻨﻋ\nﻩﺪﻬﻋ ﻪﺑ ﻥﻮﻨﮐﺍ ،ﺪﻨﻨﮐﯽﻣ ﺡﺮﻄﻣ ﯽﯾﺎﻫﺎﻋﺩﺍ ﮏﯾ ﺮﻫ ﻪﮐ ﯼﺩﺪﻌﺘﻣ\n.ﻢﯿﻨﮐ ﻦﯿﯿﻌﺗ ﺍﺭ ﻥﺁ ﻩﺪﻨﯾﺁ ﻪﮐ ﺖﺳﺎﻣ"
+
+ annexation_555: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_555_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+
+ annexation_583: "ﯼﺮﺘﺴﮐﺎﺧ ﻩﻮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_583_desc: "ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺎﺘﺴﻗﺍﺰﻗ ﻭ ﯼﺮﺒﯿﺳ ﻦﯿﺑ «ﯼﺮﺘﺴﮐﺎﺧ ﻩﻮﮔ»\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_1034: "ﺭﺎﺑﻻﺎﻣ ﻞﺣﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1034_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺭﺎﺑﻻﺎﻣ ﻞﺣﺎﺳ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+
+### Middle East Events ###
+
+ annexation_554: "ﻡﺎﺷ ﺖﺷﻮﻧﺮﺳ"
+ annexation_554_desc: "ﯽﻧﺎﺘﺳﺎﺑ ﻭ ﮒﺭﺰﺑ ﺮﻬﺷ ﻪﻠﻤﺟ ﺯﺍ ،ﻡﺎﺷ ﺪﻨﻤﺗﻭﺮﺛ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﻣ\nﺪﯾﺎﺑ ﻪﭼ ﯽﻧﺎﻤﺜﻋ ﻦﻬﮐ ﯼﺎﻫﺖﯾﻻﻭ ﻦﯾﺍ ﺎﺑ .ﻢﯾﺍﻩﺩﺮﮐ ﺢﺘﻓ ﺍﺭ ﻖﺸﻣﺩ\n؟ﻢﯿﻨﮑﺑ"
+ annexation_events.4000.a: ".ﻪﯾﺭﻮﺳ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_553: "ﻥﺎﻨﺒﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_553_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﺕﻭﺮﯿﺑ ﺮﻬﺷ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.4001.a: ".ﻥﺎﻨﺒﻟ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_49: "ﯽﻟﻮﺗﺎﻧﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_49_desc: "ﺩﺮﻣ» ﻡﺎﺠﻧﺍﺮﺳ ﻭ ﻩﺩﺮﮐ ﺩﻮﺑﺎﻧ ﺍﺭ ﻪﯿﮐﺮﺗ ﺖﻟﻭﺩ ﯼﺎﯾﺎﻘﺑ ﻦﯾﺮﺧﺁ ﺎﻣ\nﺭﺩ ﻥﻮﻨﮐﺍ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ .ﻢﯾﺩﺮﭙﺳ ﺭﻮﮔ ﻪﺑ ﺍﺭ «ﺎﭘﻭﺭﺍ ﺭﺎﻤﯿﺑ\nﺎﺗ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ ﺎﻣ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﺪﻨﻧﺯﯽﻣ ﺖﺸﮔ ﺍﺭﺎﮑﻧﺁ ﯼﺎﻫﻥﺎﺑﺎﯿﺧ\nﺹﻮﺼﺧ ﺭﺩ ﯽﻤﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﻢﯿﻧﺎﻤﺑ ﯽﻗﺎﺑ ﺮﮕﻟﺎﻐﺷﺍ ﻥﺍﻮﻨﻋ ﻪﺑ ﺪﺑﺍ\n.ﺩﻮﺷ ﺫﺎﺨﺗﺍ ﻪﯿﮐﺮﺗ ﻡﺩﺮﻣ ﻩﺪﻨﯾﺁ ﺖﻣﻮﮑﺣ"
+ annexation_events.4002.a: "!ﺪﯿﻫﺪﺑ ﺍﺭ ﯽﮐﺮﺗ ﺪﯾﺪﺟ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﻞﯿﮑﺸﺗ ﻩﺯﺎﺟﺍ"
+ annexation_events.4002.b: ".ﯽﻧﺎﻤﺜﻋ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯼﺎﯿﺣﺍ"
+
+ annexation_340: "ﻩﮊﺍ ﻞﺣﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_340_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻩﮊﺍ ﻞﺣﺎﺳ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.4003.a: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [greece.GetNameDef] ﻭ [turkey.GetNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+
+ annexation_446: "ﺮﺼﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_446_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻞﯿﻧ ﻩﺭﺩ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ"
+ annexation_events.4004.a: "!ﯼﺮﺼﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.4004.b: ".ﺖﻨﻄﻠﺳ ﺖﺨﺗ ﻪﺑ ﺮﺼﻣ ﯽﻫﺎﺷﺩﺎﭘ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_753: "ﺰﺋﻮﺳ ﻝﺎﻧﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_753_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﺪﻨﻫ ﺱﻮﻧﺎﯿﻗﺍ ﻩﺯﺍﻭﺭﺩ ،ﺰﺋﻮﺳ ﯽﺗﺎﯿﺣ ﻩﺎﮔﺭﺬﮔ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺖﺳﺎﻣ"
+ annexation_events.4005.a: "ﻝﺎﻧﺎﮐ ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ ﻪﻘﻄﻨﻣ ﮏﯾ ﯽﯾﺎﭘﺮﺑ"
+
+ annexation_453: "ﺎﻨﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_453_desc: "ﺍﺮﻫﺎﻇ ﯽﺳﻮﻣ ،ﯽﻤﯿﻫﺍﺮﺑﺍ ﺖﻨﺳ ﺱﺎﺳﺍ ﺮﺑ ﻪﮐ ﯽﯾﺎﺟ ،ﺎﻨﯿﺳ ﻩﺮﯾﺰﺟﻪﺒﺷ\nﻊﻗﺍﻭ ﺰﺋﻮﺳ ﯽﺗﺎﯿﺣ ﻝﺎﻧﺎﮐ ﻪﺒﻟ ﺭﺩ ،ﺩﺮﮐ ﺭﺍﺪﯾﺩ ﺪﻧﻭﺍﺪﺧ ﺩﻮﺧ ﺎﺑ\nﻩﺮﯾﺰﺟﻪﺒﺷ ﻦﯾﺍ ﻪﮐ ﻥﻮﻨﮐﺍ .ﺩﺭﺍﺩ ﯽﻤﻬﻣ ﯼﺩﺮﺒﻫﺍﺭ ﺖﯿﻌﻗﻮﻣ ﻭ ﻩﺪﺷ\n؟ﺩﺮﮐ ﻥﺁ ﺎﺑ ﺪﯾﺎﺑ ﻪﭼ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ"
+
+ annexation_451: "[annexation_libya_title]"
+ annexation_451_desc: "[annexation_libya_description]"
+ annexation_libya_libya: "ﯽﺒﯿﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_libya_libya_desc: "،ﺪﻧﺩﺍﺩ ﻥﺎﺸﻧ ﺩﻮﺧ ﺯﺍ ﯼﺍﻪﻧﺍﺪﻨﻣﻭﺮﺑﺁ ﺖﻣﻭﺎﻘﻣ ﺎﻫﯽﯾﺎﯿﺒﯿﻟ ﻪﭼﺮﮔﺍ\nﺭﺍﺩﺍﻭ ﺍﺭ ﺎﻫﻥﺁ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ ﻢﺟﺎﻬﺗ ﮏﯾ ﺎﻣ ﺎﻣﺍ\nﺎﺑ ﺎﻣﺍ ،ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺲﻠﺑﺍﺮﻃ .ﻢﯾﺩﺮﮐ ﻢﯿﻠﺴﺗ ﻪﺑ\nﺪﯾﺎﺑ ﻪﭼ ﻥﺍﺰﻓ ﻭ ﺲﻠﺑﺍﺮﻃ ،ﻪﻗﺮﺑ ﯽﻨﻌﯾ ﯽﻧﺎﻤﺜﻋ ﻦﻬﮐ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ\n؟ﻢﯿﻨﮑﺑ"
+ annexation_libya_cyrenaica: "ﻪﻗﺮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_libya_cyrenaica_desc: "ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻪﻗﺮﺑ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.4007.a: "!ﻪﻗﺮﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.4007.b: "!ﺪﺤﺘﻣ ﯽﺒﯿﻟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.4007.c: "!ﺲﻠﺑﺍﺮﻃ ﻭ ﻪﻗﺮﺑ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_448: "ﺲﻠﺑﺍﺮﻃ ﺖﺷﻮﻧﺮﺳ"
+ annexation_448_desc: "ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺲﻠﺑﺍﺮﻃ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.4008.a: ".ﺲﻠﺑﺍﺮﻃ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_231: "ﻥﺎﺘﺴﺟﺮﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_231_desc: "ﺎﺑ ﻥﻮﻨﮐﺍ ﻭ ﺪﻧﺍﻩﺩﺍﺩ ﺖﺴﮑﺷ ﺍﺭ ﻥﺎﺘﺴﺟﺮﮔ ﻢﯾﮊﺭ ﺎﻣ ﺢﻠﺴﻣ ﯼﺎﻫﻭﺮﯿﻧ\nﯼﺰﯿﭼ ﺎﻬﻨﺗ ﻥﻮﻨﮐﺍ .ﺪﻧﻭﺭﯽﻣ ﻩﮊﺭ ﺲﯿﻠﻔﺗ ﯼﺎﻫﻥﺎﺑﺎﯿﺧ ﺭﺩ ﯼﺯﻭﺮﯿﭘ\n...ﺖﺳﺍ ﻥﺎﺘﺴﺟﺮﮔ ﻭﺮﻤﻠﻗ ﺖﯿﻌﺿﻭ ﻦﯿﯿﻌﺗ ،ﻩﺪﻧﺎﻣ ﯽﻗﺎﺑ ﻪﮐ"
+ annexation_events.4009.a: ".ﺪﺤﺘﻣ ﺯﺎﻘﻔﻗ ﮏﯾ ﺩﺎﺠﯾﺍ"
+ annexation_events.4009.b: ".ﻥﺎﺘﺴﺟﺮﮔ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺎﯿﺣﺍ"
+ annexation_events.4009.c: ".ﻥﺎﺘﺴﺟﺮﮔ ﯼﺭﻮﻬﻤﺟ ﯼﺎﯿﺣﺍ"
+
+ annexation_229: "ﻥﺎﺠﯾﺎﺑﺭﺫﺁ ﯼﺭﻮﻬﻤﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_229_desc: "ﻭ ﺢﺘﻓ ﺍﺭ ﻥﺎﺠﯾﺎﺑﺭﺫﺁ ﺎﻣ ،ﺯﺎﻘﻔﻗ ﺭﺩ ﺪﯾﺪﺷ ﯼﺎﻫﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻭﺮﻤﻠﻗ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﻥﺎﺠﯾﺎﺑﺭﺫﺁ ﺶﺗﺭﺍ .ﻢﯾﺍﻩﺩﺮﮐ ﺩﻮﺧ ﮎﺎﺧ ﻪﻤﯿﻤﺿ\nﺎﺑ .ﺪﻨﻨﮐﯽﻣ ﺖﻣﻭﺎﻘﻣ ﻥﺎﻨﭽﻤﻫ ﻡﺩﺮﻣ ﺎﻣﺍ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻫﻥﺁ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﺩﻮﺧ ﻩﺪﺷﺢﺘﻓ ﻩﺯﺎﺗ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ"
+ annexation_events.4010.a: "!ﻥﺎﺠﯾﺎﺑﺭﺫﺁ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_998: "ﻍﺎﺑﻩﺮﻗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_998_desc: "ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻍﺎﺑﻩﺮﻗ ﯼﺎﻫﯼﺪﻨﻠﺑ\nﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ\n.ﻢﯿﻨﮐ"
+
+ annexation_230: "ﻥﺎﺘﺴﻨﻣﺭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_230_desc: "ﻪﻤﯿﻤﺿ ﻭ ﺢﺘﻓ ﺍﺭ ﻥﺎﺘﺴﻨﻣﺭﺍ ﺎﻣ ،ﺯﺎﻘﻔﻗ ﺭﺩ ﺪﯾﺪﺷ ﯼﺎﻫﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﺖﺤﺗ ﻭﺮﻤﻠﻗ ﻭ ﻩﺪﺷ ﻢﯿﻠﺴﺗ ﻥﺎﺘﺴﻨﻣﺭﺍ ﺶﺗﺭﺍ .ﻢﯾﺍﻩﺩﺮﮐ ﺩﻮﺧ ﮎﺎﺧ\nﯼﺩﻭﺯ ﻪﺑ ﺎﻣﺍ ،ﺪﻨﻨﮐﯽﻣ ﺖﻣﻭﺎﻘﻣ ﻥﺎﻨﭽﻤﻫ ﻡﺩﺮﻣ ؛ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ\n.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﻢﯿﻠﺴﺗ"
+ annexation_events.4012.a: "!ﻥﺎﺘﺴﻨﻣﺭﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_1000: "[1000.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1000_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1000.GetName] ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\nﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ\n.ﻢﯿﻨﮐ"
+
+ annexation_1001: "[1001.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_1001_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [1001.GetName] ﮏﭼﻮﮐ ﻪﻘﻄﻨﻣ\nﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ\n.ﻢﯿﻨﮐ"
+
+ annexation_292: "ﻥﺎﺘﺴﺑﺮﻋ ﺖﺷﻮﻧﺮﺳ"
+ annexation_292_desc: "ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ ﻢﺟﺎﻬﺗ ﮏﯾ ﺎﻣ ،ﺏﺍﺮﻋﺍ ﺎﺑ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\n.ﻢﯾﺩﺮﮐ ﻢﯿﻠﺴﺗ ﻪﺑ ﺭﺍﺩﺍﻭ ﺍﺭ ﻥﺎﺘﺴﺑﺮﻋ ﺶﺗﺭﺍ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ\n!ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺭﺩ ﺏﺍﺮﻋﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_events.4016.a: ".ﻥﺎﺘﺴﺑﺮﻋ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.4016.b: "[arabia_rashidi.GetGrantTerritoryEventOption]"
+ annexation_events.4016.c: "[arabia_saudi.GetGrantTerritoryEventOption]"
+
+ annexation_658: "ﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_658_desc: "ﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ ﻪﺑ ﯽﻌﻤﺟ ﺭﻮﻃ ﻪﺑ ﻪﮐ ﯽﺑﺮﻋ ﯽﻠﺣﺎﺳ ﯼﺎﻫﺕﺭﺎﻣﺍ\nﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ ،ﺪﻨﺘﺴﻫ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﺪﻨﻓﻭﺮﻌﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﺎﺑ ﻪﮐ"
+ annexation_events.4017.a: ".ﻪﺤﻟﺎﺼﺘﻣ ﺕﻻﺎﯾﺍ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_679: "ﺯﺎﺠﺣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_679_desc: "ﺎﺑ .ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻼﻣﺎﮐ ﻥﻮﻨﮐﺍ ،ﻡﻼﺳﺍ ﻩﺎﮔﺩﺍﺯ ،ﺯﺎﺠﺣ ﻪﻘﻄﻨﻣ\n؟ﻢﯿﻨﮑﺑ ﺪﯾﺎﺑ ﻪﭼ ﺪﯾﺪﺟ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ"
+ annexation_events.4018.a: ".ﺯﺎﺠﺣ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_291: "ﻕﺍﺮﻋ ﺖﺷﻮﻧﺮﺳ"
+ annexation_291_desc: "ﯽﻧﺎﺘﺳﺎﺑ ﻭ ﮒﺭﺰﺑ ﺮﻬﺷ ﻪﻠﻤﺟ ﺯﺍ ﻕﺍﺮﻋ ﺰﯿﺨﻠﺻﺎﺣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺎﻣ\nﺪﯾﺎﺑ ﻪﭼ ﯽﻧﺎﻤﺜﻋ ﻦﻬﮐ ﯼﺎﻫﺖﯾﻻﻭ ﻦﯾﺍ ﺎﺑ .ﻢﯾﺍﻩﺩﺮﮐ ﺢﺘﻓ ﺍﺭ ﺩﺍﺪﻐﺑ\n؟ﻢﯿﻨﮑﺑ"
+ annexation_events.4019.a: ".ﻥﺍﺩﻭﺭﻥﺎﯿﻣ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+
+ annexation_350: "ﻥﺎﺘﺳﺩﺮﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_350_desc: "ﻭ ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﻡﺎﺷ ﯽﻟﺎﻤﺷ ﺶﺨﺑ ﻝﺮﺘﻨﮐ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ .ﺪﻨﺘﺴﻫ ﯽﻧﺍﺩﺮﮔﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﺩﺮﮐ ﯽﻠﺤﻣ ﺖﯿﻌﻤﺟ\n.ﺩﺮﮐ ﺪﯾﺎﺑ ﻪﭼ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.4020.a: ".ﯼﺩﺮﮐ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﻝﻼﻘﺘﺳﺍ ﯼﺎﻄﻋﺍ"
+ annexation_events.4020.b: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [turkey.GetNonIdeologyNameDef] ﻭ [persia.GetNonIdeologyNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.4020.c: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [turkey.GetNonIdeologyNameDef] ﻭ [iraq.GetNonIdeologyNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.4020.d: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [persia.GetNonIdeologyNameDef] ﻭ [iraq.GetNonIdeologyNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.4020.e: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [turkey.GetNonIdeologyNameDef] ﻭ [iraq.GetNonIdeologyNameDef] ،[persia.GetNonIdeologyNameDef] ﻦﯿﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.4020.f: ".ﺪﯿﻨﮐ ﻢﯿﺴﻘﺗ [persia.GetNonIdeologyNameDef] ﺎﺑ ﺍﺭ ﻥﺁ"
+
+ annexation_266: "ﻥﺍﺮﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_266_desc: "ﻢﺟﺎﻬﺗ ﮏﯾ ﺎﻣ ،ﯽﻧﺎﺘﺴﻫﻮﮐ ﺕﻼﻓ ﺮﺳﺍﺮﺳ ﺭﺩ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻢﯿﻠﺴﺗ ﻪﺑ ﺭﺍﺩﺍﻭ ﺍﺭ ﻥﺍﺮﯾﺍ ﺶﺗﺭﺍ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ\n!ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ [266.GetName] .ﻢﯾﺩﺮﮐ"
+ annexation_events.4021.a: ".ﯽﻧﺍﺮﯾﺍ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.4021.b: ".ﺭﺎﺟﺎﻗ ﯽﻫﺎﺷﺩﺎﭘ ﯼﺎﯿﺣﺍ"
+
+ annexation_294: "ﻂﻘﺴﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_294_desc: "ﻢﺟﺎﻬﺗ ﮏﯾ ﺎﻣ ،ﻥﺎﺘﺴﺑﺮﻋ ﻩﺮﯾﺰﺟﻪﺒﺷ ﻪﺒﻟ ﺭﺩ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻢﯿﻠﺴﺗ ﻪﺑ ﺭﺍﺩﺍﻭ ﺍﺭ ﻥﺎﻤﻋ ﺶﺗﺭﺍ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ\nﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺕﺭﺎﻣﺍ ﻦﯾﺍ ﺖﺷﻮﻧﺮﺳ ﻦﯿﻨﭽﻤﻫ ﻭ ﻂﻘﺴﻣ .ﻢﯾﺩﺮﮐ\n.ﺖﺳﺎﻣ"
+ annexation_events.4022.a: "!ﻂﻘﺴﻣ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_293: "ﻦﻤﯾ ﺖﺷﻮﻧﺮﺳ"
+ annexation_293_desc: "ﻢﺟﺎﻬﺗ ﮏﯾ ﺎﻣ ،ﻥﺎﺘﺴﺑﺮﻋ ﻩﺮﯾﺰﺟﻪﺒﺷ ﻪﺒﻟ ﺭﺩ ﯽﻧﻻﻮﻃ ﯼﺩﺮﺒﻧ ﺯﺍ ﺲﭘ\nﻢﯿﻠﺴﺗ ﻪﺑ ﺭﺍﺩﺍﻭ ﺍﺭ ﻦﻤﯾ ﺶﺗﺭﺍ ﻭ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺍﺭ ﺭﺎﯿﻋﻡﺎﻤﺗ\n!ﺖﺳﺎﻣ ﻥﺎﺘﺳﺩ ﺭﺩ ﻥﻮﻨﮐﺍ ﺎﻌﻨﺻ .ﻢﯾﺩﺮﮐ"
+ annexation_events.4023.a: "!ﻦﻤﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_982: "ﺮﯿﺴﻋ ﺖﺷﻮﻧﺮﺳ"
+ annexation_982_desc: "ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺮﯿﺴﻋ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_585: "ﯽﻣﻮﺗﺎﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_585_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﯽﻣﻮﺗﺎﺑ ﯼﺭﺪﻨﺑ ﺮﻬﺷ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_812: "ﻩﺮﺼﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_812_desc: "ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﻩﺮﺼﺑ ﺮﻬﺷ ﺖﯾﺰﮐﺮﻣ ﻪﺑ ،ﻕﺍﺮﻋ ﯽﺑﻮﻨﺟ ﯼﺎﻫﻕﻼﺗﺎﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ .ﺪﻨﺘﺴﻫ ﺎﻣ ﻝﺮﺘﻨﮐ"
+
+ annexation_413: "ﻥﺎﺘﺳﺯﻮﺧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_413_desc: "ﻢﯿﻤﺼﺗ ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،[413.GetName] ﺰﯿﺧﺖﻔﻧ ﻪﻘﻄﻨﻣ ﺢﺘﻓ ﺯﺍ ﺲﭘ\n.ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_1080: "ﺎﯾﺯﺎﺨﺑﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1080_desc: "ﻢﯿﻤﺼﺗ ﻥﺁ ﺖﺷﻮﻧﺮﺳ ﻩﺭﺎﺑﺭﺩ ﺪﯾﺎﺑ ،[1080.GetName] ﯽﻧﺎﺘﺴﻫﻮﮐ ﻪﻘﻄﻨﻣ ﺢﺘﻓ ﺯﺍ ﺲﭘ\n.ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_981: "ﻥﺍﺮﺠﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_981_desc: "ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻥﺍﺮﺠﻧ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_656: "ﺀﺎﺴﺣﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_656_desc: "ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺀﺎﺴﺣﺍ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+
+ annexation_907: "ﻦﯾﺮﺤﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_907_desc: "ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻦﯾﺮﺤﺑ ﻩﺮﯾﺰﺟ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ"
+ annexation_events.4031.a: "[hasa.GetGrantTerritoryEventOption]"
+ annexation_events.4031.b: "[qatar.GetGrantTerritoryEventOption]"
+
+ annexation_347: "ﺐﺼﺧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_347_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺐﺼﺧ ﯼﺩﺮﺒﻫﺍﺭ ﺭﺪﻨﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.4032.a: "[abu_dhabi.GetGrantTerritoryEventOption]"
+
+ annexation_1024: "ﺭﺎﻔﻇ ﺖﺷﻮﻧﺮﺳ"
+ annexation_1024_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺭﺎﻔﻇ ﻥﻮﻣﺍﺮﯿﭘ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺪﻨﺘﺴﻫ"
+ annexation_events.4033.a: "[hadhramaut.GetGrantTerritoryEventOption]"
+
+ annexation_344: "ﺎﻧﺍﺩﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_344_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﻧﺍﺩﺁ ﻥﻮﻣﺍﺮﯿﭘ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ،ﺪﻨﺘﺴﻫ"
+ annexation_events.4034.a: "[sivas.GetGrantTerritoryEventOption]"
+ annexation_events.4034.b: "[latakia.GetGrantTerritoryEventOption]"
+
+ annexation_418: "[418.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_418_desc: "ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [418.GetName] ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ\nﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﺎﻣ\n.ﻢﯿﻨﮐ"
+ annexation_events.4035.a: "[khorasan.GetGrantTerritoryEventOption]"
+ annexation_events.4035.b: "[karakum.GetGrantTerritoryEventOption]"
+
+### Africa Events ###
+
+ annexation_539: "ﻦﺑﺎﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_539_desc: "ﻥﺁ ﻩﺍﺮﻤﻫ ﻪﺑ ﻭ ﻦﺑﺎﮔ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ ﻥﻮﻨﮐﺍ ﺎﻣ\nﺍﺭ ﺩﺍﺯﺁ ﯼﺍﻮﻫ ﺭﺩ ﻥﺪﯿﺸﮐ ﺲﻔﻧ ﻕﺎﺘﺸﻣ ﯼﺎﻫﯽﯾﺎﻘﯾﺮﻓﺁ ﺯﺍ ﯽﯾﺎﻫﻩﺩﻮﺗ\nﺩﻮﺧ ﻖﯿﻗﺩ ﺕﺭﺎﻈﻧ ﺖﺤﺗ ﺍﺭ ﯼﺩﺍﺯﺁ ﻦﯾﺍ ﺪﯾﺎﺑ ﺎﯾﺁ .ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ\n؟ﺖﺳﺍ ﻩﺩﻮﻬﯿﺑ ﺎﯾﻭﺭ ﻦﯾﺍ ﺎﯾ ﻢﯿﻫﺪﺑ ﺎﻫﻥﺁ ﻪﺑ"
+ annexation_events.5000.a: ".ﻦﺑﺎﮔ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_927: "ﻥﻭﺮﻣﺎﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_927_desc: "ﻁﻮﻘﺳ ﻦﯿﺸﯿﭘ ﺖﻟﻭﺩ ،ﺎﻣ ﻂﺳﻮﺗ ﻥﻭﺮﻣﺎﮐ ﻩﺮﻤﻌﺘﺴﻣ ﺮﯿﺧﺍ ﻕﺎﺤﻟﺍ ﺎﺑ\nﺶﺳﺮﭘ .ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺪﯾﺪﺟ ﺪﻣﺁﺭﺎﮐ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﻭ ﻩﺩﺮﮐ\nﺖﻟﻭﺩ ﮏﯾ ﺎﯾ ﺪﺷﺎﺑ ﺎﻣ ﻥﺁ ﺯﺍ ﺪﯾﺎﺑ ﺖﻟﻭﺩ ﻦﯾﺍ ﺎﯾﺁ ﻪﮐ ﺖﺳﺍ ﻦﯾﺍ\n؟ﺎﻣ ﻥﺎﻣﺮﻓ ﺖﺤﺗ ﯽﻠﺤﻣ"
+ annexation_events.5001.a: ".ﻥﻭﺮﻣﺎﮐ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_660: "ﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_660_desc: "ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ ﻪﮐ ﺩﺮﮐ ﺭﺍﺩﺍﻭ ﺍﺭ ﺎﻣ ﯽﮕﻧﺎﺑ ﻁﻮﻘﺳ\nﻦﯾﺍ ﺎﺑ .ﻢﯿﻨﮐ ﻝﺮﺘﻨﮐ ﺩﻮﺧ ﻦﯿﻨﻫﺁ ﺖﺸﻣ ﺎﺑ ﺍﺭ ﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ\nﺯﺍ ﯼﺭﺎﯿﺴﺑ ﻭ ﻩﺪﻣﺁﺭﺩ ﺏﺁ ﺯﺍ ﻪﻨﯾﺰﻫﺮﭘ ﯼﺮﮕﻟﺎﻐﺷﺍ ﻦﯾﺍ ،ﻝﺎﺣ\nﻭ ﻩﺩﺮﺑ ﻝﺍﻮﺳ ﺮﯾﺯ ﺍﺭ ﻥﺁ ﺖﯿﻋﻮﺿﻮﻣ ﻥﻮﻨﮐﺍ ﺎﻣ ﺖﺨﺘﯾﺎﭘ ﺭﺩ ﺕﺎﻣﺎﻘﻣ\nﻦﯾﺍ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺪﻨﺘﺴﻫ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺯﺍ ﯼﺍﻪﺟﺭﺩ ﯼﺎﻄﻋﺍ ﺭﺎﺘﺳﺍﻮﺧ\n؟ﻢﯿﻨﮑﺑ ﺍﺭ ﺭﺎﮐ"
+ annexation_events.5002.a: ".ﯼﺭﺎﺷ-ﯽﮕﻧﺎﺑﻭﺍ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_295: "ﻮﮕﻨﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_295_desc: "ﺮﺑ ﺍﺭ ﺎﻣ ،ﺎﻣ ﻂﺳﻮﺗ ﻮﮕﻨﮐ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ ﻕﺎﺤﻟﺍ\nﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﻥﺁ ﻝﺎﻐﺷﺍ ﻪﺑ ﺪﯾﺎﺑ ﺎﯾﺁ ؛ﺪﻫﺩﯽﻣ ﺭﺍﺮﻗ ﯽﻫﺍﺭ ﻭﺩ ﺮﺳ\nﯼﺭﺍﺪﻘﻣ ﺪﯾﺎﺑ ﺎﯾ ﻢﯿﯾﺍﺰﻔﯿﺑ ﺩﻮﺧ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺑ ﺍﺭ ﻥﺁ ﺎﺗ\nﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﻭ ﻩﺩﺮﮐ ﺭﺍﺬﮔﺍﻭ ﺎﻫﯽﯾﻮﮕﻨﮐ ﻪﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ\n؟ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ"
+ annexation_events.5003.a: ".ﻮﮕﻨﮐ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_813: "ﺎﯾﺰﺒﻣﺍﺯ ﺖﺷﻮﻧﺮﺳ"
+ annexation_813_desc: "ﺍﺭ ﺎﯾﺰﺒﻣﺍﺯ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ ﻝﺮﺘﻨﮐ ﺎﻣ ﻪﮐ ﻥﻮﻨﮐﺍ\nﺭﺍﺮﻗ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﻩﻮﺤﻧ ﯽﻫﺍﺭﻭﺩ ﺮﺳ ﺮﺑ ،ﻢﯾﺭﺍﺩ ﺖﺳﺩ ﺭﺩ\nﺮﮔﺍ ﻭ ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﻞﻘﺘﺴﻣ ﺎﯾﺰﺒﻣﺍﺯ ﮏﯾ ﺪﯾﺎﺑ ﺎﯾﺁ ؛ﻢﯾﺍﻪﺘﻓﺮﮔ\n؟ﻢﯿﻧﺎﺠﻨﮕﺑ ﻥﺁ ﺭﺩ ﺰﯿﻧ ﺍﺭ ﺪﻨﻟﺎﺳﺎﯿﻧ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺖﺳﺍ ﻦﯿﻨﭼ"
+ annexation_events.5004.a: ".ﺎﯾﺰﺒﻣﺍﺯ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_540: "ﻻﻮﮕﻧﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_540_desc: "ﺩﺮﮐ ﺭﺍﺩﺍﻭ ﺍﺭ ﺎﻣ ﻻﻮﮕﻧﺁ ﯽﻨﻌﯾ ﯽﻟﺎﻐﺗﺮﭘ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ ﻕﺎﺤﻟﺍ\nﺪﻨﺘﺴﻫ ﺎﻫﺎﯾﺭﺩ ﺯﺍ ﺭﻭﺩ ﻪﮐ ﺍﺭ ﯽﯾﺎﻘﯾﺮﻓﺁ ﺎﻫﻥﻮﯿﻠﯿﻣ ﻥﺁ ﻪﮐ\nﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﺖﯾﺮﯾﺪﻣ ﯽﻠﺤﻣ ﺖﻟﻭﺩ ﮏﯾ ﺐﺼﻧ ﺎﻨﺌﻤﻄﻣ .ﻢﯿﻨﮐ ﺖﯾﺮﯾﺪﻣ\nﻪﺑ ﻪﻨﯿﻣﺯ ﻦﯾﺍ ﺭﺩ ﺪﯾﺎﺑ ﺎﯾﺁ ﺎﻣﺍ ،ﺩﺮﮐ ﺪﻫﺍﻮﺧ ﺮﺗﻥﺎﺳﺁ ﺎﻣ\n؟ﻢﯿﻨﮐ ﺩﺎﻤﺘﻋﺍ ﺎﻫﯽﻠﺤﻣ"
+ annexation_events.5005.a: ".ﻻﻮﮕﻧﺁ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_973: "ﻪﯾﺮﺠﯿﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_973_desc: "ﻪﺑ ﻭ ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻪﯾﺮﺠﯿﻧ ﯽﻨﻏ ﻭ ﺭﻭﺎﻨﻬﭘ ﻩﺮﻤﻌﺘﺴﻣ\nﺎﯾﺁ .ﺖﺳﺍ ﻩﺩﺎﺘﻓﺍ ﺎﻣ ﺵﻭﺩ ﺮﺑ ﺵﺍﻩﺭﺍﺩﺍ ﻦﯿﮕﻨﺳ ﺭﺎﺑ ،ﻥﺁ ﻩﺍﺮﻤﻫ\n؟ﻢﯿﻨﮐ ﺾﯾﻮﻔﺗ ﯽﻠﺤﻣ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﯼﺪﺣ ﺎﺗ ﺍﺭ ﻪﻔﯿﻇﻭ ﻦﯾﺍ ﺪﯾﺎﺑ"
+ annexation_events.5006.a: ".ﻪﯾﺮﺠﯿﻧ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_876: "ﻪﻣﻮﻫﺍﺩ ﺖﺷﻮﻧﺮﺳ"
+ annexation_876_desc: "ﺎﻣ ﯼﻭﺮﺸﯿﭘ ﯼﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻣﻮﻫﺍﺩ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ\nﺭﻭﺩ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺪﺷ ﻖﺤﻠﻣ ﺎﻣ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺑ ﻭ ﺮﯿﺨﺴﺗ\nﯽﮑﯾ ﺪﻨﻧﺎﻣ ﺍﺭ ﻥﺁ ﻢﯿﻨﮐ ﯽﻌﺳ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺖﺳﺍ ﺭﺍﻮﺷﺩ ﻥﺁ ﻝﺮﺘﻨﮐ ﻭ\nﯼﺭﺎﻤﻗﺍ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺎﯾ ﻢﯿﻨﮐ ﺖﯾﺮﯾﺪﻣ ﺩﻮﺧ ﯼﺎﻫﻩﺮﻤﻌﺘﺴﻣ ﺯﺍ\n؟ﺖﺳﺍ ﺮﺗﺐﺳﺎﻨﻣ ﻪﻣﻮﻫﺍﺩ ﺭﺩ"
+ annexation_events.5007.a: ".ﻪﻣﻮﻫﺍﺩ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_877: "ﻮﮔﻮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_877_desc: "ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ ﻮﮔﻮﺗ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻦﯿﺸﯿﭘ ﻩﺮﻤﻌﺘﺴﻣ ﻥﻮﻨﮐﺍ ﺎﻣ\nﺩﻮﺧ ﺖﻟﻭﺩ ﻞﯿﮑﺸﺗ ﺭﺎﺘﺳﺍﻮﺧ ،ﻥﺁ ﺭﺩ ﻦﮐﺎﺳ ﯽﯾﺎﻘﯾﺮﻓﺁ ﺎﻫﻥﻮﯿﻠﯿﻣ ﻭ\nﻪﻧﺎﻫﺍﻮﺧﺮﯿﺧ ﺕﺭﺎﻈﻧ ﺖﺤﺗ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﻩﺯﺎﺟﺍ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺪﻨﺘﺴﻫ\n؟ﻢﯿﻫﺪﺑ ﺩﻮﺧ"
+ annexation_events.5008.a: ".ﻮﮔﻮﺗ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_274: "ﺎﻨﻏ ﺖﺷﻮﻧﺮﺳ"
+ annexation_274_desc: "ﯼﺭﺎﻤﻌﺘﺳﺍ ﺖﻟﻭﺩ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﻨﻏ ﻪﻘﻄﻨﻣ\nﻭﺮﻤﻠﻗ ﮏﯾ ﻭ ﺖﺨﯾﺮﮔ ﻩﺮﻤﻌﺘﺴﻣ ﺯﺍ ﺪﻋﻮﻣ ﺯﺍ ﺮﺗﺩﻭﺯ ﻦﯿﺸﯿﭘ\nﻦﯾﺍ ﻪﺑ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺖﺷﺍﺬﮔ ﺎﺟ ﻪﺑ ﺎﻣ ﯼﺍﺮﺑ ﺍﺭ ﺖﻟﻭﺩﯽﺑ ﻩﺪﺷﻝﺎﻐﺷﺍ\n؟ﻢﯿﻫﺩ ﻞﯿﮑﺸﺗ ﺪﯾﺪﺟ ﺖﻟﻭﺩ ﮏﯾ ﺪﯾﺎﺑ ﺎﯾ ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﯼﺮﮕﻟﺎﻐﺷﺍ"
+ annexation_events.5009.a: ".ﻼﻃ ﻞﺣﺎﺳ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_807: "ﺝﺎﻋ ﻞﺣﺎﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_807_desc: "ﻪﺴﻧﺍﺮﻓ ﯼﺭﺎﻤﻌﺘﺳﺍ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺯﺍ ﯽﺸﺨﺑ ﯼﺭﺎﮔﺯﻭﺭ ﻪﮐ ،ﺝﺎﻋ ﻞﺣﺎﺳ\nﻥﻮﻨﮐﺍ ﻥﺁ ﻥﺎﻨﮐﺎﺳ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ،ﺩﻮﺑ\nﺭﻮﻣﺍ ﻪﺑ ﯽﮔﺪﯿﺳﺭ ﯼﺍﺮﺑ (ﺪﻣﺁﺭﺎﮐ) competente ﺖﻟﻭﺩ ﮏﯾ ﺭﺎﺘﺳﺍﻮﺧ\nﺯﺍ ﺍﺭ ﺎﻫﻥﺁ ﻢﯿﻨﮐ ﯽﻌﺳ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺪﻨﺘﺴﻫ ﯼﺮﯿﮔﺯﺎﺑﺮﺳ ﺎﯾ ﺕﺎﯿﻟﺎﻣ\nﯼﺮﺘﻬﺑ ﻞﺣﻩﺍﺭ ﺩﻭﺪﺤﻣ ﯽﻠﺤﻣ ﺖﻟﻭﺩ ﮏﯾ ﺎﯾ ﻢﯿﻨﮐ ﻩﺭﺍﺩﺍ ﺩﻮﺧ ﺖﺨﺘﯾﺎﭘ\n؟ﺩﻮﺑ ﺪﻫﺍﻮﺧ"
+ annexation_events.5010.a: ".ﺝﺎﻋ ﻞﺣﺎﺳ ﺖﻟﺎﯾﺍ ﻞﯿﮑﺸﺗ"
+
+ annexation_298: "ﺎﯾﺮﺒﯿﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_298_desc: "ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﻑﺪﻫ ﺎﺑ ﯽﯾﺎﮑﯾﺮﻣﺁ ﺖﮐﺮﺷ ﮏﯾ ﻂﺳﻮﺗ ﻪﮐ ﺎﯾﺮﺒﯿﻟ ﺭﻮﺸﮐ\nﺖﯿﻌﺿﻭ ﻩﺭﺍﻮﻤﻫ ،ﺪﺷ ﺲﯿﺳﺄﺗ ﺎﻘﯾﺮﻓﺁ ﻪﺑ ﯽﯾﺎﮑﯾﺮﻣﺁ ﻥﺎﺘﺳﻮﭘﻩﺎﯿﺳ\nﻥﺍﺪﻨﭼ ﻪﻧ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻫﻝﺎﺳ ﻪﮐ ﺭﻮﺸﮐ ﻦﯾﺍ .ﺖﺳﺍ ﻪﺘﺷﺍﺩ ﯽﺒﯿﺠﻋ\nﻩﺩﺮﮐ ﻁﻮﻘﺳ ﺎﻣ ﺕﺭﺪﻗ ﺮﺑﺍﺮﺑ ﺭﺩ ﻥﻮﻨﮐﺍ ،ﺖﺷﺍﺩ ﺭﺍﺮﻗ ﺎﮑﯾﺮﻣﺁ ﺖﺨﺳ\nﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻫﻥﺁ ﻢﯿﻘﺘﺴﻣ ﻕﺎﺤﻟﺍ ﻭ ﺖﺳﺍ ﯼﻮﻗ ﯽﯾﺎﯾﺮﺒﯿﻟ ﺖﯾﻮﻫ .ﺖﺳﺍ\nﺭﺎﺘﺳﺍﻮﺧ ﺎﻣ ﺭﻮﺸﮐ ﺕﺎﻣﺎﻘﻣ ﻞﯿﻟﺩ ﻦﯿﻤﻫ ﻪﺑ ،ﺪﺷﺎﺑ ﺪﻣﺁﺭﺎﮐﺎﻧ\nﺪﯾﺎﺑ ﺎﯾﺁ ،ﺪﻨﺘﺴﻫ ﻥﺁ ﯼﺎﺟ ﻪﺑ ﯽﯾﺎﯾﺮﺒﯿﻟ ﺭﺍﺩﺎﻓﻭ ﺖﻟﻭﺩ ﮏﯾ ﺲﯿﺳﺄﺗ\n؟ﻢﯿﻫﺩ ﻡﺎﺠﻧﺍ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ"
+ annexation_events.5011.a: ".ﺎﯾﺮﺒﯿﻟ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_700: "ﻥﻮﺌﻟﺍﺮﯿﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_700_desc: "ﯽﻫﺎﮕﻫﺎﻨﭘ ﯼﺭﺎﮔﺯﻭﺭ ﻪﮐ ،ﻥﻮﺌﻟﺍﺮﯿﺳ ،ﺎﯿﻧﺎﺘﯾﺮﺑ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ\nﯼﺎﻫﺶﺗﺭﺍ ﻂﺳﻮﺗ ،ﺩﻮﺑ ﯽﯾﺎﯿﻧﺎﺘﯾﺮﺑ ﻖﺑﺎﺳ ﺭﺍﺩﺎﻓﻭ ﻥﺎﮔﺩﺮﺑ ﯼﺍﺮﺑ\n.ﺖﺳﺍ ﻪﺘﺸﮔ ﻡﺎﻏﺩﺍ ﺎﻣ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﺭﺩ ﻭ ﻩﺪﺷ ﻑﺮﺼﺗ ﺎﻣ ﯼﻭﺮﺸﯿﭘ\nﻥﺍﺮﯾﺪﻣ ﯼﺍﺮﺑ ﻥﺁ ﻩﺭﺍﺩﺍ ،ﺎﻣ ﯼﺎﻫﺵﻼﺗ ﻡﺎﻤﺗ ﺩﻮﺟﻭ ﺎﺑ ﺎﻣﺍ\nﻪﺟﺭﺩ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﻝﻻﺪﺘﺳﺍ ﯽﺧﺮﺑ ،ﺖﺳﺍ ﻩﺪﺷ ﺭﺍﻮﺷﺩ ﺎﻣ ﻪﺑﺮﺠﺗﯽﺑ\nﻩﺯﺎﺟﺍ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺩﻮﺷ ﻩﺩﺍﺩ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻪﺑ ﯼﺮﺘﺸﯿﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ\n؟ﻢﯿﻫﺩ"
+ annexation_events.5012.a: ".ﻥﻮﺌﻟﺍﺮﯿﺳ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_806: "ﻪﻨﯿﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_806_desc: "ﻭ ﯽﺘﻨﺳ ﯽﻧﺎﺘﺴﻫﻮﮐ ﻝﺎﻤﺷ ﻦﯿﺑ ﻪﮐ ،ﻪﻨﯿﮔ ،ﻪﺴﻧﺍﺮﻓ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ\nﺎﻣ ﺪﺷﺭ ﻝﺎﺣ ﺭﺩ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺑ ،ﺩﻮﺑ ﻩﺪﺷ ﻢﯿﺴﻘﺗ ﯼﺭﺎﻤﻌﺘﺳﺍ ﺏﻮﻨﺟ\nﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﻩﺪﯿﭽﯿﭘ ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ ﻩﺪﺷ ﻖﺤﻠﻣ\nﺭﺎﺘﺧﺎﺳ ﺭﺩ ﺎﻤﯿﻘﺘﺴﻣ ﺍﺭ ﻥﺁ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺖﺳﺎﻣ ﻩﺪﻬﻋ ﺮﺑ ﺪﯾﺪﺟ\nﺎﺠﻧﺁ ﺭﺩ ﺍﺰﺠﻣ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﺎﯾ ﻢﯿﻨﮐ ﻡﺎﻏﺩﺍ ﺩﻮﺧ ﺕﺭﺪﻗ\n؟ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ"
+ annexation_events.5013.a: ".ﻪﻨﯿﮔ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_272: "ﻝﺎﮕﻨﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_272_desc: "ﯼﻮﺴﻧﺍﺮﻓ ﯼﺎﻘﯾﺮﻓﺁ ﺏﺮﻏ ﺭﺪﻨﺑ ﻦﯾﺮﺗﻢﻬﻣ ﯽﻧﺎﻣﺯ ﻪﮐ ،ﺭﺎﮐﺍﺩ ﺭﺪﻨﺑ\nﻞﮐ ،ﻥﺁ ﻩﺍﺮﻤﻫ ﻪﺑ ﻭ ﻩﺩﺮﮐ ﻁﻮﻘﺳ ﺎﻣ ﺭﺮﮑﻣ ﺕﻼﻤﺣ ﯽﭘ ﺭﺩ ،ﺩﻮﺑ\nﻦﯾﺍ ﺎﺑ ﺎﻣﺍ .ﺪﺷ ﻝﺎﻐﺷﺍ ﯼﻮﺴﻧﺍﺮﻓ ﻥﻮﻤﮐ 4 ﻞﻣﺎﺷ ﻝﺎﮕﻨﺳ ﻩﺮﻤﻌﺘﺴﻣ\nﺮﻫﺎﻣ ﻥﺍﺮﯾﺪﻣ ﺍﺮﯾﺯ ﺪﻣﺁ ﺪﯾﺪﭘ ﯼﺮﺘﺸﯿﺑ ﺕﻼﮑﺸﻣ ،ﺖﯿﮑﻟﺎﻣ ﺮﯿﯿﻐﺗ\nﺎﺟ ﻪﺑ ﺎﻣ ﯼﺍﺮﺑ ﯽﻧﺎﻣﺯﺎﺳ ﯽﺋﻼﺧ ﻭ ﺪﻧﺩﺮﮐ ﮎﺮﺗ ﺍﺭ ﻭﺮﻤﻠﻗ ﯼﻮﺴﻧﺍﺮﻓ\nﯼﺭﺎﻤﻗﺍ ﺖﻣﻮﮑﺣ ﮏﯾ ﺩﻮﺧ ﺕﻼﮑﺸﻣ ﺶﻫﺎﮐ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺪﻨﺘﺷﺍﺬﮔ\n؟ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺎﺠﻨﯾﺍ ﺭﺩ ﺭﺍﺩﺎﻓﻭ"
+ annexation_events.5015.a: ".ﺎﯿﺒﻣﺎﮕﻨﺳ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_557: "ﯽﻧﺎﺘﯾﺭﻮﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_557_desc: ".ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﯼﺎﻫﺶﺗﺭﺍ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯽﻧﺎﺘﯾﺭﻮﻣ ﯽﻧﺎﺑﺎﯿﺑ ﻪﻘﻄﻨﻣ\nﻡﺍﺭﺁ ﻼﻣﺎﮐ ﺰﯿﻧ ﺶﯿﭘ ﻝﺎﺳ 15 ﯽﺘﺣ ﻪﮐ ﻪﺴﻧﺍﺮﻓ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ\nﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﺪﻣﺁﺭﺎﮐ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﻥﻮﻨﮐﺍ ،ﺩﻮﺑ ﻩﺪﺸﻧ\n.ﺩﻮﺷ ﯼﺮﯿﮔﻮﻠﺟ ﯽﺷﺭﺎﻧﺁ ﯼﻮﺳ ﻪﺑ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻩﺭﺎﺑﻭﺩ ﻁﻮﻘﺳ ﺯﺍ ﺎﺗ\nﺮﻈﻧ ﺭﺩ ﺍﺭ ﯽﯾﺎﯿﻧﺎﺘﯾﺭﻮﻣ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﺩﺎﺠﯾﺍ ﺪﯾﺎﺑ ﺎﯾﺁ\n؟ﻢﯾﺮﯿﮕﺑ"
+ annexation_events.5016.a: ".ﯽﻧﺎﺘﯾﺭﻮﻣ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_556: "ﯽﻟﺎﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_556_desc: "ﯽﻟﺎﻣ ﺎﯾ ﯼﻮﺴﻧﺍﺮﻓ ﻥﺍﺩﻮﺳ ﻡﺎﻧ ﻪﺑ ﯼﺭﺎﮔﺯﻭﺭ ﻪﮐ ،ﺮﺠﯿﻧ ﺩﻭﺭ ﻩﺭﺩ\nﻦﯾﺍ ﻪﭼﺮﮔﺍ .ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻤﯿﻘﺘﺴﻣ ﻥﻮﻨﮐﺍ ،ﺪﺷﯽﻣ ﻪﺘﺧﺎﻨﺷ\nﯼﺍﺮﺑ ﻥﺁ ﻥﺩﺮﮐ ﻢﻫﺍﺮﻓ ﻪﮐ ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﯼﺮﺘﻬﺑ ﺖﯾﺮﯾﺪﻣ ﻪﺑ ﻩﺮﻤﻌﺘﺴﻣ\nﯼﺎﯾﺎﻘﺑ ﻭ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺭﺍﻮﺷﺩ ﺎﻣ\n،ﺪﻨﻨﮐ ﻩﺭﺍﺩﺍ ﺎﻣ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﯼﺪﺣ ﺎﺗ ﺪﻨﻧﺍﻮﺗﯽﻣ ﻪﺴﻧﺍﺮﻓ ﺕﻼﯿﮑﺸﺗ\nﺭﺍﺩﺎﻓﻭ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﻫﻥﺁ ﻪﺑ ﺪﯾﺎﺑ ﺎﯾﺁ\n؟ﺪﻨﻫﺩ ﻞﯿﮑﺸﺗ"
+ annexation_events.5017.a: ".ﯽﻟﺎﻣ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_808: "ﺎﯿﻠﻋ ﯼﺎﺘﻟﻭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_808_desc: "ﺎﻣ ﻝﺮﺘﻨﮐ ﻪﺑ ﺎﺘﻟﻭ ﻪﻘﻄﻨﻣ ﻑﺍﺮﻃﺍ ﺭﺩ ﯽﺴﯾﻮﻣ ﯽﻧﺎﺘﺳﺎﺑ ﻦﯿﻣﺯﺮﺳ\nﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻡﺩﺮﻣ .ﺖﺳﺍ ﻩﺪﺷ ﺎﻣ ﺭﻮﺸﮐ ﺯﺍ ﯽﺸﺨﺑ ﻥﻮﻨﮐﺍ ﻭ ﻩﺪﻣﺁﺭﺩ\nﻪﺘﻓﺮﮔ ﻩﺪﯾﺩﺎﻧ ﻭ ﻩﺪﺷ ﻢﯿﺴﻘﺗ ﯼﺭﺎﻤﻌﺘﺳﺍ ﺕﺎﻣﺎﻘﻣ ﻂﺳﻮﺗ ﺐﻠﻏﺍ ﻪﮐ\nﺖﻟﻭﺩ ﺎﺗ ﻢﯿﻫﺩ ﺖﺻﺮﻓ ﺎﻫﻥﺁ ﻪﺑ ﺪﻨﻫﺍﻮﺧﯽﻣ ﺎﻣ ﺯﺍ ﻥﻮﻨﮐﺍ ،ﺪﻧﺪﺷﯽﻣ\nﯼﺩﻭﺪﺣ ﺎﺗ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﻫﻥﺁ ﻪﺑ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺪﻨﻫﺩ ﻞﯿﮑﺸﺗ ﺍﺭ ﺩﻮﺧ\n؟ﺪﻨﻨﮐ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ ﺍﺭ ﺩﻮﺧ"
+ annexation_events.5018.a: ".ﺎﯿﻠﻋ ﯼﺎﺘﻟﻭ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_809: "ﺮﺠﯿﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_809_desc: "ﯽﻨﻌﯾ ﻪﺴﻧﺍﺮﻓ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﯽﮔﺯﺎﺗ ﻪﺑ ﺎﻣ ﺯﺍﺮﻓﺍﺮﺳ ﯼﺎﻫﺶﺗﺭﺍ\nﺯﺎﯿﻧ ﺐﺳﺎﻨﻣ ﺖﻟﻭﺩ ﮏﯾ ﻪﺑ ﻥﻮﻨﮐﺍ ﻪﮐ ﺪﻧﺍﻩﺩﺮﮐ ﻕﺎﺤﻟﺍ ﺍﺭ ﺮﺠﯿﻧ\nﻪﺑ ﺎﯾ ﻢﯿﻨﮐ ﺮﻘﺘﺴﻣ ﺎﺠﻧﺁ ﺭﺩ ﺍﺭ ﺩﻮﺧ ﺖﯾﺮﯾﺪﻣ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺩﺭﺍﺩ\n؟ﺪﻨﻫﺩ ﻞﯿﮑﺸﺗ ﯽﻠﺤﻣ ﺖﻟﻭﺩ ﮏﯾ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﻫﻥﺁ"
+ annexation_events.5019.a: ".ﺮﺠﯿﻧ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_515: "ﺩﺎﭼ ﺖﺷﻮﻧﺮﺳ"
+ annexation_515_desc: "ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ،ﺪﯿﺳﺭ ﻥﺎﯾﺎﭘ ﻪﺑ ﺩﺎﭼ ﻪﻘﻄﻨﻣ ﻕﺎﺤﻟﺍ ،ﻡﺎﺠﻧﺍﺮﺳ\n.ﺩﺭﺍﺩ ﺯﺎﯿﻧ ﺪﻨﻤﻧﺍﻮﺗ ﻩﺭﺍﺩﺍ ﮏﯾ ﻪﺑ ﺖﯾﺮﯾﺪﻣ ﯼﺍﺮﺑ ﻥﻮﻨﮐﺍ ﻪﺴﻧﺍﺮﻓ\nﻭ ﯼﺍﻪﻠﯿﺒﻗ ﯼﺎﻫﺵﺭﻮﺷ ﻥﺎﯿﻣ ،ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻪﮐ ﯽﺗﻼﮑﺸﻣ ﻪﺑ ﻪﺟﻮﺗ ﺎﺑ\nﺶﻫﺎﮐ ﯼﺍﺮﺑ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺩﻮﺑ ﻩﺩﺮﮐ ﺩﺎﺠﯾﺍ ﻪﺴﻧﺍﺮﻓ ﯼﺍﺮﺑ ،ﻞﻌﻔﻨﻣ\n؟ﻢﯾﺮﯿﮕﺑ ﺮﻈﻧ ﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﻪﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﯼﺎﻄﻋﺍ ،ﺭﺎﺑ ﻦﯾﺍ"
+ annexation_events.5020.a: ".ﺩﺎﭼ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_461: "ﺶﮐﺍﺮﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_461_desc: "ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻭ ﻢﯾﺍﻩﺩﺮﮐ ﺩﺍﺯﺁ ﺎﻫﯽﻧﺎﻤﻟﺁ ﺖﺳﺩ ﺯﺍ ﺍﺭ ﺶﮐﺍﺮﻣ ﺎﻣ\nﺭﺎﭼﺩ ﺭﻮﺸﮐ ﻦﯾﺍ ﮏﺸﺧﻪﻤﯿﻧ ﻭ ﯽﻧﺎﺘﺴﻫﻮﮐ ﻖﻃﺎﻨﻣ ﻝﺎﻐﺷﺍ ﺭﺩ ﻥﻮﻨﮐﺍ\nﻦﮑﻤﻣ ﺎﻣﺍ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯼﺮﻬﺷ ﺰﮐﺍﺮﻣ ﻪﭼﺮﮔﺍ .ﺪﻧﺍﻩﺪﺷ ﻞﮑﺸﻣ\n.ﺪﺷﺎﺑ ﻪﻧﻼﻗﺎﻋ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻪﺑ ﺮﺘﺸﯿﺑ ﻝﺮﺘﻨﮐ ﯼﺭﺍﺬﮔﺍﻭ ﺖﺳﺍ"
+ annexation_events.5021.a: ".ﯽﺸﮐﺍﺮﻣ ﯼﺭﻮﻬﻤﺟ ﮏﯾ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.5021.b: ".ﯼﻮﻠﻋ ﻩﺎﺷﺩﺎﭘ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_699: "ﻭﺭﻭﺍ ﻭﺩ ﻮﯾﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_699_desc: "ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﻭﺭﻭﺍ ﻭﺩ ﻮﯾﺭ ﯽﻧﺎﺑﺎﯿﺑ ﻪﻘﻄﻨﻣ\n.ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﻢﯿﻫﺩ ﻡﺎﺠﻧﺍ ﻥﺁ ﺎﺑ ﺪﯾﺎﺑ ﻪﭽﻧﺁ ﻩﺭﺎﺑﺭﺩ"
+
+ annexation_459: "ﺮﯾﺍﺰﺠﻟﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_459_desc: "ﻩﺮﯾﺰﺠﻟﺍ ﺭﺩ ﯼﻮﺴﻧﺍﺮﻓ ﻥﺍﺮﮕﻤﺘﺳ ﮓﻨﭼ ﺯﺍ ﺍﺭ ﺮﯾﺍﺰﺠﻟﺍ ﻡﺎﺠﻧﺍﺮﺳ ﺎﻣ\n؟ﻢﯿﻫﺪﺑ ﯼﺩﺍﺯﺁ ﺎﻫﯼﺮﯾﺍﺰﺠﻟﺍ ﻪﺑ ﺪﯾﺎﺑ ﺎﯾﺁ .ﻢﯾﺩﺮﮐ ﺩﺍﺯﺁ"
+ annexation_events.5024.a: ".ﺮﯾﺍﺰﺠﻟﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_458: "ﺲﻧﻮﺗ ﺖﺷﻮﻧﺮﺳ"
+ annexation_458_desc: "ﺍﺭ ﻪﺒﻧﺎﺟﻪﻤﻫ ﻢﺟﺎﻬﺗ ﮏﯾ ﺎﻣ ،ﺲﻧﻮﺗ ﻉﺎﻓﺩ ﻦﺘﺴﮑﺷ ﻢﻫﺭﺩ ﺯﺍ ﺲﭘ\nﺖﺳﺩ ﺭﺩ ﻥﺁ ﻖﻃﺎﻨﻣ ﻪﯿﻘﺑ ﻩﺍﺮﻤﻫ ﻪﺑ ﺲﻧﻮﺗ ﻥﻮﻨﮐﺍ ﻭ ﻢﯾﺩﺮﮐ ﺯﺎﻏﺁ\nﯽﺧﺮﺑ ﻭ ﺪﻨﺘﺴﻫ ﯽﺘﻣﻮﮑﺣﺩﻮﺧ ﺭﺎﺘﺳﺍﻮﺧ ﺍﺮﮔﯽﻠﻣ ﻦﯾﺪﻨﭼ ﻭ ﯽﺌﺑ .ﺖﺳﺎﻣ\nﻑﺮﻃ ﺯﺍ .ﺩﻮﺷ ﺎﻄﻋﺍ ﺎﻫﻥﺁ ﻪﺑ ﺮﻣﺍ ﻦﯾﺍ ﻪﮐ ﺪﻨﻨﮐﯽﻣ ﺩﺎﻬﻨﺸﯿﭘ\nﯼﺭﺎﮐ ﻪﭼ .ﻢﯿﻫﺩ ﻪﻣﺍﺩﺍ ﺲﻧﻮﺗ ﻝﺎﻐﺷﺍ ﻪﺑ ﻢﯿﻧﺍﻮﺗﯽﻣ ﺎﻣ ،ﺮﮕﯾﺩ\n؟ﻢﯿﻫﺩ ﻡﺎﺠﻧﺍ ﺪﯾﺎﺑ"
+ annexation_events.5025.a: ".ﺲﻧﻮﺗ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_271: "ﯽﭘﻮﯿﺗﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_271_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﯽﭘﻮﯿﺗﺍ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﯼﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯼﺭﺍﺩﺍ ﯼﺎﻫﻡﺎﻘﻣ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ\nﺶﯿﭘ ﺏﺎﺨﺘﻧﺍ ﯼﺍﺮﺑ ﯼﺩﺪﻌﺘﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ\n.ﺖﺳﺎﻣ ﯼﻭﺭ"
+ annexation_events.5026.a: ".ﯽﭘﻮﯿﺗﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_550: "ﻩﺮﺘﯾﺭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_550_desc: "ﻪﻔﯿﻇﻭ ﻥﻮﻨﮐﺍ ،ﻩﺮﺘﯾﺭﺍ ﺭﺩ ﺩﻮﺧ ﺰﯿﻣﺁﺖﯿﻘﻓﻮﻣ ﯽﺸﮐﺮﮑﺸﻟ ﺯﺍ ﺲﭘ\nﯼﺪﯾﺪﺟ ﯽﻠﺤﻣ ﯼﺭﺍﺩﺍ ﯼﺎﻫﻡﺎﻘﻣ ،ﺢﻠﺻ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ ﯼﺍﺮﺑ ﻢﯾﺭﺍﺩ\nﺶﯿﭘ ﺏﺎﺨﺘﻧﺍ ﯼﺍﺮﺑ ﯼﺩﺪﻌﺘﻣ ﯼﺎﻫﻪﻨﯾﺰﮔ ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ\n.ﺖﺳﺎﻣ ﯼﻭﺭ"
+ annexation_events.5027.a: ".ﻩﺮﺘﯾﺭﺍ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_268: "[268.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_268_desc: "ﺭﺍﺩﺎﻓﻭ ﻭ ﮏﯾﺩﺰﻧ ﺭﻮﺸﮐ ﮏﯾ ﺎﻣﺍ ،ﻢﯿﻨﮐﯽﻣ ﻝﺮﺘﻨﮐ ﺍﺭ [268.GetName] ﻥﻮﻨﮐﺍ ﺎﻣ\nﺎﯾﺁ .ﺪﺷﺎﺑ ﺮﺗﺐﺳﺎﻨﻣ ﻭﺮﻤﻠﻗ ﻦﯾﺍ ﻩﺭﺍﺩﺍ ﯼﺍﺮﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻣ ﻪﺑ\n؟ﻢﯿﻨﮐ ﺭﺍﺬﮔﺍﻭ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﻥﺁ ﺪﯾﺎﺑ"
+
+ annexation_559: "ﯽﻟﺎﻣﻮﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_559_desc: "ﻝﺮﺘﻨﮐ ﺍﺭ ﯽﻟﺎﻣﻮﺳ ﺭﺩ ﺶﯾﻭﺭﺩ ﻖﺑﺎﺳ ﺖﻟﻭﺩ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻥﻮﻨﮐﺍ ﺎﻣ\nﯽﻧﻮﮑﺴﻣ ﺎﻫﯽﯾﺎﯿﻟﺎﻣﻮﺳ ﻂﺳﻮﺗ ﻪﮐ ﺭﺍﻮﮔﺎﻧ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻭ ﻢﯿﻨﮐﯽﻣ\n،ﺩﺍﺩ ﺪﻫﺍﻮﺧ ﻥﺎﺸﻧ ﺭﺍﻮﺷﺩ ﺍﺭ ﻝﺎﻐﺷﺍ ﻖﯾﺮﻃ ﺯﺍ ﻆﻔﺣ ،ﺖﺳﺍ ﻩﺪﺷ\nﺍﺭ ﺩﻮﺧ ﯼﺪﺣ ﺎﺗ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﻫﯽﯾﺎﯿﻟﺎﻣﻮﺳ ﻪﺑ ﺪﯾﺎﺑ ﺪﯾﺎﺷ\n؟ﺪﻨﻨﮐ ﯽﻫﺪﻧﺎﻣﺯﺎﺳ"
+ annexation_events.5029.a: ".ﯽﻟﺎﻣﻮﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_547: "ﺎﯿﻨﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_547_desc: "ﺎﺑ .ﺖﺳﺍ ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﺰﯿﻣﺁﻒﻄﻟ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﯿﻨﮐ ﯼﺎﻫﭗﺘﺳﺍ\nﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﯾ ﻢﯿﻨﮐ ﻝﺮﺘﻨﮐ ﺎﻤﯿﻘﺘﺴﻣ ﺍﺭ ﻦﯿﻣﺯ - ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ\n؟ﺪﻨﻨﮐ ﻩﺭﺍﺩﺍ ﺍﺭ ﻥﺁ ﺎﻫﯽﻠﺤﻣ"
+ annexation_events.5030.a: ".ﺎﯿﻨﮐ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_548: "ﺍﺪﻧﺎﮔﻭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_548_desc: "ﻝﺎﻐﺷﺍ ﺍﺭ ﺍﺪﻧﺎﮔﻭﺍ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻥﻮﻨﮐﺍ ﺎﻣ\nﮒﺭﺰﺑ ﯼﺎﻫﻪﭼﺎﯾﺭﺩ ﻪﺑ ﮏﯾﺩﺰﻧ ﻭ ﺖﯿﻌﻤﺟﺮﭘ ﻪﮐ ﻪﻘﻄﻨﻣ ﻦﯾﺍ .ﻢﯾﺍﻩﺩﺮﮐ\n.ﻢﯿﻨﮐ ﻝﺮﺘﻨﮐ ﻢﯿﻧﺍﻮﺘﺑ ﻪﮐ ﺖﺳﺍ ﯼﺰﯿﭼ ﺮﻫ ﺯﺍ ﺮﺗﺭﻭﺩ ﺭﺎﯿﺴﺑ ،ﺖﺳﺍ\nﺎﯾ ،ﻢﯿﻨﮐ ﮏﺒﺳ ﺍﺭ ﺭﺎﺑ ﯼﺭﺎﺘﺨﻣﺩﻮﺧ ﺯﺍ ﯽﺤﻄﺳ ﯼﺎﻄﻋﺍ ﺎﺑ ﺪﯾﺎﺑ ﺎﯾﺁ\n؟ﺖﻓﺎﯾ ﺪﻫﺍﻮﺧ ﻪﻣﺍﺩﺍ ﯼﺮﮕﻟﺎﻐﺷﺍ"
+ annexation_events.5031.a: ".ﺍﺪﻧﺎﮔﻭﺍ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_965: "ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_965_desc: "،ﺎﻘﯾﺮﻓﺁﻞﺘﯿﻣ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻩﺍﺭﺭﺎﻬﭼ ﻥﻮﻨﮐﺍ ﺎﻣ\nﺎﯾﺁ .ﻢﯾﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﻡﻼﺴﻟﺍﺭﺍﺩ ﻥﺁ ﺖﺨﺘﯾﺎﭘ ﻭ ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ\nﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﯽﻟﺎﻤﺘﺣﺍ ﺖﺨﺘﯾﺎﭘ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻥﺎﮑﻣ ﻦﯾﺍ ﺪﯾﺎﺑ\nﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻪﺑ ﺎﯾ ﻢﯿﻨﮐ ﻞﯾﺪﺒﺗ ﺩﻮﺧ ﺪﯾﺪﺟ ﯼﺭﺎﻤﻌﺘﺳﺍ\nﺰﮔﺮﻫ ﺎﻣ ﻪﮐ ﺪﻨﻨﮐ ﻩﺭﺍﺩﺍ ﯽﯾﺍﺭﺎﮐ ﺯﺍ ﯼﺍﻪﺟﺭﺩ ﺎﺑ ﺍﺭ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ\n؟ﻢﯿﺑﺎﯾ ﺖﺳﺩ ﻥﺁ ﻪﺑ ﻢﯿﻧﺍﻮﺗﯽﻤﻧ"
+ annexation_events.5032.a: ".ﮒﺭﺰﺑ ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ﻞﯿﮑﺸﺗ"
+ annexation_events.5032.b: ".ﻖﺑﺎﺳ ﻞﮑﺷ ﻪﺑ ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ ﯽﺑﺎﯾﺯﺎﺑ"
+
+ annexation_869: "ﺍﺪﻧﺍﻭﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_869_desc: "ﺏﺎﺨﺘﻧﺍ ﻦﯾﺍ ،ﻥﺎﻤﻟﺁ ﺭﺎﻤﻌﺘﺳﺍ ﻝﺎﮕﻨﭼ ﺯﺍ ﺍﺪﻧﺍﻭﺭ ﯼﺩﺍﺯﺁ ﺯﺍ ﺲﭘ\nﺍﺭ ﺩﻮﺧ ﯼﺪﺣ ﺎﺗ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﻫﯽﯾﺍﺪﻧﺍﻭﺭ ﻪﺑ ﻪﮐ ﻢﯾﺭﺍﺩ ﺍﺭ\n؟ﻢﯿﻫﺩ ﻡﺎﺠﻧﺍ ﺍﺭ ﺭﺎﮐ ﻦﯾﺍ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﺮﯿﺧ ﺎﯾ ﺪﻨﻨﮐ ﻩﺭﺍﺩﺍ"
+ annexation_events.5033.a: ".ﺍﺪﻧﺍﻭﺭ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_870: "ﯼﺪﻧﻭﺭﻭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_870_desc: "ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﺯﺍ ﯽﺸﺨﺑ ،ﯼﺪﻧﻭﺭﻭﺍ ﻥﻮﻨﮐﺍ ﺎﻣ\nﯼﺪﻧﻭﺭﻭﺍ ﻝﻼﻘﺘﺳﺍ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﻢﯾﺍﻩﺩﺮﮐ ﻕﺎﺤﻟﺍ ﺍﺭ ﯽﻗﺮﺷ ﯼﺎﻘﯾﺮﻓﺁ\nﺍﺭ ﺩﻮﺧ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﻢﯿﻫﺩ ﻩﺯﺎﺟﺍ ﺎﻫﻥﺁ ﻪﺑ ﻭ ﻢﯿﻨﮐ ﯽﺑﺎﯾﺯﺎﺑ ﺍﺭ\n؟ﺪﻨﻨﮐ ﻩﺭﺍﺩﺍ"
+ annexation_events.5034.a: ".ﯼﺪﻧﻭﺭﻭﺍ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_544: "ﮏﯿﺒﻣﺍﺯﻮﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_544_desc: "ﻥﺁ ﺖﯾﺮﯾﺪﻣ ،ﺎﻣ ﻂﺳﻮﺗ ﮏﯿﺒﻣﺍﺯﻮﻣ ﯽﻟﺎﻐﺗﺮﭘ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻕﺎﺤﻟﺍ\nﺖﻟﻭﺩ ﮏﯾ ﺲﯿﺳﺄﺗ .ﺖﺷﺍﺬﮔ ﺎﻣ ﻩﺪﻬﻋ ﺮﺑ ﺍﺭ ﯽﯾﺎﻘﯾﺮﻓﺁ ﺎﻫﻥﻮﯿﻠﯿﻣ\nﺎﯾﺁ ﺎﻣﺍ ،ﺪﻨﮐﯽﻣ ﺮﺗﻥﺎﺳﺁ ﺎﻣ ﯼﺍﺮﺑ ﺍﺭ ﻥﺁ ﻩﺭﺍﺩﺍ ﺎﻨﺌﻤﻄﻣ ﯽﻠﺤﻣ\n؟ﻢﯿﻨﮐ ﺩﺎﻤﺘﻋﺍ ﯽﺗﺍﺭﺎﯿﺘﺧﺍ ﻦﯿﻨﭼ ﯼﺍﺮﺑ ﯽﻠﺤﻣ ﻡﺩﺮﻣ ﻪﺑ ﺪﯾﺎﺑ"
+ annexation_events.5035.a: ".ﮏﯿﺒﻣﺍﺯﻮﻣ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_871: "ﺪﻨﻠﻣﺎﺳﺎﯿﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_871_desc: "ﻩﺪﺷ ﺩﺎﻬﻨﺸﯿﭘ ،ﺪﻨﻠﻣﺎﺳﺎﯿﻧ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻝﺎﻐﺷﺍ ﺎﺑ\nﺎﺗ ﻪﮐ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ،ﺪﯾﺪﺟ ﻩﺮﻤﻌﺘﺴﻣ ﮏﯾ ﯼﺎﺟ ﻪﺑ ﻪﮐ ﺖﺳﺍ\nﺎﺑ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺩﻮﺷ ﺩﺎﺠﯾﺍ ،ﺩﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﯽﻠﺤﻣ ﺩﺍﺮﻓﺍ ﻂﺳﻮﺗ ﯼﺪﺣ\n؟ﻢﯾﻭﺮﺑ ﻮﻠﺟ ﻩﺪﯾﺍ ﻦﯾﺍ"
+ annexation_events.5036.a: ".ﺪﻨﻠﻣﺎﺳﺎﯿﻧ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+ annexation_events.5036.b: ".ﺪﯿﻫﺪﺑ [955.owner.GetNameDef] ﻪﺑ ﺍﺭ ﻥﺁ"
+
+ annexation_543: "ﺭﺎﮑﺳﺎﮔﺍﺩﺎﻣ ﺖﺷﻮﻧﺮﺳ"
+ annexation_543_desc: "ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻝﺮﺘﻨﮐ ﺎﻣ ﺪﻨﻤﺗﺭﺪﻗ ﯼﺎﻫﺶﺗﺭﺍ\nﻝﺎﺣ ﺭﺩ ﮒﺭﺰﺑ ﻩﺮﯾﺰﺟ ﻦﯾﺍ .ﺪﻧﺍﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﺭﺎﮑﺳﺎﮔﺍﺩﺎﻣ\nﻩﺭﺍﺩﺍ ﮏﯾ ﻢﯿﻫﺍﻮﺨﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﺎﻣﺍ ﺖﺳﺍ ﯽﻣﺎﻈﻧ ﻩﺭﺍﺩﺍ ﺖﺤﺗ ﺮﺿﺎﺣ\nﺪﯾﺎﺑ ﺎﯾ ﺪﺷﺎﺑ ﯽﻠﺤﻣ ﺪﯾﺎﺑ ﺎﯾﺁ ،ﻢﯿﻨﮐ ﺐﺼﻧ ﺎﺠﻧﺁ ﺭﺩ ﯽﻌﻗﺍﻭ\n؟ﻢﯿﻨﮐ ﻕﺎﺤﻟﺍ ﺩﻮﺧ ﯼﺭﻮﺗﺍﺮﭙﻣﺍ ﻪﺑ ﺎﻤﯿﻘﺘﺴﻣ ﺍﺭ ﻩﺮﯾﺰﺟ"
+ annexation_events.5037.a: ".ﺭﺎﮑﺳﺎﮔﺍﺩﺎﻣ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+ annexation_events.5037.b: ".ﺎﻨﯾﺮﻣ ﯽﻫﺎﺷﺩﺎﭘ ﻥﺪﻧﺍﺩﺮﮔﺯﺎﺑ"
+
+ annexation_681: "ﯽﺑﻮﻨﺟ ﯼﺎﻘﯾﺮﻓﺁ ﺖﺷﻮﻧﺮﺳ"
+ annexation_681_desc: "ﺪﺷ ﺎﻣ ﻩﻮﮑﺷﺎﺑ ﯼﺎﻫﺶﺗﺭﺍ ﻢﯿﻠﺴﺗ ﯽﺑﻮﻨﺟ ﯼﺎﻘﯾﺮﻓﺁ ﻂﻠﺴﺗ ،ﻡﺎﺠﻧﺍﺮﺳ\nﺯﺎﻏﺁ ﺯﺍ ﺲﭘ .ﺪﻨﺘﺴﻫ ﭗﯿﮐ ﺭﺩ ﯽﯾﺎﻤﯿﭙﻫﺍﺭ ﻝﺎﺣ ﺭﺩ ﻥﻮﻨﮐﺍ ﻪﮐ\nﺎﻣ ﺪﻨﻨﮐﯽﻣ ﺎﻋﺩﺍ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﺪﻨﻠﺑ ﯽﯾﺎﻫﺍﺪﺻ ،ﺎﻣ ﯽﻣﺎﻈﻧ ﻝﺎﻐﺷﺍ\nﻪﻘﻄﻨﻣ ﺎﺗ ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﯽﺑﻮﻨﺟ ﯼﺎﻘﯾﺮﻓﺁ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻠﻣ ﮏﯾ ﺪﯾﺎﺑ\nﺰﯿﻣ ﯼﻭﺭ ﯼﺮﮕﯾﺩ ﻪﻠﺌﺴﻣ ،ﺎﻫﺚﺤﺑ ﻥﺁ ﻝﻮﻃ ﺭﺩ .ﺪﻧﺎﻤﺑ ﻝﺮﺘﻨﮐ ﺖﺤﺗ\nﺎﯾﺁ ،ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﺍﺭ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﻦﯾﺍ ﺮﮔﺍ :ﺖﺳﺍ ﻩﺪﺷ ﺡﺮﻄﻣ\nﯽﺑﻮﻨﺟ ﯼﺎﯾﺯﺩﻭﺭ ﺪﯿﻣﺍﺎﻧ ﻥﺎﺘﺳﺍ ﻭ ﺎﻧﺍﻮﺴﺗﻮﺑ ﺭﻭﺎﺠﻤﻟﺍﺖﺤﺗ ﺪﯾﺎﺑ\nﺪﯾﺎﺑ ﺎﯾ ،ﺪﻨﮐ ﻆﻔﺣ ﺖﺳﺍ ﻩﺩﺮﮐ ﻝﺮﺘﻨﮐ ﻪﻫﺩ ﮏﯾ ﺯﺍ ﺶﯿﺑ ﻪﮐ ﺍﺭ\nﺎﺑ ﻢﯿﻤﺼﺗ ؟ﻢﯿﻫﺩ ﺶﻫﺎﮐ ﺭﻮﺸﮐ ﻪﺘﺴﻫ ﻪﺑ ﺍﺭ ﺎﻬﻧﺁ ﺫﻮﻔﻧ ﻪﻘﻄﻨﻣ\n.ﺖﺳﺎﻣ"
+ annexation_events.5038.a: ".ﯽﺑﻮﻨﺟ ﯼﺎﻘﯾﺮﻓﺁ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+
+ annexation_541: "ﺎﯿﺒﯿﻣﺎﻧ ﺖﺷﻮﻧﺮﺳ"
+ annexation_541_desc: "ﻥﺎﻤﻫ ﺎﯾ ،ﺎﻘﯾﺮﻓﺁﺖﺳﻭﺩﻮﺳ ﯽﻨﻌﯾ ﻥﺎﻤﻟﺁ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﺎﻣ\nﺭﺩ ﯽﯾﺎﻘﯾﺮﻓﺁ ﻥﺍﺭﺍﺰﻫ ﻥﻮﻨﮐﺍ .ﻢﯾﺩﺮﮐ ﻕﺎﺤﻟﺍ ﺍﺭ ﺎﯿﺒﯿﻣﺎﻧ\nﺎﻣ ﻩﺪﻬﻋ ﺮﺑ ﻢﯾﺭﺍﺩ ﺵﺍﻩﺭﺎﺑﺭﺩ ﯽﻤﮐ ﺭﺎﯿﺴﺑ ﺕﺎﻋﻼﻃﺍ ﻪﮐ ﯽﻨﯿﻣﺯﺮﺳ\nﺎﻄﻋﺍ ﺖﺷﻮﻧﺮﺳ ﻦﯿﯿﻌﺗ ﻖﺣ ﺯﺍ ﯼﺍﻪﺟﺭﺩ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺖﺳﺍ ﻩﺪﺷ ﻪﺘﺷﺍﺬﮔ\nﻩﺭﺍﺩﺍ ﺩﻮﺧ ﺪﯾﺪﺟ ﻩﺮﻤﻌﺘﺴﻣ ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﻥﺎﮑﻣ ﻦﯾﺍ ﺎﯾ ،ﻢﯿﻨﮐ\n؟ﻢﯿﻨﮐ"
+ annexation_events.5039.a: ".ﺎﯿﺒﯿﻣﺎﻧ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_542: "ﺎﻧﺍﻮﺴﺗﻮﺑ ﺖﺷﻮﻧﺮﺳ"
+ annexation_542_desc: "ﺲﭙﺳ ﻭ ﺎﯿﻧﺎﺘﯾﺮﺑ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﯽﻧﺎﻣﺯ ﻪﮐ ﺎﻧﺍﻮﺴﺗﻮﺑ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ\nﻩﺩﺎﻣﺁ ﻥﻮﻨﮐﺍ ﻭ ﻩﺪﯾﺩ ﺍﺭ ﯼﺩﺎﯾﺯ ﺕﺍﺮﯿﯿﻐﺗ ،ﺩﻮﺑ ﯽﺑﻮﻨﺟ ﯼﺎﻘﯾﺮﻓﺁ\n؟ﻢﯿﻨﮐ ﺩﺎﺠﯾﺍ ﯽﯾﺎﻧﺍﻮﺴﺗﻮﺑ ﺖﻟﻭﺩ ﮏﯾ ﺪﯾﺎﺑ ﺎﯾﺁ .ﺖﺳﺍ ﻝﻼﻘﺘﺳﺍ"
+ annexation_events.5040.a: ".ﺪﻨﻟﺎﻧﺍﻮﭽﺑ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_545: "ﻩﻮﺑﺎﺒﻤﯾﺯ ﺖﺷﻮﻧﺮﺳ"
+ annexation_545_desc: "ﺪﻫﺎﺷ ﺩﻮﺧ ﯼﺭﺎﻤﻌﺘﺳﺍ ﻥﺍﺭﻭﺩ ﻝﻮﻃ ﺭﺩ ﻩﻮﺑﺎﺒﻤﯾﺯ ﻪﯾﺎﻤﺤﻟﺍﺖﺤﺗ\nﺯﻭﺮﻣﺍ ﻪﺑ ﺎﺗ ﺎﻣﺍ ،ﺖﺳﺍ ﻩﺩﻮﺑ ﯼﺩﺎﯾﺯ ﻪﻧﺎﺒﻠﻃﻝﻼﻘﺘﺳﺍ ﯼﺎﻫﺶﺒﻨﺟ\nﻥﻮﻨﮐﺍ ،ﺎﻣ ﻂﺳﻮﺗ ﺭﻮﺸﮐ ﻦﯾﺍ ﻕﺎﺤﻟﺍ ﺎﺑ .ﺪﻧﺍﻩﺩﻮﺒﻧ ﻖﻓﻮﻣ ﻡﺍﺪﮐﭻﯿﻫ\nﺪﯾﺎﺑ ﺎﯾﺁ .ﺩﺭﺍﺩ ﺩﻮﺟﻭ ﯼﺍﻩﻮﺑﺎﺒﻤﯾﺯ ﺖﻠﻣ ﮏﯾ ﺩﺎﺠﯾﺍ ﯼﺍﺮﺑ ﯼﺪﯿﻣﺍ\n؟ﻢﯿﻨﮐ ﻞﯾﺪﺒﺗ ﺖﯿﻌﻗﺍﻭ ﻪﺑ ﺍﺭ ﻥﺁ"
+ annexation_events.5041.a: ".ﻩﻮﺑﺎﺒﻤﯾﺯ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_551: "ﻥﺍﺩﻮﺳ ﺖﺷﻮﻧﺮﺳ"
+ annexation_551_desc: "ﻩﺪﻣﺁﺭﺩ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﻥﺍﺩﻮﺳ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.5042.a: ".ﻥﺍﺩﻮﺳ ﯼﺯﺎﺳﺩﺍﺯﺁ"
+ annexation_events.5042.b: ".ﺪﯿﻨﮐ ﺩﺍﺯﺁ ﺍﺭ ﻥﺍﺩﻮﺳ ﻪﯿﻘﺑ ﻭ ﺪﯿﻫﺪﺑ [egypt.GetNameDef] ﻪﺑ ﺍﺭ ﻪﺑﻮﻧ"
+
+ annexation_906: "ﻥﺩﺎﮔﻭﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_906_desc: "ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻟﺎﻣﻮﺳ ﻭ ﯽﭘﻮﯿﺗﺍ ﻦﯿﺑ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ\nﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_892: "ﺪﻨﻟﺎﺑﻮﺟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_892_desc: "ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ ﯽﻟﺎﻣﻮﺳ ﻭ ﺎﯿﻨﮐ ﻦﯿﺑ ﻪﺸﻗﺎﻨﻣ ﺩﺭﻮﻣ ﯼﺯﺮﻣ ﻖﻃﺎﻨﻣ\nﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺪﻧﺍﻩﺪﻣﺁﺭﺩ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﺎﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ\n.ﻢﯿﻨﮐ ﻪﭼ ﺎﻫﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_296: "ﻝﺎﻐﺗﺮﭘ ﻪﻨﯿﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_296_desc: "،ﻢﯾﺍﻩﺩﺮﮐ ﻝﺎﻐﺷﺍ ﺍﺭ ﻪﻨﯿﮔ ﯽﻟﺎﻐﺗﺮﭘ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻪﮐ ﻥﻮﻨﮐﺍ\nﻂﺳﻮﺗ ﯼﺪﺣ ﺎﺗ ﻪﮐ ،ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ ﺩﺎﻬﻨﺸﯿﭘ\nﺶﯿﭘ ﺐﯿﺗﺮﺗ ﻦﯾﺍ ﺎﺑ ﺮﮔﺍ ؛ﺩﻮﺷ ﺩﺎﺠﯾﺍ ،ﺩﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﯽﻠﺤﻣ ﺩﺍﺮﻓﺍ\nﺭﺎﮔﺩﺎﯾ ﮏﯾ - ﺎﻣﻻﻮﺑ ﺯﺍ ﺍﺭ ﺖﻣﻮﮑﺣ ﺮﻘﻣ ﻪﮐ ﺖﺳﺍ ﻪﻧﻼﻗﺎﻋ ،ﻢﯾﻭﺮﺑ\nﯽﻠﺻﺍ ﻦﯿﻣﺯﺮﺳ ﺯﺍ ﺭﻭﺩ ﺭﺎﯿﺴﺑ ﻭ ﯽﺳﺮﺘﺳﺩ ﯼﺍﺮﺑ ﺭﺍﻮﺷﺩ ،ﯼﺭﺎﻤﻌﺘﺳﺍ\nﻩﺩﻮﻟﺎﺷ ﻥﺁ ﺮﺗﯼﺰﮐﺮﻣ ﺖﯿﻌﻗﻮﻣ ﻪﮐ ،ﻢﯿﻨﮐ ﻞﻘﺘﻨﻣ ﻮﺋﺎﺴﯿﺑ ﻪﺑ -\n.ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﻩﺪﻨﯾﺁ ﺖﻟﻭﺩ ﮏﯾ ﯼﺍﺮﺑ ﯼﺮﺗﻢﮑﺤﻣ"
+ annexation_events.5045.a: ".ﻮﺋﺎﺴﯿﺑ ﻪﻨﯿﮔ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_297: "ﯽﯾﺍﻮﺘﺳﺍ ﻪﻨﯿﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_297_desc: "ﺩﺎﻬﻨﺸﯿﭘ ،ﯽﯾﺍﻮﺘﺳﺍ ﻪﻨﯿﮔ ﯽﯾﺎﯿﻧﺎﭙﺳﺍ ﻖﺑﺎﺳ ﻩﺮﻤﻌﺘﺴﻣ ﻝﺎﻐﺷﺍ ﺎﺑ\nﻪﮐ ﻩﺪﻧﺎﺸﻧﺖﺳﺩ ﺖﻟﻭﺩ ﮏﯾ ،ﺪﯾﺪﺟ ﻩﺮﻤﻌﺘﺴﻣ ﮏﯾ ﯼﺎﺟ ﻪﺑ ﻪﮐ ﺖﺳﺍ ﻩﺪﺷ\nﺪﯾﺎﺑ ﺎﯾﺁ .ﺩﻮﺷ ﺩﺎﺠﯾﺍ ،ﺩﻮﺷﯽﻣ ﻩﺭﺍﺩﺍ ﯽﻠﺤﻣ ﺩﺍﺮﻓﺍ ﻂﺳﻮﺗ ﯼﺪﺣ ﺎﺗ\n؟ﻢﯾﻭﺮﺑ ﻮﻠﺟ ﻩﺪﯾﺍ ﻦﯾﺍ ﺎﺑ"
+ annexation_events.5046.a: ".ﯽﯾﺍﻮﺘﺳﺍ ﻪﻨﯿﮔ ﺭﻮﺸﮐ ﻞﯿﮑﺸﺗ"
+
+ annexation_290: "ﻒﯾﺭ ﺖﺷﻮﻧﺮﺳ"
+ annexation_290_desc: "ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺩﻮﺷﯽﻣ ﻪﺘﺧﺎﻨﺷ ﻒﯾﺭ ﻡﺎﻧ ﻪﺑ ﻪﮐ ﺶﮐﺍﺮﻣ ﯽﻠﺣﺎﺳ ﺭﺍﻮﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ"
+
+ annexation_968: "ﯽﻔﻨﯾﺍ ﺖﺷﻮﻧﺮﺳ"
+ annexation_968_desc: "ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﯽﻔﻨﯾﺍ ﮏﭼﻮﮐ ﯼﺭﺪﻨﺑ ﺮﻬﺷ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ"
+
+ annexation_834: "ﺎﯿﺒﻣﺎﮔ ﺖﺷﻮﻧﺮﺳ"
+ annexation_834_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﺎﯿﺒﻣﺎﮔ ﯽﻠﺣﺎﺳ ﻪﻘﻄﻨﻣ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_950: "ﺰﮐﺭﺎﻣ ﻮﺴﻧﺭﻮﻟ ﺖﺷﻮﻧﺮﺳ"
+ annexation_950_desc: "ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﻮﻨﮐﺍ ﮏﯿﺒﻣﺍﺯﻮﻣ ﯽﺑﻮﻨﺟ ﻪﻤﯿﻧ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ"
+
+ annexation_928: "ﯽﻧﺎﯿﻣ ﯼﻮﮕﻨﮐ ﺖﺷﻮﻧﺮﺳ"
+ annexation_928_desc: "ﻥﻮﻨﮐﺍ ،ﺩﻮﺑ ﻪﺴﻧﺍﺮﻓ ﻩﺮﻤﻌﺘﺴﻣ ﻞﺻﺍ ﺭﺩ ﻪﮐ ،ﻮﮕﻨﮐ ﻪﺿﻮﺣ ﯽﺑﺮﻏ ﺶﺨﺑ\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﺎﻣ ،ﺖﺳﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ"
+ annexation_events.5051.a: "[leopoldville.GetGrantTerritoryEventOption]"
+
+ annexation_indian_ocean_islands: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_indian_ocean_islands_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.5052.a: "[madagascar.GetGrantTerritoryEventOption]"
+ annexation_events.5052.b: "[ceylon.GetGrantTerritoryEventOption]"
+ annexation_706: "$annexation_indian_ocean_islands$"
+ annexation_706_desc: "$annexation_indian_ocean_islands_desc$"
+ annexation_707: "$annexation_indian_ocean_islands$"
+ annexation_707_desc: "$annexation_indian_ocean_islands_desc$"
+ annexation_708: "$annexation_indian_ocean_islands$"
+ annexation_708_desc: "$annexation_indian_ocean_islands_desc$"
+ annexation_709: "$annexation_indian_ocean_islands$"
+ annexation_709_desc: "$annexation_indian_ocean_islands_desc$"
+ annexation_710: "$annexation_indian_ocean_islands$"
+ annexation_710_desc: "$annexation_indian_ocean_islands_desc$"
+
+ annexation_914: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_914_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_events.5053.a: "[loanda.GetGrantTerritoryEventOption]"
+ annexation_events.5053.b: "[lower_congo.GetGrantTerritoryEventOption]"
+ annexation_events.5053.c: "[middle_congo.GetGrantTerritoryEventOption]"
+
+ annexation_atlantic_islands: "[FROM.FROM.GetName] ﺖﺷﻮﻧﺮﺳ"
+ annexation_atlantic_islands_desc: "ﻩﺪﻣﺁﺭﺩ ﺎﻣ ﻝﺮﺘﻨﮐ ﺖﺤﺗ ﻥﺎﻤﯾﺎﻫﻭﺮﯿﻧ ﻂﺳﻮﺗ ﻪﻘﻄﻨﻣ ﻝﺎﻐﺷﺍ ﺎﺑ [FROM.FROM.GetName]\n.ﻢﯿﻨﮐ ﻪﭼ ﻥﺁ ﺎﺑ ﻪﮐ ﻢﯾﺮﯿﮕﺑ ﻢﯿﻤﺼﺗ ﺪﯾﺎﺑ ﻥﻮﻨﮐﺍ .ﺖﺳﺍ"
+ annexation_703: "$annexation_atlantic_islands$"
+ annexation_703_desc: "$annexation_atlantic_islands_desc$"
+ annexation_704: "$annexation_atlantic_islands$"
+ annexation_704_desc: "$annexation_atlantic_islands_desc$"

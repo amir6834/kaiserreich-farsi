@@ -1,0 +1,22 @@
+﻿l_english:
+
+## CZECHOSLOVAKIA ARMY READINESS ##
+
+CZE_bop_army_readiness: "ﺶﺗﺭﺍ ﯽﮔﺩﺎﻣﺁ"
+CZE_bop_army_readiness_of_power_category: "ﺶﯿﭘ ﯼﺎﻫﺶﻟﺎﭼ ﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﮤﺩﺎﻣﺁ ﻭ ﺪﺤﺘﻣ ﮏﭼ ﺶﺗﺭﺍ\nﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﻭ ﯽﻠﺧﺍﺩ ﯼﺎﻫﺖﺳﺎﯿﺳ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﻭﺭ\nﻉﺎﻓﺩ ﺭﺩ ﺍﺭ ﺶﺗﺭﺍ ﻥﺎﻨﯿﻤﻃﺍ ﺪﻨﻧﺍﻮﺗﯽﻣ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ\n.ﺪﻨﻨﮐ ﻝﺰﻟﺰﺘﻣ ﺭﻮﺸﮐ ﺯﺍ ﺐﺳﺎﻨﻣ"
+CZE_bop_army_readiness_of_power_category_desc: "ﺶﯿﭘ ﯼﺎﻫﺶﻟﺎﭼ ﺎﺑ ﯽﯾﻭﺭﺎﯾﻭﺭ ﮤﺩﺎﻣﺁ ﻭ ﺪﺤﺘﻣ ﮏﭼ ﺶﺗﺭﺍ\nﯼﺎﻫﺩﺍﺪﯾﻭﺭ ﻭ ﯽﻠﺧﺍﺩ ﯼﺎﻫﺖﺳﺎﯿﺳ ،ﻝﺎﺣ ﻦﯾﺍ ﺎﺑ .ﺖﺳﻭﺭ\nﻉﺎﻓﺩ ﺭﺩ ﺍﺭ ﺶﺗﺭﺍ ﻥﺎﻨﯿﻤﻃﺍ ﺪﻨﻧﺍﻮﺗﯽﻣ ﯽﻠﻠﻤﻟﺍﻦﯿﺑ\n.ﺪﻨﻨﮐ ﻝﺰﻟﺰﺘﻣ ﺭﻮﺸﮐ ﺯﺍ ﺐﺳﺎﻨﻣ"
+CZE_bop_army_readiness_left_side: "ﻩﺩﺎﻣﺁﺎﻧ ﺶﺗﺭﺍ"
+CZE_bop_army_low_confidence: "ﻩﺩﺎﻣﺁﺎﻧ ﺶﺗﺭﺍ"
+CZE_bop_army_very_low_confidence: "ﻩﺩﺎﻣﺁﺎﻧ ﺭﺎﯿﺴﺑ ﺶﺗﺭﺍ"
+CZE_bop_army_readiness_right_side: "ﻩﺩﺎﻣﺁ ﺶﺗﺭﺍ"
+CZE_bop_army_high_confidence: "ﻩﺩﺎﻣﺁ ﺶﺗﺭﺍ"
+CZE_bop_army_very_high_confidence: "ﻩﺩﺎﻣﺁ ﺭﺎﯿﺴﺑ ﺶﺗﺭﺍ"
+CZE_bop_army_readiness_middle: "ﺶﺗﺭﺍ ﻂﺳﻮﺘﻣ ﯽﮔﺩﺎﻣﺁ"
+
+# CZECHOSLOVAKIA ARMY READINESS MODIFIERS #
+
+CZE_bop_modifier_czech_sovereignty_is_threatened: "ﺰﯿﻣﺁﺪﯾﺪﻬﺗ ﻥﺎﮕﯾﺎﺴﻤﻫ"
+
+# CZECHOSLOVAKIA ARMY READINESS TOOLTIPS #
+
+CZE_bop_has_started_tt: "ﺯﺎﻏﺁ §Y[ROOT.GetName]§Y ﺭﺩ §!$CZE_bop_army_readiness$§! ِﺕﺭﺪﻗ ﻥﺯﺍﻮﺗ\n.ﺖﺳﺍ ﻩﺪﺷ"
