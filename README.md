@@ -1,7 +1,7 @@
 ::: {dir="rtl"}
 # 🇮🇷 فارسی‌ساز Kaiserreich
 
-فارسی‌ساز کامل ماد **Kaiserreich: Legacy of the Weltkrieg** برای بازی
+فارسی‌ساز کامل ماد **Kaiserreich** برای بازی
 **Hearts of Iron IV**.
 
 این پروژه با هدف فراهم‌کردن تجربه‌ای کامل و روان از دنیای Kaiserreich برای
@@ -34,7 +34,7 @@
 
 ## 📥 دریافت \| Download
 
--   **Paradox Mods:** \[لینک صفحه فارسی‌ساز را اینجا قرار دهید\]
+-   **Paradox Mods:** \[https://mods.paradoxplaza.com/mods/171777/Any\]
 -   **GitHub Releases:** از بخش Releases همین مخزن، آخرین نسخه منتشرشده
     را دریافت کنید.
 
@@ -52,14 +52,9 @@
 > لانچر فعال کنید. در صورت وجود راهنمای نصب اختصاصی در بسته، همان راهنما
 > را در اولویت قرار دهید.
 
-## 🖼️ پیش‌نمایش
-
-```{=html}
-<!-- ![Kaiserreich Persian Translation](thumbnail.png) -->
-```
 ## 👤 سازنده \| Author
 
-**Amir Mohammad**
+**AmirUser**
 
 -   Telegram: [@Amirmohammad_user](https://t.me/Amirmohammad_user)
 
